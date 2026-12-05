@@ -1,5 +1,5 @@
 {
- "total": 100,
+ "total": 200,
  "folders": [
   {
    "folder": "current-affairs-questions",
@@ -63,6 +63,64 @@
       ]
      ],
      "file": "current-affairs-questions/ca-01-polity-governance.html"
+    },
+    {
+     "id": "ca-02-economy-schemes",
+     "title": "CA Test 02: Economy, Budget, Banking, Trade and Schemes (Dec 2024 – Dec 2026)",
+     "desc": "Union Budgets 2025-26 and 2026-27, Economic Survey, 16th Finance Commission, GST 2.0, RBI policy, FTAs, US tariffs, flagship schemes, infrastructure and the economic concepts behind them.",
+     "n": 100,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Union Budget and Fiscal Policy",
+       14
+      ],
+      [
+       "Trade and External Sector",
+       11
+      ],
+      [
+       "Schemes and Missions",
+       11
+      ],
+      [
+       "Banking and Financial Sector",
+       11
+      ],
+      [
+       "Infrastructure and Energy",
+       11
+      ],
+      [
+       "Economic Data and Concepts",
+       10
+      ],
+      [
+       "Industry, MSME and Manufacturing",
+       10
+      ],
+      [
+       "Social Sector Schemes",
+       7
+      ],
+      [
+       "RBI and Monetary Policy",
+       5
+      ],
+      [
+       "Global Economy",
+       5
+      ],
+      [
+       "GST",
+       3
+      ],
+      [
+       "Finance Commission and Federal Finance",
+       2
+      ]
+     ],
+     "file": "current-affairs-questions/ca-02-economy-schemes.html"
     }
    ]
   },
