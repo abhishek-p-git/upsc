@@ -1,5 +1,5 @@
 {
- "total": 200,
+ "total": 300,
  "folders": [
   {
    "folder": "current-affairs-questions",
@@ -121,6 +121,52 @@
       ]
      ],
      "file": "current-affairs-questions/ca-02-economy-schemes.html"
+    },
+    {
+     "id": "ca-03-international-relations",
+     "title": "CA Test 03: International Relations, Summits, Organisations and World Affairs (Dec 2024 – Dec 2026)",
+     "desc": "India's neighbourhood, Operation Sindoor and the Indus Waters Treaty, BRICS/SCO/G20/G7/ASEAN summits, West Asia wars, US tariffs, global elections, treaties and places in the news.",
+     "n": 100,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "India and Major Powers",
+       15
+      ],
+      [
+       "Neighbourhood",
+       14
+      ],
+      [
+       "International Organisations and Treaties",
+       14
+      ],
+      [
+       "Places in News",
+       14
+      ],
+      [
+       "Groupings and Summits",
+       12
+      ],
+      [
+       "West Asia",
+       9
+      ],
+      [
+       "India and Pakistan",
+       8
+      ],
+      [
+       "World Leaders and Elections",
+       7
+      ],
+      [
+       "India's Foreign Policy Initiatives",
+       7
+      ]
+     ],
+     "file": "current-affairs-questions/ca-03-international-relations.html"
     }
    ]
   },
