@@ -1,5 +1,5 @@
 {
- "total": 500,
+ "total": 600,
  "folders": [
   {
    "folder": "current-affairs-questions",
@@ -282,7 +282,90 @@
    "folder": "other-questions",
    "label": "Subject-wise Questions (Static GS)",
    "blurb": "Every Prelims GS Paper I subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology.",
-   "tests": []
+   "tests": [
+    {
+     "id": "polity-01",
+     "title": "Polity Test 01: Indian Constitution and Polity (Full Syllabus)",
+     "desc": "Making of the Constitution, Preamble, Citizenship, Fundamental Rights, DPSP, Union and State executive and legislature, Judiciary, Local Government, Emergency, Amendments, Constitutional and Statutory bodies, and landmark cases.",
+     "n": 100,
+     "subject": "Polity",
+     "topics": [
+      [
+       "Parliament",
+       16
+      ],
+      [
+       "Fundamental Rights",
+       15
+      ],
+      [
+       "Union Executive",
+       10
+      ],
+      [
+       "Judiciary",
+       10
+      ],
+      [
+       "Constitutional Bodies",
+       7
+      ],
+      [
+       "Schedules and Miscellaneous",
+       7
+      ],
+      [
+       "Making of the Constitution",
+       4
+      ],
+      [
+       "Directive Principles and Fundamental Duties",
+       4
+      ],
+      [
+       "Local Government",
+       4
+      ],
+      [
+       "Preamble",
+       3
+      ],
+      [
+       "State Government",
+       3
+      ],
+      [
+       "Emergency Provisions",
+       3
+      ],
+      [
+       "Amendments",
+       3
+      ],
+      [
+       "Elections",
+       3
+      ],
+      [
+       "Union and Territory",
+       2
+      ],
+      [
+       "Citizenship",
+       2
+      ],
+      [
+       "Union Territories and Special Areas",
+       2
+      ],
+      [
+       "Federal Relations",
+       2
+      ]
+     ],
+     "file": "other-questions/polity-01.html"
+    }
+   ]
   }
  ]
 }
