@@ -1,0 +1,76 @@
+{
+ "total": 100,
+ "folders": [
+  {
+   "folder": "current-affairs-questions",
+   "label": "Current Affairs Questions",
+   "blurb": "Current affairs from December 2024 to December 2026, framed the way UPSC asks them: the news event plus the static concept behind it.",
+   "tests": [
+    {
+     "id": "ca-01-polity-governance",
+     "title": "CA Test 01: Polity, Governance, Judiciary and Elections (Dec 2024 – Dec 2026)",
+     "desc": "Constitutional amendments and bills, new laws, Supreme Court rulings, elections, appointments and governance reforms in the news, each tied to the static polity concept UPSC tests.",
+     "n": 100,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Federalism and Governance",
+       22
+      ],
+      [
+       "Laws and Rights",
+       14
+      ],
+      [
+       "Elections and Election Commission",
+       11
+      ],
+      [
+       "New Laws (2025-26)",
+       10
+      ],
+      [
+       "Judiciary",
+       9
+      ],
+      [
+       "Constitutional Amendments",
+       8
+      ],
+      [
+       "Internal Security and Governance",
+       6
+      ],
+      [
+       "Parliament",
+       6
+      ],
+      [
+       "Governor, President and Assent to Bills",
+       5
+      ],
+      [
+       "Constitutional Bodies",
+       4
+      ],
+      [
+       "Census and Delimitation",
+       3
+      ],
+      [
+       "Emergency Provisions",
+       2
+      ]
+     ],
+     "file": "current-affairs-questions/ca-01-polity-governance.html"
+    }
+   ]
+  },
+  {
+   "folder": "other-questions",
+   "label": "Subject-wise Questions (Static GS)",
+   "blurb": "Every Prelims GS Paper I subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology.",
+   "tests": []
+  }
+ ]
+}

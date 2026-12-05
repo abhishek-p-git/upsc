@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Current Affairs Questions</title><style>:root{--bg:#f6f4ef;--card:#fff;--ink:#1d2433;--muted:#5d6678;--line:#e3dfd6;--brand:#0f4c81;--brand2:#e8f0f8;--ok:#1e7a46;--okbg:#e6f4ec;--bad:#b42318;--badbg:#fdecea;--warn:#a15c07;--warnbg:#fff4e0;--mk:#6941c6;--mkbg:#f1ebff;--r:12px}
+@media (prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b1f29;--ink:#e8eaf0;--muted:#9aa3b5;--line:#2c3240;--brand:#6aa7e0;--brand2:#1d2a3b;--ok:#4cc38a;--okbg:#14301f;--bad:#f0756a;--badbg:#3a1a17;--warn:#f0b35a;--warnbg:#33260f;--mk:#b39dfa;--mkbg:#2a2140}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}button{font:inherit;cursor:pointer}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.6rem;margin:.2em 0 .4em;line-height:1.25}h2{font-size:1.2rem;margin:.2em 0 .6em}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:9px}
+.btn:hover{border-color:var(--brand)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--mk);color:var(--mk)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:8px;background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.05rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:.85rem;font-weight:600;padding:0}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+.pal button.mk{background:var(--mkbg);border-color:var(--mk);color:var(--mk)}
+.pal button.am{background:var(--mkbg);border-color:var(--ok);color:var(--mk);box-shadow:inset 0 -4px 0 var(--ok)}
+.pal button.cur{outline:2.5px solid var(--brand);outline-offset:1px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.92rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
+th{color:var(--muted);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.03em}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0}
+select,input[type=number]{font:inherit;padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.kbd{font-size:.78rem;color:var(--muted)}
+.hist td{font-size:.85rem}
+.crumb{font-size:.9rem;margin-bottom:8px}
+</style></head><body><div class="wrap"><div class="crumb"><a href="../index.html">← Home</a></div><h1>Current Affairs Questions</h1><p class="muted">Current affairs from December 2024 to December 2026, framed the way UPSC asks them: the news event plus the static concept behind it. 1 tests · 100 questions.</p><a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="ca-01-polity-governance.html"><div class="row" style="justify-content:space-between"><b style="font-size:1.05rem">CA Test 01: Polity, Governance, Judiciary and Elections (Dec 2024 – Dec 2026)</b><span class="tag">100 Qs</span></div><div class="small muted" style="margin-top:4px">Constitutional amendments and bills, new laws, Supreme Court rulings, elections, appointments and governance reforms in the news, each tied to the static polity concept UPSC tests.</div><div class="small" style="margin-top:6px"><b>Covers:</b> Federalism and Governance, Laws and Rights, Elections and Election Commission, New Laws (2025-26), Judiciary, Constitutional Amendments, Internal Security and Governance, Parliament</div><div class="small muted" data-best="ca-01-polity-governance" style="margin-top:4px">Not attempted yet</div></a></div><script>document.querySelectorAll('[data-best]').forEach(function(el){try{var h=JSON.parse(localStorage.getItem('upsc-hist:'+el.getAttribute('data-best'))||'[]');if(h.length){var b=h.reduce(function(m,x){return x.s>m.s?x:m},h[0]);el.textContent='Best: '+b.s+'/'+b.m+' · attempts: '+h.length;}}catch(e){}});</script></body></html>
