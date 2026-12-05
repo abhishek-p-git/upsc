@@ -1,5 +1,5 @@
 {
- "total": 300,
+ "total": 400,
  "folders": [
   {
    "folder": "current-affairs-questions",
@@ -167,6 +167,56 @@
       ]
      ],
      "file": "current-affairs-questions/ca-03-international-relations.html"
+    },
+    {
+     "id": "ca-04-science-space-defence",
+     "title": "CA Test 04: Science and Technology, Space, Defence and Health (Dec 2024 – Dec 2026)",
+     "desc": "ISRO missions (SpaDeX, NISAR, Gaganyaan, Axiom-4), the PFBR, quantum and AI, biotech, Nobel science prizes, Operation Sindoor systems, new warships, missile tests, defence exercises, diseases and health missions.",
+     "n": 100,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Defence and Security",
+       28
+      ],
+      [
+       "Space",
+       23
+      ],
+      [
+       "Health and Diseases",
+       17
+      ],
+      [
+       "Quantum, AI and Computing",
+       8
+      ],
+      [
+       "Nobel Prizes in Science",
+       6
+      ],
+      [
+       "Weather, Earth and Digital Technology",
+       6
+      ],
+      [
+       "Physics and Astronomy Concepts in News",
+       4
+      ],
+      [
+       "Nuclear and Energy Technology",
+       3
+      ],
+      [
+       "Biotechnology and Genetics",
+       3
+      ],
+      [
+       "Materials, Minerals and Energy Technology",
+       2
+      ]
+     ],
+     "file": "current-affairs-questions/ca-04-science-space-defence.html"
     }
    ]
   },
