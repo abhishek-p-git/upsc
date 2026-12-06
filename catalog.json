@@ -1,5 +1,5 @@
 {
- "total": 700,
+ "total": 800,
  "hindi": 700,
  "folders": [
   {
@@ -303,6 +303,75 @@
    "blurb": "Every Prelims GS Paper I subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology.",
    "blurb_hi": "प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I के सभी विषय: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी।",
    "tests": [
+    {
+     "id": "history-ancient-medieval-01",
+     "title": "History Test 02: Ancient and Medieval India",
+     "title_hi": "",
+     "desc": "Prehistory, Harappan civilisation, Vedic age, Mahajanapadas, Buddhism and Jainism, Mauryas, post-Mauryan kingdoms and the Sangam age, Guptas, early medieval kingdoms, Delhi Sultanate, Vijayanagara and Bahmani, Bhakti and Sufi movements, Mughals, Marathas and regional kingdoms.",
+     "desc_hi": "",
+     "n": 100,
+     "n_hi": 0,
+     "subject": "History",
+     "topics": [
+      [
+       "Mughal Empire",
+       11
+      ],
+      [
+       "Mahajanapadas, Buddhism and Jainism",
+       9
+      ],
+      [
+       "Post-Mauryan Period and Sangam Age",
+       9
+      ],
+      [
+       "Early Medieval India",
+       9
+      ],
+      [
+       "Delhi Sultanate",
+       9
+      ],
+      [
+       "Bhakti and Sufi Movements",
+       8
+      ],
+      [
+       "Marathas and Regional Kingdoms",
+       8
+      ],
+      [
+       "Harappan Civilisation",
+       7
+      ],
+      [
+       "Gupta Age",
+       7
+      ],
+      [
+       "Vedic Age",
+       6
+      ],
+      [
+       "Mauryan Empire",
+       6
+      ],
+      [
+       "Vijayanagara and Bahmani",
+       5
+      ],
+      [
+       "Prehistory",
+       4
+      ],
+      [
+       "Sources and Travellers",
+       2
+      ]
+     ],
+     "file": "other-questions/history-ancient-medieval-01.html"
+    },
     {
      "id": "history-modern-01",
      "title": "History Test 01: Modern Indian History and the Freedom Struggle",
