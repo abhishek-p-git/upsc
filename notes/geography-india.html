@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Geography of India: short notes and mind maps</title><meta name="description" content="Location, physiographic divisions, Himalayan passes, rivers, monsoon, soils and vegetation, agriculture, minerals and energy, industry and transport."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQ &amp; NCERT</span><span class="l-hi">PYQ और NCERT</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div><h1><span class="l-en">Geography of India: short notes and mind maps</span><span class="l-hi sub">भारत का भूगोल: संक्षिप्त नोट्स और माइंड मैप</span></h1><p class="lede"><span class="l-en">Location, physiographic divisions, Himalayan passes, rivers, monsoon, soils and vegetation, agriculture, minerals and energy, industry and transport.</span><span class="l-hi sub">अवस्थिति, भू-आकृतिक विभाग, हिमालयी दर्रे, नदियाँ, मानसून, मृदा और वनस्पति, कृषि, खनिज और ऊर्जा, उद्योग और परिवहन।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/geography-india-01.html"><span class="l-en">Practise: Geography Test 02</span><span class="l-hi sub">अभ्यास: भूगोल टेस्ट 02</span></a><a class="btn pri" href="../other-questions/geography-physical-world-01.html"><span class="l-en">Practise: Geography Test 01</span><span class="l-hi sub">अभ्यास: भूगोल टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Location and physiographic divisions</span><span class="l-hi">अवस्थिति और भू-आकृतिक विभाग</span></a></li><li><a href="#s1"><span class="l-en">Himalayan passes</span><span class="l-hi">हिमालयी दर्रे</span></a></li><li><a href="#s2"><span class="l-en">Rivers and drainage</span><span class="l-hi">नदियाँ और अपवाह</span></a></li><li><a href="#s3"><span class="l-en">Climate and the monsoon</span><span class="l-hi">जलवायु और मानसून</span></a></li><li><a href="#s4"><span class="l-en">Soils and natural vegetation</span><span class="l-hi">मृदा और प्राकृतिक वनस्पति</span></a></li><li><a href="#s5"><span class="l-en">Agriculture</span><span class="l-hi">कृषि</span></a></li><li><a href="#s6"><span class="l-en">Minerals and energy</span><span class="l-hi">खनिज और ऊर्जा</span></a></li><li><a href="#s7"><span class="l-en">Industry, transport and population</span><span class="l-hi">उद्योग, परिवहन और जनसंख्या</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Location and physiographic divisions</h2>
+<ul>
+<li>India lies between about <strong>8°4′N and 37°6′N</strong> and <strong>68°7′E and 97°25′E</strong>; area about <strong>3.287 million sq km</strong> (seventh largest). Land frontier about 15,200 km; coastline about 7,500 km including islands (recent official re-measurement puts it at about 11,098 km).</li>
+<li>Southernmost point of the mainland: <strong>Kanyakumari</strong>; of the country: <strong>Indira Point</strong> (Great Nicobar). Longest land border: with <strong>Bangladesh</strong>; then China, Pakistan.</li>
+</ul>
+<div class="mm" role="tree"><span class="node root">Physiographic divisions</span><ul><li><span class="node d1">Northern mountains</span><ul><li><span class="node d2">Trans-Himalaya (Karakoram, Ladakh, Zaskar)</span></li><li><span class="node d2">Himadri (Greater), Himachal (Lesser), Shiwaliks</span></li><li><span class="node d2">Purvanchal (Patkai, Naga, Mizo hills)</span></li></ul></li><li><span class="node d1">Northern plains</span><ul><li><span class="node d2">Bhabar, Terai, Bhangar (old alluvium), Khadar (new alluvium)</span></li></ul></li><li><span class="node d1">Peninsular plateau</span><ul><li><span class="node d2">Central Highlands (Malwa, Bundelkhand, Chotanagpur)</span></li><li><span class="node d2">Deccan plateau, Western and Eastern Ghats</span></li></ul></li><li><span class="node d1">Thar desert</span></li><li><span class="node d1">Coastal plains</span><ul><li><span class="node d2">West: Konkan, Kanara, Malabar (lagoons, kayals)</span></li><li><span class="node d2">East: Northern Circars, Coromandel (deltas)</span></li></ul></li><li><span class="node d1">Islands</span><ul><li><span class="node d2">Andaman and Nicobar (volcanic origin, Barren Island)</span></li><li><span class="node d2">Lakshadweep (coral)</span></li></ul></li></ul></div>
+<ul>
+<li>Highest peak in India: <strong>Kangchenjunga</strong> (8,586 m, Sikkim); K2 (Godwin Austen) is in the Indian-claimed territory under Pakistan's control. Highest peak of the Western Ghats: <strong>Anamudi</strong> (Kerala); of the Eastern Ghats: <strong>Jindhagada</strong> (Andhra Pradesh) or Mahendragiri (Odisha) by some accounts; of the Aravalli: <strong>Guru Shikhar</strong> (Mount Abu).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अवस्थिति और भू-आकृतिक विभाग</h2>
+<ul>
+<li>भारत लगभग <strong>8°4′ उत्तर से 37°6′ उत्तर</strong> और <strong>68°7′ पूर्व से 97°25′ पूर्व</strong> के बीच स्थित है; क्षेत्रफल लगभग <strong>32.87 लाख वर्ग किमी</strong> (सातवाँ सबसे बड़ा)। स्थल सीमा लगभग 15,200 किमी; द्वीपों सहित तटरेखा लगभग 7,500 किमी (हाल की आधिकारिक पुनर्माप के अनुसार लगभग 11,098 किमी)।</li>
+<li>मुख्य भूमि का दक्षिणतम बिंदु: <strong>कन्याकुमारी</strong>; देश का: <strong>इंदिरा पॉइंट</strong> (ग्रेट निकोबार)। सबसे लंबी स्थल सीमा: <strong>बांग्लादेश</strong> के साथ; फिर चीन, पाकिस्तान।</li>
+</ul>
+<div class="mm" role="tree"><span class="node root">भू-आकृतिक विभाग</span><ul><li><span class="node d1">उत्तरी पर्वत</span><ul><li><span class="node d2">ट्रांस-हिमालय (काराकोरम, लद्दाख, ज़ास्कर)</span></li><li><span class="node d2">हिमाद्रि (वृहत), हिमाचल (लघु), शिवालिक</span></li><li><span class="node d2">पूर्वांचल (पटकाई, नागा, मिज़ो पहाड़ियाँ)</span></li></ul></li><li><span class="node d1">उत्तरी मैदान</span><ul><li><span class="node d2">भाबर, तराई, बांगर (पुराना जलोढ़), खादर (नया जलोढ़)</span></li></ul></li><li><span class="node d1">प्रायद्वीपीय पठार</span><ul><li><span class="node d2">मध्य उच्चभूमि (मालवा, बुंदेलखंड, छोटानागपुर)</span></li><li><span class="node d2">दक्कन पठार, पश्चिमी और पूर्वी घाट</span></li></ul></li><li><span class="node d1">थार मरुस्थल</span></li><li><span class="node d1">तटीय मैदान</span><ul><li><span class="node d2">पश्चिम: कोंकण, कन्नड़, मालाबार (लैगून, कयाल)</span></li><li><span class="node d2">पूर्व: उत्तरी सरकार, कोरोमंडल (डेल्टा)</span></li></ul></li><li><span class="node d1">द्वीप</span><ul><li><span class="node d2">अंडमान और निकोबार (ज्वालामुखीय उत्पत्ति, बैरन द्वीप)</span></li><li><span class="node d2">लक्षद्वीप (प्रवाल)</span></li></ul></li></ul></div>
+<ul>
+<li>भारत की सबसे ऊँची चोटी: <strong>कंचनजंगा</strong> (8,586 मीटर, सिक्किम); K2 (गॉडविन ऑस्टिन) भारत द्वारा दावा किए गए उस क्षेत्र में है जो पाकिस्तान के नियंत्रण में है। पश्चिमी घाट की सबसे ऊँची चोटी: <strong>अनाईमुडी</strong> (केरल); पूर्वी घाट की: <strong>जिंदागढ़ा</strong> (आंध्र प्रदेश) या कुछ स्रोतों में महेंद्रगिरि (ओडिशा); अरावली की: <strong>गुरु शिखर</strong> (माउंट आबू)।</li>
+</ul></div></section><section class="pair" id="s1"><div class="l-en"><h2>Himalayan passes</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Pass</th>
+<th>Connects</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Karakoram</td>
+<td>Ladakh and Xinjiang</td>
+<td>Among the highest</td>
+</tr>
+<tr>
+<td>Khardung La</td>
+<td>Leh and Nubra valley</td>
+<td>One of the highest motorable roads</td>
+</tr>
+<tr>
+<td>Zoji La</td>
+<td>Srinagar and Leh</td>
+<td>An all-weather tunnel is being built</td>
+</tr>
+<tr>
+<td>Banihal</td>
+<td>Jammu and Srinagar</td>
+<td>Jawahar tunnel; rail tunnel under it</td>
+</tr>
+<tr>
+<td>Rohtang</td>
+<td>Kullu and Lahaul-Spiti</td>
+<td>Atal Tunnel (2020) bypasses it</td>
+</tr>
+<tr>
+<td>Shipki La</td>
+<td>Himachal Pradesh and Tibet</td>
+<td>Sutlej enters India here</td>
+</tr>
+<tr>
+<td>Lipulekh</td>
+<td>Uttarakhand and Tibet</td>
+<td>Kailash-Mansarovar route</td>
+</tr>
+<tr>
+<td>Nathu La</td>
+<td>Sikkim and Tibet</td>
+<td>Border trade reopened 2006</td>
+</tr>
+<tr>
+<td>Bomdi La</td>
+<td>Arunachal Pradesh and Tibet</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>हिमालयी दर्रे</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>दर्रा</th>
+<th>जोड़ता है</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>काराकोरम</td>
+<td>लद्दाख और शिनजियांग</td>
+<td>सबसे ऊँचे दर्रों में</td>
+</tr>
+<tr>
+<td>खारदुंग ला</td>
+<td>लेह और नुब्रा घाटी</td>
+<td>सबसे ऊँची मोटर योग्य सड़कों में</td>
+</tr>
+<tr>
+<td>ज़ोजी ला</td>
+<td>श्रीनगर और लेह</td>
+<td>सभी मौसम के लिए सुरंग बनाई जा रही है</td>
+</tr>
+<tr>
+<td>बनिहाल</td>
+<td>जम्मू और श्रीनगर</td>
+<td>जवाहर सुरंग; नीचे रेल सुरंग</td>
+</tr>
+<tr>
+<td>रोहतांग</td>
+<td>कुल्लू और लाहौल-स्पीति</td>
+<td>अटल सुरंग (2020) इसे बायपास करती है</td>
+</tr>
+<tr>
+<td>शिपकी ला</td>
+<td>हिमाचल प्रदेश और तिब्बत</td>
+<td>सतलुज यहीं से भारत में प्रवेश करती है</td>
+</tr>
+<tr>
+<td>लिपुलेख</td>
+<td>उत्तराखंड और तिब्बत</td>
+<td>कैलाश-मानसरोवर मार्ग</td>
+</tr>
+<tr>
+<td>नाथू ला</td>
+<td>सिक्किम और तिब्बत</td>
+<td>सीमा व्यापार 2006 में फिर शुरू</td>
+</tr>
+<tr>
+<td>बोमडी ला</td>
+<td>अरुणाचल प्रदेश और तिब्बत</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s2"><div class="l-en"><h2>Rivers and drainage</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Himalayan rivers</th>
+<th>Peninsular rivers</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Flow</td>
+<td>Perennial (snow and rain)</td>
+<td>Seasonal, rain-fed</td>
+</tr>
+<tr>
+<td>Valleys</td>
+<td>Deep gorges, still eroding</td>
+<td>Broad, shallow, mature</td>
+</tr>
+<tr>
+<td>Courses</td>
+<td>Meanders, shifting courses</td>
+<td>Fixed courses</td>
+</tr>
+<tr>
+<td>Examples</td>
+<td>Indus, Ganga, Brahmaputra systems</td>
+<td>Mahanadi, Godavari, Krishna, Kaveri (east-flowing); Narmada and Tapi (west-flowing, through rift valleys, form estuaries)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Indus</strong> tributaries: Jhelum, Chenab, Ravi, Beas, Sutlej (Indus Waters Treaty, 1960; India put it in abeyance in April 2025). <strong>Ganga</strong>: Bhagirathi and Alaknanda meet at <strong>Devprayag</strong>; right-bank tributaries Yamuna and Son; left-bank Ramganga, Gomti, Ghaghara, Gandak, Kosi ("Sorrow of Bihar"). <strong>Brahmaputra</strong> rises as the Tsangpo, enters as the Siang/Dihang; Majuli is a large river island.</li>
+<li><strong>Godavari</strong> is the largest peninsular river ("Dakshin Ganga"); Kaveri dispute among Karnataka, Tamil Nadu, Kerala and Puducherry; <strong>Narmada</strong> flows west between the Vindhyas and Satpuras; Sardar Sarovar dam.</li>
+<li>Lakes: Wular (largest freshwater, J&amp;K), Chilika (largest brackish lagoon, Odisha), Loktak (Manipur, phumdis), Sambhar (salt, Rajasthan), Pulicat (lagoon, Andhra Pradesh–Tamil Nadu border).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>नदियाँ और अपवाह</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>हिमालयी नदियाँ</th>
+<th>प्रायद्वीपीय नदियाँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>प्रवाह</td>
+<td>बारहमासी (हिम और वर्षा)</td>
+<td>मौसमी, वर्षा पर निर्भर</td>
+</tr>
+<tr>
+<td>घाटियाँ</td>
+<td>गहरे गॉर्ज, अब भी अपरदन जारी</td>
+<td>चौड़ी, उथली, प्रौढ़</td>
+</tr>
+<tr>
+<td>मार्ग</td>
+<td>विसर्प, बदलते मार्ग</td>
+<td>स्थिर मार्ग</td>
+</tr>
+<tr>
+<td>उदाहरण</td>
+<td>सिंधु, गंगा, ब्रह्मपुत्र तंत्र</td>
+<td>महानदी, गोदावरी, कृष्णा, कावेरी (पूर्व-वाहिनी); नर्मदा और तापी (पश्चिम-वाहिनी, भ्रंश घाटियों से, ज्वारनदमुख बनाती हैं)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>सिंधु</strong> की सहायक नदियाँ: झेलम, चिनाब, रावी, ब्यास, सतलुज (सिंधु जल संधि, 1960; भारत ने अप्रैल 2025 में इसे स्थगित रखा)। <strong>गंगा</strong>: भागीरथी और अलकनंदा <strong>देवप्रयाग</strong> में मिलती हैं; दाएँ तट की सहायक यमुना और सोन; बाएँ तट की रामगंगा, गोमती, घाघरा, गंडक, कोसी ("बिहार का शोक")। <strong>ब्रह्मपुत्र</strong> त्सांगपो के रूप में निकलती है, सियांग/दिहांग के रूप में भारत में प्रवेश करती है; माजुली एक बड़ा नदी द्वीप है।</li>
+<li><strong>गोदावरी</strong> सबसे बड़ी प्रायद्वीपीय नदी ("दक्षिण गंगा"); कावेरी विवाद कर्नाटक, तमिलनाडु, केरल और पुडुचेरी के बीच; <strong>नर्मदा</strong> विंध्य और सतपुड़ा के बीच पश्चिम की ओर बहती है; सरदार सरोवर बाँध।</li>
+<li>झीलें: वुलर (सबसे बड़ी मीठे पानी की, जम्मू-कश्मीर), चिल्का (सबसे बड़ा खारे पानी का लैगून, ओडिशा), लोकटक (मणिपुर, फुमदी), सांभर (खारी, राजस्थान), पुलिकट (लैगून, आंध्र प्रदेश–तमिलनाडु सीमा)।</li>
+</ul></div></section><section class="pair" id="s3"><div class="l-en"><h2>Climate and the monsoon</h2>
+<ul>
+<li>Seasons: cold weather (December–February), hot weather (March–May), south-west monsoon (June–September), retreating monsoon (October–November).</li>
+<li>Monsoon mechanics: differential heating of land and sea, shift of the <strong>ITCZ</strong> northward, the subtropical westerly jet moving north of the Himalaya, the tropical easterly jet, and influences of <strong>El Niño</strong> and the <strong>Indian Ocean Dipole</strong>. Normal onset over Kerala around <strong>1 June</strong>.</li>
+<li>Two branches: Arabian Sea branch (Western Ghats heavy rain; rain shadow over the Deccan) and Bay of Bengal branch (north-east; <strong>Mawsynram and Cherrapunji</strong> in Meghalaya among the wettest places).</li>
+<li><strong>Tamil Nadu coast</strong> gets most of its rain from the <strong>north-east (retreating) monsoon</strong> in October–December. Winter rain in north-west India comes from <strong>western disturbances</strong> (good for rabi wheat). Pre-monsoon showers: mango showers (Kerala, Karnataka), <em>kalbaisakhi</em> or nor'westers (Bengal, Assam), cherry blossom showers (Karnataka coffee).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>जलवायु और मानसून</h2>
+<ul>
+<li>ऋतुएँ: शीत ऋतु (दिसंबर–फ़रवरी), ग्रीष्म ऋतु (मार्च–मई), दक्षिण-पश्चिम मानसून (जून–सितंबर), लौटता मानसून (अक्टूबर–नवंबर)।</li>
+<li>मानसून की क्रियाविधि: स्थल और समुद्र का असमान तापन, <strong>ITCZ</strong> का उत्तर की ओर खिसकना, उपोष्ण पछुआ जेट का हिमालय के उत्तर में जाना, उष्णकटिबंधीय पूर्वी जेट, और <strong>एल नीनो</strong> व <strong>हिंद महासागर द्विध्रुव</strong> के प्रभाव। केरल में सामान्य आगमन लगभग <strong>1 जून</strong> को।</li>
+<li>दो शाखाएँ: अरब सागर शाखा (पश्चिमी घाट पर भारी वर्षा; दक्कन पर वृष्टि छाया) और बंगाल की खाड़ी शाखा (पूर्वोत्तर; मेघालय में <strong>मॉसिनराम और चेरापूँजी</strong> सबसे आर्द्र स्थानों में)।</li>
+<li><strong>तमिलनाडु तट</strong> को अधिकांश वर्षा अक्टूबर–दिसंबर में <strong>उत्तर-पूर्वी (लौटते) मानसून</strong> से मिलती है। उत्तर-पश्चिम भारत में शीतकालीन वर्षा <strong>पश्चिमी विक्षोभों</strong> से (रबी गेहूँ के लिए लाभदायक)। मानसून-पूर्व वर्षा: आम्र वर्षा (केरल, कर्नाटक), <em>काल बैसाखी</em> (बंगाल, असम), फूलों वाली बौछार (कर्नाटक की कॉफ़ी)।</li>
+</ul></div></section><section class="pair" id="s4"><div class="l-en"><h2>Soils and natural vegetation</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Soil</th>
+<th>Where</th>
+<th>Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alluvial</td>
+<td>Northern plains, deltas</td>
+<td>Most widespread; rich in potash, poor in nitrogen</td>
+</tr>
+<tr>
+<td>Black (regur)</td>
+<td>Deccan trap: Maharashtra, Gujarat, MP</td>
+<td>Moisture-retentive, self-ploughing; good for cotton</td>
+</tr>
+<tr>
+<td>Red and yellow</td>
+<td>Eastern and southern Deccan</td>
+<td>Iron oxide gives colour</td>
+</tr>
+<tr>
+<td>Laterite</td>
+<td>Western Ghats, Odisha, Meghalaya</td>
+<td>Leached in heavy rain; good for cashew, tea, coffee</td>
+</tr>
+<tr>
+<td>Arid</td>
+<td>Rajasthan</td>
+<td>Sandy, saline</td>
+</tr>
+<tr>
+<td>Saline</td>
+<td>Kutch, coastal deltas</td>
+<td>Remedy: gypsum</td>
+</tr>
+<tr>
+<td>Peaty</td>
+<td>Kerala (Kuttanad), Sundarbans</td>
+<td>High organic matter</td>
+</tr>
+<tr>
+<td>Mountain</td>
+<td>Himalaya</td>
+<td>Varied</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Vegetation: tropical evergreen (Western Ghats, North-East, Andamans), <strong>tropical deciduous</strong> (most widespread; teak, sal), thorn forests (Rajasthan, Deccan rain shadow), montane, and <strong>mangroves</strong> (Sundarbans in West Bengal: largest; Gujarat second).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>मृदा और प्राकृतिक वनस्पति</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>मृदा</th>
+<th>कहाँ</th>
+<th>विशेषताएँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>जलोढ़</td>
+<td>उत्तरी मैदान, डेल्टा</td>
+<td>सबसे व्यापक; पोटाश में समृद्ध, नाइट्रोजन में कमी</td>
+</tr>
+<tr>
+<td>काली (रेगुर)</td>
+<td>दक्कन ट्रैप: महाराष्ट्र, गुजरात, मध्य प्रदेश</td>
+<td>नमी धारण करने वाली, स्वतः जुताई; कपास के लिए उपयुक्त</td>
+</tr>
+<tr>
+<td>लाल और पीली</td>
+<td>पूर्वी और दक्षिणी दक्कन</td>
+<td>लौह ऑक्साइड से रंग</td>
+</tr>
+<tr>
+<td>लैटेराइट</td>
+<td>पश्चिमी घाट, ओडिशा, मेघालय</td>
+<td>भारी वर्षा में निक्षालित; काजू, चाय, कॉफ़ी के लिए उपयुक्त</td>
+</tr>
+<tr>
+<td>शुष्क</td>
+<td>राजस्थान</td>
+<td>रेतीली, लवणीय</td>
+</tr>
+<tr>
+<td>लवणीय</td>
+<td>कच्छ, तटीय डेल्टा</td>
+<td>उपचार: जिप्सम</td>
+</tr>
+<tr>
+<td>पीटमय</td>
+<td>केरल (कुट्टनाड), सुंदरबन</td>
+<td>कार्बनिक पदार्थ अधिक</td>
+</tr>
+<tr>
+<td>पर्वतीय</td>
+<td>हिमालय</td>
+<td>विविध</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>वनस्पति: उष्णकटिबंधीय सदाबहार (पश्चिमी घाट, पूर्वोत्तर, अंडमान), <strong>उष्णकटिबंधीय पर्णपाती</strong> (सबसे व्यापक; सागौन, साल), कँटीले वन (राजस्थान, दक्कन वृष्टि छाया), पर्वतीय, और <strong>मैंग्रोव</strong> (पश्चिम बंगाल का सुंदरबन: सबसे बड़ा; गुजरात दूसरा)।</li>
+</ul></div></section><section class="pair" id="s5"><div class="l-en"><h2>Agriculture</h2>
+<ul>
+<li>Cropping seasons: <strong>kharif</strong> (sown with the monsoon in June–July, harvested in September–October: rice, maize, jowar, bajra, cotton, groundnut, soybean), <strong>rabi</strong> (sown October–December, harvested March–April: wheat, barley, gram, mustard), <strong>zaid</strong> (summer: watermelon, cucumber, fodder).</li>
+<li>Leading states: rice West Bengal and Uttar Pradesh among the top; wheat Uttar Pradesh; sugarcane Uttar Pradesh; cotton Gujarat and Maharashtra; tea Assam; coffee Karnataka; rubber Kerala; jute West Bengal. India is the largest producer of milk, pulses and millets and the largest exporter of rice, and ranks among the top two producers of rice, wheat, sugarcane, fruits and vegetables.</li>
+<li>Revolutions: Green (cereals, 1960s; M.S. Swaminathan, Norman Borlaug), White (milk; Verghese Kurien, Operation Flood 1970), Blue (fisheries), Yellow (oilseeds), Golden (horticulture, honey), Pink (prawns or onions, depending on usage), Silver (eggs).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>कृषि</h2>
+<ul>
+<li>फ़सल ऋतुएँ: <strong>ख़रीफ़</strong> (मानसून के साथ जून–जुलाई में बुवाई, सितंबर–अक्टूबर में कटाई: धान, मक्का, ज्वार, बाजरा, कपास, मूँगफली, सोयाबीन), <strong>रबी</strong> (अक्टूबर–दिसंबर में बुवाई, मार्च–अप्रैल में कटाई: गेहूँ, जौ, चना, सरसों), <strong>ज़ायद</strong> (ग्रीष्म: तरबूज़, खीरा, चारा)।</li>
+<li>अग्रणी राज्य: धान में पश्चिम बंगाल और उत्तर प्रदेश शीर्ष राज्यों में; गेहूँ उत्तर प्रदेश; गन्ना उत्तर प्रदेश; कपास गुजरात और महाराष्ट्र; चाय असम; कॉफ़ी कर्नाटक; रबड़ केरल; जूट पश्चिम बंगाल। भारत दूध, दालों और मोटे अनाजों का सबसे बड़ा उत्पादक और चावल का सबसे बड़ा निर्यातक है, तथा चावल, गेहूँ, गन्ना, फल और सब्ज़ियों के शीर्ष दो उत्पादकों में है।</li>
+<li>क्रांतियाँ: हरित (अनाज, 1960 का दशक; एम.एस. स्वामीनाथन, नॉर्मन बोरलॉग), श्वेत (दूध; वर्गीज़ कुरियन, ऑपरेशन फ़्लड 1970), नीली (मत्स्य), पीली (तिलहन), स्वर्णिम (बागवानी, शहद), गुलाबी (झींगा या प्याज़, संदर्भ अनुसार), रजत (अंडे)।</li>
+</ul></div></section><section class="pair" id="s6"><div class="l-en"><h2>Minerals and energy</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mineral</th>
+<th>Leading areas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Iron ore</td>
+<td>Odisha, Chhattisgarh (Bailadila), Karnataka, Jharkhand</td>
+</tr>
+<tr>
+<td>Coal</td>
+<td>Jharkhand, Odisha, Chhattisgarh, West Bengal (Gondwana coal); Tertiary coal in the North-East</td>
+</tr>
+<tr>
+<td>Bauxite</td>
+<td>Odisha (largest), Gujarat, Jharkhand</td>
+</tr>
+<tr>
+<td>Mica</td>
+<td>Jharkhand (Koderma), Andhra Pradesh, Rajasthan</td>
+</tr>
+<tr>
+<td>Manganese</td>
+<td>Odisha, Madhya Pradesh, Maharashtra</td>
+</tr>
+<tr>
+<td>Copper</td>
+<td>Rajasthan (Khetri), Jharkhand (Singhbhum), MP (Malanjkhand)</td>
+</tr>
+<tr>
+<td>Gold</td>
+<td>Karnataka (Hutti; Kolar now closed)</td>
+</tr>
+<tr>
+<td>Petroleum</td>
+<td>Mumbai High, Assam (Digboi, oldest refinery 1901), Gujarat, Rajasthan (Barmer)</td>
+</tr>
+<tr>
+<td>Uranium</td>
+<td>Jharkhand (Jaduguda), Andhra Pradesh (Tummalapalle)</td>
+</tr>
+<tr>
+<td>Thorium</td>
+<td>Monazite sands of Kerala, Tamil Nadu and Odisha coasts</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Nuclear power plants: Tarapur (first, 1969), Rawatbhata, Kalpakkam, Narora, Kakrapar, Kaiga, Kudankulam. Largest solar park: Bhadla (Rajasthan); wind leaders: Gujarat and Tamil Nadu.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>खनिज और ऊर्जा</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>खनिज</th>
+<th>प्रमुख क्षेत्र</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>लौह अयस्क</td>
+<td>ओडिशा, छत्तीसगढ़ (बैलाडीला), कर्नाटक, झारखंड</td>
+</tr>
+<tr>
+<td>कोयला</td>
+<td>झारखंड, ओडिशा, छत्तीसगढ़, पश्चिम बंगाल (गोंडवाना कोयला); पूर्वोत्तर में टर्शियरी कोयला</td>
+</tr>
+<tr>
+<td>बॉक्साइट</td>
+<td>ओडिशा (सबसे बड़ा), गुजरात, झारखंड</td>
+</tr>
+<tr>
+<td>अभ्रक</td>
+<td>झारखंड (कोडरमा), आंध्र प्रदेश, राजस्थान</td>
+</tr>
+<tr>
+<td>मैंगनीज़</td>
+<td>ओडिशा, मध्य प्रदेश, महाराष्ट्र</td>
+</tr>
+<tr>
+<td>ताँबा</td>
+<td>राजस्थान (खेतड़ी), झारखंड (सिंहभूम), मध्य प्रदेश (मलांजखंड)</td>
+</tr>
+<tr>
+<td>सोना</td>
+<td>कर्नाटक (हट्टी; कोलार अब बंद)</td>
+</tr>
+<tr>
+<td>पेट्रोलियम</td>
+<td>मुंबई हाई, असम (डिगबोई, सबसे पुरानी रिफ़ाइनरी 1901), गुजरात, राजस्थान (बाड़मेर)</td>
+</tr>
+<tr>
+<td>यूरेनियम</td>
+<td>झारखंड (जादूगोड़ा), आंध्र प्रदेश (तुम्मलपल्ले)</td>
+</tr>
+<tr>
+<td>थोरियम</td>
+<td>केरल, तमिलनाडु और ओडिशा तटों की मोनाज़ाइट रेत</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>परमाणु बिजलीघर: तारापुर (पहला, 1969), रावतभाटा, कलपक्कम, नरोरा, काकरापार, कैगा, कुडनकुलम। सबसे बड़ा सौर पार्क: भड़ला (राजस्थान); पवन ऊर्जा में अग्रणी: गुजरात और तमिलनाडु।</li>
+</ul></div></section><section class="pair" id="s7"><div class="l-en"><h2>Industry, transport and population</h2>
+<ul>
+<li>Industries follow raw material and market: iron and steel in the Chotanagpur belt (Jamshedpur 1907 TISCO, Bhilai, Rourkela, Bokaro), cotton textiles in Mumbai and Ahmedabad ("Manchester of India"), IT in Bengaluru, Hyderabad, Pune.</li>
+<li>Transport: Indian Railways is organised into zones, the newest being South Coast Railway with headquarters at Visakhapatnam; longest national highway NH 44 (Srinagar to Kanyakumari); national waterways (NW-1: Ganga, Prayagraj to Haldia; NW-2: Brahmaputra; NW-3: West Coast Canal). Major ports: Kandla (Deendayal), Mumbai, JNPT (Jawaharlal Nehru Port, largest container port), Mormugao, New Mangalore, Kochi, Chennai, Kamarajar (Ennore), V.O. Chidambaranar (Tuticorin), Visakhapatnam, Paradip, Syama Prasad Mookerjee (Kolkata–Haldia); Vizhinjam (Kerala) deep-water transhipment port commissioned in 2025.</li>
+<li>Census 2011: population about 121 crore; sex ratio 943; literacy 74%; density 382 per sq km; Uttar Pradesh most populous; Kerala highest literacy and sex ratio. The next census has a reference date of 1 March 2027 (1 October 2026 for snow-bound areas) and will include caste enumeration.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>उद्योग, परिवहन और जनसंख्या</h2>
+<ul>
+<li>उद्योग कच्चे माल और बाज़ार के अनुसार स्थापित होते हैं: छोटानागपुर पट्टी में लोहा और इस्पात (जमशेदपुर 1907 TISCO, भिलाई, राउरकेला, बोकारो), मुंबई और अहमदाबाद में सूती वस्त्र ("भारत का मैनचेस्टर"), बेंगलुरु, हैदराबाद, पुणे में IT।</li>
+<li>परिवहन: भारतीय रेलवे ज़ोनों में संगठित है, सबसे नया दक्षिण तट रेलवे जिसका मुख्यालय विशाखापत्तनम है; सबसे लंबा राष्ट्रीय राजमार्ग NH 44 (श्रीनगर से कन्याकुमारी); राष्ट्रीय जलमार्ग (NW-1: गंगा, प्रयागराज से हल्दिया; NW-2: ब्रह्मपुत्र; NW-3: पश्चिमी तट नहर)। प्रमुख बंदरगाह: कांडला (दीनदयाल), मुंबई, JNPT (जवाहरलाल नेहरू पोर्ट, सबसे बड़ा कंटेनर बंदरगाह), मोरमुगाओ, न्यू मंगलौर, कोच्चि, चेन्नई, कामराजर (एन्नोर), वी.ओ. चिदंबरनार (तूतीकोरिन), विशाखापत्तनम, पारादीप, श्यामा प्रसाद मुखर्जी (कोलकाता–हल्दिया); विझिंजम (केरल) गहरे पानी का ट्रांसशिपमेंट बंदरगाह 2025 में शुरू हुआ।</li>
+<li>जनगणना 2011: जनसंख्या लगभग 121 करोड़; लिंगानुपात 943; साक्षरता 74%; घनत्व 382 प्रति वर्ग किमी; उत्तर प्रदेश सबसे अधिक आबादी वाला; केरल में सर्वाधिक साक्षरता और लिंगानुपात। अगली जनगणना की संदर्भ तिथि 1 मार्च 2027 (हिमाच्छादित क्षेत्रों के लिए 1 अक्टूबर 2026) है और इसमें जातिगत गणना भी होगी।</li>
+</ul></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
