@@ -43,7 +43,7 @@ def check(b, path, shots=None):
         pg.click('#sub'); pg.click('#yes'); pg.wait_for_selector('#rvl')
         info = 'review cards %d' % pg.locator('#rvl .rv').count()
     if shots:
-        pg.screenshot(path=str(pathlib.Path(shots) / (str(path.relative_to(ROOT)).replace('/', '_')[:-5] + '.png')), full_page=True)
+        pg.screenshot(path=str(pathlib.Path(shots) / (str(path.relative_to(ROOT)).replace('/', '_')[:-5] + '.png')), full_page=False)
     pg.close()
     return errs, info
 
