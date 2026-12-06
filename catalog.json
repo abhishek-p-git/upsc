@@ -1,5 +1,5 @@
 {
- "total": 1000,
+ "total": 1100,
  "hindi": 1000,
  "folders": [
   {
@@ -363,6 +363,59 @@
       ]
      ],
      "file": "other-questions/art-culture-01.html"
+    },
+    {
+     "id": "geography-india-01",
+     "title": "Geography Test 02: Geography of India",
+     "title_hi": "",
+     "desc": "Location and boundaries, Himalayas and northern plains, peninsular plateau, coasts and islands, drainage and dams, monsoon climate, soils and vegetation, agriculture, minerals and energy, industry and transport, population, tribes and census.",
+     "desc_hi": "",
+     "n": 100,
+     "n_hi": 0,
+     "subject": "Geography",
+     "topics": [
+      [
+       "Drainage",
+       12
+      ],
+      [
+       "Himalayas and Northern Plains",
+       11
+      ],
+      [
+       "Climate",
+       11
+      ],
+      [
+       "Peninsular Plateau, Coasts and Islands",
+       10
+      ],
+      [
+       "Soils and Vegetation",
+       10
+      ],
+      [
+       "Industry and Transport",
+       10
+      ],
+      [
+       "Population and States",
+       10
+      ],
+      [
+       "Agriculture",
+       9
+      ],
+      [
+       "Minerals and Energy",
+       9
+      ],
+      [
+       "Location and Boundaries",
+       8
+      ]
+     ],
+     "file": "other-questions/geography-india-01.html"
     },
     {
      "id": "geography-physical-world-01",
