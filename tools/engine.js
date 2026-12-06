@@ -1,6 +1,7 @@
 /* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
    Usage: window.UPSC.start(TEST)
-   TEST = {id,title,title_hi,desc,desc_hi,back,minutes,questions:[{id,t,q,o:[4],a,ex,w:[4],h:{t,q,o,ex,w}}]} */
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mark,neg,qual,subject,questions:[{id,t,q,o:[4],a,ex,w:[4],h:{t,q,o,ex,w},s}]}
+   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT). */
 (function () {
   'use strict';
   var L = 'abcd';
@@ -12,6 +13,8 @@
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
   function fmt(sec) { sec = Math.max(0, Math.round(sec)); var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return (h ? h + ':' : '') + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
   function r2(x) { return Math.round(x * 100) / 100; }
+  function MK() { return T.mark || 2; }
+  function PEN() { return MK() * (T.neg != null ? T.neg : 1 / 3); }
   function KEY() { return 'upsc:' + T.id; }
   function HKEY() { return 'upsc-hist:' + T.id; }
   function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
@@ -24,7 +27,7 @@
     all: ['← All tests', '← सभी टेस्ट'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
     topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
     exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
-    mark: ['Marking', 'अंकन'], ups: ['UPSC: +2 correct, −0.66 wrong', 'UPSC: सही +2, गलत −0.66'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
+    mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
     time: ['Time limit (minutes)', 'समय सीमा (मिनट)'], notimer: ['0 = no timer', '0 = कोई टाइमर नहीं'], order: ['Question order', 'प्रश्न क्रम'],
     asset: ['As set', 'निर्धारित क्रम'], shuf: ['Shuffled', 'मिश्रित क्रम'], lang: ['Language', 'भाषा'], start: ['Start test', 'टेस्ट शुरू करें'],
     resume: ['Resume saved attempt', 'सहेजा गया प्रयास जारी रखें'], answered: ['answered', 'उत्तरित'],
@@ -42,7 +45,9 @@
     redo: ['Retake only wrong + skipped', 'केवल गलत + छोड़े गए दोबारा'], ae: ['Answers and explanations', 'उत्तर और व्याख्या'], allf: ['All', 'सभी'],
     answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
     yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
-    corr2: ['Correct +2', 'सही +2'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या']
+    corr2: ['Correct', 'सही'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या'], home: ['Home', 'मुख पृष्ठ'],
+    qualT: ['Qualifying', 'अर्हक'], bm: ['Bookmark', 'बुकमार्क'], bmd: ['Bookmarked', 'बुकमार्क किया'],
+    qualcut: ['CSAT is qualifying: you need at least 66.67 out of 200 (33%). Aim for 100+ in practice so a tough paper cannot catch you out.', 'CSAT अर्हक है: 200 में से कम से कम 66.67 (33%) अंक चाहिए। अभ्यास में 100+ का लक्ष्य रखें ताकि कठिन प्रश्नपत्र में भी जोखिम न रहे।']
   };
   function lb(k) { var v = UI[k]; if (!v) return k; return LANG === 'en' ? v[0] : LANG === 'hi' ? v[1] : v[0] + ' / ' + v[1]; }
   function hasHi(q) { return !!(q && q.h); }
@@ -62,6 +67,19 @@
       b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); refresh(); };
     });
   }
+  function crumb() {
+    var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb('all') + '</a>';
+    return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
+  }
+  function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
+  function bmGet() { return ld('upsc-bm') || {}; }
+  function bmBtn(q) { var on = !!bmGet()[q.id]; return '<button class="btn bmk' + (on ? ' on' : '') + '" data-bm="' + esc(q.id) + '" aria-pressed="' + on + '">' + (on ? '★ ' + lb('bmd') : '☆ ' + lb('bm')) + '</button>'; }
+  function wireBm(root) {
+    (root || document).querySelectorAll('[data-bm]').forEach(function (b) {
+      b.onclick = function () { var B = bmGet(), id = b.getAttribute('data-bm'); if (B[id]) delete B[id]; else B[id] = Date.now(); sv('upsc-bm', B); var on = !!B[id]; b.className = 'btn bmk' + (on ? ' on' : ''); b.setAttribute('aria-pressed', on); b.innerHTML = on ? '★ ' + lb('bmd') : '☆ ' + lb('bm'); };
+    });
+  }
   function refresh() {
     if (view === 'home') home();
     else if (view === 'test') { renderTop(); renderQ(); renderPal(); }
@@ -70,19 +88,19 @@
 
   /* ---------- home ---------- */
   function home() {
-    view = 'home'; clearInterval(tick); document.onkeydown = null;
+    setView('home'); clearInterval(tick); document.onkeydown = null;
     var saved = ld(KEY()), hist = ld(HKEY()) || [];
     var n = T.questions.length, topics = {}, topicsHi = {};
     T.questions.forEach(function (q) { topics[q.t] = (topics[q.t] || 0) + 1; if (q.h && q.h.t) topicsHi[q.t] = q.h.t; });
     var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
     var mins = T.minutes || Math.round(n * 1.2);
-    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + (T.back ? '<div class="crumb"><a href="' + esc(T.back) + '">' + lb('all') + '</a></div>' : '<span></span>') + langBar() + '</div>' +
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
       '<div class="card"><h1>' + bi(T.title, T.title_hi, true) + '</h1>' + (T.desc ? '<p class="muted">' + bi(T.desc, T.desc_hi, true) + '</p>' : '') +
-      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + (n * 2) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div></div>' +
+      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + r2(n * MK()) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div>' + (T.qual ? '<div class="stat"><b>' + T.qual + '</b>' + lb('qualT') + '</div>' : '') + '</div>' +
       '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
       '<h2>' + lb('settings') + '</h2>' +
       '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice">' + lb('prac') + '</option></select></label>' +
-      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + ': +' + MK() + ' / −' + r2(PEN()) + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
       '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
       '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
       '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">' + lb('start') + '</button>' + (saved && !saved.done ? '<button class="btn" id="resume">' + lb('resume') + ' (' + Object.keys(saved.ans).length + ' ' + lb('answered') + ')</button>' : '') + '</div>' +
@@ -96,7 +114,7 @@
     document.getElementById('go').onclick = function () {
       var order = T.questions.map(function (_, i) { return i; });
       if (document.getElementById('shuf').value === '1') shuffle(order);
-      st = { order: order, ans: {}, mk: {}, vis: {}, cur: 0, mode: document.getElementById('mode').value, neg: document.getElementById('neg').value === '1', limit: (+document.getElementById('mins').value || 0) * 60, elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      st = { u: location.href, ti: T.title, th: T.title_hi, qids: T.questions.map(function (q) { return q.id; }), order: order, ans: {}, mk: {}, vis: {}, cur: 0, mode: document.getElementById('mode').value, neg: document.getElementById('neg').value === '1', limit: (+document.getElementById('mins').value || 0) * 60, elapsed0: 0, t0: Date.now(), done: false, locked: {} };
       test();
     };
     var r = document.getElementById('resume');
@@ -112,7 +130,7 @@
 
   /* ---------- test ---------- */
   function test() {
-    view = 'test'; clearInterval(tick);
+    setView('test'); clearInterval(tick);
     app.innerHTML = '<div class="topbar" id="tb"></div><div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
     renderTop(); renderQ(); renderPal(); upTimer();
     tick = setInterval(function () { upTimer(); if (Math.round(elapsed()) % 5 === 0) save(); }, 1000);
@@ -144,10 +162,11 @@
     if (locked) h += explain(q, chosen);
     h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>' + lb('back') + '</button>' +
       '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>' + lb('clear') + '</button></div>' +
-      '<div class="row"><button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
+      '<div class="row">' + bmBtn(q) + '<button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
       '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? lb('saveL') : lb('next')) + '</button></div></div>';
     var qp = document.getElementById('qp'); qp.innerHTML = h;
     qp.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { choose(+b.getAttribute('data-k')); }; });
+    wireBm(qp);
     document.getElementById('pv').onclick = function () { go(st.cur - 1); };
     document.getElementById('nx').onclick = function () { if (st.cur < st.order.length - 1) go(st.cur + 1); else { save(); renderPal(); } };
     document.getElementById('cl').onclick = function () { delete st.ans[id]; save(); renderQ(); renderPal(); };
@@ -199,7 +218,21 @@
     var hist = ld(HKEY()) || [];
     hist.push({ d: new Date().toLocaleString(), s: r.net, m: r.max, c: r.c, w: r.w, k: r.k, t: Math.round(st.elapsed) });
     sv(HKEY(), hist.slice(-30)); rm(KEY());
+    track(r);
     results(r, 'all');
+  }
+  function track(r) {
+    try {
+      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, now = Date.now();
+      st.order.forEach(function (id) {
+        var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
+        if (a == null) { x.k++; return; }
+        if (a === q.a) { x.c++; delete W[q.id]; }
+        else { x.w++; W[q.id] = { n: ((W[q.id] && W[q.id].n) || 0) + 1, d: now, t: T.id }; }
+      });
+      sv('upsc-wrong', W); sv('upsc-stats', S);
+      sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });
+    } catch (e) {}
   }
   function score() {
     var c = 0, w = 0, k = 0, by = {}, byHi = {};
@@ -209,18 +242,18 @@
       t.n++;
       if (a == null) { k++; t.k++; } else if (a === q.a) { c++; t.c++; } else { w++; t.w++; }
     });
-    var pen = st.neg ? 2 / 3 : 0;
-    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * 2 - w * pen), max: st.order.length * 2, neg: r2(w * pen) };
+    var pen = st.neg ? PEN() : 0;
+    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * MK() - w * pen), max: r2(st.order.length * MK()), neg: r2(w * pen) };
   }
 
   /* ---------- results ---------- */
   function results(r, f) {
-    view = 'results'; lastR = r; lastF = f || 'all';
+    setView('results'); lastR = r; lastF = f || 'all';
     var n = st.order.length, att = r.c + r.w;
-    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + (T.back ? '<div class="crumb"><a href="' + esc(T.back) + '">' + lb('all') + '</a></div>' : '<span></span>') + langBar() + '</div>' +
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
       '<div class="card"><h1>' + lb('result') + ': ' + bi(T.title, T.title_hi) + '</h1>' +
-      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + (r.c * 2) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
-      '<p class="small muted">' + lb('cut') + '</p>' +
+      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + r2(r.c * MK()) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
+      '<p class="small muted">' + lb(T.qual ? 'qualcut' : 'cut') + '</p>' +
       '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
       Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
       '</table><div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
@@ -231,7 +264,7 @@
     var rd = document.getElementById('redo');
     if (rd) rd.onclick = function () {
       var ids = st.order.filter(function (id) { return st.ans[id] !== T.questions[id].a; });
-      st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * 72), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * ((T.minutes || 120) * 60 / Math.max(1, T.questions.length))), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
       test();
     };
     var F = [['all', lb('allf') + ' (' + n + ')'], ['wrong', lb('wrong') + ' (' + r.w + ')'], ['skip', lb('na') + ' (' + r.k + ')'], ['right', lb('correct') + ' (' + r.c + ')'], ['mk', lb('marked') + ' (' + Object.keys(st.mk).length + ')']];
@@ -262,12 +295,12 @@
     st.order.forEach(function (id, i) {
       var q = T.questions[id], a = st.ans[id], status = a == null ? 'skip' : (a === q.a ? 'right' : 'wrong');
       if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
-      var badge = status === 'right' ? '<span class="badge ok">' + lb('corr2') + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? 2 / 3 : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
+      var badge = status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
       out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
       q.o.forEach(function (o, k) { var cls = 'opt' + (k === q.a ? ' right' : (k === a ? ' wrong' : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
-      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + ' · ' + lb('corrA') + ': (' + L[q.a] + ')</div>' + explain(q, a) + '</div>';
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + ' · ' + lb('corrA') + ': (' + L[q.a] + ')</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
     });
-    document.getElementById('rvl').innerHTML = out || '<p class="muted">' + lb('none') + '</p>';
+    var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
   }
 
   window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('upsc-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };

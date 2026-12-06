@@ -1,0 +1,72 @@
+#!/usr/bin/env python3
+"""Browser smoke test (needs Playwright + Chrome/Chromium).
+
+  python3 tools/smoke.py                 # every page in the site
+  python3 tools/smoke.py path/to/page.html [--shots DIR]
+
+Test pages: start in EN+HI, answer 3 questions, submit, check the review renders.
+Other pages: load and check there are no JavaScript errors.
+Exit code 1 if anything fails.
+"""
+import pathlib, sys, os
+from playwright.sync_api import sync_playwright
+
+ROOT = pathlib.Path(__file__).resolve().parent.parent
+
+
+def browser(p):
+    for exe in ('/usr/bin/google-chrome', '/usr/bin/chromium', '/usr/bin/chromium-browser', None):
+        try:
+            if exe and not os.path.exists(exe):
+                continue
+            return p.chromium.launch(executable_path=exe, args=['--no-sandbox']) if exe else p.chromium.launch(args=['--no-sandbox'])
+        except Exception:
+            continue
+    raise SystemExit('No Chromium found')
+
+
+def check(b, path, shots=None):
+    pg = b.new_page(viewport={'width': 1280, 'height': 900})
+    errs = []
+    pg.on('pageerror', lambda e: errs.append(str(e)))
+    pg.on('console', lambda m: errs.append(m.text) if m.type == 'error' and 'fonts.g' not in m.text and 'ERR_' not in m.text else None)
+    pg.route('**/fonts.googleapis.com/**', lambda r: r.abort())
+    pg.route('**/fonts.gstatic.com/**', lambda r: r.abort())
+    pg.goto('file://' + str(path))
+    info = ''
+    if pg.locator('#go').count() and pg.locator('#app').count() and 'revision' not in path.name:
+        pg.click('.langbar button[data-lang=both]')
+        pg.click('#go')
+        for i in range(3):
+            pg.click('.opt >> nth=%d' % (i % 4))
+            pg.click('#nx')
+        pg.click('#sub'); pg.click('#yes'); pg.wait_for_selector('#rvl')
+        info = 'review cards %d' % pg.locator('#rvl .rv').count()
+    if shots:
+        pg.screenshot(path=str(pathlib.Path(shots) / (str(path.relative_to(ROOT)).replace('/', '_')[:-5] + '.png')), full_page=True)
+    pg.close()
+    return errs, info
+
+
+def main():
+    args = [a for a in sys.argv[1:] if not a.startswith('--')]
+    shots = sys.argv[sys.argv.index('--shots') + 1] if '--shots' in sys.argv else None
+    if shots and shots in args:
+        args.remove(shots)
+    pages = [pathlib.Path(a).resolve() for a in args] or sorted(
+        p for p in ROOT.rglob('*.html') if '.git' not in p.parts and 'data' not in p.parts)
+    bad = 0
+    with sync_playwright() as p:
+        b = browser(p)
+        for path in pages:
+            errs, info = check(b, path, shots)
+            status = 'OK ' if not errs else 'ERR'
+            bad += bool(errs)
+            print(f'{status} {path.relative_to(ROOT)} {info} {errs[:3] if errs else ""}')
+        b.close()
+    print(f'{len(pages)} pages, {bad} with errors')
+    sys.exit(1 if bad else 0)
+
+
+if __name__ == '__main__':
+    main()

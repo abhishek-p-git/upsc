@@ -1,49 +1,85 @@
 #!/usr/bin/env python3
-"""Build the bilingual (English + Hindi) UPSC question-bank site from plain-text question files.
+"""Build the bilingual (English + Hindi) UPSC Prelims 2027 study site from plain-text sources.
 
-English source: data/current-affairs/<name>.txt and data/other/<name>.txt
-Hindi overlay  : the same path with .hi.txt (e.g. data/other/polity-01.hi.txt) -- same block
-                 structure and same number/order of questions; ANS must match the English file.
+Question tests
+  English : data/<folder>/<name>.txt        folders: current-affairs, ca-live, other, csat
+  Hindi   : data/<folder>/<name>.hi.txt     same blocks, same order; ANS must match the English file
 
-File header (lines starting with '#', before the first question):
-    # id: ca-01            (English file only)
-    # title: ...           (Hindi file: Hindi title)
-    # subject: Current Affairs   (English file; used by the random mock builder)
-    # desc: one-line description
-    # minutes: 120         (optional)
+  File header (lines starting with '#', before the first question):
+      # id: ca-01                 (English file only)
+      # title: ...                (Hindi file: Hindi title)
+      # subject: Current Affairs  (used by the random mock and progress tracking)
+      # desc: one-line description
+      # minutes: 120              (optional)
+      # mark: 2.5   # neg: 0.3333   # qual: 66.67    (optional; CSAT uses these)
+      # date: 2026-12-09   # period: 6-9 Dec 2026     (CA live sets)
 
-Question block:
-    T: Topic name                     (optional; carries over to following questions)
-    Q: Question text (may continue on following lines)
-    a) option A
-    b) option B
-    c) option C
-    d) option D
-    ANS: c
-    EXP: Why the answer is right (may continue on following lines)
-    a= why option a is right/wrong
-    b= ...
-    c= ...
-    d= ...
+  Question block:
+      T: Topic name                     (optional; carries over to following questions)
+      Q: Question text (may continue on following lines)
+      a) option A   b) ...   c) ...   d) ...   (one per line)
+      ANS: c
+      EXP: Why the answer is right (may continue on following lines)
+      a= why option a is right/wrong
+      b= ...   c= ...   d= ...
+  Lines starting with '//' are comments.
 
-Lines starting with '//' are comments. Run:  python3 tools/build.py
+Notes      : data/notes/<name>.md + <name>.hi.md   (front matter + markdown; see tools/notes_md.py)
+CA digests : data/ca-live/<set-id>.digest.md + .digest.hi.md
+Pages      : data/pages/pyq-ncert.md, data/pages/updates.md (+ .hi.md)
+
+Run:  python3 tools/build.py
 """
-import json, re, sys, html, collections, pathlib
+import json, re, sys, html, collections, pathlib, datetime
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import notes_md  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / 'tools'
+EXAM = '2027-05-23'
+MILESTONES = [('2027-01-13', 'UPSC notification', 'UPSC अधिसूचना'),
+              ('2027-02-02', 'Last date to apply', 'आवेदन की अंतिम तिथि'),
+              (EXAM, 'Prelims: GS Paper I and CSAT', 'प्रारंभिक परीक्षा: सामान्य अध्ययन I और CSAT')]
+
 FOLDERS = [
-    ('current-affairs', 'current-affairs-questions', 'Current Affairs Questions', 'करेंट अफेयर्स प्रश्न',
-     'Current affairs from December 2024 to December 2026, framed the way UPSC asks them: the news event plus the static concept behind it.',
-     'दिसंबर 2024 से दिसंबर 2026 तक के करेंट अफेयर्स, UPSC की शैली में: समाचार की घटना और उसके पीछे की स्थैतिक अवधारणा।'),
-    ('other', 'other-questions', 'Subject-wise Questions (Static GS)', 'विषयवार प्रश्न (स्थैतिक सामान्य अध्ययन)',
-     'Every Prelims GS Paper I subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology.',
-     'प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I के सभी विषय: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी।'),
+    dict(src='other', out='other-questions', kind='gs', nav='gs',
+         label='GS Paper I: subject tests', label_hi='सामान्य अध्ययन I: विषयवार टेस्ट',
+         blurb='Static GS for every Prelims subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology.',
+         blurb_hi='प्रारंभिक परीक्षा के हर विषय का स्थैतिक सामान्य अध्ययन: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी।'),
+    dict(src='current-affairs', out='current-affairs-questions', kind='ca', nav='ca',
+         label='Current affairs: Dec 2024 to Dec 2026', label_hi='करेंट अफेयर्स: दिसंबर 2024 से दिसंबर 2026',
+         blurb='Two years of news framed the way UPSC asks it: the event plus the static concept behind it.',
+         blurb_hi='दो वर्षों के समाचार, UPSC की शैली में: घटना और उसके पीछे की स्थैतिक अवधारणा।'),
+    dict(src='ca-live', out='ca-live', kind='live', nav='live',
+         label='Current affairs live: Dec 2026 to May 2027', label_hi='करेंट अफेयर्स लाइव: दिसंबर 2026 से मई 2027',
+         blurb='A new dated set of questions and a short news digest every 3 days until Prelims, plus one combined test per month.',
+         blurb_hi='प्रारंभिक परीक्षा तक हर 3 दिन में प्रश्नों का नया दिनांकित सेट और संक्षिप्त समाचार सार, साथ ही हर महीने का एक संयुक्त टेस्ट।'),
+    dict(src='csat', out='csat-questions', kind='csat', nav='csat',
+         label='CSAT (GS Paper II)', label_hi='CSAT (सामान्य अध्ययन प्रश्नपत्र II)',
+         blurb='Full-length Paper II tests: 80 questions, 2 hours, +2.5 / −0.83. You need 66.67 out of 200 to qualify.',
+         blurb_hi='पूर्ण-लंबाई प्रश्नपत्र II टेस्ट: 80 प्रश्न, 2 घंटे, +2.5 / −0.83। अर्हता के लिए 200 में से 66.67 अंक चाहिए।'),
 ]
+
+NAV = [('index.html', 'Home', 'मुख पृष्ठ', 'home'),
+       ('other-questions/index.html', 'GS tests', 'GS टेस्ट', 'gs'),
+       ('current-affairs-questions/index.html', 'Current affairs', 'करेंट अफेयर्स', 'ca'),
+       ('ca-live/index.html', 'CA live', 'CA लाइव', 'live'),
+       ('csat-questions/index.html', 'CSAT', 'CSAT', 'csat'),
+       ('notes/index.html', 'Notes', 'नोट्स', 'notes'),
+       ('pyq-ncert.html', 'PYQ & NCERT', 'PYQ और NCERT', 'pyq'),
+       ('revision.html', 'Revision', 'दोहराव', 'rev'),
+       ('search.html', 'Search', 'खोज', 'search')]
+
+MOCK_QUOTAS = {'Current Affairs': 20, 'Polity': 14, 'History': 10, 'Art & Culture': 5, 'Geography': 14,
+               'Economy': 13, 'Environment': 12, 'Science & Technology': 12}
+
 OPT = re.compile(r'^([a-d])\)\s+(.*)$')
 NOTE = re.compile(r'^([a-d])=\s*(.*)$')
+E = html.escape
 
 
+# ---------------------------------------------------------------- parsing
 def parse(path):
     meta, qs, topic, cur, mode = {}, [], 'General', None, None
     for ln, raw in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
@@ -128,120 +164,476 @@ def attach_hindi(en_path, qs):
     return meta, n
 
 
-def page(title, body, extra_head=''):
-    css = (TOOLS / 'engine.css').read_text(encoding='utf-8')
+def read_md_pair(path):
+    meta, en = notes_md.split_front(path.read_text(encoding='utf-8'))
+    hp = path.with_name(path.name[:-3] + '.hi.md')
+    hi = notes_md.split_front(hp.read_text(encoding='utf-8'))[1] if hp.exists() else ''
+    return meta, en, hi
+
+
+# ---------------------------------------------------------------- page shell
+def css():
+    return (TOOLS / 'engine.css').read_text(encoding='utf-8') + (TOOLS / 'site.css').read_text(encoding='utf-8')
+
+
+SITE_JS = """<script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script>"""
+
+FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
+         '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap">')
+
+
+def shell(title, body, depth=0, active='', lang_toggle=True, scripts='', desc=''):
+    pre = '../' * depth
+    nav = ''.join(f'<a href="{pre}{u}"{" class=on aria-current=page" if k == active else ""}>'
+                  f'<span class="l-en">{E(en)}</span><span class="l-hi">{E(hi)}</span></a>' for u, en, hi, k in NAV)
+    lang = ('<div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button>'
+            '<button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div>') if lang_toggle else ''
+    header = (f'<header class="site-h"><div class="in"><a class="brandmark" href="{pre}index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a>'
+              f'<nav class="site-nav" aria-label="Sections">{nav}</nav>{lang}</div></header>')
+    footer = ('<footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span>'
+              '<span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer>')
+    meta_desc = f'<meta name="description" content="{E(desc)}">' if desc else ''
     return ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{html.escape(title)}</title><style>{css}</style>{extra_head}</head>'
-            f'<body>{body}</body></html>\n')
+            f'<title>{E(title)}</title>{meta_desc}{FONTS}<style>{css()}</style></head>'
+            f'<body class="lang-both">{header}{body}{footer}{SITE_JS}{scripts}</body></html>\n')
+
+
+# nav-specific CSS: in "both" mode the nav shows English only
+NAV_CSS_NOTE = None
 
 
 def js_data(obj):
     return json.dumps(obj, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
 
 
+def tool_js(name):
+    return (TOOLS / name).read_text(encoding='utf-8')
+
+
+def bi(en, hi, tag='span', cls=''):
+    """bilingual inline text for static pages"""
+    if not hi:
+        return f'<{tag}{" class=" + chr(34) + cls + chr(34) if cls else ""}>{E(en)}</{tag}>'
+    c = (' ' + cls) if cls else ''
+    return f'<{tag} class="l-en{c}">{E(en)}</{tag}><{tag} class="l-hi sub{c}">{E(hi)}</{tag}>'
+
+
+def bih(en, hi):
+    """bilingual heading content (block)"""
+    return f'<span class="l-en">{E(en)}</span>' + (f'<span class="l-hi sub">{E(hi)}</span>' if hi else '')
+
+
+# ---------------------------------------------------------------- tests
+def test_page(test, depth=1, active=''):
+    engine = tool_js('engine.js')
+    body = ('<div id="app"></div><script>window.TEST=' + js_data(test) + ';</script>'
+            '<script>' + engine + '</script><script>UPSC.start(window.TEST);</script>')
+    return shell(test['title'], body, depth=depth, active=active, lang_toggle=False)
+
+
+def test_row(t, prefix, notes_href=None):
+    hi = t.get('title_hi') or ''
+    lang = 'EN + हिन्दी' if t.get('n_hi') == t['n'] else ('EN' if not t.get('n_hi') else f'हिन्दी {t["n_hi"]}/{t["n"]}')
+    extra = f'<a class="btn" href="{notes_href}"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a>' if notes_href else ''
+    dig = f'<a class="btn" href="{prefix}{t["digest"]}"><span class="l-en">News digest</span><span class="l-hi">समाचार सार</span></a>' if t.get('digest') else ''
+    return (f'<div class="tr" data-tid="{E(t["id"])}"><span class="bub" aria-hidden="true"></span>'
+            f'<div><a class="nm" href="{prefix}{t["id"]}.html">{bih(t["title"], hi)}</a>'
+            f'<div class="ds"><span class="l-en">{t["n"]} questions, {lang}</span><span class="l-hi">{t["n"]} प्रश्न, {lang}</span>'
+            f' <span class="best"></span></div></div>'
+            f'<div class="acts">{dig}{extra}<a class="btn pri" href="{prefix}{t["id"]}.html"><span class="l-en">Take test</span><span class="l-hi">टेस्ट दें</span></a></div></div>')
+
+
+STATUS_JS = """<script>(function(){function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('[data-tid]').forEach(function(r){var id=r.getAttribute('data-tid'),h=g('upsc-hist:'+id)||[],s=g('upsc:'+id),b=r.querySelector('.bub'),t=r.querySelector('.best');
+if(h.length){var m=h.reduce(function(a,x){return x.s>a.s?x:a},h[0]);if(b)b.classList.add('done');if(t)t.textContent='· best '+m.s+'/'+m.m+' ('+h.length+'×)';}
+else if(s&&!s.done){if(b)b.classList.add('half');if(t)t.textContent='· in progress';}});})();</script>"""
+
+
+def folder_index(f, tests, notes_by_subject, months=None, live_note=''):
+    rows = ''.join(test_row(t, '', ('../' + notes_by_subject[t['subject']]) if t['subject'] in notes_by_subject and f['kind'] in ('gs', 'csat') else None) for t in tests)
+    if f['kind'] == 'live':
+        by_month = collections.OrderedDict()
+        for t in sorted(tests, key=lambda x: x.get('date', ''), reverse=True):
+            by_month.setdefault(t.get('date', '')[:7], []).append(t)
+        rows = ''
+        for mk, ts in by_month.items():
+            mo = next((m for m in (months or []) if m['key'] == mk), None)
+            label = month_label(mk)
+            head = f'<div class="tl-g">{E(label[0])} <span class="l-hi">/ {E(label[1])}</span></div>'
+            comb = (f'<div class="tr" data-tid="{mo["id"]}"><span class="bub"></span><div><a class="nm" href="{mo["id"]}.html">'
+                    f'<span class="l-en">All of {E(label[0])} in one test</span><span class="l-hi sub">{E(label[1])} के सभी प्रश्न एक टेस्ट में</span></a>'
+                    f'<div class="ds">{mo["n"]} questions <span class="best"></span></div></div><div class="acts"><a class="btn pri" href="{mo["id"]}.html">'
+                    f'<span class="l-en">Take test</span><span class="l-hi">टेस्ट दें</span></a></div></div>') if mo and len(ts) > 1 else ''
+            rows += f'<div class="tl" style="margin-bottom:14px">{head}{comb}' + ''.join(test_row(t, '') for t in ts) + '</div>'
+        if not tests:
+            rows = f'<div class="empty">{live_note}</div>'
+        listing = rows
+    else:
+        listing = f'<div class="tl">{rows}</div>'
+    total = sum(t['n'] for t in tests)
+    body = (f'<main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
+            f'<h1>{bih(f["label"], f["label_hi"])}</h1><p class="lede">{bi(f["blurb"], f["blurb_hi"])}</p>'
+            f'<p class="small muted"><span class="l-en">{len(tests)} tests, {total} questions</span><span class="l-hi">{len(tests)} टेस्ट, {total} प्रश्न</span></p>'
+            f'{listing}</main>')
+    return shell(f['label'], body, depth=1, active=f['nav'], scripts=STATUS_JS)
+
+
+MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December']
+MONTHS_HI = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर']
+
+
+def month_label(key):
+    try:
+        y, m = key.split('-')
+        return f'{MONTHS[int(m) - 1]} {y}', f'{MONTHS_HI[int(m) - 1]} {y}'
+    except Exception:
+        return key, key
+
+
+# ---------------------------------------------------------------- notes / pages
+def note_page(meta, en, hi, depth, active, crumbs, practice=''):
+    toc, body = notes_md.render_pair(en, hi)
+    title, title_hi = meta.get('title', ''), meta.get('title_hi', '')
+    desc, desc_hi = meta.get('desc', ''), meta.get('desc_hi', '')
+    pre = '../' * depth
+    crumb = ' <span class="muted">/</span> '.join(f'<a href="{pre}{u}"><span class="l-en">{E(a)}</span><span class="l-hi">{E(b)}</span></a>' for u, a, b in crumbs)
+    html_ = (f'<main class="page"><div class="crumb">{crumb}</div><h1>{bih(title, title_hi)}</h1>'
+             + (f'<p class="lede">{bi(desc, desc_hi)}</p>' if desc else '')
+             + f'<div class="row noprint" style="margin-bottom:14px">{practice}<button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div>'
+             f'<div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b>{toc}</nav>'
+             f'<article class="note">{body}</article></div></main>')
+    return shell(title or 'Notes', html_, depth=depth, active=active, desc=desc)
+
+
+# ---------------------------------------------------------------- build
 def build():
-    engine = (TOOLS / 'engine.js').read_text(encoding='utf-8')
     catalog, bank, seen = [], [], {}
-    stats = collections.Counter()
-    hi_stats = collections.Counter()
-    for src, out, label, label_hi, blurb, blurb_hi in FOLDERS:
-        sdir, odir = ROOT / 'data' / src, ROOT / out
+    stats, hi_stats = collections.Counter(), collections.Counter()
+    folder_tests, live_months = {}, []
+
+    # notes first (test rows link to them)
+    ndir = ROOT / 'data' / 'notes'
+    notes = []
+    for p in sorted(ndir.glob('*.md')):
+        if p.name.endswith('.hi.md'):
+            continue
+        meta, en, hi = read_md_pair(p)
+        meta.setdefault('id', p.stem)
+        notes.append((meta, en, hi))
+    notes.sort(key=lambda x: int(x[0].get('order', 99)))
+    notes_by_subject = {m['subject']: f'notes/{m["id"]}.html' for m, _, _ in notes if m.get('subject')}
+
+    for f in FOLDERS:
+        sdir, odir = ROOT / 'data' / f['src'], ROOT / f['out']
+        sdir.mkdir(parents=True, exist_ok=True)
         odir.mkdir(exist_ok=True)
         tests = []
-        for f in sorted(p for p in sdir.glob('*.txt') if not p.name.endswith('.hi.txt')):
-            meta, qs = parse(f)
-            hmeta, nhi = attach_hindi(f, qs)
-            tid = meta.get('id', f.stem)
+        for p in sorted(x for x in sdir.glob('*.txt') if not x.name.endswith('.hi.txt')):
+            meta, qs = parse(p)
+            hmeta, nhi = attach_hindi(p, qs)
+            tid = meta.get('id', p.stem)
             for q in qs:
                 key = re.sub(r'\W+', '', q['q'].lower())[:160]
                 if key in seen:
                     print(f'WARNING duplicate question: {q["id"]} == {seen[key]}', file=sys.stderr)
                 seen[key] = q['id']
-            dist = collections.Counter('abcd'[q['a']] for q in qs)
+            subject = meta.get('subject', 'Current Affairs' if f['kind'] in ('ca', 'live') else 'CSAT' if f['kind'] == 'csat' else 'Other')
             test = {'id': tid, 'title': meta.get('title', tid), 'title_hi': hmeta.get('title', ''),
-                    'desc': meta.get('desc', ''), 'desc_hi': hmeta.get('desc', ''),
-                    'subject': meta.get('subject', label), 'back': 'index.html',
+                    'desc': meta.get('desc', ''), 'desc_hi': hmeta.get('desc', ''), 'subject': subject,
+                    'back': 'index.html', 'home': '../index.html',
                     'minutes': int(meta['minutes']) if meta.get('minutes') else None, 'questions': qs}
-            body = ('<div id="app"></div><script>window.TEST=' + js_data(test) + ';</script>'
-                    '<script>' + engine + '</script><script>UPSC.start(window.TEST);</script>')
-            (odir / f'{tid}.html').write_text(page(test['title'], body), encoding='utf-8')
-            topics = collections.Counter(q['t'] for q in qs)
-            tests.append({'id': tid, 'title': test['title'], 'title_hi': test['title_hi'], 'desc': test['desc'],
-                          'desc_hi': test['desc_hi'], 'n': len(qs), 'n_hi': nhi,
-                          'subject': test['subject'], 'topics': topics.most_common(), 'file': f'{out}/{tid}.html'})
+            for k in ('mark', 'neg', 'qual'):
+                if meta.get(k):
+                    test[k] = float(meta[k])
+            (odir / f'{tid}.html').write_text(test_page(test, active=f['nav']), encoding='utf-8')
+            dist = collections.Counter('abcd'[q['a']] for q in qs)
+            entry = {'id': tid, 'title': test['title'], 'title_hi': test['title_hi'], 'desc': test['desc'],
+                     'desc_hi': test['desc_hi'], 'n': len(qs), 'n_hi': nhi, 'subject': subject,
+                     'topics': collections.Counter(q['t'] for q in qs).most_common(), 'file': f'{f["out"]}/{tid}.html'}
+            if f['kind'] == 'live':
+                entry['date'] = meta.get('date', tid[-10:])
+                entry['period'] = meta.get('period', '')
+                dp = p.with_name(p.stem + '.digest.md')
+                if dp.exists():
+                    dmeta, den, dhi = read_md_pair(dp)
+                    dmeta.setdefault('title', f'News digest: {entry["period"] or entry["date"]}')
+                    dmeta.setdefault('title_hi', f'समाचार सार: {entry["period"] or entry["date"]}')
+                    (odir / f'{tid}-digest.html').write_text(note_page(
+                        dmeta, den, dhi, 1, 'live',
+                        [('index.html', 'Home', 'मुख पृष्ठ'), ('ca-live/index.html', 'CA live', 'CA लाइव')],
+                        practice=f'<a class="btn pri" href="{tid}.html"><span class="l-en">Take this set\'s test</span><span class="l-hi">इस सेट का टेस्ट दें</span></a>'), encoding='utf-8')
+                    entry['digest'] = f'{tid}-digest.html'
+                test['_entry'] = entry
+            tests.append(entry)
             for q in qs:
-                bank.append(dict(q, s=test['subject']))
-            stats[out] += len(qs)
-            hi_stats[out] += nhi
-            print(f'{out}/{tid}.html  {len(qs):4d} Qs (Hindi {nhi:3d})  answers {dict(sorted(dist.items()))}')
-        catalog.append({'folder': out, 'label': label, 'label_hi': label_hi, 'blurb': blurb, 'blurb_hi': blurb_hi, 'tests': tests})
-        (odir / 'index.html').write_text(index_page(label, label_hi, blurb, blurb_hi, tests), encoding='utf-8')
+                bank.append(dict(q, s=subject, k=f['kind'], f=f'{f["out"]}/{tid}.html'))
+            stats[f['out']] += len(qs)
+            hi_stats[f['out']] += nhi
+            print(f'{f["out"]}/{tid}.html  {len(qs):4d} Qs (Hindi {nhi:3d})  answers {dict(sorted(dist.items()))}')
+            if f['kind'] == 'live':
+                test['_qs'] = qs
+                folder_tests.setdefault('live_full', []).append(test)
+
+        months = []
+        if f['kind'] == 'live':
+            groups = collections.OrderedDict()
+            for t in sorted(folder_tests.get('live_full', []), key=lambda x: x['_entry']['date']):
+                groups.setdefault(t['_entry']['date'][:7], []).append(t)
+            for mk, ts in groups.items():
+                qs = [q for t in ts for q in t['_qs']]
+                en, hi = month_label(mk)
+                mid = f'ca-live-month-{mk}'
+                mt = {'id': mid, 'title': f'CA live: all of {en}', 'title_hi': f'CA लाइव: {hi} के सभी प्रश्न',
+                      'desc': f'Every question from the {len(ts)} sets of {en} in one test.',
+                      'desc_hi': f'{hi} के {len(ts)} सेटों के सभी प्रश्न एक टेस्ट में।', 'subject': 'Current Affairs',
+                      'back': 'index.html', 'home': '../index.html', 'minutes': max(10, round(len(qs) * 1.2)), 'questions': qs}
+                (odir / f'{mid}.html').write_text(test_page(mt, active='live'), encoding='utf-8')
+                months.append({'key': mk, 'id': mid, 'n': len(qs), 'sets': len(ts), 'file': f'ca-live/{mid}.html'})
+            live_months = months
+        live_note = ('<span class="l-en">The first live set is added by the scheduled update. A new set of about 25 questions with a news digest arrives every 3 days until Prelims.</span>'
+                     '<span class="l-hi sub">पहला लाइव सेट निर्धारित अपडेट द्वारा जोड़ा जाएगा। प्रारंभिक परीक्षा तक हर 3 दिन में लगभग 25 प्रश्नों और समाचार सार वाला नया सेट आएगा।</span>')
+        (odir / 'index.html').write_text(folder_index(f, tests, notes_by_subject, months, live_note), encoding='utf-8')
+        catalog.append({'folder': f['out'], 'kind': f['kind'], 'label': f['label'], 'label_hi': f['label_hi'],
+                        'blurb': f['blurb'], 'blurb_hi': f['blurb_hi'], 'tests': tests, 'months': months})
+
+    # notes pages
+    nout = ROOT / 'notes'
+    nout.mkdir(exist_ok=True)
+    note_list = []
+    sub_test = {}
+    for c in catalog:
+        for t in c['tests']:
+            sub_test.setdefault(t['subject'], []).append(t)
+    for meta, en, hi in notes:
+        practice = ''
+        for t in sub_test.get(meta.get('subject', ''), [])[:3]:
+            practice += f'<a class="btn pri" href="../{t["file"]}">{bih("Practise: " + t["title"].split(":")[0], ("अभ्यास: " + t["title_hi"].split(":")[0]) if t["title_hi"] else "")}</a>'
+        (nout / f'{meta["id"]}.html').write_text(note_page(meta, en, hi, 1, 'notes', [('index.html', 'Home', 'मुख पृष्ठ'), ('notes/index.html', 'Notes', 'नोट्स')], practice), encoding='utf-8')
+        note_list.append({'id': meta['id'], 'title': meta.get('title', ''), 'title_hi': meta.get('title_hi', ''),
+                          'desc': meta.get('desc', ''), 'desc_hi': meta.get('desc_hi', ''), 'group': meta.get('group', 'GS Paper I'),
+                          'file': f'notes/{meta["id"]}.html', 'subject': meta.get('subject', '')})
+    (nout / 'index.html').write_text(notes_index(note_list), encoding='utf-8')
+
+    # standalone pages
+    pdir = ROOT / 'data' / 'pages'
+    pdir.mkdir(parents=True, exist_ok=True)
+    updates = []
+    for name, active in (('pyq-ncert', 'pyq'), ('updates', '')):
+        p = pdir / f'{name}.md'
+        if p.exists():
+            meta, en, hi = read_md_pair(p)
+            (ROOT / f'{name}.html').write_text(note_page(meta, en, hi, 0, active, [('index.html', 'Home', 'मुख पृष्ठ')]), encoding='utf-8')
+            if name == 'updates':
+                updates = parse_updates(en)
+
     (ROOT / 'assets').mkdir(exist_ok=True)
     (ROOT / 'assets' / 'bank.js').write_text('window.BANK=' + js_data(bank) + ';\n', encoding='utf-8')
-    (ROOT / 'index.html').write_text(root_page(catalog, stats), encoding='utf-8')
-    (ROOT / 'mock.html').write_text(mock_page(engine), encoding='utf-8')
-    (ROOT / 'catalog.json').write_text(json.dumps({'total': sum(stats.values()), 'hindi': sum(hi_stats.values()), 'folders': catalog}, ensure_ascii=False, indent=1), encoding='utf-8')
-    print('TOTAL', sum(stats.values()), dict(stats), '| Hindi', sum(hi_stats.values()), dict(hi_stats))
+    (ROOT / 'mock.html').write_text(mock_page(), encoding='utf-8')
+    (ROOT / 'search.html').write_text(search_page(catalog), encoding='utf-8')
+    (ROOT / 'revision.html').write_text(revision_page(), encoding='utf-8')
+    (ROOT / 'index.html').write_text(home_page(catalog, note_list, live_months, updates, stats, hi_stats), encoding='utf-8')
+    (ROOT / 'catalog.json').write_text(json.dumps({'total': sum(stats.values()), 'hindi': sum(hi_stats.values()),
+                                                   'folders': catalog, 'notes': note_list}, ensure_ascii=False, indent=1), encoding='utf-8')
+    print('TOTAL', sum(stats.values()), dict(stats), '| Hindi', sum(hi_stats.values()), dict(hi_stats), '| notes', len(note_list))
 
 
-HIST_JS = """<script>document.querySelectorAll('[data-best]').forEach(function(el){try{var h=JSON.parse(localStorage.getItem('upsc-hist:'+el.getAttribute('data-best'))||'[]');if(h.length){var b=h.reduce(function(m,x){return x.s>m.s?x:m},h[0]);el.textContent='Best / सर्वश्रेष्ठ: '+b.s+'/'+b.m+' · attempts / प्रयास: '+h.length;}}catch(e){}});</script>"""
+def parse_updates(md):
+    out, cur = [], None
+    for line in md.split('\n'):
+        m = re.match(r'### (.+)', line)
+        if m:
+            cur = {'date': m.group(1).strip(), 'items': []}
+            out.append(cur)
+        elif cur is not None and line.startswith('- '):
+            cur['items'].append(line[2:].strip())
+    return out
 
 
-def card(t, prefix):
-    tops = ', '.join(f'{html.escape(k)}' for k, _ in t['topics'][:8])
-    hi_title = f'<div class="hi-in" style="margin-top:2px">{html.escape(t["title_hi"])}</div>' if t.get('title_hi') else ''
-    hi_badge = '<span class="tag" style="margin-left:6px">EN + हिन्दी</span>' if t.get('n_hi') == t['n'] else (
-        f'<span class="tag" style="margin-left:6px">हिन्दी {t["n_hi"]}/{t["n"]}</span>' if t.get('n_hi') else '<span class="tag" style="margin-left:6px">EN</span>')
-    return (f'<a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="{prefix}{t["id"]}.html">'
-            f'<div class="row" style="justify-content:space-between"><div><b style="font-size:1.05rem">{html.escape(t["title"])}</b>{hi_title}</div>'
-            f'<span><span class="tag">{t["n"]} Qs</span>{hi_badge}</span></div><div class="small muted" style="margin-top:4px">{html.escape(t["desc"])}</div>'
-            f'<div class="small" style="margin-top:6px"><b>Covers:</b> {tops}</div>'
-            f'<div class="small muted" data-best="{t["id"]}" style="margin-top:4px">Not attempted yet / अभी प्रयास नहीं किया</div></a>')
+def notes_index(note_list):
+    groups = collections.OrderedDict()
+    for n in note_list:
+        groups.setdefault(n['group'], []).append(n)
+    body = ''
+    for g, ns in groups.items():
+        body += f'<section class="sec"><h2>{E(g)}</h2><div class="nl">' + ''.join(
+            f'<a href="{n["id"]}.html"><b>{bih(n["title"], n["title_hi"])}</b><span class="d l-en">{E(n["desc"])}</span>'
+            f'<span class="d l-hi sub">{E(n["desc_hi"])}</span></a>' for n in ns) + '</div></section>'
+    html_ = ('<main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
+             '<h1><span class="l-en">Short notes and mind maps</span><span class="l-hi sub">संक्षिप्त नोट्स और माइंड मैप</span></h1>'
+             '<p class="lede"><span class="l-en">One page per subject, written for Prelims: the facts UPSC keeps returning to, tables to compare, and mind maps to recall a topic at a glance. Each page links to its practice test.</span>'
+             '<span class="l-hi sub">हर विषय का एक पृष्ठ, प्रारंभिक परीक्षा के लिए: वे तथ्य जिन पर UPSC बार-बार लौटता है, तुलना के लिए तालिकाएँ, और एक नज़र में विषय याद करने के लिए माइंड मैप। हर पृष्ठ अपने अभ्यास टेस्ट से जुड़ा है।</span></p>'
+             + body + '</main>')
+    return shell('Notes and mind maps', html_, depth=1, active='notes')
 
 
-def index_page(label, label_hi, blurb, blurb_hi, tests):
-    total = sum(t['n'] for t in tests)
-    body = (f'<div class="wrap"><div class="crumb"><a href="../index.html">← Home / मुख पृष्ठ</a></div><h1>{html.escape(label)}<div class="hi-in" style="font-size:.8em">{html.escape(label_hi)}</div></h1>'
-            f'<p class="muted">{html.escape(blurb)}<br><span class="hi-in">{html.escape(blurb_hi)}</span><br>{len(tests)} tests · {total} questions</p>'
-            + ''.join(card(t, '') for t in tests) + '</div>' + HIST_JS)
-    return page(label, body)
-
-
-def root_page(catalog, stats):
-    total = sum(stats.values())
-    secs = ''
-    for c in catalog:
-        n = sum(t['n'] for t in c['tests'])
-        secs += (f'<div class="card" style="margin:14px 0"><div class="row" style="justify-content:space-between"><h2 style="margin:0">'
-                 f'<a href="{c["folder"]}/index.html">{html.escape(c["label"])}</a> <span class="hi-in">/ {html.escape(c["label_hi"])}</span></h2><span class="tag">{len(c["tests"])} tests · {n} Qs</span></div>'
-                 f'<p class="muted small">{html.escape(c["blurb"])}<br><span class="hi-in">{html.escape(c["blurb_hi"])}</span></p>'
-                 + ''.join(card(t, c['folder'] + '/') for t in c['tests']) + '</div>')
-    body = ('<div class="wrap"><h1>UPSC Prelims 2027: Question Bank<div class="hi-in" style="font-size:.8em">UPSC प्रारंभिक परीक्षा 2027: प्रश्न बैंक</div></h1>'
-            f'<p class="muted">{total} UPSC-style questions in English and Hindi. Every test has 100 questions, a timer, UPSC marking (+2 / −0.66), '
-            'scoring after submission and an explanation for every option: why the right answer is right and why each wrong one is wrong. '
-            'Use the EN / हिन्दी / EN + हिं switch on any test.<br><span class="hi-in">अंग्रेज़ी और हिन्दी में UPSC शैली के प्रश्न। हर टेस्ट में 100 प्रश्न, टाइमर, UPSC अंकन (+2 / −0.66), '
-            'जमा करने के बाद स्कोर और हर विकल्प की व्याख्या: सही उत्तर क्यों सही है और गलत विकल्प क्यों गलत हैं।</span></p>'
-            '<div class="card" style="margin:14px 0"><div class="row" style="justify-content:space-between"><div><h2 style="margin:0">Full-length random mock <span class="hi-in">/ पूर्ण-लंबाई यादृच्छिक मॉक</span></h2>'
-            '<div class="small muted">100 fresh questions drawn from the whole bank in roughly UPSC proportions. Different every time.<br><span class="hi-in">पूरे बैंक से UPSC अनुपात में 100 नए प्रश्न, हर बार अलग।</span></div></div>'
-            '<a class="btn pri" href="mock.html" style="text-decoration:none">Start a random mock / मॉक शुरू करें</a></div></div>'
-            + secs + '<p class="small muted">Progress and scores are saved in your browser only. / प्रगति और अंक केवल आपके ब्राउज़र में सहेजे जाते हैं।</p></div>' + HIST_JS)
-    return page('UPSC Prelims 2027 Question Bank', body)
-
-
-def mock_page(engine):
-    quotas = {'Current Affairs': 20, 'Polity': 14, 'History': 10, 'Art & Culture': 5, 'Geography': 14,
-              'Economy': 13, 'Environment': 12, 'Science & Technology': 12}
-    js = ("(function(){var Q=" + json.dumps(quotas) + ",B=window.BANK.slice(),pick=[],used={};"
+def mock_page():
+    js = ("(function(){var Q=" + json.dumps(MOCK_QUOTAS) + ",B=window.BANK.filter(function(q){return q.k!=='csat'}),pick=[],used={};"
           "function sh(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}"
-          "sh(B);Object.keys(Q).forEach(function(s){var n=Q[s];B.forEach(function(q){if(n>0&&q.s===s&&!used[q.id]){pick.push(q);used[q.id]=1;n--;}});});"
-          "B.forEach(function(q){if(pick.length<100&&!used[q.id]){pick.push(q);used[q.id]=1;}});"
+          "var sv=null;try{sv=JSON.parse(localStorage.getItem('upsc:mock'))}catch(e){}"
+          "if(sv&&!sv.done&&sv.qids){var M={};B.forEach(function(q){M[q.id]=q});pick=sv.qids.map(function(id){return M[id]}).filter(Boolean);if(pick.length!==sv.qids.length)pick=[];}"
+          "if(!pick.length){sh(B);Object.keys(Q).forEach(function(s){var n=Q[s];B.forEach(function(q){if(n>0&&q.s===s&&!used[q.id]){pick.push(q);used[q.id]=1;n--;}});});"
+          "B.forEach(function(q){if(pick.length<100&&!used[q.id]){pick.push(q);used[q.id]=1;}});}"
           "var T={id:'mock',title:'Random full-length mock (100 Qs)',title_hi:'यादृच्छिक पूर्ण-लंबाई मॉक (100 प्रश्न)',"
-          "desc:'Drawn at random from the whole bank in UPSC-like proportions. Reload the page for a new set.',"
-          "desc_hi:'पूरे बैंक से UPSC जैसे अनुपात में यादृच्छिक रूप से चुने गए। नए सेट के लिए पेज रीलोड करें।',back:'index.html',minutes:120,questions:pick};"
+          "desc:'Drawn at random from the whole GS bank in UPSC-like proportions. Reload the page for a new set.',"
+          "desc_hi:'पूरे सामान्य अध्ययन बैंक से UPSC जैसे अनुपात में यादृच्छिक रूप से चुने गए। नए सेट के लिए पेज रीलोड करें।',home:'index.html',minutes:120,questions:pick};"
           "UPSC.start(T);})();")
-    body = ('<div id="app"></div><script src="assets/bank.js"></script><script>' + engine + '</script><script>' + js + '</script>')
-    return page('Random UPSC mock', body)
+    body = ('<div id="app"></div><script src="assets/bank.js"></script><script>' + tool_js('engine.js') + '</script><script>' + js + '</script>')
+    return shell('Random UPSC mock', body, depth=0, active='', lang_toggle=False)
+
+
+def search_page(catalog):
+    subjects = sorted({t['subject'] for c in catalog for t in c['tests']})
+    opts = ''.join(f'<option value="{E(s)}">{E(s)}</option>' for s in subjects)
+    body = ('<main class="page"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
+            '<h1><span class="l-en">Search every question</span><span class="l-hi sub">हर प्रश्न में खोजें</span></h1>'
+            '<p class="lede"><span class="l-en">Look up any topic across all tests, in English or Hindi. Open the answer only after you have thought about it.</span>'
+            '<span class="l-hi sub">सभी टेस्ट में किसी भी विषय को अंग्रेज़ी या हिन्दी में खोजें। उत्तर तभी खोलें जब आप स्वयं सोच लें।</span></p>'
+            '<div class="toolbar"><input type="search" id="q" placeholder="Try: Ramsar, Article 356, inflation, गुप्त" aria-label="Search">'
+            f'<select id="sub" aria-label="Subject"><option value="">All subjects / सभी विषय</option>{opts}</select>'
+            '<label class="small"><input type="checkbox" id="ans"> <span class="l-en">Show answers</span><span class="l-hi">उत्तर दिखाएँ</span></label></div>'
+            '<p class="small muted" id="cnt"></p><div id="res"></div><div class="pager" id="pg"></div></main>')
+    return shell('Search questions', body, depth=0, active='search',
+                 scripts='<script src="assets/bank.js"></script><script>' + tool_js('search.js') + '</script>')
+
+
+def revision_page():
+    body = ('<main class="page" id="rv-top"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
+            '<h1><span class="l-en">Revision: your mistakes and bookmarks</span><span class="l-hi sub">दोहराव: आपकी गलतियाँ और बुकमार्क</span></h1>'
+            '<p class="lede"><span class="l-en">Every question you answer wrongly in any test lands here. Answer it correctly in a later test and it leaves the list. Bookmark anything you want to see again.</span>'
+            '<span class="l-hi sub">किसी भी टेस्ट में गलत हुआ हर प्रश्न यहाँ आता है। बाद के किसी टेस्ट में सही करने पर वह सूची से हट जाता है। जो दोबारा देखना हो, उसे बुकमार्क करें।</span></p>'
+            '<div class="filters" id="tabs"></div><div class="row" id="acts" style="margin:8px 0 4px"></div><div id="list"></div></main><div id="app"></div>')
+    return shell('Revision', body, depth=0, active='rev',
+                 scripts='<script src="assets/bank.js"></script><script>' + tool_js('engine.js') + '</script><script>' + tool_js('revision.js') + '</script>')
+
+
+def home_page(catalog, note_list, months, updates, stats, hi_stats):
+    total = sum(stats.values())
+    by = {c['kind']: c for c in catalog}
+    notes_by_subject = {n['subject']: n['file'] for n in note_list if n['subject']}
+    gs = by.get('gs', {'tests': []})['tests']
+    order = ['Polity', 'History', 'Art & Culture', 'Geography', 'Economy', 'Environment', 'Science & Technology']
+    gs_rows = ''
+    for sub in order + sorted({t['subject'] for t in gs} - set(order)):
+        ts = [t for t in gs if t['subject'] == sub]
+        if not ts:
+            continue
+        gs_rows += f'<div class="tl-g">{E(sub)}</div>' + ''.join(
+            test_row(t, 'other-questions/', notes_by_subject.get(sub)) for t in ts)
+    ca_rows = ''.join(test_row(t, 'current-affairs-questions/') for t in by.get('ca', {'tests': []})['tests'])
+    live = sorted(by.get('live', {'tests': []})['tests'], key=lambda t: t.get('date', ''), reverse=True)
+    live_rows = ''.join(test_row(t, 'ca-live/') for t in live[:4])
+    if not live_rows:
+        live_rows = ('<div class="tr"><span class="bub"></span><div><span class="l-en">The first live set arrives with the next scheduled update. After that, a new dated set every 3 days.</span>'
+                     '<span class="l-hi sub">पहला लाइव सेट अगले निर्धारित अपडेट के साथ आएगा। उसके बाद हर 3 दिन में नया दिनांकित सेट।</span></div><div></div></div>')
+    csat = by.get('csat', {'tests': []})['tests']
+    csat_rows = ''.join(test_row(t, 'csat-questions/', notes_by_subject.get('CSAT')) for t in csat) or \
+        '<div class="tr"><span class="bub"></span><div class="muted">CSAT tests are being added.</div><div></div></div>'
+    nl = ''.join(f'<a href="{n["file"]}"><b>{bih(n["title"], n["title_hi"])}</b><span class="d l-en">{E(n["desc"])}</span><span class="d l-hi sub">{E(n["desc_hi"])}</span></a>' for n in note_list)
+    upd = ''.join(f'<li><b>{E(u["date"])}</b> ' + ' '.join(E(i) for i in u['items'][:2]) + '</li>' for u in updates[:4])
+    cat = {'exam': EXAM, 'ms': MILESTONES, 'months': months}
+    plan = [
+        ('December 2026', 'दिसंबर 2026', 'Build the base', 'नींव मज़बूत करें',
+         'Read the NCERTs and this site\'s notes subject by subject. Take one subject test every two or three days in Practice mode and read every explanation.',
+         'NCERT और इस साइट के नोट्स विषयवार पढ़ें। हर दो-तीन दिन में एक विषय टेस्ट अभ्यास मोड में दें और हर व्याख्या पढ़ें।'),
+        ('January 2027', 'जनवरी 2027', 'Second reading and PYQs', 'दूसरी पढ़ाई और PYQ',
+         'Revise with the mind maps and solve UPSC papers from 2013 onwards subject by subject. The notification comes on 13 January: apply before 2 February.',
+         'माइंड मैप से दोहराएँ और 2013 से UPSC प्रश्नपत्र विषयवार हल करें। अधिसूचना 13 जनवरी को आएगी: 2 फ़रवरी से पहले आवेदन करें।'),
+        ('February to March 2027', 'फ़रवरी से मार्च 2027', 'Full mocks', 'पूर्ण मॉक',
+         'One random 100-question mock every week in Exam mode, one CSAT test every ten days, and every CA live set as it arrives.',
+         'हर सप्ताह परीक्षा मोड में एक यादृच्छिक 100-प्रश्न मॉक, हर दस दिन में एक CSAT टेस्ट, और हर CA लाइव सेट आते ही।'),
+        ('April 2027', 'अप्रैल 2027', 'Close the gaps', 'कमियाँ दूर करें',
+         'Two mocks a week. Clear the Revision list, take the monthly CA live tests, and re-read notes for your weakest subjects.',
+         'सप्ताह में दो मॉक। दोहराव सूची खाली करें, मासिक CA लाइव टेस्ट दें, और सबसे कमज़ोर विषयों के नोट्स फिर पढ़ें।'),
+        ('1 to 22 May 2027', '1 से 22 मई 2027', 'Final revision', 'अंतिम दोहराव',
+         'No new sources. Mind maps, bookmarks and CA digests only. Sleep and wake on exam-day timing: GS Paper I starts at 9:30 am.',
+         'कोई नया स्रोत नहीं। केवल माइंड मैप, बुकमार्क और CA सार। सोने-जागने का समय परीक्षा के अनुसार रखें: सामान्य अध्ययन I सुबह 9:30 बजे शुरू होता है।'),
+    ]
+    plan_html = ''.join(f'<li><b>{bih(h, hh)}</b><div class="w">{bih(w, wh)}</div><div>{bi(d, dh)}</div></li>' for w, wh, h, hh, d, dh in plan)
+    today = datetime.date.today()
+    days = (datetime.date.fromisoformat(EXAM) - today).days
+
+    body = f'''<main class="page">
+<section class="sheet" aria-label="Countdown to Prelims">
+  <div>
+    <div class="cd-num" id="cd">{days}</div>
+    <div class="cd-lab"><span class="l-en">days to UPSC Prelims 2027</span><span class="l-hi sub">दिन शेष, UPSC प्रारंभिक परीक्षा 2027</span></div>
+    <div class="cd-meta">
+      <div><span class="l-en">Sunday 23 May 2027</span><span class="l-hi inl">रविवार 23 मई 2027</span></div>
+      <div><span class="l-en">GS Paper I 9:30 to 11:30 am, CSAT 2:30 to 4:30 pm</span><span class="l-hi sub">सामान्य अध्ययन I सुबह 9:30 से 11:30, CSAT दोपहर 2:30 से 4:30</span></div>
+      <div><span class="l-en">{total} questions here, all in English and Hindi</span><span class="l-hi sub">यहाँ {total} प्रश्न, सभी अंग्रेज़ी और हिन्दी में</span></div>
+    </div>
+  </div>
+  <div>
+    <div class="omr" id="omr" aria-label="Days until the exam, one bubble per day"></div>
+    <div class="omr-key"><span><i style="background:var(--brand);border-color:var(--brand)"></i><span class="l-en">Gone</span><span class="l-hi inl">बीते दिन</span></span>
+      <span><i style="border:2.5px solid var(--ink)"></i><span class="l-en">Today</span><span class="l-hi inl">आज</span></span>
+      <span><i style="background:var(--hl);border-color:var(--hl)"></i><span class="l-en">Notification and last date to apply</span><span class="l-hi inl">अधिसूचना और आवेदन की अंतिम तिथि</span></span>
+      <span><i style="background:var(--ink);border-color:var(--ink)"></i><span class="l-en">Exam day</span><span class="l-hi inl">परीक्षा का दिन</span></span></div>
+  </div>
+</section>
+
+<div class="today" id="today"></div>
+
+<section class="sec" id="gs">
+  <h2>{bih('GS Paper I tests', 'सामान्य अध्ययन I टेस्ट')}</h2>
+  <p class="sub">{bi('100 questions each, timed, with UPSC marking. Exam mode shows answers after you submit; Practice mode explains each answer as you go.', 'हर टेस्ट में 100 प्रश्न, टाइमर और UPSC अंकन। परीक्षा मोड में उत्तर जमा करने के बाद दिखते हैं; अभ्यास मोड में हर उत्तर के साथ व्याख्या।')}</p>
+  <div class="tl">{gs_rows}</div>
+</section>
+
+<section class="sec" id="ca">
+  <h2>{bih('Current affairs', 'करेंट अफेयर्स')}</h2>
+  <p class="sub">{bi('Five tests covering December 2024 to December 2026, then live sets every 3 days until the exam.', 'दिसंबर 2024 से दिसंबर 2026 तक के पाँच टेस्ट, फिर परीक्षा तक हर 3 दिन में लाइव सेट।')}</p>
+  <div class="cols2">
+    <div class="tl"><div class="tl-g">{bih('Dec 2024 to Dec 2026', 'दिसंबर 2024 से दिसंबर 2026')}</div>{ca_rows}</div>
+    <div class="tl"><div class="tl-g"><a href="ca-live/index.html">{bih('Live sets: latest first', 'लाइव सेट: नवीनतम पहले')}</a></div>{live_rows}</div>
+  </div>
+</section>
+
+<section class="sec" id="csat">
+  <h2>{bih('CSAT (Paper II)', 'CSAT (प्रश्नपत्र II)')}</h2>
+  <p class="sub">{bi('Qualifying paper: you need 66.67 out of 200. 80 questions in 2 hours, +2.5 for a correct answer, −0.83 for a wrong one.', 'अर्हक प्रश्नपत्र: 200 में से 66.67 अंक चाहिए। 2 घंटे में 80 प्रश्न, सही पर +2.5, गलत पर −0.83।')}</p>
+  <div class="tl">{csat_rows}</div>
+</section>
+
+<section class="sec" id="notes">
+  <h2>{bih('Short notes and mind maps', 'संक्षिप्त नोट्स और माइंड मैप')}</h2>
+  <p class="sub">{bi('Read a subject, then test it. Every page has tables, mind maps and the facts UPSC keeps asking about.', 'विषय पढ़ें, फिर उसका टेस्ट दें। हर पृष्ठ में तालिकाएँ, माइंड मैप और वे तथ्य हैं जो UPSC बार-बार पूछता है।')}</p>
+  <div class="nl">{nl}</div>
+</section>
+
+<section class="sec cols2">
+  <div>
+    <h2>{bih('Your progress', 'आपकी प्रगति')}</h2>
+    <p class="sub">{bi('Accuracy by subject across every test you have submitted in this browser.', 'इस ब्राउज़र में जमा किए गए सभी टेस्ट में विषयवार सटीकता।')}</p>
+    <div id="prog"></div>
+  </div>
+  <div>
+    <h2>{bih('PYQs, NCERTs and updates', 'PYQ, NCERT और अपडेट')}</h2>
+    <p class="sub">{bi('Official UPSC papers, what UPSC asked year by year, and the NCERT reading list for each subject.', 'UPSC के आधिकारिक प्रश्नपत्र, वर्षवार UPSC ने क्या पूछा, और हर विषय की NCERT सूची।')}</p>
+    <div class="tl">
+      <div class="tr"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="pyq-ncert.html">{bih('PYQ and NCERT guide', 'PYQ और NCERT मार्गदर्शिका')}</a><div class="ds">{bi('Year-wise papers, subject weightage, recurring themes, NCERT list', 'वर्षवार प्रश्नपत्र, विषयवार भार, बार-बार आने वाले विषय, NCERT सूची')}</div></div><div class="acts"><a class="btn" href="pyq-ncert.html"><span class="l-en">Open</span><span class="l-hi">खोलें</span></a></div></div>
+      <div class="tr"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="updates.html">{bih('Updates and fact-check log', 'अपडेट और तथ्य-जाँच लॉग')}</a><div class="ds">{bi('What changed, and which dated facts were re-checked each week', 'क्या बदला, और हर सप्ताह कौन-से दिनांकित तथ्य दोबारा जाँचे गए')}</div></div><div class="acts"><a class="btn" href="updates.html"><span class="l-en">Open</span><span class="l-hi">खोलें</span></a></div></div>
+    </div>
+    <ul class="small muted" style="margin-top:10px">{upd}</ul>
+  </div>
+</section>
+
+<section class="sec" id="plan">
+  <h2>{bih('Plan to 23 May 2027', '23 मई 2027 तक की योजना')}</h2>
+  <p class="sub">{bi('A working schedule for the months left. Adjust it to your office hours; keep the order.', 'बचे हुए महीनों की कार्य-योजना। अपने कार्यालय समय के अनुसार बदलें, पर क्रम वही रखें।')}</p>
+  <ol class="plan">{plan_html}</ol>
+</section>
+</main>'''
+    return shell('UPSC Prelims 2027: practice, notes and revision', body, depth=0, active='home',
+                 desc='Bilingual UPSC Prelims 2027 practice: GS and CSAT tests, current affairs, notes, mind maps, PYQ and NCERT guide.',
+                 scripts='<script>window.CAT=' + js_data(cat) + ';</script>' + STATUS_JS + '<script>' + tool_js('home.js') + '</script>')
 
 
 if __name__ == '__main__':

@@ -1,55 +1,99 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Subject-wise Questions (Static GS)</title><style>:root{--bg:#f6f4ef;--card:#fff;--ink:#1d2433;--muted:#5d6678;--line:#e3dfd6;--brand:#0f4c81;--brand2:#e8f0f8;--ok:#1e7a46;--okbg:#e6f4ec;--bad:#b42318;--badbg:#fdecea;--warn:#a15c07;--warnbg:#fff4e0;--mk:#6941c6;--mkbg:#f1ebff;--r:12px}
-@media (prefers-color-scheme:dark){:root{--bg:#12151c;--card:#1b1f29;--ink:#e8eaf0;--muted:#9aa3b5;--line:#2c3240;--brand:#6aa7e0;--brand2:#1d2a3b;--ok:#4cc38a;--okbg:#14301f;--bad:#f0756a;--badbg:#3a1a17;--warn:#f0b35a;--warnbg:#33260f;--mk:#b39dfa;--mkbg:#2a2140}}
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GS Paper I: subject tests</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Noto Serif Devanagari","Kohinoor Devanagari",Georgia,"Times New Roman",serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
 *{box-sizing:border-box}html,body{margin:0;padding:0}
-body{font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans",sans-serif;background:var(--bg);color:var(--ink)}
-a{color:var(--brand)}button{font:inherit;cursor:pointer}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
 .wrap{max-width:1180px;margin:0 auto;padding:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
 .muted{color:var(--muted)}.small{font-size:.875rem}
-h1{font-size:1.6rem;margin:.2em 0 .4em;line-height:1.25}h2{font-size:1.2rem;margin:.2em 0 .6em}
-.btn{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:9px}
-.btn:hover{border-color:var(--brand)}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
 .btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
 .btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
 .btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
-.btn.mk{background:var(--mkbg);border-color:var(--mk);color:var(--mk)}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
 .btn:disabled{opacity:.5;cursor:not-allowed}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 .grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
 @media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
 .topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
 .topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
 .topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:8px;background:var(--brand2);color:var(--brand)}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
 .timer.low{background:var(--badbg);color:var(--bad)}
 .qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
 .tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
-.qtext{white-space:pre-line;font-size:1.05rem;margin:4px 0 16px}
-.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:12px 14px;margin:8px 0;align-items:flex-start}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
 .opt:hover{border-color:var(--brand)}
-.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.9rem}
-.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
 .opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
 .opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
 .opt[disabled]{cursor:default}
 .actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
 .pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
-.pal button{height:36px;border-radius:8px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);font-size:.85rem;font-weight:600;padding:0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
 .pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
-.pal button.an{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
-.pal button.mk{background:var(--mkbg);border-color:var(--mk);color:var(--mk)}
-.pal button.am{background:var(--mkbg);border-color:var(--ok);color:var(--mk);box-shadow:inset 0 -4px 0 var(--ok)}
-.pal button.cur{outline:2.5px solid var(--brand);outline-offset:1px}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
 .legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
-.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
 .stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
 .stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
-table{width:100%;border-collapse:collapse;font-size:.92rem}
-th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left}
-th{color:var(--muted);font-weight:600;font-size:.8rem;text-transform:uppercase;letter-spacing:.03em}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
 td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
 .rv{margin:14px 0}
@@ -62,23 +106,172 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .why div.c{border-color:var(--ok);background:var(--okbg)}
 .why b{margin-right:4px}
 .filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
-.filters button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
 .filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.45);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
 .modal .card{max-width:440px;width:100%}
-label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0}
-select,input[type=number]{font:inherit;padding:7px 10px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
-.kbd{font-size:.78rem;color:var(--muted)}
-.hist td{font-size:.85rem}
-.crumb{font-size:.9rem;margin-bottom:8px}
-.hi{font-family:"Noto Sans Devanagari","Nirmala UI","Mangal",system-ui,sans-serif;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);color:var(--ink)}
-.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.95em}
-.hi-in{font-family:"Noto Sans Devanagari","Nirmala UI","Mangal",system-ui,sans-serif;color:var(--muted)}
-.langbar{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;flex:0 0 auto}
-.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.85rem}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
 .langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
 .lab{min-width:170px;display:inline-block}
-.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.03em}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
 .why .hi{font-size:.97em}
-@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}}
-</style></head><body><div class="wrap"><div class="crumb"><a href="../index.html">← Home / मुख पृष्ठ</a></div><h1>Subject-wise Questions (Static GS)<div class="hi-in" style="font-size:.8em">विषयवार प्रश्न (स्थैतिक सामान्य अध्ययन)</div></h1><p class="muted">Every Prelims GS Paper I subject: Polity, History, Art &amp; Culture, Geography, Economy, Environment, Science &amp; Technology.<br><span class="hi-in">प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I के सभी विषय: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी।</span><br>9 tests · 900 questions</p><a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="art-culture-01.html"><div class="row" style="justify-content:space-between"><div><b style="font-size:1.05rem">Art &amp; Culture Test 01: Indian Art, Architecture and Culture</b><div class="hi-in" style="margin-top:2px">कला एवं संस्कृति टेस्ट 01: भारतीय कला, स्थापत्य और संस्कृति</div></div><span><span class="tag">100 Qs</span><span class="tag" style="margin-left:6px">EN + हिन्दी</span></span></div><div class="small muted" style="margin-top:4px">Temple, Buddhist, Indo-Islamic and colonial architecture; sculpture and bronzes; murals, miniature, modern and folk painting; Hindustani and Carnatic music; classical and folk dance; theatre and puppetry; languages and literature; religion, festivals, UNESCO heritage, crafts, GI, martial arts and cultural institutions.</div><div class="small" style="margin-top:6px"><b>Covers:</b> Painting, Dance, Religion and Festivals, Temple Architecture, Music, Buddhist Architecture and Sculpture, Indo-Islamic and Colonial Architecture, Language and Literature</div><div class="small muted" data-best="art-culture-01" style="margin-top:4px">Not attempted yet / अभी प्रयास नहीं किया</div></a><a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="economy-01.html"><div class="row" style="justify-content:space-between"><div><b style="font-size:1.05rem">Economy Test 01: Indian Economy (Full Syllabus)</b><div class="hi-in" style="margin-top:2px">अर्थव्यवस्था टेस्ट 01: भारतीय अर्थव्यवस्था (संपूर्ण पाठ्यक्रम)</div></div><span><span class="tag">100 Qs</span><span class="tag" style="margin-left:6px">EN + हिन्दी</span></span></div><div class="small muted" style="margin-top:4px">National income, inflation, money and banking, RBI and monetary policy, public finance and budget, taxation and GST, external sector and trade, international institutions, agriculture, industry and labour, poverty, employment and social security.</div><div class="small" style="margin-top:6px"><b>Covers:</b> Money and Banking, Public Finance and Budget, National Income and Growth, RBI and Monetary Policy, External Sector and Trade, Inflation and Prices, Taxation and GST, Agriculture and Rural Economy</div><div class="small muted" data-best="economy-01" style="margin-top:4px">Not attempted yet / अभी प्रयास नहीं किया</div></a><a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="environment-01.html"><div class="row" style="justify-content:space-between"><div><b style="font-size:1.05rem">Environment Test 01: Ecology, Biodiversity and Climate Change</b><div class="hi-in" style="margin-top:2px">पर्यावरण टेस्ट 01: पारिस्थितिकी, जैव विविधता और जलवायु परिवर्तन</div></div><span><span class="tag">100 Qs</span><span class="tag" style="margin-left:6px">EN + हिन्दी</span></span></div><div class="small muted" style="margin-top:4px">Ecosystems and ecology, biogeochemical cycles, biodiversity and conservation, protected areas and Indian environmental laws, international conventions, climate change, pollution, energy and sustainable development, and India&#x27;s forests and wildlife.</div><div class="small" style="margin-top:6px"><b>Covers:</b> Pollution, Biodiversity and Conservation, International Conventions, Protected Areas and Indian Laws, Ecology and Ecosystems, Climate Change, Forests, Wildlife and Protected Areas, Biogeochemical Cycles</div><div class="small muted" data-best="environment-01" style="margin-top:4px">Not attempted yet / अभी प्रयास नहीं किया</div></a><a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="geography-india-01.html"><div class="row" style="justify-content:space-between"><div><b style="font-size:1.05rem">Geography Test 02: Geography of India</b><div class="hi-in" style="margin-top:2px">भूगोल टेस्ट 02: भारत का भूगोल</div></div><span><span class="tag">100 Qs</span><span class="tag" style="margin-left:6px">EN + हिन्दी</span></span></div><div class="small muted" style="margin-top:4px">Location and boundaries, Himalayas and northern plains, peninsular plateau, coasts and islands, drainage and dams, monsoon climate, soils and vegetation, agriculture, minerals and energy, industry and transport, population, tribes and census.</div><div class="small" style="margin-top:6px"><b>Covers:</b> Drainage, Himalayas and Northern Plains, Climate, Peninsular Plateau, Coasts and Islands, Soils and Vegetation, Industry and Transport, Population and States, Agriculture</div><div class="small muted" data-best="geography-india-01" style="margin-top:4px">Not attempted yet / अभी प्रयास नहीं किया</div></a><a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="geography-physical-world-01.html"><div class="row" style="justify-content:space-between"><div><b style="font-size:1.05rem">Geography Test 01: Physical and World Geography</b><div class="hi-in" style="margin-top:2px">भूगोल टेस्ट 01: भौतिक और विश्व भूगोल</div></div><span><span class="tag">100 Qs</span><span class="tag" style="margin-left:6px">EN + हिन्दी</span></span></div><div class="small muted" style="margin-top:4px">The Earth in the solar system, latitudes and time, interior and plate tectonics, earthquakes and volcanoes, landforms, rocks, atmosphere, pressure and winds, moisture and precipitation, cyclones and ENSO, climate and biomes, oceans, world physical features, human and economic geography, and maps.</div><div class="small" style="margin-top:6px"><b>Covers:</b> World Physical Features, Oceans, Landforms, Interior of the Earth and Plate Tectonics, The Earth in the Solar System, Earthquakes and Volcanoes, Atmosphere, Pressure and Winds</div><div class="small muted" data-best="geography-physical-world-01" style="margin-top:4px">Not attempted yet / अभी प्रयास नहीं किया</div></a><a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="history-ancient-medieval-01.html"><div class="row" style="justify-content:space-between"><div><b style="font-size:1.05rem">History Test 02: Ancient and Medieval India</b><div class="hi-in" style="margin-top:2px">इतिहास टेस्ट 02: प्राचीन और मध्यकालीन भारत</div></div><span><span class="tag">100 Qs</span><span class="tag" style="margin-left:6px">EN + हिन्दी</span></span></div><div class="small muted" style="margin-top:4px">Prehistory, Harappan civilisation, Vedic age, Mahajanapadas, Buddhism and Jainism, Mauryas, post-Mauryan kingdoms and the Sangam age, Guptas, early medieval kingdoms, Delhi Sultanate, Vijayanagara and Bahmani, Bhakti and Sufi movements, Mughals, Marathas and regional kingdoms.</div><div class="small" style="margin-top:6px"><b>Covers:</b> Mughal Empire, Mahajanapadas, Buddhism and Jainism, Post-Mauryan Period and Sangam Age, Early Medieval India, Delhi Sultanate, Bhakti and Sufi Movements, Marathas and Regional Kingdoms, Harappan Civilisation</div><div class="small muted" data-best="history-ancient-medieval-01" style="margin-top:4px">Not attempted yet / अभी प्रयास नहीं किया</div></a><a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="history-modern-01.html"><div class="row" style="justify-content:space-between"><div><b style="font-size:1.05rem">History Test 01: Modern Indian History and the Freedom Struggle</b><div class="hi-in" style="margin-top:2px">इतिहास टेस्ट 01: आधुनिक भारतीय इतिहास और स्वतंत्रता संग्राम</div></div><span><span class="tag">100 Qs</span><span class="tag" style="margin-left:6px">EN + हिन्दी</span></span></div><div class="small muted" style="margin-top:4px">European advent, British expansion, land revenue systems, 1857, socio-religious reforms, peasant and tribal movements, the national movement from 1885 to 1947, constitutional developments and key personalities.</div><div class="small" style="margin-top:6px"><b>Covers:</b> Gandhian Era, Socio-Religious Reform, Early Nationalism, Administration and Policies, Peasant and Tribal Movements, Towards Independence, Personalities, European Advent</div><div class="small muted" data-best="history-modern-01" style="margin-top:4px">Not attempted yet / अभी प्रयास नहीं किया</div></a><a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="polity-01.html"><div class="row" style="justify-content:space-between"><div><b style="font-size:1.05rem">Polity Test 01: Indian Constitution and Polity (Full Syllabus)</b><div class="hi-in" style="margin-top:2px">राजव्यवस्था टेस्ट 01: भारतीय संविधान और राजव्यवस्था (पूर्ण पाठ्यक्रम)</div></div><span><span class="tag">100 Qs</span><span class="tag" style="margin-left:6px">EN + हिन्दी</span></span></div><div class="small muted" style="margin-top:4px">Making of the Constitution, Preamble, Citizenship, Fundamental Rights, DPSP, Union and State executive and legislature, Judiciary, Local Government, Emergency, Amendments, Constitutional and Statutory bodies, and landmark cases.</div><div class="small" style="margin-top:6px"><b>Covers:</b> Parliament, Fundamental Rights, Union Executive, Judiciary, Constitutional Bodies, Schedules and Miscellaneous, Making of the Constitution, Directive Principles and Fundamental Duties</div><div class="small muted" data-best="polity-01" style="margin-top:4px">Not attempted yet / अभी प्रयास नहीं किया</div></a><a class="card" style="display:block;text-decoration:none;color:inherit;margin:10px 0" href="science-tech-01.html"><div class="row" style="justify-content:space-between"><div><b style="font-size:1.05rem">Science &amp; Technology Test 01: Everyday Science, Biology and Technology</b><div class="hi-in" style="margin-top:2px">विज्ञान और प्रौद्योगिकी टेस्ट 01: दैनिक विज्ञान, जीव विज्ञान और प्रौद्योगिकी</div></div><span><span class="tag">100 Qs</span><span class="tag" style="margin-left:6px">EN + हिन्दी</span></span></div><div class="small muted" style="margin-top:4px">Physics and chemistry in everyday life, the human body and health, genetics and biotechnology, plant science, space technology, ICT and emerging technologies, nuclear science, units, instruments and Indian scientists.</div><div class="small" style="margin-top:6px"><b>Covers:</b> Human Body and Health, Physics in Everyday Life, Genetics and Biotechnology, ICT and Emerging Technologies, Chemistry in Everyday Life, Space Technology, Units, Instruments and Scientists, Nuclear Science and Energy</div><div class="small muted" data-best="science-tech-01" style="margin-top:4px">Not attempted yet / अभी प्रयास नहीं किया</div></a></div><script>document.querySelectorAll('[data-best]').forEach(function(el){try{var h=JSON.parse(localStorage.getItem('upsc-hist:'+el.getAttribute('data-best'))||'[]');if(h.length){var b=h.reduce(function(m,x){return x.s>m.s?x:m},h[0]);el.textContent='Best / सर्वश्रेष्ठ: '+b.s+'/'+b.m+' · attempts / प्रयास: '+h.length;}}catch(e){}});</script></body></html>
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../other-questions/index.html" class=on aria-current=page><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQ &amp; NCERT</span><span class="l-hi">PYQ और NCERT</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div><h1><span class="l-en">GS Paper I: subject tests</span><span class="l-hi sub">सामान्य अध्ययन I: विषयवार टेस्ट</span></h1><p class="lede"><span class="l-en">Static GS for every Prelims subject: Polity, History, Art &amp; Culture, Geography, Economy, Environment, Science &amp; Technology.</span><span class="l-hi sub">प्रारंभिक परीक्षा के हर विषय का स्थैतिक सामान्य अध्ययन: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी।</span></p><p class="small muted"><span class="l-en">9 tests, 900 questions</span><span class="l-hi">9 टेस्ट, 900 प्रश्न</span></p><div class="tl"><div class="tr" data-tid="art-culture-01"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="art-culture-01.html"><span class="l-en">Art &amp; Culture Test 01: Indian Art, Architecture and Culture</span><span class="l-hi sub">कला एवं संस्कृति टेस्ट 01: भारतीय कला, स्थापत्य और संस्कृति</span></a><div class="ds"><span class="l-en">100 questions, EN + हिन्दी</span><span class="l-hi">100 प्रश्न, EN + हिन्दी</span> <span class="best"></span></div></div><div class="acts"><a class="btn pri" href="art-culture-01.html"><span class="l-en">Take test</span><span class="l-hi">टेस्ट दें</span></a></div></div><div class="tr" data-tid="economy-01"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="economy-01.html"><span class="l-en">Economy Test 01: Indian Economy (Full Syllabus)</span><span class="l-hi sub">अर्थव्यवस्था टेस्ट 01: भारतीय अर्थव्यवस्था (संपूर्ण पाठ्यक्रम)</span></a><div class="ds"><span class="l-en">100 questions, EN + हिन्दी</span><span class="l-hi">100 प्रश्न, EN + हिन्दी</span> <span class="best"></span></div></div><div class="acts"><a class="btn pri" href="economy-01.html"><span class="l-en">Take test</span><span class="l-hi">टेस्ट दें</span></a></div></div><div class="tr" data-tid="environment-01"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="environment-01.html"><span class="l-en">Environment Test 01: Ecology, Biodiversity and Climate Change</span><span class="l-hi sub">पर्यावरण टेस्ट 01: पारिस्थितिकी, जैव विविधता और जलवायु परिवर्तन</span></a><div class="ds"><span class="l-en">100 questions, EN + हिन्दी</span><span class="l-hi">100 प्रश्न, EN + हिन्दी</span> <span class="best"></span></div></div><div class="acts"><a class="btn pri" href="environment-01.html"><span class="l-en">Take test</span><span class="l-hi">टेस्ट दें</span></a></div></div><div class="tr" data-tid="geography-india-01"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="geography-india-01.html"><span class="l-en">Geography Test 02: Geography of India</span><span class="l-hi sub">भूगोल टेस्ट 02: भारत का भूगोल</span></a><div class="ds"><span class="l-en">100 questions, EN + हिन्दी</span><span class="l-hi">100 प्रश्न, EN + हिन्दी</span> <span class="best"></span></div></div><div class="acts"><a class="btn pri" href="geography-india-01.html"><span class="l-en">Take test</span><span class="l-hi">टेस्ट दें</span></a></div></div><div class="tr" data-tid="geography-physical-world-01"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="geography-physical-world-01.html"><span class="l-en">Geography Test 01: Physical and World Geography</span><span class="l-hi sub">भूगोल टेस्ट 01: भौतिक और विश्व भूगोल</span></a><div class="ds"><span class="l-en">100 questions, EN + हिन्दी</span><span class="l-hi">100 प्रश्न, EN + हिन्दी</span> <span class="best"></span></div></div><div class="acts"><a class="btn pri" href="geography-physical-world-01.html"><span class="l-en">Take test</span><span class="l-hi">टेस्ट दें</span></a></div></div><div class="tr" data-tid="history-ancient-medieval-01"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="history-ancient-medieval-01.html"><span class="l-en">History Test 02: Ancient and Medieval India</span><span class="l-hi sub">इतिहास टेस्ट 02: प्राचीन और मध्यकालीन भारत</span></a><div class="ds"><span class="l-en">100 questions, EN + हिन्दी</span><span class="l-hi">100 प्रश्न, EN + हिन्दी</span> <span class="best"></span></div></div><div class="acts"><a class="btn pri" href="history-ancient-medieval-01.html"><span class="l-en">Take test</span><span class="l-hi">टेस्ट दें</span></a></div></div><div class="tr" data-tid="history-modern-01"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="history-modern-01.html"><span class="l-en">History Test 01: Modern Indian History and the Freedom Struggle</span><span class="l-hi sub">इतिहास टेस्ट 01: आधुनिक भारतीय इतिहास और स्वतंत्रता संग्राम</span></a><div class="ds"><span class="l-en">100 questions, EN + हिन्दी</span><span class="l-hi">100 प्रश्न, EN + हिन्दी</span> <span class="best"></span></div></div><div class="acts"><a class="btn pri" href="history-modern-01.html"><span class="l-en">Take test</span><span class="l-hi">टेस्ट दें</span></a></div></div><div class="tr" data-tid="polity-01"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="polity-01.html"><span class="l-en">Polity Test 01: Indian Constitution and Polity (Full Syllabus)</span><span class="l-hi sub">राजव्यवस्था टेस्ट 01: भारतीय संविधान और राजव्यवस्था (पूर्ण पाठ्यक्रम)</span></a><div class="ds"><span class="l-en">100 questions, EN + हिन्दी</span><span class="l-hi">100 प्रश्न, EN + हिन्दी</span> <span class="best"></span></div></div><div class="acts"><a class="btn pri" href="polity-01.html"><span class="l-en">Take test</span><span class="l-hi">टेस्ट दें</span></a></div></div><div class="tr" data-tid="science-tech-01"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="science-tech-01.html"><span class="l-en">Science &amp; Technology Test 01: Everyday Science, Biology and Technology</span><span class="l-hi sub">विज्ञान और प्रौद्योगिकी टेस्ट 01: दैनिक विज्ञान, जीव विज्ञान और प्रौद्योगिकी</span></a><div class="ds"><span class="l-en">100 questions, EN + हिन्दी</span><span class="l-hi">100 प्रश्न, EN + हिन्दी</span> <span class="best"></span></div></div><div class="acts"><a class="btn pri" href="science-tech-01.html"><span class="l-en">Take test</span><span class="l-hi">टेस्ट दें</span></a></div></div></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>(function(){function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('[data-tid]').forEach(function(r){var id=r.getAttribute('data-tid'),h=g('upsc-hist:'+id)||[],s=g('upsc:'+id),b=r.querySelector('.bub'),t=r.querySelector('.best');
+if(h.length){var m=h.reduce(function(a,x){return x.s>a.s?x:a},h[0]);if(b)b.classList.add('done');if(t)t.textContent='· best '+m.s+'/'+m.m+' ('+h.length+'×)';}
+else if(s&&!s.done){if(b)b.classList.add('half');if(t)t.textContent='· in progress';}});})();</script></body></html>
