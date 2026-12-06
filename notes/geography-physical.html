@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Physical and World Geography: short notes and mind maps</title><meta name="description" content="Earth and time, interior and plate tectonics, landforms and rocks, atmosphere, winds and cyclones, climate, oceans, and world map facts."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQ &amp; NCERT</span><span class="l-hi">PYQ और NCERT</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div><h1><span class="l-en">Physical and World Geography: short notes and mind maps</span><span class="l-hi sub">भौतिक और विश्व भूगोल: संक्षिप्त नोट्स और माइंड मैप</span></h1><p class="lede"><span class="l-en">Earth and time, interior and plate tectonics, landforms and rocks, atmosphere, winds and cyclones, climate, oceans, and world map facts.</span><span class="l-hi sub">पृथ्वी और समय, आंतरिक भाग और प्लेट विवर्तनिकी, स्थलरूप और चट्टानें, वायुमंडल, पवनें और चक्रवात, जलवायु, महासागर, और विश्व मानचित्र तथ्य।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/geography-india-01.html"><span class="l-en">Practise: Geography Test 02</span><span class="l-hi sub">अभ्यास: भूगोल टेस्ट 02</span></a><a class="btn pri" href="../other-questions/geography-physical-world-01.html"><span class="l-en">Practise: Geography Test 01</span><span class="l-hi sub">अभ्यास: भूगोल टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Earth, latitudes and time</span><span class="l-hi">पृथ्वी, अक्षांश और समय</span></a></li><li><a href="#s1"><span class="l-en">Interior, plate tectonics, earthquakes and volcanoes</span><span class="l-hi">आंतरिक भाग, प्लेट विवर्तनिकी, भूकंप और ज्वालामुखी</span></a></li><li><a href="#s2"><span class="l-en">Landforms and rocks</span><span class="l-hi">स्थलरूप और चट्टानें</span></a></li><li><a href="#s3"><span class="l-en">Atmosphere</span><span class="l-hi">वायुमंडल</span></a></li><li><a href="#s4"><span class="l-en">Pressure belts, winds and cyclones</span><span class="l-hi">दाब पेटियाँ, पवनें और चक्रवात</span></a></li><li><a href="#s5"><span class="l-en">Clouds, precipitation and climate</span><span class="l-hi">बादल, वर्षण और जलवायु</span></a></li><li><a href="#s6"><span class="l-en">Oceans</span><span class="l-hi">महासागर</span></a></li><li><a href="#s7"><span class="l-en">World map facts</span><span class="l-hi">विश्व मानचित्र तथ्य</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Earth, latitudes and time</h2>
+<ul>
+<li>Earth rotates west to east (once in about 24 hours) and revolves around the Sun in about 365¼ days. Perihelion (closest to the Sun) is around <strong>3 January</strong>; aphelion around <strong>4 July</strong>.</li>
+<li>Axis tilted about <strong>23.5°</strong> from the perpendicular → seasons. Solstices: about <strong>21 June</strong> (Sun overhead at the Tropic of Cancer) and <strong>22 December</strong> (Tropic of Capricorn). Equinoxes: about <strong>21 March</strong> and <strong>23 September</strong>.</li>
+<li>15° of longitude = 1 hour. <strong>Indian Standard Time</strong> is based on <strong>82°30′E</strong>, passing near <strong>Mirzapur, Uttar Pradesh</strong>; IST = GMT + 5:30. The International Date Line roughly follows 180°.</li>
+<li>Important latitudes: Tropic of Cancer passes through <strong>8 Indian states</strong>: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura and Mizoram.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>पृथ्वी, अक्षांश और समय</h2>
+<ul>
+<li>पृथ्वी पश्चिम से पूर्व की ओर घूमती है (लगभग 24 घंटे में एक बार) और लगभग 365¼ दिनों में सूर्य की परिक्रमा करती है। उपसौर (सूर्य से निकटतम) लगभग <strong>3 जनवरी</strong> को; अपसौर लगभग <strong>4 जुलाई</strong> को।</li>
+<li>अक्ष लंब से लगभग <strong>23.5°</strong> झुका है → ऋतुएँ। अयनांत: लगभग <strong>21 जून</strong> (सूर्य कर्क रेखा पर लंबवत) और <strong>22 दिसंबर</strong> (मकर रेखा)। विषुव: लगभग <strong>21 मार्च</strong> और <strong>23 सितंबर</strong>।</li>
+<li>15° देशांतर = 1 घंटा। <strong>भारतीय मानक समय</strong> <strong>82°30′ पूर्व</strong> पर आधारित है, जो <strong>मिर्ज़ापुर, उत्तर प्रदेश</strong> के पास से गुज़रती है; IST = GMT + 5:30। अंतरराष्ट्रीय तिथि रेखा लगभग 180° के साथ चलती है।</li>
+<li>महत्वपूर्ण अक्षांश: कर्क रेखा <strong>8 भारतीय राज्यों</strong> से गुज़रती है: गुजरात, राजस्थान, मध्य प्रदेश, छत्तीसगढ़, झारखंड, पश्चिम बंगाल, त्रिपुरा और मिज़ोरम।</li>
+</ul></div></section><section class="pair" id="s1"><div class="l-en"><h2>Interior, plate tectonics, earthquakes and volcanoes</h2>
+<div class="mm" role="tree"><span class="node root">Earth's interior</span><ul><li><span class="node d1">Crust</span><ul><li><span class="node d2">Continental (sial: silica, aluminium), oceanic (sima: silica, magnesium)</span></li><li><span class="node d2">Mohorovicic discontinuity below</span></li></ul></li><li><span class="node d1">Mantle</span><ul><li><span class="node d2">Asthenosphere: partly molten, source of magma</span></li><li><span class="node d2">Gutenberg discontinuity at about 2,900 km</span></li></ul></li><li><span class="node d1">Core</span><ul><li><span class="node d2">Outer core liquid (S waves cannot pass)</span></li><li><span class="node d2">Inner core solid; nickel and iron (nife)</span></li></ul></li></ul></div>
+<ul>
+<li>Seismic waves: <strong>P waves</strong> (primary, fastest, through solids and liquids), <strong>S waves</strong> (secondary, only through solids → S-wave shadow zone shows a liquid outer core), surface waves (L waves, most destructive).</li>
+<li><strong>Plate boundaries</strong>: convergent (fold mountains such as the Himalaya; ocean trenches such as the Mariana Trench), divergent (mid-ocean ridges such as the Mid-Atlantic Ridge; rift valleys such as East Africa), transform (San Andreas Fault).</li>
+<li><strong>Pacific Ring of Fire</strong> has most active volcanoes and big earthquakes. India's only active volcano: <strong>Barren Island</strong> (Andaman Sea); Narcondam is dormant.</li>
+<li>Richter scale measures magnitude (logarithmic); the Mercalli scale measures intensity (damage).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>आंतरिक भाग, प्लेट विवर्तनिकी, भूकंप और ज्वालामुखी</h2>
+<div class="mm" role="tree"><span class="node root">पृथ्वी का आंतरिक भाग</span><ul><li><span class="node d1">भूपर्पटी</span><ul><li><span class="node d2">महाद्वीपीय (सियाल: सिलिका, एल्युमिनियम), महासागरीय (सिमा: सिलिका, मैग्नीशियम)</span></li><li><span class="node d2">नीचे मोहोरोविचिक असंबद्धता</span></li></ul></li><li><span class="node d1">मेंटल</span><ul><li><span class="node d2">दुर्बलमंडल: आंशिक रूप से पिघला, मैग्मा का स्रोत</span></li><li><span class="node d2">लगभग 2,900 किमी पर गुटेनबर्ग असंबद्धता</span></li></ul></li><li><span class="node d1">क्रोड</span><ul><li><span class="node d2">बाह्य क्रोड तरल (S तरंगें नहीं गुज़रतीं)</span></li><li><span class="node d2">आंतरिक क्रोड ठोस; निकेल और लोहा (निफ़े)</span></li></ul></li></ul></div>
+<ul>
+<li>भूकंपीय तरंगें: <strong>P तरंगें</strong> (प्राथमिक, सबसे तेज़, ठोस और तरल दोनों से), <strong>S तरंगें</strong> (द्वितीयक, केवल ठोस से → S-तरंग छाया क्षेत्र तरल बाह्य क्रोड दर्शाता है), सतही तरंगें (L तरंगें, सबसे विनाशकारी)।</li>
+<li><strong>प्लेट सीमाएँ</strong>: अभिसारी (हिमालय जैसे वलित पर्वत; मारियाना गर्त जैसे महासागरीय गर्त), अपसारी (मध्य-अटलांटिक कटक जैसे मध्य-महासागरीय कटक; पूर्वी अफ़्रीका जैसी भ्रंश घाटियाँ), रूपांतर (सैन एंड्रियास भ्रंश)।</li>
+<li><strong>प्रशांत अग्नि वलय</strong> में अधिकांश सक्रिय ज्वालामुखी और बड़े भूकंप हैं। भारत का एकमात्र सक्रिय ज्वालामुखी: <strong>बैरन द्वीप</strong> (अंडमान सागर); नारकोंडम सुप्त है।</li>
+<li>रिक्टर पैमाना परिमाण (लघुगणकीय) मापता है; मरकैली पैमाना तीव्रता (क्षति) मापता है।</li>
+</ul></div></section><section class="pair" id="s2"><div class="l-en"><h2>Landforms and rocks</h2>
+<ul>
+<li>Rocks: <strong>igneous</strong> (granite intrusive, basalt extrusive; Deccan Traps are basalt), <strong>sedimentary</strong> (sandstone, limestone, shale, coal; contain fossils), <strong>metamorphic</strong> (limestone → marble, shale → slate, granite → gneiss, sandstone → quartzite).</li>
+<li>River landforms: V-shaped valley, gorge, waterfall (young stage); meanders and ox-bow lakes (mature); delta and floodplain (old). Glacial: U-shaped valley, cirque, moraine, fjord. Wind: barchan dunes, mushroom rocks (yardangs), loess. Karst (limestone): sinkholes, stalactites (hang from the roof) and stalagmites (rise from the floor).</li>
+<li>Mountains: fold (Himalaya, Alps, Andes, Rockies), block (Vosges, Black Forest; Satpura in part), volcanic (Kilimanjaro, Fuji), residual (Aravalli, among the oldest).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>स्थलरूप और चट्टानें</h2>
+<ul>
+<li>चट्टानें: <strong>आग्नेय</strong> (ग्रेनाइट अंतर्वेधी, बेसाल्ट बहिर्वेधी; दक्कन ट्रैप बेसाल्ट है), <strong>अवसादी</strong> (बलुआ पत्थर, चूना पत्थर, शेल, कोयला; जीवाश्म मिलते हैं), <strong>कायांतरित</strong> (चूना पत्थर → संगमरमर, शेल → स्लेट, ग्रेनाइट → नाइस, बलुआ पत्थर → क्वार्टज़ाइट)।</li>
+<li>नदी स्थलरूप: V-आकार की घाटी, गॉर्ज, जलप्रपात (युवा अवस्था); विसर्प और गोखुर झीलें (प्रौढ़); डेल्टा और बाढ़ का मैदान (वृद्ध)। हिमनदीय: U-आकार की घाटी, सर्क, हिमोढ़, फ़्योर्ड। पवन: बरखान टीले, छत्रक शिलाएँ (यारडांग), लोएस। कार्स्ट (चूना पत्थर): घोल रंध्र, स्टैलेक्टाइट (छत से लटकते) और स्टैलेग्माइट (फ़र्श से उठते)।</li>
+<li>पर्वत: वलित (हिमालय, आल्प्स, एंडीज़, रॉकी), ब्लॉक (वॉसजेस, ब्लैक फ़ॉरेस्ट; आंशिक रूप से सतपुड़ा), ज्वालामुखीय (किलिमंजारो, फ़ूजी), अवशिष्ट (अरावली, सबसे पुराने पर्वतों में)।</li>
+</ul></div></section><section class="pair" id="s3"><div class="l-en"><h2>Atmosphere</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Height (approx.)</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Troposphere</td>
+<td>Up to 8 km at poles, 18 km at the equator</td>
+<td>All weather; temperature falls about 6.5°C per km</td>
+</tr>
+<tr>
+<td>Stratosphere</td>
+<td>Up to about 50 km</td>
+<td>Ozone layer; jet aircraft fly in the lower part</td>
+</tr>
+<tr>
+<td>Mesosphere</td>
+<td>Up to about 80 km</td>
+<td>Coldest; meteors burn up</td>
+</tr>
+<tr>
+<td>Thermosphere (ionosphere)</td>
+<td>Above 80 km</td>
+<td>Reflects radio waves; auroras</td>
+</tr>
+<tr>
+<td>Exosphere</td>
+<td>Outermost</td>
+<td>Very thin</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Composition of dry air: nitrogen about 78%, oxygen about 21%, argon about 0.93%, carbon dioxide about 0.04%.</li>
+<li>Heat transfer: radiation, conduction, convection, advection. <strong>Albedo</strong> of the Earth is about 30%. Temperature inversion is common on clear, calm winter nights and in valleys.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>वायुमंडल</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>परत</th>
+<th>ऊँचाई (लगभग)</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>क्षोभमंडल</td>
+<td>ध्रुवों पर 8 किमी, भूमध्य रेखा पर 18 किमी तक</td>
+<td>सभी मौसमी घटनाएँ; प्रति किमी लगभग 6.5°C तापमान गिरता है</td>
+</tr>
+<tr>
+<td>समतापमंडल</td>
+<td>लगभग 50 किमी तक</td>
+<td>ओज़ोन परत; जेट विमान निचले भाग में उड़ते हैं</td>
+</tr>
+<tr>
+<td>मध्यमंडल</td>
+<td>लगभग 80 किमी तक</td>
+<td>सबसे ठंडा; उल्काएँ जल जाती हैं</td>
+</tr>
+<tr>
+<td>तापमंडल (आयनमंडल)</td>
+<td>80 किमी से ऊपर</td>
+<td>रेडियो तरंगें परावर्तित करता है; ध्रुवीय ज्योति</td>
+</tr>
+<tr>
+<td>बाह्यमंडल</td>
+<td>सबसे बाहरी</td>
+<td>बहुत विरल</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>शुष्क वायु का संघटन: नाइट्रोजन लगभग 78%, ऑक्सीजन लगभग 21%, आर्गन लगभग 0.93%, कार्बन डाइऑक्साइड लगभग 0.04%।</li>
+<li>ऊष्मा स्थानांतरण: विकिरण, चालन, संवहन, अभिवहन। पृथ्वी का <strong>एल्बिडो</strong> लगभग 30% है। तापमान व्युत्क्रमण साफ़, शांत सर्द रातों और घाटियों में आम है।</li>
+</ul></div></section><section class="pair" id="s4"><div class="l-en"><h2>Pressure belts, winds and cyclones</h2>
+<ul>
+<li>Pressure belts: equatorial low (doldrums, ITCZ), subtropical highs at about 30° (horse latitudes), subpolar lows at about 60°, polar highs.</li>
+<li>Planetary winds: <strong>trade winds</strong> (from subtropical highs to the equator; north-east in the northern hemisphere), <strong>westerlies</strong> (30°–60°; "Roaring Forties" in the southern hemisphere), polar easterlies. <strong>Coriolis force</strong> deflects winds to the right in the northern hemisphere and to the left in the southern; zero at the equator.</li>
+<li>Local winds: <strong>Loo</strong> (hot, dry, north India), <strong>Chinook</strong> (warm, dry, Rockies; "snow eater"), <strong>Foehn</strong> (Alps), <strong>Sirocco</strong> (Sahara to Mediterranean), <strong>Mistral</strong> (cold, France), <strong>Harmattan</strong> ("doctor", West Africa), <strong>Bora</strong> (Adriatic).</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tropical cyclone name</th>
+<th>Region</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hurricane</td>
+<td>Atlantic and eastern Pacific</td>
+</tr>
+<tr>
+<td>Typhoon</td>
+<td>Western Pacific (China Sea)</td>
+</tr>
+<tr>
+<td>Cyclone</td>
+<td>Indian Ocean</td>
+</tr>
+<tr>
+<td>Willy-willy (older term)</td>
+<td>Australia</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Tropical cyclones need warm seas (above about 26–27°C), a Coriolis force (so they do not form within about 5° of the equator) and low wind shear; the calm centre is the <strong>eye</strong>. Temperate (extratropical) cyclones form along fronts in the mid-latitudes.</li>
+<li><strong>Jet streams</strong>: subtropical westerly jet (helps explain the onset and withdrawal of the Indian monsoon) and tropical easterly jet in summer over peninsular India.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>दाब पेटियाँ, पवनें और चक्रवात</h2>
+<ul>
+<li>दाब पेटियाँ: विषुवतीय निम्न (डोलड्रम, ITCZ), लगभग 30° पर उपोष्ण उच्च (अश्व अक्षांश), लगभग 60° पर उपध्रुवीय निम्न, ध्रुवीय उच्च।</li>
+<li>ग्रहीय पवनें: <strong>व्यापारिक पवनें</strong> (उपोष्ण उच्च से भूमध्य रेखा की ओर; उत्तरी गोलार्ध में उत्तर-पूर्वी), <strong>पछुआ पवनें</strong> (30°–60°; दक्षिणी गोलार्ध में "गरजती चालीसा"), ध्रुवीय पूर्वी पवनें। <strong>कोरिऑलिस बल</strong> उत्तरी गोलार्ध में पवनों को दाईं ओर और दक्षिणी में बाईं ओर मोड़ता है; भूमध्य रेखा पर शून्य।</li>
+<li>स्थानीय पवनें: <strong>लू</strong> (गर्म, शुष्क, उत्तर भारत), <strong>चिनूक</strong> (गर्म, शुष्क, रॉकी; "हिम भक्षक"), <strong>फ़ॉन</strong> (आल्प्स), <strong>सिरोको</strong> (सहारा से भूमध्य सागर), <strong>मिस्ट्रल</strong> (ठंडी, फ़्रांस), <strong>हरमट्टन</strong> ("डॉक्टर", पश्चिम अफ़्रीका), <strong>बोरा</strong> (एड्रियाटिक)।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>उष्णकटिबंधीय चक्रवात का नाम</th>
+<th>क्षेत्र</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>हरिकेन</td>
+<td>अटलांटिक और पूर्वी प्रशांत</td>
+</tr>
+<tr>
+<td>टाइफ़ून</td>
+<td>पश्चिमी प्रशांत (चीन सागर)</td>
+</tr>
+<tr>
+<td>साइक्लोन</td>
+<td>हिंद महासागर</td>
+</tr>
+<tr>
+<td>विली-विली (पुराना शब्द)</td>
+<td>ऑस्ट्रेलिया</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>उष्णकटिबंधीय चक्रवातों के लिए गर्म समुद्र (लगभग 26–27°C से अधिक), कोरिऑलिस बल (इसलिए भूमध्य रेखा के लगभग 5° के भीतर नहीं बनते) और कम पवन अपरूपण चाहिए; शांत केंद्र <strong>आँख</strong> कहलाता है। शीतोष्ण (बहिरूष्ण) चक्रवात मध्य अक्षांशों में वाताग्रों पर बनते हैं।</li>
+<li><strong>जेट धाराएँ</strong>: उपोष्ण पछुआ जेट (भारतीय मानसून के आगमन और वापसी को समझाने में सहायक) और गर्मियों में प्रायद्वीपीय भारत के ऊपर उष्णकटिबंधीय पूर्वी जेट।</li>
+</ul></div></section><section class="pair" id="s5"><div class="l-en"><h2>Clouds, precipitation and climate</h2>
+<ul>
+<li>Clouds: cirrus (high, feathery), cumulus (puffy), stratus (layered), nimbus (rain-bearing); <strong>cumulonimbus</strong> gives thunderstorms.</li>
+<li>Rainfall types: convectional (equatorial afternoons), orographic (windward slopes; leeward side is the rain shadow, e.g., the Deccan behind the Western Ghats), cyclonic or frontal.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Climate type</th>
+<th>Where</th>
+<th>Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Equatorial</td>
+<td>Amazon, Congo, Indonesia</td>
+<td>Hot and wet all year; evergreen forest</td>
+</tr>
+<tr>
+<td>Tropical monsoon</td>
+<td>South and South-East Asia</td>
+<td>Seasonal rain reversal</td>
+</tr>
+<tr>
+<td>Hot desert</td>
+<td>Sahara, Thar, Kalahari</td>
+<td>West coasts of continents, cold currents nearby</td>
+</tr>
+<tr>
+<td>Mediterranean</td>
+<td>Mediterranean, California, central Chile, south-west Australia, Cape Town</td>
+<td>Winter rain, dry summer; citrus, grapes</td>
+</tr>
+<tr>
+<td>Steppe and prairie</td>
+<td>Central Asia, North American prairies</td>
+<td>Temperate grassland; wheat</td>
+</tr>
+<tr>
+<td>Taiga</td>
+<td>Siberia, Canada</td>
+<td>Coniferous forest</td>
+</tr>
+<tr>
+<td>Tundra</td>
+<td>Arctic</td>
+<td>Mosses and lichens; permafrost</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>El Niño</strong>: warming of the central and eastern equatorial Pacific; often weakens the Indian monsoon. <strong>La Niña</strong>: the opposite. <strong>Indian Ocean Dipole</strong>: positive IOD (warmer western Indian Ocean) tends to help the Indian monsoon.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>बादल, वर्षण और जलवायु</h2>
+<ul>
+<li>बादल: पक्षाभ (ऊँचे, पंख जैसे), कपासी (रुई जैसे), स्तरी (परतदार), वर्षा (वर्षा देने वाले); <strong>कपासी-वर्षी</strong> से तड़ित झंझा आती है।</li>
+<li>वर्षा के प्रकार: संवहनीय (विषुवतीय दोपहर), पर्वतीय (पवनाभिमुख ढाल; पवनविमुख ओर वृष्टि छाया, जैसे पश्चिमी घाट के पीछे दक्कन), चक्रवाती या वाताग्री।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>जलवायु प्रकार</th>
+<th>कहाँ</th>
+<th>विशेषताएँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>विषुवतीय</td>
+<td>अमेज़न, कांगो, इंडोनेशिया</td>
+<td>वर्ष भर गर्म और आर्द्र; सदाबहार वन</td>
+</tr>
+<tr>
+<td>उष्णकटिबंधीय मानसूनी</td>
+<td>दक्षिण और दक्षिण-पूर्व एशिया</td>
+<td>मौसमी वर्षा उत्क्रमण</td>
+</tr>
+<tr>
+<td>उष्ण मरुस्थल</td>
+<td>सहारा, थार, कालाहारी</td>
+<td>महाद्वीपों के पश्चिमी तट, पास में ठंडी धाराएँ</td>
+</tr>
+<tr>
+<td>भूमध्यसागरीय</td>
+<td>भूमध्य सागर, कैलिफ़ोर्निया, मध्य चिली, दक्षिण-पश्चिम ऑस्ट्रेलिया, केप टाउन</td>
+<td>शीत ऋतु में वर्षा, शुष्क ग्रीष्म; खट्टे फल, अंगूर</td>
+</tr>
+<tr>
+<td>स्टेपी और प्रेयरी</td>
+<td>मध्य एशिया, उत्तरी अमेरिकी प्रेयरी</td>
+<td>शीतोष्ण घास के मैदान; गेहूँ</td>
+</tr>
+<tr>
+<td>टैगा</td>
+<td>साइबेरिया, कनाडा</td>
+<td>शंकुधारी वन</td>
+</tr>
+<tr>
+<td>टुंड्रा</td>
+<td>आर्कटिक</td>
+<td>मॉस और लाइकेन; पर्माफ़्रॉस्ट</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>एल नीनो</strong>: मध्य और पूर्वी विषुवतीय प्रशांत का गर्म होना; प्रायः भारतीय मानसून को कमज़ोर करता है। <strong>ला नीना</strong>: इसका उल्टा। <strong>हिंद महासागर द्विध्रुव</strong>: धनात्मक IOD (पश्चिमी हिंद महासागर गर्म) भारतीय मानसून के लिए सहायक होता है।</li>
+</ul></div></section><section class="pair" id="s6"><div class="l-en"><h2>Oceans</h2>
+<ul>
+<li>Relief: continental shelf → slope → abyssal plain → trenches. Deepest point: <strong>Challenger Deep</strong> in the Mariana Trench.</li>
+<li>Currents: warm currents flow from the equator poleward along the eastern coasts of continents (Gulf Stream, Kuroshio, Brazil); cold currents flow along western coasts (Labrador, California, Humboldt or Peru, Benguela, Canaries). The meeting of warm and cold water makes rich fishing grounds (Grand Banks off Newfoundland).</li>
+<li><strong>Salinity</strong> average about 35 parts per thousand; highest in enclosed seas in hot, dry areas (Dead Sea; Red Sea among open seas); lowest near river mouths and polar seas (Baltic).</li>
+<li><strong>Tides</strong>: spring tides at new and full moon (Sun, Moon and Earth in line); neap tides at quarter moons. The Bay of Fundy (Canada) has the world's highest tidal range.</li>
+<li><strong>Coral reefs</strong> need warm (about 20–30°C), clear, shallow, salty water: fringing, barrier (Great Barrier Reef) and atolls (Lakshadweep).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>महासागर</h2>
+<ul>
+<li>उच्चावच: महाद्वीपीय मग्नतट → ढाल → नितल मैदान → गर्त। सबसे गहरा बिंदु: मारियाना गर्त का <strong>चैलेंजर डीप</strong>।</li>
+<li>धाराएँ: गर्म धाराएँ भूमध्य रेखा से ध्रुवों की ओर महाद्वीपों के पूर्वी तटों के साथ बहती हैं (गल्फ़ स्ट्रीम, कुरोशियो, ब्राज़ील); ठंडी धाराएँ पश्चिमी तटों के साथ (लैब्राडोर, कैलिफ़ोर्निया, हम्बोल्ट या पेरू, बेंगुएला, कैनरी)। गर्म और ठंडे जल के मिलन से समृद्ध मत्स्य क्षेत्र बनते हैं (न्यूफ़ाउंडलैंड के पास ग्रैंड बैंक्स)।</li>
+<li><strong>लवणता</strong> औसतन लगभग 35 भाग प्रति हज़ार; गर्म, शुष्क क्षेत्रों के घिरे जलाशयों में सबसे अधिक (मृत सागर; खुले समुद्रों में लाल सागर); नदी मुहानों और ध्रुवीय समुद्रों के पास सबसे कम (बाल्टिक)।</li>
+<li><strong>ज्वार</strong>: अमावस्या और पूर्णिमा पर दीर्घ ज्वार (सूर्य, चंद्रमा और पृथ्वी एक रेखा में); अष्टमी पर लघु ज्वार। फ़ंडी की खाड़ी (कनाडा) में विश्व का सबसे अधिक ज्वारीय परास है।</li>
+<li><strong>प्रवाल भित्तियों</strong> को गर्म (लगभग 20–30°C), स्वच्छ, उथला और लवणीय जल चाहिए: तटीय, अवरोधक (ग्रेट बैरियर रीफ़) और एटॉल (लक्षद्वीप)।</li>
+</ul></div></section><section class="pair" id="s7"><div class="l-en"><h2>World map facts</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Strait</th>
+<th>Connects or separates</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Malacca</td>
+<td>Andaman Sea and South China Sea (Malaysia and Indonesia)</td>
+</tr>
+<tr>
+<td>Hormuz</td>
+<td>Persian Gulf and Gulf of Oman</td>
+</tr>
+<tr>
+<td>Bab-el-Mandeb</td>
+<td>Red Sea and Gulf of Aden</td>
+</tr>
+<tr>
+<td>Bosporus and Dardanelles</td>
+<td>Black Sea, Sea of Marmara and Aegean Sea (Turkey)</td>
+</tr>
+<tr>
+<td>Gibraltar</td>
+<td>Mediterranean and Atlantic (Spain and Morocco)</td>
+</tr>
+<tr>
+<td>Palk Strait</td>
+<td>India and Sri Lanka</td>
+</tr>
+<tr>
+<td>Bering</td>
+<td>Asia and North America</td>
+</tr>
+<tr>
+<td>Dover</td>
+<td>English Channel and North Sea</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Rivers: Nile (longest; flows north into the Mediterranean), Amazon (largest by volume; crosses the equator), Congo (crosses the equator twice), Mississippi-Missouri, Yangtze (Three Gorges Dam), Mekong (six countries), Danube (flows through more national capitals than any other river).</li>
+<li>Landlocked neighbours of India: Nepal, Bhutan and Afghanistan. The world's only doubly landlocked countries are Uzbekistan (Central Asia) and Liechtenstein (Europe).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>विश्व मानचित्र तथ्य</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>जलडमरूमध्य</th>
+<th>जोड़ता या अलग करता है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>मलक्का</td>
+<td>अंडमान सागर और दक्षिण चीन सागर (मलेशिया और इंडोनेशिया)</td>
+</tr>
+<tr>
+<td>होर्मुज़</td>
+<td>फ़ारस की खाड़ी और ओमान की खाड़ी</td>
+</tr>
+<tr>
+<td>बाब-अल-मंदेब</td>
+<td>लाल सागर और अदन की खाड़ी</td>
+</tr>
+<tr>
+<td>बोस्पोरस और डार्डनेल्स</td>
+<td>काला सागर, मरमरा सागर और एजियन सागर (तुर्किये)</td>
+</tr>
+<tr>
+<td>जिब्राल्टर</td>
+<td>भूमध्य सागर और अटलांटिक (स्पेन और मोरक्को)</td>
+</tr>
+<tr>
+<td>पाक जलडमरूमध्य</td>
+<td>भारत और श्रीलंका</td>
+</tr>
+<tr>
+<td>बेरिंग</td>
+<td>एशिया और उत्तरी अमेरिका</td>
+</tr>
+<tr>
+<td>डोवर</td>
+<td>इंग्लिश चैनल और उत्तरी सागर</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>नदियाँ: नील (सबसे लंबी; उत्तर की ओर भूमध्य सागर में गिरती है), अमेज़न (जल-मात्रा में सबसे बड़ी; भूमध्य रेखा पार करती है), कांगो (भूमध्य रेखा को दो बार पार करती है), मिसिसिपी-मिसौरी, यांग्त्ज़ी (थ्री गॉर्जेस बाँध), मेकांग (छह देश), डेन्यूब (किसी भी अन्य नदी से अधिक राष्ट्रीय राजधानियों से होकर बहती है)।</li>
+<li>भारत के स्थलरुद्ध पड़ोसी: नेपाल, भूटान और अफ़ग़ानिस्तान। विश्व के केवल दो दोहरे स्थलरुद्ध देश हैं: उज़्बेकिस्तान (मध्य एशिया) और लिकटेंस्टाइन (यूरोप)।</li>
+</ul></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
