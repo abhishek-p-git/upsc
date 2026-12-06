@@ -257,7 +257,7 @@ else if(s&&!s.done){if(b)b.classList.add('half');if(t)t.textContent='· in progr
 
 
 def folder_index(f, tests, notes_by_subject, months=None, live_note=''):
-    rows = ''.join(test_row(t, '', ('../' + notes_by_subject[t['subject']]) if t['subject'] in notes_by_subject and f['kind'] in ('gs', 'csat') else None) for t in tests)
+    rows = ''.join(test_row(t, '', ('../' + notes_by_subject[t['subject']]) if t['subject'] in notes_by_subject and f['kind'] in ('gs', 'csat', 'ca') else None) for t in tests)
     if f['kind'] == 'live':
         by_month = collections.OrderedDict()
         for t in sorted(tests, key=lambda x: x.get('date', ''), reverse=True):
@@ -456,13 +456,16 @@ def parse_updates(md):
     return out
 
 
+GROUP_HI = {'GS Paper I': 'सामान्य अध्ययन प्रश्नपत्र I', 'Current affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT (प्रश्नपत्र II)'}
+
+
 def notes_index(note_list):
     groups = collections.OrderedDict()
     for n in note_list:
         groups.setdefault(n['group'], []).append(n)
     body = ''
     for g, ns in groups.items():
-        body += f'<section class="sec"><h2>{E(g)}</h2><div class="nl">' + ''.join(
+        body += f'<section class="sec"><h2>{bih(g, GROUP_HI.get(g, ""))}</h2><div class="nl">' + ''.join(
             f'<a href="{n["id"]}.html"><b>{bih(n["title"], n["title_hi"])}</b><span class="d l-en">{E(n["desc"])}</span>'
             f'<span class="d l-hi sub">{E(n["desc_hi"])}</span></a>' for n in ns) + '</div></section>'
     html_ = ('<main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
@@ -526,7 +529,7 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats):
             continue
         gs_rows += f'<div class="tl-g">{E(sub)}</div>' + ''.join(
             test_row(t, 'other-questions/', notes_by_subject.get(sub)) for t in ts)
-    ca_rows = ''.join(test_row(t, 'current-affairs-questions/') for t in by.get('ca', {'tests': []})['tests'])
+    ca_rows = ''.join(test_row(t, 'current-affairs-questions/', notes_by_subject.get('Current Affairs')) for t in by.get('ca', {'tests': []})['tests'])
     live = sorted(by.get('live', {'tests': []})['tests'], key=lambda t: t.get('date', ''), reverse=True)
     live_rows = ''.join(test_row(t, 'ca-live/') for t in live[:4])
     if not live_rows:

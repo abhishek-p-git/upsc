@@ -4,7 +4,7 @@ title: Science and Technology: short notes and mind maps
 title_hi: विज्ञान और प्रौद्योगिकी: संक्षिप्त नोट्स और माइंड मैप
 desc: Space and ISRO, nuclear energy, biotechnology, health and diseases, defence technology, digital and AI, everyday science, and S&T in the news for 2025–26.
 desc_hi: अंतरिक्ष और इसरो, परमाणु ऊर्जा, जैव प्रौद्योगिकी, स्वास्थ्य और रोग, रक्षा प्रौद्योगिकी, डिजिटल और AI, दैनिक विज्ञान, और 2025–26 की S&T ख़बरें।
-subject: Science & Tech
+subject: Science & Technology
 group: GS Paper I
 order: 9
 ---
