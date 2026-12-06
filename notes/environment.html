@@ -1,0 +1,632 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Environment and Ecology: short notes and mind maps</title><meta name="description" content="Ecology basics, biodiversity, protected areas and laws, international conventions, climate change and India&#x27;s commitments, pollution and waste rules, species."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQ &amp; NCERT</span><span class="l-hi">PYQ और NCERT</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div><h1><span class="l-en">Environment and Ecology: short notes and mind maps</span><span class="l-hi sub">पर्यावरण और पारिस्थितिकी: संक्षिप्त नोट्स और माइंड मैप</span></h1><p class="lede"><span class="l-en">Ecology basics, biodiversity, protected areas and laws, international conventions, climate change and India&#x27;s commitments, pollution and waste rules, species.</span><span class="l-hi sub">पारिस्थितिकी की मूल बातें, जैव विविधता, संरक्षित क्षेत्र और कानून, अंतरराष्ट्रीय अभिसमय, जलवायु परिवर्तन और भारत की प्रतिबद्धताएँ, प्रदूषण और अपशिष्ट नियम, प्रजातियाँ।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/environment-01.html"><span class="l-en">Practise: Environment Test 01</span><span class="l-hi sub">अभ्यास: पर्यावरण टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Ecology basics</span><span class="l-hi">पारिस्थितिकी की मूल बातें</span></a></li><li><a href="#s1"><span class="l-en">Biodiversity and hotspots</span><span class="l-hi">जैव विविधता और हॉटस्पॉट</span></a></li><li><a href="#s2"><span class="l-en">Protected areas and Indian laws</span><span class="l-hi">संरक्षित क्षेत्र और भारतीय कानून</span></a></li><li><a href="#s3"><span class="l-en">International conventions</span><span class="l-hi">अंतरराष्ट्रीय अभिसमय</span></a></li><li><a href="#s4"><span class="l-en">Climate change and India&#x27;s commitments</span><span class="l-hi">जलवायु परिवर्तन और भारत की प्रतिबद्धताएँ</span></a></li><li><a href="#s5"><span class="l-en">Pollution and standards</span><span class="l-hi">प्रदूषण और मानक</span></a></li><li><a href="#s6"><span class="l-en">Waste rules</span><span class="l-hi">अपशिष्ट नियम</span></a></li><li><a href="#s7"><span class="l-en">Species and places: patterns UPSC uses</span><span class="l-hi">प्रजातियाँ और स्थान: UPSC के प्रश्न-पैटर्न</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Ecology basics</h2>
+<ul>
+<li>Energy flows one way (sun → producers → consumers, about <strong>10%</strong> passed on at each step, Lindeman's law); nutrients cycle. Decomposers (bacteria, fungi) are heterotrophs.</li>
+<li>Pyramids: energy always upright; biomass can be inverted in water (phytoplankton); numbers can be inverted (one tree, many insects).</li>
+<li>Interactions: mutualism (lichen; mycorrhiza), commensalism (orchid on a tree), parasitism (Cuscuta), amensalism (Penicillium on bacteria), competition (Gause's exclusion principle), predation.</li>
+<li><strong>Keystone</strong> species have a large effect relative to numbers (sea otter, tiger); <strong>flagship</strong> species draw public support (tiger, panda); <strong>indicator</strong> species show environmental health (lichens for SO2); <strong>umbrella</strong> species protect many others through their habitat needs.</li>
+<li>Succession: pioneer (lichens on rock) → climax community. <strong>Ecotone</strong>: transition zone with high diversity (edge effect). <strong>Biomagnification</strong>: persistent, fat-soluble toxins (DDT, mercury) concentrate up food chains. <strong>Eutrophication</strong>: nutrient run-off → algal blooms → oxygen depletion.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>पारिस्थितिकी की मूल बातें</h2>
+<ul>
+<li>ऊर्जा एक दिशा में बहती है (सूर्य → उत्पादक → उपभोक्ता, हर चरण पर लगभग <strong>10%</strong> आगे जाती है, लिंडेमान नियम); पोषक तत्वों का चक्रण होता है। अपघटक (जीवाणु, कवक) परपोषी हैं।</li>
+<li>पिरामिड: ऊर्जा का सदैव सीधा; जलीय पारितंत्र में जैवभार का उल्टा हो सकता है (पादपप्लवक); संख्या का उल्टा हो सकता है (एक वृक्ष, अनेक कीट)।</li>
+<li>अंतःक्रियाएँ: सहोपकारिता (लाइकेन; माइकोराइज़ा), सहभोजिता (पेड़ पर ऑर्किड), परजीविता (अमरबेल), अमेन्सैलिज़्म (जीवाणुओं पर पेनिसिलियम), प्रतिस्पर्धा (गॉस का अपवर्जन सिद्धांत), परभक्षण।</li>
+<li><strong>कीस्टोन</strong> प्रजातियों का संख्या की तुलना में बड़ा प्रभाव (समुद्री ऊदबिलाव, बाघ); <strong>फ़्लैगशिप</strong> प्रजातियाँ जनसमर्थन जुटाती हैं (बाघ, पांडा); <strong>सूचक</strong> प्रजातियाँ पर्यावरण का स्वास्थ्य दर्शाती हैं (SO2 के लिए लाइकेन); <strong>अम्ब्रेला</strong> प्रजातियाँ अपने आवास की आवश्यकता से अनेक अन्य की रक्षा करती हैं।</li>
+<li>अनुक्रमण: अग्रणी (चट्टान पर लाइकेन) → चरम समुदाय। <strong>इकोटोन</strong>: अधिक विविधता वाला संक्रमण क्षेत्र (कोर प्रभाव)। <strong>जैव आवर्धन</strong>: स्थायी, वसा-घुलनशील विष (DDT, पारा) खाद्य शृंखला में ऊपर सांद्रित होते हैं। <strong>सुपोषण</strong>: पोषक बहाव → शैवाल प्रस्फुटन → ऑक्सीजन की कमी।</li>
+</ul></div></section><section class="pair" id="s1"><div class="l-en"><h2>Biodiversity and hotspots</h2>
+<ul>
+<li>India: one of <strong>17 megadiverse countries</strong>; about 2.4% of world land, 7–8% of recorded species; <strong>4 of the 36 hotspots</strong> (Himalaya, Indo-Burma, Western Ghats and Sri Lanka, Sundaland via the Nicobars); 10 biogeographic zones.</li>
+<li>Hotspot criteria (Norman Myers; Conservation International): at least <strong>1,500 endemic vascular plants</strong> and at least <strong>70% of original habitat lost</strong>.</li>
+<li><strong>IUCN Red List</strong> threatened categories: Critically Endangered, Endangered, Vulnerable. Critically Endangered examples: Great Indian Bustard, gharial, Malabar civet, white-rumped and Indian vultures, Jerdon's courser, hangul.</li>
+<li>Conservation: in situ (national parks, sanctuaries, biosphere reserves, sacred groves) and ex situ (zoos, seed banks such as the National Gene Bank at NBPGR New Delhi, cryopreservation). Vulture decline was traced to veterinary <strong>diclofenac</strong> (banned 2006).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>जैव विविधता और हॉटस्पॉट</h2>
+<ul>
+<li>भारत: <strong>17 महाविविध देशों</strong> में से एक; विश्व भूमि का लगभग 2.4%, अभिलिखित प्रजातियों का 7–8%; <strong>36 में से 4 हॉटस्पॉट</strong> (हिमालय, इंडो-बर्मा, पश्चिमी घाट और श्रीलंका, निकोबार के माध्यम से सुंडालैंड); 10 जैव-भौगोलिक क्षेत्र।</li>
+<li>हॉटस्पॉट के मानदंड (नॉर्मन मायर्स; कंज़र्वेशन इंटरनेशनल): कम से कम <strong>1,500 स्थानिक संवहनी पौधे</strong> और मूल आवास का कम से कम <strong>70% नष्ट</strong>।</li>
+<li><strong>IUCN रेड लिस्ट</strong> की संकटग्रस्त श्रेणियाँ: गंभीर रूप से संकटग्रस्त, संकटग्रस्त, सुभेद्य। गंभीर रूप से संकटग्रस्त के उदाहरण: ग्रेट इंडियन बस्टर्ड, घड़ियाल, मालाबार सिवेट, सफ़ेद-पीठ और भारतीय गिद्ध, जर्डन कोर्सर, हंगुल।</li>
+<li>संरक्षण: स्व-स्थाने (राष्ट्रीय उद्यान, अभयारण्य, जैवमंडल आरक्षित क्षेत्र, पवित्र उपवन) और बाह्य-स्थाने (चिड़ियाघर, नई दिल्ली में NBPGR का राष्ट्रीय जीन बैंक जैसे बीज बैंक, क्रायोप्रिज़र्वेशन)। गिद्धों की गिरावट पशु-चिकित्सा में <strong>डाइक्लोफ़ेनाक</strong> से जुड़ी पाई गई (2006 में प्रतिबंधित)।</li>
+</ul></div></section><section class="pair" id="s2"><div class="l-en"><h2>Protected areas and Indian laws</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Category or law</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>National park</td>
+<td>Declared by state (or Centre) notification under the WPA; no grazing, no private rights</td>
+</tr>
+<tr>
+<td>Wildlife sanctuary</td>
+<td>Some activities and rights may be allowed</td>
+</tr>
+<tr>
+<td>Conservation and community reserves</td>
+<td>Added in 2002–03</td>
+</tr>
+<tr>
+<td>Tiger reserves</td>
+<td>NTCA (statutory 2006); Project Tiger 1973 with 9 reserves; India has about 75% of wild tigers</td>
+</tr>
+<tr>
+<td>Biosphere reserves</td>
+<td>UNESCO MAB (1971); core, buffer and transition zones; India has 18</td>
+</tr>
+<tr>
+<td>Eco-sensitive zones</td>
+<td>Notified under the EPA 1986; up to about 10 km around protected areas</td>
+</tr>
+<tr>
+<td>Wildlife (Protection) Act, 1972</td>
+<td>2022 amendment: four schedules (I, II animals; III plants; IV CITES specimens)</td>
+</tr>
+<tr>
+<td>Environment (Protection) Act, 1986</td>
+<td>After Bhopal; umbrella law; EIA, CRZ, waste rules issued under it</td>
+</tr>
+<tr>
+<td>Forest (Conservation) Act, 1980</td>
+<td>Renamed Van (Sanrakshan Evam Samvardhan) Adhiniyam by the 2023 amendment</td>
+</tr>
+<tr>
+<td>Biological Diversity Act, 2002</td>
+<td>NBA in Chennai; Biodiversity Management Committees keep People's Biodiversity Registers; amended 2023</td>
+</tr>
+<tr>
+<td>Forest Rights Act, 2006</td>
+<td>Gram sabha starts the process; nodal Ministry of Tribal Affairs</td>
+</tr>
+<tr>
+<td>National Green Tribunal Act, 2010</td>
+<td>Principal bench New Delhi; appeals to the Supreme Court within 90 days</td>
+</tr>
+<tr>
+<td>CAMPA Act, 2016</td>
+<td>90% of funds to states, 10% to the Centre</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>संरक्षित क्षेत्र और भारतीय कानून</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>श्रेणी या कानून</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>राष्ट्रीय उद्यान</td>
+<td>WPA के अंतर्गत राज्य (या केंद्र) की अधिसूचना से घोषित; चराई नहीं, निजी अधिकार नहीं</td>
+</tr>
+<tr>
+<td>वन्यजीव अभयारण्य</td>
+<td>कुछ गतिविधियों और अधिकारों की अनुमति हो सकती है</td>
+</tr>
+<tr>
+<td>संरक्षण और सामुदायिक आरक्षित क्षेत्र</td>
+<td>2002–03 में जोड़े गए</td>
+</tr>
+<tr>
+<td>बाघ अभयारण्य</td>
+<td>NTCA (2006 से सांविधिक); 1973 में 9 अभयारण्यों से प्रोजेक्ट टाइगर; विश्व के लगभग 75% जंगली बाघ भारत में</td>
+</tr>
+<tr>
+<td>जैवमंडल आरक्षित क्षेत्र</td>
+<td>यूनेस्को MAB (1971); कोर, बफ़र और संक्रमण क्षेत्र; भारत में 18</td>
+</tr>
+<tr>
+<td>पर्यावरण-संवेदी क्षेत्र</td>
+<td>EPA 1986 के अंतर्गत अधिसूचित; संरक्षित क्षेत्रों के आसपास लगभग 10 किमी तक</td>
+</tr>
+<tr>
+<td>वन्यजीव (संरक्षण) अधिनियम, 1972</td>
+<td>2022 संशोधन: चार अनुसूचियाँ (I, II जंतु; III पौधे; IV CITES नमूने)</td>
+</tr>
+<tr>
+<td>पर्यावरण (संरक्षण) अधिनियम, 1986</td>
+<td>भोपाल के बाद; व्यापक कानून; EIA, CRZ, अपशिष्ट नियम इसी के अंतर्गत</td>
+</tr>
+<tr>
+<td>वन (संरक्षण) अधिनियम, 1980</td>
+<td>2023 के संशोधन से नाम वन (संरक्षण एवं संवर्धन) अधिनियम</td>
+</tr>
+<tr>
+<td>जैविक विविधता अधिनियम, 2002</td>
+<td>NBA चेन्नई में; जैव विविधता प्रबंधन समितियाँ लोक जैव विविधता रजिस्टर रखती हैं; 2023 में संशोधित</td>
+</tr>
+<tr>
+<td>वन अधिकार अधिनियम, 2006</td>
+<td>प्रक्रिया ग्राम सभा शुरू करती है; नोडल जनजातीय कार्य मंत्रालय</td>
+</tr>
+<tr>
+<td>राष्ट्रीय हरित अधिकरण अधिनियम, 2010</td>
+<td>प्रधान पीठ नई दिल्ली; 90 दिनों में सर्वोच्च न्यायालय में अपील</td>
+</tr>
+<tr>
+<td>CAMPA अधिनियम, 2016</td>
+<td>90% धन राज्यों को, 10% केंद्र को</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s3"><div class="l-en"><h2>International conventions</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Convention</th>
+<th>Subject</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ramsar (1971)</td>
+<td>Wetlands</td>
+<td>Outside the UN system; Chilika and Keoladeo first Indian sites (1981); Montreux Record for threatened sites</td>
+</tr>
+<tr>
+<td>CITES (1973)</td>
+<td>Trade in endangered species</td>
+<td>Appendix I no commercial trade; Secretariat Geneva (UNEP)</td>
+</tr>
+<tr>
+<td>CMS (Bonn, 1979)</td>
+<td>Migratory species</td>
+<td>COP13 Gandhinagar 2020</td>
+</tr>
+<tr>
+<td>Vienna (1985) and Montreal Protocol (1987)</td>
+<td>Ozone-depleting substances</td>
+<td>Kigali Amendment (2016) phases down HFCs; India freezes in 2028, 85% cut by 2047</td>
+</tr>
+<tr>
+<td>Basel (1989)</td>
+<td>Hazardous waste movement</td>
+<td>With Rotterdam (prior informed consent) and Stockholm (POPs): joint secretariat</td>
+</tr>
+<tr>
+<td>UNFCCC (1992)</td>
+<td>Climate change</td>
+<td>Kyoto Protocol (1997); Paris Agreement (2015)</td>
+</tr>
+<tr>
+<td>CBD (1992)</td>
+<td>Biodiversity</td>
+<td>Cartagena (biosafety), Nagoya (access and benefit-sharing), Kunming-Montreal framework (30 by 30)</td>
+</tr>
+<tr>
+<td>UNCCD (1994)</td>
+<td>Desertification</td>
+<td>India hosted COP14 (2019); secretariat Bonn</td>
+</tr>
+<tr>
+<td>Minamata (2013)</td>
+<td>Mercury</td>
+<td>Named after Japanese mercury poisoning</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>अंतरराष्ट्रीय अभिसमय</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>अभिसमय</th>
+<th>विषय</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>रामसर (1971)</td>
+<td>आर्द्रभूमियाँ</td>
+<td>संयुक्त राष्ट्र प्रणाली से बाहर; चिल्का और केवलादेव पहले भारतीय स्थल (1981); संकटग्रस्त स्थलों के लिए मॉन्ट्रो रिकॉर्ड</td>
+</tr>
+<tr>
+<td>CITES (1973)</td>
+<td>संकटग्रस्त प्रजातियों का व्यापार</td>
+<td>परिशिष्ट I में वाणिज्यिक व्यापार नहीं; सचिवालय जिनेवा (UNEP)</td>
+</tr>
+<tr>
+<td>CMS (बॉन, 1979)</td>
+<td>प्रवासी प्रजातियाँ</td>
+<td>COP13 गांधीनगर 2020</td>
+</tr>
+<tr>
+<td>वियना (1985) और मॉन्ट्रियल प्रोटोकॉल (1987)</td>
+<td>ओज़ोन-क्षयकारी पदार्थ</td>
+<td>किगाली संशोधन (2016) HFC घटाता है; भारत 2028 में स्थिर करेगा, 2047 तक 85% कटौती</td>
+</tr>
+<tr>
+<td>बेसल (1989)</td>
+<td>ख़तरनाक कचरे की आवाजाही</td>
+<td>रॉटरडैम (पूर्व सूचित सहमति) और स्टॉकहोम (POP) के साथ संयुक्त सचिवालय</td>
+</tr>
+<tr>
+<td>UNFCCC (1992)</td>
+<td>जलवायु परिवर्तन</td>
+<td>क्योटो प्रोटोकॉल (1997); पेरिस समझौता (2015)</td>
+</tr>
+<tr>
+<td>CBD (1992)</td>
+<td>जैव विविधता</td>
+<td>कार्टाजेना (जैव सुरक्षा), नागोया (पहुँच और लाभ-साझेदारी), कुनमिंग-मॉन्ट्रियल ढाँचा (30 बाय 30)</td>
+</tr>
+<tr>
+<td>UNCCD (1994)</td>
+<td>मरुस्थलीकरण</td>
+<td>भारत ने COP14 (2019) की मेज़बानी की; सचिवालय बॉन</td>
+</tr>
+<tr>
+<td>मिनामाता (2013)</td>
+<td>पारा</td>
+<td>जापान की पारा विषाक्तता के नाम पर</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s4"><div class="l-en"><h2>Climate change and India's commitments</h2>
+<ul>
+<li>Greenhouse gases: CO2 (largest contributor), methane (paddy, livestock; short-lived but potent), nitrous oxide (fertilisers), HFCs, SF6 (highest GWP). <strong>Black carbon</strong> is a short-lived particulate pollutant that darkens ice.</li>
+<li><strong>India's updated NDC (2022)</strong>: cut emissions intensity of GDP by 45% by 2030 from 2005 levels; 50% of installed power capacity from non-fossil sources by 2030 (reached in 2025); additional carbon sink of 2.5–3 billion tonnes CO2-equivalent. <strong>Net zero by 2070</strong> (announced at COP26, Glasgow).</li>
+<li><strong>NAPCC (2008)</strong>, eight missions: Solar, Enhanced Energy Efficiency, Sustainable Habitat, Water, Himalayan Ecosystem, Green India, Sustainable Agriculture, Strategic Knowledge.</li>
+<li>Other initiatives: <strong>Mission LiFE</strong> (2021), <strong>Green Credit Programme</strong> (2023, voluntary, ICFRE administrator), <strong>Carbon Credit Trading Scheme</strong> (2023), <strong>International Solar Alliance</strong> (launched 2015 with France; HQ Gurugram), <strong>National Green Hydrogen Mission</strong> (2023), <strong>MISHTI</strong> (mangroves), <strong>Amrit Dharohar</strong> (Ramsar sites), <strong>Nagar Van Yojana</strong> (urban forests).</li>
+<li>COP milestones: COP26 Glasgow (2021), COP27 Sharm el-Sheikh (Loss and Damage fund agreed), COP28 Dubai (first global stocktake; fund operationalised), COP29 Baku (new finance goal), COP30 Belém, Brazil (2025).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>जलवायु परिवर्तन और भारत की प्रतिबद्धताएँ</h2>
+<ul>
+<li>ग्रीनहाउस गैसें: CO2 (सबसे बड़ा योगदान), मीथेन (धान, पशुधन; अल्पजीवी पर शक्तिशाली), नाइट्रस ऑक्साइड (उर्वरक), HFC, SF6 (सबसे अधिक GWP)। <strong>ब्लैक कार्बन</strong> एक अल्पजीवी कणीय प्रदूषक है जो बर्फ़ को काला करता है।</li>
+<li><strong>भारत का अद्यतन NDC (2022)</strong>: 2030 तक GDP की उत्सर्जन तीव्रता 2005 के स्तर से 45% घटाना; 2030 तक स्थापित विद्युत क्षमता का 50% ग़ैर-जीवाश्म स्रोतों से (2025 में प्राप्त); 2.5–3 अरब टन CO2-समतुल्य का अतिरिक्त कार्बन सिंक। <strong>2070 तक नेट ज़ीरो</strong> (ग्लासगो में COP26 पर घोषित)।</li>
+<li><strong>NAPCC (2008)</strong>, आठ मिशन: सौर, संवर्धित ऊर्जा दक्षता, सतत आवास, जल, हिमालयी पारितंत्र, हरित भारत, सतत कृषि, रणनीतिक ज्ञान।</li>
+<li>अन्य पहलें: <strong>मिशन LiFE</strong> (2021), <strong>ग्रीन क्रेडिट कार्यक्रम</strong> (2023, स्वैच्छिक, प्रशासक ICFRE), <strong>कार्बन क्रेडिट ट्रेडिंग योजना</strong> (2023), <strong>अंतरराष्ट्रीय सौर गठबंधन</strong> (2015 में फ़्रांस के साथ शुरू; मुख्यालय गुरुग्राम), <strong>राष्ट्रीय हरित हाइड्रोजन मिशन</strong> (2023), <strong>मिष्टी</strong> (मैंग्रोव), <strong>अमृत धरोहर</strong> (रामसर स्थल), <strong>नगर वन योजना</strong> (नगरीय वन)।</li>
+<li>COP के पड़ाव: COP26 ग्लासगो (2021), COP27 शर्म अल-शेख़ (हानि और क्षति कोष पर सहमति), COP28 दुबई (पहला वैश्विक स्टॉकटेक; कोष क्रियाशील), COP29 बाकू (नया वित्त लक्ष्य), COP30 बेलेम, ब्राज़ील (2025)।</li>
+</ul></div></section><section class="pair" id="s5"><div class="l-en"><h2>Pollution and standards</h2>
+<ul>
+<li><strong>NAAQS (2009)</strong>: 12 pollutants (PM10, PM2.5, SO2, NO2, CO, O3, NH3, lead, benzene, benzo(a)pyrene, arsenic, nickel). Annual PM2.5 standard <strong>40 µg/m³</strong> vs WHO guideline <strong>5 µg/m³</strong> (2021).</li>
+<li><strong>National AQI (2014)</strong>: eight pollutants, six categories (Good to Severe). <strong>NCAP (2019)</strong> for city air quality; <strong>GRAP</strong> in Delhi-NCR enforced by the Commission for Air Quality Management.</li>
+<li>Water: high <strong>BOD</strong> means organic pollution; COD is usually higher than BOD; arsenic in the Ganga–Brahmaputra plains; fluoride causes fluorosis; nitrate causes blue baby syndrome.</li>
+<li>Diseases: Minamata (mercury), Itai-itai (cadmium), blackfoot (arsenic).</li>
+<li><strong>Bharat Stage VI</strong> from 1 April 2020 (skipped BS-V); sulphur 10 ppm. Noise limits (daytime): industrial 75, commercial 65, residential 55, silence zone 50 dB(A).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>प्रदूषण और मानक</h2>
+<ul>
+<li><strong>NAAQS (2009)</strong>: 12 प्रदूषक (PM10, PM2.5, SO2, NO2, CO, O3, NH3, सीसा, बेंज़ीन, बेंज़ो(a)पाइरीन, आर्सेनिक, निकेल)। वार्षिक PM2.5 मानक <strong>40 µg/m³</strong> बनाम WHO दिशानिर्देश <strong>5 µg/m³</strong> (2021)।</li>
+<li><strong>राष्ट्रीय AQI (2014)</strong>: आठ प्रदूषक, छह श्रेणियाँ (अच्छा से गंभीर)। शहरों की वायु गुणवत्ता के लिए <strong>NCAP (2019)</strong>; दिल्ली-NCR में <strong>GRAP</strong>, वायु गुणवत्ता प्रबंधन आयोग द्वारा लागू।</li>
+<li>जल: ऊँचा <strong>BOD</strong> कार्बनिक प्रदूषण दर्शाता है; COD प्रायः BOD से अधिक; गंगा–ब्रह्मपुत्र मैदानों में आर्सेनिक; फ़्लोराइड से फ़्लोरोसिस; नाइट्रेट से ब्लू बेबी सिंड्रोम।</li>
+<li>रोग: मिनामाता (पारा), इटाई-इटाई (कैडमियम), ब्लैकफ़ुट (आर्सेनिक)।</li>
+<li><strong>भारत स्टेज VI</strong> 1 अप्रैल 2020 से (BS-V छोड़ा); सल्फ़र 10 ppm। ध्वनि सीमाएँ (दिन): औद्योगिक 75, वाणिज्यिक 65, आवासीय 55, शांत क्षेत्र 50 dB(A)।</li>
+</ul></div></section><section class="pair" id="s6"><div class="l-en"><h2>Waste rules</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Key points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Plastic Waste Management (amended)</td>
+<td>Identified single-use items banned from 1 July 2022; carry bags at least 120 microns; EPR for producers, importers and brand owners</td>
+</tr>
+<tr>
+<td>E-Waste (Management) Rules, 2022</td>
+<td>In force April 2023; tradable EPR certificates; cover solar PV panels</td>
+</tr>
+<tr>
+<td>Bio-Medical Waste Rules, 2016</td>
+<td>Colour codes: yellow (anatomical, soiled), red (contaminated recyclable plastic), white translucent (sharps), blue (glass, metallic implants)</td>
+</tr>
+<tr>
+<td>Battery Waste Management Rules, 2022</td>
+<td>EPR for all battery types, including EV batteries</td>
+</tr>
+<tr>
+<td>Hong Kong Convention</td>
+<td>Ship recycling (IMO); India's Recycling of Ships Act, 2019; Alang in Gujarat</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>अपशिष्ट नियम</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>नियम</th>
+<th>मुख्य बिंदु</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>प्लास्टिक अपशिष्ट प्रबंधन (संशोधित)</td>
+<td>चिह्नित एकल-उपयोग वस्तुओं पर 1 जुलाई 2022 से प्रतिबंध; कैरी बैग कम से कम 120 माइक्रोन; उत्पादकों, आयातकों और ब्रांड मालिकों के लिए EPR</td>
+</tr>
+<tr>
+<td>ई-अपशिष्ट (प्रबंधन) नियम, 2022</td>
+<td>अप्रैल 2023 से लागू; व्यापार योग्य EPR प्रमाणपत्र; सौर PV पैनल शामिल</td>
+</tr>
+<tr>
+<td>जैव-चिकित्सा अपशिष्ट नियम, 2016</td>
+<td>रंग कोड: पीला (शारीरिक, दूषित), लाल (दूषित पुनर्चक्रण योग्य प्लास्टिक), सफ़ेद पारभासी (नुकीले), नीला (काँच, धात्विक प्रत्यारोपण)</td>
+</tr>
+<tr>
+<td>बैटरी अपशिष्ट प्रबंधन नियम, 2022</td>
+<td>EV बैटरियों सहित सभी प्रकार की बैटरियों के लिए EPR</td>
+</tr>
+<tr>
+<td>हांगकांग अभिसमय</td>
+<td>जहाज़ पुनर्चक्रण (IMO); भारत का जहाज़ पुनर्चक्रण अधिनियम, 2019; गुजरात में अलंग</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s7"><div class="l-en"><h2>Species and places: patterns UPSC uses</h2>
+<div class="mm" role="tree"><span class="node root">Species questions</span><ul><li><span class="node d1">Habitat</span><ul><li><span class="node d2">Nilgiri tahr: Western Ghats (Eravikulam)</span></li><li><span class="node d2">Sangai: Keibul Lamjao (Manipur)</span></li><li><span class="node d2">Hangul: Dachigam (J&amp;K)</span></li><li><span class="node d2">Indian wild ass: Little Rann of Kutch</span></li><li><span class="node d2">Gharial: Chambal</span></li><li><span class="node d2">Red panda: Eastern Himalaya</span></li></ul></li><li><span class="node d1">Status and law</span><ul><li><span class="node d2">IUCN category</span></li><li><span class="node d2">WPA Schedule I</span></li><li><span class="node d2">CITES appendix</span></li></ul></li><li><span class="node d1">Behaviour</span><ul><li><span class="node d2">Olive Ridley mass nesting (arribada) at Gahirmatha, Rushikulya</span></li><li><span class="node d2">Gangetic dolphin: nearly blind, echolocation</span></li></ul></li><li><span class="node d1">Conservation projects</span><ul><li><span class="node d2">Project Cheetah: Kuno (2022), Gandhi Sagar (2025)</span></li><li><span class="node d2">Project Elephant 1992</span></li></ul></li></ul></div>
+<ul>
+<li>Common traps: confusing <strong>national parks</strong> with states (Bandhavgarh is in MP; Namdapha in Arunachal), CITES appendices, and which laws a body works under (NBWL under the WPA; ESZs under the EPA).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>प्रजातियाँ और स्थान: UPSC के प्रश्न-पैटर्न</h2>
+<div class="mm" role="tree"><span class="node root">प्रजाति संबंधी प्रश्न</span><ul><li><span class="node d1">आवास</span><ul><li><span class="node d2">नीलगिरि तहर: पश्चिमी घाट (एराविकुलम)</span></li><li><span class="node d2">संगाई: केइबुल लामजाओ (मणिपुर)</span></li><li><span class="node d2">हंगुल: दाचीगाम (जम्मू-कश्मीर)</span></li><li><span class="node d2">भारतीय जंगली गधा: लघु कच्छ का रण</span></li><li><span class="node d2">घड़ियाल: चंबल</span></li><li><span class="node d2">लाल पांडा: पूर्वी हिमालय</span></li></ul></li><li><span class="node d1">स्थिति और कानून</span><ul><li><span class="node d2">IUCN श्रेणी</span></li><li><span class="node d2">WPA अनुसूची I</span></li><li><span class="node d2">CITES परिशिष्ट</span></li></ul></li><li><span class="node d1">व्यवहार</span><ul><li><span class="node d2">गहिरमाथा, रुशिकुल्या में ऑलिव रिडले का सामूहिक नीड़न (अरिबाडा)</span></li><li><span class="node d2">गंगा डॉल्फ़िन: लगभग दृष्टिहीन, प्रतिध्वनि-निर्धारण</span></li></ul></li><li><span class="node d1">संरक्षण परियोजनाएँ</span><ul><li><span class="node d2">प्रोजेक्ट चीता: कूनो (2022), गांधी सागर (2025)</span></li><li><span class="node d2">प्रोजेक्ट एलीफ़ेंट 1992</span></li></ul></li></ul></div>
+<ul>
+<li>आम जाल: <strong>राष्ट्रीय उद्यानों</strong> और राज्यों में भ्रम (बांधवगढ़ मध्य प्रदेश में; नमदाफा अरुणाचल में), CITES परिशिष्ट, और कोई निकाय किस कानून के अंतर्गत काम करता है (NBWL WPA के अंतर्गत; ESZ, EPA के अंतर्गत)।</li>
+</ul></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
