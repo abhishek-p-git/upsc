@@ -15,6 +15,7 @@ Two scheduled tasks keep this site current until UPSC Prelims on **Sunday 23 May
    python3 tools/smoke.py <new or changed pages> index.html ca-live/index.html updates.html
    git add -A && git commit -m "<message>" && git pull --rebase && git -c push.negotiate=true push
    ```
+   If `git pull --rebase` stops on a conflict in `data/pages/updates.md` (another run added an entry), keep both entries, newest first, then `git add` the file and `git rebase --continue`. For any other conflict, rebuild with `python3 tools/build.py` after resolving the source files under `data/`, never by hand-editing generated HTML.
    End commit messages with the attribution lines the session provides, if any. If the smoke test cannot run (no browser), say so in the report; the build must still pass.
 
 ## 1. Current affairs live set (every 3 days)
