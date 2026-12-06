@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CSAT Test 01: Full-length Paper II</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html" class=on aria-current=page><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQ &amp; NCERT</span><span class="l-hi">PYQ और NCERT</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"csat-01","title":"CSAT Test 01: Full-length Paper II","title_hi":"","desc":"80 questions in the UPSC pattern: reading comprehension, logical reasoning and analytical ability, basic numeracy and data interpretation.","desc_hi":"","subject":"CSAT","back":"index.html","home":"../index.html","minutes":120,"questions":[{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"In many parts of India, farmers receive electricity for irrigation free of charge or at a flat rate. Because pumping more water costs them nothing extra, they have little reason to use it carefully, and water tables in several districts have fallen by many metres in two decades. Yet withdrawing the subsidy abruptly would hurt small farmers who have no other support. Some states have experimented with paying farmers for every unit of power they save below a fixed quota, so that saving water becomes a source of income rather than a sacrifice.\"\nWhich one of the following is the most logical inference from the passage?","o":["Free electricity is the only cause of falling water tables in India.","All subsidies to farmers should be withdrawn immediately.","Small farmers waste more water than large farmers.","Incentives that reward saving can reduce overuse without taking support away from farmers."],"a":3,"ex":"The passage links free power to overuse of groundwater, warns that abrupt withdrawal would hurt small farmers, and then describes a scheme that pays farmers for saving. The inference that follows is that rewarding savings can curb overuse while keeping support in place.","w":["Wrong: the passage says free power contributes to the problem, not that it is the only cause.","Wrong: the passage argues against abrupt withdrawal.","Wrong: the passage does not compare small and large farmers' water use.","Correct: this is exactly what the experiment described is meant to show."],"id":"csat-01-001"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"In many parts of India, farmers receive electricity for irrigation free of charge or at a flat rate. Because pumping more water costs them nothing extra, they have little reason to use it carefully, and water tables in several districts have fallen by many metres in two decades. Yet withdrawing the subsidy abruptly would hurt small farmers who have no other support. Some states have experimented with paying farmers for every unit of power they save below a fixed quota, so that saving water becomes a source of income rather than a sacrifice.\"\nThe passage is based on which one of the following assumptions?","o":["People respond to the costs and rewards attached to their choices.","Groundwater can be recharged quickly by heavy rainfall.","Farmers do not know that water tables are falling.","Electricity tariffs are decided by the Union Government."],"a":0,"ex":"The argument that free power leads to overuse, and that paying for savings will change behaviour, rests on the assumption that people respond to incentives. None of the other statements is needed for the argument to work.","w":["Correct: the whole argument depends on behaviour changing with costs and rewards.","Wrong: recharge speed is not discussed and is not needed for the argument.","Wrong: the passage blames the lack of incentive, not ignorance.","Wrong: who sets tariffs is irrelevant to the argument."],"id":"csat-01-002"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Antibiotics are often prescribed for illnesses they cannot cure, such as the common cold, which is caused by viruses. Patients sometimes demand them, and doctors with crowded clinics find it quicker to write a prescription than to explain why it is unnecessary. Each needless course gives bacteria another chance to develop resistance. The result is that infections once easily treated are becoming harder and more expensive to cure, and the cost is borne not only by the patient but by everyone who may later catch a resistant infection.\"\nWhich one of the following best reflects the crux of the passage?","o":["Doctors in India are poorly trained in prescribing medicines.","Viral infections are more dangerous than bacterial infections.","Unnecessary use of antibiotics creates a shared public health risk.","Antibiotics should be sold only in government hospitals."],"a":2,"ex":"The passage explains how needless prescriptions speed up resistance and stresses that the harm falls on everyone, not just the patient. Its central idea is that misuse of antibiotics creates a risk for the whole public.","w":["Wrong: the passage cites crowded clinics and patient pressure, not poor training.","Wrong: the passage does not compare the danger of the two kinds of infection.","Correct: this captures both the cause and the shared consequence.","Wrong: no such solution is proposed."],"id":"csat-01-003"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Antibiotics are often prescribed for illnesses they cannot cure, such as the common cold, which is caused by viruses. Patients sometimes demand them, and doctors with crowded clinics find it quicker to write a prescription than to explain why it is unnecessary. Each needless course gives bacteria another chance to develop resistance. The result is that infections once easily treated are becoming harder and more expensive to cure, and the cost is borne not only by the patient but by everyone who may later catch a resistant infection.\"\nAccording to the passage, one reason for needless prescriptions is that:","o":["antibiotics are cheaper than other medicines","explaining why they are unnecessary takes more time than writing a prescription","the common cold is caused by bacteria","resistant infections cannot be treated at all"],"a":1,"ex":"The passage says that doctors in crowded clinics find it quicker to write a prescription than to explain why one is not needed. It also says colds are caused by viruses and that resistant infections are harder and costlier, not impossible, to treat.","w":["Wrong: cost of antibiotics is not mentioned.","Correct: this is stated directly.","Wrong: the passage says the common cold is caused by viruses.","Wrong: the passage says such infections are harder and more expensive to cure, not untreatable."],"id":"csat-01-004"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Cities are often several degrees warmer than the surrounding countryside, especially at night. Concrete, asphalt and dark roofs absorb heat during the day and release it slowly after sunset, while trees and open water, which cool the air, are scarce. During heatwaves this difference can decide whether vulnerable people, such as the elderly and outdoor workers, fall ill. Planting trees along streets, protecting lakes and painting roofs in light colours cost little compared with treating heat-related illness, yet such measures rarely appear in city budgets.\"\nWhich one of the following is the most logical and rational inference from the passage?","o":["Low-cost changes to the urban environment can reduce health risks during heatwaves.","Heatwaves affect only people who live in cities.","Cities should stop using concrete and asphalt.","Outdoor workers should not be allowed to work in summer."],"a":0,"ex":"The passage explains why cities trap heat, notes the health danger during heatwaves, and argues that cheap measures such as trees, lakes and light roofs are cost-effective. The reasonable inference is that such measures can lower the health risk.","w":["Correct: this follows directly from the passage.","Wrong: the passage says cities are hotter, not that only city dwellers are affected.","Wrong: the passage suggests cooling measures, not abandoning building materials.","Wrong: the passage does not suggest banning outdoor work."],"id":"csat-01-005"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Cities are often several degrees warmer than the surrounding countryside, especially at night. Concrete, asphalt and dark roofs absorb heat during the day and release it slowly after sunset, while trees and open water, which cool the air, are scarce. During heatwaves this difference can decide whether vulnerable people, such as the elderly and outdoor workers, fall ill. Planting trees along streets, protecting lakes and painting roofs in light colours cost little compared with treating heat-related illness, yet such measures rarely appear in city budgets.\"\nThe author's main concern in the passage is that:","o":["cooling measures are neglected even though they are cheap and useful","city budgets are too small to deal with heatwaves","rural areas are becoming as hot as cities","light-coloured roofs are more expensive than dark ones"],"a":0,"ex":"The final sentence carries the author's concern: measures that cost little and protect health rarely appear in city budgets. The passage does not say budgets are too small or compare costs of roof colours.","w":["Correct: the author points out that cheap, effective measures are ignored.","Wrong: the size of budgets is not discussed.","Wrong: the passage says rural areas are cooler.","Wrong: the passage says such measures cost little."],"id":"csat-01-006"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Digital public platforms have made it possible to send welfare payments directly into bank accounts and to verify identity in seconds. This has reduced leakages and saved time for millions. But a system that works for most people can still fail some of them: a worker whose fingerprints have worn away, an elderly person without a smartphone, or a village with an unreliable network. When access to food or pensions depends entirely on technology, such failures can mean going without. A good design therefore keeps an offline alternative for those whom the technology fails.\"\nWhich one of the following is the most logical corollary to the passage?","o":["Digital platforms should be abandoned for welfare delivery.","Technology-based delivery should be backed by alternatives so that no eligible person is excluded.","Elderly people are unable to use banks.","Network problems exist only in villages."],"a":1,"ex":"The passage welcomes the gains of digital delivery but warns that some people can be excluded by it, and ends by recommending an offline alternative. The corollary is that technology should be backed by fallbacks so that eligible people are not left out.","w":["Wrong: the passage praises the benefits of digital platforms.","Correct: this restates the passage's conclusion.","Wrong: the passage mentions an elderly person without a smartphone, not inability to use banks.","Wrong: a village is one example; the passage does not say problems exist only there."],"id":"csat-01-007"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Digital public platforms have made it possible to send welfare payments directly into bank accounts and to verify identity in seconds. This has reduced leakages and saved time for millions. But a system that works for most people can still fail some of them: a worker whose fingerprints have worn away, an elderly person without a smartphone, or a village with an unreliable network. When access to food or pensions depends entirely on technology, such failures can mean going without. A good design therefore keeps an offline alternative for those whom the technology fails.\"\nWhich of the following does the passage mention as benefits of digital public platforms?\n1. Reduced leakages\n2. Time saved for beneficiaries\n3. Higher welfare budgets\nSelect the correct answer using the code given below:","o":["1 only","2 and 3 only","1, 2 and 3","1 and 2 only"],"a":3,"ex":"The passage says digital platforms have \"reduced leakages and saved time for millions\". It says nothing about welfare budgets becoming larger.","w":["Wrong: saving time is also mentioned.","Wrong: higher budgets are not mentioned.","Wrong: 3 is not mentioned.","Correct: 1 and 2."],"id":"csat-01-008"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Almost every child in India now enrols in primary school, a remarkable achievement. Surveys, however, keep finding that many children in higher classes cannot read a simple text or do basic division. Enrolment counts who is present in school; it does not measure what they learn. If teachers are judged mainly on completing the syllabus on time, they will race through chapters even when half the class has fallen behind. Schools need to measure learning regularly and give teachers the time and freedom to teach at the level of the child.\"\nThe passage implies that:","o":["enrolment figures alone can give a misleading picture of educational progress","children in India do not want to learn","the syllabus should be abolished","teachers are responsible for low enrolment"],"a":0,"ex":"The passage contrasts near-universal enrolment with poor learning and states that enrolment does not measure learning. So relying on enrolment figures alone gives an incomplete and misleading picture.","w":["Correct: this is the contrast the passage draws.","Wrong: the passage blames the system's incentives, not the children.","Wrong: the passage criticises judging teachers only by syllabus completion, not the syllabus itself.","Wrong: the passage says enrolment is nearly universal."],"id":"csat-01-009"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Almost every child in India now enrols in primary school, a remarkable achievement. Surveys, however, keep finding that many children in higher classes cannot read a simple text or do basic division. Enrolment counts who is present in school; it does not measure what they learn. If teachers are judged mainly on completing the syllabus on time, they will race through chapters even when half the class has fallen behind. Schools need to measure learning regularly and give teachers the time and freedom to teach at the level of the child.\"\nWhich one of the following, according to the passage, is a reason why children fall behind?","o":["Children do not attend school regularly.","Teachers are pushed to complete the syllabus rather than to ensure learning.","Schools have too few textbooks.","Parents do not value education."],"a":1,"ex":"The passage says that when teachers are judged mainly on finishing the syllabus, they race ahead even when many children have fallen behind. Attendance, textbooks and parents' attitudes are not mentioned.","w":["Wrong: attendance is not discussed.","Correct: this is the reason given in the passage.","Wrong: textbooks are not mentioned.","Wrong: parents are not mentioned."],"id":"csat-01-010"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"When a cyclone struck a stretch of coast some years ago, villages behind dense mangrove forests suffered far less damage than villages where the mangroves had been cleared for fish ponds. The roots and trunks broke the force of the waves and trapped sediment. Mangroves also shelter young fish, which later support the very fishing communities that cut them down. Treating mangroves as wasteland to be converted therefore exchanges a long-term protector for a short-term gain.\"\nWhich one of the following statements best reflects the message of the passage?","o":["Fish farming should be banned along all coasts.","Cyclones do not damage villages behind mangroves.","Conserving mangroves serves both safety and livelihoods over the long term.","Mangroves grow only where there are fishing communities."],"a":2,"ex":"The passage shows that mangroves reduce cyclone damage and support fisheries, and criticises clearing them for short-term gain. The message is that conserving them protects both safety and livelihoods.","w":["Wrong: the passage does not call for a complete ban.","Wrong: the passage says those villages suffered far less damage, not none.","Correct: this combines both benefits the passage describes.","Wrong: nothing like this is said."],"id":"csat-01-011"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"When a cyclone struck a stretch of coast some years ago, villages behind dense mangrove forests suffered far less damage than villages where the mangroves had been cleared for fish ponds. The roots and trunks broke the force of the waves and trapped sediment. Mangroves also shelter young fish, which later support the very fishing communities that cut them down. Treating mangroves as wasteland to be converted therefore exchanges a long-term protector for a short-term gain.\"\nThe phrase \"the very fishing communities that cut them down\" suggests that:","o":["fishing communities are opposed to all forms of development","the people who clear mangroves also lose from their loss","mangroves are cut only by outsiders","fishing is not affected by the loss of mangroves"],"a":1,"ex":"The phrase points out an irony: mangroves shelter young fish that later sustain fishing communities, so the communities that clear them also harm their own future catch.","w":["Wrong: no general opposition to development is implied.","Correct: the clearing hurts the very people who do it.","Wrong: the phrase says the communities themselves cut the mangroves.","Wrong: the passage says mangroves support fisheries."],"id":"csat-01-012"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Women in India do most of the unpaid work of cooking, cleaning and caring for children and the elderly. Because this work is not paid, it is not counted in national income, and the hours it consumes are rarely considered when policies on employment are made. Many women who would like a paid job cannot take one simply because no one else will do the work at home. Affordable childcare, safe transport and flexible hours can therefore do more to raise women's employment than training programmes alone.\"\nWhich one of the following is the most rational inference from the passage?","o":["Training programmes for women are useless.","Unpaid work is included in national income.","Women prefer unpaid work to paid work.","The burden of unpaid care work is a barrier to women's paid employment."],"a":3,"ex":"The passage argues that many women cannot take paid jobs because of unpaid work at home, and that childcare, transport and flexible hours may help more than training alone. So unpaid care work is a barrier to paid employment.","w":["Wrong: the passage says training alone is not enough, not that it is useless.","Wrong: the passage says unpaid work is not counted.","Wrong: the passage says many women would like a paid job.","Correct: this is the central argument."],"id":"csat-01-013"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Women in India do most of the unpaid work of cooking, cleaning and caring for children and the elderly. Because this work is not paid, it is not counted in national income, and the hours it consumes are rarely considered when policies on employment are made. Many women who would like a paid job cannot take one simply because no one else will do the work at home. Affordable childcare, safe transport and flexible hours can therefore do more to raise women's employment than training programmes alone.\"\nWhich of the following measures does the passage suggest for raising women's employment?\n1. Affordable childcare\n2. Safe transport\n3. Flexible working hours\n4. Reserving all new jobs for women\nSelect the correct answer using the code given below:","o":["1 and 2 only","2, 3 and 4 only","1, 2 and 3 only","1, 2, 3 and 4"],"a":2,"ex":"The passage names affordable childcare, safe transport and flexible hours. It does not suggest reserving jobs for women.","w":["Wrong: flexible hours are also suggested.","Wrong: reservation of jobs is not suggested, and childcare is missing.","Correct: 1, 2 and 3.","Wrong: 4 is not suggested."],"id":"csat-01-014"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"False stories now travel faster than the corrections that follow them. A message that confirms what people already believe is shared eagerly, while a careful correction feels dull and is ignored. Banning content can easily become censorship of honest disagreement, and the line between the two is often unclear. A more lasting defence is a public that checks the source before sharing and treats a message that provokes strong anger with extra caution.\"\nWhich one of the following best reflects the author's view?","o":["Building habits of verification among citizens is a more durable answer to misinformation than bans.","The government should ban all messages that provoke anger.","Corrections are always shared more widely than false stories.","People share only messages that they know to be true."],"a":0,"ex":"The author warns that bans can become censorship and proposes a public that checks sources and is cautious about provocative messages as \"a more lasting defence\".","w":["Correct: this matches the author's proposed solution.","Wrong: the author warns against bans.","Wrong: the passage says the opposite.","Wrong: the passage says people share messages that confirm their beliefs."],"id":"csat-01-015"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"False stories now travel faster than the corrections that follow them. A message that confirms what people already believe is shared eagerly, while a careful correction feels dull and is ignored. Banning content can easily become censorship of honest disagreement, and the line between the two is often unclear. A more lasting defence is a public that checks the source before sharing and treats a message that provokes strong anger with extra caution.\"\nThe passage assumes that:","o":["people's existing beliefs influence what they choose to share","all false stories are created deliberately","censorship is never justified","corrections are always accurate"],"a":0,"ex":"The claim that a message confirming existing beliefs is shared eagerly assumes that what people already believe affects what they share. The passage does not say all false stories are deliberate, that censorship is never justified, or that corrections are always accurate.","w":["Correct: this assumption underlies the explanation of why false stories spread.","Wrong: the intent behind false stories is not discussed.","Wrong: the passage says bans can easily become censorship, not that censorship is never justified.","Wrong: the accuracy of corrections is not discussed."],"id":"csat-01-016"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Millets such as jowar, bajra and ragi need far less water than rice and wheat and can survive dry spells that would destroy other crops. They are also rich in fibre and minerals. Yet for decades their cultivation declined, partly because procurement and public distribution favoured rice and wheat, and partly because they came to be seen as the food of the poor. Reviving them requires not only campaigns but assured markets, so that farmers who grow them can sell at a fair price.\"\nWhich one of the following is the most logical inference from the passage?","o":["Millets cannot be grown in areas of high rainfall.","Government purchasing policies can influence which crops farmers choose to grow.","Rice and wheat have no nutritional value.","Campaigns alone are enough to revive millets."],"a":1,"ex":"The passage links the decline of millets partly to procurement and distribution that favoured rice and wheat, and calls for assured markets. This implies that government purchasing affects farmers' crop choices.","w":["Wrong: the passage says millets need less water, not that they cannot grow in wet areas.","Correct: this is implied by the reasons for decline and the proposed remedy.","Wrong: the passage does not say this.","Wrong: the passage says campaigns are not enough."],"id":"csat-01-017"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Millets such as jowar, bajra and ragi need far less water than rice and wheat and can survive dry spells that would destroy other crops. They are also rich in fibre and minerals. Yet for decades their cultivation declined, partly because procurement and public distribution favoured rice and wheat, and partly because they came to be seen as the food of the poor. Reviving them requires not only campaigns but assured markets, so that farmers who grow them can sell at a fair price.\"\nAccording to the passage, which of the following contributed to the decline of millets?\n1. Public procurement and distribution favouring rice and wheat\n2. The perception that millets are the food of the poor\n3. The low nutritional value of millets\nSelect the correct answer using the code given below:","o":["1 only","1 and 2 only","2 and 3 only","1, 2 and 3"],"a":1,"ex":"The passage names two reasons: procurement and distribution that favoured rice and wheat, and the image of millets as food of the poor. It describes millets as rich in fibre and minerals, so 3 is wrong.","w":["Wrong: the social perception is also a reason.","Correct: 1 and 2.","Wrong: millets are described as nutritious.","Wrong: 3 contradicts the passage."],"id":"csat-01-018"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Every powerful technology raises the question of who controls it and for what purpose. Artificial intelligence can help doctors read scans and farmers predict pests, but the same systems can be used to watch citizens or to spread convincing falsehoods. The technology itself does not decide; people and institutions do. Rules that require transparency about how such systems are used, and that allow people to challenge decisions made about them, matter as much as the speed of innovation.\"\nWhich one of the following is the central idea of the passage?","o":["Artificial intelligence should not be used in medicine.","The effects of artificial intelligence depend on how people and institutions govern its use.","Innovation should be slowed down until all risks are removed.","Artificial intelligence is mainly used to watch citizens."],"a":1,"ex":"The passage gives examples of beneficial and harmful uses and says \"the technology itself does not decide; people and institutions do\", calling for transparency and the right to challenge decisions. The central idea is that outcomes depend on governance.","w":["Wrong: medical use is given as a benefit.","Correct: this is the passage's main point.","Wrong: the passage values rules as much as innovation, not slowing it down.","Wrong: watching citizens is one possible misuse, not the main use."],"id":"csat-01-019"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Every powerful technology raises the question of who controls it and for what purpose. Artificial intelligence can help doctors read scans and farmers predict pests, but the same systems can be used to watch citizens or to spread convincing falsehoods. The technology itself does not decide; people and institutions do. Rules that require transparency about how such systems are used, and that allow people to challenge decisions made about them, matter as much as the speed of innovation.\"\nWhich of the following safeguards does the passage recommend?\n1. Transparency about how AI systems are used\n2. The right to challenge decisions made by such systems\n3. A complete ban on AI in government\nSelect the correct answer using the code given below:","o":["1 only","1 and 2 only","2 and 3 only","1, 2 and 3"],"a":1,"ex":"The passage calls for rules requiring transparency and allowing people to challenge decisions. It does not propose any ban.","w":["Wrong: the right to challenge is also recommended.","Correct: 1 and 2.","Wrong: a ban is not recommended.","Wrong: 3 is not recommended."],"id":"csat-01-020"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Diseases such as diabetes, high blood pressure and heart disease now cause more deaths in India than infections do. These conditions develop silently over years and are far cheaper to prevent or control early than to treat after complications appear. Yet health spending is still tilted towards hospital care for the seriously ill. Regular screening at local health centres, together with a steady supply of inexpensive medicines, could save both lives and money.\"\nWhich one of the following is the most logical conclusion from the passage?","o":["Hospitals should be closed and replaced by local health centres.","Infectious diseases are no longer a problem in India.","Shifting more resources to early detection and control of chronic diseases would be cost-effective.","Inexpensive medicines are less effective than costly ones."],"a":2,"ex":"The passage says chronic diseases are cheaper to prevent or control early, notes that spending is tilted towards hospital care, and argues that screening and cheap medicines could save lives and money. The conclusion is that shifting resources towards early care would be cost-effective.","w":["Wrong: the passage does not call for closing hospitals.","Wrong: the passage says chronic diseases cause more deaths, not that infections are no longer a problem.","Correct: this follows directly.","Wrong: nothing suggests this."],"id":"csat-01-021"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Diseases such as diabetes, high blood pressure and heart disease now cause more deaths in India than infections do. These conditions develop silently over years and are far cheaper to prevent or control early than to treat after complications appear. Yet health spending is still tilted towards hospital care for the seriously ill. Regular screening at local health centres, together with a steady supply of inexpensive medicines, could save both lives and money.\"\nThe word \"silently\" in the passage most nearly means that these diseases:","o":["make no sound","may progress for a long time without obvious symptoms","are rare","cannot be detected by tests"],"a":1,"ex":"\"Develop silently over years\" means the conditions progress without clear symptoms, which is why the passage recommends regular screening. If they could not be detected by tests, screening would be pointless.","w":["Wrong: this is a literal reading that does not fit the context.","Correct: this is the meaning in context.","Wrong: the passage says they cause more deaths than infections.","Wrong: the passage recommends screening, so they can be detected."],"id":"csat-01-022"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Rules exist to make government fair and predictable: they ensure that two citizens in the same situation are treated alike. But no set of rules can foresee every case. An officer who applies a rule mechanically, even when doing so defeats the rule's own purpose, may be safe from blame but fails the citizen. Good administration needs officers who understand why a rule exists and who are trusted, within limits, to use judgement when a case does not fit.\"\nWhich one of the following best reflects the author's position?","o":["Officers should ignore rules whenever they disagree with them.","Rules should be applied with an understanding of their purpose, leaving room for judgement within limits.","Rules make government unfair.","Officers who apply rules mechanically should be punished."],"a":1,"ex":"The author values rules for fairness and predictability but criticises mechanical application that defeats their purpose, and calls for trusted judgement \"within limits\". Option b captures this balance.","w":["Wrong: the author says judgement should be used within limits, not that rules can be ignored.","Correct: this is the balance the author argues for.","Wrong: the author says rules make government fair and predictable.","Wrong: punishment is not discussed."],"id":"csat-01-023"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Rules exist to make government fair and predictable: they ensure that two citizens in the same situation are treated alike. But no set of rules can foresee every case. An officer who applies a rule mechanically, even when doing so defeats the rule's own purpose, may be safe from blame but fails the citizen. Good administration needs officers who understand why a rule exists and who are trusted, within limits, to use judgement when a case does not fit.\"\nAccording to the passage, why might an officer apply a rule mechanically?","o":["Because doing so protects the officer from blame","Because rules always serve their purpose","Because citizens prefer mechanical decisions","Because judgement is forbidden by law"],"a":0,"ex":"The passage says an officer who applies a rule mechanically \"may be safe from blame\", which suggests self-protection as the motive. The other options are not supported.","w":["Correct: the passage points to safety from blame.","Wrong: the passage says mechanical application can defeat a rule's purpose.","Wrong: the passage says such officers fail the citizen.","Wrong: the passage recommends judgement within limits."],"id":"csat-01-024"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Many of the services citizens care about most, such as clean water, policing, schools and public health, are handled largely by states and local bodies. Yet states depend heavily on transfers from the Union for their revenue, while local bodies are often given responsibilities without the staff or funds to carry them out. Handing over functions without handing over money and people produces the appearance of decentralisation without its substance.\"\nWhich one of the following is the most logical inference from the passage?","o":["Local bodies in India have more money than they can spend.","The Union should take over policing from the states.","States raise more revenue than the Union.","Real decentralisation requires transferring funds and staff along with functions."],"a":3,"ex":"The passage criticises giving local bodies responsibilities without the staff or funds to carry them out, calling this decentralisation in appearance only. The inference is that genuine decentralisation needs funds and people as well as functions.","w":["Wrong: the passage says local bodies lack funds.","Wrong: the passage does not suggest centralising any service.","Wrong: the passage says states depend heavily on Union transfers.","Correct: this follows from the final sentence."],"id":"csat-01-025"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Many of the services citizens care about most, such as clean water, policing, schools and public health, are handled largely by states and local bodies. Yet states depend heavily on transfers from the Union for their revenue, while local bodies are often given responsibilities without the staff or funds to carry them out. Handing over functions without handing over money and people produces the appearance of decentralisation without its substance.\"\nThe expression \"the appearance of decentralisation without its substance\" refers to a situation in which:","o":["local bodies refuse to accept new responsibilities","the Union collects all taxes","responsibilities are formally transferred but the means to discharge them are not","states abolish local bodies"],"a":2,"ex":"The sentence contrasts handing over functions with not handing over money and people. So decentralisation exists on paper (appearance) but local bodies lack the means to deliver (substance).","w":["Wrong: the passage does not say local bodies refuse responsibilities.","Wrong: the passage does not say the Union collects all taxes.","Correct: this is the meaning of the expression.","Wrong: abolition of local bodies is not mentioned."],"id":"csat-01-026"},{"t":"Logical Reasoning and Analytical Ability","q":"Consider the following statements and conclusions:\nStatements: All pens are books. Some books are bags.\nConclusions:\nI. Some pens are bags.\nII. Some bags are books.\nWhich of the conclusions logically follows from the statements?","o":["Only I","Only II","Both I and II","Neither I nor II"],"a":1,"ex":"\"Some books are bags\" can be reversed to \"Some bags are books\", so II follows. The books that are bags may or may not include any pens, so \"Some pens are bags\" is possible but not certain; I does not follow.","w":["Wrong: I is only a possibility.","Correct: only II follows.","Wrong: I does not follow.","Wrong: II follows."],"id":"csat-01-027"},{"t":"Logical Reasoning and Analytical Ability","q":"Consider the following statements and conclusions:\nStatements: All doctors are graduates. No graduate is illiterate.\nConclusions:\nI. No doctor is illiterate.\nII. Some graduates are doctors.\nWhich of the conclusions logically follows from the statements?","o":["Both I and II","Only I","Only II","Neither I nor II"],"a":0,"ex":"Every doctor is a graduate and no graduate is illiterate, so no doctor is illiterate (I follows). Since all doctors are graduates, the group of graduates contains the doctors, so some graduates are doctors (II follows).","w":["Correct: both follow.","Wrong: II also follows.","Wrong: I also follows.","Wrong: both follow."],"id":"csat-01-028"},{"t":"Logical Reasoning and Analytical Ability","q":"Pointing to a man, Riya says, \"He is the son of my grandfather's only son.\" How is the man related to Riya?","o":["Cousin","Uncle","Brother","Nephew"],"a":2,"ex":"Riya's grandfather's only son must be Riya's father. The son of Riya's father is Riya's brother.","w":["Wrong: a cousin would be the child of an uncle or aunt, but the grandfather has only one son.","Wrong: the grandfather's only son is Riya's father, not an uncle.","Correct: brother.","Wrong: a nephew would be a sibling's son."],"id":"csat-01-029"},{"t":"Logical Reasoning and Analytical Ability","q":"Ravi walks 10 km north, turns right and walks 6 km, turns right again and walks 10 km, then turns left and walks 4 km. How far and in which direction is he from his starting point?","o":["6 km east","10 km west","14 km north-east","10 km east"],"a":3,"ex":"North 10 km, then right (east) 6 km, then right (south) 10 km, which cancels the northward walk, then left (east) 4 km. Net movement: 6 + 4 = 10 km east.","w":["Wrong: this ignores the last 4 km east.","Wrong: he moved east, not west.","Wrong: the north and south walks cancel out.","Correct: 10 km east."],"id":"csat-01-030"},{"t":"Logical Reasoning and Analytical Ability","q":"In a certain code, GARDEN is written as HBSEFO. How is FLOWER written in that code?","o":["GMPXFS","GMPWFS","FMPXFS","GNPXFS"],"a":0,"ex":"Each letter is replaced by the next letter of the alphabet: G→H, A→B, R→S, D→E, E→F, N→O. So F→G, L→M, O→P, W→X, E→F, R→S, giving GMPXFS.","w":["Correct: GMPXFS.","Wrong: W becomes X, not W.","Wrong: F becomes G.","Wrong: L becomes M, not N."],"id":"csat-01-031"},{"t":"Logical Reasoning and Analytical Ability","q":"What comes next in the series 2, 6, 12, 20, 30, ?","o":["40","44","42","36"],"a":2,"ex":"The terms are 1×2, 2×3, 3×4, 4×5, 5×6, so the next is 6×7 = 42. Equivalently, the differences 4, 6, 8, 10 increase by 2, so the next difference is 12 and 30 + 12 = 42.","w":["Wrong: this adds 10 again.","Wrong: this adds 14.","Correct: 42.","Wrong: this adds 6."],"id":"csat-01-032"},{"t":"Logical Reasoning and Analytical Ability","q":"What comes next in the letter series A, C, F, J, O, ?","o":["T","V","S","U"],"a":3,"ex":"The positions are 1, 3, 6, 10, 15, with gaps of 2, 3, 4, 5. The next gap is 6, so the next position is 21, which is U.","w":["Wrong: T is the 20th letter.","Wrong: V is the 22nd letter.","Wrong: S is the 19th letter.","Correct: U."],"id":"csat-01-033"},{"t":"Logical Reasoning and Analytical Ability","q":"Five persons A, B, C, D and E sit in a row facing north. C sits in the middle. A sits immediately to the left of C, and B sits immediately to the right of C. E sits at the extreme right end. Who sits at the extreme left end?","o":["A","B","E","D"],"a":3,"ex":"Number the seats 1 to 5 from left to right. C is in seat 3, A in seat 2 and B in seat 4. E is in seat 5, so the only person left, D, is in seat 1, the extreme left.","w":["Wrong: A is in seat 2.","Wrong: B is in seat 4.","Wrong: E is at the extreme right.","Correct: D."],"id":"csat-01-034"},{"t":"Logical Reasoning and Analytical Ability","q":"Five persons A, B, C, D and E sit in a row facing north. C sits in the middle. A sits immediately to the left of C, and B sits immediately to the right of C. E sits at the extreme right end. Who sits second to the right of A?","o":["B","C","E","D"],"a":0,"ex":"The arrangement from left to right is D, A, C, B, E. Second to the right of A (seat 2) is seat 4, which is B.","w":["Correct: B.","Wrong: C is immediately to the right of A.","Wrong: E is third to the right of A.","Wrong: D is to the left of A."],"id":"csat-01-035"},{"t":"Logical Reasoning and Analytical Ability","q":"Statement: \"The government has decided to make helmets compulsory for pillion riders on two-wheelers.\"\nAssumptions:\nI. Helmets reduce the risk of head injuries in accidents.\nII. At present, no pillion rider wears a helmet.\nWhich of the assumptions is/are implicit in the statement?","o":["Only I","Only II","Both I and II","Neither I nor II"],"a":0,"ex":"A rule making helmets compulsory only makes sense if helmets protect riders, so I is implicit. The rule does not require that nobody wears a helmet now; it is enough that many do not. II is not implicit.","w":["Correct: only I.","Wrong: II is too extreme to be assumed.","Wrong: II is not implicit.","Wrong: I is implicit."],"id":"csat-01-036"},{"t":"Logical Reasoning and Analytical Ability","q":"Statement: \"A large number of students in a district failed the Class 10 mathematics examination this year.\"\nCourses of action:\nI. Remedial classes in mathematics should be organised for the students.\nII. Mathematics should be removed from the Class 10 syllabus.\nWhich of the courses of action logically follows?","o":["Only II","Both I and II","Only I","Neither I nor II"],"a":2,"ex":"Remedial classes address the problem directly and are practical, so I follows. Removing a core subject because students failed it is not a reasonable response, so II does not follow.","w":["Wrong: II is not a sensible course of action.","Wrong: II does not follow.","Correct: only I.","Wrong: I follows."],"id":"csat-01-037"},{"t":"Logical Reasoning and Analytical Ability","q":"In a class of 40 students, Meena is 12th from the top. What is her rank from the bottom?","o":["28","30","27","29"],"a":3,"ex":"Rank from the bottom = total − rank from the top + 1 = 40 − 12 + 1 = 29.","w":["Wrong: this forgets to add 1.","Wrong: this adds 2.","Wrong: this subtracts 1.","Correct: 29."],"id":"csat-01-038"},{"t":"Logical Reasoning and Analytical Ability","q":"Which one of the following numbers is the odd one out?\n121, 144, 169, 196, 210","o":["210","169","196","121"],"a":0,"ex":"121, 144, 169 and 196 are the squares of 11, 12, 13 and 14. 210 is not a perfect square.","w":["Correct: 210 is not a perfect square.","Wrong: 169 is 13 squared.","Wrong: 196 is 14 squared.","Wrong: 121 is 11 squared."],"id":"csat-01-039"},{"t":"Logical Reasoning and Analytical Ability","q":"A cube painted on all its faces is cut into 64 identical smaller cubes. How many of the smaller cubes have exactly two faces painted?","o":["8","16","32","24"],"a":3,"ex":"64 cubes means the big cube is cut 4 × 4 × 4. Cubes with exactly two painted faces lie along the edges but not at the corners: each of the 12 edges has 4 − 2 = 2 such cubes, so 12 × 2 = 24.","w":["Wrong: 8 is the number of corner cubes (three faces painted).","Wrong: this counts too few edges.","Wrong: this is too many.","Correct: 24."],"id":"csat-01-040"},{"t":"Logical Reasoning and Analytical Ability","q":"In a group of 50 people, 30 like tea, 25 like coffee and 10 like both. How many like neither tea nor coffee?","o":["5","10","15","0"],"a":0,"ex":"People who like at least one = 30 + 25 − 10 = 45. So 50 − 45 = 5 like neither.","w":["Correct: 5.","Wrong: this subtracts the \"both\" group twice.","Wrong: this does not match the data.","Wrong: 45, not 50, like at least one."],"id":"csat-01-041"},{"t":"Logical Reasoning and Analytical Ability","q":"Question: What is the value of x?\nStatement I: x² = 16\nStatement II: x is a positive number.\nWhich one of the following is correct?","o":["Statement I alone is sufficient to answer the question.","Statement II alone is sufficient to answer the question.","Both statements together are needed to answer the question.","Even both statements together are not sufficient."],"a":2,"ex":"From I, x could be 4 or −4, so I alone is not enough. II alone gives no value. Together, x = 4.","w":["Wrong: I allows both 4 and −4.","Wrong: II alone gives no number.","Correct: both are needed.","Wrong: together they fix x = 4."],"id":"csat-01-042"},{"t":"Logical Reasoning and Analytical Ability","q":"If today is Wednesday, what day of the week will it be after 100 days?","o":["Thursday","Friday","Saturday","Sunday"],"a":1,"ex":"100 days = 14 weeks and 2 days. Two days after Wednesday is Friday.","w":["Wrong: this counts 1 extra day.","Correct: Friday.","Wrong: this counts 3 extra days.","Wrong: this counts 4 extra days."],"id":"csat-01-043"},{"t":"Logical Reasoning and Analytical Ability","q":"In a certain code, \"sky is blue\" is written as \"ta na pa\", \"blue is deep\" as \"na pa ri\", and \"deep sky\" as \"ri ta\". What is the code for \"sky\"?","o":["na","pa","ri","ta"],"a":3,"ex":"\"sky is blue\" and \"deep sky\" share only the word \"sky\", and their codes share only \"ta\". So \"sky\" = ta. (Similarly \"deep\" = ri, and \"is\" and \"blue\" share \"na\" and \"pa\".)","w":["Wrong: \"na\" belongs to \"is\" or \"blue\".","Wrong: \"pa\" belongs to \"is\" or \"blue\".","Wrong: \"ri\" is the code for \"deep\".","Correct: ta."],"id":"csat-01-044"},{"t":"Logical Reasoning and Analytical Ability","q":"P is taller than Q but shorter than R. S is taller than R. T is shorter than Q. Who is the shortest?","o":["Q","P","T","S"],"a":2,"ex":"From the statements: S > R > P > Q > T. So T is the shortest (and S the tallest).","w":["Wrong: T is shorter than Q.","Wrong: P is taller than Q and T.","Correct: T.","Wrong: S is the tallest."],"id":"csat-01-045"},{"t":"Logical Reasoning and Analytical Ability","q":"\"If it rains, the match will be cancelled.\" The match was not cancelled. Which one of the following can be concluded?","o":["It did not rain.","It rained.","The match was played in the evening.","Nothing can be concluded."],"a":0,"ex":"If rain always leads to cancellation, then no cancellation means there was no rain (if P then Q; not Q, therefore not P).","w":["Correct: it did not rain.","Wrong: rain would have caused cancellation.","Wrong: timing cannot be inferred.","Wrong: a valid conclusion can be drawn."],"id":"csat-01-046"},{"t":"Logical Reasoning and Analytical Ability","q":"In the sequence below, how many times is the digit 3 immediately preceded by 5 and immediately followed by 7?\n5 3 7 2 3 7 5 3 7 3 5 3 7 1 3 7","o":["2","4","3","5"],"a":2,"ex":"The pattern 5-3-7 occurs at positions 1–3, 7–9 and 11–13. The other 3s are preceded by 2, 7 or 1. So the answer is 3.","w":["Wrong: one occurrence has been missed.","Wrong: only three 3s have both neighbours right.","Correct: 3.","Wrong: this counts 3s with only one correct neighbour."],"id":"csat-01-047"},{"t":"Logical Reasoning and Analytical Ability","q":"If the following words are arranged in dictionary order, which one will come second?\nProclaim, Process, Profess, Prohibit","o":["Process","Proclaim","Profess","Prohibit"],"a":1,"ex":"All begin with \"pro\". Comparing the fourth letters: c, c, f, h. Between \"proce-\" and \"procl-\", e comes before l, so the order is Process, Proclaim, Profess, Prohibit. Proclaim comes second.","w":["Wrong: Process comes first.","Correct: Proclaim is second.","Wrong: Profess is third.","Wrong: Prohibit is last."],"id":"csat-01-048"},{"t":"Basic Numeracy","q":"A shopkeeper marks an article 40% above its cost price and then allows a discount of 25% on the marked price. What is his profit or loss percentage?","o":["15% profit","5% loss","5% profit","10% profit"],"a":2,"ex":"Let cost = 100. Marked price = 140. After a 25% discount, selling price = 140 × 0.75 = 105. Profit = 5 on 100, that is 5%.","w":["Wrong: this subtracts percentages directly (40 − 25).","Wrong: the selling price is above cost.","Correct: 5% profit.","Wrong: the selling price is 105, not 110."],"id":"csat-01-049"},{"t":"Basic Numeracy","q":"The price of sugar rises by 25%. By what percentage must a family reduce its consumption so that its expenditure on sugar does not change?","o":["25%","20%","15%","22.5%"],"a":1,"ex":"Required reduction = rise ÷ (100 + rise) × 100 = 25 ÷ 125 × 100 = 20%. Check: 1.25 × 0.8 = 1.","w":["Wrong: a 25% cut would reduce spending.","Correct: 20%.","Wrong: this is too small.","Wrong: this is not supported by the calculation."],"id":"csat-01-050"},{"t":"Basic Numeracy","q":"The average of five numbers is 24. When one number is removed, the average of the remaining four is 22. What is the number removed?","o":["28","30","34","32"],"a":3,"ex":"Sum of five = 5 × 24 = 120. Sum of four = 4 × 22 = 88. Removed number = 120 − 88 = 32.","w":["Wrong: this miscalculates the sums.","Wrong: this miscalculates the sums.","Wrong: this miscalculates the sums.","Correct: 32."],"id":"csat-01-051"},{"t":"Basic Numeracy","q":"A can complete a piece of work in 12 days and B can complete it in 18 days. How many days will they take working together?","o":["7.2 days","7.5 days","6 days","15 days"],"a":0,"ex":"Together they do 1/12 + 1/18 = 3/36 + 2/36 = 5/36 of the work per day, so they need 36/5 = 7.2 days.","w":["Correct: 7.2 days.","Wrong: this is not 36/5.","Wrong: this is the time if both took 12 days.","Wrong: this is the average, which is not how combined work is calculated."],"id":"csat-01-052"},{"t":"Basic Numeracy","q":"A train 240 m long passes a pole in 12 seconds. How long will it take to cross a platform 360 m long?","o":["18 seconds","25 seconds","30 seconds","36 seconds"],"a":2,"ex":"Speed = 240 ÷ 12 = 20 m/s. To cross the platform the train covers its own length plus the platform: 240 + 360 = 600 m. Time = 600 ÷ 20 = 30 seconds.","w":["Wrong: this covers only the platform length.","Wrong: this does not match 600 ÷ 20.","Correct: 30 seconds.","Wrong: this is too long."],"id":"csat-01-053"},{"t":"Basic Numeracy","q":"What is the difference between the compound interest and the simple interest on ₹10,000 for 2 years at 10% per annum, interest compounded annually?","o":["₹200","₹100","₹110","₹50"],"a":1,"ex":"Simple interest = 10,000 × 10% × 2 = ₹2,000. Compound amount = 10,000 × 1.1 × 1.1 = ₹12,100, so compound interest = ₹2,100. Difference = ₹100. (Shortcut for 2 years: P × r² = 10,000 × 0.01 = ₹100.)","w":["Wrong: this doubles the difference.","Correct: ₹100.","Wrong: this is the second-year interest on the first-year interest plus extra.","Wrong: this halves the difference."],"id":"csat-01-054"},{"t":"Basic Numeracy","q":"The ratio of the present ages of A and B is 3 : 5. After 6 years the ratio will be 3 : 4. What is A's present age?","o":["9 years","12 years","15 years","6 years"],"a":3,"ex":"Let the ages be 3x and 5x. Then (3x + 6) / (5x + 6) = 3/4, so 12x + 24 = 15x + 18, giving x = 2. A = 6 years (B = 10). Check: after 6 years, 12 : 16 = 3 : 4.","w":["Wrong: this does not satisfy the second ratio.","Wrong: this is A's age after 6 years.","Wrong: this does not satisfy the second ratio.","Correct: 6 years."],"id":"csat-01-055"},{"t":"Basic Numeracy","q":"How many numbers from 1 to 300 (both inclusive) are divisible by 3 or 5?","o":["140","160","120","150"],"a":0,"ex":"Divisible by 3: 100. Divisible by 5: 60. Divisible by both (that is, by 15): 20. By 3 or 5 = 100 + 60 − 20 = 140.","w":["Correct: 140.","Wrong: this does not remove the overlap.","Wrong: this removes the overlap twice.","Wrong: this is not supported by the count."],"id":"csat-01-056"},{"t":"Basic Numeracy","q":"What is the remainder when 2³¹ is divided by 7?","o":["1","4","2","3"],"a":2,"ex":"2³ = 8 leaves remainder 1 when divided by 7. So 2³⁰ = (2³)¹⁰ leaves remainder 1, and 2³¹ = 2³⁰ × 2 leaves remainder 2.","w":["Wrong: that is the remainder of 2³⁰.","Wrong: that is the remainder of 2³².","Correct: 2.","Wrong: powers of 2 leave only remainders 1, 2 and 4 with 7."],"id":"csat-01-057"},{"t":"Basic Numeracy","q":"What is the unit digit of 7⁹⁵?","o":["7","9","1","3"],"a":3,"ex":"Unit digits of powers of 7 repeat in a cycle of four: 7, 9, 3, 1. 95 = 4 × 23 + 3, so 7⁹⁵ has the same unit digit as 7³, which is 3.","w":["Wrong: that is for a remainder of 1.","Wrong: that is for a remainder of 2.","Wrong: that is for multiples of 4.","Correct: 3."],"id":"csat-01-058"},{"t":"Basic Numeracy","q":"Three bells ring at intervals of 12, 15 and 20 minutes. If they ring together at 9:00 am, when will they next ring together?","o":["9:45 am","10:00 am","10:30 am","11:00 am"],"a":1,"ex":"They ring together again after the LCM of 12, 15 and 20 minutes, which is 60 minutes. So the next time is 10:00 am.","w":["Wrong: 45 is not divisible by 12 or 20.","Correct: 10:00 am.","Wrong: 90 is not divisible by 12 or 20.","Wrong: 120 minutes is the second common time, not the next one."],"id":"csat-01-059"},{"t":"Basic Numeracy","q":"In how many different ways can the letters of the word STATE be arranged?","o":["120","30","60","24"],"a":2,"ex":"STATE has 5 letters with T repeated twice. Number of arrangements = 5! ÷ 2! = 120 ÷ 2 = 60.","w":["Wrong: this ignores the repeated T.","Wrong: this divides by 4 instead of 2.","Correct: 60.","Wrong: this is 4!."],"id":"csat-01-060"},{"t":"Basic Numeracy","q":"Two fair dice are thrown together. What is the probability that the sum of the numbers shown is 7?","o":["1/12","5/36","7/36","1/6"],"a":3,"ex":"There are 36 equally likely outcomes. A sum of 7 comes from (1,6), (2,5), (3,4), (4,3), (5,2), (6,1): 6 outcomes. Probability = 6/36 = 1/6.","w":["Wrong: this counts only 3 outcomes.","Wrong: that is the probability of a sum of 6 or 8.","Wrong: there are 6, not 7, favourable outcomes.","Correct: 1/6."],"id":"csat-01-061"},{"t":"Basic Numeracy","q":"A committee of 3 is to be chosen from 5 men and 4 women. In how many ways can this be done if the committee must include at least one woman?","o":["84","64","70","74"],"a":3,"ex":"All committees of 3 from 9 people: C(9,3) = 84. Committees with no woman (all men): C(5,3) = 10. With at least one woman: 84 − 10 = 74.","w":["Wrong: this includes all-men committees.","Wrong: this subtracts too much.","Wrong: this does not match the calculation.","Correct: 74."],"id":"csat-01-062"},{"t":"Basic Numeracy","q":"What is the angle between the hour hand and the minute hand of a clock at 3:40?","o":["130°","120°","140°","150°"],"a":0,"ex":"Angle = |30 × hours − 5.5 × minutes| = |30 × 3 − 5.5 × 40| = |90 − 220| = 130°.","w":["Correct: 130°.","Wrong: this ignores the hour hand's movement during the 40 minutes.","Wrong: this does not match the formula.","Wrong: this does not match the formula."],"id":"csat-01-063"},{"t":"Basic Numeracy","q":"1 January 2027 falls on a Friday. On which day of the week will 1 March 2027 fall?","o":["Sunday","Tuesday","Monday","Thursday"],"a":2,"ex":"2027 is not a leap year. From 1 January to 1 March there are 31 (January) + 28 (February) = 59 days. 59 = 8 weeks and 3 days, so the day moves forward by 3: Friday → Monday.","w":["Wrong: this moves forward 2 days.","Wrong: this treats 2027 as a leap year.","Correct: Monday.","Wrong: this does not match the count."],"id":"csat-01-064"},{"t":"Basic Numeracy","q":"A 40-litre mixture contains milk and water in the ratio 3 : 1. How much water must be added to make the ratio 3 : 2?","o":["8 litres","10 litres","12 litres","15 litres"],"a":1,"ex":"Milk = 30 litres and water = 10 litres. For milk : water = 3 : 2 with 30 litres of milk, water must be 20 litres. So 10 litres must be added.","w":["Wrong: this gives a ratio of 30 : 18.","Correct: 10 litres.","Wrong: this gives a ratio of 30 : 22.","Wrong: this gives a ratio of 30 : 25."],"id":"csat-01-065"},{"t":"Basic Numeracy","q":"In an examination, 60% of the candidates passed in English, 50% passed in Mathematics and 25% failed in both subjects. What percentage passed in both?","o":["25%","30%","40%","35%"],"a":3,"ex":"Failed in English = 40%, failed in Mathematics = 50%, failed in both = 25%. Failed in at least one = 40 + 50 − 25 = 65%. So 100 − 65 = 35% passed in both.","w":["Wrong: this confuses the \"failed in both\" figure.","Wrong: this does not match the calculation.","Wrong: this does not match the calculation.","Correct: 35%."],"id":"csat-01-066"},{"t":"Basic Numeracy","q":"A man travels from home to his office at 40 km/h and returns along the same road at 60 km/h. What is his average speed for the whole journey?","o":["50 km/h","48 km/h","52 km/h","45 km/h"],"a":1,"ex":"For equal distances, average speed = 2xy ÷ (x + y) = 2 × 40 × 60 ÷ 100 = 48 km/h. The simple average (50) is wrong because more time is spent at the slower speed.","w":["Wrong: the simple average does not apply to equal distances.","Correct: 48 km/h.","Wrong: this is too high.","Wrong: this is too low."],"id":"csat-01-067"},{"t":"Basic Numeracy","q":"The sum of three consecutive even numbers is 78. What is the largest of them?","o":["26","30","24","28"],"a":3,"ex":"Let the numbers be x − 2, x and x + 2. Their sum is 3x = 78, so x = 26 and the numbers are 24, 26 and 28. The largest is 28.","w":["Wrong: 26 is the middle number.","Wrong: 30 is not one of the three numbers.","Wrong: 24 is the smallest.","Correct: 28."],"id":"csat-01-068"},{"t":"Basic Numeracy","q":"Pipe A can fill a tank in 6 hours, and pipe B can empty the full tank in 9 hours. If both pipes are opened together when the tank is empty, how long will it take to fill the tank?","o":["18 hours","15 hours","12 hours","3 hours"],"a":0,"ex":"Net filling per hour = 1/6 − 1/9 = 3/18 − 2/18 = 1/18. So the tank fills in 18 hours.","w":["Correct: 18 hours.","Wrong: this does not match the calculation.","Wrong: this does not match the calculation.","Wrong: this subtracts the hours instead of the rates."],"id":"csat-01-069"},{"t":"Basic Numeracy","q":"The length of a rectangle is increased by 20% and its breadth is decreased by 20%. What is the effect on its area?","o":["No change","4% increase","4% decrease","2% decrease"],"a":2,"ex":"New area = 1.2 × 0.8 = 0.96 of the original, a decrease of 4%. (An equal percentage rise and fall always gives a net fall of x²/100 per cent, here 400/100 = 4%.)","w":["Wrong: the changes do not cancel out.","Wrong: the area falls.","Correct: 4% decrease.","Wrong: the fall is 4%."],"id":"csat-01-070"},{"t":"Basic Numeracy","q":"What is the smallest number which, when divided by 6, 8 and 12, leaves a remainder of 5 in each case?","o":["29","53","77","35"],"a":0,"ex":"The LCM of 6, 8 and 12 is 24. The smallest number leaving remainder 5 is 24 + 5 = 29. Check: 29 = 6 × 4 + 5 = 8 × 3 + 5 = 12 × 2 + 5.","w":["Correct: 29.","Wrong: 53 also works but is not the smallest (48 + 5).","Wrong: 77 also works but is not the smallest (72 + 5).","Wrong: 35 leaves remainder 3 when divided by 8."],"id":"csat-01-071"},{"t":"Basic Numeracy","q":"12 workers can complete a job in 10 days. Working at the same rate, how many days will 15 workers take?","o":["9 days","7.5 days","8 days","12 days"],"a":2,"ex":"Total work = 12 × 10 = 120 worker-days. With 15 workers: 120 ÷ 15 = 8 days.","w":["Wrong: this does not match 120 ÷ 15.","Wrong: this does not match 120 ÷ 15.","Correct: 8 days.","Wrong: more workers need fewer days, not more."],"id":"csat-01-072"},{"t":"Data Interpretation","q":"Study the table and answer the question.\nRice production (million tonnes)\nState: 2022, 2023, 2024\nA: 12, 15, 18\nB: 20, 18, 24\nC: 8, 10, 9\nD: 15, 15, 21\nE: 10, 12, 18\nWhich state recorded the highest percentage increase in production from 2022 to 2024?","o":["A","B","D","E"],"a":3,"ex":"Percentage increases from 2022 to 2024: A 50% (12→18), B 20% (20→24), C 12.5% (8→9), D 40% (15→21), E 80% (10→18). E has the highest.","w":["Wrong: A rose by 50%.","Wrong: B rose by only 20% even though its absolute output is the largest.","Wrong: D rose by 40%.","Correct: E rose by 80%."],"id":"csat-01-073"},{"t":"Data Interpretation","q":"Study the table and answer the question.\nRice production (million tonnes)\nState: 2022, 2023, 2024\nA: 12, 15, 18\nB: 20, 18, 24\nC: 8, 10, 9\nD: 15, 15, 21\nE: 10, 12, 18\nWhat was the total production of the five states in 2023?","o":["72 million tonnes","68 million tonnes","70 million tonnes","75 million tonnes"],"a":2,"ex":"15 + 18 + 10 + 15 + 12 = 70 million tonnes.","w":["Wrong: the 2023 figures add up to 70.","Wrong: the 2023 figures add up to 70.","Correct: 70.","Wrong: the 2023 figures add up to 70."],"id":"csat-01-074"},{"t":"Data Interpretation","q":"Study the table and answer the question.\nRice production (million tonnes)\nState: 2022, 2023, 2024\nA: 12, 15, 18\nB: 20, 18, 24\nC: 8, 10, 9\nD: 15, 15, 21\nE: 10, 12, 18\nWhat was the average annual production of state B over the three years, approximately?","o":["20.7 million tonnes","21.5 million tonnes","20 million tonnes","22 million tonnes"],"a":0,"ex":"(20 + 18 + 24) ÷ 3 = 62 ÷ 3 ≈ 20.67 million tonnes.","w":["Correct: about 20.7.","Wrong: this does not match 62 ÷ 3.","Wrong: this ignores the rise in 2024.","Wrong: this is too high."],"id":"csat-01-075"},{"t":"Data Interpretation","q":"Study the table and answer the question.\nRice production (million tonnes)\nState: 2022, 2023, 2024\nA: 12, 15, 18\nB: 20, 18, 24\nC: 8, 10, 9\nD: 15, 15, 21\nE: 10, 12, 18\nIn 2024, what was the share of state D in the total production of the five states, approximately?","o":["21%","25%","20%","23.3%"],"a":3,"ex":"Total in 2024 = 18 + 24 + 9 + 21 + 18 = 90. Share of D = 21 ÷ 90 × 100 ≈ 23.3%.","w":["Wrong: this does not match 21 ÷ 90.","Wrong: this does not match 21 ÷ 90.","Wrong: this does not match 21 ÷ 90.","Correct: about 23.3%."],"id":"csat-01-076"},{"t":"Data Interpretation","q":"A household's monthly income of ₹60,000 is spent as follows: food 30%, rent 25%, education 15%, transport 10%, and the remaining 20% is saved. How much does the household spend on education and transport together?","o":["₹12,000","₹18,000","₹15,000","₹9,000"],"a":2,"ex":"Education and transport together = 15% + 10% = 25% of ₹60,000 = ₹15,000.","w":["Wrong: that is 20%, the savings.","Wrong: that is 30%, the food share.","Correct: ₹15,000.","Wrong: that is 15%, education alone."],"id":"csat-01-077"},{"t":"Data Interpretation","q":"A household's monthly income of ₹60,000 is spent as follows: food 30%, rent 25%, education 15%, transport 10%, and the remaining 20% is saved. If the income rises by 10% but the amount saved stays the same, what percentage of the new income is saved, approximately?","o":["20%","18.2%","22%","16.7%"],"a":1,"ex":"Savings = 20% of 60,000 = ₹12,000. New income = ₹66,000. Savings share = 12,000 ÷ 66,000 × 100 ≈ 18.2%.","w":["Wrong: the amount stays the same while income rises, so the share falls.","Correct: about 18.2%.","Wrong: the share falls, not rises.","Wrong: this does not match 12,000 ÷ 66,000."],"id":"csat-01-078"},{"t":"Data Interpretation","q":"A household's monthly income of ₹60,000 is spent as follows: food 30%, rent 25%, education 15%, transport 10%, and the remaining 20% is saved. What is the ratio of spending on rent to spending on food?","o":["6 : 5","4 : 5","5 : 4","5 : 6"],"a":3,"ex":"Rent : food = 25 : 30 = 5 : 6.","w":["Wrong: this is food to rent.","Wrong: this does not match 25 : 30.","Wrong: this does not match 25 : 30.","Correct: 5 : 6."],"id":"csat-01-079"},{"t":"Data Interpretation","q":"A household's monthly income of ₹60,000 is spent as follows: food 30%, rent 25%, education 15%, transport 10%, and the remaining 20% is saved. If this spending is shown in a pie chart, what will be the central angle of the sector for rent?","o":["75°","90°","100°","60°"],"a":1,"ex":"Central angle = share × 360° = 25% × 360° = 90°.","w":["Wrong: this does not match 25% of 360°.","Correct: 90°.","Wrong: this does not match 25% of 360°.","Wrong: this does not match 25% of 360°."],"id":"csat-01-080"}],"mark":2.5,"neg":0.3333,"qual":66.67};</script><script>/* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
+   Usage: window.UPSC.start(TEST)
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mark,neg,qual,subject,questions:[{id,t,q,o:[4],a,ex,w:[4],h:{t,q,o,ex,w},s}]}
+   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT). */
+(function () {
+  'use strict';
+  var L = 'abcd';
+  var app, T, st, tick, view = 'home', lastR = null, lastF = 'all';
+  var LANG = 'both';
+  function sv(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function ld(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function rm(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function fmt(sec) { sec = Math.max(0, Math.round(sec)); var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return (h ? h + ':' : '') + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function MK() { return T.mark || 2; }
+  function PEN() { return MK() * (T.neg != null ? T.neg : 1 / 3); }
+  function KEY() { return 'upsc:' + T.id; }
+  function HKEY() { return 'upsc-hist:' + T.id; }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function Q(i) { return T.questions[st.order[i]]; }
+  function save() { if (st && !st.done) { st.elapsed = elapsed(); sv(KEY(), st); } }
+  function elapsed() { return st.elapsed0 + (Date.now() - st.t0) / 1000; }
+
+  /* ---------- i18n ---------- */
+  var UI = {
+    all: ['← All tests', '← सभी टेस्ट'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
+    exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
+    mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
+    time: ['Time limit (minutes)', 'समय सीमा (मिनट)'], notimer: ['0 = no timer', '0 = कोई टाइमर नहीं'], order: ['Question order', 'प्रश्न क्रम'],
+    asset: ['As set', 'निर्धारित क्रम'], shuf: ['Shuffled', 'मिश्रित क्रम'], lang: ['Language', 'भाषा'], start: ['Start test', 'टेस्ट शुरू करें'],
+    resume: ['Resume saved attempt', 'सहेजा गया प्रयास जारी रखें'], answered: ['answered', 'उत्तरित'],
+    keys: ['Keys while testing: 1–4 or A–D to choose · → / N next · ← / P previous · M mark for review', 'कुंजियाँ: 1–4 या A–D उत्तर चुनें · → / N अगला · ← / P पिछला · M समीक्षा हेतु चिह्नित'],
+    prev: ['Your previous attempts', 'आपके पिछले प्रयास'], date: ['Date', 'तिथि'], score: ['Score', 'अंक'], correct: ['Correct', 'सही'], wrong: ['Wrong', 'गलत'],
+    skipped: ['Skipped', 'छोड़े'], timeT: ['Time', 'समय'], submit: ['Submit', 'जमा करें'], question: ['Question', 'प्रश्न'], of: ['of', '/'],
+    back: ['← Previous', '← पिछला'], clear: ['Clear', 'हटाएँ'], mfr: ['Mark for review', 'समीक्षा हेतु चिह्नित करें'], unmark: ['Unmark', 'चिह्न हटाएँ'],
+    next: ['Save & next →', 'सहेजें और आगे →'], saveL: ['Save', 'सहेजें'], pal: ['Question palette', 'प्रश्न पैलेट'], ans: ['Answered', 'उत्तरित'],
+    notans: ['Not answered', 'अनुत्तरित'], marked: ['Marked', 'चिह्नित'], notvis: ['Not visited', 'नहीं देखा'], subtest: ['Submit test', 'टेस्ट जमा करें'],
+    confirm: ['Submit the test?', 'क्या टेस्ट जमा करना है?'], after: ['After submission you will see your score and a full explanation for every option.', 'जमा करने के बाद आपको अंक और हर विकल्प की पूरी व्याख्या दिखेगी।'],
+    keep: ['Keep going', 'जारी रखें'], result: ['Result', 'परिणाम'], net: ['net score', 'शुद्ध अंक'], acc: ['accuracy', 'सटीकता'], taken: ['time taken', 'लिया गया समय'],
+    na: ['not attempted', 'अनुत्तरित'],
+    cut: ['For reference, the UPSC Prelims GS Paper I general-category cut-off has usually fallen between roughly 75 and 100 out of 200 in recent years. Aim for a net score of 110+ in practice to be safe.', 'संदर्भ के लिए: हाल के वर्षों में UPSC प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I का सामान्य वर्ग कट-ऑफ लगभग 75 से 100 (200 में से) के बीच रहा है। सुरक्षित रहने के लिए अभ्यास में 110+ शुद्ध अंक का लक्ष्य रखें।'],
+    tperf: ['Topic-wise performance', 'विषयवार प्रदर्शन'], topic: ['Topic', 'विषय'], qn: ['Qs', 'प्रश्न'], retake: ['Retake test', 'टेस्ट दोबारा दें'],
+    redo: ['Retake only wrong + skipped', 'केवल गलत + छोड़े गए दोबारा'], ae: ['Answers and explanations', 'उत्तर और व्याख्या'], allf: ['All', 'सभी'],
+    answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
+    yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
+    corr2: ['Correct', 'सही'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या'], home: ['Home', 'मुख पृष्ठ'],
+    qualT: ['Qualifying', 'अर्हक'], bm: ['Bookmark', 'बुकमार्क'], bmd: ['Bookmarked', 'बुकमार्क किया'],
+    qualcut: ['CSAT is qualifying: you need at least 66.67 out of 200 (33%). Aim for 100+ in practice so a tough paper cannot catch you out.', 'CSAT अर्हक है: 200 में से कम से कम 66.67 (33%) अंक चाहिए। अभ्यास में 100+ का लक्ष्य रखें ताकि कठिन प्रश्नपत्र में भी जोखिम न रहे।']
+  };
+  function lb(k) { var v = UI[k]; if (!v) return k; return LANG === 'en' ? v[0] : LANG === 'hi' ? v[1] : v[0] + ' / ' + v[1]; }
+  function hasHi(q) { return !!(q && q.h); }
+  /* bilingual text: en string, hi string; block=true puts Hindi on its own line */
+  function bi(en, hi, block) {
+    if (LANG === 'hi') return esc(hi || en);
+    if (LANG === 'en' || !hi) return esc(en);
+    return esc(en) + (block ? '<div class="hi">' + esc(hi) + '</div>' : ' <span class="hi-in">/ ' + esc(hi) + '</span>');
+  }
+  function H(q, f, i) { if (!q.h) return ''; return i == null ? q.h[f] : (q.h[f] || [])[i]; }
+  function langBar() {
+    return '<div class="langbar" role="group" aria-label="Language">' + [['en', 'EN'], ['hi', 'हिन्दी'], ['both', 'EN + हिं']].map(function (p) {
+      return '<button data-lang="' + p[0] + '"' + (LANG === p[0] ? ' class="on"' : '') + '>' + p[1] + '</button>'; }).join('') + '</div>';
+  }
+  function wireLang(root) {
+    (root || document).querySelectorAll('.langbar button').forEach(function (b) {
+      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); refresh(); };
+    });
+  }
+  function crumb() {
+    var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb('all') + '</a>';
+    return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
+  }
+  function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
+  function bmGet() { return ld('upsc-bm') || {}; }
+  function bmBtn(q) { var on = !!bmGet()[q.id]; return '<button class="btn bmk' + (on ? ' on' : '') + '" data-bm="' + esc(q.id) + '" aria-pressed="' + on + '">' + (on ? '★ ' + lb('bmd') : '☆ ' + lb('bm')) + '</button>'; }
+  function wireBm(root) {
+    (root || document).querySelectorAll('[data-bm]').forEach(function (b) {
+      b.onclick = function () { var B = bmGet(), id = b.getAttribute('data-bm'); if (B[id]) delete B[id]; else B[id] = Date.now(); sv('upsc-bm', B); var on = !!B[id]; b.className = 'btn bmk' + (on ? ' on' : ''); b.setAttribute('aria-pressed', on); b.innerHTML = on ? '★ ' + lb('bmd') : '☆ ' + lb('bm'); };
+    });
+  }
+  function refresh() {
+    if (view === 'home') home();
+    else if (view === 'test') { renderTop(); renderQ(); renderPal(); }
+    else if (view === 'results') results(lastR, lastF);
+  }
+
+  /* ---------- home ---------- */
+  function home() {
+    setView('home'); clearInterval(tick); document.onkeydown = null;
+    var saved = ld(KEY()), hist = ld(HKEY()) || [];
+    var n = T.questions.length, topics = {}, topicsHi = {};
+    T.questions.forEach(function (q) { topics[q.t] = (topics[q.t] || 0) + 1; if (q.h && q.h.t) topicsHi[q.t] = q.h.t; });
+    var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
+    var mins = T.minutes || Math.round(n * 1.2);
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + bi(T.title, T.title_hi, true) + '</h1>' + (T.desc ? '<p class="muted">' + bi(T.desc, T.desc_hi, true) + '</p>' : '') +
+      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + r2(n * MK()) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div>' + (T.qual ? '<div class="stat"><b>' + T.qual + '</b>' + lb('qualT') + '</div>' : '') + '</div>' +
+      '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
+      '<h2>' + lb('settings') + '</h2>' +
+      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice">' + lb('prac') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + ': +' + MK() + ' / −' + r2(PEN()) + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
+      '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
+      '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">' + lb('start') + '</button>' + (saved && !saved.done ? '<button class="btn" id="resume">' + lb('resume') + ' (' + Object.keys(saved.ans).length + ' ' + lb('answered') + ')</button>' : '') + '</div>' +
+      '<p class="kbd" style="margin-top:14px">' + lb('keys') + '</p></div>';
+    if (hist.length) {
+      h += '<div class="card" style="margin-top:16px"><h2>' + lb('prev') + '</h2><table class="hist"><tr><th>' + lb('date') + '</th><th class="n">' + lb('score') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th class="n">' + lb('timeT') + '</th></tr>' +
+        hist.slice(-10).reverse().map(function (x) { return '<tr><td>' + esc(x.d) + '</td><td class="n"><b>' + x.s + '</b>/' + x.m + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td class="n">' + fmt(x.t) + '</td></tr>'; }).join('') + '</table></div>';
+    }
+    app.innerHTML = h + '</div>';
+    wireLang(app);
+    document.getElementById('go').onclick = function () {
+      var order = T.questions.map(function (_, i) { return i; });
+      if (document.getElementById('shuf').value === '1') shuffle(order);
+      st = { u: location.href, ti: T.title, th: T.title_hi, qids: T.questions.map(function (q) { return q.id; }), order: order, ans: {}, mk: {}, vis: {}, cur: 0, mode: document.getElementById('mode').value, neg: document.getElementById('neg').value === '1', limit: (+document.getElementById('mins').value || 0) * 60, elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var r = document.getElementById('resume');
+    if (r) r.onclick = function () { st = saved; st.elapsed0 = saved.elapsed || 0; st.t0 = Date.now(); test(); };
+    window.scrollTo(0, 0);
+  }
+
+  function counts() {
+    var a = 0, m = 0;
+    for (var i = 0; i < st.order.length; i++) { var id = st.order[i]; if (st.ans[id] != null) a++; if (st.mk[id]) m++; }
+    return { a: a, m: m, u: st.order.length - a };
+  }
+
+  /* ---------- test ---------- */
+  function test() {
+    setView('test'); clearInterval(tick);
+    app.innerHTML = '<div class="topbar" id="tb"></div><div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
+    renderTop(); renderQ(); renderPal(); upTimer();
+    tick = setInterval(function () { upTimer(); if (Math.round(elapsed()) % 5 === 0) save(); }, 1000);
+    document.onkeydown = onKey;
+  }
+  function renderTop() {
+    var tb = document.getElementById('tb'); if (!tb) return;
+    tb.innerHTML = '<div class="wrap"><div class="ttl">' + bi(T.title, T.title_hi) + '</div>' + langBar() + '<div class="timer" id="tm"></div><button class="btn danger" id="sub">' + lb('submit') + '</button></div>';
+    wireLang(tb); document.getElementById('sub').onclick = confirmSubmit; upTimer();
+  }
+  function upTimer() {
+    var el = document.getElementById('tm'); if (!el || !st) return;
+    var e = elapsed();
+    if (st.limit) { var left = st.limit - e; el.textContent = '⏱ ' + fmt(left); el.className = 'timer' + (left < 300 ? ' low' : ''); if (left <= 0) { submit(); } }
+    else el.textContent = '⏱ ' + fmt(e);
+  }
+  function renderQ() {
+    var i = st.cur, q = Q(i), id = st.order[i];
+    st.vis[id] = 1;
+    var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + '</span></div>' +
+      '<div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
+    q.o.forEach(function (o, k) {
+      var cls = 'opt';
+      if (locked) { if (k === q.a) cls += ' right'; else if (k === chosen) cls += ' wrong'; }
+      else if (k === chosen) cls += ' sel';
+      h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></button>';
+    });
+    if (locked) h += explain(q, chosen);
+    h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>' + lb('back') + '</button>' +
+      '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>' + lb('clear') + '</button></div>' +
+      '<div class="row">' + bmBtn(q) + '<button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
+      '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? lb('saveL') : lb('next')) + '</button></div></div>';
+    var qp = document.getElementById('qp'); qp.innerHTML = h;
+    qp.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { choose(+b.getAttribute('data-k')); }; });
+    wireBm(qp);
+    document.getElementById('pv').onclick = function () { go(st.cur - 1); };
+    document.getElementById('nx').onclick = function () { if (st.cur < st.order.length - 1) go(st.cur + 1); else { save(); renderPal(); } };
+    document.getElementById('cl').onclick = function () { delete st.ans[id]; save(); renderQ(); renderPal(); };
+    document.getElementById('mkb').onclick = function () { if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); };
+  }
+  function choose(k) {
+    var id = st.order[st.cur];
+    if (st.mode === 'practice' && st.locked[id]) return;
+    st.ans[id] = k;
+    if (st.mode === 'practice') st.locked[id] = 1;
+    save(); renderQ(); renderPal();
+  }
+  function go(i) { if (i < 0 || i >= st.order.length) return; st.cur = i; save(); renderQ(); renderPal(); window.scrollTo(0, 0); }
+  function renderPal() {
+    var c = counts(), h = '<h2>' + lb('pal') + '</h2><div class="small muted">' + lb('ans') + ' ' + c.a + ' · ' + lb('notans') + ' ' + c.u + ' · ' + lb('marked') + ' ' + c.m + '</div><div class="pal">';
+    st.order.forEach(function (id, i) {
+      var cls = st.ans[id] != null ? (st.mk[id] ? 'am' : 'an') : (st.mk[id] ? 'mk' : (st.vis[id] ? 'nv' : ''));
+      if (i === st.cur) cls += ' cur';
+      h += '<button class="' + cls + '" data-i="' + i + '">' + (i + 1) + '</button>';
+    });
+    h += '</div><div class="legend"><span><i style="background:var(--okbg);border-color:var(--ok)"></i>' + lb('ans') + '</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>' + lb('notans') + '</span><span><i style="background:var(--mkbg);border-color:var(--mk)"></i>' + lb('marked') + '</span><span><i></i>' + lb('notvis') + '</span></div>' +
+      '<button class="btn danger" style="width:100%;margin-top:14px" id="sub2">' + lb('subtest') + '</button>';
+    var pp = document.getElementById('pp'); pp.innerHTML = h;
+    pp.querySelectorAll('.pal button').forEach(function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
+    document.getElementById('sub2').onclick = confirmSubmit;
+  }
+  function onKey(e) {
+    if (!st || st.done || document.querySelector('.modal')) return;
+    if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    var k = (e.key || '').toLowerCase();
+    if (k.length === 1 && '1234'.indexOf(k) >= 0) choose(+k - 1);
+    else if (k.length === 1 && 'abcd'.indexOf(k) >= 0) choose(L.indexOf(k));
+    else if (k === 'arrowright' || k === 'n') go(st.cur + 1);
+    else if (k === 'arrowleft' || k === 'p') go(st.cur - 1);
+    else if (k === 'm') { var id = st.order[st.cur]; if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); }
+  }
+  function confirmSubmit() {
+    var c = counts(), d = document.createElement('div'); d.className = 'modal';
+    d.innerHTML = '<div class="card"><h2>' + lb('confirm') + '</h2><p>' + lb('ans') + ' <b>' + c.a + '</b> · ' + lb('notans') + ' <b>' + c.u + '</b> · ' + lb('marked') + ' <b>' + c.m + '</b></p><p class="small muted">' + lb('after') + '</p><div class="row" style="justify-content:flex-end"><button class="btn" id="no">' + lb('keep') + '</button><button class="btn danger" id="yes">' + lb('submit') + '</button></div></div>';
+    document.body.appendChild(d);
+    d.querySelector('#no').onclick = function () { d.remove(); };
+    d.querySelector('#yes').onclick = function () { d.remove(); submit(); };
+  }
+  function submit() {
+    if (st.done) return;
+    clearInterval(tick); document.onkeydown = null;
+    st.elapsed = elapsed(); st.done = true;
+    var r = score();
+    var hist = ld(HKEY()) || [];
+    hist.push({ d: new Date().toLocaleString(), s: r.net, m: r.max, c: r.c, w: r.w, k: r.k, t: Math.round(st.elapsed) });
+    sv(HKEY(), hist.slice(-30)); rm(KEY());
+    track(r);
+    results(r, 'all');
+  }
+  function track(r) {
+    try {
+      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, now = Date.now();
+      st.order.forEach(function (id) {
+        var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
+        if (a == null) { x.k++; return; }
+        if (a === q.a) { x.c++; delete W[q.id]; }
+        else { x.w++; W[q.id] = { n: ((W[q.id] && W[q.id].n) || 0) + 1, d: now, t: T.id }; }
+      });
+      sv('upsc-wrong', W); sv('upsc-stats', S);
+      sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });
+    } catch (e) {}
+  }
+  function score() {
+    var c = 0, w = 0, k = 0, by = {}, byHi = {};
+    st.order.forEach(function (id) {
+      var q = T.questions[id], a = st.ans[id], t = by[q.t] || (by[q.t] = { n: 0, c: 0, w: 0, k: 0 });
+      if (q.h && q.h.t) byHi[q.t] = q.h.t;
+      t.n++;
+      if (a == null) { k++; t.k++; } else if (a === q.a) { c++; t.c++; } else { w++; t.w++; }
+    });
+    var pen = st.neg ? PEN() : 0;
+    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * MK() - w * pen), max: r2(st.order.length * MK()), neg: r2(w * pen) };
+  }
+
+  /* ---------- results ---------- */
+  function results(r, f) {
+    setView('results'); lastR = r; lastF = f || 'all';
+    var n = st.order.length, att = r.c + r.w;
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + lb('result') + ': ' + bi(T.title, T.title_hi) + '</h1>' +
+      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + r2(r.c * MK()) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
+      '<p class="small muted">' + lb(T.qual ? 'qualcut' : 'cut') + '</p>' +
+      '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
+      Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
+      '</table><div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
+      '<div class="card" style="margin-top:16px"><h2>' + lb('ae') + '</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
+    app.innerHTML = h;
+    wireLang(app);
+    document.getElementById('again').onclick = home;
+    var rd = document.getElementById('redo');
+    if (rd) rd.onclick = function () {
+      var ids = st.order.filter(function (id) { return st.ans[id] !== T.questions[id].a; });
+      st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * ((T.minutes || 120) * 60 / Math.max(1, T.questions.length))), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var F = [['all', lb('allf') + ' (' + n + ')'], ['wrong', lb('wrong') + ' (' + r.w + ')'], ['skip', lb('na') + ' (' + r.k + ')'], ['right', lb('correct') + ' (' + r.c + ')'], ['mk', lb('marked') + ' (' + Object.keys(st.mk).length + ')']];
+    var fl = document.getElementById('flt');
+    fl.innerHTML = F.map(function (x) { return '<button data-f="' + x[0] + '"' + (x[0] === lastF ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('');
+    fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
+    review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
+  }
+  function explain(q, chosen) {
+    var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
+    var h = '<div class="expl">';
+    if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': (' + L[q.a] + ') ' + esc(q.o[q.a]) + '</b>\n' + esc(q.ex);
+    if (LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': (' + L[q.a] + ') ' + esc(hiOpt) + '</b>\n' + esc(hiEx) + '</div>';
+    h += '</div>';
+    if (q.w && q.w.length) {
+      h += '<div class="why"><div class="whyh">' + lb('why') + '</div>';
+      q.w.forEach(function (w, k) {
+        if (!w) return;
+        var tag = (k === q.a ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
+        h += '<div class="' + (k === q.a ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
+      });
+      h += '</div>';
+    }
+    return h;
+  }
+  function review(f) {
+    var out = '';
+    st.order.forEach(function (id, i) {
+      var q = T.questions[id], a = st.ans[id], status = a == null ? 'skip' : (a === q.a ? 'right' : 'wrong');
+      if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
+      var badge = status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
+      q.o.forEach(function (o, k) { var cls = 'opt' + (k === q.a ? ' right' : (k === a ? ' wrong' : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + ' · ' + lb('corrA') + ': (' + L[q.a] + ')</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
+    });
+    var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
+  }
+
+  window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('upsc-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };
+})();
+</script><script>UPSC.start(window.TEST);</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>

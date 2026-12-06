@@ -340,7 +340,7 @@ def build():
             hmeta, nhi = attach_hindi(p, qs)
             tid = meta.get('id', p.stem)
             for q in qs:
-                key = re.sub(r'\W+', '', q['q'].lower())[:160]
+                key = re.sub(r'\W+', '', q['q'].lower())
                 if key in seen:
                     print(f'WARNING duplicate question: {q["id"]} == {seen[key]}', file=sys.stderr)
                 seen[key] = q['id']

@@ -1,5 +1,5 @@
 {
- "total": 1400,
+ "total": 1480,
  "hindi": 1400,
  "folders": [
   {
@@ -903,7 +903,37 @@
    "label_hi": "CSAT (सामान्य अध्ययन प्रश्नपत्र II)",
    "blurb": "Full-length Paper II tests: 80 questions, 2 hours, +2.5 / −0.83. You need 66.67 out of 200 to qualify.",
    "blurb_hi": "पूर्ण-लंबाई प्रश्नपत्र II टेस्ट: 80 प्रश्न, 2 घंटे, +2.5 / −0.83। अर्हता के लिए 200 में से 66.67 अंक चाहिए।",
-   "tests": [],
+   "tests": [
+    {
+     "id": "csat-01",
+     "title": "CSAT Test 01: Full-length Paper II",
+     "title_hi": "",
+     "desc": "80 questions in the UPSC pattern: reading comprehension, logical reasoning and analytical ability, basic numeracy and data interpretation.",
+     "desc_hi": "",
+     "n": 80,
+     "n_hi": 0,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Reading Comprehension",
+       26
+      ],
+      [
+       "Basic Numeracy",
+       24
+      ],
+      [
+       "Logical Reasoning and Analytical Ability",
+       22
+      ],
+      [
+       "Data Interpretation",
+       8
+      ]
+     ],
+     "file": "csat-questions/csat-01.html"
+    }
+   ],
    "months": []
   }
  ],
