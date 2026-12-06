@@ -71,12 +71,24 @@ select,input[type=number]{font:inherit;padding:7px 10px;border-radius:8px;border
 .kbd{font-size:.78rem;color:var(--muted)}
 .hist td{font-size:.85rem}
 .crumb{font-size:.9rem;margin-bottom:8px}
-</style></head><body><div id="app"></div><script src="assets/bank.js"></script><script>/* UPSC Prelims test engine — self-contained, no dependencies.
-   Usage: window.UPSC.start(TEST) where TEST = {id,title,desc,back,minutes,questions:[{id,t,q,o:[4],a:0-3,ex,w:[4]}]} */
+.hi{font-family:"Noto Sans Devanagari","Nirmala UI","Mangal",system-ui,sans-serif;margin-top:6px;padding-top:6px;border-top:1px dashed var(--line);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.95em}
+.hi-in{font-family:"Noto Sans Devanagari","Nirmala UI","Mangal",system-ui,sans-serif;color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line);border-radius:9px;overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.85rem}
+.langbar button.on{background:var(--brand);color:#fff}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.85rem;text-transform:uppercase;letter-spacing:.03em}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}}
+</style></head><body><div id="app"></div><script src="assets/bank.js"></script><script>/* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
+   Usage: window.UPSC.start(TEST)
+   TEST = {id,title,title_hi,desc,desc_hi,back,minutes,questions:[{id,t,q,o:[4],a,ex,w:[4],h:{t,q,o,ex,w}}]} */
 (function () {
   'use strict';
   var L = 'abcd';
-  var app, T, st, tick;
+  var app, T, st, tick, view = 'home', lastR = null, lastF = 'all';
+  var LANG = 'both';
   function sv(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function ld(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   function rm(k) { try { localStorage.removeItem(k); } catch (e) {} }
@@ -90,29 +102,80 @@ select,input[type=number]{font:inherit;padding:7px 10px;border-radius:8px;border
   function save() { if (st && !st.done) { st.elapsed = elapsed(); sv(KEY(), st); } }
   function elapsed() { return st.elapsed0 + (Date.now() - st.t0) / 1000; }
 
+  /* ---------- i18n ---------- */
+  var UI = {
+    all: ['← All tests', '← सभी टेस्ट'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
+    exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
+    mark: ['Marking', 'अंकन'], ups: ['UPSC: +2 correct, −0.66 wrong', 'UPSC: सही +2, गलत −0.66'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
+    time: ['Time limit (minutes)', 'समय सीमा (मिनट)'], notimer: ['0 = no timer', '0 = कोई टाइमर नहीं'], order: ['Question order', 'प्रश्न क्रम'],
+    asset: ['As set', 'निर्धारित क्रम'], shuf: ['Shuffled', 'मिश्रित क्रम'], lang: ['Language', 'भाषा'], start: ['Start test', 'टेस्ट शुरू करें'],
+    resume: ['Resume saved attempt', 'सहेजा गया प्रयास जारी रखें'], answered: ['answered', 'उत्तरित'],
+    keys: ['Keys while testing: 1–4 or A–D to choose · → / N next · ← / P previous · M mark for review', 'कुंजियाँ: 1–4 या A–D उत्तर चुनें · → / N अगला · ← / P पिछला · M समीक्षा हेतु चिह्नित'],
+    prev: ['Your previous attempts', 'आपके पिछले प्रयास'], date: ['Date', 'तिथि'], score: ['Score', 'अंक'], correct: ['Correct', 'सही'], wrong: ['Wrong', 'गलत'],
+    skipped: ['Skipped', 'छोड़े'], timeT: ['Time', 'समय'], submit: ['Submit', 'जमा करें'], question: ['Question', 'प्रश्न'], of: ['of', '/'],
+    back: ['← Previous', '← पिछला'], clear: ['Clear', 'हटाएँ'], mfr: ['Mark for review', 'समीक्षा हेतु चिह्नित करें'], unmark: ['Unmark', 'चिह्न हटाएँ'],
+    next: ['Save & next →', 'सहेजें और आगे →'], saveL: ['Save', 'सहेजें'], pal: ['Question palette', 'प्रश्न पैलेट'], ans: ['Answered', 'उत्तरित'],
+    notans: ['Not answered', 'अनुत्तरित'], marked: ['Marked', 'चिह्नित'], notvis: ['Not visited', 'नहीं देखा'], subtest: ['Submit test', 'टेस्ट जमा करें'],
+    confirm: ['Submit the test?', 'क्या टेस्ट जमा करना है?'], after: ['After submission you will see your score and a full explanation for every option.', 'जमा करने के बाद आपको अंक और हर विकल्प की पूरी व्याख्या दिखेगी।'],
+    keep: ['Keep going', 'जारी रखें'], result: ['Result', 'परिणाम'], net: ['net score', 'शुद्ध अंक'], acc: ['accuracy', 'सटीकता'], taken: ['time taken', 'लिया गया समय'],
+    na: ['not attempted', 'अनुत्तरित'],
+    cut: ['For reference, the UPSC Prelims GS Paper I general-category cut-off has usually fallen between roughly 75 and 100 out of 200 in recent years. Aim for a net score of 110+ in practice to be safe.', 'संदर्भ के लिए: हाल के वर्षों में UPSC प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I का सामान्य वर्ग कट-ऑफ लगभग 75 से 100 (200 में से) के बीच रहा है। सुरक्षित रहने के लिए अभ्यास में 110+ शुद्ध अंक का लक्ष्य रखें।'],
+    tperf: ['Topic-wise performance', 'विषयवार प्रदर्शन'], topic: ['Topic', 'विषय'], qn: ['Qs', 'प्रश्न'], retake: ['Retake test', 'टेस्ट दोबारा दें'],
+    redo: ['Retake only wrong + skipped', 'केवल गलत + छोड़े गए दोबारा'], ae: ['Answers and explanations', 'उत्तर और व्याख्या'], allf: ['All', 'सभी'],
+    answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
+    yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
+    corr2: ['Correct +2', 'सही +2'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या']
+  };
+  function lb(k) { var v = UI[k]; if (!v) return k; return LANG === 'en' ? v[0] : LANG === 'hi' ? v[1] : v[0] + ' / ' + v[1]; }
+  function hasHi(q) { return !!(q && q.h); }
+  /* bilingual text: en string, hi string; block=true puts Hindi on its own line */
+  function bi(en, hi, block) {
+    if (LANG === 'hi') return esc(hi || en);
+    if (LANG === 'en' || !hi) return esc(en);
+    return esc(en) + (block ? '<div class="hi">' + esc(hi) + '</div>' : ' <span class="hi-in">/ ' + esc(hi) + '</span>');
+  }
+  function H(q, f, i) { if (!q.h) return ''; return i == null ? q.h[f] : (q.h[f] || [])[i]; }
+  function langBar() {
+    return '<div class="langbar" role="group" aria-label="Language">' + [['en', 'EN'], ['hi', 'हिन्दी'], ['both', 'EN + हिं']].map(function (p) {
+      return '<button data-lang="' + p[0] + '"' + (LANG === p[0] ? ' class="on"' : '') + '>' + p[1] + '</button>'; }).join('') + '</div>';
+  }
+  function wireLang(root) {
+    (root || document).querySelectorAll('.langbar button').forEach(function (b) {
+      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); refresh(); };
+    });
+  }
+  function refresh() {
+    if (view === 'home') home();
+    else if (view === 'test') { renderTop(); renderQ(); renderPal(); }
+    else if (view === 'results') results(lastR, lastF);
+  }
+
+  /* ---------- home ---------- */
   function home() {
-    clearInterval(tick);
+    view = 'home'; clearInterval(tick); document.onkeydown = null;
     var saved = ld(KEY()), hist = ld(HKEY()) || [];
-    var n = T.questions.length, topics = {};
-    T.questions.forEach(function (q) { topics[q.t] = (topics[q.t] || 0) + 1; });
-    var tl = Object.keys(topics).map(function (k) { return esc(k) + ' (' + topics[k] + ')'; }).join(' · ');
+    var n = T.questions.length, topics = {}, topicsHi = {};
+    T.questions.forEach(function (q) { topics[q.t] = (topics[q.t] || 0) + 1; if (q.h && q.h.t) topicsHi[q.t] = q.h.t; });
+    var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
     var mins = T.minutes || Math.round(n * 1.2);
-    var h = '<div class="wrap">' + (T.back ? '<div class="crumb"><a href="' + esc(T.back) + '">← All tests</a></div>' : '') +
-      '<div class="card"><h1>' + esc(T.title) + '</h1>' + (T.desc ? '<p class="muted">' + esc(T.desc) + '</p>' : '') +
-      '<div class="stats"><div class="stat br"><b>' + n + '</b>questions</div><div class="stat"><b>' + (n * 2) + '</b>maximum marks</div><div class="stat"><b>' + mins + ' min</b>suggested time</div></div>' +
-      '<p class="small muted"><b>Topics:</b> ' + tl + '</p>' +
-      '<h2>Settings</h2>' +
-      '<label class="opt2"><span style="min-width:150px">Mode</span><select id="mode"><option value="exam">Exam: answers revealed after submission</option><option value="practice">Practice: explanation after each answer</option></select></label>' +
-      '<label class="opt2"><span style="min-width:150px">Marking</span><select id="neg"><option value="1">UPSC: +2 correct, −0.66 wrong</option><option value="0">No negative marking</option></select></label>' +
-      '<label class="opt2"><span style="min-width:150px">Time limit (minutes)</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">0 = no timer</span></label>' +
-      '<label class="opt2"><span style="min-width:150px">Question order</span><select id="shuf"><option value="0">As set</option><option value="1">Shuffled</option></select></label>' +
-      '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">Start test</button>' + (saved && !saved.done ? '<button class="btn" id="resume">Resume saved attempt (' + Object.keys(saved.ans).length + ' answered)</button>' : '') + '</div>' +
-      '<p class="kbd" style="margin-top:14px">Keys while testing: 1–4 or A–D to choose · → / N next · ← / P previous · M mark for review</p></div>';
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + (T.back ? '<div class="crumb"><a href="' + esc(T.back) + '">' + lb('all') + '</a></div>' : '<span></span>') + langBar() + '</div>' +
+      '<div class="card"><h1>' + bi(T.title, T.title_hi, true) + '</h1>' + (T.desc ? '<p class="muted">' + bi(T.desc, T.desc_hi, true) + '</p>' : '') +
+      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + (n * 2) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div></div>' +
+      '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
+      '<h2>' + lb('settings') + '</h2>' +
+      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice">' + lb('prac') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
+      '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
+      '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">' + lb('start') + '</button>' + (saved && !saved.done ? '<button class="btn" id="resume">' + lb('resume') + ' (' + Object.keys(saved.ans).length + ' ' + lb('answered') + ')</button>' : '') + '</div>' +
+      '<p class="kbd" style="margin-top:14px">' + lb('keys') + '</p></div>';
     if (hist.length) {
-      h += '<div class="card" style="margin-top:16px"><h2>Your previous attempts</h2><table class="hist"><tr><th>Date</th><th class="n">Score</th><th class="n">Correct</th><th class="n">Wrong</th><th class="n">Skipped</th><th class="n">Time</th></tr>' +
+      h += '<div class="card" style="margin-top:16px"><h2>' + lb('prev') + '</h2><table class="hist"><tr><th>' + lb('date') + '</th><th class="n">' + lb('score') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th class="n">' + lb('timeT') + '</th></tr>' +
         hist.slice(-10).reverse().map(function (x) { return '<tr><td>' + esc(x.d) + '</td><td class="n"><b>' + x.s + '</b>/' + x.m + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td class="n">' + fmt(x.t) + '</td></tr>'; }).join('') + '</table></div>';
     }
     app.innerHTML = h + '</div>';
+    wireLang(app);
     document.getElementById('go').onclick = function () {
       var order = T.questions.map(function (_, i) { return i; });
       if (document.getElementById('shuf').value === '1') shuffle(order);
@@ -130,41 +193,42 @@ select,input[type=number]{font:inherit;padding:7px 10px;border-radius:8px;border
     return { a: a, m: m, u: st.order.length - a };
   }
 
+  /* ---------- test ---------- */
   function test() {
-    clearInterval(tick);
-    app.innerHTML = '<div class="topbar"><div class="wrap"><div class="ttl">' + esc(T.title) + '</div><div class="timer" id="tm"></div><button class="btn danger" id="sub">Submit</button></div></div>' +
-      '<div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
-    document.getElementById('sub').onclick = confirmSubmit;
-    renderQ(); renderPal(); upTimer();
+    view = 'test'; clearInterval(tick);
+    app.innerHTML = '<div class="topbar" id="tb"></div><div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
+    renderTop(); renderQ(); renderPal(); upTimer();
     tick = setInterval(function () { upTimer(); if (Math.round(elapsed()) % 5 === 0) save(); }, 1000);
     document.onkeydown = onKey;
   }
-
+  function renderTop() {
+    var tb = document.getElementById('tb'); if (!tb) return;
+    tb.innerHTML = '<div class="wrap"><div class="ttl">' + bi(T.title, T.title_hi) + '</div>' + langBar() + '<div class="timer" id="tm"></div><button class="btn danger" id="sub">' + lb('submit') + '</button></div>';
+    wireLang(tb); document.getElementById('sub').onclick = confirmSubmit; upTimer();
+  }
   function upTimer() {
-    var el = document.getElementById('tm'); if (!el) return;
+    var el = document.getElementById('tm'); if (!el || !st) return;
     var e = elapsed();
     if (st.limit) { var left = st.limit - e; el.textContent = '⏱ ' + fmt(left); el.className = 'timer' + (left < 300 ? ' low' : ''); if (left <= 0) { submit(); } }
     else el.textContent = '⏱ ' + fmt(e);
   }
-
   function renderQ() {
     var i = st.cur, q = Q(i), id = st.order[i];
     st.vis[id] = 1;
     var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
-    var h = '<div class="qmeta"><b>Question ' + (i + 1) + ' of ' + st.order.length + '</b><span class="tag">' + esc(q.t) + '</span></div>' +
-      '<div class="qtext">' + esc(q.q) + '</div>';
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + '</span></div>' +
+      '<div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
     q.o.forEach(function (o, k) {
       var cls = 'opt';
       if (locked) { if (k === q.a) cls += ' right'; else if (k === chosen) cls += ' wrong'; }
       else if (k === chosen) cls += ' sel';
-      h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + esc(o) + '</span></button>';
+      h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></button>';
     });
     if (locked) h += explain(q, chosen);
-    h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>← Previous</button>' +
-      (st.mode === 'practice' && !locked ? '' : '') +
-      '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>Clear</button></div>' +
-      '<div class="row"><button class="btn mk" id="mkb">' + (st.mk[id] ? 'Unmark' : 'Mark for review') + '</button>' +
-      '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? 'Save' : 'Save &amp; next →') + '</button></div></div>';
+    h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>' + lb('back') + '</button>' +
+      '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>' + lb('clear') + '</button></div>' +
+      '<div class="row"><button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
+      '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? lb('saveL') : lb('next')) + '</button></div></div>';
     var qp = document.getElementById('qp'); qp.innerHTML = h;
     qp.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { choose(+b.getAttribute('data-k')); }; });
     document.getElementById('pv').onclick = function () { go(st.cur - 1); };
@@ -172,7 +236,6 @@ select,input[type=number]{font:inherit;padding:7px 10px;border-radius:8px;border
     document.getElementById('cl').onclick = function () { delete st.ans[id]; save(); renderQ(); renderPal(); };
     document.getElementById('mkb').onclick = function () { if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); };
   }
-
   function choose(k) {
     var id = st.order[st.cur];
     if (st.mode === 'practice' && st.locked[id]) return;
@@ -181,40 +244,36 @@ select,input[type=number]{font:inherit;padding:7px 10px;border-radius:8px;border
     save(); renderQ(); renderPal();
   }
   function go(i) { if (i < 0 || i >= st.order.length) return; st.cur = i; save(); renderQ(); renderPal(); window.scrollTo(0, 0); }
-
   function renderPal() {
-    var c = counts(), h = '<h2>Question palette</h2><div class="small muted">Answered ' + c.a + ' · Not answered ' + c.u + ' · Marked ' + c.m + '</div><div class="pal">';
+    var c = counts(), h = '<h2>' + lb('pal') + '</h2><div class="small muted">' + lb('ans') + ' ' + c.a + ' · ' + lb('notans') + ' ' + c.u + ' · ' + lb('marked') + ' ' + c.m + '</div><div class="pal">';
     st.order.forEach(function (id, i) {
       var cls = st.ans[id] != null ? (st.mk[id] ? 'am' : 'an') : (st.mk[id] ? 'mk' : (st.vis[id] ? 'nv' : ''));
       if (i === st.cur) cls += ' cur';
       h += '<button class="' + cls + '" data-i="' + i + '">' + (i + 1) + '</button>';
     });
-    h += '</div><div class="legend"><span><i style="background:var(--okbg);border-color:var(--ok)"></i>Answered</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>Not answered</span><span><i style="background:var(--mkbg);border-color:var(--mk)"></i>Marked</span><span><i></i>Not visited</span></div>' +
-      '<button class="btn danger" style="width:100%;margin-top:14px" id="sub2">Submit test</button>';
+    h += '</div><div class="legend"><span><i style="background:var(--okbg);border-color:var(--ok)"></i>' + lb('ans') + '</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>' + lb('notans') + '</span><span><i style="background:var(--mkbg);border-color:var(--mk)"></i>' + lb('marked') + '</span><span><i></i>' + lb('notvis') + '</span></div>' +
+      '<button class="btn danger" style="width:100%;margin-top:14px" id="sub2">' + lb('subtest') + '</button>';
     var pp = document.getElementById('pp'); pp.innerHTML = h;
     pp.querySelectorAll('.pal button').forEach(function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
     document.getElementById('sub2').onclick = confirmSubmit;
   }
-
   function onKey(e) {
     if (!st || st.done || document.querySelector('.modal')) return;
     if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
-    var k = e.key.toLowerCase();
-    if ('1234'.indexOf(k) >= 0 && k) choose(+k - 1);
-    else if ('abcd'.indexOf(k) >= 0 && k.length === 1) choose(L.indexOf(k));
+    var k = (e.key || '').toLowerCase();
+    if (k.length === 1 && '1234'.indexOf(k) >= 0) choose(+k - 1);
+    else if (k.length === 1 && 'abcd'.indexOf(k) >= 0) choose(L.indexOf(k));
     else if (k === 'arrowright' || k === 'n') go(st.cur + 1);
     else if (k === 'arrowleft' || k === 'p') go(st.cur - 1);
     else if (k === 'm') { var id = st.order[st.cur]; if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); }
   }
-
   function confirmSubmit() {
     var c = counts(), d = document.createElement('div'); d.className = 'modal';
-    d.innerHTML = '<div class="card"><h2>Submit the test?</h2><p>Answered <b>' + c.a + '</b> · Not answered <b>' + c.u + '</b> · Marked for review <b>' + c.m + '</b></p><p class="small muted">After submission you will see your score and a full explanation for every option.</p><div class="row" style="justify-content:flex-end"><button class="btn" id="no">Keep going</button><button class="btn danger" id="yes">Submit</button></div></div>';
+    d.innerHTML = '<div class="card"><h2>' + lb('confirm') + '</h2><p>' + lb('ans') + ' <b>' + c.a + '</b> · ' + lb('notans') + ' <b>' + c.u + '</b> · ' + lb('marked') + ' <b>' + c.m + '</b></p><p class="small muted">' + lb('after') + '</p><div class="row" style="justify-content:flex-end"><button class="btn" id="no">' + lb('keep') + '</button><button class="btn danger" id="yes">' + lb('submit') + '</button></div></div>';
     document.body.appendChild(d);
     d.querySelector('#no').onclick = function () { d.remove(); };
     d.querySelector('#yes').onclick = function () { d.remove(); submit(); };
   }
-
   function submit() {
     if (st.done) return;
     clearInterval(tick); document.onkeydown = null;
@@ -223,31 +282,34 @@ select,input[type=number]{font:inherit;padding:7px 10px;border-radius:8px;border
     var hist = ld(HKEY()) || [];
     hist.push({ d: new Date().toLocaleString(), s: r.net, m: r.max, c: r.c, w: r.w, k: r.k, t: Math.round(st.elapsed) });
     sv(HKEY(), hist.slice(-30)); rm(KEY());
-    results(r);
+    results(r, 'all');
   }
-
   function score() {
-    var c = 0, w = 0, k = 0, by = {};
+    var c = 0, w = 0, k = 0, by = {}, byHi = {};
     st.order.forEach(function (id) {
       var q = T.questions[id], a = st.ans[id], t = by[q.t] || (by[q.t] = { n: 0, c: 0, w: 0, k: 0 });
+      if (q.h && q.h.t) byHi[q.t] = q.h.t;
       t.n++;
       if (a == null) { k++; t.k++; } else if (a === q.a) { c++; t.c++; } else { w++; t.w++; }
     });
     var pen = st.neg ? 2 / 3 : 0;
-    return { c: c, w: w, k: k, by: by, pen: pen, net: r2(c * 2 - w * pen), max: st.order.length * 2, neg: r2(w * pen) };
+    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * 2 - w * pen), max: st.order.length * 2, neg: r2(w * pen) };
   }
 
-  function results(r) {
+  /* ---------- results ---------- */
+  function results(r, f) {
+    view = 'results'; lastR = r; lastF = f || 'all';
     var n = st.order.length, att = r.c + r.w;
-    var h = '<div class="wrap">' + (T.back ? '<div class="crumb"><a href="' + esc(T.back) + '">← All tests</a></div>' : '') +
-      '<div class="card"><h1>Result: ' + esc(T.title) + '</h1>' +
-      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>net score</div><div class="stat okk"><b>' + r.c + '</b>correct (+' + (r.c * 2) + ')</div><div class="stat bad"><b>' + r.w + '</b>wrong (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>not attempted</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>accuracy</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>time taken</div></div>' +
-      '<p class="small muted">For reference, the UPSC Prelims GS Paper I general-category cut-off has usually fallen between roughly 75 and 100 out of 200 in recent years. Aim for a net score of 110+ in practice to be safe.</p>' +
-      '<h2>Topic-wise performance</h2><table><tr><th>Topic</th><th class="n">Qs</th><th class="n">Correct</th><th class="n">Wrong</th><th class="n">Skipped</th><th>Accuracy</th></tr>' +
-      Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + esc(t) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
-      '</table><div class="row" style="margin-top:16px"><button class="btn pri" id="again">Retake test</button>' + (r.w + r.k ? '<button class="btn" id="redo">Retake only wrong + skipped (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
-      '<div class="card" style="margin-top:16px"><h2>Answers and explanations</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + (T.back ? '<div class="crumb"><a href="' + esc(T.back) + '">' + lb('all') + '</a></div>' : '<span></span>') + langBar() + '</div>' +
+      '<div class="card"><h1>' + lb('result') + ': ' + bi(T.title, T.title_hi) + '</h1>' +
+      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + (r.c * 2) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
+      '<p class="small muted">' + lb('cut') + '</p>' +
+      '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
+      Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
+      '</table><div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
+      '<div class="card" style="margin-top:16px"><h2>' + lb('ae') + '</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
     app.innerHTML = h;
+    wireLang(app);
     document.getElementById('again').onclick = home;
     var rd = document.getElementById('redo');
     if (rd) rd.onclick = function () {
@@ -255,36 +317,42 @@ select,input[type=number]{font:inherit;padding:7px 10px;border-radius:8px;border
       st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * 72), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
       test();
     };
-    var F = [['all', 'All (' + n + ')'], ['wrong', 'Wrong (' + r.w + ')'], ['skip', 'Not attempted (' + r.k + ')'], ['right', 'Correct (' + r.c + ')'], ['mk', 'Marked (' + Object.keys(st.mk).length + ')']];
+    var F = [['all', lb('allf') + ' (' + n + ')'], ['wrong', lb('wrong') + ' (' + r.w + ')'], ['skip', lb('na') + ' (' + r.k + ')'], ['right', lb('correct') + ' (' + r.c + ')'], ['mk', lb('marked') + ' (' + Object.keys(st.mk).length + ')']];
     var fl = document.getElementById('flt');
-    fl.innerHTML = F.map(function (f, i) { return '<button data-f="' + f[0] + '"' + (i === 0 ? ' class="on"' : '') + '>' + f[1] + '</button>'; }).join('');
-    fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; review(b.getAttribute('data-f')); }; });
-    review('all'); window.scrollTo(0, 0);
+    fl.innerHTML = F.map(function (x) { return '<button data-f="' + x[0] + '"' + (x[0] === lastF ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('');
+    fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
+    review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
   }
-
   function explain(q, chosen) {
-    var h = '<div class="expl"><b>Answer: (' + L[q.a] + ') ' + esc(q.o[q.a]) + '</b>\n' + esc(q.ex) + '</div>';
+    var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
+    var h = '<div class="expl">';
+    if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': (' + L[q.a] + ') ' + esc(q.o[q.a]) + '</b>\n' + esc(q.ex);
+    if (LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': (' + L[q.a] + ') ' + esc(hiOpt) + '</b>\n' + esc(hiEx) + '</div>';
+    h += '</div>';
     if (q.w && q.w.length) {
-      h += '<div class="why">';
-      q.w.forEach(function (w, k) { if (!w) return; h += '<div class="' + (k === q.a ? 'c' : '') + '"><b>(' + L[k] + ')' + (k === q.a ? ' ✓ correct' : ' ✗ incorrect') + (k === chosen ? ' · your answer' : '') + ':</b> ' + esc(w) + '</div>'; });
+      h += '<div class="why"><div class="whyh">' + lb('why') + '</div>';
+      q.w.forEach(function (w, k) {
+        if (!w) return;
+        var tag = (k === q.a ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
+        h += '<div class="' + (k === q.a ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
+      });
       h += '</div>';
     }
     return h;
   }
-
   function review(f) {
     var out = '';
     st.order.forEach(function (id, i) {
       var q = T.questions[id], a = st.ans[id], status = a == null ? 'skip' : (a === q.a ? 'right' : 'wrong');
       if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
-      var badge = status === 'right' ? '<span class="badge ok">Correct +2</span>' : status === 'wrong' ? '<span class="badge bad">Wrong −' + r2(st.neg ? 2 / 3 : 0) + '</span>' : '<span class="badge sk">Not attempted 0</span>';
-      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + esc(q.t) + '</span></b>' + badge + '</div><div class="qtext">' + esc(q.q) + '</div>';
-      q.o.forEach(function (o, k) { var cls = 'opt' + (k === q.a ? ' right' : (k === a ? ' wrong' : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + esc(o) + '</span></div>'; });
-      out += '<div class="small muted">Your answer: ' + (a == null ? 'not attempted' : '(' + L[a] + ')') + ' · Correct answer: (' + L[q.a] + ')</div>' + explain(q, a) + '</div>';
+      var badge = status === 'right' ? '<span class="badge ok">' + lb('corr2') + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? 2 / 3 : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
+      q.o.forEach(function (o, k) { var cls = 'opt' + (k === q.a ? ' right' : (k === a ? ' wrong' : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + ' · ' + lb('corrA') + ': (' + L[q.a] + ')</div>' + explain(q, a) + '</div>';
     });
-    document.getElementById('rvl').innerHTML = out || '<p class="muted">No questions in this view.</p>';
+    document.getElementById('rvl').innerHTML = out || '<p class="muted">' + lb('none') + '</p>';
   }
 
-  window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); home(); } };
+  window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('upsc-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };
 })();
-</script><script>(function(){var Q={"Current Affairs": 20, "Polity": 14, "History": 10, "Art & Culture": 5, "Geography": 14, "Economy": 13, "Environment": 12, "Science & Technology": 12},B=window.BANK.slice(),pick=[],used={};function sh(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}sh(B);Object.keys(Q).forEach(function(s){var n=Q[s];B.forEach(function(q){if(n>0&&q.s===s&&!used[q.id]){pick.push(q);used[q.id]=1;n--;}});});B.forEach(function(q){if(pick.length<100&&!used[q.id]){pick.push(q);used[q.id]=1;}});var T={id:'mock',title:'Random full-length mock (100 Qs)',desc:'Drawn at random from the whole bank in UPSC-like proportions. Reload the page for a new set.',back:'index.html',minutes:120,questions:pick};UPSC.start(T);})();</script></body></html>
+</script><script>(function(){var Q={"Current Affairs": 20, "Polity": 14, "History": 10, "Art & Culture": 5, "Geography": 14, "Economy": 13, "Environment": 12, "Science & Technology": 12},B=window.BANK.slice(),pick=[],used={};function sh(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}sh(B);Object.keys(Q).forEach(function(s){var n=Q[s];B.forEach(function(q){if(n>0&&q.s===s&&!used[q.id]){pick.push(q);used[q.id]=1;n--;}});});B.forEach(function(q){if(pick.length<100&&!used[q.id]){pick.push(q);used[q.id]=1;}});var T={id:'mock',title:'Random full-length mock (100 Qs)',title_hi:'यादृच्छिक पूर्ण-लंबाई मॉक (100 प्रश्न)',desc:'Drawn at random from the whole bank in UPSC-like proportions. Reload the page for a new set.',desc_hi:'पूरे बैंक से UPSC जैसे अनुपात में यादृच्छिक रूप से चुने गए। नए सेट के लिए पेज रीलोड करें।',back:'index.html',minutes:120,questions:pick};UPSC.start(T);})();</script></body></html>

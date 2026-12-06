@@ -1,16 +1,22 @@
 {
- "total": 600,
+ "total": 700,
+ "hindi": 0,
  "folders": [
   {
    "folder": "current-affairs-questions",
    "label": "Current Affairs Questions",
+   "label_hi": "करेंट अफेयर्स प्रश्न",
    "blurb": "Current affairs from December 2024 to December 2026, framed the way UPSC asks them: the news event plus the static concept behind it.",
+   "blurb_hi": "दिसंबर 2024 से दिसंबर 2026 तक के करेंट अफेयर्स, UPSC की शैली में: समाचार की घटना और उसके पीछे की स्थैतिक अवधारणा।",
    "tests": [
     {
      "id": "ca-01-polity-governance",
      "title": "CA Test 01: Polity, Governance, Judiciary and Elections (Dec 2024 – Dec 2026)",
+     "title_hi": "",
      "desc": "Constitutional amendments and bills, new laws, Supreme Court rulings, elections, appointments and governance reforms in the news, each tied to the static polity concept UPSC tests.",
+     "desc_hi": "",
      "n": 100,
+     "n_hi": 0,
      "subject": "Current Affairs",
      "topics": [
       [
@@ -67,8 +73,11 @@
     {
      "id": "ca-02-economy-schemes",
      "title": "CA Test 02: Economy, Budget, Banking, Trade and Schemes (Dec 2024 – Dec 2026)",
+     "title_hi": "",
      "desc": "Union Budgets 2025-26 and 2026-27, Economic Survey, 16th Finance Commission, GST 2.0, RBI policy, FTAs, US tariffs, flagship schemes, infrastructure and the economic concepts behind them.",
+     "desc_hi": "",
      "n": 100,
+     "n_hi": 0,
      "subject": "Current Affairs",
      "topics": [
       [
@@ -125,8 +134,11 @@
     {
      "id": "ca-03-international-relations",
      "title": "CA Test 03: International Relations, Summits, Organisations and World Affairs (Dec 2024 – Dec 2026)",
+     "title_hi": "",
      "desc": "India's neighbourhood, Operation Sindoor and the Indus Waters Treaty, BRICS/SCO/G20/G7/ASEAN summits, West Asia wars, US tariffs, global elections, treaties and places in the news.",
+     "desc_hi": "",
      "n": 100,
+     "n_hi": 0,
      "subject": "Current Affairs",
      "topics": [
       [
@@ -171,8 +183,11 @@
     {
      "id": "ca-04-science-space-defence",
      "title": "CA Test 04: Science and Technology, Space, Defence and Health (Dec 2024 – Dec 2026)",
+     "title_hi": "",
      "desc": "ISRO missions (SpaDeX, NISAR, Gaganyaan, Axiom-4), the PFBR, quantum and AI, biotech, Nobel science prizes, Operation Sindoor systems, new warships, missile tests, defence exercises, diseases and health missions.",
+     "desc_hi": "",
      "n": 100,
+     "n_hi": 0,
      "subject": "Current Affairs",
      "topics": [
       [
@@ -221,8 +236,11 @@
     {
      "id": "ca-05-environment-reports-culture",
      "title": "CA Test 05: Environment, Species, Places, Reports and Indices, Culture and Awards (Dec 2024 – Dec 2026)",
+     "title_hi": "",
      "desc": "Ramsar sites, tiger reserves, Project Cheetah, species counts, climate COPs and treaties, disasters and cyclones, the State of Forest Report, global indices, UNESCO listings, heritage, awards and the sports events UPSC may touch.",
+     "desc_hi": "",
      "n": 100,
+     "n_hi": 0,
      "subject": "Current Affairs",
      "topics": [
       [
@@ -281,13 +299,91 @@
   {
    "folder": "other-questions",
    "label": "Subject-wise Questions (Static GS)",
+   "label_hi": "विषयवार प्रश्न (स्थैतिक सामान्य अध्ययन)",
    "blurb": "Every Prelims GS Paper I subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology.",
+   "blurb_hi": "प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I के सभी विषय: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी।",
    "tests": [
+    {
+     "id": "history-modern-01",
+     "title": "History Test 01: Modern Indian History and the Freedom Struggle",
+     "title_hi": "",
+     "desc": "European advent, British expansion, land revenue systems, 1857, socio-religious reforms, peasant and tribal movements, the national movement from 1885 to 1947, constitutional developments and key personalities.",
+     "desc_hi": "",
+     "n": 100,
+     "n_hi": 0,
+     "subject": "History",
+     "topics": [
+      [
+       "Gandhian Era",
+       26
+      ],
+      [
+       "Socio-Religious Reform",
+       11
+      ],
+      [
+       "Early Nationalism",
+       10
+      ],
+      [
+       "Administration and Policies",
+       9
+      ],
+      [
+       "Peasant and Tribal Movements",
+       6
+      ],
+      [
+       "Towards Independence",
+       6
+      ],
+      [
+       "Personalities",
+       5
+      ],
+      [
+       "European Advent",
+       5
+      ],
+      [
+       "British Expansion",
+       4
+      ],
+      [
+       "Revolt of 1857",
+       4
+      ],
+      [
+       "Revolutionary Movements",
+       4
+      ],
+      [
+       "Constitutional Development",
+       4
+      ],
+      [
+       "Post-Independence Integration",
+       3
+      ],
+      [
+       "Education and Press",
+       2
+      ],
+      [
+       "Economic Impact",
+       1
+      ]
+     ],
+     "file": "other-questions/history-modern-01.html"
+    },
     {
      "id": "polity-01",
      "title": "Polity Test 01: Indian Constitution and Polity (Full Syllabus)",
+     "title_hi": "",
      "desc": "Making of the Constitution, Preamble, Citizenship, Fundamental Rights, DPSP, Union and State executive and legislature, Judiciary, Local Government, Emergency, Amendments, Constitutional and Statutory bodies, and landmark cases.",
+     "desc_hi": "",
      "n": 100,
+     "n_hi": 0,
      "subject": "Polity",
      "topics": [
       [
