@@ -1,6 +1,6 @@
 {
  "total": 1200,
- "hindi": 1100,
+ "hindi": 1200,
  "folders": [
   {
    "folder": "current-affairs-questions",
@@ -367,11 +367,11 @@
     {
      "id": "economy-01",
      "title": "Economy Test 01: Indian Economy (Full Syllabus)",
-     "title_hi": "",
+     "title_hi": "अर्थव्यवस्था टेस्ट 01: भारतीय अर्थव्यवस्था (संपूर्ण पाठ्यक्रम)",
      "desc": "National income, inflation, money and banking, RBI and monetary policy, public finance and budget, taxation and GST, external sector and trade, international institutions, agriculture, industry and labour, poverty, employment and social security.",
-     "desc_hi": "",
+     "desc_hi": "राष्ट्रीय आय, मुद्रास्फीति, मुद्रा और बैंकिंग, RBI और मौद्रिक नीति, लोक वित्त और बजट, कराधान और GST, बाह्य क्षेत्र और व्यापार, अंतरराष्ट्रीय संस्थाएँ, कृषि, उद्योग और श्रम, गरीबी, रोज़गार और सामाजिक सुरक्षा।",
      "n": 100,
-     "n_hi": 0,
+     "n_hi": 100,
      "subject": "Economy",
      "topics": [
       [
