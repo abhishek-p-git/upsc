@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Indian Economy: short notes and mind maps</title><meta name="description" content="National income, inflation, money and banking, RBI tools, markets, budget and deficits, taxation and GST, external sector, agriculture, labour and schemes."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQ &amp; NCERT</span><span class="l-hi">PYQ और NCERT</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div><h1><span class="l-en">Indian Economy: short notes and mind maps</span><span class="l-hi sub">भारतीय अर्थव्यवस्था: संक्षिप्त नोट्स और माइंड मैप</span></h1><p class="lede"><span class="l-en">National income, inflation, money and banking, RBI tools, markets, budget and deficits, taxation and GST, external sector, agriculture, labour and schemes.</span><span class="l-hi sub">राष्ट्रीय आय, मुद्रास्फीति, मुद्रा और बैंकिंग, RBI के उपकरण, बाज़ार, बजट और घाटे, कराधान और GST, बाह्य क्षेत्र, कृषि, श्रम और योजनाएँ।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/economy-01.html"><span class="l-en">Practise: Economy Test 01</span><span class="l-hi sub">अभ्यास: अर्थव्यवस्था टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">National income</span><span class="l-hi">राष्ट्रीय आय</span></a></li><li><a href="#s1"><span class="l-en">Inflation and price indices</span><span class="l-hi">मुद्रास्फीति और मूल्य सूचकांक</span></a></li><li><a href="#s2"><span class="l-en">Money, banking and RBI tools</span><span class="l-hi">मुद्रा, बैंकिंग और RBI के उपकरण</span></a></li><li><a href="#s3"><span class="l-en">Financial markets and regulators</span><span class="l-hi">वित्तीय बाज़ार और नियामक</span></a></li><li><a href="#s4"><span class="l-en">Public finance and the budget</span><span class="l-hi">लोक वित्त और बजट</span></a></li><li><a href="#s5"><span class="l-en">Taxation and GST</span><span class="l-hi">कराधान और GST</span></a></li><li><a href="#s6"><span class="l-en">External sector</span><span class="l-hi">बाह्य क्षेत्र</span></a></li><li><a href="#s7"><span class="l-en">Agriculture, industry and labour</span><span class="l-hi">कृषि, उद्योग और श्रम</span></a></li><li><a href="#s8"><span class="l-en">Poverty, employment and schemes</span><span class="l-hi">गरीबी, रोज़गार और योजनाएँ</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>National income</h2>
+<div class="flow"><span class="st">GVA at basic prices</span><span class="ar" aria-hidden="true">›</span><span class="st"><ul>
+<li>product taxes − product subsidies = GDP at market prices</li>
+</ul></span><span class="ar" aria-hidden="true">›</span><span class="st"><ul>
+<li>net factor income from abroad = GNP</li>
+</ul></span><span class="ar" aria-hidden="true">›</span><span class="st">− depreciation = NNP at market prices</span><span class="ar" aria-hidden="true">›</span><span class="st">− net indirect taxes = NNP at factor cost (national income)</span></div>
+<ul>
+<li><strong>GDP</strong> measures output within the country; <strong>GNP</strong> adds income earned by residents abroad minus income earned by foreigners here. Base year for national accounts: <strong>2011-12</strong> (a revision to a newer base year is under way; check the updates log).</li>
+<li><strong>Real vs nominal</strong>: real GDP removes the effect of price changes; <strong>GDP deflator</strong> = nominal ÷ real × 100 (covers all goods and services produced, excludes imports).</li>
+<li>Data agency: <strong>National Statistics Office (NSO)</strong> under MoSPI. Sectors: primary (agriculture, mining), secondary (manufacturing, construction, utilities), tertiary (services, now over half of GDP).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>राष्ट्रीय आय</h2>
+<div class="flow"><span class="st">मूल कीमतों पर GVA</span><span class="ar" aria-hidden="true">›</span><span class="st"><ul>
+<li>उत्पाद कर − उत्पाद सब्सिडी = बाज़ार कीमतों पर GDP</li>
+</ul></span><span class="ar" aria-hidden="true">›</span><span class="st"><ul>
+<li>विदेश से शुद्ध साधन आय = GNP</li>
+</ul></span><span class="ar" aria-hidden="true">›</span><span class="st">− मूल्यह्रास = बाज़ार कीमतों पर NNP</span><span class="ar" aria-hidden="true">›</span><span class="st">− शुद्ध अप्रत्यक्ष कर = साधन लागत पर NNP (राष्ट्रीय आय)</span></div>
+<ul>
+<li><strong>GDP</strong> देश के भीतर उत्पादन मापता है; <strong>GNP</strong> में विदेश में निवासियों की आय जोड़ी जाती है और यहाँ विदेशियों की आय घटाई जाती है। राष्ट्रीय लेखों का आधार वर्ष: <strong>2011-12</strong> (नए आधार वर्ष में संशोधन चल रहा है; अपडेट लॉग देखें)।</li>
+<li><strong>वास्तविक बनाम नाममात्र</strong>: वास्तविक GDP कीमतों में परिवर्तन का प्रभाव हटा देता है; <strong>GDP अपस्फीतिकारक</strong> = नाममात्र ÷ वास्तविक × 100 (उत्पादित सभी वस्तुएँ और सेवाएँ, आयात शामिल नहीं)।</li>
+<li>आँकड़ा एजेंसी: सांख्यिकी और कार्यक्रम कार्यान्वयन मंत्रालय के अंतर्गत <strong>राष्ट्रीय सांख्यिकी कार्यालय (NSO)</strong>। क्षेत्र: प्राथमिक (कृषि, खनन), द्वितीयक (विनिर्माण, निर्माण, उपयोगिताएँ), तृतीयक (सेवाएँ, अब GDP के आधे से अधिक)।</li>
+</ul></div></section><section class="pair" id="s1"><div class="l-en"><h2>Inflation and price indices</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Index</th>
+<th>Who publishes</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CPI (Combined)</td>
+<td>NSO</td>
+<td>Used by the RBI for its inflation target; food has the largest weight</td>
+</tr>
+<tr>
+<td>WPI</td>
+<td>Office of the Economic Adviser, DPIIT</td>
+<td>No services; base year being revised from 2011-12</td>
+</tr>
+<tr>
+<td>CPI-IW</td>
+<td>Labour Bureau</td>
+<td>Used for dearness allowance</td>
+</tr>
+<tr>
+<td>GDP deflator</td>
+<td>NSO</td>
+<td>Widest coverage</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Inflation targeting</strong>: 4% CPI with a band of 2–6%, set under the amended RBI Act (2016) for five-year periods. The <strong>Monetary Policy Committee</strong> has six members (three from the RBI including the Governor, who has a casting vote, and three appointed by the Government).</li>
+<li>Types: demand-pull, cost-push, structural; <strong>stagflation</strong> (high inflation with low growth), <strong>deflation</strong> (falling prices), <strong>disinflation</strong> (falling rate of inflation), <strong>headline vs core</strong> (core excludes food and fuel).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>मुद्रास्फीति और मूल्य सूचकांक</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>सूचकांक</th>
+<th>कौन प्रकाशित करता है</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CPI (संयुक्त)</td>
+<td>NSO</td>
+<td>RBI अपने मुद्रास्फीति लक्ष्य के लिए उपयोग करता है; खाद्य का भार सबसे अधिक</td>
+</tr>
+<tr>
+<td>WPI</td>
+<td>आर्थिक सलाहकार कार्यालय, DPIIT</td>
+<td>सेवाएँ नहीं; आधार वर्ष 2011-12 से संशोधित किया जा रहा है</td>
+</tr>
+<tr>
+<td>CPI-IW</td>
+<td>श्रम ब्यूरो</td>
+<td>महँगाई भत्ते के लिए उपयोग</td>
+</tr>
+<tr>
+<td>GDP अपस्फीतिकारक</td>
+<td>NSO</td>
+<td>सबसे व्यापक कवरेज</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>मुद्रास्फीति लक्ष्यीकरण</strong>: संशोधित RBI अधिनियम (2016) के अंतर्गत पाँच-वर्षीय अवधियों के लिए 2–6% के दायरे के साथ 4% CPI। <strong>मौद्रिक नीति समिति</strong> में छह सदस्य हैं (गवर्नर सहित तीन RBI से, गवर्नर के पास निर्णायक मत, और तीन सरकार द्वारा नियुक्त)।</li>
+<li>प्रकार: माँग-जनित, लागत-जनित, संरचनात्मक; <strong>मुद्रास्फीतिजनित मंदी (स्टैगफ़्लेशन)</strong> (ऊँची मुद्रास्फीति, कम संवृद्धि), <strong>अपस्फीति</strong> (गिरती कीमतें), <strong>अवस्फीति</strong> (मुद्रास्फीति की दर का घटना), <strong>हेडलाइन बनाम कोर</strong> (कोर में खाद्य और ईंधन शामिल नहीं)।</li>
+</ul></div></section><section class="pair" id="s2"><div class="l-en"><h2>Money, banking and RBI tools</h2>
+<ul>
+<li>Money supply: <strong>M0</strong> reserve money; <strong>M1</strong> = currency with the public + demand deposits + other deposits with RBI (narrow money); <strong>M3</strong> = M1 + time deposits (broad money, most used).</li>
+<li>RBI established <strong>1 April 1935</strong> (Hilton Young Commission), nationalised 1949.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tool</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Repo rate</td>
+<td>Rate at which the RBI lends to banks against securities; main policy rate</td>
+</tr>
+<tr>
+<td>Standing Deposit Facility</td>
+<td>Floor of the liquidity corridor (introduced April 2022; replaced reverse repo as the floor)</td>
+</tr>
+<tr>
+<td>Marginal Standing Facility</td>
+<td>Ceiling of the corridor; emergency overnight borrowing</td>
+</tr>
+<tr>
+<td>CRR</td>
+<td>Share of deposits banks keep with the RBI; earns no interest</td>
+</tr>
+<tr>
+<td>SLR</td>
+<td>Share of deposits held as liquid assets (cash, gold, government securities)</td>
+</tr>
+<tr>
+<td>Open market operations</td>
+<td>Buying or selling government securities to add or absorb liquidity</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Banks: SBI (1955, from the Imperial Bank), bank nationalisation in <strong>1969</strong> (14 banks) and <strong>1980</strong> (6 banks); Regional Rural Banks (1975), consolidated to 28 in 2025; payments banks and small finance banks licensed from 2015. <strong>Deposit insurance</strong> by DICGC up to <strong>₹5 lakh</strong> per depositor per bank.</li>
+<li><strong>Priority sector lending</strong>: 40% of adjusted net bank credit for domestic scheduled commercial banks (75% for RRBs; 60% for small finance banks from 2025-26).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>मुद्रा, बैंकिंग और RBI के उपकरण</h2>
+<ul>
+<li>मुद्रा आपूर्ति: <strong>M0</strong> आरक्षित मुद्रा; <strong>M1</strong> = जनता के पास मुद्रा + माँग जमा + RBI के पास अन्य जमा (संकीर्ण मुद्रा); <strong>M3</strong> = M1 + सावधि जमा (व्यापक मुद्रा, सबसे अधिक प्रयुक्त)।</li>
+<li>RBI की स्थापना <strong>1 अप्रैल 1935</strong> (हिल्टन यंग आयोग), 1949 में राष्ट्रीयकरण।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>उपकरण</th>
+<th>क्या करता है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>रेपो दर</td>
+<td>प्रतिभूतियों के बदले RBI द्वारा बैंकों को ऋण की दर; मुख्य नीतिगत दर</td>
+</tr>
+<tr>
+<td>स्थायी जमा सुविधा (SDF)</td>
+<td>तरलता गलियारे का निचला स्तर (अप्रैल 2022 में शुरू; रिवर्स रेपो की जगह)</td>
+</tr>
+<tr>
+<td>सीमांत स्थायी सुविधा (MSF)</td>
+<td>गलियारे का ऊपरी स्तर; आपात रात्रिकालीन उधार</td>
+</tr>
+<tr>
+<td>CRR</td>
+<td>जमा का वह भाग जो बैंक RBI के पास रखते हैं; कोई ब्याज नहीं</td>
+</tr>
+<tr>
+<td>SLR</td>
+<td>जमा का वह भाग जो तरल परिसंपत्तियों (नक़द, सोना, सरकारी प्रतिभूतियाँ) में रखा जाता है</td>
+</tr>
+<tr>
+<td>खुले बाज़ार की क्रियाएँ</td>
+<td>तरलता बढ़ाने या सोखने के लिए सरकारी प्रतिभूतियों की ख़रीद-बिक्री</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>बैंक: SBI (1955, इंपीरियल बैंक से), <strong>1969</strong> (14 बैंक) और <strong>1980</strong> (6 बैंक) में बैंक राष्ट्रीयकरण; क्षेत्रीय ग्रामीण बैंक (1975), 2025 में समेकित होकर 28; 2015 से भुगतान बैंक और लघु वित्त बैंक। DICGC द्वारा प्रति जमाकर्ता प्रति बैंक <strong>₹5 लाख</strong> तक <strong>जमा बीमा</strong>।</li>
+<li><strong>प्राथमिकता क्षेत्र ऋण</strong>: घरेलू अनुसूचित वाणिज्यिक बैंकों के लिए समायोजित शुद्ध बैंक ऋण का 40% (क्षेत्रीय ग्रामीण बैंकों के लिए 75%; लघु वित्त बैंकों के लिए 2025-26 से 60%)।</li>
+</ul></div></section><section class="pair" id="s3"><div class="l-en"><h2>Financial markets and regulators</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Regulator</th>
+<th>Area</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RBI</td>
+<td>Banks, NBFCs, payment systems, government securities market</td>
+</tr>
+<tr>
+<td>SEBI (statutory 1992)</td>
+<td>Stock markets, mutual funds</td>
+</tr>
+<tr>
+<td>IRDAI</td>
+<td>Insurance</td>
+</tr>
+<tr>
+<td>PFRDA</td>
+<td>Pensions (NPS)</td>
+</tr>
+<tr>
+<td>IFSCA</td>
+<td>International Financial Services Centres (GIFT City)</td>
+</tr>
+<tr>
+<td>IBBI</td>
+<td>Insolvency professionals under the Insolvency and Bankruptcy Code, 2016</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Money market (up to one year): treasury bills (91, 182, 364 days), commercial paper, certificates of deposit, call money. Capital market: shares, bonds, government dated securities.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>वित्तीय बाज़ार और नियामक</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>नियामक</th>
+<th>क्षेत्र</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>RBI</td>
+<td>बैंक, NBFC, भुगतान प्रणालियाँ, सरकारी प्रतिभूति बाज़ार</td>
+</tr>
+<tr>
+<td>SEBI (1992 से सांविधिक)</td>
+<td>शेयर बाज़ार, म्यूचुअल फ़ंड</td>
+</tr>
+<tr>
+<td>IRDAI</td>
+<td>बीमा</td>
+</tr>
+<tr>
+<td>PFRDA</td>
+<td>पेंशन (NPS)</td>
+</tr>
+<tr>
+<td>IFSCA</td>
+<td>अंतरराष्ट्रीय वित्तीय सेवा केंद्र (GIFT सिटी)</td>
+</tr>
+<tr>
+<td>IBBI</td>
+<td>दिवाला और शोधन अक्षमता संहिता, 2016 के अंतर्गत दिवाला पेशेवर</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>मुद्रा बाज़ार (एक वर्ष तक): ट्रेज़री बिल (91, 182, 364 दिन), वाणिज्यिक पत्र, जमा प्रमाणपत्र, कॉल मनी। पूँजी बाज़ार: शेयर, बॉन्ड, सरकारी दिनांकित प्रतिभूतियाँ।</li>
+</ul></div></section><section class="pair" id="s4"><div class="l-en"><h2>Public finance and the budget</h2>
+<ul>
+<li>The Constitution uses "<strong>Annual Financial Statement</strong>" (Art 112); there is no word "budget". Money withdrawn from the <strong>Consolidated Fund</strong> needs an Appropriation Act (Art 114); <strong>Contingency Fund</strong> (Art 267) is at the President's disposal; <strong>Public Account</strong> (Art 266(2)) holds money such as provident funds.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Deficit</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revenue deficit</td>
+<td>Revenue expenditure − revenue receipts</td>
+</tr>
+<tr>
+<td>Effective revenue deficit</td>
+<td>Revenue deficit − grants for creation of capital assets</td>
+</tr>
+<tr>
+<td>Fiscal deficit</td>
+<td>Total expenditure − (revenue receipts + non-debt capital receipts) = total borrowing</td>
+</tr>
+<tr>
+<td>Primary deficit</td>
+<td>Fiscal deficit − interest payments</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>FRBM Act, 2003</strong> set fiscal discipline targets. The <strong>Union Budget 2026-27</strong> projects a fiscal deficit of <strong>4.3% of GDP</strong> with a medium-term aim of bringing Central government debt to about <strong>50% (±1) of GDP by 2030-31</strong>.</li>
+<li><strong>Finance Commission</strong> (Art 280): the <strong>16th Finance Commission</strong> (chair Arvind Panagariya; award period 2026-27 to 2030-31) kept states' share in the divisible pool at <strong>41%</strong> and added contribution to GDP as a criterion for horizontal distribution.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>लोक वित्त और बजट</h2>
+<ul>
+<li>संविधान "<strong>वार्षिक वित्तीय विवरण</strong>" (अनुच्छेद 112) शब्द का प्रयोग करता है; "बजट" शब्द नहीं है। <strong>संचित निधि</strong> से धन निकालने के लिए विनियोग अधिनियम चाहिए (अनुच्छेद 114); <strong>आकस्मिकता निधि</strong> (अनुच्छेद 267) राष्ट्रपति के अधिकार में है; <strong>लोक लेखा</strong> (अनुच्छेद 266(2)) में भविष्य निधि जैसी राशियाँ रहती हैं।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>घाटा</th>
+<th>सूत्र</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>राजस्व घाटा</td>
+<td>राजस्व व्यय − राजस्व प्राप्तियाँ</td>
+</tr>
+<tr>
+<td>प्रभावी राजस्व घाटा</td>
+<td>राजस्व घाटा − पूँजीगत परिसंपत्तियों के निर्माण हेतु अनुदान</td>
+</tr>
+<tr>
+<td>राजकोषीय घाटा</td>
+<td>कुल व्यय − (राजस्व प्राप्तियाँ + ग़ैर-ऋण पूँजीगत प्राप्तियाँ) = कुल उधार</td>
+</tr>
+<tr>
+<td>प्राथमिक घाटा</td>
+<td>राजकोषीय घाटा − ब्याज भुगतान</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>FRBM अधिनियम, 2003</strong> ने राजकोषीय अनुशासन के लक्ष्य तय किए। <strong>केंद्रीय बजट 2026-27</strong> में राजकोषीय घाटा <strong>GDP का 4.3%</strong> अनुमानित है, और मध्यम अवधि में <strong>2030-31 तक केंद्र सरकार का ऋण GDP के लगभग 50% (±1)</strong> तक लाने का लक्ष्य है।</li>
+<li><strong>वित्त आयोग</strong> (अनुच्छेद 280): <strong>16वें वित्त आयोग</strong> (अध्यक्ष अरविंद पनगढ़िया; अवधि 2026-27 से 2030-31) ने विभाज्य पूल में राज्यों का हिस्सा <strong>41%</strong> रखा और क्षैतिज वितरण में GDP में योगदान को नया मानदंड जोड़ा।</li>
+</ul></div></section><section class="pair" id="s5"><div class="l-en"><h2>Taxation and GST</h2>
+<ul>
+<li>Direct taxes: income tax, corporation tax. Indirect: GST, customs. <strong>Progressive</strong> tax rises with income; <strong>regressive</strong> takes a larger share from the poor.</li>
+<li>The <strong>Income-tax Act, 2025</strong> replaced the 1961 Act from <strong>1 April 2026</strong>.</li>
+<li><strong>GST</strong> (101st Amendment, 2016; in force <strong>1 July 2017</strong>): destination-based; CGST, SGST, IGST (inter-state); <strong>GST Council</strong> (Art 279A) chaired by the Union Finance Minister; Centre has one-third of the votes and states two-thirds; decisions need three-fourths of weighted votes.</li>
+<li><strong>GST rationalisation</strong> from <strong>22 September 2025</strong>: mainly two slabs, <strong>5% and 18%</strong>, with <strong>40%</strong> for sin and luxury goods; petroleum crude, diesel, petrol, natural gas and aviation fuel and alcohol for human consumption remain outside GST.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>कराधान और GST</h2>
+<ul>
+<li>प्रत्यक्ष कर: आयकर, निगम कर। अप्रत्यक्ष: GST, सीमा शुल्क। <strong>प्रगतिशील</strong> कर आय के साथ बढ़ता है; <strong>प्रतिगामी</strong> कर गरीबों से अधिक अनुपात लेता है।</li>
+<li><strong>आयकर अधिनियम, 2025</strong> ने <strong>1 अप्रैल 2026</strong> से 1961 के अधिनियम का स्थान लिया।</li>
+<li><strong>GST</strong> (101वाँ संशोधन, 2016; <strong>1 जुलाई 2017</strong> से लागू): गंतव्य-आधारित; CGST, SGST, IGST (अंतर-राज्यीय); <strong>GST परिषद</strong> (अनुच्छेद 279A) के अध्यक्ष केंद्रीय वित्त मंत्री; केंद्र के पास एक-तिहाई और राज्यों के पास दो-तिहाई मत; निर्णयों के लिए भारित मतों का तीन-चौथाई चाहिए।</li>
+<li><strong>22 सितंबर 2025</strong> से <strong>GST युक्तिकरण</strong>: मुख्यतः दो स्लैब, <strong>5% और 18%</strong>, और विलासिता व हानिकारक वस्तुओं के लिए <strong>40%</strong>; कच्चा पेट्रोलियम, डीज़ल, पेट्रोल, प्राकृतिक गैस, विमान ईंधन और मानव उपभोग की शराब GST से बाहर हैं।</li>
+</ul></div></section><section class="pair" id="s6"><div class="l-en"><h2>External sector</h2>
+<div class="mm" role="tree"><span class="node root">Balance of payments</span><ul><li><span class="node d1">Current account</span><ul><li><span class="node d2">Trade in goods (merchandise)</span></li><li><span class="node d2">Invisibles: services, remittances, investment income</span></li></ul></li><li><span class="node d1">Capital account</span><ul><li><span class="node d2">FDI, FPI, external commercial borrowings, NRI deposits</span></li></ul></li><li><span class="node d1">Change in forex reserves</span></li></ul></div>
+<ul>
+<li>India's current account deficit is driven by the goods trade deficit, partly offset by <strong>services exports</strong> and <strong>remittances</strong> (India is the world's largest recipient of remittances).</li>
+<li>Exchange rate: market-determined with RBI intervention (managed float). <strong>Rupee depreciation</strong> helps exports, makes imports costlier. <strong>Current account convertibility</strong> since 1994; partial capital account convertibility.</li>
+<li>Institutions: <strong>IMF</strong> (Bretton Woods 1944; quota-based votes; Special Drawing Rights), <strong>World Bank</strong> group (IBRD, IDA, IFC, MIGA, ICSID), <strong>WTO</strong> (1995; replaced GATT; most-favoured-nation principle), <strong>New Development Bank</strong> (BRICS, Shanghai), <strong>AIIB</strong> (Beijing; India the second-largest shareholder).</li>
+<li>Trade deals: India–UAE CEPA (2022), India–Australia ECTA (2022), <strong>India–EFTA TEPA</strong> (in force 1 October 2025), <strong>India–UK CETA</strong> (signed July 2025).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>बाह्य क्षेत्र</h2>
+<div class="mm" role="tree"><span class="node root">भुगतान संतुलन</span><ul><li><span class="node d1">चालू खाता</span><ul><li><span class="node d2">वस्तुओं का व्यापार</span></li><li><span class="node d2">अदृश्य मदें: सेवाएँ, प्रेषण, निवेश आय</span></li></ul></li><li><span class="node d1">पूँजी खाता</span><ul><li><span class="node d2">FDI, FPI, बाह्य वाणिज्यिक उधार, NRI जमा</span></li></ul></li><li><span class="node d1">विदेशी मुद्रा भंडार में परिवर्तन</span></li></ul></div>
+<ul>
+<li>भारत का चालू खाता घाटा वस्तु व्यापार घाटे से होता है, जिसकी आंशिक भरपाई <strong>सेवा निर्यात</strong> और <strong>प्रेषण</strong> से होती है (भारत विश्व में प्रेषण का सबसे बड़ा प्राप्तकर्ता है)।</li>
+<li>विनिमय दर: RBI के हस्तक्षेप के साथ बाज़ार-निर्धारित (प्रबंधित तिरती दर)। <strong>रुपये का अवमूल्यन</strong> निर्यात में सहायक, आयात महँगा। 1994 से <strong>चालू खाता परिवर्तनीयता</strong>; आंशिक पूँजी खाता परिवर्तनीयता।</li>
+<li>संस्थाएँ: <strong>IMF</strong> (ब्रेटन वुड्स 1944; कोटा-आधारित मत; विशेष आहरण अधिकार), <strong>विश्व बैंक</strong> समूह (IBRD, IDA, IFC, MIGA, ICSID), <strong>WTO</strong> (1995; GATT का स्थान; सर्वाधिक-अनुकूल-राष्ट्र सिद्धांत), <strong>न्यू डेवलपमेंट बैंक</strong> (ब्रिक्स, शंघाई), <strong>AIIB</strong> (बीजिंग; भारत दूसरा सबसे बड़ा शेयरधारक)।</li>
+<li>व्यापार समझौते: भारत–UAE CEPA (2022), भारत–ऑस्ट्रेलिया ECTA (2022), <strong>भारत–EFTA TEPA</strong> (1 अक्टूबर 2025 से लागू), <strong>भारत–ब्रिटेन CETA</strong> (जुलाई 2025 में हस्ताक्षरित)।</li>
+</ul></div></section><section class="pair" id="s7"><div class="l-en"><h2>Agriculture, industry and labour</h2>
+<ul>
+<li><strong>Minimum Support Price</strong> announced for 22 mandated crops on the recommendation of the <strong>CACP</strong>, plus a fair and remunerative price for sugarcane; formula since 2018-19: at least 1.5 times the A2+FL cost.</li>
+<li><strong>PM-KISAN</strong> (2019): ₹6,000 a year in three instalments to landholding farmer families. <strong>PMFBY</strong> (2016): crop insurance with farmer premiums of 2% (kharif), 1.5% (rabi), 5% (commercial and horticultural crops).</li>
+<li>Industry: <strong>Index of Industrial Production</strong> (NSO; eight core industries make up about 40% of its weight: coal, crude oil, natural gas, refinery products, fertilisers, steel, cement, electricity); <strong>PLI schemes</strong> for manufacturing; MSME definition by investment and turnover.</li>
+<li><strong>Four labour codes</strong> (wages, industrial relations, social security, occupational safety) came into force in <strong>November 2025</strong>, replacing 29 central labour laws.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>कृषि, उद्योग और श्रम</h2>
+<ul>
+<li><strong>CACP</strong> की सिफ़ारिश पर 22 अधिदेशित फ़सलों के लिए <strong>न्यूनतम समर्थन मूल्य</strong>, और गन्ने के लिए उचित और लाभकारी मूल्य; 2018-19 से सूत्र: A2+FL लागत का कम से कम 1.5 गुना।</li>
+<li><strong>PM-KISAN</strong> (2019): भूमिधारक किसान परिवारों को तीन किस्तों में ₹6,000 प्रति वर्ष। <strong>PMFBY</strong> (2016): फ़सल बीमा, किसानों का प्रीमियम 2% (ख़रीफ़), 1.5% (रबी), 5% (वाणिज्यिक और बागवानी फ़सलें)।</li>
+<li>उद्योग: <strong>औद्योगिक उत्पादन सूचकांक</strong> (NSO; आठ मूल उद्योग इसके भार का लगभग 40%: कोयला, कच्चा तेल, प्राकृतिक गैस, रिफ़ाइनरी उत्पाद, उर्वरक, इस्पात, सीमेंट, बिजली); विनिर्माण के लिए <strong>PLI योजनाएँ</strong>; निवेश और कारोबार के आधार पर MSME की परिभाषा।</li>
+<li><strong>चार श्रम संहिताएँ</strong> (मज़दूरी, औद्योगिक संबंध, सामाजिक सुरक्षा, व्यावसायिक सुरक्षा) <strong>नवंबर 2025</strong> में लागू हुईं, जिन्होंने 29 केंद्रीय श्रम कानूनों का स्थान लिया।</li>
+</ul></div></section><section class="pair" id="s8"><div class="l-en"><h2>Poverty, employment and schemes</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Poverty measures</td>
+<td>Tendulkar (2009) and Rangarajan (2014) committees; NITI Aayog's Multidimensional Poverty Index (health, education, standard of living)</td>
+</tr>
+<tr>
+<td>PLFS</td>
+<td>Periodic Labour Force Survey by NSO; quarterly urban and now monthly estimates</td>
+</tr>
+<tr>
+<td>MGNREGA</td>
+<td>100 days of wage work per rural household per year; demand-driven legal right (2005)</td>
+</tr>
+<tr>
+<td>PMJDY</td>
+<td>Financial inclusion, zero-balance accounts (2014)</td>
+</tr>
+<tr>
+<td>Unified Pension Scheme</td>
+<td>For Central government employees from 1 April 2025; assured pension of 50% of average basic pay for 25 years of service</td>
+</tr>
+<tr>
+<td>Atal Pension Yojana</td>
+<td>Pension for unorganised workers aged 18–40</td>
+</tr>
+<tr>
+<td>PM-JAY (Ayushman Bharat)</td>
+<td>Health cover of ₹5 lakh per family a year; extended to all citizens aged 70 and above (2024)</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">Terms UPSC often tests</div><p>Base effect, Laffer curve (tax rates vs revenue), Phillips curve (inflation vs unemployment), crowding out (government borrowing pushing up interest rates), twin balance sheet problem, liquidity trap, Gini coefficient, sterilisation (offsetting forex inflows with open market operations).</p></div></div><div class="l-hi" lang="hi"><h2>गरीबी, रोज़गार और योजनाएँ</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>मद</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>गरीबी के माप</td>
+<td>तेंदुलकर (2009) और रंगराजन (2014) समितियाँ; नीति आयोग का बहुआयामी गरीबी सूचकांक (स्वास्थ्य, शिक्षा, जीवन स्तर)</td>
+</tr>
+<tr>
+<td>PLFS</td>
+<td>NSO का आवधिक श्रम बल सर्वेक्षण; तिमाही शहरी और अब मासिक अनुमान</td>
+</tr>
+<tr>
+<td>मनरेगा</td>
+<td>प्रति ग्रामीण परिवार प्रति वर्ष 100 दिन का मज़दूरी रोज़गार; माँग-आधारित कानूनी अधिकार (2005)</td>
+</tr>
+<tr>
+<td>PMJDY</td>
+<td>वित्तीय समावेशन, शून्य-शेष खाते (2014)</td>
+</tr>
+<tr>
+<td>एकीकृत पेंशन योजना</td>
+<td>1 अप्रैल 2025 से केंद्र सरकार के कर्मचारियों के लिए; 25 वर्ष की सेवा पर औसत मूल वेतन का 50% सुनिश्चित पेंशन</td>
+</tr>
+<tr>
+<td>अटल पेंशन योजना</td>
+<td>18–40 वर्ष के असंगठित श्रमिकों के लिए पेंशन</td>
+</tr>
+<tr>
+<td>PM-JAY (आयुष्मान भारत)</td>
+<td>प्रति परिवार प्रति वर्ष ₹5 लाख का स्वास्थ्य कवर; 70 वर्ष और उससे अधिक आयु के सभी नागरिकों तक विस्तार (2024)</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">UPSC द्वारा प्रायः पूछे जाने वाले शब्द</div><p>आधार प्रभाव, लैफ़र वक्र (कर दरें बनाम राजस्व), फ़िलिप्स वक्र (मुद्रास्फीति बनाम बेरोज़गारी), क्राउडिंग आउट (सरकारी उधार से ब्याज दरें बढ़ना), दोहरी बैलेंस शीट समस्या, तरलता जाल, गिनी गुणांक, निष्प्रभावन (स्टेरिलाइज़ेशन: विदेशी मुद्रा प्रवाह की भरपाई खुले बाज़ार की क्रियाओं से)।</p></div></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
