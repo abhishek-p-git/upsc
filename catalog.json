@@ -1,6 +1,6 @@
 {
  "total": 1000,
- "hindi": 900,
+ "hindi": 1000,
  "folders": [
   {
    "folder": "current-affairs-questions",
@@ -367,11 +367,11 @@
     {
      "id": "geography-physical-world-01",
      "title": "Geography Test 01: Physical and World Geography",
-     "title_hi": "",
+     "title_hi": "भूगोल टेस्ट 01: भौतिक और विश्व भूगोल",
      "desc": "The Earth in the solar system, latitudes and time, interior and plate tectonics, earthquakes and volcanoes, landforms, rocks, atmosphere, pressure and winds, moisture and precipitation, cyclones and ENSO, climate and biomes, oceans, world physical features, human and economic geography, and maps.",
-     "desc_hi": "",
+     "desc_hi": "सौरमंडल में पृथ्वी, अक्षांश और समय, आंतरिक संरचना और प्लेट विवर्तनिकी, भूकंप और ज्वालामुखी, स्थलरूप, चट्टानें, वायुमंडल, वायुदाब और पवनें, आर्द्रता और वर्षण, चक्रवात और ENSO, जलवायु और बायोम, महासागर, विश्व की भौतिक विशेषताएँ, मानव और आर्थिक भूगोल, और मानचित्र।",
      "n": 100,
-     "n_hi": 0,
+     "n_hi": 100,
      "subject": "Geography",
      "topics": [
       [
