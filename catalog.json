@@ -1,5 +1,5 @@
 {
- "total": 800,
+ "total": 900,
  "hindi": 800,
  "folders": [
   {
@@ -303,6 +303,67 @@
    "blurb": "Every Prelims GS Paper I subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology.",
    "blurb_hi": "प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I के सभी विषय: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी।",
    "tests": [
+    {
+     "id": "art-culture-01",
+     "title": "Art & Culture Test 01: Indian Art, Architecture and Culture",
+     "title_hi": "",
+     "desc": "Temple, Buddhist, Indo-Islamic and colonial architecture; sculpture and bronzes; murals, miniature, modern and folk painting; Hindustani and Carnatic music; classical and folk dance; theatre and puppetry; languages and literature; religion, festivals, UNESCO heritage, crafts, GI, martial arts and cultural institutions.",
+     "desc_hi": "",
+     "n": 100,
+     "n_hi": 0,
+     "subject": "Art & Culture",
+     "topics": [
+      [
+       "Painting",
+       13
+      ],
+      [
+       "Dance",
+       12
+      ],
+      [
+       "Religion and Festivals",
+       11
+      ],
+      [
+       "Temple Architecture",
+       10
+      ],
+      [
+       "Music",
+       10
+      ],
+      [
+       "Buddhist Architecture and Sculpture",
+       7
+      ],
+      [
+       "Indo-Islamic and Colonial Architecture",
+       7
+      ],
+      [
+       "Language and Literature",
+       7
+      ],
+      [
+       "Crafts, Textiles and GI",
+       7
+      ],
+      [
+       "Theatre and Puppetry",
+       6
+      ],
+      [
+       "UNESCO and Heritage",
+       6
+      ],
+      [
+       "Martial Arts and Institutions",
+       4
+      ]
+     ],
+     "file": "other-questions/art-culture-01.html"
+    },
     {
      "id": "history-ancient-medieval-01",
      "title": "History Test 02: Ancient and Medieval India",
