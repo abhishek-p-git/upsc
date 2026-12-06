@@ -937,5 +937,16 @@
    "months": []
   }
  ],
- "notes": []
+ "notes": [
+  {
+   "id": "polity",
+   "title": "Polity: short notes and mind maps",
+   "title_hi": "राजव्यवस्था: संक्षिप्त नोट्स और माइंड मैप",
+   "desc": "Constitution, rights, Parliament, executive, judiciary, federalism, local government, constitutional bodies and landmark cases.",
+   "desc_hi": "संविधान, अधिकार, संसद, कार्यपालिका, न्यायपालिका, संघवाद, स्थानीय शासन, संवैधानिक निकाय और ऐतिहासिक निर्णय।",
+   "group": "GS Paper I",
+   "file": "notes/polity.html",
+   "subject": "Polity"
+  }
+ ]
 }
