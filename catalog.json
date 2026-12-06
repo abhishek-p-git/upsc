@@ -1,5 +1,5 @@
 {
- "total": 1100,
+ "total": 1200,
  "hindi": 1100,
  "folders": [
   {
@@ -363,6 +363,63 @@
       ]
      ],
      "file": "other-questions/art-culture-01.html"
+    },
+    {
+     "id": "economy-01",
+     "title": "Economy Test 01: Indian Economy (Full Syllabus)",
+     "title_hi": "",
+     "desc": "National income, inflation, money and banking, RBI and monetary policy, public finance and budget, taxation and GST, external sector and trade, international institutions, agriculture, industry and labour, poverty, employment and social security.",
+     "desc_hi": "",
+     "n": 100,
+     "n_hi": 0,
+     "subject": "Economy",
+     "topics": [
+      [
+       "Money and Banking",
+       15
+      ],
+      [
+       "Public Finance and Budget",
+       13
+      ],
+      [
+       "National Income and Growth",
+       10
+      ],
+      [
+       "RBI and Monetary Policy",
+       10
+      ],
+      [
+       "External Sector and Trade",
+       10
+      ],
+      [
+       "Inflation and Prices",
+       8
+      ],
+      [
+       "Taxation and GST",
+       8
+      ],
+      [
+       "Agriculture and Rural Economy",
+       8
+      ],
+      [
+       "International Institutions and Reports",
+       7
+      ],
+      [
+       "Poverty, Employment and Social Security",
+       6
+      ],
+      [
+       "Industry, Infrastructure and Labour",
+       5
+      ]
+     ],
+     "file": "other-questions/economy-01.html"
     },
     {
      "id": "geography-india-01",
