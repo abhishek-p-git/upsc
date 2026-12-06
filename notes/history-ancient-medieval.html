@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ancient and Medieval India: short notes and mind maps</title><meta name="description" content="Prehistory, Harappa, Vedic age, Buddhism and Jainism, Mauryas, Guptas, southern kingdoms, Delhi Sultanate, Vijayanagara, Bhakti-Sufi, Mughals and Marathas."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQ &amp; NCERT</span><span class="l-hi">PYQ और NCERT</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div><h1><span class="l-en">Ancient and Medieval India: short notes and mind maps</span><span class="l-hi sub">प्राचीन और मध्यकालीन भारत: संक्षिप्त नोट्स और माइंड मैप</span></h1><p class="lede"><span class="l-en">Prehistory, Harappa, Vedic age, Buddhism and Jainism, Mauryas, Guptas, southern kingdoms, Delhi Sultanate, Vijayanagara, Bhakti-Sufi, Mughals and Marathas.</span><span class="l-hi sub">प्रागैतिहास, हड़प्पा, वैदिक काल, बौद्ध और जैन धर्म, मौर्य, गुप्त, दक्षिणी राज्य, दिल्ली सल्तनत, विजयनगर, भक्ति-सूफ़ी, मुग़ल और मराठा।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/history-ancient-medieval-01.html"><span class="l-en">Practise: History Test 02</span><span class="l-hi sub">अभ्यास: इतिहास टेस्ट 02</span></a><a class="btn pri" href="../other-questions/history-modern-01.html"><span class="l-en">Practise: History Test 01</span><span class="l-hi sub">अभ्यास: इतिहास टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Prehistory and the Harappan civilisation</span><span class="l-hi">प्रागैतिहास और हड़प्पा सभ्यता</span></a></li><li><a href="#s1"><span class="l-en">The Vedic age</span><span class="l-hi">वैदिक काल</span></a></li><li><a href="#s2"><span class="l-en">Buddhism and Jainism</span><span class="l-hi">बौद्ध और जैन धर्म</span></a></li><li><a href="#s3"><span class="l-en">Mauryas and after</span><span class="l-hi">मौर्य और उनके बाद</span></a></li><li><a href="#s4"><span class="l-en">Guptas and the early medieval south</span><span class="l-hi">गुप्त और आरंभिक मध्यकालीन दक्षिण</span></a></li><li><a href="#s5"><span class="l-en">The Delhi Sultanate (1206–1526)</span><span class="l-hi">दिल्ली सल्तनत (1206–1526)</span></a></li><li><a href="#s6"><span class="l-en">Vijayanagara, Bahmani and regional powers</span><span class="l-hi">विजयनगर, बहमनी और क्षेत्रीय शक्तियाँ</span></a></li><li><a href="#s7"><span class="l-en">Bhakti and Sufi movements</span><span class="l-hi">भक्ति और सूफ़ी आंदोलन</span></a></li><li><a href="#s8"><span class="l-en">Mughals and Marathas</span><span class="l-hi">मुग़ल और मराठा</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Prehistory and the Harappan civilisation</h2>
+<ul>
+<li>Stone Age sites: <strong>Bhimbetka</strong> (Madhya Pradesh, rock shelters with paintings; UNESCO site), <strong>Mehrgarh</strong> (Balochistan, early farming, about 7000 BCE), <strong>Burzahom</strong> (Kashmir, Neolithic pit dwellings, dogs buried with masters), <strong>Chirand</strong> (Bihar, Neolithic bone tools).</li>
+<li><strong>Harappan (Indus) civilisation</strong>, mature phase about 2600–1900 BCE; bronze age, planned cities, standardised burnt bricks and weights.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Site</th>
+<th>River or state</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Harappa</td>
+<td>Ravi (Pakistan Punjab)</td>
+<td>First site excavated (Daya Ram Sahni, 1921); granaries</td>
+</tr>
+<tr>
+<td>Mohenjo-daro</td>
+<td>Indus (Sindh)</td>
+<td>Great Bath, "priest-king", dancing girl (bronze)</td>
+</tr>
+<tr>
+<td>Lothal</td>
+<td>Bhogavo, Gujarat</td>
+<td>Dockyard, bead-making</td>
+</tr>
+<tr>
+<td>Dholavira</td>
+<td>Kutch, Gujarat</td>
+<td>Water reservoirs, signboard; UNESCO site (2021)</td>
+</tr>
+<tr>
+<td>Kalibangan</td>
+<td>Ghaggar, Rajasthan</td>
+<td>Ploughed field, fire altars</td>
+</tr>
+<tr>
+<td>Rakhigarhi</td>
+<td>Haryana</td>
+<td>Among the largest sites; DNA studies</td>
+</tr>
+<tr>
+<td>Banawali</td>
+<td>Haryana</td>
+<td>Toy plough</td>
+</tr>
+<tr>
+<td>Chanhudaro</td>
+<td>Sindh</td>
+<td>Bead factory; no citadel</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>No temples or palaces identified; script undeciphered; worship of a "proto-Shiva" (Pashupati seal), mother goddess and trees; trade with Mesopotamia ("Meluha").</li>
+</ul></div><div class="l-hi" lang="hi"><h2>प्रागैतिहास और हड़प्पा सभ्यता</h2>
+<ul>
+<li>पाषाण युग के स्थल: <strong>भीमबेटका</strong> (मध्य प्रदेश, चित्रों वाले शैलाश्रय; यूनेस्को स्थल), <strong>मेहरगढ़</strong> (बलूचिस्तान, आरंभिक कृषि, लगभग 7000 ई.पू.), <strong>बुर्ज़होम</strong> (कश्मीर, नवपाषाणकालीन गर्त-आवास, मालिकों के साथ दफ़नाए गए कुत्ते), <strong>चिरांद</strong> (बिहार, नवपाषाणकालीन हड्डी के औज़ार)।</li>
+<li><strong>हड़प्पा (सिंधु) सभ्यता</strong>, परिपक्व चरण लगभग 2600–1900 ई.पू.; कांस्य युग, नियोजित नगर, मानक पकी ईंटें और बाट।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>स्थल</th>
+<th>नदी या राज्य</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>हड़प्पा</td>
+<td>रावी (पाकिस्तानी पंजाब)</td>
+<td>सबसे पहले उत्खनित (दयाराम साहनी, 1921); अन्नागार</td>
+</tr>
+<tr>
+<td>मोहनजोदड़ो</td>
+<td>सिंधु (सिंध)</td>
+<td>विशाल स्नानागार, "पुरोहित-राजा", नर्तकी (कांस्य)</td>
+</tr>
+<tr>
+<td>लोथल</td>
+<td>भोगवा, गुजरात</td>
+<td>गोदीबाड़ा (डॉकयार्ड), मनका निर्माण</td>
+</tr>
+<tr>
+<td>धोलावीरा</td>
+<td>कच्छ, गुजरात</td>
+<td>जलाशय, साइनबोर्ड; यूनेस्को स्थल (2021)</td>
+</tr>
+<tr>
+<td>कालीबंगा</td>
+<td>घग्गर, राजस्थान</td>
+<td>जुता हुआ खेत, अग्निवेदियाँ</td>
+</tr>
+<tr>
+<td>राखीगढ़ी</td>
+<td>हरियाणा</td>
+<td>सबसे बड़े स्थलों में; DNA अध्ययन</td>
+</tr>
+<tr>
+<td>बनावली</td>
+<td>हरियाणा</td>
+<td>खिलौना हल</td>
+</tr>
+<tr>
+<td>चन्हूदड़ो</td>
+<td>सिंध</td>
+<td>मनका कारख़ाना; कोई दुर्ग नहीं</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>कोई मंदिर या महल चिह्नित नहीं; लिपि अपठित; "आद्य-शिव" (पशुपति मुहर), मातृदेवी और वृक्षों की पूजा; मेसोपोटामिया से व्यापार ("मेलुहा")।</li>
+</ul></div></section><section class="pair" id="s1"><div class="l-en"><h2>The Vedic age</h2>
+<ul>
+<li><strong>Early Vedic (about 1500–1000 BCE)</strong>: Rig Veda (10 mandalas; Gayatri mantra in mandala III; Purusha Sukta in mandala X); pastoral society; <em>sabha</em> and <em>samiti</em>; Indra and Agni prominent; the <strong>Battle of Ten Kings</strong> on the Parushni (Ravi).</li>
+<li><strong>Later Vedic (about 1000–600 BCE)</strong>: Sama, Yajur and Atharva Vedas, Brahmanas, Aranyakas, Upanishads; iron (<em>krishna ayas</em>), agriculture in the Ganga plain; varna system hardens; kingship and large sacrifices (Rajasuya, Ashvamedha).</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Text</th>
+<th>About</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Rig Veda</td>
+<td>Hymns</td>
+</tr>
+<tr>
+<td>Sama Veda</td>
+<td>Melodies; roots of Indian music</td>
+</tr>
+<tr>
+<td>Yajur Veda</td>
+<td>Sacrificial formulas (prose)</td>
+</tr>
+<tr>
+<td>Atharva Veda</td>
+<td>Charms, spells and popular beliefs</td>
+</tr>
+<tr>
+<td>Upanishads</td>
+<td>Philosophy: Atman and Brahman; "Satyameva Jayate" from the Mundaka Upanishad</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>वैदिक काल</h2>
+<ul>
+<li><strong>ऋग्वैदिक (लगभग 1500–1000 ई.पू.)</strong>: ऋग्वेद (10 मंडल; गायत्री मंत्र तीसरे मंडल में; पुरुष सूक्त दसवें मंडल में); पशुचारी समाज; <em>सभा</em> और <em>समिति</em>; इंद्र और अग्नि प्रमुख; परुष्णी (रावी) पर <strong>दस राजाओं का युद्ध</strong>।</li>
+<li><strong>उत्तर वैदिक (लगभग 1000–600 ई.पू.)</strong>: साम, यजुर और अथर्व वेद, ब्राह्मण, आरण्यक, उपनिषद; लोहा (<em>कृष्ण अयस</em>), गंगा मैदान में कृषि; वर्ण व्यवस्था कठोर; राजत्व और बड़े यज्ञ (राजसूय, अश्वमेध)।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>ग्रंथ</th>
+<th>विषय</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ऋग्वेद</td>
+<td>स्तुतियाँ</td>
+</tr>
+<tr>
+<td>सामवेद</td>
+<td>गेय मंत्र; भारतीय संगीत की जड़ें</td>
+</tr>
+<tr>
+<td>यजुर्वेद</td>
+<td>यज्ञ संबंधी सूत्र (गद्य)</td>
+</tr>
+<tr>
+<td>अथर्ववेद</td>
+<td>तंत्र-मंत्र और लोक विश्वास</td>
+</tr>
+<tr>
+<td>उपनिषद</td>
+<td>दर्शन: आत्मा और ब्रह्म; "सत्यमेव जयते" मुंडक उपनिषद से</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s2"><div class="l-en"><h2>Buddhism and Jainism</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Buddhism</th>
+<th>Jainism</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Founder</td>
+<td>Gautama Buddha (born Lumbini; enlightenment at Bodh Gaya; first sermon at Sarnath; died Kushinagar)</td>
+<td>Vardhamana Mahavira, 24th tirthankara (Rishabhanatha the first, Parshvanatha the 23rd)</td>
+</tr>
+<tr>
+<td>Core teaching</td>
+<td>Four Noble Truths, Eightfold Path, Middle Way</td>
+<td>Five vows: ahimsa, satya, asteya, aparigraha, brahmacharya (added by Mahavira); triratna</td>
+</tr>
+<tr>
+<td>Sects</td>
+<td>Hinayana (Theravada), Mahayana, Vajrayana</td>
+<td>Digambara and Svetambara</td>
+</tr>
+<tr>
+<td>Texts</td>
+<td>Tripitaka in Pali (Vinaya, Sutta, Abhidhamma); Jataka tales</td>
+<td>Agamas in Prakrit</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Buddhist council</th>
+<th>Place and time</th>
+<th>Patron</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>First</td>
+<td>Rajagriha, about 483 BCE</td>
+<td>Ajatashatru</td>
+<td>Vinaya and Sutta Pitakas compiled</td>
+</tr>
+<tr>
+<td>Second</td>
+<td>Vaishali, about 383 BCE</td>
+<td>Kalashoka</td>
+<td>First split</td>
+</tr>
+<tr>
+<td>Third</td>
+<td>Pataliputra, about 250 BCE</td>
+<td>Ashoka</td>
+<td>Presided by Moggaliputta Tissa; Abhidhamma</td>
+</tr>
+<tr>
+<td>Fourth</td>
+<td>Kashmir, 1st century CE</td>
+<td>Kanishka</td>
+<td>Mahayana emerged; Vasumitra and Ashvaghosha</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>बौद्ध और जैन धर्म</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>बौद्ध धर्म</th>
+<th>जैन धर्म</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>संस्थापक</td>
+<td>गौतम बुद्ध (जन्म लुंबिनी; ज्ञान बोधगया; पहला उपदेश सारनाथ; निधन कुशीनगर)</td>
+<td>वर्धमान महावीर, 24वें तीर्थंकर (ऋषभनाथ पहले, पार्श्वनाथ 23वें)</td>
+</tr>
+<tr>
+<td>मूल शिक्षा</td>
+<td>चार आर्य सत्य, अष्टांगिक मार्ग, मध्यम मार्ग</td>
+<td>पाँच व्रत: अहिंसा, सत्य, अस्तेय, अपरिग्रह, ब्रह्मचर्य (महावीर ने जोड़ा); त्रिरत्न</td>
+</tr>
+<tr>
+<td>संप्रदाय</td>
+<td>हीनयान (थेरवाद), महायान, वज्रयान</td>
+<td>दिगंबर और श्वेतांबर</td>
+</tr>
+<tr>
+<td>ग्रंथ</td>
+<td>पालि में त्रिपिटक (विनय, सुत्त, अभिधम्म); जातक कथाएँ</td>
+<td>प्राकृत में आगम</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बौद्ध संगीति</th>
+<th>स्थान और समय</th>
+<th>संरक्षक</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>पहली</td>
+<td>राजगृह, लगभग 483 ई.पू.</td>
+<td>अजातशत्रु</td>
+<td>विनय और सुत्त पिटक संकलित</td>
+</tr>
+<tr>
+<td>दूसरी</td>
+<td>वैशाली, लगभग 383 ई.पू.</td>
+<td>कालाशोक</td>
+<td>पहला विभाजन</td>
+</tr>
+<tr>
+<td>तीसरी</td>
+<td>पाटलिपुत्र, लगभग 250 ई.पू.</td>
+<td>अशोक</td>
+<td>अध्यक्ष मोग्गलिपुत्त तिस्स; अभिधम्म</td>
+</tr>
+<tr>
+<td>चौथी</td>
+<td>कश्मीर, पहली शताब्दी ई.</td>
+<td>कनिष्क</td>
+<td>महायान का उदय; वसुमित्र और अश्वघोष</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s3"><div class="l-en"><h2>Mauryas and after</h2>
+<ul>
+<li><strong>Chandragupta Maurya</strong> (about 321 BCE), with Chanakya (<em>Arthashastra</em>); Greek ambassador <strong>Megasthenes</strong> wrote <em>Indica</em>; Chandragupta embraced Jainism and died at Shravanabelagola.</li>
+<li><strong>Ashoka</strong>: Kalinga war (about 261 BCE) → dhamma; edicts in Prakrit, mostly in <strong>Brahmi</strong> (Kharosthi in the north-west, Greek and Aramaic in Afghanistan); <strong>Major Rock Edict XIII</strong> describes the Kalinga war; the name "Ashoka" appears in the Maski and Gujarra edicts; the Lion Capital of Sarnath is the national emblem.</li>
+<li>After the Mauryas: <strong>Shungas</strong> (Pushyamitra), Kanvas, <strong>Satavahanas</strong> (Deccan; Gautamiputra Satakarni; lead and potin coins), <strong>Indo-Greeks</strong> (Menander, the <em>Milindapanho</em>), <strong>Kushanas</strong> (<strong>Kanishka</strong>, Shaka era 78 CE; Gandhara and Mathura art).</li>
+<li><strong>Sangam age</strong> (Tamil): Cholas (Uraiyur, Puhar), Cheras (Vanji, Muziris), Pandyas (Madurai); <em>Tolkappiyam</em> (grammar), <em>Silappadikaram</em> and <em>Manimekalai</em> (epics).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>मौर्य और उनके बाद</h2>
+<ul>
+<li><strong>चंद्रगुप्त मौर्य</strong> (लगभग 321 ई.पू.), चाणक्य (<em>अर्थशास्त्र</em>) के साथ; यूनानी राजदूत <strong>मेगस्थनीज़</strong> ने <em>इंडिका</em> लिखी; चंद्रगुप्त ने जैन धर्म अपनाया और श्रवणबेलगोला में निधन।</li>
+<li><strong>अशोक</strong>: कलिंग युद्ध (लगभग 261 ई.पू.) → धम्म; प्राकृत में अभिलेख, अधिकांश <strong>ब्राह्मी</strong> में (उत्तर-पश्चिम में खरोष्ठी, अफ़ग़ानिस्तान में यूनानी और अरामाइक); <strong>बृहद् शिलालेख XIII</strong> में कलिंग युद्ध का वर्णन; "अशोक" नाम मास्की और गुर्जरा अभिलेखों में; सारनाथ का सिंह शीर्ष राष्ट्रीय प्रतीक।</li>
+<li>मौर्यों के बाद: <strong>शुंग</strong> (पुष्यमित्र), कण्व, <strong>सातवाहन</strong> (दक्कन; गौतमीपुत्र शातकर्णि; सीसे और पोटिन के सिक्के), <strong>हिंद-यूनानी</strong> (मिनांडर, <em>मिलिंदपन्हो</em>), <strong>कुषाण</strong> (<strong>कनिष्क</strong>, शक संवत 78 ई.; गांधार और मथुरा कला)।</li>
+<li><strong>संगम युग</strong> (तमिल): चोल (उरैयूर, पुहार), चेर (वंजी, मुज़िरिस), पांड्य (मदुरै); <em>तोलकाप्पियम</em> (व्याकरण), <em>शिलप्पदिकारम</em> और <em>मणिमेकलै</em> (महाकाव्य)।</li>
+</ul></div></section><section class="pair" id="s4"><div class="l-en"><h2>Guptas and the early medieval south</h2>
+<ul>
+<li><strong>Gupta empire</strong> (from about 319 CE; Gupta era begins 319–20): Chandragupta I; <strong>Samudragupta</strong> (Allahabad Pillar inscription by Harisena; "Napoleon of India" per V.A. Smith); <strong>Chandragupta II</strong> (Vikramaditya; Chinese pilgrim <strong>Faxian</strong>; Kalidasa at the court); Kumaragupta founded <strong>Nalanda</strong>.</li>
+<li>Science: <strong>Aryabhata</strong> (<em>Aryabhatiya</em>; earth's rotation; value of pi), Varahamihira (<em>Brihat Samhita</em>), Brahmagupta. Iron Pillar at Mehrauli.</li>
+<li><strong>Harshavardhana</strong> (606–647 CE): Kannauj; <strong>Xuanzang</strong> visited; Banabhatta wrote <em>Harshacharita</em>; defeated by Pulakeshin II on the Narmada.</li>
+<li>South: <strong>Pallavas</strong> (Kanchipuram; Mahabalipuram rathas and Shore Temple), <strong>Chalukyas of Badami</strong> (Pulakeshin II; Aihole inscription by Ravikirti), <strong>Rashtrakutas</strong> (Kailasa temple at Ellora by Krishna I), <strong>Cholas</strong> (Rajaraja I built the Brihadeshvara temple at Thanjavur; Rajendra I's naval expedition to South-East Asia; title Gangaikonda Cholan; local self-government in the Uttaramerur inscriptions).</li>
+<li>North: the <strong>tripartite struggle</strong> for Kannauj between the Palas (Bengal; Vikramashila university), Gurjara-Pratiharas and Rashtrakutas.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>गुप्त और आरंभिक मध्यकालीन दक्षिण</h2>
+<ul>
+<li><strong>गुप्त साम्राज्य</strong> (लगभग 319 ई. से; गुप्त संवत 319–20 से): चंद्रगुप्त प्रथम; <strong>समुद्रगुप्त</strong> (हरिषेण का प्रयाग स्तंभ अभिलेख; वी.ए. स्मिथ के अनुसार "भारत का नेपोलियन"); <strong>चंद्रगुप्त द्वितीय</strong> (विक्रमादित्य; चीनी यात्री <strong>फ़ाह्यान</strong>; दरबार में कालिदास); कुमारगुप्त ने <strong>नालंदा</strong> की स्थापना की।</li>
+<li>विज्ञान: <strong>आर्यभट</strong> (<em>आर्यभटीय</em>; पृथ्वी का घूर्णन; पाई का मान), वराहमिहिर (<em>बृहत्संहिता</em>), ब्रह्मगुप्त। महरौली का लौह स्तंभ।</li>
+<li><strong>हर्षवर्धन</strong> (606–647 ई.): कन्नौज; <strong>ह्वेनसांग</strong> आए; बाणभट्ट ने <em>हर्षचरित</em> लिखा; नर्मदा पर पुलकेशिन द्वितीय से पराजित।</li>
+<li>दक्षिण: <strong>पल्लव</strong> (कांचीपुरम; महाबलीपुरम के रथ और तट मंदिर), <strong>बादामी के चालुक्य</strong> (पुलकेशिन द्वितीय; रविकीर्ति का ऐहोल अभिलेख), <strong>राष्ट्रकूट</strong> (कृष्ण प्रथम द्वारा एलोरा का कैलाश मंदिर), <strong>चोल</strong> (राजराज प्रथम ने तंजावुर का बृहदेश्वर मंदिर बनवाया; राजेंद्र प्रथम का दक्षिण-पूर्व एशिया तक नौसैनिक अभियान; उपाधि गंगैकोंड चोल; उत्तरमेरूर अभिलेखों में स्थानीय स्वशासन)।</li>
+<li>उत्तर: कन्नौज के लिए पाल (बंगाल; विक्रमशिला विश्वविद्यालय), गुर्जर-प्रतिहार और राष्ट्रकूटों के बीच <strong>त्रिपक्षीय संघर्ष</strong>।</li>
+</ul></div></section><section class="pair" id="s5"><div class="l-en"><h2>The Delhi Sultanate (1206–1526)</h2>
+<div class="mm" role="tree"><span class="node root">Delhi Sultanate</span><ul><li><span class="node d1">Slave (Mamluk) dynasty</span><ul><li><span class="node d2">Qutbuddin Aibak: Qutb Minar begun</span></li><li><span class="node d2">Iltutmish: iqta, silver tanka and copper jital</span></li><li><span class="node d2">Razia Sultan: first woman ruler</span></li><li><span class="node d2">Balban: sijda and paibos, theory of kingship</span></li></ul></li><li><span class="node d1">Khalji</span><ul><li><span class="node d2">Alauddin: market reforms, branding of horses (dagh), Mongol defence</span></li></ul></li><li><span class="node d1">Tughlaq</span><ul><li><span class="node d2">Muhammad bin Tughlaq: token currency, capital shift to Daulatabad</span></li><li><span class="node d2">Firuz Shah: canals, jizya on Brahmins</span></li></ul></li><li><span class="node d1">Sayyid</span></li><li><span class="node d1">Lodi</span><ul><li><span class="node d2">Sikandar Lodi founded Agra (1504)</span></li><li><span class="node d2">Ibrahim Lodi lost at Panipat (1526)</span></li></ul></li></ul></div>
+<ul>
+<li><strong>Ibn Battuta</strong> visited the court of Muhammad bin Tughlaq; Timur sacked Delhi in 1398.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>दिल्ली सल्तनत (1206–1526)</h2>
+<div class="mm" role="tree"><span class="node root">दिल्ली सल्तनत</span><ul><li><span class="node d1">ग़ुलाम (मामलूक) वंश</span><ul><li><span class="node d2">क़ुतुबुद्दीन ऐबक: क़ुतुब मीनार आरंभ</span></li><li><span class="node d2">इल्तुतमिश: इक़्ता, चाँदी का टंका और ताँबे का जीतल</span></li><li><span class="node d2">रज़िया सुल्तान: पहली महिला शासक</span></li><li><span class="node d2">बलबन: सिजदा और पैबोस, राजत्व का सिद्धांत</span></li></ul></li><li><span class="node d1">ख़िलजी</span><ul><li><span class="node d2">अलाउद्दीन: बाज़ार सुधार, घोड़ों को दाग़ना (दाग़), मंगोलों से रक्षा</span></li></ul></li><li><span class="node d1">तुग़लक़</span><ul><li><span class="node d2">मुहम्मद बिन तुग़लक़: सांकेतिक मुद्रा, राजधानी दौलताबाद</span></li><li><span class="node d2">फ़िरोज़शाह: नहरें, ब्राह्मणों पर जज़िया</span></li></ul></li><li><span class="node d1">सैयद</span></li><li><span class="node d1">लोदी</span><ul><li><span class="node d2">सिकंदर लोदी ने आगरा बसाया (1504)</span></li><li><span class="node d2">इब्राहिम लोदी पानीपत में पराजित (1526)</span></li></ul></li></ul></div>
+<ul>
+<li><strong>इब्न बतूता</strong> मुहम्मद बिन तुग़लक़ के दरबार में आया; तैमूर ने 1398 में दिल्ली लूटी।</li>
+</ul></div></section><section class="pair" id="s6"><div class="l-en"><h2>Vijayanagara, Bahmani and regional powers</h2>
+<ul>
+<li><strong>Vijayanagara</strong> (1336): Harihara and Bukka (Sangama dynasty); greatest ruler <strong>Krishnadevaraya</strong> (Tuluva dynasty; <em>Amuktamalyada</em> in Telugu; Ashtadiggajas poets); capital <strong>Hampi</strong> (UNESCO); defeated at <strong>Talikota (1565)</strong> by the Deccan sultanates. Visitors: Nicolo Conti, Abdur Razzaq, Domingo Paes, Fernao Nuniz.</li>
+<li><strong>Bahmani</strong> (1347, Alauddin Hasan Bahman Shah); minister <strong>Mahmud Gawan</strong> built a madrasa at Bidar; broke into five sultanates (Bijapur, Golconda, Ahmadnagar, Berar, Bidar). Gol Gumbaz at Bijapur.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>विजयनगर, बहमनी और क्षेत्रीय शक्तियाँ</h2>
+<ul>
+<li><strong>विजयनगर</strong> (1336): हरिहर और बुक्का (संगम वंश); सबसे महान शासक <strong>कृष्णदेवराय</strong> (तुलुव वंश; तेलुगु में <em>आमुक्तमाल्यद</em>; अष्टदिग्गज कवि); राजधानी <strong>हम्पी</strong> (यूनेस्को); <strong>तालीकोटा (1565)</strong> में दक्कनी सल्तनतों से पराजित। यात्री: निकोलो कोंटी, अब्दुर रज़्ज़ाक़, डोमिंगो पाएस, फ़र्नाओ नुनिज़।</li>
+<li><strong>बहमनी</strong> (1347, अलाउद्दीन हसन बहमन शाह); मंत्री <strong>महमूद गवाँ</strong> ने बीदर में मदरसा बनवाया; पाँच सल्तनतों में बँटा (बीजापुर, गोलकुंडा, अहमदनगर, बरार, बीदर)। बीजापुर का गोल गुंबद।</li>
+</ul></div></section><section class="pair" id="s7"><div class="l-en"><h2>Bhakti and Sufi movements</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Saint</th>
+<th>Region</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Alvars and Nayanars</td>
+<td>Tamil Nadu (6th–9th c.)</td>
+<td>Vishnu and Shiva devotees; Andal the woman Alvar</td>
+</tr>
+<tr>
+<td>Ramanuja</td>
+<td>South</td>
+<td>Vishishtadvaita</td>
+</tr>
+<tr>
+<td>Basavanna</td>
+<td>Karnataka</td>
+<td>Virashaiva (Lingayat); vachanas</td>
+</tr>
+<tr>
+<td>Kabir</td>
+<td>Varanasi</td>
+<td>Nirguna; dohas in the <em>Bijak</em></td>
+</tr>
+<tr>
+<td>Guru Nanak</td>
+<td>Punjab</td>
+<td>Founder of Sikhism; langar</td>
+</tr>
+<tr>
+<td>Mirabai</td>
+<td>Rajasthan</td>
+<td>Krishna devotee</td>
+</tr>
+<tr>
+<td>Tulsidas</td>
+<td>Uttar Pradesh</td>
+<td><em>Ramcharitmanas</em> in Awadhi</td>
+</tr>
+<tr>
+<td>Chaitanya</td>
+<td>Bengal</td>
+<td>Krishna kirtan</td>
+</tr>
+<tr>
+<td>Namdev, Tukaram, Dnyaneshwar</td>
+<td>Maharashtra</td>
+<td>Varkari tradition; Dnyaneshwari</td>
+</tr>
+<tr>
+<td>Shankardev</td>
+<td>Assam</td>
+<td>Ekasarana; sattras</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Sufi orders: <strong>Chishti</strong> (Moinuddin Chishti, Ajmer; Nizamuddin Auliya, Delhi; <em>sama</em> music), <strong>Suhrawardi</strong> (Multan), <strong>Naqshbandi</strong> (orthodox; Ahmad Sirhindi), <strong>Qadiri</strong>.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>भक्ति और सूफ़ी आंदोलन</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>संत</th>
+<th>क्षेत्र</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>आलवार और नयनार</td>
+<td>तमिलनाडु (6वीं–9वीं शताब्दी)</td>
+<td>विष्णु और शिव के भक्त; आंडाल महिला आलवार</td>
+</tr>
+<tr>
+<td>रामानुज</td>
+<td>दक्षिण</td>
+<td>विशिष्टाद्वैत</td>
+</tr>
+<tr>
+<td>बसवन्ना</td>
+<td>कर्नाटक</td>
+<td>वीरशैव (लिंगायत); वचन</td>
+</tr>
+<tr>
+<td>कबीर</td>
+<td>वाराणसी</td>
+<td>निर्गुण; <em>बीजक</em> में दोहे</td>
+</tr>
+<tr>
+<td>गुरु नानक</td>
+<td>पंजाब</td>
+<td>सिख धर्म के संस्थापक; लंगर</td>
+</tr>
+<tr>
+<td>मीराबाई</td>
+<td>राजस्थान</td>
+<td>कृष्ण भक्त</td>
+</tr>
+<tr>
+<td>तुलसीदास</td>
+<td>उत्तर प्रदेश</td>
+<td>अवधी में <em>रामचरितमानस</em></td>
+</tr>
+<tr>
+<td>चैतन्य</td>
+<td>बंगाल</td>
+<td>कृष्ण कीर्तन</td>
+</tr>
+<tr>
+<td>नामदेव, तुकाराम, ज्ञानेश्वर</td>
+<td>महाराष्ट्र</td>
+<td>वारकरी परंपरा; ज्ञानेश्वरी</td>
+</tr>
+<tr>
+<td>शंकरदेव</td>
+<td>असम</td>
+<td>एकशरण; सत्र</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>सूफ़ी सिलसिले: <strong>चिश्ती</strong> (मोइनुद्दीन चिश्ती, अजमेर; निज़ामुद्दीन औलिया, दिल्ली; <em>समा</em> संगीत), <strong>सुहरावर्दी</strong> (मुल्तान), <strong>नक़्शबंदी</strong> (रूढ़िवादी; अहमद सरहिंदी), <strong>क़ादिरी</strong>।</li>
+</ul></div></section><section class="pair" id="s8"><div class="l-en"><h2>Mughals and Marathas</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ruler</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Babur (1526–30)</td>
+<td>First Battle of Panipat 1526; Khanwa 1527 (Rana Sanga); <em>Baburnama</em> in Turki</td>
+</tr>
+<tr>
+<td>Humayun</td>
+<td>Lost to Sher Shah at Chausa (1539) and Kannauj (1540); returned 1555</td>
+</tr>
+<tr>
+<td>Sher Shah Suri (1540–45)</td>
+<td>Silver rupiya, Grand Trunk Road repairs, land measurement</td>
+</tr>
+<tr>
+<td>Akbar (1556–1605)</td>
+<td>Second Panipat 1556; mansabdari; zabt (Todar Mal); Din-i-Ilahi (1582); Fatehpur Sikri; abolished jizya (1564)</td>
+</tr>
+<tr>
+<td>Jahangir</td>
+<td>Chain of justice; Sir Thomas Roe's visit (1615)</td>
+</tr>
+<tr>
+<td>Shah Jahan</td>
+<td>Taj Mahal, Red Fort, Jama Masjid; Peacock Throne</td>
+</tr>
+<tr>
+<td>Aurangzeb</td>
+<td>Reimposed jizya (1679); Deccan wars; died 1707</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Marathas</strong>: <strong>Shivaji</strong> crowned at <strong>Raigad (1674)</strong>; ashtapradhan council; chauth and sardeshmukhi; Peshwas from Balaji Vishwanath; <strong>Third Battle of Panipat (1761)</strong> lost to Ahmad Shah Abdali.</li>
+<li><strong>Sikhs</strong>: Guru Arjan compiled the Adi Granth (1604); Guru Gobind Singh founded the <strong>Khalsa (1699)</strong>; Maharaja <strong>Ranjit Singh</strong> unified Punjab (1799 onwards).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>मुग़ल और मराठा</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>शासक</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>बाबर (1526–30)</td>
+<td>पानीपत का पहला युद्ध 1526; खानवा 1527 (राणा सांगा); तुर्की में <em>बाबरनामा</em></td>
+</tr>
+<tr>
+<td>हुमायूँ</td>
+<td>शेरशाह से चौसा (1539) और कन्नौज (1540) में पराजित; 1555 में वापसी</td>
+</tr>
+<tr>
+<td>शेरशाह सूरी (1540–45)</td>
+<td>चाँदी का रुपया, ग्रैंड ट्रंक रोड की मरम्मत, भूमि की माप</td>
+</tr>
+<tr>
+<td>अकबर (1556–1605)</td>
+<td>पानीपत का दूसरा युद्ध 1556; मनसबदारी; ज़ब्त (टोडरमल); दीन-ए-इलाही (1582); फ़तेहपुर सीकरी; जज़िया समाप्त (1564)</td>
+</tr>
+<tr>
+<td>जहाँगीर</td>
+<td>न्याय की ज़ंजीर; सर टॉमस रो की यात्रा (1615)</td>
+</tr>
+<tr>
+<td>शाहजहाँ</td>
+<td>ताजमहल, लाल क़िला, जामा मस्जिद; मयूर सिंहासन</td>
+</tr>
+<tr>
+<td>औरंगज़ेब</td>
+<td>जज़िया फिर लगाया (1679); दक्कन युद्ध; 1707 में मृत्यु</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>मराठा</strong>: <strong>शिवाजी</strong> का <strong>रायगढ़ (1674)</strong> में राज्याभिषेक; अष्टप्रधान परिषद; चौथ और सरदेशमुखी; बालाजी विश्वनाथ से पेशवा; <strong>पानीपत का तीसरा युद्ध (1761)</strong> अहमद शाह अब्दाली से हारे।</li>
+<li><strong>सिख</strong>: गुरु अर्जन ने आदि ग्रंथ संकलित किया (1604); गुरु गोबिंद सिंह ने <strong>ख़ालसा (1699)</strong> की स्थापना की; महाराजा <strong>रणजीत सिंह</strong> ने पंजाब को एकीकृत किया (1799 से)।</li>
+</ul></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
