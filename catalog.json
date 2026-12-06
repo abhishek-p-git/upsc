@@ -1,5 +1,5 @@
 {
- "total": 900,
+ "total": 1000,
  "hindi": 900,
  "folders": [
   {
@@ -363,6 +363,75 @@
       ]
      ],
      "file": "other-questions/art-culture-01.html"
+    },
+    {
+     "id": "geography-physical-world-01",
+     "title": "Geography Test 01: Physical and World Geography",
+     "title_hi": "",
+     "desc": "The Earth in the solar system, latitudes and time, interior and plate tectonics, earthquakes and volcanoes, landforms, rocks, atmosphere, pressure and winds, moisture and precipitation, cyclones and ENSO, climate and biomes, oceans, world physical features, human and economic geography, and maps.",
+     "desc_hi": "",
+     "n": 100,
+     "n_hi": 0,
+     "subject": "Geography",
+     "topics": [
+      [
+       "World Physical Features",
+       15
+      ],
+      [
+       "Oceans",
+       12
+      ],
+      [
+       "Landforms",
+       10
+      ],
+      [
+       "Interior of the Earth and Plate Tectonics",
+       8
+      ],
+      [
+       "The Earth in the Solar System",
+       6
+      ],
+      [
+       "Earthquakes and Volcanoes",
+       6
+      ],
+      [
+       "Atmosphere",
+       6
+      ],
+      [
+       "Pressure and Winds",
+       6
+      ],
+      [
+       "Cyclones, Fronts and ENSO",
+       6
+      ],
+      [
+       "Climate and Biomes",
+       6
+      ],
+      [
+       "Maps and Earth Phenomena",
+       6
+      ],
+      [
+       "Human and Economic Geography",
+       5
+      ],
+      [
+       "Rocks and Minerals",
+       4
+      ],
+      [
+       "Moisture, Clouds and Precipitation",
+       4
+      ]
+     ],
+     "file": "other-questions/geography-physical-world-01.html"
     },
     {
      "id": "history-ancient-medieval-01",
