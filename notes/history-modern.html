@@ -1,0 +1,896 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Modern Indian History: short notes and mind maps</title><meta name="description" content="Arrival of the Europeans, British expansion, revenue systems, 1857, reform movements, the national movement and the road to 1947."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQ &amp; NCERT</span><span class="l-hi">PYQ और NCERT</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div><h1><span class="l-en">Modern Indian History: short notes and mind maps</span><span class="l-hi sub">आधुनिक भारतीय इतिहास: संक्षिप्त नोट्स और माइंड मैप</span></h1><p class="lede"><span class="l-en">Arrival of the Europeans, British expansion, revenue systems, 1857, reform movements, the national movement and the road to 1947.</span><span class="l-hi sub">यूरोपीयों का आगमन, ब्रिटिश विस्तार, राजस्व व्यवस्थाएँ, 1857, सुधार आंदोलन, राष्ट्रीय आंदोलन और 1947 तक का मार्ग।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/history-ancient-medieval-01.html"><span class="l-en">Practise: History Test 02</span><span class="l-hi sub">अभ्यास: इतिहास टेस्ट 02</span></a><a class="btn pri" href="../other-questions/history-modern-01.html"><span class="l-en">Practise: History Test 01</span><span class="l-hi sub">अभ्यास: इतिहास टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Europeans and British expansion</span><span class="l-hi">यूरोपीयों का आगमन और ब्रिटिश विस्तार</span></a></li><li><a href="#s1"><span class="l-en">Land revenue and economic impact</span><span class="l-hi">भू-राजस्व और आर्थिक प्रभाव</span></a></li><li><a href="#s2"><span class="l-en">The Revolt of 1857</span><span class="l-hi">1857 का विद्रोह</span></a></li><li><a href="#s3"><span class="l-en">Socio-religious reform</span><span class="l-hi">सामाजिक-धार्मिक सुधार</span></a></li><li><a href="#s4"><span class="l-en">Rise of nationalism (1885–1917)</span><span class="l-hi">राष्ट्रवाद का उदय (1885–1917)</span></a></li><li><a href="#s5"><span class="l-en">The Gandhian era</span><span class="l-hi">गांधी युग</span></a></li><li><a href="#s6"><span class="l-en">Revolutionaries and other streams</span><span class="l-hi">क्रांतिकारी और अन्य धाराएँ</span></a></li><li><a href="#s7"><span class="l-en">Constitutional developments</span><span class="l-hi">संवैधानिक विकास</span></a></li><li><a href="#s8"><span class="l-en">Towards independence (1939–1947)</span><span class="l-hi">स्वतंत्रता की ओर (1939–1947)</span></a></li><li><a href="#s9"><span class="l-en">Peasant, tribal and labour movements</span><span class="l-hi">किसान, जनजातीय और श्रमिक आंदोलन</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Europeans and British expansion</h2>
+<ul>
+<li>Order of arrival: <strong>Portuguese</strong> (Vasco da Gama, Calicut, 1498) → <strong>Dutch</strong> (VOC 1602; first factory at Masulipatnam 1605, headquarters at Pulicat and later Nagapattinam) → <strong>English</strong> (East India Company chartered 1600; first factory at Surat, 1613) → <strong>Danes</strong> (Tranquebar, 1620) → <strong>French</strong> (1664; Pondicherry their capital).</li>
+<li><strong>Battle of Plassey (1757)</strong>: Robert Clive defeated Siraj-ud-Daulah (treachery of Mir Jafar). <strong>Battle of Buxar (1764)</strong>: defeated the combined forces of Mir Qasim, Shuja-ud-Daula of Awadh and Mughal emperor Shah Alam II; led to the <strong>Treaty of Allahabad (1765)</strong> and the <strong>Diwani</strong> of Bengal, Bihar and Orissa.</li>
+<li>Carnatic Wars (1746–1763) ended French ambitions; <strong>Battle of Wandiwash (1760)</strong> was decisive.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Policy or war</th>
+<th>Key facts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Anglo-Mysore Wars (4)</td>
+<td>Haidar Ali and Tipu Sultan; Treaty of Seringapatam 1792; Tipu killed 1799</td>
+</tr>
+<tr>
+<td>Anglo-Maratha Wars (3)</td>
+<td>Treaty of Salbai 1782; Treaty of Bassein 1802; Marathas finally defeated 1818</td>
+</tr>
+<tr>
+<td>Subsidiary Alliance</td>
+<td>Lord Wellesley (1798); Hyderabad first to accept; ruler paid for British troops and could not keep other Europeans</td>
+</tr>
+<tr>
+<td>Doctrine of Lapse</td>
+<td>Lord Dalhousie; Satara (1848) first, then Jhansi, Nagpur, Sambalpur and others</td>
+</tr>
+<tr>
+<td>Annexation of Awadh</td>
+<td>1856, on grounds of misgovernance</td>
+</tr>
+<tr>
+<td>Anglo-Sikh Wars</td>
+<td>1845–46 and 1848–49; Punjab annexed 1849</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>यूरोपीयों का आगमन और ब्रिटिश विस्तार</h2>
+<ul>
+<li>आगमन का क्रम: <strong>पुर्तगाली</strong> (वास्को डी गामा, कालीकट, 1498) → <strong>डच</strong> (VOC 1602; पहली फ़ैक्टरी मसूलीपट्टनम 1605, मुख्यालय पुलिकट और बाद में नागपट्टिनम) → <strong>अंग्रेज़</strong> (ईस्ट इंडिया कंपनी को 1600 में चार्टर; पहली फ़ैक्टरी सूरत, 1613) → <strong>डेन</strong> (ट्रांकेबार, 1620) → <strong>फ़्रांसीसी</strong> (1664; पांडिचेरी उनकी राजधानी)।</li>
+<li><strong>प्लासी का युद्ध (1757)</strong>: रॉबर्ट क्लाइव ने सिराजुद्दौला को हराया (मीर जाफ़र का विश्वासघात)। <strong>बक्सर का युद्ध (1764)</strong>: मीर क़ासिम, अवध के शुजाउद्दौला और मुग़ल बादशाह शाह आलम द्वितीय की संयुक्त सेना पराजित; परिणाम <strong>इलाहाबाद की संधि (1765)</strong> और बंगाल, बिहार व उड़ीसा की <strong>दीवानी</strong>।</li>
+<li>कर्नाटक युद्धों (1746–1763) ने फ़्रांसीसी महत्वाकांक्षाएँ समाप्त कीं; <strong>वांडिवाश का युद्ध (1760)</strong> निर्णायक रहा।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>नीति या युद्ध</th>
+<th>मुख्य तथ्य</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>आंग्ल-मैसूर युद्ध (4)</td>
+<td>हैदर अली और टीपू सुल्तान; श्रीरंगपट्टनम की संधि 1792; 1799 में टीपू की मृत्यु</td>
+</tr>
+<tr>
+<td>आंग्ल-मराठा युद्ध (3)</td>
+<td>सालबाई की संधि 1782; बसीन की संधि 1802; 1818 में मराठों की अंतिम पराजय</td>
+</tr>
+<tr>
+<td>सहायक संधि</td>
+<td>लॉर्ड वेलेज़ली (1798); हैदराबाद ने सबसे पहले स्वीकार की; शासक ब्रिटिश सेना का ख़र्च देता और अन्य यूरोपीयों को नहीं रख सकता था</td>
+</tr>
+<tr>
+<td>व्यपगत का सिद्धांत</td>
+<td>लॉर्ड डलहौज़ी; सबसे पहले सतारा (1848), फिर झाँसी, नागपुर, संबलपुर आदि</td>
+</tr>
+<tr>
+<td>अवध का विलय</td>
+<td>1856, कुशासन के आधार पर</td>
+</tr>
+<tr>
+<td>आंग्ल-सिख युद्ध</td>
+<td>1845–46 और 1848–49; 1849 में पंजाब का विलय</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s1"><div class="l-en"><h2>Land revenue and economic impact</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Introduced by</th>
+<th>Where</th>
+<th>Revenue paid by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Permanent Settlement (1793)</td>
+<td>Lord Cornwallis</td>
+<td>Bengal, Bihar, Orissa, parts of Madras</td>
+<td>Zamindars; demand fixed for ever</td>
+</tr>
+<tr>
+<td>Ryotwari</td>
+<td>Thomas Munro and Alexander Read</td>
+<td>Madras, Bombay, parts of Assam</td>
+<td>Cultivators (ryots) directly</td>
+</tr>
+<tr>
+<td>Mahalwari (1822, revised 1833)</td>
+<td>Holt Mackenzie; William Bentinck's revision</td>
+<td>North-West Provinces, Punjab, Central India</td>
+<td>Village community (mahal) jointly</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Drain of Wealth</strong>: Dadabhai Naoroji, <em>Poverty and Un-British Rule in India</em> (1901); R.C. Dutt, <em>Economic History of India</em>.</li>
+<li>Deindustrialisation of handicrafts, commercialisation of agriculture (indigo, cotton, jute), and railways from <strong>1853</strong> (Bombay to Thane).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>भू-राजस्व और आर्थिक प्रभाव</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>व्यवस्था</th>
+<th>किसने लागू की</th>
+<th>कहाँ</th>
+<th>राजस्व कौन देता था</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>स्थायी बंदोबस्त (1793)</td>
+<td>लॉर्ड कॉर्नवालिस</td>
+<td>बंगाल, बिहार, उड़ीसा, मद्रास के भाग</td>
+<td>ज़मींदार; माँग सदा के लिए स्थिर</td>
+</tr>
+<tr>
+<td>रैयतवाड़ी</td>
+<td>थॉमस मुनरो और अलेक्ज़ेंडर रीड</td>
+<td>मद्रास, बंबई, असम के भाग</td>
+<td>किसान (रैयत) सीधे</td>
+</tr>
+<tr>
+<td>महालवाड़ी (1822, संशोधित 1833)</td>
+<td>होल्ट मैकेंज़ी; विलियम बेंटिक का संशोधन</td>
+<td>उत्तर-पश्चिमी प्रांत, पंजाब, मध्य भारत</td>
+<td>ग्राम समुदाय (महाल) संयुक्त रूप से</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>धन का निष्कासन</strong>: दादाभाई नौरोजी, <em>पॉवर्टी एंड अन-ब्रिटिश रूल इन इंडिया</em> (1901); आर.सी. दत्त, <em>इकोनॉमिक हिस्ट्री ऑफ़ इंडिया</em>।</li>
+<li>हस्तशिल्प का विऔद्योगीकरण, कृषि का वाणिज्यीकरण (नील, कपास, जूट), और <strong>1853</strong> से रेलवे (बंबई से ठाणे)।</li>
+</ul></div></section><section class="pair" id="s2"><div class="l-en"><h2>The Revolt of 1857</h2>
+<ul>
+<li>Immediate cause: greased cartridges of the Enfield rifle. Began at <strong>Meerut on 10 May 1857</strong>; Mangal Pandey's protest at Barrackpore came earlier (29 March 1857).</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Centre</th>
+<th>Leader</th>
+<th>British officer who suppressed it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Delhi</td>
+<td>Bahadur Shah Zafar (symbolic), Bakht Khan</td>
+<td>John Nicholson, Hudson</td>
+</tr>
+<tr>
+<td>Kanpur</td>
+<td>Nana Saheb, Tantia Tope</td>
+<td>Colin Campbell</td>
+</tr>
+<tr>
+<td>Lucknow</td>
+<td>Begum Hazrat Mahal</td>
+<td>Colin Campbell</td>
+</tr>
+<tr>
+<td>Jhansi</td>
+<td>Rani Lakshmibai</td>
+<td>Hugh Rose</td>
+</tr>
+<tr>
+<td>Arrah (Bihar)</td>
+<td>Kunwar Singh</td>
+<td>William Taylor, Vincent Eyre</td>
+</tr>
+<tr>
+<td>Faizabad</td>
+<td>Maulvi Ahmadullah</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Results: the <strong>Government of India Act, 1858</strong> ended Company rule; the Crown took over through a Secretary of State and the Viceroy; <strong>Queen Victoria's Proclamation</strong> (1 November 1858) ended annexation and promised religious tolerance.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>1857 का विद्रोह</h2>
+<ul>
+<li>तात्कालिक कारण: एनफ़ील्ड राइफ़ल के चर्बी लगे कारतूस। <strong>मेरठ में 10 मई 1857</strong> को शुरुआत; बैरकपुर में मंगल पांडे का विरोध इससे पहले (29 मार्च 1857) हुआ।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>केंद्र</th>
+<th>नेता</th>
+<th>दमन करने वाला ब्रिटिश अधिकारी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>दिल्ली</td>
+<td>बहादुर शाह ज़फ़र (प्रतीकात्मक), बख़्त ख़ान</td>
+<td>जॉन निकोल्सन, हडसन</td>
+</tr>
+<tr>
+<td>कानपुर</td>
+<td>नाना साहब, तात्या टोपे</td>
+<td>कॉलिन कैंपबेल</td>
+</tr>
+<tr>
+<td>लखनऊ</td>
+<td>बेगम हज़रत महल</td>
+<td>कॉलिन कैंपबेल</td>
+</tr>
+<tr>
+<td>झाँसी</td>
+<td>रानी लक्ष्मीबाई</td>
+<td>ह्यू रोज़</td>
+</tr>
+<tr>
+<td>आरा (बिहार)</td>
+<td>कुँवर सिंह</td>
+<td>विलियम टेलर, विंसेंट आयर</td>
+</tr>
+<tr>
+<td>फ़ैज़ाबाद</td>
+<td>मौलवी अहमदुल्लाह</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>परिणाम: <strong>भारत शासन अधिनियम, 1858</strong> से कंपनी का शासन समाप्त; ताज ने भारत सचिव और वायसराय के माध्यम से शासन संभाला; <strong>महारानी विक्टोरिया की घोषणा</strong> (1 नवंबर 1858) ने विलय की नीति समाप्त की और धार्मिक सहिष्णुता का वचन दिया।</li>
+</ul></div></section><section class="pair" id="s3"><div class="l-en"><h2>Socio-religious reform</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Movement</th>
+<th>Founder and year</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brahmo Samaj</td>
+<td>Raja Ram Mohan Roy, 1828</td>
+<td>Against sati (abolished 1829 under Bentinck)</td>
+</tr>
+<tr>
+<td>Prarthana Samaj</td>
+<td>Atmaram Pandurang, 1867</td>
+<td>M.G. Ranade joined later</td>
+</tr>
+<tr>
+<td>Arya Samaj</td>
+<td>Dayananda Saraswati, 1875</td>
+<td>"Back to the Vedas"; <em>Satyarth Prakash</em>; shuddhi</td>
+</tr>
+<tr>
+<td>Ramakrishna Mission</td>
+<td>Swami Vivekananda, 1897</td>
+<td>Social service; Chicago Parliament of Religions 1893</td>
+</tr>
+<tr>
+<td>Satyashodhak Samaj</td>
+<td>Jyotiba Phule, 1873</td>
+<td><em>Gulamgiri</em>; rights of lower castes and women</td>
+</tr>
+<tr>
+<td>Aligarh Movement</td>
+<td>Sir Syed Ahmad Khan</td>
+<td>MAO school 1875, college 1877 (later AMU)</td>
+</tr>
+<tr>
+<td>Self-Respect Movement</td>
+<td>E.V. Ramaswamy (Periyar), 1925</td>
+<td>Against caste hierarchy</td>
+</tr>
+<tr>
+<td>SNDP Yogam</td>
+<td>Sree Narayana Guru, 1903</td>
+<td>"One caste, one religion, one God"</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Laws: <strong>Widow Remarriage Act, 1856</strong> (Ishwar Chandra Vidyasagar); Age of Consent Act, 1891; <strong>Sarda Act, 1929</strong> (Child Marriage Restraint).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>सामाजिक-धार्मिक सुधार</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>आंदोलन</th>
+<th>संस्थापक और वर्ष</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ब्रह्म समाज</td>
+<td>राजा राममोहन राय, 1828</td>
+<td>सती के विरुद्ध (बेंटिक के समय 1829 में उन्मूलन)</td>
+</tr>
+<tr>
+<td>प्रार्थना समाज</td>
+<td>आत्माराम पांडुरंग, 1867</td>
+<td>एम.जी. रानाडे बाद में जुड़े</td>
+</tr>
+<tr>
+<td>आर्य समाज</td>
+<td>दयानंद सरस्वती, 1875</td>
+<td>"वेदों की ओर लौटो"; <em>सत्यार्थ प्रकाश</em>; शुद्धि</td>
+</tr>
+<tr>
+<td>रामकृष्ण मिशन</td>
+<td>स्वामी विवेकानंद, 1897</td>
+<td>समाज सेवा; शिकागो धर्म संसद 1893</td>
+</tr>
+<tr>
+<td>सत्यशोधक समाज</td>
+<td>ज्योतिबा फुले, 1873</td>
+<td><em>गुलामगिरी</em>; निचली जातियों और महिलाओं के अधिकार</td>
+</tr>
+<tr>
+<td>अलीगढ़ आंदोलन</td>
+<td>सर सैयद अहमद ख़ान</td>
+<td>MAO स्कूल 1875, कॉलेज 1877 (बाद में AMU)</td>
+</tr>
+<tr>
+<td>आत्मसम्मान आंदोलन</td>
+<td>ई.वी. रामासामी (पेरियार), 1925</td>
+<td>जातिगत पदानुक्रम के विरुद्ध</td>
+</tr>
+<tr>
+<td>SNDP योगम</td>
+<td>श्री नारायण गुरु, 1903</td>
+<td>"एक जाति, एक धर्म, एक ईश्वर"</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>कानून: <strong>विधवा पुनर्विवाह अधिनियम, 1856</strong> (ईश्वरचंद्र विद्यासागर); सहमति आयु अधिनियम, 1891; <strong>शारदा अधिनियम, 1929</strong> (बाल विवाह निरोध)।</li>
+</ul></div></section><section class="pair" id="s4"><div class="l-en"><h2>Rise of nationalism (1885–1917)</h2>
+<ul>
+<li><strong>Indian National Congress</strong> founded <strong>28 December 1885</strong> at Bombay; A.O. Hume organiser; first president <strong>W.C. Bonnerjee</strong>. Earlier bodies: British Indian Association (1851), East India Association (1866, London, Naoroji), Indian Association (1876, Surendranath Banerjea).</li>
+<li>Moderates (1885–1905): petitions and constitutional methods (Naoroji, Gokhale, Pherozeshah Mehta). Extremists: Lal-Bal-Pal (Lala Lajpat Rai, Bal Gangadhar Tilak, Bipin Chandra Pal) and Aurobindo Ghosh.</li>
+<li><strong>Partition of Bengal (1905)</strong> under Lord Curzon → <strong>Swadeshi and Boycott movement</strong>; partition annulled in <strong>1911</strong> and capital moved from Calcutta to Delhi.</li>
+<li><strong>Muslim League</strong> founded 1906 at Dacca. <strong>Surat split (1907)</strong>. <strong>Morley-Minto Reforms (1909)</strong>: separate electorates for Muslims.</li>
+<li><strong>Lucknow Pact (1916)</strong>: Congress and League together; moderates and extremists reunited. <strong>Home Rule Leagues (1916)</strong>: Tilak (April) and Annie Besant (September).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>राष्ट्रवाद का उदय (1885–1917)</h2>
+<ul>
+<li><strong>भारतीय राष्ट्रीय कांग्रेस</strong> की स्थापना <strong>28 दिसंबर 1885</strong> को बंबई में; ए.ओ. ह्यूम आयोजक; पहले अध्यक्ष <strong>डब्ल्यू.सी. बनर्जी</strong>। पहले के संगठन: ब्रिटिश इंडियन एसोसिएशन (1851), ईस्ट इंडिया एसोसिएशन (1866, लंदन, नौरोजी), इंडियन एसोसिएशन (1876, सुरेंद्रनाथ बनर्जी)।</li>
+<li>नरमपंथी (1885–1905): याचिकाएँ और संवैधानिक तरीके (नौरोजी, गोखले, फ़िरोज़शाह मेहता)। गरमपंथी: लाल-बाल-पाल (लाला लाजपत राय, बाल गंगाधर तिलक, बिपिन चंद्र पाल) और अरविंद घोष।</li>
+<li>लॉर्ड कर्ज़न के समय <strong>बंगाल विभाजन (1905)</strong> → <strong>स्वदेशी और बहिष्कार आंदोलन</strong>; <strong>1911</strong> में विभाजन रद्द और राजधानी कलकत्ता से दिल्ली।</li>
+<li><strong>मुस्लिम लीग</strong> की स्थापना 1906 में ढाका में। <strong>सूरत विभाजन (1907)</strong>। <strong>मॉर्ले-मिंटो सुधार (1909)</strong>: मुसलमानों के लिए पृथक निर्वाचन।</li>
+<li><strong>लखनऊ समझौता (1916)</strong>: कांग्रेस और लीग साथ; नरमपंथी और गरमपंथी फिर एक हुए। <strong>होम रूल लीग (1916)</strong>: तिलक (अप्रैल) और एनी बेसेंट (सितंबर)।</li>
+</ul></div></section><section class="pair" id="s5"><div class="l-en"><h2>The Gandhian era</h2>
+<div class="flow"><span class="st">Champaran 1917 (indigo)</span><span class="ar" aria-hidden="true">›</span><span class="st">Ahmedabad mill strike 1918</span><span class="ar" aria-hidden="true">›</span><span class="st">Kheda 1918</span><span class="ar" aria-hidden="true">›</span><span class="st">Rowlatt Satyagraha 1919</span><span class="ar" aria-hidden="true">›</span><span class="st">Non-Cooperation 1920–22</span><span class="ar" aria-hidden="true">›</span><span class="st">Civil Disobedience 1930–34</span><span class="ar" aria-hidden="true">›</span><span class="st">Quit India 1942</span></div>
+<ul>
+<li><strong>Jallianwala Bagh</strong> massacre, Amritsar, <strong>13 April 1919</strong> (General Dyer); Hunter Committee inquiry; Tagore renounced his knighthood.</li>
+<li><strong>Non-Cooperation (1920)</strong> with the <strong>Khilafat</strong> movement; withdrawn after <strong>Chauri Chaura (February 1922)</strong>.</li>
+<li><strong>Swaraj Party (1923)</strong>: C.R. Das and Motilal Nehru, council entry.</li>
+<li><strong>Simon Commission (1927, arrived 1928)</strong>: all-white; "Simon go back". Lala Lajpat Rai died after a lathi-charge in Lahore. <strong>Nehru Report (1928)</strong>: dominion status.</li>
+<li><strong>Lahore Session (December 1929)</strong>, president Jawaharlal Nehru: <strong>Purna Swaraj</strong> resolution; 26 January 1930 celebrated as Independence Day.</li>
+<li><strong>Dandi March</strong>: 12 March to 6 April 1930, 78 followers, 240 miles from Sabarmati. <strong>Gandhi-Irwin Pact (March 1931)</strong> → Gandhi attended the <strong>Second Round Table Conference</strong> (the only one the Congress attended).</li>
+<li><strong>Communal Award (1932)</strong> → <strong>Poona Pact (24 September 1932)</strong> between Gandhi and Ambedkar: reserved seats for depressed classes within joint electorates.</li>
+</ul>
+<div class="callout"><div class="ct">Round Table Conferences</div><p>First 1930 (Congress absent), Second 1931 (Gandhi as sole Congress representative), Third 1932 (Congress absent). Ambedkar attended all three.</p></div></div><div class="l-hi" lang="hi"><h2>गांधी युग</h2>
+<div class="flow"><span class="st">चंपारण 1917 (नील)</span><span class="ar" aria-hidden="true">›</span><span class="st">अहमदाबाद मिल हड़ताल 1918</span><span class="ar" aria-hidden="true">›</span><span class="st">खेड़ा 1918</span><span class="ar" aria-hidden="true">›</span><span class="st">रॉलेट सत्याग्रह 1919</span><span class="ar" aria-hidden="true">›</span><span class="st">असहयोग 1920–22</span><span class="ar" aria-hidden="true">›</span><span class="st">सविनय अवज्ञा 1930–34</span><span class="ar" aria-hidden="true">›</span><span class="st">भारत छोड़ो 1942</span></div>
+<ul>
+<li><strong>जलियाँवाला बाग</strong> हत्याकांड, अमृतसर, <strong>13 अप्रैल 1919</strong> (जनरल डायर); हंटर समिति द्वारा जाँच; टैगोर ने नाइटहुड लौटा दी।</li>
+<li><strong>असहयोग (1920)</strong> <strong>ख़िलाफ़त</strong> आंदोलन के साथ; <strong>चौरी चौरा (फ़रवरी 1922)</strong> के बाद वापस।</li>
+<li><strong>स्वराज पार्टी (1923)</strong>: सी.आर. दास और मोतीलाल नेहरू, परिषदों में प्रवेश।</li>
+<li><strong>साइमन कमीशन (1927, आगमन 1928)</strong>: सभी सदस्य अंग्रेज़; "साइमन वापस जाओ"। लाहौर में लाठीचार्ज के बाद लाला लाजपत राय की मृत्यु। <strong>नेहरू रिपोर्ट (1928)</strong>: डोमिनियन दर्जा।</li>
+<li><strong>लाहौर अधिवेशन (दिसंबर 1929)</strong>, अध्यक्ष जवाहरलाल नेहरू: <strong>पूर्ण स्वराज</strong> प्रस्ताव; 26 जनवरी 1930 को स्वतंत्रता दिवस मनाया गया।</li>
+<li><strong>दांडी मार्च</strong>: 12 मार्च से 6 अप्रैल 1930, 78 अनुयायी, साबरमती से 240 मील। <strong>गांधी-इरविन समझौता (मार्च 1931)</strong> → गांधी <strong>दूसरे गोलमेज़ सम्मेलन</strong> में शामिल (कांग्रेस ने केवल इसी में भाग लिया)।</li>
+<li><strong>सांप्रदायिक पंचाट (1932)</strong> → गांधी और आंबेडकर के बीच <strong>पूना समझौता (24 सितंबर 1932)</strong>: संयुक्त निर्वाचन के भीतर दलित वर्गों के लिए आरक्षित सीटें।</li>
+</ul>
+<div class="callout"><div class="ct">गोलमेज़ सम्मेलन</div><p>पहला 1930 (कांग्रेस अनुपस्थित), दूसरा 1931 (गांधी कांग्रेस के एकमात्र प्रतिनिधि), तीसरा 1932 (कांग्रेस अनुपस्थित)। आंबेडकर तीनों में शामिल हुए।</p></div></div></section><section class="pair" id="s6"><div class="l-en"><h2>Revolutionaries and other streams</h2>
+<ul>
+<li><strong>Hindustan Republican Association (1924)</strong> → <strong>HSRA (1928)</strong> with Bhagat Singh and Chandrashekhar Azad; <strong>Kakori train action (1925)</strong>; Central Legislative Assembly bomb (8 April 1929, Bhagat Singh and B.K. Dutt); Bhagat Singh, Sukhdev and Rajguru executed <strong>23 March 1931</strong>.</li>
+<li><strong>Chittagong Armoury Raid (1930)</strong>: Surya Sen.</li>
+<li><strong>Ghadar Party (1913)</strong>, San Francisco: Lala Har Dayal. <strong>Komagata Maru (1914)</strong>.</li>
+<li><strong>Indian National Army</strong>: formed by Mohan Singh (1942), led by <strong>Subhas Chandra Bose</strong> from 1943; Azad Hind government at Singapore (October 1943); <strong>INA trials at the Red Fort (1945)</strong>.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>क्रांतिकारी और अन्य धाराएँ</h2>
+<ul>
+<li><strong>हिंदुस्तान रिपब्लिकन एसोसिएशन (1924)</strong> → <strong>HSRA (1928)</strong>, भगत सिंह और चंद्रशेखर आज़ाद के साथ; <strong>काकोरी ट्रेन कार्रवाई (1925)</strong>; केंद्रीय विधानसभा में बम (8 अप्रैल 1929, भगत सिंह और बी.के. दत्त); भगत सिंह, सुखदेव और राजगुरु को <strong>23 मार्च 1931</strong> को फाँसी।</li>
+<li><strong>चटगाँव शस्त्रागार छापा (1930)</strong>: सूर्य सेन।</li>
+<li><strong>ग़दर पार्टी (1913)</strong>, सैन फ़्रांसिस्को: लाला हरदयाल। <strong>कोमागाटा मारू (1914)</strong>।</li>
+<li><strong>आज़ाद हिंद फ़ौज (INA)</strong>: मोहन सिंह द्वारा गठित (1942), 1943 से <strong>सुभाष चंद्र बोस</strong> के नेतृत्व में; सिंगापुर में आज़ाद हिंद सरकार (अक्टूबर 1943); <strong>लाल क़िले में INA मुक़दमे (1945)</strong>।</li>
+</ul></div></section><section class="pair" id="s7"><div class="l-en"><h2>Constitutional developments</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Act</th>
+<th>Key provisions</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Regulating Act, 1773</td>
+<td>Governor of Bengal became Governor-General (Warren Hastings); Supreme Court at Calcutta (1774)</td>
+</tr>
+<tr>
+<td>Pitt's India Act, 1784</td>
+<td>Board of Control; dual control by Company and Crown</td>
+</tr>
+<tr>
+<td>Charter Act, 1813</td>
+<td>Company's trade monopoly ended except tea and trade with China; ₹1 lakh for education</td>
+</tr>
+<tr>
+<td>Charter Act, 1833</td>
+<td>Governor-General of India (William Bentinck); Company's commercial role ended</td>
+</tr>
+<tr>
+<td>Charter Act, 1853</td>
+<td>Open competition for the civil service</td>
+</tr>
+<tr>
+<td>Indian Councils Act, 1861</td>
+<td>Indians nominated to councils; portfolio system</td>
+</tr>
+<tr>
+<td>Indian Councils Act, 1892</td>
+<td>Indirect elections, discussion of the budget</td>
+</tr>
+<tr>
+<td>Indian Councils Act, 1909</td>
+<td>Separate electorates for Muslims (Morley-Minto)</td>
+</tr>
+<tr>
+<td>Government of India Act, 1919</td>
+<td>Dyarchy in provinces; bicameral central legislature (Montagu-Chelmsford)</td>
+</tr>
+<tr>
+<td>Government of India Act, 1935</td>
+<td>Provincial autonomy; federation (never formed); dyarchy at the Centre; Federal Court (1937)</td>
+</tr>
+<tr>
+<td>Indian Independence Act, 1947</td>
+<td>Two dominions; British paramountcy over princely states lapsed</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>संवैधानिक विकास</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>अधिनियम</th>
+<th>मुख्य प्रावधान</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>रेगुलेटिंग एक्ट, 1773</td>
+<td>बंगाल का गवर्नर गवर्नर-जनरल बना (वॉरेन हेस्टिंग्स); कलकत्ता में सर्वोच्च न्यायालय (1774)</td>
+</tr>
+<tr>
+<td>पिट्स इंडिया एक्ट, 1784</td>
+<td>बोर्ड ऑफ़ कंट्रोल; कंपनी और ताज का द्वैध नियंत्रण</td>
+</tr>
+<tr>
+<td>चार्टर एक्ट, 1813</td>
+<td>चाय और चीन के व्यापार को छोड़ कंपनी का व्यापार एकाधिकार समाप्त; शिक्षा के लिए ₹1 लाख</td>
+</tr>
+<tr>
+<td>चार्टर एक्ट, 1833</td>
+<td>भारत का गवर्नर-जनरल (विलियम बेंटिक); कंपनी की व्यापारिक भूमिका समाप्त</td>
+</tr>
+<tr>
+<td>चार्टर एक्ट, 1853</td>
+<td>सिविल सेवा के लिए खुली प्रतियोगिता</td>
+</tr>
+<tr>
+<td>भारतीय परिषद अधिनियम, 1861</td>
+<td>परिषदों में भारतीयों का मनोनयन; विभागीय (पोर्टफ़ोलियो) प्रणाली</td>
+</tr>
+<tr>
+<td>भारतीय परिषद अधिनियम, 1892</td>
+<td>अप्रत्यक्ष चुनाव, बजट पर चर्चा</td>
+</tr>
+<tr>
+<td>भारतीय परिषद अधिनियम, 1909</td>
+<td>मुसलमानों के लिए पृथक निर्वाचन (मॉर्ले-मिंटो)</td>
+</tr>
+<tr>
+<td>भारत शासन अधिनियम, 1919</td>
+<td>प्रांतों में द्वैध शासन; द्विसदनीय केंद्रीय विधायिका (मॉन्टेग्यू-चेम्सफ़ोर्ड)</td>
+</tr>
+<tr>
+<td>भारत शासन अधिनियम, 1935</td>
+<td>प्रांतीय स्वायत्तता; संघ (कभी नहीं बना); केंद्र में द्वैध शासन; संघीय न्यायालय (1937)</td>
+</tr>
+<tr>
+<td>भारतीय स्वतंत्रता अधिनियम, 1947</td>
+<td>दो डोमिनियन; रियासतों पर ब्रिटिश सर्वोच्चता समाप्त</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s8"><div class="l-en"><h2>Towards independence (1939–1947)</h2>
+<ul>
+<li><strong>August Offer (1940)</strong> → Individual Satyagraha (Vinoba Bhave first, Nehru second).</li>
+<li><strong>Cripps Mission (March 1942)</strong>: dominion status after the war with the right of provinces to opt out; rejected.</li>
+<li><strong>Quit India</strong>: resolution passed at Bombay on <strong>8 August 1942</strong> ("Do or Die"); leaders arrested on 9 August; parallel governments at Ballia, Tamluk (Midnapore) and Satara.</li>
+<li><strong>C.R. Formula (1944)</strong>, <strong>Wavell Plan and Simla Conference (1945)</strong>, <strong>RIN Mutiny (February 1946)</strong>.</li>
+<li><strong>Cabinet Mission (1946)</strong>: three-tier grouping, Constituent Assembly; <strong>Direct Action Day</strong> called by the League on 16 August 1946. Interim government 2 September 1946.</li>
+<li><strong>Mountbatten Plan (3 June 1947)</strong> → independence on <strong>15 August 1947</strong>; Radcliffe Line.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>स्वतंत्रता की ओर (1939–1947)</h2>
+<ul>
+<li><strong>अगस्त प्रस्ताव (1940)</strong> → व्यक्तिगत सत्याग्रह (पहले विनोबा भावे, दूसरे नेहरू)।</li>
+<li><strong>क्रिप्स मिशन (मार्च 1942)</strong>: युद्ध के बाद डोमिनियन दर्जा और प्रांतों को अलग रहने का अधिकार; अस्वीकृत।</li>
+<li><strong>भारत छोड़ो</strong>: <strong>8 अगस्त 1942</strong> को बंबई में प्रस्ताव पारित ("करो या मरो"); 9 अगस्त को नेता गिरफ़्तार; बलिया, तामलुक (मिदनापुर) और सतारा में समानांतर सरकारें।</li>
+<li><strong>सी.आर. फ़ॉर्मूला (1944)</strong>, <strong>वेवेल योजना और शिमला सम्मेलन (1945)</strong>, <strong>नौसेना विद्रोह (फ़रवरी 1946)</strong>।</li>
+<li><strong>कैबिनेट मिशन (1946)</strong>: त्रिस्तरीय समूहन, संविधान सभा; लीग द्वारा 16 अगस्त 1946 को <strong>प्रत्यक्ष कार्रवाई दिवस</strong>। अंतरिम सरकार 2 सितंबर 1946।</li>
+<li><strong>माउंटबेटन योजना (3 जून 1947)</strong> → <strong>15 अगस्त 1947</strong> को स्वतंत्रता; रैडक्लिफ़ रेखा।</li>
+</ul></div></section><section class="pair" id="s9"><div class="l-en"><h2>Peasant, tribal and labour movements</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Movement</th>
+<th>Region and year</th>
+<th>Leader or note</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Santhal Hul</td>
+<td>Rajmahal hills, 1855–56</td>
+<td>Sidhu and Kanhu</td>
+</tr>
+<tr>
+<td>Indigo revolt</td>
+<td>Bengal, 1859–60</td>
+<td>Play <em>Nil Darpan</em> by Dinabandhu Mitra</td>
+</tr>
+<tr>
+<td>Munda Ulgulan</td>
+<td>Chotanagpur, 1899–1900</td>
+<td>Birsa Munda</td>
+</tr>
+<tr>
+<td>Moplah rebellion</td>
+<td>Malabar, 1921</td>
+<td>Linked with the Khilafat movement</td>
+</tr>
+<tr>
+<td>Bardoli Satyagraha</td>
+<td>Gujarat, 1928</td>
+<td>Vallabhbhai Patel, given the title "Sardar"</td>
+</tr>
+<tr>
+<td>Tebhaga</td>
+<td>Bengal, 1946</td>
+<td>Sharecroppers demanded two-thirds of the crop</td>
+</tr>
+<tr>
+<td>Telangana</td>
+<td>Hyderabad state, 1946–51</td>
+<td>Against the Nizam and landlords</td>
+</tr>
+<tr>
+<td>AITUC</td>
+<td>1920</td>
+<td>First all-India trade union body; first president Lala Lajpat Rai</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>किसान, जनजातीय और श्रमिक आंदोलन</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>आंदोलन</th>
+<th>क्षेत्र और वर्ष</th>
+<th>नेता या टिप्पणी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>संथाल हूल</td>
+<td>राजमहल पहाड़ियाँ, 1855–56</td>
+<td>सिद्धू और कान्हू</td>
+</tr>
+<tr>
+<td>नील विद्रोह</td>
+<td>बंगाल, 1859–60</td>
+<td>दीनबंधु मित्र का नाटक <em>नील दर्पण</em></td>
+</tr>
+<tr>
+<td>मुंडा उलगुलान</td>
+<td>छोटानागपुर, 1899–1900</td>
+<td>बिरसा मुंडा</td>
+</tr>
+<tr>
+<td>मोपला विद्रोह</td>
+<td>मालाबार, 1921</td>
+<td>ख़िलाफ़त आंदोलन से जुड़ा</td>
+</tr>
+<tr>
+<td>बारदोली सत्याग्रह</td>
+<td>गुजरात, 1928</td>
+<td>वल्लभभाई पटेल, "सरदार" की उपाधि मिली</td>
+</tr>
+<tr>
+<td>तेभागा</td>
+<td>बंगाल, 1946</td>
+<td>बटाईदारों ने फ़सल का दो-तिहाई माँगा</td>
+</tr>
+<tr>
+<td>तेलंगाना</td>
+<td>हैदराबाद राज्य, 1946–51</td>
+<td>निज़ाम और ज़मींदारों के विरुद्ध</td>
+</tr>
+<tr>
+<td>AITUC</td>
+<td>1920</td>
+<td>पहला अखिल भारतीय श्रमिक संगठन; पहले अध्यक्ष लाला लाजपत राय</td>
+</tr>
+</tbody>
+</table></div></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
