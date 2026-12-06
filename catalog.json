@@ -1,5 +1,5 @@
 {
- "total": 1300,
+ "total": 1400,
  "hindi": 1300,
  "folders": [
   {
@@ -830,6 +830,55 @@
       ]
      ],
      "file": "other-questions/polity-01.html"
+    },
+    {
+     "id": "science-tech-01",
+     "title": "Science & Technology Test 01: Everyday Science, Biology and Technology",
+     "title_hi": "",
+     "desc": "Physics and chemistry in everyday life, the human body and health, genetics and biotechnology, plant science, space technology, ICT and emerging technologies, nuclear science, units, instruments and Indian scientists.",
+     "desc_hi": "",
+     "n": 100,
+     "n_hi": 0,
+     "subject": "Science & Technology",
+     "topics": [
+      [
+       "Human Body and Health",
+       15
+      ],
+      [
+       "Physics in Everyday Life",
+       14
+      ],
+      [
+       "Genetics and Biotechnology",
+       14
+      ],
+      [
+       "ICT and Emerging Technologies",
+       13
+      ],
+      [
+       "Chemistry in Everyday Life",
+       12
+      ],
+      [
+       "Space Technology",
+       12
+      ],
+      [
+       "Units, Instruments and Scientists",
+       10
+      ],
+      [
+       "Nuclear Science and Energy",
+       6
+      ],
+      [
+       "Plant Science",
+       4
+      ]
+     ],
+     "file": "other-questions/science-tech-01.html"
     }
    ]
   }
