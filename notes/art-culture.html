@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Art and Culture: short notes and mind maps</title><meta name="description" content="Temple styles, Buddhist and Indo-Islamic architecture, painting, music, dance, theatre and puppetry, literature, and UNESCO heritage lists."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQ &amp; NCERT</span><span class="l-hi">PYQ और NCERT</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div><h1><span class="l-en">Art and Culture: short notes and mind maps</span><span class="l-hi sub">कला एवं संस्कृति: संक्षिप्त नोट्स और माइंड मैप</span></h1><p class="lede"><span class="l-en">Temple styles, Buddhist and Indo-Islamic architecture, painting, music, dance, theatre and puppetry, literature, and UNESCO heritage lists.</span><span class="l-hi sub">मंदिर शैलियाँ, बौद्ध और इंडो-इस्लामिक स्थापत्य, चित्रकला, संगीत, नृत्य, रंगमंच और कठपुतली, साहित्य, और यूनेस्को विरासत सूचियाँ।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/art-culture-01.html"><span class="l-en">Practise: Art &amp; Culture Test 01</span><span class="l-hi sub">अभ्यास: कला एवं संस्कृति टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Temple architecture</span><span class="l-hi">मंदिर स्थापत्य</span></a></li><li><a href="#s1"><span class="l-en">Buddhist and rock-cut architecture</span><span class="l-hi">बौद्ध और शैलकृत स्थापत्य</span></a></li><li><a href="#s2"><span class="l-en">Indo-Islamic and colonial architecture</span><span class="l-hi">इंडो-इस्लामिक और औपनिवेशिक स्थापत्य</span></a></li><li><a href="#s3"><span class="l-en">Painting</span><span class="l-hi">चित्रकला</span></a></li><li><a href="#s4"><span class="l-en">Music</span><span class="l-hi">संगीत</span></a></li><li><a href="#s5"><span class="l-en">Dance</span><span class="l-hi">नृत्य</span></a></li><li><a href="#s6"><span class="l-en">Theatre, puppetry and martial arts</span><span class="l-hi">रंगमंच, कठपुतली और युद्ध कलाएँ</span></a></li><li><a href="#s7"><span class="l-en">Literature and philosophy</span><span class="l-hi">साहित्य और दर्शन</span></a></li><li><a href="#s8"><span class="l-en">Heritage: UNESCO and GI</span><span class="l-hi">विरासत: यूनेस्को और GI</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Temple architecture</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Nagara (north)</th>
+<th>Dravida (south)</th>
+<th>Vesara (Deccan)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tower</td>
+<td>Curvilinear <em>shikhara</em> over the sanctum</td>
+<td>Stepped pyramidal <em>vimana</em></td>
+<td>Mix of both; star-shaped plans</td>
+</tr>
+<tr>
+<td>Gateway</td>
+<td>No large gateway</td>
+<td>Tall <em>gopuram</em> (later larger than the vimana)</td>
+<td>Varies</td>
+</tr>
+<tr>
+<td>Enclosure</td>
+<td>Usually none</td>
+<td>High walls (prakara)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>Examples</td>
+<td>Kandariya Mahadeva (Khajuraho), Sun Temple Konark, Lingaraja (Bhubaneswar), Dilwara (Mount Abu)</td>
+<td>Brihadeshvara (Thanjavur), Shore Temple (Mahabalipuram), Meenakshi (Madurai)</td>
+<td>Hoysala temples at Belur, Halebidu, Somanathapura; Chalukyan temples at Aihole and Pattadakal</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Parts of a Hindu temple: <em>garbhagriha</em> (sanctum), <em>mandapa</em> (hall), <em>antarala</em> (vestibule), <em>shikhara</em> or <em>vimana</em> (tower), <em>amalaka</em> (ribbed stone on a Nagara tower), <em>kalasha</em> (finial).</li>
+<li>Odisha temples have a <em>deul</em> (sanctum and tower) and a <em>jagamohana</em> (hall), often followed by a <em>natamandira</em> (dance hall) and <em>bhogamandapa</em> (offering hall). Konark is called the Black Pagoda.</li>
+<li><strong>Pattadakal</strong> (Karnataka) shows Nagara and Dravida temples side by side (UNESCO). <strong>Aihole</strong> is called the "cradle of Indian temple architecture".</li>
+</ul></div><div class="l-hi" lang="hi"><h2>मंदिर स्थापत्य</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>नागर (उत्तर)</th>
+<th>द्रविड़ (दक्षिण)</th>
+<th>वेसर (दक्कन)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>शिखर</td>
+<td>गर्भगृह के ऊपर वक्ररेखीय <em>शिखर</em></td>
+<td>सोपानाकार पिरामिडनुमा <em>विमान</em></td>
+<td>दोनों का मिश्रण; तारा-आकार की योजनाएँ</td>
+</tr>
+<tr>
+<td>प्रवेश द्वार</td>
+<td>बड़ा प्रवेश द्वार नहीं</td>
+<td>ऊँचा <em>गोपुरम</em> (बाद में विमान से भी बड़ा)</td>
+<td>अलग-अलग</td>
+</tr>
+<tr>
+<td>चारदीवारी</td>
+<td>प्रायः नहीं</td>
+<td>ऊँची दीवारें (प्राकार)</td>
+<td>—</td>
+</tr>
+<tr>
+<td>उदाहरण</td>
+<td>कंदरिया महादेव (खजुराहो), सूर्य मंदिर कोणार्क, लिंगराज (भुवनेश्वर), दिलवाड़ा (माउंट आबू)</td>
+<td>बृहदेश्वर (तंजावुर), तट मंदिर (महाबलीपुरम), मीनाक्षी (मदुरै)</td>
+<td>बेलूर, हलेबिडु, सोमनाथपुर के होयसल मंदिर; ऐहोल और पट्टदकल के चालुक्य मंदिर</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>हिंदू मंदिर के भाग: <em>गर्भगृह</em>, <em>मंडप</em> (सभागार), <em>अंतराल</em> (प्रवेश कक्ष), <em>शिखर</em> या <em>विमान</em>, <em>आमलक</em> (नागर शिखर पर धारीदार पत्थर), <em>कलश</em> (शीर्ष)।</li>
+<li>ओडिशा के मंदिरों में <em>देउल</em> (गर्भगृह और शिखर) और <em>जगमोहन</em> (सभागार) होते हैं, जिनके बाद प्रायः <em>नटमंदिर</em> (नृत्य कक्ष) और <em>भोगमंडप</em> (भोग कक्ष) होते हैं। कोणार्क को काला पगोडा कहा जाता है।</li>
+<li><strong>पट्टदकल</strong> (कर्नाटक) में नागर और द्रविड़ मंदिर साथ-साथ हैं (यूनेस्को)। <strong>ऐहोल</strong> को "भारतीय मंदिर स्थापत्य का पालना" कहा जाता है।</li>
+</ul></div></section><section class="pair" id="s1"><div class="l-en"><h2>Buddhist and rock-cut architecture</h2>
+<div class="mm" role="tree"><span class="node root">Buddhist architecture</span><ul><li><span class="node d1">Stupa</span><ul><li><span class="node d2">Sanchi (Ashoka; toranas added by Satavahanas)</span></li><li><span class="node d2">Bharhut, Amaravati, Nagarjunakonda</span></li><li><span class="node d2">Parts: anda (dome), harmika, chhatra, vedika (railing), torana (gateway)</span></li></ul></li><li><span class="node d1">Chaitya (prayer hall)</span><ul><li><span class="node d2">Karle (largest), Bhaja, Ajanta caves 9, 10, 19, 26</span></li></ul></li><li><span class="node d1">Vihara (monastery)</span><ul><li><span class="node d2">Ajanta, Nalanda</span></li></ul></li><li><span class="node d1">Rock-cut caves</span><ul><li><span class="node d2">Barabar hills: Lomas Rishi (Mauryan, Ajivikas)</span></li><li><span class="node d2">Ellora: Buddhist, Hindu and Jain caves together</span></li><li><span class="node d2">Elephanta: Trimurti (Shaiva)</span></li></ul></li></ul></div>
+<ul>
+<li><strong>Mauryan pillars</strong>: polished Chunar sandstone, single-stone shafts; animal capitals (Sarnath lions, Rampurva bull, Lauriya Nandangarh lion).</li>
+<li><strong>Gandhara art</strong> (Kushana): grey schist, Greco-Roman influence, wavy hair. <strong>Mathura art</strong>: spotted red sandstone, indigenous. <strong>Amaravati art</strong>: white marble, narrative panels.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>बौद्ध और शैलकृत स्थापत्य</h2>
+<div class="mm" role="tree"><span class="node root">बौद्ध स्थापत्य</span><ul><li><span class="node d1">स्तूप</span><ul><li><span class="node d2">साँची (अशोक; तोरण सातवाहनों ने जोड़े)</span></li><li><span class="node d2">भरहुत, अमरावती, नागार्जुनकोंडा</span></li><li><span class="node d2">भाग: अंड (गुंबद), हर्मिका, छत्र, वेदिका (रेलिंग), तोरण (प्रवेश द्वार)</span></li></ul></li><li><span class="node d1">चैत्य (प्रार्थना कक्ष)</span><ul><li><span class="node d2">कार्ले (सबसे बड़ा), भाजा, अजंता गुफाएँ 9, 10, 19, 26</span></li></ul></li><li><span class="node d1">विहार (मठ)</span><ul><li><span class="node d2">अजंता, नालंदा</span></li></ul></li><li><span class="node d1">शैलकृत गुफाएँ</span><ul><li><span class="node d2">बराबर पहाड़ियाँ: लोमस ऋषि (मौर्य, आजीवक)</span></li><li><span class="node d2">एलोरा: बौद्ध, हिंदू और जैन गुफाएँ साथ-साथ</span></li><li><span class="node d2">एलिफ़ेंटा: त्रिमूर्ति (शैव)</span></li></ul></li></ul></div>
+<ul>
+<li><strong>मौर्य स्तंभ</strong>: चुनार बलुआ पत्थर पर चमकदार पॉलिश, एकाश्म दंड; पशु शीर्ष (सारनाथ के सिंह, रामपुरवा का वृषभ, लौरिया नंदनगढ़ का सिंह)।</li>
+<li><strong>गांधार कला</strong> (कुषाण): धूसर शिस्ट, यूनानी-रोमन प्रभाव, लहरदार बाल। <strong>मथुरा कला</strong>: चित्तीदार लाल बलुआ पत्थर, देशज। <strong>अमरावती कला</strong>: सफ़ेद संगमरमर, कथात्मक फलक।</li>
+</ul></div></section><section class="pair" id="s2"><div class="l-en"><h2>Indo-Islamic and colonial architecture</h2>
+<ul>
+<li>Features: true arch, dome, minaret, calligraphy, <em>jaali</em> screens, charbagh gardens, use of red sandstone and marble, <em>pietra dura</em> inlay (Shah Jahan).</li>
+<li>Sultanate: Qutb Minar and Quwwat-ul-Islam mosque, Alai Darwaza (first true arch and dome), Tughlaq sloping walls, Lodi double domes.</li>
+<li>Mughal: <strong>Humayun's Tomb</strong> (first garden tomb on the subcontinent; Persian architect Mirak Mirza Ghiyas), Fatehpur Sikri (Buland Darwaza, Panch Mahal), Taj Mahal (Ustad Ahmad Lahori), Red Fort.</li>
+<li>Provincial styles: Bengal (brick, curved roofs), Jaunpur (Atala Masjid), Malwa (Mandu), Bijapur (Gol Gumbaz, one of the world's largest domes, whispering gallery).</li>
+<li>Colonial: Indo-Saracenic (Victoria Memorial, Gateway of India, Chhatrapati Shivaji Maharaj Terminus in Victorian Gothic); New Delhi by Lutyens and Herbert Baker.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>इंडो-इस्लामिक और औपनिवेशिक स्थापत्य</h2>
+<ul>
+<li>विशेषताएँ: वास्तविक मेहराब, गुंबद, मीनार, सुलेख, <em>जाली</em>, चारबाग़ उद्यान, लाल बलुआ पत्थर और संगमरमर, <em>पिएत्रा दूरा</em> जड़ाऊ काम (शाहजहाँ)।</li>
+<li>सल्तनत: क़ुतुब मीनार और क़ुव्वत-उल-इस्लाम मस्जिद, अलाई दरवाज़ा (पहला वास्तविक मेहराब और गुंबद), तुग़लक़ों की ढलवाँ दीवारें, लोदियों के दोहरे गुंबद।</li>
+<li>मुग़ल: <strong>हुमायूँ का मक़बरा</strong> (उपमहाद्वीप का पहला उद्यान मक़बरा; फ़ारसी वास्तुकार मीरक मिर्ज़ा ग़ियास), फ़तेहपुर सीकरी (बुलंद दरवाज़ा, पंच महल), ताजमहल (उस्ताद अहमद लाहौरी), लाल क़िला।</li>
+<li>प्रांतीय शैलियाँ: बंगाल (ईंट, वक्र छतें), जौनपुर (अटाला मस्जिद), मालवा (मांडू), बीजापुर (गोल गुंबद, विश्व के सबसे बड़े गुंबदों में, फुसफुसाहट गैलरी)।</li>
+<li>औपनिवेशिक: इंडो-सारसेनिक (विक्टोरिया मेमोरियल, गेटवे ऑफ़ इंडिया, विक्टोरियन गोथिक में छत्रपति शिवाजी महाराज टर्मिनस); लुटियंस और हर्बर्ट बेकर द्वारा नई दिल्ली।</li>
+</ul></div></section><section class="pair" id="s3"><div class="l-en"><h2>Painting</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Tradition</th>
+<th>Region</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ajanta murals</td>
+<td>Maharashtra</td>
+<td>Fresco-like tempera; Jataka stories; Padmapani</td>
+</tr>
+<tr>
+<td>Bagh, Sittanavasal</td>
+<td>MP; Tamil Nadu</td>
+<td>Sittanavasal: Jain cave murals</td>
+</tr>
+<tr>
+<td>Pala miniatures</td>
+<td>Bengal, Bihar</td>
+<td>Earliest miniatures, on palm leaf</td>
+</tr>
+<tr>
+<td>Mughal</td>
+<td>Court</td>
+<td>Akbar's atelier (<em>Hamzanama</em>); peak under Jahangir (animals, birds; Ustad Mansur)</td>
+</tr>
+<tr>
+<td>Rajput</td>
+<td>Rajasthan</td>
+<td>Mewar, Bundi, Kishangarh (Bani Thani by Nihal Chand)</td>
+</tr>
+<tr>
+<td>Pahari</td>
+<td>Himalayan states</td>
+<td>Basohli (bold colours), Kangra (lyrical, Gita Govinda themes)</td>
+</tr>
+<tr>
+<td>Madhubani (Mithila)</td>
+<td>Bihar</td>
+<td>GI tag; women painters; natural dyes</td>
+</tr>
+<tr>
+<td>Warli</td>
+<td>Maharashtra</td>
+<td>White on mud walls; geometric figures</td>
+</tr>
+<tr>
+<td>Pattachitra</td>
+<td>Odisha, Bengal</td>
+<td>Cloth scrolls; Jagannath themes</td>
+</tr>
+<tr>
+<td>Kalamkari</td>
+<td>Andhra Pradesh</td>
+<td>Pen-drawn (Srikalahasti) and block-printed (Machilipatnam)</td>
+</tr>
+<tr>
+<td>Gond</td>
+<td>Madhya Pradesh</td>
+<td>Dots and lines</td>
+</tr>
+<tr>
+<td>Pithora</td>
+<td>Gujarat, MP</td>
+<td>Rathwa and Bhil ritual paintings</td>
+</tr>
+<tr>
+<td>Kalighat</td>
+<td>Kolkata</td>
+<td>19th-century bazaar paintings</td>
+</tr>
+<tr>
+<td>Tanjore</td>
+<td>Tamil Nadu</td>
+<td>Gold foil, gem-studded</td>
+</tr>
+<tr>
+<td>Phad</td>
+<td>Rajasthan</td>
+<td>Scrolls of Pabuji and Devnarayan</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>चित्रकला</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>परंपरा</th>
+<th>क्षेत्र</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>अजंता भित्तिचित्र</td>
+<td>महाराष्ट्र</td>
+<td>फ़्रेस्को जैसी टेम्पेरा; जातक कथाएँ; पद्मपाणि</td>
+</tr>
+<tr>
+<td>बाघ, सित्तनवासल</td>
+<td>मध्य प्रदेश; तमिलनाडु</td>
+<td>सित्तनवासल: जैन गुफा भित्तिचित्र</td>
+</tr>
+<tr>
+<td>पाल लघुचित्र</td>
+<td>बंगाल, बिहार</td>
+<td>सबसे पुराने लघुचित्र, ताड़पत्र पर</td>
+</tr>
+<tr>
+<td>मुग़ल</td>
+<td>दरबार</td>
+<td>अकबर की कार्यशाला (<em>हम्ज़ानामा</em>); जहाँगीर के समय चरम (पशु, पक्षी; उस्ताद मंसूर)</td>
+</tr>
+<tr>
+<td>राजपूत</td>
+<td>राजस्थान</td>
+<td>मेवाड़, बूँदी, किशनगढ़ (निहालचंद की बनी-ठनी)</td>
+</tr>
+<tr>
+<td>पहाड़ी</td>
+<td>हिमालयी राज्य</td>
+<td>बसोहली (तीखे रंग), कांगड़ा (कोमल, गीत गोविंद विषय)</td>
+</tr>
+<tr>
+<td>मधुबनी (मिथिला)</td>
+<td>बिहार</td>
+<td>GI टैग; महिला चित्रकार; प्राकृतिक रंग</td>
+</tr>
+<tr>
+<td>वारली</td>
+<td>महाराष्ट्र</td>
+<td>मिट्टी की दीवारों पर सफ़ेद; ज्यामितीय आकृतियाँ</td>
+</tr>
+<tr>
+<td>पट्टचित्र</td>
+<td>ओडिशा, बंगाल</td>
+<td>कपड़े के पट; जगन्नाथ विषय</td>
+</tr>
+<tr>
+<td>कलमकारी</td>
+<td>आंध्र प्रदेश</td>
+<td>क़लम से बनी (श्रीकालहस्ती) और ठप्पे वाली (मछलीपट्टनम)</td>
+</tr>
+<tr>
+<td>गोंड</td>
+<td>मध्य प्रदेश</td>
+<td>बिंदु और रेखाएँ</td>
+</tr>
+<tr>
+<td>पिथोरा</td>
+<td>गुजरात, मध्य प्रदेश</td>
+<td>राठवा और भील अनुष्ठानिक चित्र</td>
+</tr>
+<tr>
+<td>कालीघाट</td>
+<td>कोलकाता</td>
+<td>19वीं शताब्दी के बाज़ार चित्र</td>
+</tr>
+<tr>
+<td>तंजौर</td>
+<td>तमिलनाडु</td>
+<td>सोने की पन्नी, रत्न जड़े</td>
+</tr>
+<tr>
+<td>फड़</td>
+<td>राजस्थान</td>
+<td>पाबूजी और देवनारायण के पट</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s4"><div class="l-en"><h2>Music</h2>
+<ul>
+<li>Two systems: <strong>Hindustani</strong> (north; Persian influence; khayal, dhrupad, thumri, tappa) and <strong>Carnatic</strong> (south; kriti-centred; trinity: Tyagaraja, Muthuswami Dikshitar, Syama Sastri; Purandara Dasa, "father of Carnatic music").</li>
+<li>Basic ideas: <em>raga</em> (melodic framework), <em>tala</em> (rhythmic cycle), <em>thaat</em> (Hindustani scale families, 10 in Bhatkhande's system), <em>melakarta</em> (72 parent ragas in Carnatic music).</li>
+<li><strong>Dhrupad</strong> is the oldest surviving Hindustani form (Dagar family); <strong>Tansen</strong> at Akbar's court; <strong>Amir Khusrau</strong> credited with <em>qawwali</em> and <em>tarana</em>.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>संगीत</h2>
+<ul>
+<li>दो पद्धतियाँ: <strong>हिंदुस्तानी</strong> (उत्तर; फ़ारसी प्रभाव; ख़याल, ध्रुपद, ठुमरी, टप्पा) और <strong>कर्नाटक</strong> (दक्षिण; कृति-केंद्रित; त्रिमूर्ति: त्यागराज, मुत्तुस्वामी दीक्षितर, श्यामा शास्त्री; पुरंदर दास, "कर्नाटक संगीत के पितामह")।</li>
+<li>मूल अवधारणाएँ: <em>राग</em> (स्वर ढाँचा), <em>ताल</em> (लय चक्र), <em>थाट</em> (हिंदुस्तानी स्वर-परिवार, भातखंडे की पद्धति में 10), <em>मेलकर्ता</em> (कर्नाटक संगीत में 72 जनक राग)।</li>
+<li><strong>ध्रुपद</strong> सबसे पुराना जीवित हिंदुस्तानी रूप है (डागर परिवार); अकबर के दरबार में <strong>तानसेन</strong>; <em>क़व्वाली</em> और <em>तराना</em> का श्रेय <strong>अमीर ख़ुसरो</strong> को।</li>
+</ul></div></section><section class="pair" id="s5"><div class="l-en"><h2>Dance</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Classical dance</th>
+<th>State</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bharatanatyam</td>
+<td>Tamil Nadu</td>
+<td>From temple <em>sadir</em>; Rukmini Devi Arundale revived it; ekaharya (one dancer, many roles)</td>
+</tr>
+<tr>
+<td>Kathak</td>
+<td>North India</td>
+<td>Lucknow, Jaipur, Banaras gharanas; spins (chakkars), footwork</td>
+</tr>
+<tr>
+<td>Kathakali</td>
+<td>Kerala</td>
+<td>Dance-drama; green face for noble characters; male performers traditionally</td>
+</tr>
+<tr>
+<td>Kuchipudi</td>
+<td>Andhra Pradesh</td>
+<td>Dance on the rim of a brass plate (tarangam)</td>
+</tr>
+<tr>
+<td>Odissi</td>
+<td>Odisha</td>
+<td>Tribhanga posture; from maharis</td>
+</tr>
+<tr>
+<td>Manipuri</td>
+<td>Manipur</td>
+<td>Ras Lila; no ankle bells; soft movements</td>
+</tr>
+<tr>
+<td>Mohiniyattam</td>
+<td>Kerala</td>
+<td>Lasya style; dance of the enchantress</td>
+</tr>
+<tr>
+<td>Sattriya</td>
+<td>Assam</td>
+<td>Sattras of Shankardev; recognised in 2000</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">Count</div><p>The Sangeet Natak Akademi recognises eight classical dances (above). The Ministry of Culture also lists Chhau (Odisha, Jharkhand, West Bengal), making nine.</p></div>
+<ul>
+<li>Folk dances often asked: Bihu (Assam), Garba (Gujarat; UNESCO list 2023), Ghoomar (Rajasthan), Lavani (Maharashtra), Yakshagana (Karnataka, dance-drama), Theyyam (Kerala), Cheraw (Mizoram, bamboo dance), Dollu Kunitha (Karnataka).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>नृत्य</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>शास्त्रीय नृत्य</th>
+<th>राज्य</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>भरतनाट्यम</td>
+<td>तमिलनाडु</td>
+<td>मंदिरों के <em>सादिर</em> से; रुक्मिणी देवी अरुंडेल ने पुनर्जीवित किया; एकाहार्य (एक नर्तक, कई भूमिकाएँ)</td>
+</tr>
+<tr>
+<td>कथक</td>
+<td>उत्तर भारत</td>
+<td>लखनऊ, जयपुर, बनारस घराने; चक्कर, पद संचालन</td>
+</tr>
+<tr>
+<td>कथकली</td>
+<td>केरल</td>
+<td>नृत्य-नाटिका; श्रेष्ठ पात्रों का हरा चेहरा; परंपरागत रूप से पुरुष कलाकार</td>
+</tr>
+<tr>
+<td>कुचिपुड़ी</td>
+<td>आंध्र प्रदेश</td>
+<td>पीतल की थाली के किनारे पर नृत्य (तरंगम)</td>
+</tr>
+<tr>
+<td>ओडिसी</td>
+<td>ओडिशा</td>
+<td>त्रिभंग मुद्रा; महारियों से</td>
+</tr>
+<tr>
+<td>मणिपुरी</td>
+<td>मणिपुर</td>
+<td>रासलीला; घुँघरू नहीं; कोमल गतियाँ</td>
+</tr>
+<tr>
+<td>मोहिनीअट्टम</td>
+<td>केरल</td>
+<td>लास्य शैली; मोहिनी का नृत्य</td>
+</tr>
+<tr>
+<td>सत्रिया</td>
+<td>असम</td>
+<td>शंकरदेव के सत्र; 2000 में मान्यता</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">गिनती</div><p>संगीत नाटक अकादमी आठ शास्त्रीय नृत्यों (ऊपर) को मान्यता देती है। संस्कृति मंत्रालय छऊ (ओडिशा, झारखंड, पश्चिम बंगाल) को भी सूचीबद्ध करता है, जिससे संख्या नौ हो जाती है।</p></div>
+<ul>
+<li>प्रायः पूछे जाने वाले लोक नृत्य: बिहू (असम), गरबा (गुजरात; यूनेस्को सूची 2023), घूमर (राजस्थान), लावणी (महाराष्ट्र), यक्षगान (कर्नाटक, नृत्य-नाटिका), थेय्यम (केरल), चेराव (मिज़ोरम, बाँस नृत्य), डोल्लु कुनिथा (कर्नाटक)।</li>
+</ul></div></section><section class="pair" id="s6"><div class="l-en"><h2>Theatre, puppetry and martial arts</h2>
+<ul>
+<li>Theatre: <strong>Kutiyattam</strong> (Kerala; Sanskrit theatre; UNESCO), Yakshagana, Jatra (Bengal), Nautanki (UP), Tamasha (Maharashtra), Bhavai (Gujarat), Ramlila (UNESCO).</li>
+<li>Puppetry: string (Kathputli of Rajasthan), shadow (Tholu Bommalata of Andhra Pradesh, Togalu Gombeyata of Karnataka, Ravana Chhaya of Odisha), rod (Putul Nach of Bengal), glove (Pavakoothu of Kerala).</li>
+<li>Martial arts: Kalaripayattu (Kerala), Silambam (Tamil Nadu), Gatka (Punjab), Thang-Ta (Manipur), Mardani Khel (Maharashtra).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>रंगमंच, कठपुतली और युद्ध कलाएँ</h2>
+<ul>
+<li>रंगमंच: <strong>कुटियाट्टम</strong> (केरल; संस्कृत रंगमंच; यूनेस्को), यक्षगान, जात्रा (बंगाल), नौटंकी (उत्तर प्रदेश), तमाशा (महाराष्ट्र), भवाई (गुजरात), रामलीला (यूनेस्को)।</li>
+<li>कठपुतली: धागा (राजस्थान की कठपुतली), छाया (आंध्र प्रदेश की तोलु बोम्मलाटा, कर्नाटक की तोगलु गोम्बेयाटा, ओडिशा की रावण छाया), छड़ (बंगाल की पुतुल नाच), दस्ताना (केरल की पावाकूथु)।</li>
+<li>युद्ध कलाएँ: कलारीपयट्टु (केरल), सिलंबम (तमिलनाडु), गतका (पंजाब), थांग-ता (मणिपुर), मर्दानी खेल (महाराष्ट्र)।</li>
+</ul></div></section><section class="pair" id="s7"><div class="l-en"><h2>Literature and philosophy</h2>
+<ul>
+<li>Six orthodox schools (darshanas): Nyaya (Gautama, logic), Vaisheshika (Kanada, atoms), Samkhya (Kapila, dualism), Yoga (Patanjali), Purva Mimamsa (Jaimini), Vedanta (Badarayana). Heterodox: Buddhism, Jainism, Charvaka (materialism), Ajivika (Makkhali Gosala).</li>
+<li>Sanskrit classics: Kalidasa (<em>Abhijnanashakuntalam</em>, <em>Meghaduta</em>), Bhasa, Banabhatta, Jayadeva (<em>Gita Govinda</em>, 12th century), Kalhana (<em>Rajatarangini</em>, history of Kashmir).</li>
+<li>Persian and others: Amir Khusrau; Abul Fazl (<em>Akbarnama</em>, <em>Ain-i-Akbari</em>); Dara Shikoh (<em>Majma-ul-Bahrain</em>; Persian translation of the Upanishads).</li>
+<li><strong>Eighth Schedule</strong> has 22 languages. <strong>Classical languages</strong> (11): Tamil (2004), Sanskrit, Telugu, Kannada, Malayalam, Odia, and in October 2024 Marathi, Pali, Prakrit, Assamese and Bengali.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>साहित्य और दर्शन</h2>
+<ul>
+<li>छह आस्तिक दर्शन: न्याय (गौतम, तर्क), वैशेषिक (कणाद, परमाणु), सांख्य (कपिल, द्वैतवाद), योग (पतंजलि), पूर्व मीमांसा (जैमिनि), वेदांत (बादरायण)। नास्तिक: बौद्ध, जैन, चार्वाक (भौतिकवाद), आजीवक (मक्खलि गोशाल)।</li>
+<li>संस्कृत क्लासिक: कालिदास (<em>अभिज्ञानशाकुंतलम्</em>, <em>मेघदूत</em>), भास, बाणभट्ट, जयदेव (<em>गीत गोविंद</em>, 12वीं शताब्दी), कल्हण (<em>राजतरंगिणी</em>, कश्मीर का इतिहास)।</li>
+<li>फ़ारसी और अन्य: अमीर ख़ुसरो; अबुल फ़ज़ल (<em>अकबरनामा</em>, <em>आइन-ए-अकबरी</em>); दारा शिकोह (<em>मजमा-उल-बहरैन</em>; उपनिषदों का फ़ारसी अनुवाद)।</li>
+<li><strong>आठवीं अनुसूची</strong> में 22 भाषाएँ हैं। <strong>शास्त्रीय भाषाएँ</strong> (11): तमिल (2004), संस्कृत, तेलुगु, कन्नड़, मलयालम, ओड़िया, और अक्टूबर 2024 में मराठी, पालि, प्राकृत, असमिया और बांग्ला।</li>
+</ul></div></section><section class="pair" id="s8"><div class="l-en"><h2>Heritage: UNESCO and GI</h2>
+<ul>
+<li><strong>World Heritage Sites</strong> added in recent years: Santiniketan and the Hoysala temples (2023), <strong>Moidams of Assam</strong> (2024), <strong>Maratha Military Landscapes</strong> (2025, 12 forts). India's tally changes; check the updates log for the latest count.</li>
+<li><strong>Intangible Cultural Heritage</strong>: Vedic chanting, Ramlila, Kutiyattam, Ramman (Garhwal), Mudiyettu, Kalbelia, Chhau, Buddhist chanting of Ladakh, Sankirtana of Manipur, thathera brass-craft of Jandiala Guru, Yoga (2016), Nowruz, Kumbh Mela (2017), Durga Puja in Kolkata (2021), Garba (2023) and Deepavali (2025).</li>
+<li><strong>GI tags</strong> are registered under the Geographical Indications of Goods (Registration and Protection) Act, 1999; the first Indian GI was <strong>Darjeeling tea (2004)</strong>. The registry is in Chennai.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>विरासत: यूनेस्को और GI</h2>
+<ul>
+<li>हाल के वर्षों में जुड़े <strong>विश्व धरोहर स्थल</strong>: शांतिनिकेतन और होयसल मंदिर (2023), <strong>असम के मोइदाम</strong> (2024), <strong>मराठा सैन्य परिदृश्य</strong> (2025, 12 क़िले)। भारत की कुल संख्या बदलती रहती है; नवीनतम संख्या अपडेट लॉग में देखें।</li>
+<li><strong>अमूर्त सांस्कृतिक विरासत</strong>: वैदिक मंत्रोच्चार, रामलीला, कुटियाट्टम, राममन (गढ़वाल), मुडियेट्टु, कालबेलिया, छऊ, लद्दाख का बौद्ध मंत्रोच्चार, मणिपुर का संकीर्तन, जंडियाला गुरु का ठठेरा पीतल-शिल्प, योग (2016), नौरोज़, कुंभ मेला (2017), कोलकाता की दुर्गा पूजा (2021), गरबा (2023) और दीपावली (2025)।</li>
+<li><strong>GI टैग</strong> भौगोलिक संकेतक माल (पंजीकरण और संरक्षण) अधिनियम, 1999 के अंतर्गत पंजीकृत होते हैं; पहला भारतीय GI <strong>दार्जिलिंग चाय (2004)</strong> थी। रजिस्ट्री चेन्नई में है।</li>
+</ul></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
