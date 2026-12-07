@@ -1,6 +1,6 @@
 {
- "total": 1480,
- "hindi": 1480,
+ "total": 1505,
+ "hindi": 1505,
  "folders": [
   {
    "folder": "other-questions",
@@ -893,8 +893,57 @@
    "label_hi": "करेंट अफेयर्स लाइव: दिसंबर 2026 से मई 2027",
    "blurb": "A new dated set of questions and a short news digest every 3 days until Prelims, plus one combined test per month.",
    "blurb_hi": "प्रारंभिक परीक्षा तक हर 3 दिन में प्रश्नों का नया दिनांकित सेट और संक्षिप्त समाचार सार, साथ ही हर महीने का एक संयुक्त टेस्ट।",
-   "tests": [],
-   "months": []
+   "tests": [
+    {
+     "id": "ca-live-2026-12-07",
+     "title": "CA Live: 25 Nov – 6 Dec 2026",
+     "title_hi": "CA लाइव: 25 नवंबर – 6 दिसंबर 2026",
+     "desc": "132nd Amendment and delimitation package, Ladakh hill council polls, RBI rate hike and debt-route reform, Q2 GDP and the services index, IPCC and El Niño, RAPP-8, NVS-03, INS Vindhyagiri, henna on the UNESCO list and places in the news.",
+     "desc_hi": "132वाँ संशोधन और परिसीमन पैकेज, लद्दाख पर्वतीय परिषद चुनाव, RBI की दर वृद्धि और ऋण-मार्ग सुधार, दूसरी तिमाही का GDP और सेवा सूचकांक, IPCC और एल नीनो, RAPP-8, NVS-03, INS विंध्यगिरि, यूनेस्को सूची में मेहंदी और चर्चित स्थान।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Economy",
+       6
+      ],
+      [
+       "Environment",
+       5
+      ],
+      [
+       "Science and Technology",
+       5
+      ],
+      [
+       "Polity and Governance",
+       4
+      ],
+      [
+       "Places and Culture",
+       3
+      ],
+      [
+       "International Relations",
+       2
+      ]
+     ],
+     "file": "ca-live/ca-live-2026-12-07.html",
+     "date": "2026-12-07",
+     "period": "25 Nov – 6 Dec 2026",
+     "digest": "ca-live-2026-12-07-digest.html"
+    }
+   ],
+   "months": [
+    {
+     "key": "2026-12",
+     "id": "ca-live-month-2026-12",
+     "n": 25,
+     "sets": 1,
+     "file": "ca-live/ca-live-month-2026-12.html"
+    }
+   ]
   },
   {
    "folder": "csat-questions",
