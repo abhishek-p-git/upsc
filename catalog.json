@@ -1,6 +1,6 @@
 {
- "total": 1505,
- "hindi": 1505,
+ "total": 1585,
+ "hindi": 1585,
  "folders": [
   {
    "folder": "other-questions",
@@ -981,6 +981,35 @@
       ]
      ],
      "file": "csat-questions/csat-01.html"
+    },
+    {
+     "id": "csat-02",
+     "title": "CSAT Test 02: Full-length Paper II",
+     "title_hi": "CSAT टेस्ट 02: पूर्ण-लंबाई प्रश्नपत्र II",
+     "desc": "A second full paper of 80 questions in the UPSC pattern: 13 comprehension passages, logical reasoning, basic numeracy and data interpretation.",
+     "desc_hi": "UPSC पैटर्न पर 80 प्रश्नों का दूसरा पूरा प्रश्नपत्र: 13 बोधगम्यता परिच्छेद, तार्किक क्षमता, आधारभूत संख्यात्मकता और आँकड़ों की व्याख्या।",
+     "n": 80,
+     "n_hi": 80,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Reading Comprehension",
+       26
+      ],
+      [
+       "Basic Numeracy",
+       24
+      ],
+      [
+       "Logical Reasoning and Analytical Ability",
+       22
+      ],
+      [
+       "Data Interpretation",
+       8
+      ]
+     ],
+     "file": "csat-questions/csat-02.html"
     }
    ],
    "months": []

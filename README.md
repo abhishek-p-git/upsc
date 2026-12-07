@@ -1,8 +1,8 @@
 # UPSC Prelims 2027 / यूपीएससी प्रारंभिक परीक्षा 2027
 
-A bilingual (English and Hindi) Prelims preparation site: **1,480 practice questions** with explanations for every option, short notes and mind maps for every subject, a CSAT test, a previous-papers and NCERT guide, and current affairs that update every 3 days until the exam on **23 May 2027**.
+A bilingual (English and Hindi) Prelims preparation site: **more than 1,500 practice questions** with explanations for every option, short notes and mind maps for every subject, a CSAT test, a previous-papers and NCERT guide, and current affairs that update every 3 days until the exam on **23 May 2027**.
 
-अंग्रेज़ी और हिन्दी में प्रारंभिक परीक्षा की तैयारी की साइट: हर विकल्प की व्याख्या के साथ **1,480 अभ्यास प्रश्न**, हर विषय के संक्षिप्त नोट्स और माइंड मैप, CSAT टेस्ट, पिछले प्रश्नपत्रों और NCERT की मार्गदर्शिका, और करेंट अफेयर्स जो **23 मई 2027** की परीक्षा तक हर 3 दिन में अपडेट होते हैं।
+अंग्रेज़ी और हिन्दी में प्रारंभिक परीक्षा की तैयारी की साइट: हर विकल्प की व्याख्या के साथ **1,500 से अधिक अभ्यास प्रश्न**, हर विषय के संक्षिप्त नोट्स और माइंड मैप, CSAT टेस्ट, पिछले प्रश्नपत्रों और NCERT की मार्गदर्शिका, और करेंट अफेयर्स जो **23 मई 2027** की परीक्षा तक हर 3 दिन में अपडेट होते हैं।
 
 ---
 
@@ -28,7 +28,7 @@ GitHub पर *Settings → Pages* खोलें, *Source* में "Deploy f
 | [GS tests](other-questions/index.html) | 9 tests of 100 questions on Polity, History, Art and Culture, Geography, Economy, Environment, Science and Technology / 9 विषयवार टेस्ट, 100-100 प्रश्न |
 | [Current affairs](current-affairs-questions/index.html) | 5 tests covering December 2024 to December 2026 / दिसंबर 2024 से दिसंबर 2026 तक के 5 टेस्ट |
 | [CA live](ca-live/index.html) | A dated set of about 25 questions every 3 days until the exam, with a one-page digest; sets are combined into a monthly test / परीक्षा तक हर 3 दिन में लगभग 25 प्रश्नों का दिनांकित सेट और एक-पृष्ठ सार; हर महीने का संयुक्त टेस्ट |
-| [CSAT](csat-questions/index.html) | Full 80-question Paper II test with CSAT marking and the qualifying line / CSAT अंकन और अर्हक रेखा के साथ 80 प्रश्नों का पूरा टेस्ट |
+| [CSAT](csat-questions/index.html) | Two full 80-question Paper II tests with CSAT marking and the qualifying line / CSAT अंकन और अर्हक रेखा के साथ 80-80 प्रश्नों के दो पूरे टेस्ट |
 | [Notes](notes/index.html) | 11 pages of short notes, tables, flow diagrams and mind maps, one per subject plus current-affairs revision and CSAT formulas; print or save as PDF / 11 पृष्ठों के संक्षिप्त नोट्स, तालिकाएँ, प्रवाह आरेख और माइंड मैप |
 | [PYQ & NCERT](pyq-ncert.html) | Official links for past papers and answer keys, the 2025 and 2026 subject mix, recurring themes, and an NCERT reading list by subject / पिछले प्रश्नपत्रों और उत्तर कुंजियों के आधिकारिक लिंक, विषयवार भार, बार-बार आने वाले विषय, NCERT सूची |
 | [Mock](mock.html) | A random 100-question GS mock in UPSC-like subject proportions; resumes if you leave midway / UPSC जैसे विषय-अनुपात में यादृच्छिक 100-प्रश्न मॉक |

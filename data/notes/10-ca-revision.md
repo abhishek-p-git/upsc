@@ -20,8 +20,9 @@ order: 10
 
 ## Polity and governance
 
-- **Women's reservation**: the 106th Amendment (2023) was brought into force in April 2026, but seats can be reserved only after delimitation following the next census.
+- **Women's reservation**: the 106th Amendment (2023) was brought into force in April 2026, but seats can be reserved only after a fresh delimitation.
 - The **Constitution (131st Amendment) Bill, 2026**, which would have enlarged the Lok Sabha to as many as 850 seats to operationalise the quota from 2029, was **defeated** in the Lok Sabha on 17 April 2026 for want of the special majority under Article 368.
+- A revised **Constitution (132nd Amendment) Bill, 2026** then **passed Parliament** in December 2026 (Lok Sabha 1 December, 363–166; Rajya Sabha 3 December, 177–65), with the Delimitation (Second) Bill. It raises the Lok Sabha ceiling to 850 (815 from States, 35 from UTs) and the Assembly ceiling to 650, increases every State's seats by 50%, bases delimitation on the 2011 Census and lets women's reservation apply from 2029. Because it affects representation of States, it needs ratification by at least half the State legislatures (proviso to Article 368(2)).
 - **Census 2027**: reference date 1 March 2027 (1 October 2026 for snow-bound areas); first digital census; caste is being enumerated.
 - New laws to remember: **SHANTI Act, 2025** (nuclear sector opened to private firms; Atomic Energy Act 1962 and nuclear liability law repealed), **DPDP Rules** (notified November 2025, phased over 18 months), **VB-G RAM G Act** (above).
 
