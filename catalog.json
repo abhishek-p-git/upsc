@@ -1,6 +1,6 @@
 {
- "total": 1790,
- "hindi": 1790,
+ "total": 1875,
+ "hindi": 1875,
  "folders": [
   {
    "folder": "other-questions",
@@ -1061,7 +1061,120 @@
    "label_hi": "मानचित्र अभ्यास",
    "blurb": "Location questions of the kind UPSC asks every year: rivers, mountains and passes, national parks and wetlands, and places in the news. Keep an atlas open while you practise.",
    "blurb_hi": "उस तरह के स्थान-आधारित प्रश्न जो UPSC हर वर्ष पूछता है: नदियाँ, पर्वत और दर्रे, राष्ट्रीय उद्यान और आर्द्रभूमियाँ, और ख़बरों में रहे स्थान। अभ्यास करते समय एटलस खुला रखें।",
-   "tests": [],
+   "tests": [
+    {
+     "id": "map-01-rivers-lakes",
+     "title": "Map Practice 01: Rivers, Lakes and Waterfalls of India",
+     "title_hi": "मानचित्र अभ्यास 01: भारत की नदियाँ, झीलें और जलप्रपात",
+     "desc": "River systems, tributaries and confluences, dams, lakes and lagoons, and waterfalls. Keep an atlas open and find each place after you answer.",
+     "desc_hi": "नदी तंत्र, सहायक नदियाँ और संगम, बाँध, झीलें और लैगून, और जलप्रपात। एटलस खुला रखें और उत्तर देने के बाद हर स्थान ढूँढें।",
+     "n": 20,
+     "n_hi": 20,
+     "subject": "Geography",
+     "topics": [
+      [
+       "Dams and lakes",
+       6
+      ],
+      [
+       "Peninsular rivers",
+       6
+      ],
+      [
+       "West- and east-flowing rivers",
+       3
+      ],
+      [
+       "Himalayan rivers",
+       3
+      ],
+      [
+       "Waterfalls",
+       2
+      ]
+     ],
+     "file": "map-practice/map-01-rivers-lakes.html"
+    },
+    {
+     "id": "map-02-mountains-passes",
+     "title": "Map Practice 02: Mountains, Passes and Peaks",
+     "title_hi": "मानचित्र अभ्यास 02: पर्वत, दर्रे और चोटियाँ",
+     "desc": "Himalayan passes from Ladakh to Arunachal Pradesh, ranges and their highest peaks, hill ranges of the North-East and the peninsula, and island landforms.",
+     "desc_hi": "लद्दाख से अरुणाचल प्रदेश तक हिमालयी दर्रे, पर्वत श्रेणियाँ और उनकी सबसे ऊँची चोटियाँ, पूर्वोत्तर और प्रायद्वीप की पहाड़ियाँ, और द्वीपों की भू-आकृतियाँ।",
+     "n": 20,
+     "n_hi": 20,
+     "subject": "Geography",
+     "topics": [
+      [
+       "Himalayan passes",
+       10
+      ],
+      [
+       "Peaks and ranges",
+       9
+      ],
+      [
+       "Islands",
+       1
+      ]
+     ],
+     "file": "map-practice/map-02-mountains-passes.html"
+    },
+    {
+     "id": "map-03-parks-wetlands",
+     "title": "Map Practice 03: National Parks, Tiger Reserves and Wetlands",
+     "title_hi": "मानचित्र अभ्यास 03: राष्ट्रीय उद्यान, बाघ अभयारण्य और आर्द्रभूमियाँ",
+     "desc": "Protected areas and the species they are known for, tiger reserves, cheetah sites, biosphere reserves and Ramsar wetlands, with counts checked as of December 2026.",
+     "desc_hi": "संरक्षित क्षेत्र और उनसे जुड़ी प्रजातियाँ, बाघ अभयारण्य, चीता स्थल, जैवमंडल आरक्षित क्षेत्र और रामसर आर्द्रभूमियाँ, दिसंबर 2026 तक की संख्याओं के साथ।",
+     "n": 20,
+     "n_hi": 20,
+     "subject": "Environment",
+     "topics": [
+      [
+       "National parks and their species",
+       10
+      ],
+      [
+       "Biosphere reserves and Ramsar wetlands",
+       6
+      ],
+      [
+       "Tiger reserves",
+       4
+      ]
+     ],
+     "file": "map-practice/map-03-parks-wetlands.html"
+    },
+    {
+     "id": "map-04-places-in-news",
+     "title": "Map Practice 04: Places in the News, 2025–26",
+     "title_hi": "मानचित्र अभ्यास 04: ख़बरों में रहे स्थान, 2025–26",
+     "desc": "Straits, borders, ports, bridges and disaster sites that made news in 2025 and 2026, in India and the world, each tested through its static geography.",
+     "desc_hi": "2025 और 2026 में भारत और दुनिया में ख़बरों में रहे जलडमरूमध्य, सीमाएँ, बंदरगाह, पुल और आपदा स्थल, हर एक का परीक्षण उसके स्थायी भूगोल के ज़रिए।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "Geography",
+     "topics": [
+      [
+       "India",
+       8
+      ],
+      [
+       "The Americas, Europe and Asia-Pacific",
+       7
+      ],
+      [
+       "Straits and seas",
+       6
+      ],
+      [
+       "Africa and West Asia",
+       4
+      ]
+     ],
+     "file": "map-practice/map-04-places-in-news.html"
+    }
+   ],
    "months": []
   }
  ],

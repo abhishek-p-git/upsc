@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Map Practice 04: Places in the News, 2025–26</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html" class=on aria-current=page><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"map-04-places-in-news","title":"Map Practice 04: Places in the News, 2025–26","title_hi":"मानचित्र अभ्यास 04: ख़बरों में रहे स्थान, 2025–26","desc":"Straits, borders, ports, bridges and disaster sites that made news in 2025 and 2026, in India and the world, each tested through its static geography.","desc_hi":"2025 और 2026 में भारत और दुनिया में ख़बरों में रहे जलडमरूमध्य, सीमाएँ, बंदरगाह, पुल और आपदा स्थल, हर एक का परीक्षण उसके स्थायी भूगोल के ज़रिए।","subject":"Geography","back":"index.html","home":"../index.html","minutes":30,"questions":[{"t":"Straits and seas","q":"The Strait of Hormuz lies between Iran and:","o":["Oman","Qatar","Yemen","Saudi Arabia"],"a":0,"ex":"The strait joins the Persian Gulf with the Gulf of Oman; on its southern side is Oman's Musandam peninsula. It was in the news during the 2025 Iran–Israel conflict because much of the world's oil passes through it.","w":["Correct: Oman (Musandam).","Wrong: Qatar is inside the Gulf.","Wrong: Yemen lies on Bab-el-Mandeb.","Wrong: Saudi Arabia does not touch the strait."],"id":"map-04-places-in-news-001","h":{"t":"जलडमरूमध्य और सागर","q":"होर्मुज़ जलडमरूमध्य ईरान और किस देश के बीच है?","o":["ओमान","क़तर","यमन","सऊदी अरब"],"ex":"यह जलडमरूमध्य फ़ारस की खाड़ी को ओमान की खाड़ी से जोड़ता है; इसके दक्षिण में ओमान का मुसंदम प्रायद्वीप है। दुनिया के तेल का बड़ा हिस्सा यहीं से गुज़रता है, इसलिए 2025 के ईरान-इज़राइल संघर्ष में यह ख़बरों में रहा।","w":["सही: ओमान (मुसंदम)।","गलत: क़तर खाड़ी के भीतर है।","गलत: यमन बाब-अल-मंदेब पर है।","गलत: सऊदी अरब इस जलडमरूमध्य को नहीं छूता।"]}},{"t":"Straits and seas","q":"Bab-el-Mandeb connects the Red Sea with the:","o":["Mediterranean Sea","Persian Gulf","Gulf of Aden","Gulf of Oman"],"a":2,"ex":"The strait lies between Yemen and Djibouti; attacks on ships here by the Houthis disrupted Red Sea shipping.","w":["Wrong: the Suez Canal links the Red Sea with the Mediterranean.","Wrong: Hormuz leads to the Persian Gulf.","Correct: Gulf of Aden.","Wrong: the Gulf of Oman is beyond Hormuz."],"id":"map-04-places-in-news-002","h":{"t":"जलडमरूमध्य और सागर","q":"बाब-अल-मंदेब लाल सागर को किससे जोड़ता है?","o":["भूमध्य सागर","फ़ारस की खाड़ी","अदन की खाड़ी","ओमान की खाड़ी"],"ex":"यह जलडमरूमध्य यमन और जिबूती के बीच है; यहाँ हूती हमलों से लाल सागर का जहाज़रानी मार्ग बाधित हुआ।","w":["गलत: स्वेज़ नहर लाल सागर को भूमध्य सागर से जोड़ती है।","गलत: होर्मुज़ फ़ारस की खाड़ी की ओर ले जाता है।","सही: अदन की खाड़ी।","गलत: ओमान की खाड़ी होर्मुज़ के आगे है।"]}},{"t":"Straits and seas","q":"The Kerch Strait connects the Black Sea with the:","o":["Sea of Marmara","Sea of Azov","Caspian Sea","Aegean Sea"],"a":1,"ex":"The strait separates Crimea from Russia's Taman peninsula and is crossed by the Crimean Bridge.","w":["Wrong: the Bosphorus links the Black Sea with the Sea of Marmara.","Correct: Sea of Azov.","Wrong: the Caspian is landlocked.","Wrong: the Dardanelles lead to the Aegean."],"id":"map-04-places-in-news-003","h":{"t":"जलडमरूमध्य और सागर","q":"केर्च जलडमरूमध्य काला सागर को किससे जोड़ता है?","o":["मरमरा सागर","आज़ोव सागर","कैस्पियन सागर","एजियन सागर"],"ex":"यह जलडमरूमध्य क्रीमिया को रूस के तमन प्रायद्वीप से अलग करता है और इस पर क्रीमिया पुल है।","w":["गलत: बोस्फ़ोरस काला सागर को मरमरा सागर से जोड़ता है।","सही: आज़ोव सागर।","गलत: कैस्पियन चारों ओर से भूमि से घिरा है।","गलत: डार्डानेल्स एजियन की ओर ले जाता है।"]}},{"t":"Straits and seas","q":"The Taiwan Strait separates Taiwan from which province of mainland China?","o":["Guangdong","Zhejiang","Hainan","Fujian"],"a":3,"ex":"Fujian faces Taiwan across the strait, which links the East China Sea with the South China Sea.","w":["Wrong: Guangdong lies further south-west.","Wrong: Zhejiang lies further north.","Wrong: Hainan is an island province in the south.","Correct: Fujian."],"id":"map-04-places-in-news-004","h":{"t":"जलडमरूमध्य और सागर","q":"ताइवान जलडमरूमध्य ताइवान को मुख्य भूमि चीन के किस प्रांत से अलग करता है?","o":["ग्वांगडोंग","झेजियांग","हैनान","फ़ुजियान"],"ex":"फ़ुजियान जलडमरूमध्य के पार ताइवान के सामने है; यह जलडमरूमध्य पूर्वी चीन सागर को दक्षिण चीन सागर से जोड़ता है।","w":["गलत: ग्वांगडोंग और दक्षिण-पश्चिम में है।","गलत: झेजियांग और उत्तर में है।","गलत: हैनान दक्षिण में एक द्वीप प्रांत है।","सही: फ़ुजियान।"]}},{"t":"Straits and seas","q":"The Strait of Malacca lies between the Malay Peninsula and:","o":["Java","Borneo","Sumatra","Sri Lanka"],"a":2,"ex":"It links the Andaman Sea with the South China Sea and is one of the busiest shipping lanes, close to India's Andaman and Nicobar Islands.","w":["Wrong: Java lies south of Sumatra.","Wrong: Borneo lies east, across the South China Sea.","Correct: Sumatra.","Wrong: Sri Lanka is far to the west."],"id":"map-04-places-in-news-005","h":{"t":"जलडमरूमध्य और सागर","q":"मलक्का जलडमरूमध्य मलय प्रायद्वीप और किसके बीच है?","o":["जावा","बोर्नियो","सुमात्रा","श्रीलंका"],"ex":"यह अंडमान सागर को दक्षिण चीन सागर से जोड़ता है और भारत के अंडमान-निकोबार द्वीपों के पास दुनिया के सबसे व्यस्त जहाज़रानी मार्गों में से एक है।","w":["गलत: जावा सुमात्रा के दक्षिण में है।","गलत: बोर्नियो दक्षिण चीन सागर के पार पूर्व में है।","सही: सुमात्रा।","गलत: श्रीलंका बहुत पश्चिम में है।"]}},{"t":"Straits and seas","q":"Which of the following countries have a coastline on the Red Sea?\n1. Eritrea\n2. Sudan\n3. Oman\nSelect the correct answer:","o":["1 and 3 only","2 and 3 only","1, 2 and 3","1 and 2 only"],"a":3,"ex":"Oman's coasts face the Arabian Sea and the Gulf of Oman.","w":["Wrong: Oman has no Red Sea coast.","Wrong: Oman has no Red Sea coast.","Wrong: Oman has no Red Sea coast.","Correct: Eritrea and Sudan."],"id":"map-04-places-in-news-006","h":{"t":"जलडमरूमध्य और सागर","q":"निम्नलिखित में से किन देशों की तटरेखा लाल सागर पर है?\n1. इरिट्रिया\n2. सूडान\n3. ओमान\nसही उत्तर चुनिए:","o":["केवल 1 और 3","केवल 2 और 3","1, 2 और 3","केवल 1 और 2"],"ex":"ओमान के तट अरब सागर और ओमान की खाड़ी की ओर हैं।","w":["गलत: ओमान का तट लाल सागर पर नहीं है।","गलत: ओमान का तट लाल सागर पर नहीं है।","गलत: ओमान का तट लाल सागर पर नहीं है।","सही: इरिट्रिया और सूडान।"]}},{"t":"Africa and West Asia","q":"Consider the following statements about Somaliland:\n1. It declared independence from Somalia in 1991.\n2. In December 2025, Israel became the first country to recognise it.\n3. Its port of Berbera lies on the Red Sea, north of Bab-el-Mandeb.\nHow many of the above statements are correct?","o":["Only one","Only two","All three","None"],"a":1,"ex":"Statements 1 and 2 are correct. Berbera is on the Gulf of Aden, south of Bab-el-Mandeb; the capital is Hargeisa.","w":["Wrong: two are correct.","Correct: 1 and 2.","Wrong: statement 3 is false.","Wrong: 1 and 2 are true."],"id":"map-04-places-in-news-007","h":{"t":"अफ़्रीका और पश्चिम एशिया","q":"सोमालीलैंड के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसने 1991 में सोमालिया से स्वतंत्रता की घोषणा की।\n2. दिसंबर 2025 में इज़राइल इसे मान्यता देने वाला पहला देश बना।\n3. इसका बेरबेरा बंदरगाह बाब-अल-मंदेब के उत्तर में लाल सागर पर है।\nउपर्युक्त कथनों में से कितने सही हैं?","o":["केवल एक","केवल दो","तीनों","कोई नहीं"],"ex":"कथन 1 और 2 सही हैं। बेरबेरा बाब-अल-मंदेब के दक्षिण में अदन की खाड़ी पर है; राजधानी हरगेसा है।","w":["गलत: दो सही हैं।","सही: 1 और 2।","गलत: कथन 3 असत्य है।","गलत: 1 और 2 सत्य हैं।"]}},{"t":"Africa and West Asia","q":"The Blue Nile and the White Nile meet at:","o":["Juba","Addis Ababa","Cairo","Khartoum"],"a":3,"ex":"Khartoum is the capital of Sudan, where civil war has raged since 2023.","w":["Wrong: Juba is the capital of South Sudan, on the White Nile.","Wrong: Addis Ababa is in Ethiopia, where the Blue Nile rises from Lake Tana.","Wrong: Cairo is near the Nile delta.","Correct: Khartoum."],"id":"map-04-places-in-news-008","h":{"t":"अफ़्रीका और पश्चिम एशिया","q":"नीली नील और श्वेत नील कहाँ मिलती हैं?","o":["जूबा","अदीस अबाबा","काहिरा","ख़ार्तूम"],"ex":"ख़ार्तूम सूडान की राजधानी है, जहाँ 2023 से गृहयुद्ध चल रहा है।","w":["गलत: जूबा श्वेत नील पर दक्षिण सूडान की राजधानी है।","गलत: अदीस अबाबा इथियोपिया में है, जहाँ नीली नील ताना झील से निकलती है।","गलत: काहिरा नील डेल्टा के पास है।","सही: ख़ार्तूम।"]}},{"t":"Africa and West Asia","q":"Besides Israel, the Gaza Strip shares a land border with:","o":["Jordan","Lebanon","Syria","Egypt"],"a":3,"ex":"The Rafah crossing on the Egypt border is the main route for aid; Gaza's western side faces the Mediterranean.","w":["Wrong: Jordan borders the West Bank, not Gaza.","Wrong: Lebanon borders northern Israel.","Wrong: Syria borders the Golan Heights.","Correct: Egypt."],"id":"map-04-places-in-news-009","h":{"t":"अफ़्रीका और पश्चिम एशिया","q":"इज़राइल के अलावा गाज़ा पट्टी की स्थल सीमा किस देश से लगती है?","o":["जॉर्डन","लेबनान","सीरिया","मिस्र"],"ex":"मिस्र सीमा पर रफ़ा क्रॉसिंग सहायता का मुख्य मार्ग है; गाज़ा का पश्चिमी भाग भूमध्य सागर की ओर है।","w":["गलत: जॉर्डन की सीमा पश्चिमी तट से लगती है, गाज़ा से नहीं।","गलत: लेबनान उत्तरी इज़राइल की सीमा पर है।","गलत: सीरिया गोलान हाइट्स की सीमा पर है।","सही: मिस्र।"]}},{"t":"Africa and West Asia","q":"The Durand Line is the border between:","o":["Afghanistan and Pakistan","India and Pakistan","Iran and Afghanistan","Pakistan and China"],"a":0,"ex":"Drawn in 1893, it is not accepted by Afghanistan; it saw armed clashes in 2025.","w":["Correct: Afghanistan and Pakistan.","Wrong: the Radcliffe Line divides India and Pakistan.","Wrong: this is a different border.","Wrong: Pakistan and China share a border in Gilgit-Baltistan."],"id":"map-04-places-in-news-010","h":{"t":"अफ़्रीका और पश्चिम एशिया","q":"डूरंड रेखा किनके बीच की सीमा है?","o":["अफ़ग़ानिस्तान और पाकिस्तान","भारत और पाकिस्तान","ईरान और अफ़ग़ानिस्तान","पाकिस्तान और चीन"],"ex":"1893 में खींची गई इस रेखा को अफ़ग़ानिस्तान स्वीकार नहीं करता; 2025 में यहाँ सशस्त्र झड़पें हुईं।","w":["सही: अफ़ग़ानिस्तान और पाकिस्तान।","गलत: रैडक्लिफ़ रेखा भारत और पाकिस्तान को बाँटती है।","गलत: यह अलग सीमा है।","गलत: पाकिस्तान और चीन की सीमा गिलगित-बाल्टिस्तान में है।"]}},{"t":"The Americas, Europe and Asia-Pacific","q":"The \"Lithium Triangle\" is formed by:","o":["Peru, Chile and Ecuador","Argentina, Bolivia and Chile","Brazil, Paraguay and Uruguay","Colombia, Peru and Bolivia"],"a":1,"ex":"The salt flats of these three countries hold more than half of the world's known lithium; India's KABIL has acquired lithium blocks in Argentina.","w":["Wrong: Peru and Ecuador are not part of it.","Correct: Argentina, Bolivia and Chile.","Wrong: these are not part of it.","Wrong: Colombia and Peru are not part of it."],"id":"map-04-places-in-news-011","h":{"t":"अमेरिका, यूरोप और एशिया-प्रशांत","q":"\"लिथियम त्रिकोण\" किन देशों से बनता है?","o":["पेरू, चिली और इक्वाडोर","अर्जेंटीना, बोलीविया और चिली","ब्राज़ील, पैराग्वे और उरुग्वे","कोलंबिया, पेरू और बोलीविया"],"ex":"इन तीन देशों के नमक के मैदानों में दुनिया के ज्ञात लिथियम का आधे से अधिक भाग है; भारत की KABIL ने अर्जेंटीना में लिथियम ब्लॉक लिए हैं।","w":["गलत: पेरू और इक्वाडोर इसका हिस्सा नहीं हैं।","सही: अर्जेंटीना, बोलीविया और चिली।","गलत: ये इसका हिस्सा नहीं हैं।","गलत: कोलंबिया और पेरू इसका हिस्सा नहीं हैं।"]}},{"t":"The Americas, Europe and Asia-Pacific","q":"Greenland is an autonomous territory of:","o":["Denmark","Norway","Iceland","Canada"],"a":0,"ex":"Its capital is Nuuk; US interest in acquiring it kept it in the news in 2025–26.","w":["Correct: Denmark.","Wrong: Norway governs Svalbard.","Wrong: Iceland is an independent country.","Wrong: Canada lies to the west across the Nares Strait and Baffin Bay."],"id":"map-04-places-in-news-012","h":{"t":"अमेरिका, यूरोप और एशिया-प्रशांत","q":"ग्रीनलैंड किस देश का स्वायत्त क्षेत्र है?","o":["डेनमार्क","नॉर्वे","आइसलैंड","कनाडा"],"ex":"इसकी राजधानी नूक है; इसे ख़रीदने में अमेरिका की रुचि के कारण यह 2025–26 में ख़बरों में रहा।","w":["सही: डेनमार्क।","गलत: नॉर्वे स्वालबार्ड का शासन करता है।","गलत: आइसलैंड स्वतंत्र देश है।","गलत: कनाडा नेयर्स जलडमरूमध्य और बैफ़िन खाड़ी के पार पश्चिम में है।"]}},{"t":"The Americas, Europe and Asia-Pacific","q":"Which lake forms part of the route of the Panama Canal?","o":["Lake Nicaragua","Lake Titicaca","Gatun Lake","Lake Maracaibo"],"a":2,"ex":"Ships are lifted by locks into the artificial Gatun Lake between the Caribbean (Atlantic) and the Pacific.","w":["Wrong: Lake Nicaragua was on a proposed rival canal route.","Wrong: Titicaca is in the Andes.","Correct: Gatun Lake.","Wrong: Maracaibo is in Venezuela."],"id":"map-04-places-in-news-013","h":{"t":"अमेरिका, यूरोप और एशिया-प्रशांत","q":"पनामा नहर के मार्ग में कौन-सी झील शामिल है?","o":["निकारागुआ झील","टिटिकाका झील","गातुन झील","माराकाइबो झील"],"ex":"जहाज़ लॉक के ज़रिए कैरिबियन (अटलांटिक) और प्रशांत के बीच कृत्रिम गातुन झील तक उठाए जाते हैं।","w":["गलत: निकारागुआ झील एक प्रस्तावित प्रतिद्वंद्वी नहर मार्ग पर थी।","गलत: टिटिकाका एंडीज़ में है।","सही: गातुन झील।","गलत: माराकाइबो वेनेज़ुएला में है।"]}},{"t":"The Americas, Europe and Asia-Pacific","q":"Angel Falls, the world's highest uninterrupted waterfall, is in:","o":["Brazil","Venezuela","Guyana","Colombia"],"a":1,"ex":"It drops from a tepui in the Guiana Highlands; Venezuela was in the news over tensions with the United States.","w":["Wrong: Brazil has Iguazu, shared with Argentina.","Correct: Venezuela.","Wrong: Guyana has Kaieteur Falls.","Wrong: it is not in Colombia."],"id":"map-04-places-in-news-014","h":{"t":"अमेरिका, यूरोप और एशिया-प्रशांत","q":"दुनिया का सबसे ऊँचा अविरल जलप्रपात, एंजेल फ़ॉल्स, कहाँ है?","o":["ब्राज़ील","वेनेज़ुएला","गयाना","कोलंबिया"],"ex":"यह गयाना उच्चभूमि के एक टेपुई से गिरता है; अमेरिका के साथ तनाव के कारण वेनेज़ुएला ख़बरों में रहा।","w":["गलत: ब्राज़ील में अर्जेंटीना के साथ साझा इगुआज़ू है।","सही: वेनेज़ुएला।","गलत: गयाना में काइटेउर फ़ॉल्स है।","गलत: यह कोलंबिया में नहीं है।"]}},{"t":"The Americas, Europe and Asia-Pacific","q":"The Preah Vihear temple, at the centre of Thailand–Cambodia border disputes, stands on the:","o":["Dangrek mountains","Cardamom mountains","Annamite range","Arakan Yoma"],"a":0,"ex":"The International Court of Justice awarded the temple to Cambodia in 1962; the two countries clashed along this border in 2025.","w":["Correct: Dangrek mountains.","Wrong: the Cardamoms are in south-west Cambodia.","Wrong: the Annamites run along Vietnam and Laos.","Wrong: the Arakan Yoma is in Myanmar."],"id":"map-04-places-in-news-015","h":{"t":"अमेरिका, यूरोप और एशिया-प्रशांत","q":"थाईलैंड-कंबोडिया सीमा विवाद के केंद्र में रहा प्रेह विहार मंदिर किस पर स्थित है?","o":["डांगरेक पर्वत","कार्डमम पर्वत","अन्नामाइट श्रेणी","अराकान योमा"],"ex":"अंतरराष्ट्रीय न्यायालय ने 1962 में मंदिर कंबोडिया को दिया; 2025 में इस सीमा पर दोनों देशों में झड़पें हुईं।","w":["सही: डांगरेक पर्वत।","गलत: कार्डमम दक्षिण-पश्चिम कंबोडिया में हैं।","गलत: अन्नामाइट वियतनाम और लाओस के साथ चलती है।","गलत: अराकान योमा म्यांमार में है।"]}},{"t":"The Americas, Europe and Asia-Pacific","q":"The Myanmar earthquake of March 2025 was caused by movement along the:","o":["San Andreas Fault","Main Central Thrust","Sagaing Fault","East African Rift"],"a":2,"ex":"The Sagaing Fault runs north–south through central Myanmar near Mandalay, where the damage was heaviest.","w":["Wrong: the San Andreas is in California.","Wrong: the Main Central Thrust is in the Himalaya.","Correct: Sagaing Fault.","Wrong: the East African Rift is in Africa."],"id":"map-04-places-in-news-016","h":{"t":"अमेरिका, यूरोप और एशिया-प्रशांत","q":"मार्च 2025 का म्यांमार भूकंप किसके साथ हुई हलचल से आया?","o":["सैन एंड्रियास भ्रंश","मेन सेंट्रल थ्रस्ट","सागाइंग भ्रंश","पूर्वी अफ़्रीकी दरार"],"ex":"सागाइंग भ्रंश मध्य म्यांमार में उत्तर-दक्षिण दिशा में मांडले के पास से गुज़रता है, जहाँ सबसे अधिक नुकसान हुआ।","w":["गलत: सैन एंड्रियास कैलिफ़ोर्निया में है।","गलत: मेन सेंट्रल थ्रस्ट हिमालय में है।","सही: सागाइंग भ्रंश।","गलत: पूर्वी अफ़्रीकी दरार अफ़्रीका में है।"]}},{"t":"The Americas, Europe and Asia-Pacific","q":"The Kamchatka Peninsula, struck by a magnitude 8.8 earthquake in July 2025, lies between the Sea of Okhotsk and the:","o":["Sea of Japan","Pacific Ocean","Arctic Ocean","Yellow Sea"],"a":1,"ex":"Kamchatka is in Russia's Far East, on the Pacific \"Ring of Fire\".","w":["Wrong: the Sea of Japan lies further south-west.","Correct: Pacific Ocean.","Wrong: the Arctic is far to the north.","Wrong: the Yellow Sea is between China and Korea."],"id":"map-04-places-in-news-017","h":{"t":"अमेरिका, यूरोप और एशिया-प्रशांत","q":"जुलाई 2025 में 8.8 तीव्रता के भूकंप से प्रभावित कमचटका प्रायद्वीप ओखोत्स्क सागर और किसके बीच है?","o":["जापान सागर","प्रशांत महासागर","आर्कटिक महासागर","पीत सागर"],"ex":"कमचटका रूस के सुदूर पूर्व में, प्रशांत \"अग्नि वलय\" पर है।","w":["गलत: जापान सागर और दक्षिण-पश्चिम में है।","सही: प्रशांत महासागर।","गलत: आर्कटिक बहुत उत्तर में है।","गलत: पीत सागर चीन और कोरिया के बीच है।"]}},{"t":"India","q":"Vizhinjam International Seaport, India's first dedicated deep-water container transshipment port, commissioned in May 2025, is in:","o":["Tamil Nadu","Karnataka","Kerala","Goa"],"a":2,"ex":"It is near Thiruvananthapuram, close to international shipping lanes, with deep water near the shore.","w":["Wrong: it is not in Tamil Nadu.","Wrong: it is not in Karnataka.","Correct: Kerala.","Wrong: it is not in Goa."],"id":"map-04-places-in-news-018","h":{"t":"भारत","q":"मई 2025 में शुरू हुआ भारत का पहला समर्पित गहरे पानी का कंटेनर ट्रांसशिपमेंट बंदरगाह, विझिंजम अंतरराष्ट्रीय बंदरगाह, कहाँ है?","o":["तमिलनाडु","कर्नाटक","केरल","गोवा"],"ex":"यह तिरुवनंतपुरम के पास, अंतरराष्ट्रीय जहाज़रानी मार्गों के क़रीब है, और तट के पास ही गहरा पानी है।","w":["गलत: यह तमिलनाडु में नहीं है।","गलत: यह कर्नाटक में नहीं है।","सही: केरल।","गलत: यह गोवा में नहीं है।"]}},{"t":"India","q":"The Chenab Bridge, the world's highest railway arch bridge, opened in 2025, is part of the:","o":["Jammu–Pathankot line","Udhampur–Srinagar–Baramulla rail link","Bilaspur–Manali–Leh line","Rishikesh–Karnaprayag line"],"a":1,"ex":"The bridge is in Reasi district of Jammu and Kashmir; the same line includes the Anji Khad cable-stayed bridge.","w":["Wrong: that line is in the plains.","Correct: the USBRL.","Wrong: that line runs through Himachal Pradesh and Ladakh.","Wrong: that line is in Uttarakhand."],"id":"map-04-places-in-news-019","h":{"t":"भारत","q":"2025 में खुला दुनिया का सबसे ऊँचा रेलवे आर्च पुल, चिनाब पुल, किसका हिस्सा है?","o":["जम्मू-पठानकोट लाइन","उधमपुर-श्रीनगर-बारामूला रेल लिंक","बिलासपुर-मनाली-लेह लाइन","ऋषिकेश-कर्णप्रयाग लाइन"],"ex":"यह पुल जम्मू-कश्मीर के रियासी ज़िले में है; इसी लाइन पर अंजी खड्ड केबल-आधारित पुल भी है।","w":["गलत: वह लाइन मैदानी है।","सही: USBRL।","गलत: वह लाइन हिमाचल प्रदेश और लद्दाख से होकर जाती है।","गलत: वह लाइन उत्तराखंड में है।"]}},{"t":"India","q":"India's first vertical-lift railway sea bridge, opened in 2025, connects the mainland with:","o":["Diu","Majuli","Havelock Island","Rameswaram (Pamban Island)"],"a":3,"ex":"The new Pamban Bridge in Tamil Nadu spans the channel between Palk Bay and the Gulf of Mannar, replacing the 1914 bridge.","w":["Wrong: Diu is in the Arabian Sea.","Wrong: Majuli is a river island in Assam.","Wrong: Havelock (Swaraj Dweep) is in the Andamans.","Correct: Rameswaram."],"id":"map-04-places-in-news-020","h":{"t":"भारत","q":"2025 में खुला भारत का पहला वर्टिकल-लिफ़्ट रेलवे समुद्री पुल मुख्य भूमि को किससे जोड़ता है?","o":["दीव","माजुली","हैवलॉक द्वीप","रामेश्वरम (पंबन द्वीप)"],"ex":"तमिलनाडु का नया पंबन पुल पाक खाड़ी और मन्नार की खाड़ी के बीच के चैनल पर बना है और 1914 के पुल की जगह लेता है।","w":["गलत: दीव अरब सागर में है।","गलत: माजुली असम में नदी द्वीप है।","गलत: हैवलॉक (स्वराज द्वीप) अंडमान में है।","सही: रामेश्वरम।"]}},{"t":"India","q":"Which state capital was linked to the national railway network in September 2025 by the Bairabi–Sairang line?","o":["Aizawl","Kohima","Imphal","Gangtok"],"a":0,"ex":"The 51-km line through 45 tunnels ends at Sairang, near Aizawl in Mizoram.","w":["Correct: Aizawl.","Wrong: Kohima is the capital of Nagaland.","Wrong: Imphal is the capital of Manipur.","Wrong: Gangtok is the capital of Sikkim."],"id":"map-04-places-in-news-021","h":{"t":"भारत","q":"सितंबर 2025 में बैराबी-सैरांग लाइन से कौन-सी राज्य राजधानी राष्ट्रीय रेल नेटवर्क से जुड़ी?","o":["आइज़ोल","कोहिमा","इंफाल","गंगटोक"],"ex":"45 सुरंगों से गुज़रने वाली 51 किमी की यह लाइन मिज़ोरम में आइज़ोल के पास सैरांग पर समाप्त होती है।","w":["सही: आइज़ोल।","गलत: कोहिमा नगालैंड की राजधानी है।","गलत: इंफाल मणिपुर की राजधानी है।","गलत: गंगटोक सिक्किम की राजधानी है।"]}},{"t":"India","q":"Under the Great Nicobar Island project, a transshipment port is planned at:","o":["Port Blair","Car Nicobar","Galathea Bay","Diglipur"],"a":2,"ex":"Galathea Bay is near Indira Point, India's southernmost point, and close to the Strait of Malacca.","w":["Wrong: Port Blair is in South Andaman.","Wrong: Car Nicobar is further north.","Correct: Galathea Bay.","Wrong: Diglipur is in North Andaman."],"id":"map-04-places-in-news-022","h":{"t":"भारत","q":"ग्रेट निकोबार द्वीप परियोजना के तहत ट्रांसशिपमेंट बंदरगाह कहाँ प्रस्तावित है?","o":["पोर्ट ब्लेयर","कार निकोबार","गैलाथिया खाड़ी","डिगलीपुर"],"ex":"गैलाथिया खाड़ी भारत के सबसे दक्षिणी बिंदु इंदिरा पॉइंट और मलक्का जलडमरूमध्य के पास है।","w":["गलत: पोर्ट ब्लेयर दक्षिण अंडमान में है।","गलत: कार निकोबार और उत्तर में है।","सही: गैलाथिया खाड़ी।","गलत: डिगलीपुर उत्तरी अंडमान में है।"]}},{"t":"India","q":"Gandhi Sagar Wildlife Sanctuary, which became India's second home for cheetahs in 2025, lies along which river?","o":["Betwa","Chambal","Ken","Son"],"a":1,"ex":"The Chambal divides the sanctuary, which lies in Mandsaur and Neemuch districts of Madhya Pradesh on the Rajasthan border, around the Gandhi Sagar dam.","w":["Wrong: the Betwa flows through Bundelkhand.","Correct: Chambal.","Wrong: the Ken flows through Panna.","Wrong: the Son flows east to Bihar."],"id":"map-04-places-in-news-023","h":{"t":"भारत","q":"2025 में चीतों का भारत में दूसरा घर बना गांधी सागर वन्यजीव अभयारण्य किस नदी के किनारे है?","o":["बेतवा","चंबल","केन","सोन"],"ex":"चंबल इस अभयारण्य को बाँटती है, जो मध्य प्रदेश के मंदसौर और नीमच ज़िलों में राजस्थान सीमा पर गांधी सागर बाँध के आसपास है।","w":["गलत: बेतवा बुंदेलखंड से बहती है।","सही: चंबल।","गलत: केन पन्ना से बहती है।","गलत: सोन पूर्व की ओर बिहार जाती है।"]}},{"t":"India","q":"Vadhavan, being built as a deep-draft all-weather port, is in:","o":["Maharashtra","Gujarat","Odisha","Andhra Pradesh"],"a":0,"ex":"Vadhavan is in Palghar district, north of Mumbai, on the Arabian Sea.","w":["Correct: Maharashtra.","Wrong: it is not in Gujarat.","Wrong: it is not in Odisha.","Wrong: it is not in Andhra Pradesh."],"id":"map-04-places-in-news-024","h":{"t":"भारत","q":"गहरे ड्राफ़्ट वाले हर मौसम के बंदरगाह के रूप में बन रहा वाढवण कहाँ है?","o":["महाराष्ट्र","गुजरात","ओडिशा","आंध्र प्रदेश"],"ex":"वाढवण अरब सागर पर मुंबई के उत्तर में पालघर ज़िले में है।","w":["सही: महाराष्ट्र।","गलत: यह गुजरात में नहीं है।","गलत: यह ओडिशा में नहीं है।","गलत: यह आंध्र प्रदेश में नहीं है।"]}},{"t":"India","q":"Dharali, hit by a flash flood in August 2025, lies where the Kheer Ganga stream meets which river?","o":["Alaknanda","Mandakini","Yamuna","Bhagirathi"],"a":3,"ex":"Dharali is in Uttarkashi district of Uttarakhand, near Harsil on the route to Gangotri.","w":["Wrong: the Alaknanda flows past Badrinath.","Wrong: the Mandakini flows past Kedarnath.","Wrong: the Yamuna rises at Yamunotri, further west.","Correct: Bhagirathi."],"id":"map-04-places-in-news-025","h":{"t":"भारत","q":"अगस्त 2025 में अचानक आई बाढ़ से प्रभावित धराली वहाँ है जहाँ खीर गंगा धारा किस नदी से मिलती है?","o":["अलकनंदा","मंदाकिनी","यमुना","भागीरथी"],"ex":"धराली उत्तराखंड के उत्तरकाशी ज़िले में, गंगोत्री मार्ग पर हर्षिल के पास है।","w":["गलत: अलकनंदा बद्रीनाथ के पास से बहती है।","गलत: मंदाकिनी केदारनाथ के पास से बहती है।","गलत: यमुना और पश्चिम में यमुनोत्री से निकलती है।","सही: भागीरथी।"]}}]};</script><script>/* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
+   Usage: window.UPSC.start(TEST)
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mark,neg,qual,subject,questions:[{id,t,q,o:[4],a,ex,w:[4],h:{t,q,o,ex,w},s}]}
+   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT). */
+(function () {
+  'use strict';
+  var L = 'abcd';
+  var app, T, st, tick, view = 'home', lastR = null, lastF = 'all';
+  var LANG = 'both';
+  function sv(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function ld(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function rm(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function fmt(sec) { sec = Math.max(0, Math.round(sec)); var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return (h ? h + ':' : '') + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function MK() { return T.mark || 2; }
+  function PEN() { return MK() * (T.neg != null ? T.neg : 1 / 3); }
+  function KEY() { return 'upsc:' + T.id; }
+  function HKEY() { return 'upsc-hist:' + T.id; }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function Q(i) { return T.questions[st.order[i]]; }
+  function save() { if (st && !st.done) { st.elapsed = elapsed(); sv(KEY(), st); } }
+  function elapsed() { return st.elapsed0 + (Date.now() - st.t0) / 1000; }
+
+  /* ---------- i18n ---------- */
+  var UI = {
+    all: ['← All tests', '← सभी टेस्ट'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
+    exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
+    mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
+    time: ['Time limit (minutes)', 'समय सीमा (मिनट)'], notimer: ['0 = no timer', '0 = कोई टाइमर नहीं'], order: ['Question order', 'प्रश्न क्रम'],
+    asset: ['As set', 'निर्धारित क्रम'], shuf: ['Shuffled', 'मिश्रित क्रम'], lang: ['Language', 'भाषा'], start: ['Start test', 'टेस्ट शुरू करें'],
+    resume: ['Resume saved attempt', 'सहेजा गया प्रयास जारी रखें'], answered: ['answered', 'उत्तरित'],
+    keys: ['Keys while testing: 1–4 or A–D to choose · → / N next · ← / P previous · M mark for review', 'कुंजियाँ: 1–4 या A–D उत्तर चुनें · → / N अगला · ← / P पिछला · M समीक्षा हेतु चिह्नित'],
+    prev: ['Your previous attempts', 'आपके पिछले प्रयास'], date: ['Date', 'तिथि'], score: ['Score', 'अंक'], correct: ['Correct', 'सही'], wrong: ['Wrong', 'गलत'],
+    skipped: ['Skipped', 'छोड़े'], timeT: ['Time', 'समय'], submit: ['Submit', 'जमा करें'], question: ['Question', 'प्रश्न'], of: ['of', '/'],
+    back: ['← Previous', '← पिछला'], clear: ['Clear', 'हटाएँ'], mfr: ['Mark for review', 'समीक्षा हेतु चिह्नित करें'], unmark: ['Unmark', 'चिह्न हटाएँ'],
+    next: ['Save & next →', 'सहेजें और आगे →'], saveL: ['Save', 'सहेजें'], pal: ['Question palette', 'प्रश्न पैलेट'], ans: ['Answered', 'उत्तरित'],
+    notans: ['Not answered', 'अनुत्तरित'], marked: ['Marked', 'चिह्नित'], notvis: ['Not visited', 'नहीं देखा'], subtest: ['Submit test', 'टेस्ट जमा करें'],
+    confirm: ['Submit the test?', 'क्या टेस्ट जमा करना है?'], after: ['After submission you will see your score and a full explanation for every option.', 'जमा करने के बाद आपको अंक और हर विकल्प की पूरी व्याख्या दिखेगी।'],
+    keep: ['Keep going', 'जारी रखें'], result: ['Result', 'परिणाम'], net: ['net score', 'शुद्ध अंक'], acc: ['accuracy', 'सटीकता'], taken: ['time taken', 'लिया गया समय'],
+    na: ['not attempted', 'अनुत्तरित'],
+    cut: ['For reference, the UPSC Prelims GS Paper I general-category cut-off has usually fallen between roughly 75 and 100 out of 200 in recent years. Aim for a net score of 110+ in practice to be safe.', 'संदर्भ के लिए: हाल के वर्षों में UPSC प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I का सामान्य वर्ग कट-ऑफ लगभग 75 से 100 (200 में से) के बीच रहा है। सुरक्षित रहने के लिए अभ्यास में 110+ शुद्ध अंक का लक्ष्य रखें।'],
+    tperf: ['Topic-wise performance', 'विषयवार प्रदर्शन'], topic: ['Topic', 'विषय'], qn: ['Qs', 'प्रश्न'], retake: ['Retake test', 'टेस्ट दोबारा दें'],
+    redo: ['Retake only wrong + skipped', 'केवल गलत + छोड़े गए दोबारा'], ae: ['Answers and explanations', 'उत्तर और व्याख्या'], allf: ['All', 'सभी'],
+    answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
+    yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
+    corr2: ['Correct', 'सही'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या'], home: ['Home', 'मुख पृष्ठ'],
+    qualT: ['Qualifying', 'अर्हक'], bm: ['Bookmark', 'बुकमार्क'], bmd: ['Bookmarked', 'बुकमार्क किया'],
+    qualcut: ['CSAT is qualifying: you need at least 66.67 out of 200 (33%). Aim for 100+ in practice so a tough paper cannot catch you out.', 'CSAT अर्हक है: 200 में से कम से कम 66.67 (33%) अंक चाहिए। अभ्यास में 100+ का लक्ष्य रखें ताकि कठिन प्रश्नपत्र में भी जोखिम न रहे।']
+  };
+  function lb(k) { var v = UI[k]; if (!v) return k; return LANG === 'en' ? v[0] : LANG === 'hi' ? v[1] : v[0] + ' / ' + v[1]; }
+  function hasHi(q) { return !!(q && q.h); }
+  /* bilingual text: en string, hi string; block=true puts Hindi on its own line */
+  function bi(en, hi, block) {
+    if (LANG === 'hi') return esc(hi || en);
+    if (LANG === 'en' || !hi) return esc(en);
+    return esc(en) + (block ? '<div class="hi">' + esc(hi) + '</div>' : ' <span class="hi-in">/ ' + esc(hi) + '</span>');
+  }
+  function H(q, f, i) { if (!q.h) return ''; return i == null ? q.h[f] : (q.h[f] || [])[i]; }
+  function langBar() {
+    return '<div class="langbar" role="group" aria-label="Language">' + [['en', 'EN'], ['hi', 'हिन्दी'], ['both', 'EN + हिं']].map(function (p) {
+      return '<button data-lang="' + p[0] + '"' + (LANG === p[0] ? ' class="on"' : '') + '>' + p[1] + '</button>'; }).join('') + '</div>';
+  }
+  function wireLang(root) {
+    (root || document).querySelectorAll('.langbar button').forEach(function (b) {
+      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); refresh(); };
+    });
+  }
+  function crumb() {
+    var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb('all') + '</a>';
+    return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
+  }
+  function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
+  function bmGet() { return ld('upsc-bm') || {}; }
+  function bmBtn(q) { var on = !!bmGet()[q.id]; return '<button class="btn bmk' + (on ? ' on' : '') + '" data-bm="' + esc(q.id) + '" aria-pressed="' + on + '">' + (on ? '★ ' + lb('bmd') : '☆ ' + lb('bm')) + '</button>'; }
+  function wireBm(root) {
+    (root || document).querySelectorAll('[data-bm]').forEach(function (b) {
+      b.onclick = function () { var B = bmGet(), id = b.getAttribute('data-bm'); if (B[id]) delete B[id]; else B[id] = Date.now(); sv('upsc-bm', B); var on = !!B[id]; b.className = 'btn bmk' + (on ? ' on' : ''); b.setAttribute('aria-pressed', on); b.innerHTML = on ? '★ ' + lb('bmd') : '☆ ' + lb('bm'); };
+    });
+  }
+  function refresh() {
+    if (view === 'home') home();
+    else if (view === 'test') { renderTop(); renderQ(); renderPal(); }
+    else if (view === 'results') results(lastR, lastF);
+  }
+
+  /* ---------- home ---------- */
+  function home() {
+    setView('home'); clearInterval(tick); document.onkeydown = null;
+    var saved = ld(KEY()), hist = ld(HKEY()) || [];
+    var n = T.questions.length, topics = {}, topicsHi = {};
+    T.questions.forEach(function (q) { topics[q.t] = (topics[q.t] || 0) + 1; if (q.h && q.h.t) topicsHi[q.t] = q.h.t; });
+    var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
+    var mins = T.minutes || Math.round(n * 1.2);
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + bi(T.title, T.title_hi, true) + '</h1>' + (T.desc ? '<p class="muted">' + bi(T.desc, T.desc_hi, true) + '</p>' : '') +
+      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + r2(n * MK()) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div>' + (T.qual ? '<div class="stat"><b>' + T.qual + '</b>' + lb('qualT') + '</div>' : '') + '</div>' +
+      '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
+      '<h2>' + lb('settings') + '</h2>' +
+      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice">' + lb('prac') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + ': +' + MK() + ' / −' + r2(PEN()) + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
+      '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
+      '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">' + lb('start') + '</button>' + (saved && !saved.done ? '<button class="btn" id="resume">' + lb('resume') + ' (' + Object.keys(saved.ans).length + ' ' + lb('answered') + ')</button>' : '') + '</div>' +
+      '<p class="kbd" style="margin-top:14px">' + lb('keys') + '</p></div>';
+    if (hist.length) {
+      h += '<div class="card" style="margin-top:16px"><h2>' + lb('prev') + '</h2><table class="hist"><tr><th>' + lb('date') + '</th><th class="n">' + lb('score') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th class="n">' + lb('timeT') + '</th></tr>' +
+        hist.slice(-10).reverse().map(function (x) { return '<tr><td>' + esc(x.d) + '</td><td class="n"><b>' + x.s + '</b>/' + x.m + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td class="n">' + fmt(x.t) + '</td></tr>'; }).join('') + '</table></div>';
+    }
+    app.innerHTML = h + '</div>';
+    wireLang(app);
+    document.getElementById('go').onclick = function () {
+      var order = T.questions.map(function (_, i) { return i; });
+      if (document.getElementById('shuf').value === '1') shuffle(order);
+      st = { u: location.href, ti: T.title, th: T.title_hi, qids: T.questions.map(function (q) { return q.id; }), order: order, ans: {}, mk: {}, vis: {}, cur: 0, mode: document.getElementById('mode').value, neg: document.getElementById('neg').value === '1', limit: (+document.getElementById('mins').value || 0) * 60, elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var r = document.getElementById('resume');
+    if (r) r.onclick = function () { st = saved; st.elapsed0 = saved.elapsed || 0; st.t0 = Date.now(); test(); };
+    window.scrollTo(0, 0);
+  }
+
+  function counts() {
+    var a = 0, m = 0;
+    for (var i = 0; i < st.order.length; i++) { var id = st.order[i]; if (st.ans[id] != null) a++; if (st.mk[id]) m++; }
+    return { a: a, m: m, u: st.order.length - a };
+  }
+
+  /* ---------- test ---------- */
+  function test() {
+    setView('test'); clearInterval(tick);
+    app.innerHTML = '<div class="topbar" id="tb"></div><div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
+    renderTop(); renderQ(); renderPal(); upTimer();
+    tick = setInterval(function () { upTimer(); if (Math.round(elapsed()) % 5 === 0) save(); }, 1000);
+    document.onkeydown = onKey;
+  }
+  function renderTop() {
+    var tb = document.getElementById('tb'); if (!tb) return;
+    tb.innerHTML = '<div class="wrap"><div class="ttl">' + bi(T.title, T.title_hi) + '</div>' + langBar() + '<div class="timer" id="tm"></div><button class="btn danger" id="sub">' + lb('submit') + '</button></div>';
+    wireLang(tb); document.getElementById('sub').onclick = confirmSubmit; upTimer();
+  }
+  function upTimer() {
+    var el = document.getElementById('tm'); if (!el || !st) return;
+    var e = elapsed();
+    if (st.limit) { var left = st.limit - e; el.textContent = '⏱ ' + fmt(left); el.className = 'timer' + (left < 300 ? ' low' : ''); if (left <= 0) { submit(); } }
+    else el.textContent = '⏱ ' + fmt(e);
+  }
+  function renderQ() {
+    var i = st.cur, q = Q(i), id = st.order[i];
+    st.vis[id] = 1;
+    var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + '</span></div>' +
+      '<div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
+    q.o.forEach(function (o, k) {
+      var cls = 'opt';
+      if (locked) { if (k === q.a) cls += ' right'; else if (k === chosen) cls += ' wrong'; }
+      else if (k === chosen) cls += ' sel';
+      h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></button>';
+    });
+    if (locked) h += explain(q, chosen);
+    h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>' + lb('back') + '</button>' +
+      '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>' + lb('clear') + '</button></div>' +
+      '<div class="row">' + bmBtn(q) + '<button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
+      '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? lb('saveL') : lb('next')) + '</button></div></div>';
+    var qp = document.getElementById('qp'); qp.innerHTML = h;
+    qp.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { choose(+b.getAttribute('data-k')); }; });
+    wireBm(qp);
+    document.getElementById('pv').onclick = function () { go(st.cur - 1); };
+    document.getElementById('nx').onclick = function () { if (st.cur < st.order.length - 1) go(st.cur + 1); else { save(); renderPal(); } };
+    document.getElementById('cl').onclick = function () { delete st.ans[id]; save(); renderQ(); renderPal(); };
+    document.getElementById('mkb').onclick = function () { if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); };
+  }
+  function choose(k) {
+    var id = st.order[st.cur];
+    if (st.mode === 'practice' && st.locked[id]) return;
+    st.ans[id] = k;
+    if (st.mode === 'practice') st.locked[id] = 1;
+    save(); renderQ(); renderPal();
+  }
+  function go(i) { if (i < 0 || i >= st.order.length) return; st.cur = i; save(); renderQ(); renderPal(); window.scrollTo(0, 0); }
+  function renderPal() {
+    var c = counts(), h = '<h2>' + lb('pal') + '</h2><div class="small muted">' + lb('ans') + ' ' + c.a + ' · ' + lb('notans') + ' ' + c.u + ' · ' + lb('marked') + ' ' + c.m + '</div><div class="pal">';
+    st.order.forEach(function (id, i) {
+      var cls = st.ans[id] != null ? (st.mk[id] ? 'am' : 'an') : (st.mk[id] ? 'mk' : (st.vis[id] ? 'nv' : ''));
+      if (i === st.cur) cls += ' cur';
+      h += '<button class="' + cls + '" data-i="' + i + '">' + (i + 1) + '</button>';
+    });
+    h += '</div><div class="legend"><span><i style="background:var(--okbg);border-color:var(--ok)"></i>' + lb('ans') + '</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>' + lb('notans') + '</span><span><i style="background:var(--mkbg);border-color:var(--mk)"></i>' + lb('marked') + '</span><span><i></i>' + lb('notvis') + '</span></div>' +
+      '<button class="btn danger" style="width:100%;margin-top:14px" id="sub2">' + lb('subtest') + '</button>';
+    var pp = document.getElementById('pp'); pp.innerHTML = h;
+    pp.querySelectorAll('.pal button').forEach(function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
+    document.getElementById('sub2').onclick = confirmSubmit;
+  }
+  function onKey(e) {
+    if (!st || st.done || document.querySelector('.modal')) return;
+    if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    var k = (e.key || '').toLowerCase();
+    if (k.length === 1 && '1234'.indexOf(k) >= 0) choose(+k - 1);
+    else if (k.length === 1 && 'abcd'.indexOf(k) >= 0) choose(L.indexOf(k));
+    else if (k === 'arrowright' || k === 'n') go(st.cur + 1);
+    else if (k === 'arrowleft' || k === 'p') go(st.cur - 1);
+    else if (k === 'm') { var id = st.order[st.cur]; if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); }
+  }
+  function confirmSubmit() {
+    var c = counts(), d = document.createElement('div'); d.className = 'modal';
+    d.innerHTML = '<div class="card"><h2>' + lb('confirm') + '</h2><p>' + lb('ans') + ' <b>' + c.a + '</b> · ' + lb('notans') + ' <b>' + c.u + '</b> · ' + lb('marked') + ' <b>' + c.m + '</b></p><p class="small muted">' + lb('after') + '</p><div class="row" style="justify-content:flex-end"><button class="btn" id="no">' + lb('keep') + '</button><button class="btn danger" id="yes">' + lb('submit') + '</button></div></div>';
+    document.body.appendChild(d);
+    d.querySelector('#no').onclick = function () { d.remove(); };
+    d.querySelector('#yes').onclick = function () { d.remove(); submit(); };
+  }
+  function submit() {
+    if (st.done) return;
+    clearInterval(tick); document.onkeydown = null;
+    st.elapsed = elapsed(); st.done = true;
+    var r = score();
+    var hist = ld(HKEY()) || [];
+    hist.push({ d: new Date().toLocaleString(), s: r.net, m: r.max, c: r.c, w: r.w, k: r.k, t: Math.round(st.elapsed) });
+    sv(HKEY(), hist.slice(-30)); rm(KEY());
+    try {
+      var la = {}; st.order.forEach(function (id) { if (st.ans[id] != null) la[T.questions[id].id] = st.ans[id]; });
+      sv('upsc-lastans:' + T.id, { d: Date.now(), a: la });
+      var dt = new Date(), dk = 'upsc-day:' + dt.getFullYear() + '-' + String(dt.getMonth() + 1).padStart(2, '0') + '-' + String(dt.getDate()).padStart(2, '0');
+      var dl = ld(dk) || []; if (dl.indexOf(T.id) < 0) dl.push(T.id); sv(dk, dl);
+    } catch (e) {}
+    track(r);
+    results(r, 'all');
+  }
+  function track(r) {
+    try {
+      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, now = Date.now();
+      st.order.forEach(function (id) {
+        var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
+        if (a == null) { x.k++; return; }
+        if (a === q.a) { x.c++; delete W[q.id]; }
+        else { x.w++; W[q.id] = { n: ((W[q.id] && W[q.id].n) || 0) + 1, d: now, t: T.id }; }
+      });
+      sv('upsc-wrong', W); sv('upsc-stats', S);
+      sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });
+    } catch (e) {}
+  }
+  function score() {
+    var c = 0, w = 0, k = 0, by = {}, byHi = {};
+    st.order.forEach(function (id) {
+      var q = T.questions[id], a = st.ans[id], t = by[q.t] || (by[q.t] = { n: 0, c: 0, w: 0, k: 0 });
+      if (q.h && q.h.t) byHi[q.t] = q.h.t;
+      t.n++;
+      if (a == null) { k++; t.k++; } else if (a === q.a) { c++; t.c++; } else { w++; t.w++; }
+    });
+    var pen = st.neg ? PEN() : 0;
+    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * MK() - w * pen), max: r2(st.order.length * MK()), neg: r2(w * pen) };
+  }
+
+  /* ---------- results ---------- */
+  function results(r, f) {
+    setView('results'); lastR = r; lastF = f || 'all';
+    var n = st.order.length, att = r.c + r.w;
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + lb('result') + ': ' + bi(T.title, T.title_hi) + '</h1>' +
+      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + r2(r.c * MK()) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
+      '<p class="small muted">' + lb(T.qual ? 'qualcut' : 'cut') + '</p>' +
+      '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
+      Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
+      '</table><div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
+      '<div class="card" style="margin-top:16px"><h2>' + lb('ae') + '</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
+    app.innerHTML = h;
+    wireLang(app);
+    document.getElementById('again').onclick = home;
+    var rd = document.getElementById('redo');
+    if (rd) rd.onclick = function () {
+      var ids = st.order.filter(function (id) { return st.ans[id] !== T.questions[id].a; });
+      st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * ((T.minutes || 120) * 60 / Math.max(1, T.questions.length))), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var F = [['all', lb('allf') + ' (' + n + ')'], ['wrong', lb('wrong') + ' (' + r.w + ')'], ['skip', lb('na') + ' (' + r.k + ')'], ['right', lb('correct') + ' (' + r.c + ')'], ['mk', lb('marked') + ' (' + Object.keys(st.mk).length + ')']];
+    var fl = document.getElementById('flt');
+    fl.innerHTML = F.map(function (x) { return '<button data-f="' + x[0] + '"' + (x[0] === lastF ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('');
+    fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
+    review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
+  }
+  function explain(q, chosen) {
+    var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
+    var h = '<div class="expl">';
+    if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': (' + L[q.a] + ') ' + esc(q.o[q.a]) + '</b>\n' + esc(q.ex);
+    if (LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': (' + L[q.a] + ') ' + esc(hiOpt) + '</b>\n' + esc(hiEx) + '</div>';
+    h += '</div>';
+    if (q.w && q.w.length) {
+      h += '<div class="why"><div class="whyh">' + lb('why') + '</div>';
+      q.w.forEach(function (w, k) {
+        if (!w) return;
+        var tag = (k === q.a ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
+        h += '<div class="' + (k === q.a ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
+      });
+      h += '</div>';
+    }
+    return h;
+  }
+  function review(f) {
+    var out = '';
+    st.order.forEach(function (id, i) {
+      var q = T.questions[id], a = st.ans[id], status = a == null ? 'skip' : (a === q.a ? 'right' : 'wrong');
+      if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
+      var badge = status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
+      q.o.forEach(function (o, k) { var cls = 'opt' + (k === q.a ? ' right' : (k === a ? ' wrong' : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + ' · ' + lb('corrA') + ': (' + L[q.a] + ')</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
+    });
+    var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
+  }
+
+  window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('upsc-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };
+})();
+</script><script>UPSC.start(window.TEST);</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
