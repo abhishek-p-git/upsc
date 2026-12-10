@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Today&#x27;s task board</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1180px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="plan.html" class=on aria-current=page><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div><h1><span class="l-en">Today's task board</span><span class="l-hi sub">आज के काम</span></h1><p class="lede"><span id="dt"></span> · <b id="left"></b><br><span id="ph"></span></p><div class="tb-top"><div class="tb-prog"><div class="pgbar"><i id="bar"></i></div><span id="cnt"></span></div><label class="tb-pace"><span class="l-en">NCERT chapters a day</span><span class="l-hi">प्रतिदिन NCERT अध्याय</span> <select id="pace"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label></div><div id="tasks" class="tasks"></div><section class="sec"><h2><span class="l-en">This week</span><span class="l-hi sub">यह सप्ताह</span></h2><div id="week" class="week"></div><p class="sub" id="streak"></p><p class="sub" id="ncp"></p></section><section class="sec"><h2><span class="l-en">How the plan works</span><span class="l-hi sub">योजना कैसे काम करती है</span></h2><ul class="howto"><li><span class="l-en">Until February: NCERT chapters with a quiz after each, a subject test on Monday, Wednesday and Friday, current affairs on Tuesday, map practice on Thursday, CSAT on Saturday and a full mock on Sunday.</span><span class="l-hi sub">फ़रवरी तक: हर अध्याय के बाद प्रश्नोत्तरी के साथ NCERT अध्याय, सोमवार, बुधवार और शुक्रवार को विषय टेस्ट, मंगलवार को करेंट अफेयर्स, गुरुवार को मानचित्र अभ्यास, शनिवार को CSAT और रविवार को पूरा मॉक।</span></li><li><span class="l-en">March and April: revise the notes, two full mocks a week (Wednesday and Sunday), CSAT twice a week, and retest mistakes.</span><span class="l-hi sub">मार्च और अप्रैल: नोट्स दोहराएँ, हफ़्ते में दो पूरे मॉक (बुधवार और रविवार), हफ़्ते में दो बार CSAT, और ग़लतियाँ दोबारा परखें।</span></li><li><span class="l-en">May: a mock every other day, CSAT on the rest, current affairs and your mistakes list. No new material.</span><span class="l-hi sub">मई: हर दूसरे दिन मॉक, बाक़ी दिन CSAT, करेंट अफेयर्स और ग़लतियों की सूची। कोई नई सामग्री नहीं।</span></li><li><span class="l-en">A new current-affairs set appears here as soon as it is published. Tests tick themselves off when you submit them; tick reading tasks yourself. Progress is saved in this browser.</span><span class="l-hi sub">नया करेंट अफेयर्स सेट प्रकाशित होते ही यहाँ दिखता है। टेस्ट जमा करते ही अपने-आप पूरे हो जाते हैं; पढ़ने वाले काम स्वयं चिह्नित करें। प्रगति इसी ब्राउज़र में सहेजी जाती है।</span></li></ul></section></main><script>window.TB={"exam":"2027-05-23","tests":[{"id":"art-culture-01","u":"other-questions/art-culture-01.html","t":"Art & Culture Test 01: Indian Art, Architecture and Culture","th":"कला एवं संस्कृति टेस्ट 01: भारतीय कला, स्थापत्य और संस्कृति","k":"gs","s":"Art & Culture","n":100,"d":"","g":""},{"id":"economy-01","u":"other-questions/economy-01.html","t":"Economy Test 01: Indian Economy (Full Syllabus)","th":"अर्थव्यवस्था टेस्ट 01: भारतीय अर्थव्यवस्था (संपूर्ण पाठ्यक्रम)","k":"gs","s":"Economy","n":100,"d":"","g":""},{"id":"environment-01","u":"other-questions/environment-01.html","t":"Environment Test 01: Ecology, Biodiversity and Climate Change","th":"पर्यावरण टेस्ट 01: पारिस्थितिकी, जैव विविधता और जलवायु परिवर्तन","k":"gs","s":"Environment","n":100,"d":"","g":""},{"id":"geography-india-01","u":"other-questions/geography-india-01.html","t":"Geography Test 02: Geography of India","th":"भूगोल टेस्ट 02: भारत का भूगोल","k":"gs","s":"Geography","n":100,"d":"","g":""},{"id":"geography-physical-world-01","u":"other-questions/geography-physical-world-01.html","t":"Geography Test 01: Physical and World Geography","th":"भूगोल टेस्ट 01: भौतिक और विश्व भूगोल","k":"gs","s":"Geography","n":100,"d":"","g":""},{"id":"history-ancient-medieval-01","u":"other-questions/history-ancient-medieval-01.html","t":"History Test 02: Ancient and Medieval India","th":"इतिहास टेस्ट 02: प्राचीन और मध्यकालीन भारत","k":"gs","s":"History","n":100,"d":"","g":""},{"id":"history-modern-01","u":"other-questions/history-modern-01.html","t":"History Test 01: Modern Indian History and the Freedom Struggle","th":"इतिहास टेस्ट 01: आधुनिक भारतीय इतिहास और स्वतंत्रता संग्राम","k":"gs","s":"History","n":100,"d":"","g":""},{"id":"polity-01","u":"other-questions/polity-01.html","t":"Polity Test 01: Indian Constitution and Polity (Full Syllabus)","th":"राजव्यवस्था टेस्ट 01: भारतीय संविधान और राजव्यवस्था (पूर्ण पाठ्यक्रम)","k":"gs","s":"Polity","n":100,"d":"","g":""},{"id":"science-tech-01","u":"other-questions/science-tech-01.html","t":"Science & Technology Test 01: Everyday Science, Biology and Technology","th":"विज्ञान और प्रौद्योगिकी टेस्ट 01: दैनिक विज्ञान, जीव विज्ञान और प्रौद्योगिकी","k":"gs","s":"Science & Technology","n":100,"d":"","g":""},{"id":"ca-01-polity-governance","u":"current-affairs-questions/ca-01-polity-governance.html","t":"CA Test 01: Polity, Governance, Judiciary and Elections (Dec 2024 – Dec 2026)","th":"करेंट अफेयर्स टेस्ट 01: राजव्यवस्था, शासन, न्यायपालिका और चुनाव (दिसंबर 2024 – दिसंबर 2026)","k":"ca","s":"Current Affairs","n":100,"d":"","g":""},{"id":"ca-02-economy-schemes","u":"current-affairs-questions/ca-02-economy-schemes.html","t":"CA Test 02: Economy, Budget, Banking, Trade and Schemes (Dec 2024 – Dec 2026)","th":"करेंट अफेयर्स टेस्ट 02: अर्थव्यवस्था, बजट, बैंकिंग, व्यापार और योजनाएँ (दिसंबर 2024 – दिसंबर 2026)","k":"ca","s":"Current Affairs","n":100,"d":"","g":""},{"id":"ca-03-international-relations","u":"current-affairs-questions/ca-03-international-relations.html","t":"CA Test 03: International Relations, Summits, Organisations and World Affairs (Dec 2024 – Dec 2026)","th":"करेंट अफेयर्स टेस्ट 03: अंतरराष्ट्रीय संबंध, शिखर सम्मेलन, संगठन और विश्व घटनाक्रम (दिसंबर 2024 – दिसंबर 2026)","k":"ca","s":"Current Affairs","n":100,"d":"","g":""},{"id":"ca-04-science-space-defence","u":"current-affairs-questions/ca-04-science-space-defence.html","t":"CA Test 04: Science and Technology, Space, Defence and Health (Dec 2024 – Dec 2026)","th":"करेंट अफेयर्स टेस्ट 04: विज्ञान और प्रौद्योगिकी, अंतरिक्ष, रक्षा और स्वास्थ्य (दिसंबर 2024 – दिसंबर 2026)","k":"ca","s":"Current Affairs","n":100,"d":"","g":""},{"id":"ca-05-environment-reports-culture","u":"current-affairs-questions/ca-05-environment-reports-culture.html","t":"CA Test 05: Environment, Species, Places, Reports and Indices, Culture and Awards (Dec 2024 – Dec 2026)","th":"करेंट अफेयर्स टेस्ट 05: पर्यावरण, प्रजातियाँ, स्थान, रिपोर्ट और सूचकांक, संस्कृति और पुरस्कार (दिसंबर 2024 – दिसंबर 2026)","k":"ca","s":"Current Affairs","n":100,"d":"","g":""},{"id":"ca-live-2026-12-07","u":"ca-live/ca-live-2026-12-07.html","t":"CA Live: 25 Nov – 6 Dec 2026","th":"CA लाइव: 25 नवंबर – 6 दिसंबर 2026","k":"live","s":"Current Affairs","n":25,"d":"2026-12-07","g":"ca-live-2026-12-07-digest.html"},{"id":"ca-live-2026-12-10","u":"ca-live/ca-live-2026-12-10.html","t":"CA Live: 7–9 Dec 2026","th":"CA लाइव: 7–9 दिसंबर 2026","k":"live","s":"Current Affairs","n":25,"d":"2026-12-10","g":"ca-live-2026-12-10-digest.html"},{"id":"csat-01","u":"csat-questions/csat-01.html","t":"CSAT Test 01: Full-length Paper II","th":"CSAT टेस्ट 01: पूर्ण-लंबाई प्रश्नपत्र II","k":"csat","s":"CSAT","n":80,"d":"","g":""},{"id":"csat-02","u":"csat-questions/csat-02.html","t":"CSAT Test 02: Full-length Paper II","th":"CSAT टेस्ट 02: पूर्ण-लंबाई प्रश्नपत्र II","k":"csat","s":"CSAT","n":80,"d":"","g":""}],"ch":[{"k":"pol-11-constitution-at-work#1","b":"Class 11: Indian Constitution at Work","bh":"कक्षा 11: भारत का संविधान: सिद्धांत और व्यवहार","n":1,"t":"Constitution: Why and How?","th":"संविधान: क्यों और कैसे?","u":"ncert/pol-11-constitution-at-work.html#s0","q":"","qid":""},{"k":"pol-11-constitution-at-work#2","b":"Class 11: Indian Constitution at Work","bh":"कक्षा 11: भारत का संविधान: सिद्धांत और व्यवहार","n":2,"t":"Rights in the Indian Constitution","th":"भारतीय संविधान में अधिकार","u":"ncert/pol-11-constitution-at-work.html#s1","q":"","qid":""},{"k":"pol-11-constitution-at-work#3","b":"Class 11: Indian Constitution at Work","bh":"कक्षा 11: भारत का संविधान: सिद्धांत और व्यवहार","n":3,"t":"Election and Representation","th":"चुनाव और प्रतिनिधित्व","u":"ncert/pol-11-constitution-at-work.html#s2","q":"","qid":""},{"k":"pol-11-constitution-at-work#4","b":"Class 11: Indian Constitution at Work","bh":"कक्षा 11: भारत का संविधान: सिद्धांत और व्यवहार","n":4,"t":"Executive","th":"कार्यपालिका","u":"ncert/pol-11-constitution-at-work.html#s3","q":"","qid":""},{"k":"pol-11-constitution-at-work#5","b":"Class 11: Indian Constitution at Work","bh":"कक्षा 11: भारत का संविधान: सिद्धांत और व्यवहार","n":5,"t":"Legislature","th":"विधायिका","u":"ncert/pol-11-constitution-at-work.html#s4","q":"","qid":""},{"k":"pol-11-constitution-at-work#6","b":"Class 11: Indian Constitution at Work","bh":"कक्षा 11: भारत का संविधान: सिद्धांत और व्यवहार","n":6,"t":"Judiciary","th":"न्यायपालिका","u":"ncert/pol-11-constitution-at-work.html#s5","q":"","qid":""},{"k":"pol-11-constitution-at-work#7","b":"Class 11: Indian Constitution at Work","bh":"कक्षा 11: भारत का संविधान: सिद्धांत और व्यवहार","n":7,"t":"Federalism","th":"संघवाद","u":"ncert/pol-11-constitution-at-work.html#s6","q":"","qid":""},{"k":"pol-11-constitution-at-work#8","b":"Class 11: Indian Constitution at Work","bh":"कक्षा 11: भारत का संविधान: सिद्धांत और व्यवहार","n":8,"t":"Local Governments","th":"स्थानीय शासन","u":"ncert/pol-11-constitution-at-work.html#s7","q":"","qid":""},{"k":"pol-11-constitution-at-work#9","b":"Class 11: Indian Constitution at Work","bh":"कक्षा 11: भारत का संविधान: सिद्धांत और व्यवहार","n":9,"t":"Constitution as a Living Document","th":"संविधान: एक जीवंत दस्तावेज़","u":"ncert/pol-11-constitution-at-work.html#s8","q":"","qid":""},{"k":"pol-11-constitution-at-work#10","b":"Class 11: Indian Constitution at Work","bh":"कक्षा 11: भारत का संविधान: सिद्धांत और व्यवहार","n":10,"t":"The Philosophy of the Constitution","th":"संविधान का राजनीतिक दर्शन","u":"ncert/pol-11-constitution-at-work.html#s9","q":"","qid":""},{"k":"pol-12-politics-since-independence#1","b":"Class 12: Politics in India since Independence","bh":"कक्षा 12: स्वतंत्र भारत में राजनीति","n":1,"t":"Challenges of Nation-Building","th":"राष्ट्र-निर्माण की चुनौतियाँ","u":"ncert/pol-12-politics-since-independence.html#s0","q":"","qid":""},{"k":"pol-12-politics-since-independence#2","b":"Class 12: Politics in India since Independence","bh":"कक्षा 12: स्वतंत्र भारत में राजनीति","n":2,"t":"Era of One-Party Dominance","th":"एक दल के प्रभुत्व का दौर","u":"ncert/pol-12-politics-since-independence.html#s1","q":"","qid":""},{"k":"pol-12-politics-since-independence#3","b":"Class 12: Politics in India since Independence","bh":"कक्षा 12: स्वतंत्र भारत में राजनीति","n":3,"t":"Politics of Planned Development","th":"नियोजित विकास की राजनीति","u":"ncert/pol-12-politics-since-independence.html#s2","q":"","qid":""},{"k":"pol-12-politics-since-independence#4","b":"Class 12: Politics in India since Independence","bh":"कक्षा 12: स्वतंत्र भारत में राजनीति","n":4,"t":"India's External Relations","th":"भारत के विदेश संबंध","u":"ncert/pol-12-politics-since-independence.html#s3","q":"","qid":""},{"k":"pol-12-politics-since-independence#5","b":"Class 12: Politics in India since Independence","bh":"कक्षा 12: स्वतंत्र भारत में राजनीति","n":5,"t":"Challenges to and Restoration of the Congress System","th":"कांग्रेस प्रणाली: चुनौतियाँ और पुनर्स्थापना","u":"ncert/pol-12-politics-since-independence.html#s4","q":"","qid":""},{"k":"pol-12-politics-since-independence#6","b":"Class 12: Politics in India since Independence","bh":"कक्षा 12: स्वतंत्र भारत में राजनीति","n":6,"t":"The Crisis of Democratic Order","th":"लोकतांत्रिक व्यवस्था का संकट","u":"ncert/pol-12-politics-since-independence.html#s5","q":"","qid":""},{"k":"pol-12-politics-since-independence#7","b":"Class 12: Politics in India since Independence","bh":"कक्षा 12: स्वतंत्र भारत में राजनीति","n":7,"t":"Regional Aspirations","th":"क्षेत्रीय आकांक्षाएँ","u":"ncert/pol-12-politics-since-independence.html#s6","q":"","qid":""},{"k":"pol-12-politics-since-independence#8","b":"Class 12: Politics in India since Independence","bh":"कक्षा 12: स्वतंत्र भारत में राजनीति","n":8,"t":"Recent Developments in Indian Politics","th":"भारतीय राजनीति में नए बदलाव","u":"ncert/pol-12-politics-since-independence.html#s7","q":"","qid":""}],"notes":[{"t":"Polity: short notes and mind maps","th":"राजव्यवस्था: संक्षिप्त नोट्स और माइंड मैप","u":"notes/polity.html","s":"Polity"},{"t":"Modern Indian History: short notes and mind maps","th":"आधुनिक भारतीय इतिहास: संक्षिप्त नोट्स और माइंड मैप","u":"notes/history-modern.html","s":"History"},{"t":"Ancient and Medieval India: short notes and mind maps","th":"प्राचीन और मध्यकालीन भारत: संक्षिप्त नोट्स और माइंड मैप","u":"notes/history-ancient-medieval.html","s":"History"},{"t":"Art and Culture: short notes and mind maps","th":"कला एवं संस्कृति: संक्षिप्त नोट्स और माइंड मैप","u":"notes/art-culture.html","s":"Art & Culture"},{"t":"Physical and World Geography: short notes and mind maps","th":"भौतिक और विश्व भूगोल: संक्षिप्त नोट्स और माइंड मैप","u":"notes/geography-physical.html","s":"Geography"},{"t":"Geography of India: short notes and mind maps","th":"भारत का भूगोल: संक्षिप्त नोट्स और माइंड मैप","u":"notes/geography-india.html","s":"Geography"},{"t":"Indian Economy: short notes and mind maps","th":"भारतीय अर्थव्यवस्था: संक्षिप्त नोट्स और माइंड मैप","u":"notes/economy.html","s":"Economy"},{"t":"Environment and Ecology: short notes and mind maps","th":"पर्यावरण और पारिस्थितिकी: संक्षिप्त नोट्स और माइंड मैप","u":"notes/environment.html","s":"Environment"},{"t":"Science and Technology: short notes and mind maps","th":"विज्ञान और प्रौद्योगिकी: संक्षिप्त नोट्स और माइंड मैप","u":"notes/science-tech.html","s":"Science & Technology"},{"t":"Current affairs revision 2025–26: one-page summaries","th":"करेंट अफेयर्स पुनरावृत्ति 2025–26: एक-पृष्ठ सारांश","u":"notes/ca-revision.html","s":"Current Affairs"},{"t":"CSAT (Paper II): formulas, shortcuts and strategy","th":"CSAT (प्रश्नपत्र II): सूत्र, शॉर्टकट और रणनीति","u":"notes/csat.html","s":"CSAT"}]};</script><script>(function(){var D=window.TB,$=function(i){return document.getElementById(i)};
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
+function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function bi(en,hi){return '<span class="l-en">'+esc(en)+'</span>'+(hi?'<span class="l-hi sub">'+esc(hi)+'</span>':'')}
+var today=new Date();today.setHours(0,0,0,0);var exam=new Date(D.exam+'T00:00:00');
+var left=Math.round((exam-today)/864e5);
+var R=g('upsc-read')||{},W=g('upsc-wrong')||{},pace=+(g('upsc-tb-pace')||2);
+function hist(id){return g('upsc-hist:'+id)||[]}
+function best(id){var h=hist(id);if(!h.length)return -1;return h.reduce(function(a,x){return Math.max(a,x.s/(x.m||1))},-1)}
+function phase(d){var m=ymd(d);if(m<'2027-03-01')return 'build';if(m<'2027-05-01')return 'revise';if(m<D.exam)return 'final';return 'exam'}
+function pick(kind,filter){var ts=D.tests.filter(function(t){return t.k===kind&&(!filter||filter(t))});if(!ts.length)return null;
+ var un=ts.filter(function(t){return !hist(t.id).length});if(un.length)return un[0];
+ return ts.slice().sort(function(a,b){return best(a.id)-best(b.id)})[0];}
+function tasksFor(d){var dow=d.getDay(),ph=phase(d),L=[],key=ymd(d);
+ if(ph==='exam'){L.push({id:'exam',t:'Prelims day: GS Paper I 9:30–11:30, CSAT 2:30–4:30. Carry your admit card and photo ID; reach early.',th:'प्रारंभिक परीक्षा का दिन: GS प्रश्नपत्र I 9:30–11:30, CSAT 2:30–4:30। प्रवेश पत्र और फ़ोटो पहचान पत्र साथ रखें; जल्दी पहुँचें।'});return L;}
+ // 1. reading
+ if(ph==='build'){var n=dow===0?0:(dow===6?1:pace),unread=D.ch.filter(function(c){return !R[c.k]});
+  unread.slice(0,n).forEach(function(c){L.push({id:'read:'+c.k,read:c.k,u:c.u,t:'Read '+c.b+', chapter '+c.n+': '+c.t,th:'पढ़ें: '+c.bh+', अध्याय '+c.n+': '+(c.th||c.t),tag:'Read'});
+   if(c.q)L.push({id:'quiz:'+c.qid,test:c.qid,u:c.q,t:'Take the chapter '+c.n+' quiz right after reading',th:'पढ़ने के तुरंत बाद अध्याय '+c.n+' की प्रश्नोत्तरी दें',tag:'Quiz'});});
+  if(n&&!unread.length&&D.notes.length){var nt=D.notes[(d.getDate())%D.notes.length];L.push({id:'note:'+nt.u,u:nt.u,t:'Read the short notes: '+nt.t,th:'संक्षिप्त नोट्स पढ़ें: '+nt.th,tag:'Read'});}}
+ else if(ph!=='exam'&&D.notes.length){var nt2=D.notes[(Math.floor((d-new Date('2027-01-01'))/864e5))%D.notes.length];L.push({id:'note:'+nt2.u,u:nt2.u,t:'Revise the short notes: '+nt2.t,th:'संक्षिप्त नोट्स दोहराएँ: '+nt2.th,tag:'Revise'});}
+ // 2. main practice by weekday
+ var mock={id:'mock',u:'mock.html',t:'Full-length GS mock (100 questions, 2 hours, exam timing 9:30–11:30)',th:'पूर्ण-लंबाई GS मॉक (100 प्रश्न, 2 घंटे, परीक्षा समय 9:30–11:30)',tag:'Mock',test:'mock'};
+ var main=null;
+ if(ph==='build'){if(dow===1||dow===3||dow===5)main=pick('gs');else if(dow===2)main=pick('ca');else if(dow===4)main=pick('map')||pick('ca');else if(dow===6)main=pick('csat');else main=null;
+  if(dow===0)L.push(mock);}
+ else if(ph==='revise'){if(dow===3||dow===0)L.push(mock);else if(dow===6||dow===2)main=pick('csat');else if(dow===1)main=pick('gs');else if(dow===4)main=pick('map')||pick('ca');else main=pick('ca');}
+ else{if(dow%2===0)L.push(mock);else main=pick('csat');}
+ if(main)L.push({id:'test:'+main.id,test:main.id,u:main.u,t:'Take the test: '+main.t+' ('+main.n+' questions)',th:'टेस्ट दें: '+(main.th||main.t)+' ('+main.n+' प्रश्न)',tag:'Test'});
+ // 3. current affairs
+ var lv=D.tests.filter(function(t){return t.k==='live'&&t.d&&!/month/.test(t.id)}).sort(function(a,b){return a.d<b.d?1:-1});
+ var nx=lv.filter(function(t){return !hist(t.id).length});
+ if(nx.length){var c=nx[nx.length-1];if(c.g)L.push({id:'dig:'+c.id,u:c.u.replace(/[^/]+$/,'')+c.g,t:'Read the news digest: '+c.t,th:'समाचार सार पढ़ें: '+(c.th||c.t),tag:'CA'});
+  L.push({id:'test:'+c.id,test:c.id,u:c.u,t:'Take the current-affairs set: '+c.t,th:'करेंट अफेयर्स सेट दें: '+(c.th||c.t),tag:'CA'});}
+ // 4. mistakes
+ var nw=Object.keys(W).length;if(nw>=10&&(dow===2||dow===5||ph!=='build'))L.push({id:'rev',u:'revision.html',test:'revision',t:'Retest your mistakes ('+nw+' questions in your list)',th:'अपनी ग़लतियाँ दोबारा परखें (सूची में '+nw+' प्रश्न)',tag:'Revise'});
+ return L;}
+function doneAuto(t,key){if(t.read)return !!R[t.read];if(t.test){var dl=g('upsc-day:'+key)||[];return dl.indexOf(t.test)>=0||(t.test==='revision'&&dl.some(function(x){return /^rev/.test(x)}));}return false}
+function render(){var key=ymd(today),L=tasksFor(today),M=g('upsc-tb:'+key)||{},done=0;
+ var h=L.map(function(t){var ok=doneAuto(t,key)||!!M[t.id];if(ok)done++;
+  return '<label class="task'+(ok?' ok':'')+'"><input type="checkbox" data-id="'+esc(t.id)+'"'+(t.read?' data-read="'+esc(t.read)+'"':'')+(ok?' checked':'')+'><span class="tg">'+esc(t.tag||'')+'</span><span class="tx">'+bi(t.t,t.th)+'</span>'+(t.u?'<a class="btn" href="'+esc(t.u)+'"><span class="l-en">Open</span><span class="l-hi">खोलें</span></a>':'')+'</label>'}).join('');
+ $('tasks').innerHTML=h||'<p class="sub">'+bi('Nothing scheduled. Rest well.','आज कुछ निर्धारित नहीं। अच्छी तरह आराम करें।')+'</p>';
+ $('bar').style.width=(L.length?Math.round(done*100/L.length):0)+'%';$('cnt').innerHTML=bi(done+' of '+L.length+' done',L.length+' में से '+done+' पूरे');
+ var hs={};$('tasks').querySelectorAll('input').forEach(function(c){c.onchange=function(){var id=c.getAttribute('data-id'),rk=c.getAttribute('data-read');
+  if(rk){if(c.checked)R[rk]=Date.now();else delete R[rk];sv('upsc-read',R);}else{M[id]=c.checked;sv('upsc-tb:'+key,M);}render();};});
+ sv('upsc-tbsum:'+key,{d:done,n:L.length});week();}
+function week(){var out='',streak=0,s=true;for(var i=6;i>=0;i--){var d=new Date(today);d.setDate(d.getDate()-i);var k=ymd(d),r=g('upsc-tbsum:'+k),p=r&&r.n?Math.round(r.d*100/r.n):0;
+  out+='<div class="wd'+(i===0?' now':'')+'"><b>'+['Su','Mo','Tu','We','Th','Fr','Sa'][d.getDay()]+'</b><i style="height:'+Math.max(4,p)+'%"></i><span>'+p+'%</span></div>';}
+ for(var j=0;j<365;j++){var d2=new Date(today);d2.setDate(d2.getDate()-j);var r2=g('upsc-tbsum:'+ymd(d2));if(r2&&r2.n&&r2.d>=r2.n)streak++;else if(j>0)break;}
+ $('week').innerHTML=out;$('streak').innerHTML=bi('Streak: '+streak+' day'+(streak===1?'':'s')+' with every task done','लगातार '+streak+' दिन सभी काम पूरे');}
+var ph=phase(today),PN={build:['Build the base: NCERTs, notes and subject tests','नींव: NCERT, नोट्स और विषय टेस्ट'],revise:['Revise and test: mocks twice a week, CSAT practice','दोहराव और टेस्ट: हफ़्ते में दो मॉक, CSAT अभ्यास'],final:['Final stretch: mocks, mistakes and current affairs; no new books','अंतिम चरण: मॉक, ग़लतियाँ और करेंट अफेयर्स; कोई नई पुस्तक नहीं'],exam:['Exam day','परीक्षा का दिन']}[ph];
+$('ph').innerHTML=bi(PN[0],PN[1]);$('left').innerHTML=bi(left>0?left+' days to Prelims':'Prelims','प्रारंभिक परीक्षा में '+left+' दिन');
+var rd=D.ch.filter(function(c){return R[c.k]}).length;$('ncp').innerHTML=bi('NCERT chapters read: '+rd+' of '+D.ch.length,'पढ़े गए NCERT अध्याय: '+D.ch.length+' में से '+rd);
+var ps=$('pace');ps.value=String(pace);ps.onchange=function(){pace=+ps.value;sv('upsc-tb-pace',pace);render();};
+$('dt').textContent=today.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long',year:'numeric'});render();
+document.addEventListener('langchange',render);})();</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>

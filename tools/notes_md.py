@@ -117,7 +117,7 @@ def sections(text):
     return out
 
 
-def render_pair(en_text, hi_text):
+def render_pair(en_text, hi_text, after=None):
     """Returns (toc_html, body_html). Sections are paired by position."""
     en = sections(en_text)
     hi = sections(hi_text) if hi_text else []
@@ -135,4 +135,6 @@ def render_pair(en_text, hi_text):
                         f'<div class="l-hi" lang="hi">{render(h_md)}</div></section>')
         else:
             body.append(f'<section class="pair one" id="{sid}"><div>{render(md)}</div></section>')
+        if after and i < len(after) and after[i]:
+            body.append(after[i])
     return '<ol class="toc-l">' + ''.join(toc) + '</ol>', ''.join(body)
