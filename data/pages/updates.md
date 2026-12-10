@@ -15,6 +15,7 @@ How to read this page: each entry is dated (Indian time). "Weekly fact check" en
 - Map practice: four sets, 85 questions: rivers, lakes and waterfalls; mountains, passes and peaks; national parks, tiger reserves and wetlands (58 tiger reserves, 103 Ramsar sites, checked December 2026); places in the news 2025–26. / मानचित्र अभ्यास: चार सेट, 85 प्रश्न: नदियाँ, झीलें और जलप्रपात; पर्वत, दर्रे और चोटियाँ; राष्ट्रीय उद्यान, बाघ अभयारण्य और आर्द्रभूमियाँ (58 बाघ अभयारण्य, 103 रामसर स्थल, दिसंबर 2026 में जाँचे गए); 2025–26 में ख़बरों में रहे स्थान।
 - NCERT notes: Class 6 *Our Pasts I*, all 11 chapters, with a 10-question quiz after each chapter. / NCERT नोट्स: कक्षा 6 *हमारे अतीत I*, सभी 11 अध्याय, हर अध्याय के बाद 10 प्रश्नों की क्विज़ के साथ।
 - NCERT notes: Class 7 *Our Pasts II*, all 8 chapters plus the two dropped chapters UPSC still uses, with chapter quizzes (80 questions). / NCERT नोट्स: कक्षा 7 *हमारे अतीत II*, सभी 8 अध्याय और UPSC के लिए उपयोगी दो हटाए गए अध्याय, अध्याय क्विज़ (80 प्रश्न) के साथ।
+- NCERT notes: Class 8 *Our Pasts III*, all 8 chapters plus the four dropped chapters UPSC still uses, with chapter quizzes (80 questions). / NCERT नोट्स: कक्षा 8 *हमारे अतीत III*, सभी 8 अध्याय और UPSC के लिए उपयोगी चार हटाए गए अध्याय, अध्याय क्विज़ (80 प्रश्न) के साथ।
 - New: a daily task board, a "PDF" button beside every test (your answers marked right or wrong, with explanations), and a Map practice section. / नया: दैनिक टास्क बोर्ड, हर टेस्ट के पास "PDF" बटन (आपके उत्तर सही या गलत चिह्नित, व्याख्या सहित), और मानचित्र अभ्यास खंड।
 
 ### 2026-12-10

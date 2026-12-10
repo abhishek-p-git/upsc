@@ -1,0 +1,822 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>&quot;Class 8: Our Pasts III&quot;</title><meta name="description" content="Chapter-wise short notes on the 8 chapters of Our Pasts III (rationalised 2023-24 edition), plus key points from the four dropped chapters that UPSC still draws on. NCERT replaced this book for schools in 2025, but it remains the most useful school book on modern India for Prelims."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../ncert/index.html"><span class="l-en">NCERT notes</span><span class="l-hi">NCERT नोट्स</span></a></div><h1><span class="l-en">&quot;Class 8: Our Pasts III&quot;</span><span class="l-hi sub">&quot;कक्षा 8: हमारे अतीत III&quot;</span></h1><p class="lede"><span class="l-en">Chapter-wise short notes on the 8 chapters of Our Pasts III (rationalised 2023-24 edition), plus key points from the four dropped chapters that UPSC still draws on. NCERT replaced this book for schools in 2025, but it remains the most useful school book on modern India for Prelims.</span><span class="l-hi sub">हमारे अतीत III (युक्तिसंगत 2023-24 संस्करण) के 8 अध्यायों के अध्यायवार संक्षिप्त नोट्स, साथ ही हटाए गए चार अध्यायों के मुख्य बिंदु, जिन पर UPSC अब भी प्रश्न पूछता है। NCERT ने 2025 में स्कूलों के लिए यह पुस्तक बदल दी, पर प्रारंभिक परीक्षा के लिए आधुनिक भारत की यह अब भी सबसे उपयोगी स्कूली पुस्तक है।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/history-ancient-medieval-01.html"><span class="l-en">Practise: History Test 02</span><span class="l-hi sub">अभ्यास: इतिहास टेस्ट 02</span></a><a class="btn pri" href="../other-questions/history-modern-01.html"><span class="l-en">Practise: History Test 01</span><span class="l-hi sub">अभ्यास: इतिहास टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: How, When and Where</span><span class="l-hi">अध्याय 1: कैसे, कब और कहाँ</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: From Trade to Territory: The Company Establishes Power</span><span class="l-hi">अध्याय 2: व्यापार से साम्राज्य तक: कंपनी की सत्ता स्थापित होती है</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: Ruling the Countryside</span><span class="l-hi">अध्याय 3: ग्रामीण क्षेत्र पर शासन चलाना</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: Tribals, Dikus and the Vision of a Golden Age</span><span class="l-hi">अध्याय 4: आदिवासी, दिकु और एक स्वर्ण युग की कल्पना</span></a></li><li><a href="#s4"><span class="l-en">Chapter 5: When People Rebel: 1857 and After</span><span class="l-hi">अध्याय 5: जब जनता बग़ावत करती है: 1857 और उसके बाद</span></a></li><li><a href="#s5"><span class="l-en">Chapter 6: Civilising the &quot;Native&quot;, Educating the Nation</span><span class="l-hi">अध्याय 6: &quot;देशी जनता&quot; को सभ्य बनाना, राष्ट्र को शिक्षित करना</span></a></li><li><a href="#s6"><span class="l-en">Chapter 7: Women, Caste and Reform</span><span class="l-hi">अध्याय 7: महिलाएँ, जाति एवं सुधार</span></a></li><li><a href="#s7"><span class="l-en">Chapter 8: The Making of the National Movement: 1870s–1947</span><span class="l-hi">अध्याय 8: राष्ट्रीय आंदोलन का संघटन: 1870 के दशक से 1947 तक</span></a></li><li><a href="#s8"><span class="l-en">Dropped chapters worth reading: City, Crafts, Visual Arts and India after Independence</span><span class="l-hi">हटाए गए अध्याय जो पढ़ने योग्य हैं: नगर, शिल्प, दृश्य कलाएँ और स्वतंत्रता के बाद का भारत</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: How, When and Where</h2>
+<ul>
+<li><strong>Dates and periods</strong>: history is not only about dates; it is about how things changed. In 1817 the Scottish economist and philosopher <strong>James Mill</strong> published <em>A History of British India</em> in three volumes, dividing Indian history into <strong>Hindu, Muslim and British</strong> periods. He believed British rule could civilise India; historians reject both the division and the idea.</li>
+<li>The term <strong>"modern"</strong> was linked with the West, science, reason, democracy and liberty; historians question this. <strong>Colonisation</strong> means the subjugation of one country by another, bringing political, economic, social and cultural changes.</li>
+<li><strong>Official records</strong>: the British believed in writing things down. Every instruction, plan and decision was recorded, preserved in <strong>record rooms</strong>, and later in <strong>archives</strong> and <strong>museums</strong>. The <strong>National Archives of India</strong> and the <strong>National Museum</strong> came up in the 1920s, when New Delhi was built.</li>
+<li><strong>Surveys</strong> became common under colonial rule: revenue surveys of villages, and botanical, zoological, archaeological, anthropological and forest surveys. A <strong>census</strong> was held every ten years from the end of the 19th century.</li>
+<li><strong>Maps</strong>: <strong>James Rennel</strong> was asked by <strong>Robert Clive</strong> to produce maps of Hindustan; his map of 1782 reflected the needs of conquest.</li>
+<li><strong>Other sources</strong>: official records show what officials thought, not what people felt. Diaries, accounts of pilgrims and travellers, autobiographies, popular booklets and newspapers give other voices.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>James Mill's three-period division, James Rennel's maps, the decennial census, the kinds of colonial surveys, and the founding of the National Archives and National Museum are fair game.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 1: कैसे, कब और कहाँ</h2>
+<ul>
+<li><strong>तिथियाँ और काल</strong>: इतिहास केवल तिथियों के बारे में नहीं है; यह इस बारे में है कि चीज़ें कैसे बदलीं। 1817 में स्कॉटिश अर्थशास्त्री और दार्शनिक <strong>जेम्स मिल</strong> ने तीन खंडों में <em>ए हिस्ट्री ऑफ़ ब्रिटिश इंडिया</em> प्रकाशित की, जिसमें भारतीय इतिहास को <strong>हिंदू, मुस्लिम और ब्रिटिश</strong> कालों में बाँटा। उनका मानना था कि ब्रिटिश शासन भारत को सभ्य बना सकता है; इतिहासकार यह विभाजन और यह विचार दोनों नकारते हैं।</li>
+<li><strong>"आधुनिक"</strong> शब्द को पश्चिम, विज्ञान, तर्क, लोकतंत्र और स्वतंत्रता से जोड़ा गया; इतिहासकार इस पर प्रश्न उठाते हैं। <strong>उपनिवेशीकरण</strong> का अर्थ है एक देश द्वारा दूसरे देश को अधीन बनाना, जिससे राजनीतिक, आर्थिक, सामाजिक और सांस्कृतिक बदलाव आते हैं।</li>
+<li><strong>सरकारी रिकॉर्ड</strong>: अंग्रेज़ लिखित दस्तावेज़ों में विश्वास करते थे। हर निर्देश, योजना और निर्णय दर्ज किया जाता, <strong>रिकॉर्ड रूम</strong> में और बाद में <strong>अभिलेखागारों</strong> तथा <strong>संग्रहालयों</strong> में सुरक्षित रखा जाता। <strong>राष्ट्रीय अभिलेखागार</strong> और <strong>राष्ट्रीय संग्रहालय</strong> 1920 के दशक में बने, जब नई दिल्ली का निर्माण हुआ।</li>
+<li>औपनिवेशिक शासन में <strong>सर्वेक्षण</strong> आम हो गए: गाँवों के राजस्व सर्वेक्षण, और वनस्पति, प्राणी, पुरातात्विक, मानवशास्त्रीय और वन सर्वेक्षण। 19वीं सदी के अंत से हर दस वर्ष में <strong>जनगणना</strong> होने लगी।</li>
+<li><strong>मानचित्र</strong>: <strong>रॉबर्ट क्लाइव</strong> ने <strong>जेम्स रेनेल</strong> से हिंदुस्तान के मानचित्र बनवाए; 1782 का उनका मानचित्र विजय की ज़रूरतों को दर्शाता था।</li>
+<li><strong>अन्य स्रोत</strong>: सरकारी रिकॉर्ड अधिकारियों की सोच दिखाते हैं, लोगों की भावनाएँ नहीं। डायरियाँ, तीर्थयात्रियों और यात्रियों के वृत्तांत, आत्मकथाएँ, लोकप्रिय पुस्तिकाएँ और अख़बार दूसरी आवाज़ें सामने लाते हैं।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>जेम्स मिल का तीन कालों वाला विभाजन, जेम्स रेनेल के मानचित्र, दशवार्षिक जनगणना, औपनिवेशिक सर्वेक्षणों के प्रकार, और राष्ट्रीय अभिलेखागार तथा राष्ट्रीय संग्रहालय की स्थापना पूछे जा सकते हैं।</p></div></div></section><div class="qz noprint" data-rk="his-8-our-pasts-3#1"><a class="btn pri" href="../ncert-quiz/his-8-our-pasts-3-ch01.html" data-tid="his-8-our-pasts-3-ch01"><span class="l-en">Take the chapter 1 quiz (10 questions)</span><span class="l-hi sub">अध्याय 1 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-8-our-pasts-3-ch01-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: From Trade to Territory: The Company Establishes Power</h2>
+<ul>
+<li><strong>The East India Company</strong>: in <strong>1600</strong> it got a charter from <strong>Queen Elizabeth I</strong> granting it the sole right to trade with the East. The Portuguese (Vasco da Gama reached India in <strong>1498</strong>), the Dutch and the French were rivals.</li>
+<li><strong>In Bengal</strong>: the first English factory came up on the banks of the <strong>Hugli</strong> in <strong>1651</strong>. The Company bribed Mughal officials for zamindari rights over three villages, one of them <strong>Kalikata</strong> (Kolkata), built <strong>Fort William</strong>, and persuaded <strong>Aurangzeb</strong> to issue a <strong>farman</strong> granting it the right to trade duty-free.</li>
+<li><strong>Plassey and Buxar</strong>:</li>
+<li><strong>Sirajuddaulah</strong> became Nawab of Bengal in 1756; at the <strong>Battle of Plassey (1757)</strong> <strong>Robert Clive</strong> defeated him, helped by the treachery of <strong>Mir Jafar</strong>, who was made Nawab;</li>
+<li><strong>Mir Qasim</strong> was later installed; he was defeated at the <strong>Battle of Buxar (1764)</strong>;</li>
+<li>in <strong>1765</strong> the Mughal emperor appointed the Company as <strong>Diwan</strong> of Bengal, giving it control of revenue.</li>
+<li>Company officials who returned rich were mocked in England as <strong>"nabobs"</strong>.</li>
+<li><strong>Expansion</strong>:</li>
+<li><strong>Subsidiary alliance</strong> (under <strong>Lord Wellesley</strong>, 1798 to 1805): an allied Indian ruler could not keep an independent army, had to pay for Company troops stationed with him, and lost territory if he failed to pay. Awadh and Hyderabad lost large areas this way.</li>
+<li><strong>Mysore</strong>: <strong>Haidar Ali</strong> (1761 to 1782) and <strong>Tipu Sultan</strong> (1782 to 1799) controlled the Malabar trade; Tipu stopped exports of sandalwood, pepper and cardamom and built ties with the French. After four Anglo-Mysore wars, Tipu was killed defending <strong>Seringapatam</strong> in <strong>1799</strong>, and the Wodeyars were restored.</li>
+<li><strong>Marathas</strong>: the first Anglo-Maratha war ended with the <strong>Treaty of Salbai (1782)</strong>; the second (1803 to 1805) and third (1817 to 1819) broke Maratha power, and the Peshwa was pensioned off to <strong>Bithur</strong> near Kanpur.</li>
+<li><strong>Paramountcy</strong> under <strong>Lord Hastings</strong> (1813 to 1823): the Company claimed authority superior to Indian states. <strong>Rani Channamma</strong> of <strong>Kittur</strong> (Karnataka) led an armed resistance in 1824, was arrested and died in prison in 1829; <strong>Rayanna</strong> carried on the fight.</li>
+<li><strong>Doctrine of Lapse</strong> (<strong>Lord Dalhousie</strong>, 1848 to 1856): if a ruler died without a male heir, his kingdom "lapsed" to the Company. <strong>Satara</strong> (1848), <strong>Sambalpur</strong> (1850), <strong>Udaipur</strong> (1852), <strong>Nagpur</strong> (1853) and <strong>Jhansi</strong> (1854) were annexed. <strong>Awadh</strong> was taken in <strong>1856</strong> on the ground of misgovernment.</li>
+<li>Punjab was annexed in <strong>1849</strong> after two wars with the Sikhs, following Ranjit Singh's death in 1839; Sindh was taken in 1843.</li>
+<li><strong>Administration</strong>: <strong>Warren Hastings</strong> (1773 to 1785) reorganised rule. Territory was divided into three <strong>Presidencies</strong>: <strong>Bengal, Madras and Bombay</strong>. The <strong>Regulating Act of 1773</strong> set up a <strong>Supreme Court</strong>; a court of appeal, the <strong>Sadar Nizamat Adalat</strong>, was set up at Calcutta. The <strong>Collector</strong> became the chief officer of a district. Brahmin pandits compiled a digest of Hindu laws in 1775, and a code of Muslim laws was compiled for European judges in 1778.</li>
+<li><strong>Army</strong>: the Company recruited Indian soldiers (<strong>sepoys</strong>, from sipahi) and shifted from cavalry to infantry armed with muskets.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Expect questions on Plassey (1757), Buxar (1764) and the Diwani (1765), the features of the subsidiary alliance, the states taken under the Doctrine of Lapse, Tipu Sultan, Kittur Channamma, and the Regulating Act of 1773.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 2: व्यापार से साम्राज्य तक: कंपनी की सत्ता स्थापित होती है</h2>
+<ul>
+<li><strong>ईस्ट इंडिया कंपनी</strong>: <strong>1600</strong> में इसे <strong>महारानी एलिज़ाबेथ प्रथम</strong> से चार्टर मिला, जिससे इसे पूर्व के साथ व्यापार का एकमात्र अधिकार मिला। पुर्तगाली (वास्को द गामा <strong>1498</strong> में भारत पहुँचे), डच और फ़्रांसीसी प्रतिद्वंद्वी थे।</li>
+<li><strong>बंगाल में</strong>: पहली अंग्रेज़ फ़ैक्टरी <strong>1651</strong> में <strong>हुगली</strong> के किनारे बनी। कंपनी ने मुग़ल अधिकारियों को रिश्वत देकर तीन गाँवों की ज़मींदारी ली, जिनमें <strong>कालिकाता</strong> (कोलकाता) एक था, <strong>फ़ोर्ट विलियम</strong> बनाया, और <strong>औरंगज़ेब</strong> से शुल्क-मुक्त व्यापार का <strong>फ़रमान</strong> जारी करवाया।</li>
+<li><strong>प्लासी और बक्सर</strong>:</li>
+<li><strong>सिराजुद्दौला</strong> 1756 में बंगाल के नवाब बने; <strong>प्लासी की लड़ाई (1757)</strong> में <strong>रॉबर्ट क्लाइव</strong> ने उन्हें हराया, जिसमें <strong>मीर जाफ़र</strong> के विश्वासघात ने मदद की, और मीर जाफ़र को नवाब बनाया गया;</li>
+<li>बाद में <strong>मीर क़ासिम</strong> को बैठाया गया; वे <strong>बक्सर की लड़ाई (1764)</strong> में हारे;</li>
+<li><strong>1765</strong> में मुग़ल बादशाह ने कंपनी को बंगाल का <strong>दीवान</strong> नियुक्त किया, जिससे राजस्व पर उसका नियंत्रण हो गया।</li>
+<li>धनी होकर लौटे कंपनी अधिकारियों का इंग्लैंड में <strong>"नवाब"</strong> (नबॉब) कहकर मज़ाक उड़ाया जाता था।</li>
+<li><strong>विस्तार</strong>:</li>
+<li><strong>सहायक संधि</strong> (<strong>लॉर्ड वेलेज़ली</strong>, 1798 से 1805): मित्र भारतीय शासक स्वतंत्र सेना नहीं रख सकता था, उसे अपने यहाँ तैनात कंपनी सेना का ख़र्च देना होता था, और भुगतान न करने पर क्षेत्र छिन जाता था। अवध और हैदराबाद ने इस तरह बड़े क्षेत्र खोए।</li>
+<li><strong>मैसूर</strong>: <strong>हैदर अली</strong> (1761 से 1782) और <strong>टीपू सुल्तान</strong> (1782 से 1799) मालाबार के व्यापार को नियंत्रित करते थे; टीपू ने चंदन, काली मिर्च और इलायची का निर्यात रोका और फ़्रांसीसियों से संबंध बनाए। चार आंग्ल-मैसूर युद्धों के बाद <strong>1799</strong> में <strong>सेरिंगपटम</strong> की रक्षा करते हुए टीपू मारे गए, और वोडेयारों को फिर गद्दी दी गई।</li>
+<li><strong>मराठा</strong>: पहला आंग्ल-मराठा युद्ध <strong>सालबाई की संधि (1782)</strong> से समाप्त हुआ; दूसरे (1803 से 1805) और तीसरे (1817 से 1819) युद्ध ने मराठा शक्ति तोड़ दी, और पेशवा को पेंशन देकर कानपुर के पास <strong>बिठूर</strong> भेज दिया गया।</li>
+<li><strong>लॉर्ड हेस्टिंग्स</strong> (1813 से 1823) के अधीन <strong>सर्वोच्चता</strong> की नीति: कंपनी ने भारतीय राज्यों से ऊपर अधिकार का दावा किया। <strong>कित्तूर</strong> (कर्नाटक) की <strong>रानी चेन्नम्मा</strong> ने 1824 में सशस्त्र विरोध किया, गिरफ़्तार हुईं और 1829 में जेल में उनकी मृत्यु हुई; <strong>रायन्ना</strong> ने संघर्ष जारी रखा।</li>
+<li><strong>हड़प नीति</strong> (<strong>लॉर्ड डलहौज़ी</strong>, 1848 से 1856): यदि कोई शासक बिना पुरुष उत्तराधिकारी के मरता, तो उसका राज्य कंपनी का हो जाता। <strong>सतारा</strong> (1848), <strong>संबलपुर</strong> (1850), <strong>उदयपुर</strong> (1852), <strong>नागपुर</strong> (1853) और <strong>झाँसी</strong> (1854) हड़पे गए। <strong>अवध</strong> को <strong>1856</strong> में कुशासन के आधार पर लिया गया।</li>
+<li>1839 में रणजीत सिंह की मृत्यु के बाद सिखों से दो युद्धों के पश्चात <strong>1849</strong> में पंजाब और 1843 में सिंध पर क़ब्ज़ा हुआ।</li>
+<li><strong>प्रशासन</strong>: <strong>वॉरेन हेस्टिंग्स</strong> (1773 से 1785) ने शासन का पुनर्गठन किया। क्षेत्र तीन <strong>प्रेसिडेंसियों</strong> में बँटा: <strong>बंगाल, मद्रास और बंबई</strong>। <strong>रेगुलेटिंग एक्ट, 1773</strong> से <strong>सर्वोच्च न्यायालय</strong> बना; कलकत्ता में अपील न्यायालय, <strong>सदर निज़ामत अदालत</strong>, बनी। <strong>कलेक्टर</strong> ज़िले का मुख्य अधिकारी बना। 1775 में ब्राह्मण पंडितों ने हिंदू क़ानूनों का संकलन तैयार किया, और 1778 में यूरोपीय न्यायाधीशों के लिए मुस्लिम क़ानूनों की संहिता बनी।</li>
+<li><strong>सेना</strong>: कंपनी ने भारतीय सैनिक (<strong>सिपाही</strong>) भर्ती किए और घुड़सवार सेना से बंदूक़धारी पैदल सेना की ओर बढ़ी।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>प्लासी (1757), बक्सर (1764) और दीवानी (1765), सहायक संधि की विशेषताएँ, हड़प नीति से लिए गए राज्य, टीपू सुल्तान, कित्तूर की चेन्नम्मा और रेगुलेटिंग एक्ट 1773 पर प्रश्न अपेक्षित हैं।</p></div></div></section><div class="qz noprint" data-rk="his-8-our-pasts-3#2"><a class="btn pri" href="../ncert-quiz/his-8-our-pasts-3-ch02.html" data-tid="his-8-our-pasts-3-ch02"><span class="l-en">Take the chapter 2 quiz (10 questions)</span><span class="l-hi sub">अध्याय 2 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-8-our-pasts-3-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: Ruling the Countryside</h2>
+<ul>
+<li>After getting the <strong>Diwani</strong> in 1765, the Company tried to collect as much revenue as possible. The <strong>Bengal famine of 1770</strong> killed about <strong>ten million</strong> people, roughly one-third of the population.</li>
+<li><strong>Three revenue systems</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>System</th>
+<th>Introduced</th>
+<th>Key features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Permanent Settlement</strong></td>
+<td><strong>1793</strong>, under <strong>Lord Cornwallis</strong>, in Bengal</td>
+<td>Rajas and taluqdars recognised as <strong>zamindars</strong>; revenue fixed <strong>permanently</strong>; zamindars often failed to pay and lost their estates; the Company gained no share of rising income</td>
+</tr>
+<tr>
+<td><strong>Mahalwari</strong></td>
+<td><strong>1822</strong>, by <strong>Holt Mackenzie</strong>, in the North Western Provinces</td>
+<td>Revenue fixed for each village (<strong>mahal</strong>) after a survey; collected by the village headman; revised periodically</td>
+</tr>
+<tr>
+<td><strong>Ryotwari</strong> (Munro system)</td>
+<td>Introduced by <strong>Captain Alexander Read</strong> in areas taken from Tipu, extended by <strong>Thomas Munro</strong> across south India</td>
+<td>Settlement made directly with the cultivators (<strong>ryots</strong>); revenue often fixed too high, so ryots fled</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Crops for Europe</strong>: the British encouraged <strong>jute</strong> in Bengal, <strong>tea</strong> in Assam, <strong>sugarcane</strong> in the United Provinces, <strong>wheat</strong> in Punjab, <strong>cotton</strong> in Maharashtra and Punjab, <strong>rice</strong> in Madras, and above all <strong>indigo</strong>.</li>
+<li><strong>Indigo</strong>: Europe used <strong>woad</strong>, which gave a pale, dull colour; Indian indigo gave a rich blue. After a revolt of enslaved people ended indigo production in <strong>St Domingue</strong> in the Caribbean (1791), demand for Indian indigo grew.</li>
+<li><strong>Two methods of cultivation</strong>:</li>
+<li><strong>nij</strong>: the planter grew indigo on land he controlled, with hired labour; it was hard to expand;</li>
+<li><strong>ryoti</strong>: planters forced ryots to sign a contract (<strong>satta</strong>) and gave cash advances at low interest; ryots had to grow indigo on at least 25% of their land, and the crop exhausted the soil.</li>
+<li><strong>The "Blue Rebellion" (1859)</strong>: ryots in Bengal refused to grow indigo; some zamindars and village headmen supported them. A magistrate, <strong>Ashley Eden</strong>, issued a notice that ryots could not be forced to accept indigo contracts. The <strong>Indigo Commission (1860)</strong> held planters guilty of coercion and said ryots need not renew contracts. <strong>Dinabandhu Mitra</strong>'s play <strong>Nil Darpan</strong> portrayed the planters' cruelty.</li>
+<li>Indigo production then moved to <strong>Bihar</strong>; in <strong>1917</strong> <strong>Gandhi</strong> visited <strong>Champaran</strong> to support indigo cultivators.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Match each revenue system with its year, region and author (Cornwallis 1793, Holt Mackenzie 1822, Read and Munro). Know nij versus ryoti cultivation, the 1859 revolt, the Indigo Commission of 1860, Nil Darpan and Champaran (1917).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 3: ग्रामीण क्षेत्र पर शासन चलाना</h2>
+<ul>
+<li>1765 में <strong>दीवानी</strong> मिलने के बाद कंपनी ने अधिक से अधिक राजस्व वसूलने की कोशिश की। <strong>1770 के बंगाल अकाल</strong> में लगभग <strong>एक करोड़</strong> लोग मरे, यानी लगभग एक-तिहाई आबादी।</li>
+<li><strong>तीन राजस्व व्यवस्थाएँ</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>व्यवस्था</th>
+<th>कब शुरू</th>
+<th>मुख्य विशेषताएँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>स्थायी बंदोबस्त</strong></td>
+<td><strong>1793</strong>, <strong>लॉर्ड कॉर्नवालिस</strong> के अधीन, बंगाल में</td>
+<td>राजाओं और ताल्लुक़दारों को <strong>ज़मींदार</strong> माना गया; राजस्व <strong>स्थायी रूप</strong> से तय; ज़मींदार अक्सर भुगतान न कर पाने से ज़मींदारी खो बैठते; बढ़ती आय में कंपनी का कोई हिस्सा नहीं</td>
+</tr>
+<tr>
+<td><strong>महालवारी</strong></td>
+<td><strong>1822</strong>, <strong>होल्ट मैकेंज़ी</strong> द्वारा, उत्तर-पश्चिमी प्रांतों में</td>
+<td>सर्वेक्षण के बाद हर गाँव (<strong>महाल</strong>) का राजस्व तय; गाँव का मुखिया वसूलता; समय-समय पर संशोधन</td>
+</tr>
+<tr>
+<td><strong>रैयतवारी</strong> (मुनरो व्यवस्था)</td>
+<td>टीपू से छीने क्षेत्रों में <strong>कैप्टन अलेक्ज़ेंडर रीड</strong> ने शुरू की, <strong>टॉमस मुनरो</strong> ने पूरे दक्षिण भारत में फैलाई</td>
+<td>सीधे किसानों (<strong>रैयतों</strong>) से बंदोबस्त; राजस्व अक्सर बहुत अधिक, इसलिए रैयत भाग जाते</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>यूरोप के लिए फ़सलें</strong>: अंग्रेज़ों ने बंगाल में <strong>पटसन</strong>, असम में <strong>चाय</strong>, संयुक्त प्रांत में <strong>गन्ना</strong>, पंजाब में <strong>गेहूँ</strong>, महाराष्ट्र और पंजाब में <strong>कपास</strong>, मद्रास में <strong>चावल</strong>, और सबसे बढ़कर <strong>नील</strong> को बढ़ावा दिया।</li>
+<li><strong>नील</strong>: यूरोप <strong>वोड</strong> का प्रयोग करता था, जो फीका, बेजान रंग देता था; भारतीय नील गहरा नीला रंग देता था। कैरिबियन के <strong>सेंट डोमिंग</strong> में ग़ुलामों के विद्रोह (1791) से वहाँ नील उत्पादन बंद हुआ, तो भारतीय नील की माँग बढ़ी।</li>
+<li><strong>खेती की दो पद्धतियाँ</strong>:</li>
+<li><strong>निज</strong>: बागान मालिक अपने नियंत्रण वाली ज़मीन पर मज़दूरों से नील उगवाता था; इसका विस्तार कठिन था;</li>
+<li><strong>रैयती</strong>: बागान मालिक रैयतों से अनुबंध (<strong>सट्टा</strong>) पर हस्ताक्षर करवाते और कम ब्याज पर नक़द अग्रिम देते; रैयतों को अपनी ज़मीन के कम से कम 25% पर नील उगाना होता था, और यह फ़सल ज़मीन की उर्वरता ख़त्म कर देती थी।</li>
+<li><strong>"नील विद्रोह" (1859)</strong>: बंगाल के रैयतों ने नील उगाने से इनकार किया; कुछ ज़मींदारों और गाँव के मुखियाओं ने उनका साथ दिया। मजिस्ट्रेट <strong>ऐश्ले ईडन</strong> ने सूचना जारी की कि रैयतों को नील अनुबंध के लिए मजबूर नहीं किया जा सकता। <strong>नील आयोग (1860)</strong> ने बागान मालिकों को ज़बरदस्ती का दोषी माना और कहा कि रैयत अनुबंध का नवीनीकरण न करें। <strong>दीनबंधु मित्र</strong> के नाटक <strong>नील दर्पण</strong> ने बागान मालिकों की क्रूरता दिखाई।</li>
+<li>इसके बाद नील उत्पादन <strong>बिहार</strong> चला गया; <strong>1917</strong> में <strong>गांधी</strong> नील किसानों के समर्थन में <strong>चंपारण</strong> गए।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>हर राजस्व व्यवस्था को उसके वर्ष, क्षेत्र और प्रवर्तक से मिलाएँ (कॉर्नवालिस 1793, होल्ट मैकेंज़ी 1822, रीड और मुनरो)। निज बनाम रैयती खेती, 1859 का विद्रोह, 1860 का नील आयोग, नील दर्पण और चंपारण (1917) जानें।</p></div></div></section><div class="qz noprint" data-rk="his-8-our-pasts-3#3"><a class="btn pri" href="../ncert-quiz/his-8-our-pasts-3-ch03.html" data-tid="his-8-our-pasts-3-ch03"><span class="l-en">Take the chapter 3 quiz (10 questions)</span><span class="l-hi sub">अध्याय 3 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-8-our-pasts-3-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: Tribals, Dikus and the Vision of a Golden Age</h2>
+<ul>
+<li><strong>Birsa Munda</strong> was born in the mid-1870s in <strong>Chotanagpur</strong>. His followers saw him as a figure who would free them from <strong>dikus</strong>, the outsiders (traders, moneylenders, missionaries, Hindu landlords and British officials) who had taken their land and power.</li>
+<li><strong>How tribals lived</strong>:</li>
+<li><strong>jhum</strong> (shifting) cultivation in the forests of the north-east and central India;</li>
+<li>hunting and gathering, as by the <strong>Khonds</strong> of Odisha and the <strong>Baigas</strong> of central India;</li>
+<li>herding: <strong>Van Gujjars</strong> (Punjab hills), <strong>Labadis</strong> (Andhra Pradesh), <strong>Gaddis</strong> (Kulu) and <strong>Bakarwals</strong> (Kashmir);</li>
+<li>settled cultivation, as by the <strong>Mundas</strong> of Chotanagpur, where land belonged to the whole clan.</li>
+<li><strong>Effects of colonial rule</strong>:</li>
+<li>tribal <strong>chiefs</strong> lost administrative power and had to follow British laws;</li>
+<li><strong>shifting cultivators</strong> were pushed to settle, which did not suit their land and water;</li>
+<li><strong>forest laws</strong> declared some forests <strong>reserved</strong>, banning tribal people from moving freely, practising jhum, or collecting produce; some were given land in <strong>forest villages</strong> in return for labour;</li>
+<li>traders and moneylenders cheated them; many went to work in <strong>tea plantations</strong> in Assam and <strong>coal mines</strong> in Jharkhand.</li>
+<li><strong>Revolts</strong>: the <strong>Kols</strong> (1831 to 1832), the <strong>Santhals</strong> (1855), the <strong>Bastar</strong> rebellion in central India (1910) and the <strong>Warli</strong> revolt in Maharashtra (1940). In 1906 <strong>Songram Sangma</strong> led a revolt in Assam, and the forest satyagraha of the 1930s took place in the Central Provinces.</li>
+<li><strong>Birsa's movement</strong> (from 1895):</li>
+<li>he urged Mundas to give up drinking liquor, clean their villages and stop believing in witchcraft;</li>
+<li>he spoke of a "golden age" (satyug) when Mundas had lived good lives, and wanted to drive out missionaries, moneylenders, landlords and the government;</li>
+<li>he was arrested in <strong>1895</strong>, released in <strong>1897</strong>, and died of <strong>cholera</strong> in <strong>1900</strong>; the movement faded, but it forced the British to pass laws so that tribals' land could not easily be taken by dikus.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Know the meaning of diku, the herder groups and their regions (Van Gujjars, Labadis, Gaddis, Bakarwals), jhum, and Birsa Munda's dates. Tribal revolts and their regions (Santhal 1855, Bastar 1910, Warli 1940) are common matching items.</p></div>
+<div class="callout"><div class="ct">Updates since the book</div><p>Since 2021, 15 November, Birsa Munda's birth anniversary, has been observed as <strong>Janjatiya Gaurav Divas</strong>; 2025 marked his 150th birth anniversary. Jharkhand was formed on 15 November 2000.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 4: आदिवासी, दिकु और एक स्वर्ण युग की कल्पना</h2>
+<ul>
+<li><strong>बिरसा मुंडा</strong> का जन्म 1870 के दशक के मध्य में <strong>छोटानागपुर</strong> में हुआ। उनके अनुयायी उन्हें <strong>दिकुओं</strong> से मुक्ति दिलाने वाला मानते थे, यानी वे बाहरी लोग (व्यापारी, साहूकार, मिशनरी, हिंदू ज़मींदार और ब्रिटिश अधिकारी) जिन्होंने उनकी ज़मीन और शक्ति छीनी थी।</li>
+<li><strong>आदिवासी कैसे रहते थे</strong>:</li>
+<li>उत्तर-पूर्व और मध्य भारत के जंगलों में <strong>झूम</strong> (स्थानांतरित) खेती;</li>
+<li>शिकार और संग्रह, जैसे ओडिशा के <strong>खोंड</strong> और मध्य भारत के <strong>बैगा</strong>;</li>
+<li>पशुपालन: <strong>वन गुज्जर</strong> (पंजाब की पहाड़ियाँ), <strong>लबाड़िया</strong> (आंध्र प्रदेश), <strong>गद्दी</strong> (कुल्लू) और <strong>बकरवाल</strong> (कश्मीर);</li>
+<li>स्थायी खेती, जैसे छोटानागपुर के <strong>मुंडा</strong>, जहाँ ज़मीन पूरे कुल की होती थी।</li>
+<li><strong>औपनिवेशिक शासन के प्रभाव</strong>:</li>
+<li>आदिवासी <strong>मुखियाओं</strong> की प्रशासनिक शक्ति छिनी और उन्हें ब्रिटिश क़ानून मानने पड़े;</li>
+<li><strong>झूम खेती करने वालों</strong> को बसने के लिए मजबूर किया गया, जो उनकी ज़मीन और पानी के अनुकूल नहीं था;</li>
+<li><strong>वन क़ानूनों</strong> ने कुछ जंगलों को <strong>आरक्षित</strong> घोषित किया, जिससे आदिवासियों का आना-जाना, झूम खेती और उपज इकट्ठा करना बंद हुआ; कुछ को श्रम के बदले <strong>वन गाँवों</strong> में ज़मीन दी गई;</li>
+<li>व्यापारियों और साहूकारों ने उन्हें ठगा; कई असम के <strong>चाय बागानों</strong> और झारखंड की <strong>कोयला खदानों</strong> में काम करने गए।</li>
+<li><strong>विद्रोह</strong>: <strong>कोल</strong> (1831 से 1832), <strong>संथाल</strong> (1855), मध्य भारत में <strong>बस्तर</strong> विद्रोह (1910) और महाराष्ट्र में <strong>वारली</strong> विद्रोह (1940)। 1906 में असम में <strong>सोंगराम संगमा</strong> ने विद्रोह किया, और 1930 के दशक में मध्य प्रांत में वन सत्याग्रह हुआ।</li>
+<li><strong>बिरसा का आंदोलन</strong> (1895 से):</li>
+<li>उन्होंने मुंडाओं से शराब छोड़ने, गाँव साफ़ रखने और डायन-जादू में विश्वास बंद करने को कहा;</li>
+<li>उन्होंने एक "स्वर्ण युग" (सतयुग) की बात की जब मुंडा अच्छा जीवन जीते थे, और मिशनरियों, साहूकारों, ज़मींदारों और सरकार को बाहर करना चाहा;</li>
+<li>वे <strong>1895</strong> में गिरफ़्तार हुए, <strong>1897</strong> में छूटे, और <strong>1900</strong> में <strong>हैज़े</strong> से उनकी मृत्यु हुई; आंदोलन ठंडा पड़ा, पर इसने अंग्रेज़ों को ऐसे क़ानून बनाने पर मजबूर किया जिससे दिकु आदिवासियों की ज़मीन आसानी से न ले सकें।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>दिकु का अर्थ, पशुपालक समूह और उनके क्षेत्र (वन गुज्जर, लबाड़िया, गद्दी, बकरवाल), झूम, और बिरसा मुंडा की तिथियाँ जानें। आदिवासी विद्रोह और उनके क्षेत्र (संथाल 1855, बस्तर 1910, वारली 1940) मिलान के आम प्रश्न हैं।</p></div>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>2021 से बिरसा मुंडा की जयंती, 15 नवंबर, <strong>जनजातीय गौरव दिवस</strong> के रूप में मनाई जाती है; 2025 में उनकी 150वीं जयंती थी। झारखंड 15 नवंबर 2000 को बना।</p></div></div></section><div class="qz noprint" data-rk="his-8-our-pasts-3#4"><a class="btn pri" href="../ncert-quiz/his-8-our-pasts-3-ch04.html" data-tid="his-8-our-pasts-3-ch04"><span class="l-en">Take the chapter 4 quiz (10 questions)</span><span class="l-hi sub">अध्याय 4 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-8-our-pasts-3-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Chapter 5: When People Rebel: 1857 and After</h2>
+<ul>
+<li><strong>Causes</strong>:</li>
+<li><strong>rulers and nobles</strong> lost power: Awadh was annexed in 1856; <strong>Lord Dalhousie</strong> and later <strong>Lord Canning</strong> decided that <strong>Bahadur Shah Zafar</strong> would be the last Mughal king, and the emperor's name had been removed from coins in 1835;</li>
+<li><strong>peasants and zamindars</strong> resented high taxes and rigid collection;</li>
+<li><strong>sepoys</strong> were unhappy with pay and conditions; they were told in 1824 to go to Burma by sea, which some refused on religious grounds, and a <strong>1856</strong> law required new recruits to serve overseas if needed;</li>
+<li><strong>reforms</strong> such as the ban on <strong>sati (1829)</strong>, the <strong>widow remarriage law (1856)</strong>, English schools, missionary activity, and an <strong>1850</strong> law making it easier to convert to Christianity worried many.</li>
+<li><strong>The outbreak</strong>:</li>
+<li><strong>29 March 1857</strong>: <strong>Mangal Pandey</strong> was hanged for attacking his officers at <strong>Barrackpore</strong>;</li>
+<li><strong>May 1857</strong>: at <strong>Meerut</strong>, 85 sepoys who refused to use the new cartridges (believed to be coated with cow and pig fat) were dismissed and sentenced; on <strong>10 May</strong> the sepoys rose, freed them and marched to <strong>Delhi</strong>, where they proclaimed <strong>Bahadur Shah Zafar</strong> their leader.</li>
+<li><strong>Leaders and centres</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Centre</th>
+<th>Leader</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Delhi</td>
+<td>Bahadur Shah Zafar; <strong>Bakht Khan</strong>, a soldier from Bareilly</td>
+</tr>
+<tr>
+<td>Kanpur</td>
+<td><strong>Nana Saheb</strong>, adopted son of the late Peshwa Baji Rao II</td>
+</tr>
+<tr>
+<td>Lucknow</td>
+<td><strong>Begum Hazrat Mahal</strong>, who proclaimed her son <strong>Birjis Qadr</strong> Nawab</td>
+</tr>
+<tr>
+<td>Jhansi</td>
+<td><strong>Rani Lakshmibai</strong>, joined by <strong>Tantia Tope</strong></td>
+</tr>
+<tr>
+<td>Arrah (Bihar)</td>
+<td><strong>Kunwar Singh</strong></td>
+</tr>
+<tr>
+<td>Faizabad</td>
+<td><strong>Maulvi Ahmadullah Shah</strong></td>
+</tr>
+<tr>
+<td>Ramgarh (Madhya Pradesh)</td>
+<td><strong>Rani Avantibai Lodhi</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>The Company strikes back</strong>: Delhi was recaptured in <strong>September 1857</strong>; Bahadur Shah Zafar was tried, sentenced to life imprisonment and exiled to <strong>Rangoon</strong> with his wife Zinat Mahal, where he died in 1862. Lucknow fell in March 1858; Rani Lakshmibai was killed in June 1858; Tantia Tope fought a guerrilla war until he was captured and killed in 1859.</li>
+<li><strong>After 1857</strong>:</li>
+<li>the <strong>Government of India Act, 1858</strong>, transferred power from the Company to the <strong>British Crown</strong>; a <strong>Secretary of State for India</strong>, advised by a Council, was made responsible; the Governor-General became the <strong>Viceroy</strong>;</li>
+<li>ruling chiefs were assured that their territory would never be annexed, and could pass on their kingdoms to adopted heirs;</li>
+<li>the proportion of Indian soldiers was reduced and that of European soldiers increased; more soldiers were recruited from Gurkhas, Sikhs and Pathans;</li>
+<li>land and property of many Muslims were confiscated; the British promised to respect customs and religious practices and to protect landlords.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Match leaders with centres, know the sequence Barrackpore (29 March), Meerut (10 May), Delhi, and the provisions of the Government of India Act, 1858. Remember that Bahadur Shah Zafar was exiled to Rangoon.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 5: जब जनता बग़ावत करती है: 1857 और उसके बाद</h2>
+<ul>
+<li><strong>कारण</strong>:</li>
+<li><strong>शासकों और नवाबों</strong> की शक्ति छिनी: 1856 में अवध पर क़ब्ज़ा हुआ; <strong>लॉर्ड डलहौज़ी</strong> और बाद में <strong>लॉर्ड कैनिंग</strong> ने तय किया कि <strong>बहादुर शाह ज़फ़र</strong> अंतिम मुग़ल बादशाह होंगे, और 1835 में सिक्कों से बादशाह का नाम हटा दिया गया था;</li>
+<li><strong>किसान और ज़मींदार</strong> ऊँचे करों और सख़्त वसूली से नाराज़ थे;</li>
+<li><strong>सिपाही</strong> वेतन और सेवा-शर्तों से असंतुष्ट थे; 1824 में उन्हें समुद्र के रास्ते बर्मा जाने को कहा गया, जिसे कुछ ने धार्मिक कारणों से मना किया, और <strong>1856</strong> के एक क़ानून ने नए भर्ती होने वालों के लिए ज़रूरत पड़ने पर विदेश में सेवा अनिवार्य कर दी;</li>
+<li><strong>सती पर रोक (1829)</strong>, <strong>विधवा पुनर्विवाह क़ानून (1856)</strong>, अंग्रेज़ी स्कूल, मिशनरी गतिविधियाँ और ईसाई धर्म अपनाना आसान बनाने वाले <strong>1850</strong> के क़ानून जैसे <strong>सुधारों</strong> से कई लोग चिंतित थे।</li>
+<li><strong>विद्रोह की शुरुआत</strong>:</li>
+<li><strong>29 मार्च 1857</strong>: <strong>बैरकपुर</strong> में अपने अफ़सरों पर हमला करने के लिए <strong>मंगल पांडे</strong> को फाँसी दी गई;</li>
+<li><strong>मई 1857</strong>: <strong>मेरठ</strong> में नए कारतूस (जिन पर गाय और सुअर की चर्बी लगी होने का विश्वास था) इस्तेमाल करने से इनकार करने वाले 85 सिपाहियों को बर्ख़ास्त कर सज़ा दी गई; <strong>10 मई</strong> को सिपाहियों ने विद्रोह कर उन्हें छुड़ाया और <strong>दिल्ली</strong> कूच किया, जहाँ उन्होंने <strong>बहादुर शाह ज़फ़र</strong> को अपना नेता घोषित किया।</li>
+<li><strong>नेता और केंद्र</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>केंद्र</th>
+<th>नेता</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>दिल्ली</td>
+<td>बहादुर शाह ज़फ़र; बरेली के सैनिक <strong>बख़्त ख़ान</strong></td>
+</tr>
+<tr>
+<td>कानपुर</td>
+<td>दिवंगत पेशवा बाजीराव द्वितीय के दत्तक पुत्र <strong>नाना साहब</strong></td>
+</tr>
+<tr>
+<td>लखनऊ</td>
+<td><strong>बेगम हज़रत महल</strong>, जिन्होंने अपने बेटे <strong>बिरजिस क़द्र</strong> को नवाब घोषित किया</td>
+</tr>
+<tr>
+<td>झाँसी</td>
+<td><strong>रानी लक्ष्मीबाई</strong>, साथ में <strong>तात्या टोपे</strong></td>
+</tr>
+<tr>
+<td>आरा (बिहार)</td>
+<td><strong>कुँवर सिंह</strong></td>
+</tr>
+<tr>
+<td>फ़ैज़ाबाद</td>
+<td><strong>मौलवी अहमदुल्ला शाह</strong></td>
+</tr>
+<tr>
+<td>रामगढ़ (मध्य प्रदेश)</td>
+<td><strong>रानी अवंतीबाई लोधी</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>कंपनी का पलटवार</strong>: <strong>सितंबर 1857</strong> में दिल्ली फिर ली गई; बहादुर शाह ज़फ़र पर मुक़दमा चला, आजीवन कारावास मिला और उन्हें पत्नी ज़ीनत महल के साथ <strong>रंगून</strong> भेज दिया गया, जहाँ 1862 में उनकी मृत्यु हुई। मार्च 1858 में लखनऊ गिरा; जून 1858 में रानी लक्ष्मीबाई मारी गईं; तात्या टोपे 1859 में पकड़े जाने और मारे जाने तक छापामार युद्ध लड़ते रहे।</li>
+<li><strong>1857 के बाद</strong>:</li>
+<li><strong>भारत सरकार अधिनियम, 1858</strong> ने सत्ता कंपनी से <strong>ब्रिटिश ताज</strong> को सौंप दी; एक परिषद की सलाह वाले <strong>भारत सचिव</strong> को ज़िम्मेदार बनाया गया; गवर्नर-जनरल <strong>वायसराय</strong> कहलाने लगे;</li>
+<li>शासकों को आश्वासन दिया गया कि उनका क्षेत्र कभी नहीं हड़पा जाएगा, और वे दत्तक उत्तराधिकारी को राज्य सौंप सकते हैं;</li>
+<li>सेना में भारतीय सैनिकों का अनुपात घटाया और यूरोपीय सैनिकों का बढ़ाया गया; गोरखा, सिख और पठानों से अधिक भर्ती हुई;</li>
+<li>कई मुसलमानों की ज़मीन और संपत्ति ज़ब्त की गई; अंग्रेज़ों ने रीति-रिवाजों और धार्मिक प्रथाओं का सम्मान करने और ज़मींदारों की रक्षा का वादा किया।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>नेताओं को केंद्रों से मिलाएँ, क्रम याद रखें: बैरकपुर (29 मार्च), मेरठ (10 मई), दिल्ली; और भारत सरकार अधिनियम 1858 के प्रावधान जानें। याद रखें कि बहादुर शाह ज़फ़र को रंगून भेजा गया।</p></div></div></section><div class="qz noprint" data-rk="his-8-our-pasts-3#5"><a class="btn pri" href="../ncert-quiz/his-8-our-pasts-3-ch05.html" data-tid="his-8-our-pasts-3-ch05"><span class="l-en">Take the chapter 5 quiz (10 questions)</span><span class="l-hi sub">अध्याय 5 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-8-our-pasts-3-ch05-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s5"><div class="l-en"><h2>Chapter 6: Civilising the "Native", Educating the Nation</h2>
+<ul>
+<li><strong>Orientalists</strong>: they respected ancient Indian learning and wanted to teach Indians in their own traditions.</li>
+<li><strong>William Jones</strong> arrived in Calcutta in <strong>1783</strong> as a junior judge of the Supreme Court; with <strong>Henry Thomas Colebrooke</strong> and <strong>Nathaniel Halhed</strong> he set up the <strong>Asiatic Society of Bengal (1784)</strong> and its journal <strong>Asiatick Researches</strong>;</li>
+<li>a <strong>madrasa</strong> was set up in Calcutta in <strong>1781</strong> to promote Arabic, Persian and Islamic law, and the <strong>Hindu College</strong> in Benares in <strong>1791</strong> to encourage Sanskrit learning.</li>
+<li><strong>Anglicists</strong>: <strong>James Mill</strong> and <strong>Thomas Babington Macaulay</strong> attacked Oriental learning as unscientific. Macaulay's <strong>Minute</strong> of <strong>1835</strong> led to the <strong>English Education Act, 1835</strong>, which made English the medium of higher education and stopped promoting Oriental institutions.</li>
+<li><strong>Wood's Despatch (1854)</strong>, by <strong>Charles Wood</strong>, President of the Board of Control: European learning would bring practical benefits, improve Indians' moral character and create demand for British goods. Education departments were set up, and universities came up at <strong>Calcutta, Madras and Bombay</strong> in <strong>1857</strong>.</li>
+<li><strong>Local schools</strong>: the Scottish missionary <strong>William Adam</strong> toured Bengal and Bihar in the 1830s and found over <strong>one lakh pathshalas</strong> with flexible teaching, no fixed fees or printed books. After 1854 the government appointed inspectors and fixed timetables and textbooks; schools that refused lost grants, and poor peasant children who worked in the fields found it hard to attend.</li>
+<li><strong>National education</strong>:</li>
+<li><strong>Mahatma Gandhi</strong> argued that colonial education made Indians feel inferior; he wanted education in Indian languages that developed a person's mind and soul, and favoured learning through crafts and practical work;</li>
+<li><strong>Rabindranath Tagore</strong> set up his school at <strong>Santiniketan</strong> in <strong>1901</strong>, in natural surroundings, where children could be creative; he valued science and technology alongside Indian tradition.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>The Asiatic Society (1784), the Calcutta madrasa (1781), the Benares Sanskrit College (1791), Macaulay's Minute (1835), Wood's Despatch (1854), William Adam's report and Santiniketan (1901) are standard questions.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 6: "देशी जनता" को सभ्य बनाना, राष्ट्र को शिक्षित करना</h2>
+<ul>
+<li><strong>प्राच्यवादी</strong>: वे प्राचीन भारतीय ज्ञान का सम्मान करते थे और भारतीयों को उनकी अपनी परंपराओं में शिक्षा देना चाहते थे।</li>
+<li><strong>विलियम जोन्स</strong> <strong>1783</strong> में सर्वोच्च न्यायालय के कनिष्ठ न्यायाधीश के रूप में कलकत्ता आए; <strong>हेनरी टॉमस कोलब्रुक</strong> और <strong>नथानिएल हालहेड</strong> के साथ उन्होंने <strong>एशियाटिक सोसाइटी ऑफ़ बंगाल (1784)</strong> और उसकी पत्रिका <strong>एशियाटिक रिसर्चेज़</strong> की स्थापना की;</li>
+<li>अरबी, फ़ारसी और इस्लामी क़ानून को बढ़ावा देने के लिए <strong>1781</strong> में कलकत्ता में <strong>मदरसा</strong>, और संस्कृत अध्ययन के लिए <strong>1791</strong> में बनारस में <strong>हिंदू कॉलेज</strong> खोला गया।</li>
+<li><strong>आंग्लवादी</strong>: <strong>जेम्स मिल</strong> और <strong>टॉमस बैबिंगटन मैकाले</strong> ने प्राच्य ज्ञान को अवैज्ञानिक बताया। मैकाले के <strong>1835</strong> के <strong>मिनट</strong> से <strong>अंग्रेज़ी शिक्षा अधिनियम, 1835</strong> आया, जिसने अंग्रेज़ी को उच्च शिक्षा का माध्यम बनाया और प्राच्य संस्थानों को बढ़ावा देना बंद किया।</li>
+<li><strong>वुड का डिस्पैच (1854)</strong>, बोर्ड ऑफ़ कंट्रोल के अध्यक्ष <strong>चार्ल्स वुड</strong> द्वारा: यूरोपीय ज्ञान से व्यावहारिक लाभ होंगे, भारतीयों का नैतिक चरित्र सुधरेगा और ब्रिटिश माल की माँग बढ़ेगी। शिक्षा विभाग बने, और <strong>1857</strong> में <strong>कलकत्ता, मद्रास और बंबई</strong> में विश्वविद्यालय स्थापित हुए।</li>
+<li><strong>स्थानीय पाठशालाएँ</strong>: स्कॉटिश मिशनरी <strong>विलियम एडम</strong> ने 1830 के दशक में बंगाल और बिहार का दौरा किया और <strong>एक लाख से अधिक पाठशालाएँ</strong> पाईं, जिनमें लचीली पढ़ाई होती थी, न तय शुल्क थे, न छपी किताबें। 1854 के बाद सरकार ने निरीक्षक नियुक्त किए और समय-सारणी तथा पाठ्यपुस्तकें तय कीं; जिन स्कूलों ने नहीं माना, उनके अनुदान बंद हुए, और खेतों में काम करने वाले ग़रीब किसानों के बच्चों के लिए स्कूल जाना कठिन हो गया।</li>
+<li><strong>राष्ट्रीय शिक्षा</strong>:</li>
+<li><strong>महात्मा गांधी</strong> का तर्क था कि औपनिवेशिक शिक्षा ने भारतीयों में हीनता की भावना भरी; वे भारतीय भाषाओं में ऐसी शिक्षा चाहते थे जो मन और आत्मा का विकास करे, और शिल्प तथा व्यावहारिक काम से सीखने को महत्व देते थे;</li>
+<li><strong>रवींद्रनाथ टैगोर</strong> ने <strong>1901</strong> में प्राकृतिक वातावरण में <strong>शांतिनिकेतन</strong> में अपना विद्यालय खोला, जहाँ बच्चे रचनात्मक हो सकें; वे भारतीय परंपरा के साथ विज्ञान और तकनीक को भी महत्व देते थे।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>एशियाटिक सोसाइटी (1784), कलकत्ता मदरसा (1781), बनारस संस्कृत कॉलेज (1791), मैकाले का मिनट (1835), वुड का डिस्पैच (1854), विलियम एडम की रिपोर्ट और शांतिनिकेतन (1901) आम प्रश्न हैं।</p></div></div></section><div class="qz noprint" data-rk="his-8-our-pasts-3#6"><a class="btn pri" href="../ncert-quiz/his-8-our-pasts-3-ch06.html" data-tid="his-8-our-pasts-3-ch06"><span class="l-en">Take the chapter 6 quiz (10 questions)</span><span class="l-hi sub">अध्याय 6 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-8-our-pasts-3-ch06-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s6"><div class="l-en"><h2>Chapter 7: Women, Caste and Reform</h2>
+<ul>
+<li><strong>Sati and widows</strong>:</li>
+<li><strong>Raja Rammohun Roy</strong> founded the <strong>Brahmo Sabha</strong> (later the Brahmo Samaj) in Calcutta and campaigned against <strong>sati</strong>, which was banned in <strong>1829</strong>;</li>
+<li><strong>Ishwarchandra Vidyasagar</strong> used ancient texts to support widow remarriage; the <strong>Widow Remarriage Act</strong> was passed in <strong>1856</strong>;</li>
+<li><strong>Veerasalingam Pantulu</strong> formed an association for widow remarriage in the Telugu-speaking areas; <strong>Swami Dayanand Saraswati</strong>'s <strong>Arya Samaj</strong> (1875) also supported it.</li>
+<li><strong>Girls' education</strong>: Vidyasagar and others opened schools for girls in Calcutta and <strong>Jyotirao Phule</strong> in Bombay Presidency. The <strong>Begums of Bhopal</strong> supported education and set up a girls' school at Aligarh; <strong>Begum Rokeya Sakhawat Hossain</strong> started schools for Muslim girls in <strong>Patna</strong> and <strong>Calcutta</strong>. <strong>Pandita Ramabai</strong> founded a widows' home at Poona, and <strong>Tarabai Shinde</strong> wrote <strong>Stripurushtulana</strong> (A Comparison between Women and Men).</li>
+<li><strong>Child marriage</strong>: the <strong>Child Marriage Restraint Act, 1929</strong>, fixed the minimum age of marriage at <strong>18 for men and 16 for women</strong> (later raised to 21 and 18).</li>
+<li><strong>Caste and reform</strong>:</li>
+<li>the <strong>Paramhans Mandali</strong> (Bombay, 1840) worked for the abolition of caste;</li>
+<li><strong>Jyotirao Phule</strong> (1827 to 1890) founded the <strong>Satyashodhak Samaj</strong> (1873) and wrote <strong>Gulamgiri</strong> (1873), dedicated to all Americans who had fought to free slaves, linking the condition of "lower" castes in India with slavery;</li>
+<li><strong>Shri Narayana Guru</strong> in Kerala, from the Ezhava caste, preached "one caste, one religion, one god for humankind";</li>
+<li><strong>Haridas Thakur</strong>'s <strong>Matua</strong> sect worked among the Chandala cultivators of Bengal and questioned caste in Brahmanical texts;</li>
+<li><strong>Dr B.R. Ambedkar</strong> (1891 to 1956), born into a Mahar family, started a <strong>temple entry movement</strong> in <strong>1927</strong>;</li>
+<li><strong>E.V. Ramaswamy Naicker (Periyar)</strong> founded the <strong>Self-Respect Movement</strong>, arguing that untouchables were the true upholders of the original Tamil and Dravidian culture.</li>
+<li><strong>Other reform organisations</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Organisation</th>
+<th>Founder / place</th>
+<th>Year</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brahmo Samaj</td>
+<td>Raja Rammohun Roy, Calcutta</td>
+<td>1830 (Brahmo Sabha, 1828)</td>
+</tr>
+<tr>
+<td>Young Bengal</td>
+<td>Henry Louis Vivian Derozio, Hindu College, Calcutta</td>
+<td>1820s</td>
+</tr>
+<tr>
+<td>Ramakrishna Mission</td>
+<td>Swami Vivekananda, named after Ramakrishna Paramhansa</td>
+<td>1897</td>
+</tr>
+<tr>
+<td>Prarthana Samaj</td>
+<td>Bombay</td>
+<td>1867</td>
+</tr>
+<tr>
+<td>Veda Samaj</td>
+<td>Madras</td>
+<td>1864</td>
+</tr>
+<tr>
+<td>Arya Samaj</td>
+<td>Swami Dayanand Saraswati</td>
+<td>1875</td>
+</tr>
+<tr>
+<td>Aligarh movement (Muhammadan Anglo-Oriental College)</td>
+<td>Sayyid Ahmed Khan</td>
+<td>1875</td>
+</tr>
+<tr>
+<td>Singh Sabha</td>
+<td>Amritsar (1873), Lahore (1879)</td>
+<td>1873</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">Prelims angle</div><p>Match reformers with organisations and years; know the Child Marriage Restraint Act (1929), the Widow Remarriage Act (1856), sati's ban (1829), Gulamgiri, the Satyashodhak Samaj and the 1927 temple entry movement.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 7: महिलाएँ, जाति एवं सुधार</h2>
+<ul>
+<li><strong>सती और विधवाएँ</strong>:</li>
+<li><strong>राजा राममोहन राय</strong> ने कलकत्ता में <strong>ब्रह्मो सभा</strong> (बाद में ब्रह्मो समाज) की स्थापना की और <strong>सती</strong> के विरुद्ध अभियान चलाया, जिस पर <strong>1829</strong> में रोक लगी;</li>
+<li><strong>ईश्वरचंद्र विद्यासागर</strong> ने विधवा पुनर्विवाह के समर्थन में प्राचीन ग्रंथों का सहारा लिया; <strong>1856</strong> में <strong>विधवा पुनर्विवाह अधिनियम</strong> पारित हुआ;</li>
+<li><strong>वीरेशलिंगम पंतुलु</strong> ने तेलुगु-भाषी क्षेत्रों में विधवा पुनर्विवाह के लिए संगठन बनाया; <strong>स्वामी दयानंद सरस्वती</strong> के <strong>आर्य समाज</strong> (1875) ने भी इसका समर्थन किया।</li>
+<li><strong>लड़कियों की शिक्षा</strong>: विद्यासागर और अन्य ने कलकत्ता में और <strong>ज्योतिराव फुले</strong> ने बंबई प्रेसिडेंसी में लड़कियों के स्कूल खोले। <strong>भोपाल की बेगमों</strong> ने शिक्षा का समर्थन किया और अलीगढ़ में लड़कियों का स्कूल खोला; <strong>बेगम रुक़ैया सख़ावत हुसैन</strong> ने <strong>पटना</strong> और <strong>कलकत्ता</strong> में मुस्लिम लड़कियों के स्कूल खोले। <strong>पंडिता रमाबाई</strong> ने पूना में विधवाओं के लिए आश्रम बनाया, और <strong>ताराबाई शिंदे</strong> ने <strong>स्त्रीपुरुषतुलना</strong> (स्त्रियों और पुरुषों की तुलना) लिखी।</li>
+<li><strong>बाल विवाह</strong>: <strong>बाल विवाह निषेध अधिनियम, 1929</strong> ने विवाह की न्यूनतम आयु <strong>पुरुषों के लिए 18 और महिलाओं के लिए 16</strong> तय की (बाद में 21 और 18)।</li>
+<li><strong>जाति और सुधार</strong>:</li>
+<li><strong>परमहंस मंडली</strong> (बंबई, 1840) ने जाति उन्मूलन के लिए काम किया;</li>
+<li><strong>ज्योतिराव फुले</strong> (1827 से 1890) ने <strong>सत्यशोधक समाज</strong> (1873) की स्थापना की और <strong>ग़ुलामगीरी</strong> (1873) लिखी, जिसे उन्होंने ग़ुलामों की मुक्ति के लिए लड़ने वाले सभी अमेरिकियों को समर्पित किया और भारत की "निचली" जातियों की स्थिति को दासता से जोड़ा;</li>
+<li>केरल में एझवा जाति के <strong>श्री नारायण गुरु</strong> ने "मानव जाति के लिए एक जाति, एक धर्म, एक ईश्वर" का उपदेश दिया;</li>
+<li><strong>हरिदास ठाकुर</strong> के <strong>मतुआ</strong> पंथ ने बंगाल के चांडाल किसानों के बीच काम किया और ब्राह्मणीय ग्रंथों में जाति पर प्रश्न उठाए;</li>
+<li>महार परिवार में जन्मे <strong>डॉ. बी.आर. आंबेडकर</strong> (1891 से 1956) ने <strong>1927</strong> में <strong>मंदिर प्रवेश आंदोलन</strong> शुरू किया;</li>
+<li><strong>ई.वी. रामास्वामी नायकर (पेरियार)</strong> ने <strong>आत्मसम्मान आंदोलन</strong> चलाया, यह तर्क देते हुए कि अछूत ही मूल तमिल और द्रविड़ संस्कृति के सच्चे वाहक हैं।</li>
+<li><strong>अन्य सुधार संगठन</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>संगठन</th>
+<th>संस्थापक / स्थान</th>
+<th>वर्ष</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ब्रह्मो समाज</td>
+<td>राजा राममोहन राय, कलकत्ता</td>
+<td>1830 (ब्रह्मो सभा, 1828)</td>
+</tr>
+<tr>
+<td>यंग बंगाल</td>
+<td>हेनरी लुई विवियन डेरोज़ियो, हिंदू कॉलेज, कलकत्ता</td>
+<td>1820 का दशक</td>
+</tr>
+<tr>
+<td>रामकृष्ण मिशन</td>
+<td>स्वामी विवेकानंद, रामकृष्ण परमहंस के नाम पर</td>
+<td>1897</td>
+</tr>
+<tr>
+<td>प्रार्थना समाज</td>
+<td>बंबई</td>
+<td>1867</td>
+</tr>
+<tr>
+<td>वेद समाज</td>
+<td>मद्रास</td>
+<td>1864</td>
+</tr>
+<tr>
+<td>आर्य समाज</td>
+<td>स्वामी दयानंद सरस्वती</td>
+<td>1875</td>
+</tr>
+<tr>
+<td>अलीगढ़ आंदोलन (मोहम्मडन एंग्लो-ओरिएंटल कॉलेज)</td>
+<td>सैयद अहमद ख़ान</td>
+<td>1875</td>
+</tr>
+<tr>
+<td>सिंह सभा</td>
+<td>अमृतसर (1873), लाहौर (1879)</td>
+<td>1873</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>सुधारकों को संगठनों और वर्षों से मिलाएँ; बाल विवाह निषेध अधिनियम (1929), विधवा पुनर्विवाह अधिनियम (1856), सती पर रोक (1829), ग़ुलामगीरी, सत्यशोधक समाज और 1927 का मंदिर प्रवेश आंदोलन जानें।</p></div></div></section><div class="qz noprint" data-rk="his-8-our-pasts-3#7"><a class="btn pri" href="../ncert-quiz/his-8-our-pasts-3-ch07.html" data-tid="his-8-our-pasts-3-ch07"><span class="l-en">Take the chapter 7 quiz (10 questions)</span><span class="l-hi sub">अध्याय 7 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-8-our-pasts-3-ch07-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s7"><div class="l-en"><h2>Chapter 8: The Making of the National Movement: 1870s–1947</h2>
+<ul>
+<li><strong>Early associations</strong>: the <strong>Poona Sarvajanik Sabha</strong>, the <strong>Indian Association</strong> (Calcutta, 1876), the <strong>Madras Mahajan Sabha</strong> and the <strong>Bombay Presidency Association</strong>.</li>
+<li><strong>Laws that angered Indians</strong>: the <strong>Arms Act (1878)</strong> barred Indians from keeping arms; the <strong>Vernacular Press Act (1878)</strong> silenced critics; the <strong>Ilbert Bill (1883)</strong>, which would have let Indian judges try Europeans, was diluted after white opposition.</li>
+<li><strong>Indian National Congress</strong>: founded in <strong>December 1885</strong> in <strong>Bombay</strong> with 72 delegates; <strong>A.O. Hume</strong>, a retired British official, helped. Early leaders included <strong>Dadabhai Naoroji, Pherozeshah Mehta, Badruddin Tyabji, W.C. Bonnerji, Surendranath Banerji, Romesh Chandra Dutt</strong> and <strong>S. Subramania Iyer</strong>.</li>
+<li><strong>Moderates</strong> (first twenty years): demanded more Indians in government and in the civil service (with exams held in India), separation of the judiciary from the executive, and repeal of the Arms Act. <strong>Dadabhai Naoroji</strong> explained the <strong>drain of wealth</strong> from India to Britain. They worked through petitions and speeches.</li>
+<li><strong>Radicals</strong> in the 1890s: <strong>Bipin Chandra Pal, Bal Gangadhar Tilak</strong> and <strong>Lala Lajpat Rai</strong> favoured self-reliance and mass struggle; Tilak declared, "Freedom is my birthright and I shall have it."</li>
+<li><strong>Partition of Bengal (1905)</strong> by Viceroy <strong>Curzon</strong> led to the <strong>Swadeshi movement</strong>: boycott of British goods, national education, and Swadeshi enterprises. The <strong>All India Muslim League</strong> was formed at <strong>Dacca</strong> in <strong>1906</strong>; the Congress split at <strong>Surat</strong> in <strong>1907</strong>; the Council reforms of <strong>1909</strong> gave Muslims <strong>separate electorates</strong>.</li>
+<li><strong>Gandhi's early campaigns</strong>: back from South Africa in <strong>1915</strong>, he led <strong>Champaran</strong> (1917), <strong>Kheda</strong> (1918) and <strong>Ahmedabad</strong> (1918). The <strong>Rowlatt Act (1919)</strong> led to his first all-India satyagraha; on <strong>13 April 1919</strong>, General <strong>Dyer</strong> fired on a crowd at <strong>Jallianwala Bagh</strong> in Amritsar.</li>
+<li><strong>Khilafat and Non-Cooperation (1920)</strong>: Gandhi joined <strong>Mohammad Ali</strong> and <strong>Shaukat Ali</strong>'s Khilafat agitation; people boycotted schools, courts, councils and foreign cloth. Peasants, tribals and workers often went beyond Gandhi's limits (for example, <strong>Alluri Sitarama Raju</strong> in Andhra). After a crowd set fire to a police station at <strong>Chauri Chaura</strong> in <strong>February 1922</strong>, Gandhi called off the movement.</li>
+<li><strong>1922 to 1929</strong>: the <strong>Swaraj Party</strong> (C.R. Das and Motilal Nehru) contested council elections; the <strong>Simon Commission</strong> (1927) had no Indian member and was met with "Simon go back"; <strong>Bhagat Singh</strong>'s Hindustan Socialist Republican Association (1928) threw bombs in the Central Legislative Assembly (1929); he was executed in <strong>1931</strong>. The <strong>Lahore Congress (1929)</strong> under Jawaharlal Nehru resolved on <strong>Purna Swaraj</strong>, and <strong>26 January 1930</strong> was celebrated as Independence Day.</li>
+<li><strong>Dandi March (1930)</strong>: Gandhi marched from Sabarmati to Dandi to break the <strong>salt law</strong>, launching the Civil Disobedience movement.</li>
+<li><strong>Government of India Act, 1935</strong>: provincial autonomy; in <strong>1937</strong> elections the Congress formed governments in <strong>7 of 11</strong> provinces; they resigned in 1939 when Britain brought India into the Second World War without consulting Indians.</li>
+<li><strong>Quit India (8 August 1942)</strong>: Gandhi called on Indians to "do or die"; leaders were jailed. <strong>Subhas Chandra Bose</strong> led the <strong>Indian National Army</strong> (Azad Hind Fauj) from Southeast Asia.</li>
+<li><strong>Towards Partition</strong>: the Muslim League's <strong>Lahore resolution (1940)</strong> demanded independent states for Muslims in the north-west and east; the <strong>Cabinet Mission (1946)</strong> failed; the League's <strong>Direct Action Day</strong> on <strong>16 August 1946</strong> led to riots; India became independent on <strong>15 August 1947</strong>, and Pakistan was created.</li>
+<li><strong>Khan Abdul Ghaffar Khan</strong>, the "Frontier Gandhi", led the <strong>Khudai Khidmatgars</strong> among the Pathans.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>This chapter is the backbone of modern history questions: founding of the Congress (1885), the moderates' demands, the drain theory, Swadeshi (1905), the Muslim League (1906), Gandhi's early campaigns, Chauri Chaura (1922), Purna Swaraj (1929), the 1935 Act and 1937 elections, Quit India (1942) and the Lahore resolution (1940).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 8: राष्ट्रीय आंदोलन का संघटन: 1870 के दशक से 1947 तक</h2>
+<ul>
+<li><strong>शुरुआती संगठन</strong>: <strong>पूना सार्वजनिक सभा</strong>, <strong>इंडियन एसोसिएशन</strong> (कलकत्ता, 1876), <strong>मद्रास महाजन सभा</strong> और <strong>बॉम्बे प्रेसिडेंसी एसोसिएशन</strong>।</li>
+<li><strong>भारतीयों को नाराज़ करने वाले क़ानून</strong>: <strong>आर्म्स एक्ट (1878)</strong> ने भारतीयों को हथियार रखने से रोका; <strong>वर्नाक्युलर प्रेस एक्ट (1878)</strong> ने आलोचकों को चुप कराया; <strong>इल्बर्ट बिल (1883)</strong>, जिससे भारतीय न्यायाधीश यूरोपीयों पर मुक़दमा चला सकते, गोरों के विरोध के बाद कमज़ोर कर दिया गया।</li>
+<li><strong>भारतीय राष्ट्रीय कांग्रेस</strong>: <strong>दिसंबर 1885</strong> में <strong>बंबई</strong> में 72 प्रतिनिधियों के साथ स्थापित; सेवानिवृत्त ब्रिटिश अधिकारी <strong>ए.ओ. ह्यूम</strong> ने मदद की। शुरुआती नेताओं में <strong>दादाभाई नौरोजी, फ़िरोज़शाह मेहता, बदरुद्दीन तैयबजी, डब्ल्यू.सी. बनर्जी, सुरेंद्रनाथ बनर्जी, रोमेशचंद्र दत्त</strong> और <strong>एस. सुब्रमण्य अय्यर</strong> थे।</li>
+<li><strong>नरमपंथी</strong> (पहले बीस वर्ष): सरकार और सिविल सेवा में अधिक भारतीय (परीक्षाएँ भारत में हों), न्यायपालिका को कार्यपालिका से अलग करना, और आर्म्स एक्ट रद्द करने की माँग की। <strong>दादाभाई नौरोजी</strong> ने भारत से ब्रिटेन की ओर <strong>धन के निष्कासन</strong> को समझाया। वे याचिकाओं और भाषणों से काम करते थे।</li>
+<li>1890 के दशक में <strong>गरमपंथी</strong>: <strong>बिपिनचंद्र पाल, बाल गंगाधर तिलक</strong> और <strong>लाला लाजपत राय</strong> आत्मनिर्भरता और जन-संघर्ष के पक्षधर थे; तिलक ने घोषणा की, "स्वतंत्रता मेरा जन्मसिद्ध अधिकार है और मैं इसे लेकर रहूँगा।"</li>
+<li>वायसराय <strong>कर्ज़न</strong> द्वारा <strong>बंगाल विभाजन (1905)</strong> से <strong>स्वदेशी आंदोलन</strong> शुरू हुआ: ब्रिटिश माल का बहिष्कार, राष्ट्रीय शिक्षा और स्वदेशी उद्यम। <strong>1906</strong> में <strong>ढाका</strong> में <strong>अखिल भारतीय मुस्लिम लीग</strong> बनी; <strong>1907</strong> में <strong>सूरत</strong> में कांग्रेस का विभाजन हुआ; <strong>1909</strong> के परिषद सुधारों ने मुसलमानों को <strong>पृथक निर्वाचन</strong> दिया।</li>
+<li><strong>गांधी के शुरुआती अभियान</strong>: <strong>1915</strong> में दक्षिण अफ़्रीका से लौटकर उन्होंने <strong>चंपारण</strong> (1917), <strong>खेड़ा</strong> (1918) और <strong>अहमदाबाद</strong> (1918) का नेतृत्व किया। <strong>रॉलेट एक्ट (1919)</strong> के विरोध में उनका पहला अखिल भारतीय सत्याग्रह हुआ; <strong>13 अप्रैल 1919</strong> को जनरल <strong>डायर</strong> ने अमृतसर के <strong>जलियाँवाला बाग़</strong> में भीड़ पर गोली चलवाई।</li>
+<li><strong>ख़िलाफ़त और असहयोग (1920)</strong>: गांधी <strong>मोहम्मद अली</strong> और <strong>शौकत अली</strong> के ख़िलाफ़त आंदोलन से जुड़े; लोगों ने स्कूलों, अदालतों, परिषदों और विदेशी कपड़े का बहिष्कार किया। किसान, आदिवासी और मज़दूर अक्सर गांधी की सीमाओं से आगे गए (जैसे आंध्र में <strong>अल्लूरी सीताराम राजू</strong>)। <strong>फ़रवरी 1922</strong> में <strong>चौरी चौरा</strong> में भीड़ द्वारा थाना जलाने के बाद गांधी ने आंदोलन वापस ले लिया।</li>
+<li><strong>1922 से 1929</strong>: <strong>स्वराज पार्टी</strong> (सी.आर. दास और मोतीलाल नेहरू) ने परिषद चुनाव लड़े; <strong>साइमन कमीशन</strong> (1927) में कोई भारतीय सदस्य नहीं था, और उसका स्वागत "साइमन वापस जाओ" से हुआ; <strong>भगत सिंह</strong> के हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन (1928) ने केंद्रीय विधान सभा में बम फेंके (1929); उन्हें <strong>1931</strong> में फाँसी दी गई। जवाहरलाल नेहरू की अध्यक्षता में <strong>लाहौर कांग्रेस (1929)</strong> ने <strong>पूर्ण स्वराज</strong> का संकल्प लिया, और <strong>26 जनवरी 1930</strong> को स्वतंत्रता दिवस मनाया गया।</li>
+<li><strong>दांडी मार्च (1930)</strong>: गांधी ने <strong>नमक क़ानून</strong> तोड़ने के लिए साबरमती से दांडी तक यात्रा की, जिससे सविनय अवज्ञा आंदोलन शुरू हुआ।</li>
+<li><strong>भारत सरकार अधिनियम, 1935</strong>: प्रांतीय स्वायत्तता; <strong>1937</strong> के चुनावों में कांग्रेस ने <strong>11 में से 7</strong> प्रांतों में सरकारें बनाईं; 1939 में जब ब्रिटेन ने भारतीयों से पूछे बिना भारत को दूसरे विश्व युद्ध में शामिल किया, तो उन्होंने इस्तीफ़ा दे दिया।</li>
+<li><strong>भारत छोड़ो (8 अगस्त 1942)</strong>: गांधी ने "करो या मरो" का आह्वान किया; नेता जेल गए। <strong>सुभाषचंद्र बोस</strong> ने दक्षिण-पूर्व एशिया से <strong>आज़ाद हिंद फ़ौज</strong> (इंडियन नेशनल आर्मी) का नेतृत्व किया।</li>
+<li><strong>विभाजन की ओर</strong>: मुस्लिम लीग के <strong>लाहौर प्रस्ताव (1940)</strong> ने उत्तर-पश्चिम और पूर्व में मुसलमानों के लिए स्वतंत्र राज्यों की माँग की; <strong>कैबिनेट मिशन (1946)</strong> विफल रहा; <strong>16 अगस्त 1946</strong> को लीग के <strong>प्रत्यक्ष कार्रवाई दिवस</strong> से दंगे हुए; <strong>15 अगस्त 1947</strong> को भारत स्वतंत्र हुआ, और पाकिस्तान बना।</li>
+<li>"सीमांत गांधी" <strong>ख़ान अब्दुल ग़फ़्फ़ार ख़ान</strong> ने पठानों के बीच <strong>ख़ुदाई ख़िदमतगार</strong> का नेतृत्व किया।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>यह अध्याय आधुनिक इतिहास के प्रश्नों की रीढ़ है: कांग्रेस की स्थापना (1885), नरमपंथियों की माँगें, निष्कासन सिद्धांत, स्वदेशी (1905), मुस्लिम लीग (1906), गांधी के शुरुआती अभियान, चौरी चौरा (1922), पूर्ण स्वराज (1929), 1935 का अधिनियम और 1937 के चुनाव, भारत छोड़ो (1942) और लाहौर प्रस्ताव (1940)।</p></div></div></section><div class="qz noprint" data-rk="his-8-our-pasts-3#8"><a class="btn pri" href="../ncert-quiz/his-8-our-pasts-3-ch08.html" data-tid="his-8-our-pasts-3-ch08"><span class="l-en">Take the chapter 8 quiz (10 questions)</span><span class="l-hi sub">अध्याय 8 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-8-our-pasts-3-ch08-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s8"><div class="l-en"><h2>Dropped chapters worth reading: City, Crafts, Visual Arts and India after Independence</h2>
+<p>These four chapters were removed in the 2022-23 rationalisation (Colonialism and the City; Weavers, Iron Smelters and Factory Owners; The Changing World of Visual Arts; India After Independence). Their content is still asked in Prelims.</p>
+<ul>
+<li><strong>Delhi and the colonial city</strong>: <strong>Shahjahanabad</strong> was founded by Shah Jahan in <strong>1639</strong>, with the Red Fort, the <strong>Jama Masjid</strong> and <strong>Chandni Chowk</strong>, designed by his daughter <strong>Jahanara</strong>. After 1857 the British cleared large areas. <strong>Queen Victoria</strong> was proclaimed Empress of India at the <strong>Delhi Durbar of 1877</strong>. In <strong>1911</strong>, at the Durbar for <strong>King George V</strong>, the capital was shifted from Calcutta to Delhi; <strong>New Delhi</strong>, designed by <strong>Edwin Lutyens</strong> and <strong>Herbert Baker</strong>, was built over about 20 years and inaugurated in <strong>1931</strong>. Older ports such as <strong>Machlipatnam, Surat and Seringapatam</strong> declined ("de-urbanised") in the 19th century while Bombay, Calcutta and Madras grew.</li>
+<li><strong>Textile words</strong>: <strong>chintz</strong> (from chhint, a cloth with small flowers), <strong>calico</strong> (from Calicut), <strong>bandanna</strong> (from bandhna, tie-and-dye), <strong>muslin</strong> (from Mosul in Iraq), <strong>jamdani</strong> (figured cloth woven in Dacca and Lucknow), <strong>patola</strong> (woven in Surat, Ahmedabad and Patan, prized in Indonesia). Britain passed laws in the early 18th century restricting the use of printed Indian cotton. Cotton mills in Britain grew after the invention of the <strong>spinning jenny</strong> (1764) and the steam engine; the first cotton mill in India came up in <strong>Bombay</strong> in <strong>1854</strong>.</li>
+<li><strong>Iron and steel</strong>: <strong>Tipu Sultan's sword</strong> was made of <strong>wootz</strong> steel, famed for its sharp edge; the scientist <strong>Michael Faraday</strong> studied it. Iron smelting by communities such as the <strong>Agarias</strong> declined under forest laws. <strong>Jamsetji Tata</strong>'s son <strong>Dorabji Tata</strong> and the geologist <strong>Charles Weld</strong> found iron ore at Rajhara Hills; the <strong>Tata Iron and Steel Company (TISCO)</strong> began production in <strong>1912</strong> at <strong>Jamshedpur</strong> on the <strong>Subarnarekha</strong>.</li>
+<li><strong>Visual arts</strong>: European artists painted India as <strong>picturesque</strong> (<strong>Thomas Daniell</strong> and <strong>William Daniell</strong>); <strong>Company painting</strong> was done by Indian artists for British patrons; <strong>Raja Ravi Varma</strong> of Travancore painted mythological scenes in oil and set up a printing press near Bombay to produce prints; <strong>Kalighat</strong> painting grew in Calcutta; <strong>Abanindranath Tagore</strong> led the nationalist <strong>Bengal school</strong>, influenced by <strong>E.B. Havell</strong> and the Japanese artist <strong>Okakura Kakuzo</strong>.</li>
+<li><strong>Colonial architecture</strong>: <strong>neoclassical</strong> (Bombay Town Hall), <strong>neo-Gothic</strong> (Bombay Secretariat, University of Bombay, High Court; Victoria Terminus) and <strong>Indo-Saracenic</strong> (the <strong>Gateway of India</strong>, built to commemorate the 1911 visit of King George V, and the Taj Mahal Hotel).</li>
+<li><strong>India after independence</strong>: the Constitution came into force on <strong>26 January 1950</strong>; the first general election (1951–52) was held on the basis of universal adult franchise; <strong>Potti Sriramulu</strong>'s death led to <strong>Andhra</strong> state (1953) and the <strong>States Reorganisation Commission</strong> (states reorganised on linguistic lines in 1956); the <strong>Planning Commission</strong> was set up in <strong>1950</strong> and the second Five Year Plan stressed heavy industry, with steel plants like <strong>Bhilai</strong> built with Soviet help; Nehru's foreign policy of <strong>non-alignment</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Chintz, calico, bandanna, muslin, jamdani and patola; wootz steel; TISCO at Jamshedpur; the Delhi Durbars of 1877 and 1911; Lutyens and Baker; Raja Ravi Varma and Abanindranath Tagore; and the three colonial architectural styles are all asked as art-and-culture or economic-history questions.</p></div></div><div class="l-hi" lang="hi"><h2>हटाए गए अध्याय जो पढ़ने योग्य हैं: नगर, शिल्प, दृश्य कलाएँ और स्वतंत्रता के बाद का भारत</h2>
+<p>ये चार अध्याय 2022-23 के युक्तिकरण में हटा दिए गए (उपनिवेशवाद और शहर; बुनकर, लोहा बनाने वाले और फ़ैक्टरी मालिक; दृश्य कलाओं की बदलती दुनिया; आज़ादी के बाद)। इनकी सामग्री अब भी प्रारंभिक परीक्षा में पूछी जाती है।</p>
+<ul>
+<li><strong>दिल्ली और औपनिवेशिक नगर</strong>: <strong>शाहजहानाबाद</strong> की स्थापना शाहजहाँ ने <strong>1639</strong> में की, जिसमें लाल क़िला, <strong>जामा मस्जिद</strong> और उनकी बेटी <strong>जहाँआरा</strong> द्वारा बनवाया गया <strong>चाँदनी चौक</strong> था। 1857 के बाद अंग्रेज़ों ने बड़े इलाक़े साफ़ करवा दिए। <strong>1877 के दिल्ली दरबार</strong> में <strong>महारानी विक्टोरिया</strong> को भारत की साम्राज्ञी घोषित किया गया। <strong>1911</strong> में <strong>किंग जॉर्ज पंचम</strong> के दरबार में राजधानी कलकत्ता से दिल्ली लाई गई; <strong>एडविन लुटियंस</strong> और <strong>हर्बर्ट बेकर</strong> द्वारा डिज़ाइन की गई <strong>नई दिल्ली</strong> लगभग 20 वर्षों में बनी और <strong>1931</strong> में उद्घाटित हुई। 19वीं सदी में <strong>मछलीपट्टनम, सूरत और सेरिंगपटम</strong> जैसे पुराने बंदरगाह उजड़ गए ("विशहरीकरण"), जबकि बंबई, कलकत्ता और मद्रास बढ़े।</li>
+<li><strong>कपड़ों से जुड़े शब्द</strong>: <strong>शिंट्ज़</strong> (छींट, छोटे फूलों वाला कपड़ा), <strong>कैलिको</strong> (कालीकट से), <strong>बंडाना</strong> (बांधना, बांधनी रंगाई), <strong>मसलिन</strong> (इराक़ के मोसुल से), <strong>जामदानी</strong> (ढाका और लखनऊ में बुना जाने वाला बूटेदार कपड़ा), <strong>पटोला</strong> (सूरत, अहमदाबाद और पाटन में बुना, इंडोनेशिया में बहुत पसंद किया जाने वाला)। 18वीं सदी की शुरुआत में ब्रिटेन ने छपे हुए भारतीय सूती कपड़े के प्रयोग पर रोक लगाने वाले क़ानून बनाए। <strong>स्पिनिंग जेनी</strong> (1764) और भाप के इंजन के आविष्कार के बाद ब्रिटेन में सूती मिलें बढ़ीं; भारत की पहली सूती मिल <strong>1854</strong> में <strong>बंबई</strong> में लगी।</li>
+<li><strong>लोहा और इस्पात</strong>: <strong>टीपू सुल्तान की तलवार</strong> <strong>वुट्ज़</strong> इस्पात से बनी थी, जो अपनी तेज़ धार के लिए प्रसिद्ध थी; वैज्ञानिक <strong>माइकल फ़ैराडे</strong> ने इसका अध्ययन किया। वन क़ानूनों के कारण <strong>अगरिया</strong> जैसे समुदायों का लोहा गलाने का काम घटा। <strong>जमशेदजी टाटा</strong> के बेटे <strong>दोराबजी टाटा</strong> और भूवैज्ञानिक <strong>चार्ल्स वेल्ड</strong> को राजहरा पहाड़ियों में लौह अयस्क मिला; <strong>टाटा आयरन एंड स्टील कंपनी (TISCO)</strong> ने <strong>1912</strong> में <strong>सुवर्णरेखा</strong> के किनारे <strong>जमशेदपुर</strong> में उत्पादन शुरू किया।</li>
+<li><strong>दृश्य कलाएँ</strong>: यूरोपीय कलाकारों ने भारत को <strong>"पिक्चरेस्क"</strong> (मनोरम) रूप में चित्रित किया (<strong>टॉमस डेनियल</strong> और <strong>विलियम डेनियल</strong>); ब्रिटिश संरक्षकों के लिए भारतीय कलाकारों ने <strong>कंपनी चित्रकला</strong> की; त्रावणकोर के <strong>राजा रवि वर्मा</strong> ने तैलचित्रों में पौराणिक दृश्य बनाए और प्रिंट छापने के लिए बंबई के पास प्रेस लगाया; कलकत्ता में <strong>कालीघाट</strong> चित्रकला पनपी; <strong>अबनींद्रनाथ टैगोर</strong> ने राष्ट्रवादी <strong>बंगाल शैली</strong> का नेतृत्व किया, जिस पर <strong>ई.बी. हैवेल</strong> और जापानी कलाकार <strong>ओकाकुरा काकुज़ो</strong> का प्रभाव था।</li>
+<li><strong>औपनिवेशिक स्थापत्य</strong>: <strong>नवशास्त्रीय</strong> (बंबई टाउन हॉल), <strong>नव-गॉथिक</strong> (बंबई सचिवालय, बंबई विश्वविद्यालय, उच्च न्यायालय; विक्टोरिया टर्मिनस) और <strong>इंडो-सारसेनिक</strong> (1911 में किंग जॉर्ज पंचम की यात्रा की स्मृति में बना <strong>गेटवे ऑफ़ इंडिया</strong>, और ताज महल होटल)।</li>
+<li><strong>स्वतंत्रता के बाद का भारत</strong>: संविधान <strong>26 जनवरी 1950</strong> को लागू हुआ; पहला आम चुनाव (1951–52) सार्वभौमिक वयस्क मताधिकार के आधार पर हुआ; <strong>पोट्टि श्रीरामुलु</strong> की मृत्यु से <strong>आंध्र</strong> राज्य (1953) बना और <strong>राज्य पुनर्गठन आयोग</strong> आया (1956 में राज्यों का भाषाई आधार पर पुनर्गठन); <strong>1950</strong> में <strong>योजना आयोग</strong> बना और दूसरी पंचवर्षीय योजना ने भारी उद्योग पर ज़ोर दिया, जिसमें सोवियत मदद से <strong>भिलाई</strong> जैसे इस्पात संयंत्र बने; नेहरू की <strong>गुटनिरपेक्षता</strong> की विदेश नीति।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>शिंट्ज़, कैलिको, बंडाना, मसलिन, जामदानी और पटोला; वुट्ज़ इस्पात; जमशेदपुर में TISCO; 1877 और 1911 के दिल्ली दरबार; लुटियंस और बेकर; राजा रवि वर्मा और अबनींद्रनाथ टैगोर; और तीन औपनिवेशिक स्थापत्य शैलियाँ कला-संस्कृति या आर्थिक इतिहास के प्रश्नों में पूछी जाती हैं।</p></div></div></section><div class="qz noprint" data-rk="his-8-our-pasts-3#9"><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>
