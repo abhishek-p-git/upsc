@@ -86,7 +86,7 @@ Two scheduled tasks keep this site current until UPSC Prelims on **Sunday 23 May
 
 The book list and reading order live in `data/ncert/plan.json`. A book appears on the site as soon as `data/ncert/<book-id>.md` exists; until then the NCERT index shows it as "Coming soon".
 
-1. Take the next book in plan.json that has no `.md` file yet ("Read first" books of each subject come before "If time allows").
+1. Pick the next book: the first book in plan.json order with `"tier": "first"` and no `.md` file yet; only when every "Read first" book is done, the first `"tier": "more"` book without a file. Write one book per run.
 2. Confirm the chapter list of the **current NCERT edition** (rationalised 2023-24 or later) with a web search before writing. For Classes 6–8 social science, use the older editions (*Our Pasts*, *The Earth: Our Habitat* and so on) that UPSC aspirants still use, and say so in `desc`.
 3. Write `data/ncert/<book-id>.md` with front matter (`id`, `title` "Class N: Book title", `title_hi`, `desc`, `desc_hi`, `subject`) and **one `## Chapter N: <title>` section per chapter**, in book order.
    - 5–8 bullets per chapter in your own words: the chapter's argument, the key facts, dates, terms and examples UPSC can ask. Never copy the textbook's sentences.
