@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>&quot;Class 6: Our Pasts I&quot;</title><meta name="description" content="Chapter-wise short notes on all 11 chapters of Our Pasts I (rationalised 2023-24 edition). NCERT replaced this book for schools in 2024, but it is still the standard first book on ancient India for UPSC."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../ncert/index.html"><span class="l-en">NCERT notes</span><span class="l-hi">NCERT नोट्स</span></a></div><h1><span class="l-en">&quot;Class 6: Our Pasts I&quot;</span><span class="l-hi sub">&quot;कक्षा 6: हमारे अतीत I&quot;</span></h1><p class="lede"><span class="l-en">Chapter-wise short notes on all 11 chapters of Our Pasts I (rationalised 2023-24 edition). NCERT replaced this book for schools in 2024, but it is still the standard first book on ancient India for UPSC.</span><span class="l-hi sub">हमारे अतीत I (युक्तिसंगत 2023-24 संस्करण) के सभी 11 अध्यायों के अध्यायवार संक्षिप्त नोट्स। NCERT ने 2024 में स्कूलों के लिए यह पुस्तक बदल दी, पर UPSC के लिए प्राचीन भारत की यह अब भी मानक पहली पुस्तक है।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/history-ancient-medieval-01.html"><span class="l-en">Practise: History Test 02</span><span class="l-hi sub">अभ्यास: इतिहास टेस्ट 02</span></a><a class="btn pri" href="../other-questions/history-modern-01.html"><span class="l-en">Practise: History Test 01</span><span class="l-hi sub">अभ्यास: इतिहास टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: What, Where, How and When?</span><span class="l-hi">अध्याय 1: क्या, कब, कहाँ और कैसे?</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: From Hunting-Gathering to Growing Food</span><span class="l-hi">अध्याय 2: आखेट-संग्रहण से भोजन उत्पादन तक</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: In the Earliest Cities</span><span class="l-hi">अध्याय 3: आरंभिक नगर</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: What Books and Burials Tell Us</span><span class="l-hi">अध्याय 4: क्या बताती हैं हमें किताबें और कब्रें</span></a></li><li><a href="#s4"><span class="l-en">Chapter 5: Kingdoms, Kings and an Early Republic</span><span class="l-hi">अध्याय 5: राज्य, राजा और एक प्राचीन गणराज्य</span></a></li><li><a href="#s5"><span class="l-en">Chapter 6: New Questions and Ideas</span><span class="l-hi">अध्याय 6: नए प्रश्न और विचार</span></a></li><li><a href="#s6"><span class="l-en">Chapter 7: Ashoka, the Emperor Who Gave Up War</span><span class="l-hi">अध्याय 7: अशोक, एक अनोखा सम्राट जिसने युद्ध का त्याग किया</span></a></li><li><a href="#s7"><span class="l-en">Chapter 8: Vital Villages, Thriving Towns</span><span class="l-hi">अध्याय 8: खुशहाल गाँव और समृद्ध शहर</span></a></li><li><a href="#s8"><span class="l-en">Chapter 9: Traders, Kings and Pilgrims</span><span class="l-hi">अध्याय 9: व्यापारी, राजा और तीर्थयात्री</span></a></li><li><a href="#s9"><span class="l-en">Chapter 10: New Empires and Kingdoms</span><span class="l-hi">अध्याय 10: नए साम्राज्य और राज्य</span></a></li><li><a href="#s10"><span class="l-en">Chapter 11: Buildings, Paintings and Books</span><span class="l-hi">अध्याय 11: इमारतें, चित्र तथा किताबें</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: What, Where, How and When?</h2>
+<ul>
+<li>The chapter maps where early people lived:</li>
+<li>the <strong>Narmada valley</strong>, where people gathered food and hunted for hundreds of thousands of years;</li>
+<li>the <strong>Sulaiman and Kirthar hills</strong> in the north-west, where some of the earliest farming began about 8,000 years ago;</li>
+<li>the <strong>Garo hills</strong> in the north-east and the <strong>Vindhyas</strong> in central India, other early farming areas;</li>
+<li>the <strong>Indus</strong> and its tributaries, where cities grew about 4,700 years ago;</li>
+<li>the <strong>Ganga and the Son</strong>, where the kingdom of <strong>Magadha</strong> rose about 2,500 years ago.</li>
+<li>People moved across the subcontinent through mountain passes, along rivers and over the sea, which mixed languages, foods and ideas.</li>
+<li><strong>Names of the land</strong>: "India" comes from the <strong>Indus</strong> (Sindhu in Sanskrit); Iranians and Greeks who came through the north-west about 2,500 years ago called it the Hindos or Indos. "<strong>Bharata</strong>" was used in the <strong>Rigveda</strong> for a group of people in the north-west.</li>
+<li><strong>Sources</strong> of history:</li>
+<li><strong>manuscripts</strong>, written by hand on <strong>palm leaf</strong> or on the bark of the <strong>birch</strong> (bhurja) tree in the Himalaya; some were in Sanskrit, others in Prakrit (the languages of ordinary people) and Tamil;</li>
+<li><strong>inscriptions</strong>, on stone or metal, often recording a ruler's victories;</li>
+<li><strong>archaeology</strong>, the study of buildings, tools, coins, bones and other objects left behind.</li>
+<li>Writing dates: <strong>BC</strong> (before Christ) and <strong>AD</strong> (Anno Domini, "in the year of the Lord"); today many use <strong>BCE</strong> and <strong>CE</strong> instead. Dates in BCE are counted backwards.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Remember which region is linked with which early development (Narmada valley gatherers, Sulaiman-Kirthar farming, Indus cities, Ganga-Son Magadha), the origin of the names India and Bharata, and the birch-bark and palm-leaf manuscripts.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 1: क्या, कब, कहाँ और कैसे?</h2>
+<ul>
+<li>यह अध्याय बताता है कि शुरुआती लोग कहाँ रहते थे:</li>
+<li><strong>नर्मदा घाटी</strong>, जहाँ लोग लाखों वर्षों तक भोजन इकट्ठा करते और शिकार करते रहे;</li>
+<li>उत्तर-पश्चिम में <strong>सुलेमान और किरथर पहाड़ियाँ</strong>, जहाँ लगभग 8,000 वर्ष पहले सबसे शुरुआती खेती शुरू हुई;</li>
+<li>उत्तर-पूर्व में <strong>गारो पहाड़ियाँ</strong> और मध्य भारत में <strong>विंध्य</strong>, खेती के अन्य शुरुआती क्षेत्र;</li>
+<li><strong>सिंधु</strong> और उसकी सहायक नदियाँ, जहाँ लगभग 4,700 वर्ष पहले नगर बसे;</li>
+<li><strong>गंगा और सोन</strong>, जहाँ लगभग 2,500 वर्ष पहले <strong>मगध</strong> राज्य का उदय हुआ।</li>
+<li>लोग पहाड़ी दर्रों, नदियों और समुद्र के रास्ते उपमहाद्वीप में आते-जाते रहे, जिससे भाषाएँ, भोजन और विचार मिले-जुले।</li>
+<li><strong>देश के नाम</strong>: "इंडिया" <strong>सिंधु</strong> (संस्कृत में सिंधु) से आया; लगभग 2,500 वर्ष पहले उत्तर-पश्चिम से आए ईरानी और यूनानी इसे हिंदोस या इंदोस कहते थे। "<strong>भारत</strong>" नाम <strong>ऋग्वेद</strong> में उत्तर-पश्चिम के एक जन-समूह के लिए आया है।</li>
+<li>इतिहास के <strong>स्रोत</strong>:</li>
+<li><strong>पांडुलिपियाँ</strong>, जो <strong>ताड़पत्र</strong> या हिमालय के <strong>भोज</strong> (भुर्ज) वृक्ष की छाल पर हाथ से लिखी गईं; कुछ संस्कृत में, कुछ प्राकृत (आम लोगों की भाषाएँ) और तमिल में थीं;</li>
+<li><strong>अभिलेख</strong>, पत्थर या धातु पर, जो प्रायः किसी शासक की विजयों का वर्णन करते हैं;</li>
+<li><strong>पुरातत्व</strong>, यानी पीछे छूटी इमारतों, औज़ारों, सिक्कों, हड्डियों और अन्य वस्तुओं का अध्ययन।</li>
+<li>तिथियाँ लिखना: <strong>ई.पू.</strong> (ईसा पूर्व) और <strong>ई.</strong> (ईसवी, लैटिन में Anno Domini, "प्रभु के वर्ष में"); आजकल कई लोग BCE और CE लिखते हैं। ई.पू. की तिथियाँ पीछे की ओर गिनी जाती हैं।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>याद रखें कि कौन-सा क्षेत्र किस शुरुआती विकास से जुड़ा है (नर्मदा घाटी के संग्राहक, सुलेमान-किरथर में खेती, सिंधु के नगर, गंगा-सोन में मगध), इंडिया और भारत नामों का स्रोत, और भोजपत्र तथा ताड़पत्र की पांडुलिपियाँ।</p></div></div></section><div class="qz noprint" data-rk="his-6-our-pasts-1#1"><a class="btn pri" href="../ncert-quiz/his-6-our-pasts-1-ch01.html" data-tid="his-6-our-pasts-1-ch01"><span class="l-en">Take the chapter 1 quiz (10 questions)</span><span class="l-hi sub">अध्याय 1 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-6-our-pasts-1-ch01-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: From Hunting-Gathering to Growing Food</h2>
+<ul>
+<li>For most of human history people lived as <strong>hunter-gatherers</strong>. They moved often: to follow animals, to find fruit in different seasons, and because plants and water ran out.</li>
+<li><strong>Stone tools</strong>: used to cut meat and bark, dig roots, and make handles. Some sites were <strong>factory sites</strong>, where stone was shaped into tools.</li>
+<li><strong>Ages of stone</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Period</th>
+<th>Time</th>
+<th>Feature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Palaeolithic (Old Stone Age)</td>
+<td>about 2 million to 12,000 years ago</td>
+<td>hunting and gathering</td>
+</tr>
+<tr>
+<td>Mesolithic (Middle Stone Age)</td>
+<td>about 12,000 to 10,000 years ago</td>
+<td>tiny stone tools called <strong>microliths</strong></td>
+</tr>
+<tr>
+<td>Neolithic (New Stone Age)</td>
+<td>from about 10,000 years ago</td>
+<td>farming, herding, polished tools</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Sites to remember</strong>:</li>
+<li><strong>Bhimbetka</strong> (Madhya Pradesh): rock shelters with paintings of animals;</li>
+<li><strong>Hunsgi</strong> (Karnataka): a factory site where limestone was shaped;</li>
+<li><strong>Kurnool caves</strong> (Andhra Pradesh): ash showing people used <strong>fire</strong>.</li>
+<li>About <strong>12,000 years ago</strong> the climate became warmer, grasslands spread, and herds of deer, goats and cattle grew. People began to <strong>domesticate</strong> plants and animals. The first animal tamed was the wild ancestor of the <strong>dog</strong>; sheep, goats and cattle followed.</li>
+<li>Early villages and their finds:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Site</th>
+<th>Region</th>
+<th>What was found</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mehrgarh</strong></td>
+<td>near the Bolan Pass (Pakistan)</td>
+<td>one of the earliest villages; wheat, barley, sheep and goats; burials with goats</td>
+</tr>
+<tr>
+<td><strong>Burzahom</strong></td>
+<td>Kashmir</td>
+<td><strong>pit houses</strong> dug into the ground, with steps</td>
+</tr>
+<tr>
+<td><strong>Chirand</strong></td>
+<td>Bihar</td>
+<td>early farming settlement</td>
+</tr>
+<tr>
+<td><strong>Koldihwa, Mahagara</strong></td>
+<td>Uttar Pradesh</td>
+<td>evidence of rice</td>
+</tr>
+<tr>
+<td><strong>Daojali Hading</strong></td>
+<td>Assam, near the Brahmaputra</td>
+<td>stone mortars and pestles; jadeite, possibly from China</td>
+</tr>
+<tr>
+<td><strong>Hallur, Paiyampalli</strong></td>
+<td>southern India</td>
+<td>grain and animal bones</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Farmers stored grain in <strong>clay pots</strong> and baskets, wove cloth, and lived longer in one place.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>UPSC-type questions pair sites with features: Burzahom pit houses, Mehrgarh the early village near the Bolan Pass, Hunsgi the factory site, Kurnool the ash, Bhimbetka the paintings, Daojali Hading the jadeite. Know the meaning of microliths.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 2: आखेट-संग्रहण से भोजन उत्पादन तक</h2>
+<ul>
+<li>मानव इतिहास के अधिकांश समय लोग <strong>शिकारी-संग्राहक</strong> रहे। वे अक्सर जगह बदलते थे: जानवरों के पीछे जाने, अलग-अलग मौसम में फल पाने, और पौधे तथा पानी ख़त्म होने के कारण।</li>
+<li><strong>पत्थर के औज़ार</strong>: मांस और छाल काटने, जड़ें खोदने और हत्थे बनाने में प्रयुक्त। कुछ स्थल <strong>कारख़ाना स्थल</strong> थे, जहाँ पत्थर को औज़ारों में ढाला जाता था।</li>
+<li><strong>पाषाण युग</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>काल</th>
+<th>समय</th>
+<th>विशेषता</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>पुरापाषाण (पुराना पत्थर युग)</td>
+<td>लगभग 20 लाख से 12,000 वर्ष पहले</td>
+<td>शिकार और संग्रहण</td>
+</tr>
+<tr>
+<td>मध्यपाषाण (मध्य पत्थर युग)</td>
+<td>लगभग 12,000 से 10,000 वर्ष पहले</td>
+<td>छोटे पत्थर के औज़ार, <strong>माइक्रोलिथ</strong></td>
+</tr>
+<tr>
+<td>नवपाषाण (नया पत्थर युग)</td>
+<td>लगभग 10,000 वर्ष पहले से</td>
+<td>खेती, पशुपालन, पॉलिश किए औज़ार</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>याद रखने योग्य स्थल</strong>:</li>
+<li><strong>भीमबेटका</strong> (मध्य प्रदेश): जानवरों के चित्रों वाले शैलाश्रय;</li>
+<li><strong>हुँसगी</strong> (कर्नाटक): कारख़ाना स्थल जहाँ चूना पत्थर को आकार दिया गया;</li>
+<li><strong>कुरनूल गुफ़ाएँ</strong> (आंध्र प्रदेश): राख, जिससे पता चलता है कि लोग <strong>आग</strong> का प्रयोग करते थे।</li>
+<li>लगभग <strong>12,000 वर्ष पहले</strong> जलवायु गर्म हुई, घास के मैदान फैले, और हिरण, बकरी और मवेशियों के झुंड बढ़े। लोगों ने पौधों और जानवरों को <strong>पालतू</strong> बनाना शुरू किया। सबसे पहले पालतू बनाया गया जानवर <strong>कुत्ते</strong> का जंगली पूर्वज था; फिर भेड़, बकरी और मवेशी।</li>
+<li>शुरुआती गाँव और उनसे मिली चीज़ें:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>स्थल</th>
+<th>क्षेत्र</th>
+<th>क्या मिला</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>मेहरगढ़</strong></td>
+<td>बोलन दर्रे के पास (पाकिस्तान)</td>
+<td>सबसे शुरुआती गाँवों में से एक; गेहूँ, जौ, भेड़ और बकरी; बकरियों के साथ दफ़नाए गए शव</td>
+</tr>
+<tr>
+<td><strong>बुर्ज़होम</strong></td>
+<td>कश्मीर</td>
+<td>ज़मीन में खोदे गए, सीढ़ियों वाले <strong>गर्त-आवास</strong></td>
+</tr>
+<tr>
+<td><strong>चिरांद</strong></td>
+<td>बिहार</td>
+<td>शुरुआती कृषि बस्ती</td>
+</tr>
+<tr>
+<td><strong>कोल्डिहवा, महागढ़ा</strong></td>
+<td>उत्तर प्रदेश</td>
+<td>चावल के प्रमाण</td>
+</tr>
+<tr>
+<td><strong>दाओजली हेडिंग</strong></td>
+<td>असम, ब्रह्मपुत्र के पास</td>
+<td>पत्थर की ओखली-मूसल; जेडाइट, संभवतः चीन से</td>
+</tr>
+<tr>
+<td><strong>हल्लूर, पैयमपल्ली</strong></td>
+<td>दक्षिण भारत</td>
+<td>अनाज और जानवरों की हड्डियाँ</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>किसान अनाज <strong>मिट्टी के बर्तनों</strong> और टोकरियों में रखते, कपड़ा बुनते और एक जगह अधिक समय तक रहते थे।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>UPSC जैसे प्रश्न स्थलों को विशेषताओं से जोड़ते हैं: बुर्ज़होम के गर्त-आवास, बोलन दर्रे के पास शुरुआती गाँव मेहरगढ़, कारख़ाना स्थल हुँसगी, कुरनूल की राख, भीमबेटका के चित्र, दाओजली हेडिंग का जेडाइट। माइक्रोलिथ का अर्थ जानें।</p></div></div></section><div class="qz noprint" data-rk="his-6-our-pasts-1#2"><a class="btn pri" href="../ncert-quiz/his-6-our-pasts-1-ch02.html" data-tid="his-6-our-pasts-1-ch02"><span class="l-en">Take the chapter 2 quiz (10 questions)</span><span class="l-hi sub">अध्याय 2 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-6-our-pasts-1-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: In the Earliest Cities</h2>
+<ul>
+<li><strong>Harappa</strong> (in Pakistan's Punjab) was the first city of this civilisation to be found, about a hundred years ago; cities like it grew about <strong>4,700 years ago</strong>.</li>
+<li><strong>City plan</strong>: a raised <strong>citadel</strong> to the west and a larger <strong>lower town</strong> to the east; houses of <strong>baked bricks</strong> laid in an interlocking pattern; covered <strong>drains</strong> laid in straight lines.</li>
+<li><strong>Special buildings</strong>:</li>
+<li>the <strong>Great Bath</strong> at <strong>Mohenjodaro</strong>, lined with bricks and made watertight with a layer of natural tar;</li>
+<li><strong>fire altars</strong> at <strong>Kalibangan</strong> (Rajasthan) and <strong>Lothal</strong> (Gujarat);</li>
+<li><strong>storehouses</strong> (granaries) at Mohenjodaro, Harappa and Lothal.</li>
+<li><strong>Crafts</strong>: beads of <strong>carnelian</strong>, objects of <strong>faience</strong> (an artificial material), copper and bronze tools, gold jewellery, stone <strong>seals</strong> with animals and script, and cotton cloth (cotton was grown at Mehrgarh about 7,000 years ago).</li>
+<li><strong>Raw materials</strong> came from far away:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Material</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Copper</td>
+<td>Rajasthan and Oman</td>
+</tr>
+<tr>
+<td>Tin</td>
+<td>Afghanistan and Iran</td>
+</tr>
+<tr>
+<td>Gold</td>
+<td>Karnataka</td>
+</tr>
+<tr>
+<td>Precious stones</td>
+<td>Gujarat, Iran and Afghanistan</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Food</strong>: wheat, barley, pulses, peas, rice, sesame, linseed and mustard; a wooden <strong>plough</strong>; cattle, sheep, goats and buffalo.</li>
+<li><strong>Two special cities</strong>:</li>
+<li><strong>Dholavira</strong> (Khadir Beyt island, Rann of Kutch): divided into three parts, with large water reservoirs and a signboard of large letters;</li>
+<li><strong>Lothal</strong> (on a tributary of the Sabarmati near the Gulf of Khambhat): a storehouse, bead-making workshops and seals.</li>
+<li><strong>The end</strong> (about <strong>3,900 years ago</strong>): cities were abandoned. Possible reasons include rivers drying up, deforestation and floods. New settlements grew in Gujarat, Punjab, Haryana and western Uttar Pradesh.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Match site and feature: Great Bath (Mohenjodaro), fire altars (Kalibangan), dockyard and bead workshops (Lothal), water reservoirs and three-part plan (Dholavira). Know where copper, tin and gold came from.</p></div>
+<div class="callout"><div class="ct">Updates since the book</div><p>Dholavira became a UNESCO World Heritage Site in July 2021. Rakhigarhi in Haryana is among the largest Harappan sites; a 2019 DNA study of a woman's skeleton there drew wide attention.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 3: आरंभिक नगर</h2>
+<ul>
+<li><strong>हड़प्पा</strong> (पाकिस्तान के पंजाब में) इस सभ्यता का पहला खोजा गया नगर था, लगभग सौ वर्ष पहले; ऐसे नगर लगभग <strong>4,700 वर्ष पहले</strong> बसे।</li>
+<li><strong>नगर योजना</strong>: पश्चिम में ऊँचा <strong>दुर्ग</strong> (सिटाडेल) और पूर्व में बड़ा <strong>निचला नगर</strong>; एक-दूसरे में फँसाकर लगाई गई <strong>पकी ईंटों</strong> के मकान; सीधी रेखाओं में बनी ढकी हुई <strong>नालियाँ</strong>।</li>
+<li><strong>विशेष इमारतें</strong>:</li>
+<li><strong>मोहनजोदड़ो</strong> का <strong>महान स्नानागार</strong>, ईंटों से बना और प्राकृतिक तारकोल की परत से जलरोधी;</li>
+<li><strong>कालीबंगा</strong> (राजस्थान) और <strong>लोथल</strong> (गुजरात) में <strong>अग्निकुंड</strong>;</li>
+<li>मोहनजोदड़ो, हड़प्पा और लोथल में <strong>भंडारगृह</strong> (अन्नागार)।</li>
+<li><strong>शिल्प</strong>: <strong>कार्नेलियन</strong> के मनके, <strong>फ़ायंस</strong> (एक कृत्रिम पदार्थ) की वस्तुएँ, ताँबे और काँसे के औज़ार, सोने के आभूषण, जानवरों और लिपि वाली पत्थर की <strong>मुहरें</strong>, और सूती कपड़ा (मेहरगढ़ में लगभग 7,000 वर्ष पहले कपास उगाई जाती थी)।</li>
+<li><strong>कच्चा माल</strong> दूर-दूर से आता था:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>सामग्री</th>
+<th>स्रोत</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ताँबा</td>
+<td>राजस्थान और ओमान</td>
+</tr>
+<tr>
+<td>टिन</td>
+<td>अफ़ग़ानिस्तान और ईरान</td>
+</tr>
+<tr>
+<td>सोना</td>
+<td>कर्नाटक</td>
+</tr>
+<tr>
+<td>क़ीमती पत्थर</td>
+<td>गुजरात, ईरान और अफ़ग़ानिस्तान</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>भोजन</strong>: गेहूँ, जौ, दालें, मटर, चावल, तिल, अलसी और सरसों; लकड़ी का <strong>हल</strong>; मवेशी, भेड़, बकरी और भैंस।</li>
+<li><strong>दो विशेष नगर</strong>:</li>
+<li><strong>धोलावीरा</strong> (कच्छ के रण में खदिर बेट द्वीप): तीन भागों में बँटा, बड़े जलाशयों और बड़े अक्षरों वाले एक साइनबोर्ड के साथ;</li>
+<li><strong>लोथल</strong> (खंभात की खाड़ी के पास साबरमती की एक सहायक नदी पर): भंडारगृह, मनके बनाने की कार्यशालाएँ और मुहरें।</li>
+<li><strong>अंत</strong> (लगभग <strong>3,900 वर्ष पहले</strong>): नगर छोड़ दिए गए। संभावित कारणों में नदियों का सूखना, वनों की कटाई और बाढ़ शामिल हैं। नई बस्तियाँ गुजरात, पंजाब, हरियाणा और पश्चिमी उत्तर प्रदेश में बसीं।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>स्थल और विशेषता मिलाएँ: महान स्नानागार (मोहनजोदड़ो), अग्निकुंड (कालीबंगा), गोदीबाड़ा और मनका कार्यशालाएँ (लोथल), जलाशय और तीन भागों की योजना (धोलावीरा)। जानें कि ताँबा, टिन और सोना कहाँ से आते थे।</p></div>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>धोलावीरा जुलाई 2021 में यूनेस्को विश्व धरोहर स्थल बना। हरियाणा का राखीगढ़ी सबसे बड़े हड़प्पा स्थलों में है; वहाँ एक महिला के कंकाल के 2019 के DNA अध्ययन ने व्यापक ध्यान खींचा।</p></div></div></section><div class="qz noprint" data-rk="his-6-our-pasts-1#3"><a class="btn pri" href="../ncert-quiz/his-6-our-pasts-1-ch03.html" data-tid="his-6-our-pasts-1-ch03"><span class="l-en">Take the chapter 3 quiz (10 questions)</span><span class="l-hi sub">अध्याय 3 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-6-our-pasts-1-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: What Books and Burials Tell Us</h2>
+<ul>
+<li><strong>The Vedas</strong>: Rigveda, Samaveda, Yajurveda and Atharvaveda. The <strong>Rigveda</strong> (about <strong>3,500 years ago</strong>) has more than a thousand hymns, called <strong>sukta</strong>, in Vedic Sanskrit, composed by sages (rishis) and passed on orally; it was written down centuries later and printed less than 200 years ago.</li>
+<li>Hymns praise gods such as <strong>Agni</strong> (fire), <strong>Indra</strong> (a warrior god) and <strong>Soma</strong> (a plant and drink). People prayed for cattle, horses, children and long life. One hymn is a dialogue between the sage <strong>Vishvamitra</strong> and two rivers, the <strong>Beas</strong> and the <strong>Sutlej</strong>.</li>
+<li>Society: people were grouped by work and by community. The Rigveda calls opponents <strong>dasas</strong> or <strong>dasyus</strong>; the term "dasa" later came to mean slave. Leaders (<strong>rajas</strong>) did not have capitals, palaces or regular armies.</li>
+<li><strong>Megaliths</strong> ("big stones"): burial sites marked with large stones, made from about <strong>3,000 years ago</strong> in the Deccan, south India, the north-east and Kashmir. Graves held <strong>black-and-red pottery</strong>, iron tools and weapons, and sometimes horse skeletons. Some stone circles had a <strong>port-hole</strong> for later burials.</li>
+<li><strong>Brahmagiri</strong> (Karnataka): one skeleton was buried with 33 gold beads, 2 stone beads, 4 copper bangles and a conch shell, a sign of differences in status.</li>
+<li><strong>Inamgaon</strong> (on the Ghod, a tributary of the Bhima, Maharashtra; about 3,600 to 2,700 years ago):</li>
+<li>adults were buried lying straight with heads to the north;</li>
+<li>one skeleton was found in a large four-legged clay jar in the courtyard of a big house with a granary, possibly a chief's;</li>
+<li>people grew wheat, barley, rice, pulses, millets, peas and sesame.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Know the four Vedas, the Rigveda's date and language, the gods it praises, and the Vishvamitra-river dialogue. Megaliths, black-and-red ware, Brahmagiri and Inamgaon are classic Prelims material.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 4: क्या बताती हैं हमें किताबें और कब्रें</h2>
+<ul>
+<li><strong>वेद</strong>: ऋग्वेद, सामवेद, यजुर्वेद और अथर्ववेद। <strong>ऋग्वेद</strong> (लगभग <strong>3,500 वर्ष पहले</strong>) में एक हज़ार से अधिक सूक्त हैं, जिन्हें <strong>सूक्त</strong> कहते हैं; ये वैदिक संस्कृत में ऋषियों द्वारा रचे गए और मौखिक रूप से आगे बढ़े; ये सदियों बाद लिखे गए और 200 वर्ष से भी कम पहले छपे।</li>
+<li>सूक्तों में <strong>अग्नि</strong> (आग), <strong>इंद्र</strong> (योद्धा देवता) और <strong>सोम</strong> (एक पौधा और पेय) जैसे देवताओं की स्तुति है। लोग मवेशी, घोड़े, संतान और लंबी आयु के लिए प्रार्थना करते थे। एक सूक्त ऋषि <strong>विश्वामित्र</strong> और दो नदियों, <strong>ब्यास</strong> और <strong>सतलुज</strong>, के बीच संवाद है।</li>
+<li>समाज: लोग काम और समुदाय के अनुसार बँटे थे। ऋग्वेद विरोधियों को <strong>दास</strong> या <strong>दस्यु</strong> कहता है; बाद में "दास" का अर्थ ग़ुलाम हो गया। नेताओं (<strong>राजाओं</strong>) की राजधानियाँ, महल या नियमित सेनाएँ नहीं थीं।</li>
+<li><strong>महापाषाण</strong> ("बड़े पत्थर"): बड़े पत्थरों से चिह्नित कब्रें, जो लगभग <strong>3,000 वर्ष पहले</strong> से दक्कन, दक्षिण भारत, उत्तर-पूर्व और कश्मीर में बनीं। कब्रों में <strong>काले-लाल मिट्टी के बर्तन</strong>, लोहे के औज़ार और हथियार, और कभी-कभी घोड़ों के कंकाल मिले। कुछ पत्थर के घेरों में बाद में दफ़नाने के लिए एक <strong>पोर्ट-होल</strong> (छेद) था।</li>
+<li><strong>ब्रह्मगिरि</strong> (कर्नाटक): एक कंकाल के साथ सोने के 33 मनके, पत्थर के 2 मनके, ताँबे की 4 चूड़ियाँ और एक शंख मिला, जो सामाजिक स्थिति में अंतर का संकेत है।</li>
+<li><strong>इनामगाँव</strong> (भीमा की सहायक घोड नदी पर, महाराष्ट्र; लगभग 3,600 से 2,700 वर्ष पहले):</li>
+<li>वयस्कों को सीधा लिटाकर, सिर उत्तर की ओर करके दफ़नाया जाता था;</li>
+<li>एक कंकाल अन्नागार वाले एक बड़े घर के आँगन में चार पैरों वाले बड़े मिट्टी के घड़े में मिला, संभवतः किसी मुखिया का;</li>
+<li>लोग गेहूँ, जौ, चावल, दालें, बाजरा, मटर और तिल उगाते थे।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>चार वेद, ऋग्वेद की तिथि और भाषा, इसमें स्तुत देवता, और विश्वामित्र-नदी संवाद जानें। महापाषाण, काले-लाल बर्तन, ब्रह्मगिरि और इनामगाँव प्रारंभिक परीक्षा की पारंपरिक सामग्री हैं।</p></div></div></section><div class="qz noprint" data-rk="his-6-our-pasts-1#4"><a class="btn pri" href="../ncert-quiz/his-6-our-pasts-1-ch04.html" data-tid="his-6-our-pasts-1-ch04"><span class="l-en">Take the chapter 4 quiz (10 questions)</span><span class="l-hi sub">अध्याय 4 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-6-our-pasts-1-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Chapter 5: Kingdoms, Kings and an Early Republic</h2>
+<ul>
+<li>About 3,000 years ago, rajas performed big sacrifices such as the <strong>ashvamedha</strong> (horse sacrifice) to be recognised as kings.</li>
+<li><strong>Varnas</strong>: priests (<strong>brahmins</strong>), warriors (<strong>kshatriyas</strong>), traders and farmers (<strong>vaishyas</strong>), and <strong>shudras</strong> who served the others. Later Vedic texts were composed in the Ganga-Yamuna area. Some groups opposed the varna system.</li>
+<li><strong>Janapadas</strong> ("the land where the jana set its foot"): sites include <strong>Purana Qila</strong> (Delhi), <strong>Hastinapura</strong> (near Meerut) and <strong>Atranjikhera</strong> (near Etah). They are known for <strong>Painted Grey Ware</strong>.</li>
+<li><strong>Mahajanapadas</strong> (about <strong>2,500 years ago</strong>): 16 large kingdoms, many with fortified capitals and standing armies. Kings collected taxes:</li>
+<li>crops: usually <strong>one-sixth</strong>, called <strong>bhaga</strong>;</li>
+<li>also taxes from crafts, herders, hunters and traders.</li>
+<li><strong>Magadha</strong> became the most powerful. Its strengths:</li>
+<li>the <strong>Ganga</strong> and the <strong>Son</strong> for water, transport and fertile land;</li>
+<li>forests with <strong>elephants</strong> for the army;</li>
+<li><strong>iron</strong> ore for tools and weapons.
+  Rulers included <strong>Bimbisara</strong>, <strong>Ajatasattu</strong> and <strong>Mahapadma Nanda</strong>. The capital moved from <strong>Rajagriha</strong> (Rajgir) to <strong>Pataliputra</strong> (Patna).</li>
+<li><strong>Vajji</strong> (capital <strong>Vaishali</strong>): a <strong>gana</strong> or <strong>sangha</strong>, ruled by many rajas who met in assemblies. Women, dasas and kammakaras (hired workers) could not take part. Ajatasattu attacked the Vajjis. Ganas lasted about 1,500 years, until the <strong>Guptas</strong> conquered the last of them.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Know bhaga (one-sixth), Painted Grey Ware, Magadha's two capitals and four rulers, and the gana system of the Vajjis. The Buddha and Mahavira both came from ganas.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 5: राज्य, राजा और एक प्राचीन गणराज्य</h2>
+<ul>
+<li>लगभग 3,000 वर्ष पहले राजा, राजा के रूप में मान्यता पाने के लिए <strong>अश्वमेध</strong> (घोड़े का यज्ञ) जैसे बड़े यज्ञ करते थे।</li>
+<li><strong>वर्ण</strong>: पुरोहित (<strong>ब्राह्मण</strong>), योद्धा (<strong>क्षत्रिय</strong>), व्यापारी और किसान (<strong>वैश्य</strong>), और <strong>शूद्र</strong> जो दूसरों की सेवा करते थे। बाद के वैदिक ग्रंथ गंगा-यमुना क्षेत्र में रचे गए। कुछ समूहों ने वर्ण व्यवस्था का विरोध किया।</li>
+<li><strong>जनपद</strong> ("वह भूमि जहाँ जन ने पैर रखा"): स्थलों में <strong>पुराना क़िला</strong> (दिल्ली), <strong>हस्तिनापुर</strong> (मेरठ के पास) और <strong>अतरंजीखेड़ा</strong> (एटा के पास) शामिल हैं। ये <strong>चित्रित धूसर मृद्भांड</strong> (पेंटेड ग्रे वेयर) के लिए जाने जाते हैं।</li>
+<li><strong>महाजनपद</strong> (लगभग <strong>2,500 वर्ष पहले</strong>): 16 बड़े राज्य, जिनमें से कई की क़िलेबंद राजधानियाँ और स्थायी सेनाएँ थीं। राजा कर वसूलते थे:</li>
+<li>फ़सल पर: प्रायः <strong>छठा भाग</strong>, जिसे <strong>भाग</strong> कहते थे;</li>
+<li>शिल्प, चरवाहों, शिकारियों और व्यापारियों से भी कर।</li>
+<li><strong>मगध</strong> सबसे शक्तिशाली बना। इसकी ताक़त:</li>
+<li>पानी, परिवहन और उपजाऊ भूमि के लिए <strong>गंगा</strong> और <strong>सोन</strong>;</li>
+<li>सेना के लिए <strong>हाथियों</strong> वाले जंगल;</li>
+<li>औज़ारों और हथियारों के लिए <strong>लोहे</strong> की खदानें।
+  शासकों में <strong>बिंबिसार</strong>, <strong>अजातशत्रु</strong> और <strong>महापद्म नंद</strong> थे। राजधानी <strong>राजगृह</strong> (राजगीर) से <strong>पाटलिपुत्र</strong> (पटना) गई।</li>
+<li><strong>वज्जि</strong> (राजधानी <strong>वैशाली</strong>): एक <strong>गण</strong> या <strong>संघ</strong>, जिस पर कई राजा मिलकर सभाओं के ज़रिए शासन करते थे। महिलाएँ, दास और कम्मकार (मज़दूर) भाग नहीं ले सकते थे। अजातशत्रु ने वज्जियों पर हमला किया। गण लगभग 1,500 वर्ष तक चले, जब तक <strong>गुप्तों</strong> ने अंतिम गणों को नहीं जीत लिया।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>भाग (छठा हिस्सा), चित्रित धूसर मृद्भांड, मगध की दो राजधानियाँ और शासक, और वज्जियों की गण व्यवस्था जानें। बुद्ध और महावीर दोनों गणों से आए थे।</p></div></div></section><div class="qz noprint" data-rk="his-6-our-pasts-1#5"><a class="btn pri" href="../ncert-quiz/his-6-our-pasts-1-ch05.html" data-tid="his-6-our-pasts-1-ch05"><span class="l-en">Take the chapter 5 quiz (10 questions)</span><span class="l-hi sub">अध्याय 5 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-6-our-pasts-1-ch05-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s5"><div class="l-en"><h2>Chapter 6: New Questions and Ideas</h2>
+<ul>
+<li><strong>The Buddha</strong> (Siddhartha, also called Gautama), about <strong>2,500 years ago</strong>, belonged to the <strong>Sakya</strong> gana.</li>
+<li>He gained enlightenment under a peepal tree at <strong>Bodh Gaya</strong> (Bihar).</li>
+<li>He gave his first sermon at <strong>Sarnath</strong>, near Varanasi.</li>
+<li>He died at <strong>Kusinara</strong>.</li>
+<li>His teachings: life is full of suffering caused by <strong>tanha</strong> (craving); people should follow moderation, be kind, and respect life. He taught in <strong>Prakrit</strong>, the language of ordinary people, so that all could understand.</li>
+<li><strong>Upanishads</strong>: thinkers asked about life after death and whether there was something permanent. They spoke of <strong>atman</strong> (the individual soul) and <strong>brahman</strong> (the universal soul), and taught that both are one. Most were brahmin and kshatriya men; <strong>Gargi</strong>, a learned woman, took part in debates. <strong>Satyakama Jabala</strong>, son of a slave woman, became a well-known thinker.</li>
+<li><strong>Panini</strong> prepared a grammar of Sanskrit, setting out rules in short formulas.</li>
+<li><strong>Mahavira</strong> (Vardhamana), the 24th <strong>tirthankara</strong> of the Jains, was a kshatriya prince of the Lichchhavis (part of the Vajji sangha). He taught that people must not harm any living being (<strong>ahimsa</strong>) and must give up worldly life to find truth. "Jaina" comes from <strong>Jina</strong>, "conqueror". His teachings were written down about 1,500 years ago at <strong>Valabhi</strong> in Gujarat.</li>
+<li><strong>The sangha</strong>: rules for Buddhist monks and nuns were written in the <strong>Vinaya Pitaka</strong>. Children needed parents' permission, slaves their masters', employees their employers', and women their husbands' to join. Monks and nuns later lived in <strong>viharas</strong>, some in caves such as <strong>Karle</strong> in western India.</li>
+<li><strong>Ashramas</strong>, the four stages of life for men of the first three varnas: <strong>brahmacharya</strong> (student), <strong>grihastha</strong> (householder), <strong>vanaprastha</strong> (living in the forest), <strong>samnyasa</strong> (renouncing everything).</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Learn the Buddha's four places (birth in the Sakya gana at Lumbini, Bodh Gaya, Sarnath, Kusinara), Prakrit as his language, Gargi, Panini, the Vinaya Pitaka, Valabhi, and the four ashramas in order.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 6: नए प्रश्न और विचार</h2>
+<ul>
+<li><strong>बुद्ध</strong> (सिद्धार्थ, जिन्हें गौतम भी कहते हैं), लगभग <strong>2,500 वर्ष पहले</strong>, <strong>शाक्य</strong> गण से थे।</li>
+<li>उन्हें <strong>बोधगया</strong> (बिहार) में एक पीपल के पेड़ के नीचे ज्ञान प्राप्त हुआ।</li>
+<li>उन्होंने पहला उपदेश वाराणसी के पास <strong>सारनाथ</strong> में दिया।</li>
+<li><strong>कुसीनारा</strong> में उनकी मृत्यु हुई।</li>
+<li>उनकी शिक्षाएँ: जीवन दुखों से भरा है, जिनका कारण <strong>तृष्णा</strong> (लालसा) है; लोगों को संयम अपनाना चाहिए, दयालु होना चाहिए और जीवन का सम्मान करना चाहिए। उन्होंने आम लोगों की भाषा <strong>प्राकृत</strong> में उपदेश दिए, ताकि सब समझ सकें।</li>
+<li><strong>उपनिषद</strong>: विचारकों ने मृत्यु के बाद के जीवन और किसी स्थायी तत्व के बारे में प्रश्न पूछे। उन्होंने <strong>आत्मा</strong> (व्यक्तिगत आत्मा) और <strong>ब्रह्म</strong> (सार्वभौमिक आत्मा) की बात की और सिखाया कि दोनों एक हैं। अधिकांश ब्राह्मण और क्षत्रिय पुरुष थे; विदुषी <strong>गार्गी</strong> वाद-विवाद में भाग लेती थीं। दासी के पुत्र <strong>सत्यकाम जाबाल</strong> प्रसिद्ध विचारक बने।</li>
+<li><strong>पाणिनि</strong> ने संस्कृत का व्याकरण तैयार किया, जिसमें नियम संक्षिप्त सूत्रों में दिए गए।</li>
+<li>जैनों के 24वें <strong>तीर्थंकर</strong> <strong>महावीर</strong> (वर्धमान) लिच्छवियों (वज्जि संघ का भाग) के क्षत्रिय राजकुमार थे। उन्होंने सिखाया कि किसी भी जीव को कष्ट नहीं देना चाहिए (<strong>अहिंसा</strong>) और सत्य पाने के लिए सांसारिक जीवन त्यागना चाहिए। "जैन" शब्द <strong>जिन</strong> यानी "विजेता" से आया है। उनकी शिक्षाएँ लगभग 1,500 वर्ष पहले गुजरात के <strong>वलभी</strong> में लिखी गईं।</li>
+<li><strong>संघ</strong>: बौद्ध भिक्षुओं और भिक्षुणियों के नियम <strong>विनय पिटक</strong> में लिखे गए। संघ में आने के लिए बच्चों को माता-पिता की, दासों को स्वामी की, कर्मचारियों को मालिक की, और महिलाओं को पति की अनुमति चाहिए थी। भिक्षु-भिक्षुणियाँ बाद में <strong>विहारों</strong> में रहने लगे, जिनमें से कुछ पश्चिमी भारत की <strong>कार्ले</strong> जैसी गुफ़ाओं में थे।</li>
+<li><strong>आश्रम</strong>, पहले तीन वर्णों के पुरुषों के लिए जीवन की चार अवस्थाएँ: <strong>ब्रह्मचर्य</strong> (विद्यार्थी), <strong>गृहस्थ</strong>, <strong>वानप्रस्थ</strong> (वन में रहना), <strong>संन्यास</strong> (सब कुछ त्यागना)।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>बुद्ध से जुड़े चार स्थान (शाक्य गण में लुंबिनी में जन्म, बोधगया, सारनाथ, कुसीनारा), उनकी भाषा प्राकृत, गार्गी, पाणिनि, विनय पिटक, वलभी, और चार आश्रमों का क्रम याद करें।</p></div></div></section><div class="qz noprint" data-rk="his-6-our-pasts-1#6"><a class="btn pri" href="../ncert-quiz/his-6-our-pasts-1-ch06.html" data-tid="his-6-our-pasts-1-ch06"><span class="l-en">Take the chapter 6 quiz (10 questions)</span><span class="l-hi sub">अध्याय 6 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-6-our-pasts-1-ch06-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s6"><div class="l-en"><h2>Chapter 7: Ashoka, the Emperor Who Gave Up War</h2>
+<ul>
+<li><strong>Chandragupta Maurya</strong> founded the empire about <strong>2,300 years ago</strong>, helped by <strong>Chanakya</strong> (Kautilya), whose ideas are in the <strong>Arthashastra</strong>. He was followed by <strong>Bindusara</strong> and then <strong>Ashoka</strong>.</li>
+<li>Important cities:</li>
+<li><strong>Pataliputra</strong>, the capital;</li>
+<li><strong>Taxila</strong>, a gateway to the north-west and Central Asia;</li>
+<li><strong>Ujjain</strong>, on the route from north to south India.</li>
+<li><strong>Megasthenes</strong>, a Greek ambassador at Chandragupta's court, described Pataliputra and the king's grand processions.</li>
+<li>Administration: the area around Pataliputra was ruled directly; provinces were ruled from capitals such as Taxila and Ujjain; in other areas the Mauryas collected tribute, and forest peoples supplied elephants, timber, honey and wax.</li>
+<li><strong>Kalinga</strong> (coastal Odisha): Ashoka's war there caused huge loss of life. In one of his inscriptions he expressed his grief and decided to give up war.</li>
+<li><strong>Dhamma</strong>, Ashoka's message:</li>
+<li>it had no god to worship and no sacrifice;</li>
+<li>be gentle to slaves and servants, respect elders, treat all creatures with compassion;</li>
+<li>respect other religions and avoid useless rituals.
+  He appointed <strong>dhamma mahamatta</strong> officials and sent messengers to Syria, Egypt, Greece and Sri Lanka.</li>
+<li>His inscriptions were mostly in <strong>Prakrit</strong> in the <strong>Brahmi</strong> script. The <strong>lion capital</strong> of his pillar at <strong>Sarnath</strong> is India's national emblem.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Megasthenes, the Arthashastra, the three key cities, the Kalinga war, the features of dhamma, dhamma mahamattas, Brahmi script and the Sarnath lion capital are all frequent questions.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 7: अशोक, एक अनोखा सम्राट जिसने युद्ध का त्याग किया</h2>
+<ul>
+<li><strong>चंद्रगुप्त मौर्य</strong> ने लगभग <strong>2,300 वर्ष पहले</strong> साम्राज्य की स्थापना की, जिसमें <strong>चाणक्य</strong> (कौटिल्य) ने मदद की, जिनके विचार <strong>अर्थशास्त्र</strong> में हैं। उनके बाद <strong>बिंदुसार</strong> और फिर <strong>अशोक</strong> आए।</li>
+<li>महत्वपूर्ण नगर:</li>
+<li><strong>पाटलिपुत्र</strong>, राजधानी;</li>
+<li><strong>तक्षशिला</strong>, उत्तर-पश्चिम और मध्य एशिया का प्रवेश द्वार;</li>
+<li><strong>उज्जैन</strong>, उत्तर से दक्षिण भारत के मार्ग पर।</li>
+<li>चंद्रगुप्त के दरबार में यूनानी राजदूत <strong>मेगस्थनीज़</strong> ने पाटलिपुत्र और राजा की भव्य शोभायात्राओं का वर्णन किया।</li>
+<li>प्रशासन: पाटलिपुत्र के आसपास का क्षेत्र सीधे शासित था; प्रांतों पर तक्षशिला और उज्जैन जैसी राजधानियों से शासन होता था; अन्य क्षेत्रों से मौर्य नज़राना लेते थे, और वनवासी हाथी, लकड़ी, शहद और मोम देते थे।</li>
+<li><strong>कलिंग</strong> (तटीय ओडिशा): वहाँ अशोक के युद्ध में भारी जनहानि हुई। अपने एक अभिलेख में उन्होंने दुख व्यक्त किया और युद्ध त्यागने का निर्णय लिया।</li>
+<li><strong>धम्म</strong>, अशोक का संदेश:</li>
+<li>इसमें न पूजा के लिए कोई देवता था, न यज्ञ;</li>
+<li>दासों और सेवकों से नरमी, बड़ों का सम्मान, सभी प्राणियों पर दया;</li>
+<li>दूसरे धर्मों का सम्मान और व्यर्थ के अनुष्ठानों से बचना।
+  उन्होंने <strong>धम्म महामात्त</strong> नामक अधिकारी नियुक्त किए और सीरिया, मिस्र, यूनान और श्रीलंका में दूत भेजे।</li>
+<li>उनके अभिलेख अधिकतर <strong>ब्राह्मी</strong> लिपि में <strong>प्राकृत</strong> में थे। <strong>सारनाथ</strong> के उनके स्तंभ का <strong>सिंह शीर्ष</strong> भारत का राष्ट्रीय प्रतीक है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>मेगस्थनीज़, अर्थशास्त्र, तीन मुख्य नगर, कलिंग युद्ध, धम्म की विशेषताएँ, धम्म महामात्त, ब्राह्मी लिपि और सारनाथ का सिंह शीर्ष, सब बार-बार पूछे जाते हैं।</p></div></div></section><div class="qz noprint" data-rk="his-6-our-pasts-1#7"><a class="btn pri" href="../ncert-quiz/his-6-our-pasts-1-ch07.html" data-tid="his-6-our-pasts-1-ch07"><span class="l-en">Take the chapter 7 quiz (10 questions)</span><span class="l-hi sub">अध्याय 7 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-6-our-pasts-1-ch07-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s7"><div class="l-en"><h2>Chapter 8: Vital Villages, Thriving Towns</h2>
+<ul>
+<li><strong>Iron</strong> came into use about 3,000 years ago; iron ploughshares and axes helped clear forests and raise farm output. Rulers also built <strong>irrigation</strong> works such as canals, wells, tanks and artificial lakes.</li>
+<li><strong>Village society</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Region</th>
+<th>Large landowners</th>
+<th>Others</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tamil region</td>
+<td><strong>vellalar</strong></td>
+<td><strong>uzhavar</strong> (ploughmen), <strong>adimai</strong> (slaves)</td>
+</tr>
+<tr>
+<td>North</td>
+<td><strong>grama bhojaka</strong> (headman, often the largest landowner, also collected taxes)</td>
+<td><strong>grihapatis</strong> (independent farmers), <strong>dasa karmakara</strong> (landless labourers)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Sangam literature</strong> (Tamil, about 2,300 years ago) was composed and compiled in assemblies (sangams) of poets at <strong>Madurai</strong>.</li>
+<li><strong>Coins</strong>: the earliest are <strong>punch-marked</strong> coins of silver or copper, about 500 years older than the Common Era.</li>
+<li><strong>Towns</strong>: many had <strong>ring wells</strong> (rows of pottery rings used as wells or drains). Fine pottery called <strong>Northern Black Polished Ware</strong> has been found in many towns.</li>
+<li><strong>Mathura</strong>: a town at the crossroads of two routes; about 2,000 years ago it became the second capital of the Kushanas; it had Buddhist and Jain shrines and was a centre for the worship of <strong>Krishna</strong>.</li>
+<li><strong>Crafts and guilds</strong>: fine cloth was made in <strong>Varanasi</strong> in the north and <strong>Madurai</strong> in the south. Craftspersons and merchants formed associations called <strong>shrenis</strong> (guilds), which trained workers, supplied raw material and sold products; they also acted as banks.</li>
+<li><strong>Arikamedu</strong> (near Puducherry), about 2,200 to 1,900 years ago: a coastal settlement with finds from the Mediterranean, such as <strong>amphorae</strong> (jars for wine or oil), <strong>Arretine</strong> pottery from Italy and a Roman lamp.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Know vellalar, uzhavar and adimai, the grama bhojaka, punch-marked coins, NBPW, shrenis and Arikamedu's Roman finds. Mathura's two roles (Kushana capital, Krishna worship) are often tested.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 8: खुशहाल गाँव और समृद्ध शहर</h2>
+<ul>
+<li><strong>लोहे</strong> का प्रयोग लगभग 3,000 वर्ष पहले शुरू हुआ; लोहे के हल के फाल और कुल्हाड़ियों से जंगल साफ़ करने और उपज बढ़ाने में मदद मिली। शासकों ने नहरें, कुएँ, तालाब और कृत्रिम झीलें जैसे <strong>सिंचाई</strong> साधन भी बनवाए।</li>
+<li><strong>गाँव का समाज</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>क्षेत्र</th>
+<th>बड़े भू-स्वामी</th>
+<th>अन्य</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>तमिल क्षेत्र</td>
+<td><strong>वेल्लालर</strong></td>
+<td><strong>उड़वर</strong> (हलवाहे), <strong>अडिमई</strong> (दास)</td>
+</tr>
+<tr>
+<td>उत्तर</td>
+<td><strong>ग्राम भोजक</strong> (मुखिया, प्रायः सबसे बड़ा भू-स्वामी, कर भी वसूलता था)</td>
+<td><strong>गृहपति</strong> (स्वतंत्र किसान), <strong>दास कर्मकार</strong> (भूमिहीन मज़दूर)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>संगम साहित्य</strong> (तमिल, लगभग 2,300 वर्ष पहले) <strong>मदुरै</strong> में कवियों की सभाओं (संगम) में रचा और संकलित किया गया।</li>
+<li><strong>सिक्के</strong>: सबसे पुराने चाँदी या ताँबे के <strong>आहत</strong> (पंच-मार्क्ड) सिक्के हैं, जो सामान्य संवत् से लगभग 500 वर्ष पुराने हैं।</li>
+<li><strong>नगर</strong>: कई नगरों में <strong>वलय कूप</strong> थे (मिट्टी के छल्लों की पंक्तियाँ, कुओं या नालियों के रूप में)। <strong>उत्तरी काले पॉलिश वाले मृद्भांड</strong> (NBPW) कई नगरों में मिले हैं।</li>
+<li><strong>मथुरा</strong>: दो मार्गों के चौराहे पर बसा नगर; लगभग 2,000 वर्ष पहले यह कुषाणों की दूसरी राजधानी बना; यहाँ बौद्ध और जैन धर्मस्थल थे और यह <strong>कृष्ण</strong> की उपासना का केंद्र था।</li>
+<li><strong>शिल्प और श्रेणियाँ</strong>: उत्तर में <strong>वाराणसी</strong> और दक्षिण में <strong>मदुरै</strong> में बढ़िया कपड़ा बनता था। शिल्पकारों और व्यापारियों ने <strong>श्रेणी</strong> नामक संगठन बनाए, जो कारीगरों को प्रशिक्षण देते, कच्चा माल देते और माल बेचते थे; ये बैंक का काम भी करते थे।</li>
+<li><strong>अरिकामेडु</strong> (पुडुचेरी के पास), लगभग 2,200 से 1,900 वर्ष पहले: एक तटीय बस्ती, जहाँ भूमध्य सागर क्षेत्र की चीज़ें मिलीं, जैसे <strong>एम्फ़ोरा</strong> (शराब या तेल के घड़े), इटली के <strong>एरेटाइन</strong> बर्तन और एक रोमन दीपक।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>वेल्लालर, उड़वर और अडिमई, ग्राम भोजक, आहत सिक्के, NBPW, श्रेणियाँ और अरिकामेडु की रोमन वस्तुएँ जानें। मथुरा की दो भूमिकाएँ (कुषाण राजधानी, कृष्ण उपासना) अक्सर पूछी जाती हैं।</p></div></div></section><div class="qz noprint" data-rk="his-6-our-pasts-1#8"><a class="btn pri" href="../ncert-quiz/his-6-our-pasts-1-ch08.html" data-tid="his-6-our-pasts-1-ch08"><span class="l-en">Take the chapter 8 quiz (10 questions)</span><span class="l-hi sub">अध्याय 8 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-6-our-pasts-1-ch08-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s8"><div class="l-en"><h2>Chapter 9: Traders, Kings and Pilgrims</h2>
+<ul>
+<li><strong>Southern trade</strong>: pepper ("<strong>black gold</strong>" for the Romans), gold, spices and precious stones; many <strong>Roman gold coins</strong> have been found in south India. Sailors used the <strong>monsoon</strong> winds to cross the Arabian Sea.</li>
+<li><strong>Muvendar</strong>, the three chiefly families of the south:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Family</th>
+<th>Centre</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cholas</strong></td>
+<td>Puhar (Kaveripattinam)</td>
+</tr>
+<tr>
+<td><strong>Cheras</strong></td>
+<td>Muziris</td>
+</tr>
+<tr>
+<td><strong>Pandyas</strong></td>
+<td>Madurai</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Satavahanas</strong> (western India, about 2,100 years ago): the best-known ruler, <strong>Gautamiputra Shri Satakarni</strong>, is known from an inscription composed by his mother, <strong>Gautami Balashri</strong>. Satavahana rulers were called lords of the <strong>dakshinapatha</strong> (the route to the south).</li>
+<li><strong>Silk Route</strong>: the Chinese made silk from about 7,000 years ago; the route ran across Central Asia to the west. The <strong>Kushanas</strong> (about 2,000 years ago) controlled much of it; their two main centres were <strong>Peshawar</strong> and <strong>Mathura</strong>, and <strong>Taxila</strong> was in their empire. They issued gold coins used by traders.</li>
+<li><strong>Kanishka</strong> (about 1,900 years ago) organised a Buddhist council. <strong>Ashvaghosha</strong> wrote the <strong>Buddhacharita</strong>, a life of the Buddha.</li>
+<li><strong>Mahayana Buddhism</strong>: the Buddha shown in statues (made at <strong>Mathura</strong> and in <strong>Taxila</strong>/Gandhara), and belief in <strong>bodhisattvas</strong>. It spread to Central Asia, China, Korea and Japan; the older <strong>Theravada</strong> form spread to Sri Lanka, Myanmar, Thailand and Indonesia.</li>
+<li><strong>Chinese pilgrims</strong>: <strong>Faxian</strong> (about 1,600 years ago), <strong>Xuanzang</strong> (about 1,400 years ago, studied at <strong>Nalanda</strong> in Bihar) and <strong>Yijing</strong> (about 50 years after Xuanzang).</li>
+<li><strong>Bhakti</strong>: devotion to a chosen deity such as Vishnu, Shiva or Durga; the idea appears in the <strong>Bhagavad Gita</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Match the Muvendar with their centres, Kanishka with the Buddhist council, Ashvaghosha with the Buddhacharita, and the three Chinese pilgrims in time order. Know how Mahayana differs from Theravada.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 9: व्यापारी, राजा और तीर्थयात्री</h2>
+<ul>
+<li><strong>दक्षिण का व्यापार</strong>: काली मिर्च (रोमनों के लिए "<strong>काला सोना</strong>"), सोना, मसाले और क़ीमती पत्थर; दक्षिण भारत में कई <strong>रोमन सोने के सिक्के</strong> मिले हैं। नाविक अरब सागर पार करने के लिए <strong>मानसूनी</strong> हवाओं का प्रयोग करते थे।</li>
+<li><strong>मुवेंदार</strong>, दक्षिण के तीन प्रमुख परिवार:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>परिवार</th>
+<th>केंद्र</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>चोल</strong></td>
+<td>पुहार (कावेरीपट्टिनम)</td>
+</tr>
+<tr>
+<td><strong>चेर</strong></td>
+<td>मुज़िरिस</td>
+</tr>
+<tr>
+<td><strong>पांड्य</strong></td>
+<td>मदुरै</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>सातवाहन</strong> (पश्चिमी भारत, लगभग 2,100 वर्ष पहले): सबसे प्रसिद्ध शासक <strong>गौतमीपुत्र श्री सातकर्णी</strong> उनकी माता <strong>गौतमी बलश्री</strong> द्वारा रचित अभिलेख से जाने जाते हैं। सातवाहन शासकों को <strong>दक्षिणापथ</strong> (दक्षिण के मार्ग) का स्वामी कहा जाता था।</li>
+<li><strong>रेशम मार्ग</strong>: चीनी लगभग 7,000 वर्ष पहले से रेशम बनाते थे; यह मार्ग मध्य एशिया से होकर पश्चिम तक जाता था। <strong>कुषाणों</strong> (लगभग 2,000 वर्ष पहले) ने इसके बड़े भाग पर नियंत्रण रखा; उनके दो मुख्य केंद्र <strong>पेशावर</strong> और <strong>मथुरा</strong> थे, और <strong>तक्षशिला</strong> उनके साम्राज्य में था। उन्होंने व्यापारियों द्वारा प्रयुक्त सोने के सिक्के जारी किए।</li>
+<li><strong>कनिष्क</strong> (लगभग 1,900 वर्ष पहले) ने एक बौद्ध परिषद आयोजित की। <strong>अश्वघोष</strong> ने बुद्ध की जीवनी <strong>बुद्धचरित</strong> लिखी।</li>
+<li><strong>महायान बौद्ध धर्म</strong>: मूर्तियों में बुद्ध का चित्रण (<strong>मथुरा</strong> और <strong>तक्षशिला</strong>/गांधार में बनी), और <strong>बोधिसत्वों</strong> में आस्था। यह मध्य एशिया, चीन, कोरिया और जापान तक फैला; पुराना <strong>थेरवाद</strong> रूप श्रीलंका, म्यांमार, थाईलैंड और इंडोनेशिया तक फैला।</li>
+<li><strong>चीनी तीर्थयात्री</strong>: <strong>फ़ाह्यान</strong> (लगभग 1,600 वर्ष पहले), <strong>ह्वेनसांग</strong> (लगभग 1,400 वर्ष पहले, बिहार के <strong>नालंदा</strong> में पढ़ा) और <strong>इत्सिंग</strong> (ह्वेनसांग के लगभग 50 वर्ष बाद)।</li>
+<li><strong>भक्ति</strong>: विष्णु, शिव या दुर्गा जैसे किसी चुने हुए देवता के प्रति समर्पण; यह विचार <strong>भगवद्गीता</strong> में मिलता है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>मुवेंदार को उनके केंद्रों से, कनिष्क को बौद्ध परिषद से, अश्वघोष को बुद्धचरित से मिलाएँ, और तीन चीनी तीर्थयात्रियों का समय-क्रम जानें। महायान थेरवाद से कैसे अलग है, यह जानें।</p></div></div></section><div class="qz noprint" data-rk="his-6-our-pasts-1#9"><a class="btn pri" href="../ncert-quiz/his-6-our-pasts-1-ch09.html" data-tid="his-6-our-pasts-1-ch09"><span class="l-en">Take the chapter 9 quiz (10 questions)</span><span class="l-hi sub">अध्याय 9 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-6-our-pasts-1-ch09-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s9"><div class="l-en"><h2>Chapter 10: New Empires and Kingdoms</h2>
+<ul>
+<li><strong>Samudragupta</strong> (about 1,700 years ago) is known from the <strong>Prayaga prashasti</strong> by his court poet <strong>Harishena</strong>, carved on the Ashokan pillar at Allahabad (Prayagraj). It describes four kinds of treatment of rulers:</li>
+<li>in <strong>Aryavarta</strong>, nine rulers were uprooted and their lands added to the empire;</li>
+<li>in <strong>Dakshinapatha</strong>, twelve rulers surrendered and were released;</li>
+<li>neighbouring states (Assam, coastal Bengal, Nepal) paid tribute and attended his court;</li>
+<li>outlying rulers (Shakas, Kushanas and the ruler of Sri Lanka) submitted and offered daughters in marriage.</li>
+<li><strong>Chandragupta II</strong> led an expedition to western India against the Shakas; the poet <strong>Kalidasa</strong> and the astronomer <strong>Aryabhata</strong> are associated with his court.</li>
+<li><strong>Harshavardhana</strong> (about 1,400 years ago): his biography, the <strong>Harshacharita</strong>, was written by his court poet <strong>Banabhatta</strong>. He ruled from Thanesar and later Kanauj. When he tried to cross the <strong>Narmada</strong>, he was stopped by the Chalukya king <strong>Pulakeshin II</strong>. <strong>Xuanzang</strong> spent time at his court.</li>
+<li><strong>Pallavas</strong> (around <strong>Kanchipuram</strong>, down to the Kaveri delta) and <strong>Chalukyas</strong> (around <strong>Aihole</strong>, between the Krishna and Tungabhadra). Pulakeshin II is known from the <strong>Aihole prashasti</strong> by his court poet <strong>Ravikirti</strong>.</li>
+<li>Administration and officials:</li>
+<li>land revenue was the main tax; village headmen and some posts became hereditary;</li>
+<li><strong>nagara-shreshthi</strong> (chief banker or merchant of the city), <strong>sarthavaha</strong> (leader of merchant caravans), <strong>prathama-kulika</strong> (chief craftsman), <strong>kayasthas</strong> (scribes);</li>
+<li><strong>samantas</strong>, military leaders given land instead of salaries.</li>
+<li>Southern assemblies: <strong>sabha</strong> (brahmin landowners), <strong>ur</strong> (village assembly of non-brahmin landowners) and <strong>nagaram</strong> (merchants).</li>
+<li>Ordinary people: in <strong>Kalidasa's</strong> plays the king and brahmins speak Sanskrit while women and others speak Prakrit. <strong>Faxian</strong> wrote that "untouchables" had to live outside the city and strike a piece of wood to warn others of their approach.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Prashastis are favourites: Prayaga prashasti (Harishena, Samudragupta) and Aihole prashasti (Ravikirti, Pulakeshin II). Also know sabha, ur and nagaram, the four city officials, and Banabhatta's Harshacharita.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 10: नए साम्राज्य और राज्य</h2>
+<ul>
+<li><strong>समुद्रगुप्त</strong> (लगभग 1,700 वर्ष पहले) उनके दरबारी कवि <strong>हरिषेण</strong> की <strong>प्रयाग प्रशस्ति</strong> से जाने जाते हैं, जो इलाहाबाद (प्रयागराज) के अशोक स्तंभ पर खुदी है। इसमें शासकों के साथ चार तरह के व्यवहार का वर्णन है:</li>
+<li><strong>आर्यावर्त</strong> के नौ शासकों को हटाकर उनके राज्य साम्राज्य में मिलाए गए;</li>
+<li><strong>दक्षिणापथ</strong> के बारह शासकों ने आत्मसमर्पण किया और उन्हें छोड़ दिया गया;</li>
+<li>पड़ोसी राज्य (असम, तटीय बंगाल, नेपाल) नज़राना देते और दरबार में आते थे;</li>
+<li>दूर के शासकों (शक, कुषाण और श्रीलंका के शासक) ने अधीनता मानी और बेटियों का विवाह प्रस्तावित किया।</li>
+<li><strong>चंद्रगुप्त द्वितीय</strong> ने शकों के विरुद्ध पश्चिमी भारत में अभियान किया; कवि <strong>कालिदास</strong> और खगोलशास्त्री <strong>आर्यभट</strong> उनके दरबार से जुड़े हैं।</li>
+<li><strong>हर्षवर्धन</strong> (लगभग 1,400 वर्ष पहले): उनकी जीवनी <strong>हर्षचरित</strong> उनके दरबारी कवि <strong>बाणभट्ट</strong> ने लिखी। उन्होंने थानेसर और बाद में कन्नौज से शासन किया। जब उन्होंने <strong>नर्मदा</strong> पार करने की कोशिश की, तो चालुक्य राजा <strong>पुलकेशिन द्वितीय</strong> ने उन्हें रोक दिया। <strong>ह्वेनसांग</strong> उनके दरबार में रहे।</li>
+<li><strong>पल्लव</strong> (<strong>कांचीपुरम</strong> के आसपास, कावेरी डेल्टा तक) और <strong>चालुक्य</strong> (<strong>ऐहोल</strong> के आसपास, कृष्णा और तुंगभद्रा के बीच)। पुलकेशिन द्वितीय उनके दरबारी कवि <strong>रविकीर्ति</strong> की <strong>ऐहोल प्रशस्ति</strong> से जाने जाते हैं।</li>
+<li>प्रशासन और अधिकारी:</li>
+<li>भू-राजस्व मुख्य कर था; गाँव के मुखिया और कुछ पद वंशानुगत हो गए;</li>
+<li><strong>नगर-श्रेष्ठी</strong> (नगर का मुख्य बैंकर या व्यापारी), <strong>सार्थवाह</strong> (व्यापारी काफ़िलों का नेता), <strong>प्रथम-कुलिक</strong> (मुख्य शिल्पकार), <strong>कायस्थ</strong> (लिपिक);</li>
+<li><strong>सामंत</strong>, वेतन के बदले भूमि पाने वाले सैन्य नेता।</li>
+<li>दक्षिण की सभाएँ: <strong>सभा</strong> (ब्राह्मण भू-स्वामी), <strong>उर</strong> (ग़ैर-ब्राह्मण भू-स्वामियों की ग्राम सभा) और <strong>नगरम</strong> (व्यापारी)।</li>
+<li>आम लोग: <strong>कालिदास</strong> के नाटकों में राजा और ब्राह्मण संस्कृत बोलते हैं, जबकि महिलाएँ और अन्य प्राकृत बोलते हैं। <strong>फ़ाह्यान</strong> ने लिखा कि "अछूतों" को नगर के बाहर रहना पड़ता था और दूसरों को सावधान करने के लिए लकड़ी बजानी पड़ती थी।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>प्रशस्तियाँ प्रिय विषय हैं: प्रयाग प्रशस्ति (हरिषेण, समुद्रगुप्त) और ऐहोल प्रशस्ति (रविकीर्ति, पुलकेशिन द्वितीय)। सभा, उर और नगरम, नगर के चार अधिकारी, और बाणभट्ट का हर्षचरित भी जानें।</p></div></div></section><div class="qz noprint" data-rk="his-6-our-pasts-1#10"><a class="btn pri" href="../ncert-quiz/his-6-our-pasts-1-ch10.html" data-tid="his-6-our-pasts-1-ch10"><span class="l-en">Take the chapter 10 quiz (10 questions)</span><span class="l-hi sub">अध्याय 10 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-6-our-pasts-1-ch10-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s10"><div class="l-en"><h2>Chapter 11: Buildings, Paintings and Books</h2>
+<ul>
+<li><strong>Iron pillar</strong> at <strong>Mehrauli</strong> (Delhi): about 1,500 years old, 7.2 m tall and over 3 tonnes; it names a ruler called Chandra, probably of the Gupta dynasty, and has not rusted.</li>
+<li><strong>Stupas</strong> (mounds over relics of the Buddha or monks), such as <strong>Sanchi</strong> (Madhya Pradesh) and <strong>Amaravati</strong> (Andhra Pradesh): a relic casket at the centre, a path for walking around (<strong>pradakshina patha</strong>), a railing and gateways (<strong>toranas</strong>).</li>
+<li><strong>Temples</strong>:</li>
+<li>the brick temple at <strong>Bhitargaon</strong> (Uttar Pradesh), about 1,500 years old;</li>
+<li>the monolithic temples (<strong>rathas</strong>) at <strong>Mahabalipuram</strong>, each carved from a single rock, by the Pallavas;</li>
+<li>the <strong>Durga temple at Aihole</strong>, about 1,400 years old.
+  Main parts: the <strong>garbhagriha</strong> (where the deity stood), the <strong>shikhara</strong> (tower) and the <strong>mandapa</strong> (hall).</li>
+<li><strong>Paintings</strong>: the <strong>Ajanta</strong> caves (Maharashtra), Buddhist monasteries whose walls were painted with colours made from plants and minerals.</li>
+<li><strong>Books</strong>:</li>
+<li><strong>Silappadikaram</strong> by <strong>Ilango</strong> (about 1,800 years ago): the story of <strong>Kovalan</strong> and <strong>Kannagi</strong>;</li>
+<li><strong>Manimekalai</strong> by <strong>Sattanar</strong> (about 1,400 years ago): the story of the daughter of Kovalan and Madhavi;</li>
+<li><strong>Kalidasa</strong>'s works, including the <strong>Meghaduta</strong> (a cloud carries a message);</li>
+<li>the <strong>Puranas</strong>, in simple Sanskrit, meant to be heard by everyone including women and shudras; the <strong>Mahabharata</strong> and the <strong>Ramayana</strong> (by <strong>Valmiki</strong>);</li>
+<li><strong>Jataka</strong> and <strong>Panchatantra</strong> stories.</li>
+<li><strong>Science</strong>: <strong>Aryabhata</strong> wrote the <strong>Aryabhatiyam</strong>, explaining that the earth rotates on its axis and giving a scientific explanation of eclipses; Indian mathematicians developed <strong>zero</strong>. <strong>Charaka</strong> and <strong>Sushruta</strong> wrote on medicine (Ayurveda) about 2,000 years ago.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Expect matching questions: Silappadikaram (Ilango, Kovalan and Kannagi), Manimekalai (Sattanar), Aryabhatiyam, Bhitargaon brick temple, Mahabalipuram rathas, Sanchi and Amaravati stupas, and the parts of a temple and a stupa.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 11: इमारतें, चित्र तथा किताबें</h2>
+<ul>
+<li><strong>महरौली</strong> (दिल्ली) का <strong>लौह स्तंभ</strong>: लगभग 1,500 वर्ष पुराना, 7.2 मीटर ऊँचा और 3 टन से अधिक भारी; इस पर चंद्र नामक शासक का नाम है, संभवतः गुप्त वंश का, और इसमें जंग नहीं लगा।</li>
+<li><strong>स्तूप</strong> (बुद्ध या भिक्षुओं के अवशेषों पर बने टीले), जैसे <strong>साँची</strong> (मध्य प्रदेश) और <strong>अमरावती</strong> (आंध्र प्रदेश): केंद्र में अवशेष-पात्र, परिक्रमा के लिए मार्ग (<strong>प्रदक्षिणा पथ</strong>), वेदिका और प्रवेश द्वार (<strong>तोरण</strong>)।</li>
+<li><strong>मंदिर</strong>:</li>
+<li><strong>भीतरगाँव</strong> (उत्तर प्रदेश) का ईंटों का मंदिर, लगभग 1,500 वर्ष पुराना;</li>
+<li><strong>महाबलीपुरम</strong> के एकाश्म मंदिर (<strong>रथ</strong>), हर एक एक ही चट्टान से तराशा गया, पल्लवों द्वारा;</li>
+<li><strong>ऐहोल का दुर्गा मंदिर</strong>, लगभग 1,400 वर्ष पुराना।
+  मुख्य भाग: <strong>गर्भगृह</strong> (जहाँ देवता की मूर्ति होती थी), <strong>शिखर</strong> (मीनार) और <strong>मंडप</strong> (सभा भवन)।</li>
+<li><strong>चित्रकला</strong>: <strong>अजंता</strong> की गुफ़ाएँ (महाराष्ट्र), बौद्ध विहार, जिनकी दीवारों पर पौधों और खनिजों से बने रंगों से चित्र बने।</li>
+<li><strong>पुस्तकें</strong>:</li>
+<li><strong>इलांगो</strong> का <strong>सिलप्पदिकारम</strong> (लगभग 1,800 वर्ष पहले): <strong>कोवलन</strong> और <strong>कण्णगी</strong> की कहानी;</li>
+<li><strong>सत्तनार</strong> का <strong>मणिमेखलई</strong> (लगभग 1,400 वर्ष पहले): कोवलन और माधवी की बेटी की कहानी;</li>
+<li><strong>कालिदास</strong> की रचनाएँ, जिनमें <strong>मेघदूत</strong> (बादल संदेश ले जाता है) शामिल है;</li>
+<li>सरल संस्कृत में <strong>पुराण</strong>, जो महिलाओं और शूद्रों सहित सबके सुनने के लिए थे; <strong>महाभारत</strong> और <strong>रामायण</strong> (<strong>वाल्मीकि</strong> की);</li>
+<li><strong>जातक</strong> और <strong>पंचतंत्र</strong> की कहानियाँ।</li>
+<li><strong>विज्ञान</strong>: <strong>आर्यभट</strong> ने <strong>आर्यभटीयम्</strong> लिखा, जिसमें बताया कि पृथ्वी अपनी धुरी पर घूमती है और ग्रहणों की वैज्ञानिक व्याख्या की; भारतीय गणितज्ञों ने <strong>शून्य</strong> का विकास किया। <strong>चरक</strong> और <strong>सुश्रुत</strong> ने लगभग 2,000 वर्ष पहले चिकित्सा (आयुर्वेद) पर लिखा।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>मिलान वाले प्रश्न अपेक्षित हैं: सिलप्पदिकारम (इलांगो, कोवलन और कण्णगी), मणिमेखलई (सत्तनार), आर्यभटीयम्, भीतरगाँव का ईंटों का मंदिर, महाबलीपुरम के रथ, साँची और अमरावती के स्तूप, और मंदिर तथा स्तूप के भाग।</p></div></div></section><div class="qz noprint" data-rk="his-6-our-pasts-1#11"><a class="btn pri" href="../ncert-quiz/his-6-our-pasts-1-ch11.html" data-tid="his-6-our-pasts-1-ch11"><span class="l-en">Take the chapter 11 quiz (10 questions)</span><span class="l-hi sub">अध्याय 11 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/his-6-our-pasts-1-ch11-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>
