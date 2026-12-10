@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-10
+- Added CA live set for 7–9 Dec 2026 (25 questions) and its news digest. / 7–9 दिसंबर 2026 का CA लाइव सेट (25 प्रश्न) और समाचार सार जोड़ा।
+
 ### 2026-12-07
 - New: CSAT Test 02, a second full 80-question Paper II with 13 new comprehension passages, reasoning, numeracy and data interpretation, in English and Hindi. It shares no questions with Test 01. / नया: CSAT टेस्ट 02, 80 प्रश्नों का दूसरा पूरा प्रश्नपत्र II, 13 नए बोधगम्यता परिच्छेद, तर्कशक्ति, संख्यात्मकता और आँकड़ा निर्वचन के साथ, अंग्रेज़ी और हिन्दी में। इसका कोई प्रश्न टेस्ट 01 से नहीं दोहराया गया।
 - Added CA live set for 25 Nov – 6 Dec 2026 (25 questions) and its news digest. / 25 नवंबर – 6 दिसंबर 2026 का CA लाइव सेट (25 प्रश्न) और समाचार सार जोड़ा।

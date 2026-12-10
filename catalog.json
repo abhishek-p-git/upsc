@@ -1,6 +1,6 @@
 {
- "total": 1585,
- "hindi": 1585,
+ "total": 1610,
+ "hindi": 1610,
  "folders": [
   {
    "folder": "other-questions",
@@ -933,14 +933,54 @@
      "date": "2026-12-07",
      "period": "25 Nov – 6 Dec 2026",
      "digest": "ca-live-2026-12-07-digest.html"
+    },
+    {
+     "id": "ca-live-2026-12-10",
+     "title": "CA Live: 7–9 Dec 2026",
+     "title_hi": "CA लाइव: 7–9 दिसंबर 2026",
+     "desc": "CEC appointments case, anti-defection law, Swasthya Sangam, Sagarmala 2.0, RBI liquidity operations, coal auctions, PM's Prague visit, Ganga treaty expiry, trade pacts, Cyclone Kaani, the Vandalur tiger order, biochar, UCIL in the Aravallis, UN Water Conference, Roman telescope, Nipah in Telangana, TB vaccines, heritage PPP policy and the India Biennale.",
+     "desc_hi": "CEC नियुक्ति मामला, दल-बदल विरोधी कानून, स्वास्थ्य संगम, सागरमाला 2.0, RBI की तरलता कार्रवाइयाँ, कोयला नीलामी, प्रधानमंत्री की प्राग यात्रा, गंगा संधि की समाप्ति, व्यापार समझौते, चक्रवात कानी, वंडलूर बाघ आदेश, बायोचार, अरावली में UCIL, संयुक्त राष्ट्र जल सम्मेलन, रोमन दूरबीन, तेलंगाना में निपाह, टीबी टीके, विरासत PPP नीति और इंडिया बिएनाले।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Science and Technology",
+       6
+      ],
+      [
+       "Environment",
+       5
+      ],
+      [
+       "International Relations",
+       4
+      ],
+      [
+       "Places and Culture",
+       4
+      ],
+      [
+       "Polity and Governance",
+       3
+      ],
+      [
+       "Economy",
+       3
+      ]
+     ],
+     "file": "ca-live/ca-live-2026-12-10.html",
+     "date": "2026-12-10",
+     "period": "7–9 Dec 2026",
+     "digest": "ca-live-2026-12-10-digest.html"
     }
    ],
    "months": [
     {
      "key": "2026-12",
      "id": "ca-live-month-2026-12",
-     "n": 25,
-     "sets": 1,
+     "n": 50,
+     "sets": 2,
      "file": "ca-live/ca-live-month-2026-12.html"
     }
    ]
