@@ -10,6 +10,10 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-11
+- Chapter quizzes: 10 questions after every chapter of Class 11 *Indian Constitution at Work* (100) and Class 12 *Politics in India since Independence* (80), each with an answers PDF. / अध्याय क्विज़: कक्षा 11 *भारत का संविधान: सिद्धांत और व्यवहार* (100) और कक्षा 12 *स्वतंत्र भारत में राजनीति* (80) के हर अध्याय के बाद 10 प्रश्न, हर एक के साथ उत्तर PDF।
+- New: a daily task board, a "PDF" button beside every test (your answers marked right or wrong, with explanations), and a Map practice section. / नया: दैनिक टास्क बोर्ड, हर टेस्ट के पास "PDF" बटन (आपके उत्तर सही या गलत चिह्नित, व्याख्या सहित), और मानचित्र अभ्यास खंड।
+
 ### 2026-12-10
 - NCERT notes: Class 12 *Politics in India since Independence*, all 8 chapters. / NCERT नोट्स: कक्षा 12 *स्वतंत्र भारत में राजनीति*, सभी 8 अध्याय।
 - New section: NCERT chapter-wise notes. The first book is ready: Class 11 *Indian Constitution at Work*, all 10 chapters with the Prelims angle and updates since the book was printed. 33 books are planned across Polity, History, Art and Culture, Geography, Economy and Science. / नया खंड: NCERT अध्यायवार नोट्स। पहली पुस्तक तैयार: कक्षा 11 *भारत का संविधान: सिद्धांत और व्यवहार*, सभी 10 अध्याय, प्रारंभिक परीक्षा दृष्टिकोण और पुस्तक के बाद के बदलावों के साथ। राजव्यवस्था, इतिहास, कला और संस्कृति, भूगोल, अर्थव्यवस्था और विज्ञान की 33 पुस्तकें नियोजित हैं।
