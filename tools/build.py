@@ -26,6 +26,7 @@ Question tests
 
 Notes      : data/notes/<name>.md + <name>.hi.md   (front matter + markdown; see tools/notes_md.py)
 CA digests : data/ca-live/<set-id>.digest.md + .digest.hi.md
+NCERT notes: data/ncert/plan.json (book list) + data/ncert/<book-id>.md + .hi.md (one '## ' section per chapter)
 Pages      : data/pages/pyq-ncert.md, data/pages/updates.md (+ .hi.md)
 
 Run:  python3 tools/build.py
@@ -67,6 +68,7 @@ NAV = [('index.html', 'Home', 'मुख पृष्ठ', 'home'),
        ('ca-live/index.html', 'CA live', 'CA लाइव', 'live'),
        ('csat-questions/index.html', 'CSAT', 'CSAT', 'csat'),
        ('notes/index.html', 'Notes', 'नोट्स', 'notes'),
+       ('ncert/index.html', 'NCERT notes', 'NCERT नोट्स', 'ncert'),
        ('pyq-ncert.html', 'PYQ & NCERT', 'PYQ और NCERT', 'pyq'),
        ('revision.html', 'Revision', 'दोहराव', 'rev'),
        ('search.html', 'Search', 'खोज', 'search')]
@@ -421,6 +423,9 @@ def build():
                           'file': f'notes/{meta["id"]}.html', 'subject': meta.get('subject', '')})
     (nout / 'index.html').write_text(notes_index(note_list), encoding='utf-8')
 
+    # NCERT chapter-wise notes
+    ncert = build_ncert(sub_test)
+
     # standalone pages
     pdir = ROOT / 'data' / 'pages'
     pdir.mkdir(parents=True, exist_ok=True)
@@ -438,7 +443,7 @@ def build():
     (ROOT / 'mock.html').write_text(mock_page(), encoding='utf-8')
     (ROOT / 'search.html').write_text(search_page(catalog), encoding='utf-8')
     (ROOT / 'revision.html').write_text(revision_page(), encoding='utf-8')
-    (ROOT / 'index.html').write_text(home_page(catalog, note_list, live_months, updates, stats, hi_stats), encoding='utf-8')
+    (ROOT / 'index.html').write_text(home_page(catalog, note_list, live_months, updates, stats, hi_stats, ncert), encoding='utf-8')
     (ROOT / 'catalog.json').write_text(json.dumps({'total': sum(stats.values()), 'hindi': sum(hi_stats.values()),
                                                    'folders': catalog, 'notes': note_list}, ensure_ascii=False, indent=1), encoding='utf-8')
     print('TOTAL', sum(stats.values()), dict(stats), '| Hindi', sum(hi_stats.values()), dict(hi_stats), '| notes', len(note_list))
@@ -454,6 +459,78 @@ def parse_updates(md):
         elif cur is not None and line.startswith('- '):
             cur['items'].append(line[2:].strip())
     return out
+
+
+def build_ncert(sub_test):
+    """Chapter-wise NCERT notes: data/ncert/plan.json lists the books; a book is published once its .md exists."""
+    src = ROOT / 'data' / 'ncert'
+    plan_p = src / 'plan.json'
+    if not plan_p.exists():
+        return None
+    plan = json.loads(plan_p.read_text(encoding='utf-8'))
+    subjects = {x['key']: x for x in plan['subjects']}
+    out = ROOT / 'ncert'
+    out.mkdir(exist_ok=True)
+    books = []
+    for b in plan['books']:
+        b = dict(b)
+        md = src / f"{b['id']}.md"
+        b['ready'] = md.exists()
+        b['chapters'] = 0
+        if b['ready']:
+            meta, en, hi = read_md_pair(md)
+            b['chapters'] = sum(1 for line in en.split('\n') if line.startswith('## '))
+            meta.setdefault('title', f"Class {b['class']}: {b['title']}")
+            meta.setdefault('title_hi', f"कक्षा {b['class']}: {b['title_hi']}")
+            sub = subjects[b['subject']]
+            practice = ''
+            for t in sub_test.get(sub['test_subject'], [])[:2]:
+                practice += f'<a class="btn pri" href="../{t["file"]}">{bih("Practise: " + t["title"].split(":")[0], ("अभ्यास: " + t["title_hi"].split(":")[0]) if t["title_hi"] else "")}</a>'
+            crumbs = [('index.html', 'Home', 'मुख पृष्ठ'), ('ncert/index.html', 'NCERT notes', 'NCERT नोट्स')]
+            (out / f"{b['id']}.html").write_text(note_page(meta, en, hi, 1, 'ncert', crumbs, practice), encoding='utf-8')
+        books.append(b)
+    (out / 'index.html').write_text(ncert_index(plan['subjects'], books), encoding='utf-8')
+    return {'books': books, 'ready': sum(b['ready'] for b in books), 'total': len(books),
+            'chapters': sum(b['chapters'] for b in books)}
+
+
+def ncert_index(subjects, books):
+    ready = sum(b['ready'] for b in books)
+    chapters = sum(b['chapters'] for b in books)
+    body = ''
+    for sub in subjects:
+        rows = ''
+        for b in [x for x in books if x['subject'] == sub['key']]:
+            tier = bi('Read first', 'पहले पढ़ें') if b['tier'] == 'first' else bi('If time allows', 'समय हो तो')
+            if b['ready']:
+                status = (f'<span class="ds">{bi(str(b["chapters"]) + " chapters", str(b["chapters"]) + " अध्याय")}</span>')
+                act = f'<a class="btn pri" href="{b["id"]}.html"><span class="l-en">Read</span><span class="l-hi">पढ़ें</span></a>'
+                name = f'<a class="nm" href="{b["id"]}.html">{bih("Class " + str(b["class"]) + ": " + b["title"], "कक्षा " + str(b["class"]) + ": " + b["title_hi"])}</a>'
+                bub = '<span class="bub done" aria-hidden="true"></span>'
+            else:
+                status = f'<span class="ds">{bi("Coming soon", "जल्द आ रहा है")}</span>'
+                act = ''
+                name = f'<span class="nm">{bih("Class " + str(b["class"]) + ": " + b["title"], "कक्षा " + str(b["class"]) + ": " + b["title_hi"])}</span>'
+                bub = '<span class="bub" aria-hidden="true"></span>'
+            rows += (f'<div class="tr">{bub}<div>{name}<div class="ds">{tier} · {status}</div></div>'
+                     f'<div class="acts">{act}</div></div>')
+        body += f'<section class="sec"><h2>{bih(sub["name"], sub["name_hi"])}</h2><div class="tl">{rows}</div></section>'
+    lede = bi(f'Chapter-by-chapter short notes on the NCERT books that matter for Prelims. Start with the "Read first" books, then the rest. {ready} of {len(books)} books ready so far ({chapters} chapters); new books are added one subject at a time.',
+              f'प्रारंभिक परीक्षा के लिए ज़रूरी NCERT पुस्तकों के अध्यायवार संक्षिप्त नोट्स। "पहले पढ़ें" वाली पुस्तकों से शुरू करें, फिर बाक़ी। अब तक {len(books)} में से {ready} पुस्तकें तैयार ({chapters} अध्याय); नई पुस्तकें एक-एक विषय करके जोड़ी जा रही हैं।')
+    html_ = ('<main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
+             '<h1><span class="l-en">NCERT chapter-wise notes</span><span class="l-hi sub">NCERT अध्यायवार नोट्स</span></h1>'
+             f'<p class="lede">{lede}</p>'
+             '<p class="sub">' + bi('These notes are a revision aid written in our own words. Read the book itself first: free PDFs are on ncert.nic.in (links on the PYQ & NCERT page).',
+                                    'ये नोट्स दोहराव के लिए अपने शब्दों में लिखे गए हैं। पहले पुस्तक स्वयं पढ़ें: मुफ़्त PDF ncert.nic.in पर हैं (लिंक PYQ और NCERT पृष्ठ पर)।') + '</p>'
+             + body + '</main>')
+    return shell('NCERT chapter-wise notes', html_, depth=1, active='ncert')
+
+
+def ncert_line(ncert):
+    if not ncert:
+        return ''
+    return (f'<p class="sub" style="margin-top:12px"><a href="ncert/index.html"><b>{bi("NCERT chapter-wise notes", "NCERT अध्यायवार नोट्स")}</b></a> · '
+            + bi(f'{ncert["ready"]} of {ncert["total"]} books ready, {ncert["chapters"]} chapters', f'{ncert["total"]} में से {ncert["ready"]} पुस्तकें तैयार, {ncert["chapters"]} अध्याय') + '</p>')
 
 
 GROUP_HI = {'GS Paper I': 'सामान्य अध्ययन प्रश्नपत्र I', 'Current affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT (प्रश्नपत्र II)'}
@@ -516,7 +593,7 @@ def revision_page():
                  scripts='<script src="assets/bank.js"></script><script>' + tool_js('engine.js') + '</script><script>' + tool_js('revision.js') + '</script>')
 
 
-def home_page(catalog, note_list, months, updates, stats, hi_stats):
+def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
     total = sum(stats.values())
     by = {c['kind']: c for c in catalog}
     notes_by_subject = {n['subject']: n['file'] for n in note_list if n['subject']}
@@ -609,6 +686,7 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats):
   <h2>{bih('Short notes and mind maps', 'संक्षिप्त नोट्स और माइंड मैप')}</h2>
   <p class="sub">{bi('Read a subject, then test it. Every page has tables, mind maps and the facts UPSC keeps asking about.', 'विषय पढ़ें, फिर उसका टेस्ट दें। हर पृष्ठ में तालिकाएँ, माइंड मैप और वे तथ्य हैं जो UPSC बार-बार पूछता है।')}</p>
   <div class="nl">{nl}</div>
+  {ncert_line(ncert)}
 </section>
 
 <section class="sec cols2">

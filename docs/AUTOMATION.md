@@ -81,3 +81,16 @@ Two scheduled tasks keep this site current until UPSC Prelims on **Sunday 23 May
    ```
 5. Build, smoke-test the changed pages and `updates.html`, commit with the message `Weekly fact check: YYYY-MM-DD`, and push.
 6. Report what you checked, what changed, and anything that needs the owner's judgement.
+
+## 3. NCERT chapter-wise notes (one book at a time)
+
+The book list and reading order live in `data/ncert/plan.json`. A book appears on the site as soon as `data/ncert/<book-id>.md` exists; until then the NCERT index shows it as "Coming soon".
+
+1. Take the next book in plan.json that has no `.md` file yet ("Read first" books of each subject come before "If time allows").
+2. Confirm the chapter list of the **current NCERT edition** (rationalised 2023-24 or later) with a web search before writing. For Classes 6–8 social science, use the older editions (*Our Pasts*, *The Earth: Our Habitat* and so on) that UPSC aspirants still use, and say so in `desc`.
+3. Write `data/ncert/<book-id>.md` with front matter (`id`, `title` "Class N: Book title", `title_hi`, `desc`, `desc_hi`, `subject`) and **one `## Chapter N: <title>` section per chapter**, in book order.
+   - 5–8 bullets per chapter in your own words: the chapter's argument, the key facts, dates, terms and examples UPSC can ask. Never copy the textbook's sentences.
+   - Use a table, `flow` or `mindmap` block where it helps comparison or recall.
+   - End each chapter with a ```` ```box Prelims angle ```` block (what UPSC asks, common traps) and, where facts have changed since the book was printed, a ```` ```box Updates since the book ```` block. Verify every update with a web search.
+4. Write `data/ncert/<book-id>.hi.md` with the **same number of `## ` sections in the same order** ("## अध्याय N: …"), same tables and boxes, translated faithfully (the build fails if section counts differ).
+5. `python3 tools/build.py`, smoke-test `ncert/index.html` and the new page, log the book in `data/pages/updates.md`, commit "NCERT notes: Class N <book title>" and push.

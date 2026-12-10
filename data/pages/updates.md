@@ -11,6 +11,7 @@ How to read this page: each entry is dated (Indian time). "Weekly fact check" en
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
 ### 2026-12-10
+- New section: NCERT chapter-wise notes. The first book is ready: Class 11 *Indian Constitution at Work*, all 10 chapters with the Prelims angle and updates since the book was printed. 33 books are planned across Polity, History, Art and Culture, Geography, Economy and Science. / नया खंड: NCERT अध्यायवार नोट्स। पहली पुस्तक तैयार: कक्षा 11 *भारत का संविधान: सिद्धांत और व्यवहार*, सभी 10 अध्याय, प्रारंभिक परीक्षा दृष्टिकोण और पुस्तक के बाद के बदलावों के साथ। राजव्यवस्था, इतिहास, कला और संस्कृति, भूगोल, अर्थव्यवस्था और विज्ञान की 33 पुस्तकें नियोजित हैं।
 - Added CA live set for 7–9 Dec 2026 (25 questions) and its news digest. / 7–9 दिसंबर 2026 का CA लाइव सेट (25 प्रश्न) और समाचार सार जोड़ा।
 
 ### 2026-12-07

@@ -1,0 +1,306 @@
+{
+ "subjects": [
+  {
+   "key": "pol",
+   "name": "Polity",
+   "name_hi": "राजव्यवस्था",
+   "test_subject": "Polity"
+  },
+  {
+   "key": "his",
+   "name": "History",
+   "name_hi": "इतिहास",
+   "test_subject": "History"
+  },
+  {
+   "key": "art",
+   "name": "Art and culture",
+   "name_hi": "कला और संस्कृति",
+   "test_subject": "Art & Culture"
+  },
+  {
+   "key": "geo",
+   "name": "Geography",
+   "name_hi": "भूगोल",
+   "test_subject": "Geography"
+  },
+  {
+   "key": "eco",
+   "name": "Economy",
+   "name_hi": "अर्थव्यवस्था",
+   "test_subject": "Economy"
+  },
+  {
+   "key": "sci",
+   "name": "Science and environment",
+   "name_hi": "विज्ञान और पर्यावरण",
+   "test_subject": "Science & Technology"
+  }
+ ],
+ "books": [
+  {
+   "subject": "pol",
+   "id": "pol-11-constitution-at-work",
+   "class": 11,
+   "title": "Indian Constitution at Work",
+   "title_hi": "भारत का संविधान: सिद्धांत और व्यवहार",
+   "tier": "first"
+  },
+  {
+   "subject": "pol",
+   "id": "pol-12-politics-since-independence",
+   "class": 12,
+   "title": "Politics in India since Independence",
+   "title_hi": "स्वतंत्र भारत में राजनीति",
+   "tier": "first"
+  },
+  {
+   "subject": "pol",
+   "id": "pol-9-democratic-politics-1",
+   "class": 9,
+   "title": "Democratic Politics I",
+   "title_hi": "लोकतांत्रिक राजनीति भाग 1",
+   "tier": "more"
+  },
+  {
+   "subject": "pol",
+   "id": "pol-10-democratic-politics-2",
+   "class": 10,
+   "title": "Democratic Politics II",
+   "title_hi": "लोकतांत्रिक राजनीति भाग 2",
+   "tier": "more"
+  },
+  {
+   "subject": "pol",
+   "id": "pol-11-political-theory",
+   "class": 11,
+   "title": "Political Theory",
+   "title_hi": "राजनीतिक सिद्धांत",
+   "tier": "more"
+  },
+  {
+   "subject": "pol",
+   "id": "pol-12-contemporary-world-politics",
+   "class": 12,
+   "title": "Contemporary World Politics",
+   "title_hi": "समकालीन विश्व राजनीति",
+   "tier": "more"
+  },
+  {
+   "subject": "his",
+   "id": "his-6-our-pasts-1",
+   "class": 6,
+   "title": "Our Pasts I",
+   "title_hi": "हमारे अतीत I",
+   "tier": "first"
+  },
+  {
+   "subject": "his",
+   "id": "his-7-our-pasts-2",
+   "class": 7,
+   "title": "Our Pasts II",
+   "title_hi": "हमारे अतीत II",
+   "tier": "first"
+  },
+  {
+   "subject": "his",
+   "id": "his-8-our-pasts-3",
+   "class": 8,
+   "title": "Our Pasts III",
+   "title_hi": "हमारे अतीत III",
+   "tier": "first"
+  },
+  {
+   "subject": "his",
+   "id": "his-12-themes-indian-history-1",
+   "class": 12,
+   "title": "Themes in Indian History I",
+   "title_hi": "भारतीय इतिहास के कुछ विषय I",
+   "tier": "first"
+  },
+  {
+   "subject": "his",
+   "id": "his-12-themes-indian-history-2",
+   "class": 12,
+   "title": "Themes in Indian History II",
+   "title_hi": "भारतीय इतिहास के कुछ विषय II",
+   "tier": "first"
+  },
+  {
+   "subject": "his",
+   "id": "his-12-themes-indian-history-3",
+   "class": 12,
+   "title": "Themes in Indian History III",
+   "title_hi": "भारतीय इतिहास के कुछ विषय III",
+   "tier": "first"
+  },
+  {
+   "subject": "his",
+   "id": "his-9-india-contemporary-world-1",
+   "class": 9,
+   "title": "India and the Contemporary World I",
+   "title_hi": "भारत और समकालीन विश्व I",
+   "tier": "more"
+  },
+  {
+   "subject": "his",
+   "id": "his-10-india-contemporary-world-2",
+   "class": 10,
+   "title": "India and the Contemporary World II",
+   "title_hi": "भारत और समकालीन विश्व II",
+   "tier": "more"
+  },
+  {
+   "subject": "his",
+   "id": "his-11-themes-world-history",
+   "class": 11,
+   "title": "Themes in World History",
+   "title_hi": "विश्व इतिहास के कुछ विषय",
+   "tier": "more"
+  },
+  {
+   "subject": "art",
+   "id": "art-11-introduction-indian-art",
+   "class": 11,
+   "title": "An Introduction to Indian Art, Part I",
+   "title_hi": "भारतीय कला का परिचय, भाग 1",
+   "tier": "first"
+  },
+  {
+   "subject": "geo",
+   "id": "geo-11-physical-geography",
+   "class": 11,
+   "title": "Fundamentals of Physical Geography",
+   "title_hi": "भौतिक भूगोल के मूल सिद्धांत",
+   "tier": "first"
+  },
+  {
+   "subject": "geo",
+   "id": "geo-11-india-physical-environment",
+   "class": 11,
+   "title": "India: Physical Environment",
+   "title_hi": "भारत: भौतिक पर्यावरण",
+   "tier": "first"
+  },
+  {
+   "subject": "geo",
+   "id": "geo-12-human-geography",
+   "class": 12,
+   "title": "Fundamentals of Human Geography",
+   "title_hi": "मानव भूगोल के मूल सिद्धांत",
+   "tier": "first"
+  },
+  {
+   "subject": "geo",
+   "id": "geo-12-india-people-economy",
+   "class": 12,
+   "title": "India: People and Economy",
+   "title_hi": "भारत: लोग और अर्थव्यवस्था",
+   "tier": "first"
+  },
+  {
+   "subject": "geo",
+   "id": "geo-6-earth-our-habitat",
+   "class": 6,
+   "title": "The Earth: Our Habitat",
+   "title_hi": "पृथ्वी: हमारा आवास",
+   "tier": "more"
+  },
+  {
+   "subject": "geo",
+   "id": "geo-7-our-environment",
+   "class": 7,
+   "title": "Our Environment",
+   "title_hi": "हमारा पर्यावरण",
+   "tier": "more"
+  },
+  {
+   "subject": "geo",
+   "id": "geo-8-resources-development",
+   "class": 8,
+   "title": "Resources and Development",
+   "title_hi": "संसाधन एवं विकास",
+   "tier": "more"
+  },
+  {
+   "subject": "geo",
+   "id": "geo-9-contemporary-india-1",
+   "class": 9,
+   "title": "Contemporary India I",
+   "title_hi": "समकालीन भारत 1",
+   "tier": "more"
+  },
+  {
+   "subject": "geo",
+   "id": "geo-10-contemporary-india-2",
+   "class": 10,
+   "title": "Contemporary India II",
+   "title_hi": "समकालीन भारत 2",
+   "tier": "more"
+  },
+  {
+   "subject": "eco",
+   "id": "eco-12-macroeconomics",
+   "class": 12,
+   "title": "Introductory Macroeconomics",
+   "title_hi": "समष्टि अर्थशास्त्र: एक परिचय",
+   "tier": "first"
+  },
+  {
+   "subject": "eco",
+   "id": "eco-11-indian-economic-development",
+   "class": 11,
+   "title": "Indian Economic Development",
+   "title_hi": "भारतीय अर्थव्यवस्था का विकास",
+   "tier": "first"
+  },
+  {
+   "subject": "eco",
+   "id": "eco-9-economics",
+   "class": 9,
+   "title": "Economics",
+   "title_hi": "अर्थशास्त्र",
+   "tier": "more"
+  },
+  {
+   "subject": "eco",
+   "id": "eco-10-understanding-economic-development",
+   "class": 10,
+   "title": "Understanding Economic Development",
+   "title_hi": "आर्थिक विकास की समझ",
+   "tier": "more"
+  },
+  {
+   "subject": "sci",
+   "id": "sci-12-biology-selected",
+   "class": 12,
+   "title": "Biology (health, biotechnology and ecology chapters)",
+   "title_hi": "जीव विज्ञान (स्वास्थ्य, जैव प्रौद्योगिकी और पारिस्थितिकी अध्याय)",
+   "tier": "first"
+  },
+  {
+   "subject": "sci",
+   "id": "sci-10-science",
+   "class": 10,
+   "title": "Science",
+   "title_hi": "विज्ञान",
+   "tier": "first"
+  },
+  {
+   "subject": "sci",
+   "id": "sci-9-science",
+   "class": 9,
+   "title": "Science",
+   "title_hi": "विज्ञान",
+   "tier": "more"
+  },
+  {
+   "subject": "sci",
+   "id": "sci-8-science",
+   "class": 8,
+   "title": "Science",
+   "title_hi": "विज्ञान",
+   "tier": "more"
+  }
+ ]
+}
