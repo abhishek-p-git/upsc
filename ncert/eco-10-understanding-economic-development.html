@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>&quot;Class 10: Understanding Economic Development&quot;</title><meta name="description" content="Chapter-wise short notes on all 4 chapters (development, sectors of the economy, money and credit, globalisation), plus the dropped chapter Consumer Rights, with updates such as India entering the high human development category (HDR 2026) and the World Bank&#x27;s income groups for 2026-27."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../ncert/index.html"><span class="l-en">NCERT notes</span><span class="l-hi">NCERT नोट्स</span></a></div><h1><span class="l-en">&quot;Class 10: Understanding Economic Development&quot;</span><span class="l-hi sub">&quot;कक्षा 10: आर्थिक विकास की समझ&quot;</span></h1><p class="lede"><span class="l-en">Chapter-wise short notes on all 4 chapters (development, sectors of the economy, money and credit, globalisation), plus the dropped chapter Consumer Rights, with updates such as India entering the high human development category (HDR 2026) and the World Bank&#x27;s income groups for 2026-27.</span><span class="l-hi sub">सभी 4 अध्यायों (विकास, अर्थव्यवस्था के क्षेत्रक, मुद्रा और साख, वैश्वीकरण) और हटाए गए अध्याय उपभोक्ता अधिकार के अध्यायवार संक्षिप्त नोट्स, भारत के उच्च मानव विकास श्रेणी में पहुँचने (HDR 2026) और 2026-27 के लिए विश्व बैंक के आय समूहों जैसे अद्यतनों के साथ।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/economy-01.html"><span class="l-en">Practise: Economy Test 01</span><span class="l-hi sub">अभ्यास: अर्थव्यवस्था टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: Development</span><span class="l-hi">अध्याय 1: विकास</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: Sectors of the Indian Economy</span><span class="l-hi">अध्याय 2: भारतीय अर्थव्यवस्था के क्षेत्रक</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: Money and Credit</span><span class="l-hi">अध्याय 3: मुद्रा और साख</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: Globalisation and the Indian Economy</span><span class="l-hi">अध्याय 4: वैश्वीकरण और भारतीय अर्थव्यवस्था</span></a></li><li><a href="#s4"><span class="l-en">Dropped chapter worth reading: Consumer Rights</span><span class="l-hi">हटाया गया अध्याय जो पढ़ने योग्य है: उपभोक्ता अधिकार</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: Development</h2>
+<ul>
+<li><strong>Different people, different goals</strong>: people seek different things from development; a landless rural labourer wants more days of work and better wages, a prosperous farmer wants higher support prices, and a girl from a rich urban family wants the same freedom as her brother.</li>
+<li>development goals can conflict: a dam may give electricity to industry but submerge the land of tribal people;</li>
+<li>people also seek <strong>non-material</strong> goals: equal treatment, freedom, security, respect, and a safe working environment.</li>
+<li><strong>Income and other goals</strong>: income is important, but people also want <strong>equal treatment</strong>, <strong>freedom</strong>, <strong>security</strong> and <strong>respect</strong>.</li>
+<li><strong>National development</strong>: countries are compared by <strong>average income</strong> (per capita income) — total national income divided by total population.</li>
+<li>the <strong>World Bank</strong> uses per capita income to classify countries into <strong>low income</strong>, <strong>lower middle income</strong>, <strong>upper middle income</strong> and <strong>high income</strong>; India is a <strong>lower middle income</strong> country;</li>
+<li>averages hide <strong>disparities</strong>: two countries with the same average income can have very different distribution.</li>
+<li><strong>Income and other criteria</strong>: comparing states shows that income alone is not enough.</li>
+<li><strong>Haryana</strong> has a higher per capita income than <strong>Kerala</strong>, but Kerala has a far lower <strong>infant mortality rate (IMR)</strong> and a higher <strong>literacy rate</strong>, because it has adequate basic health and educational facilities;</li>
+<li><strong>Bihar</strong> has the lowest per capita income and poor health and education indicators;</li>
+<li>the <strong>public distribution system (PDS)</strong> works well in Kerala, so people's health and nutrition are better;</li>
+<li><strong>Himachal Pradesh</strong> shows how government investment in schools raised education levels.</li>
+<li><strong>Body mass index (BMI)</strong>: weight in kg divided by the square of height in metres; a BMI below <strong>18.5</strong> indicates undernourishment and above <strong>25</strong> indicates overweight.</li>
+<li><strong>Human Development Index (HDI)</strong>: published by the <strong>UNDP</strong> in its <strong>Human Development Report</strong>; it combines <strong>life expectancy</strong>, <strong>education</strong> (mean and expected years of schooling) and <strong>per capita income</strong> (in PPP dollars).</li>
+<li><strong>Sri Lanka</strong> ranks well above India despite a smaller economy, while India's neighbours Nepal, Bangladesh and Pakistan rank lower.</li>
+<li><strong>Sustainability of development</strong>: development must not harm the environment or the needs of future generations.</li>
+<li><strong>groundwater</strong> is overused in many parts of the country, especially agriculturally prosperous regions of Punjab and western UP, and hard-rock plateau areas of central and south India;</li>
+<li><strong>non-renewable resources</strong> such as crude oil will run out if used at the present rate;</li>
+<li>environmental damage is not limited by national or state boundaries.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The <strong>Human Development Report 2026</strong> (released 1 December 2026) put India's HDI at <strong>0.700</strong> for 2025, reaching the <strong>high human development</strong> category for the first time, at rank <strong>127</strong> of 193; India had been 130th (HDI 0.685) in the 2025 report. For 2026-27, the World Bank defines <strong>lower middle income</strong> as a GNI per capita of <strong>$1,176–4,635</strong>; India remains in this group.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 1: विकास</h2>
+<ul>
+<li><strong>अलग-अलग लोग, अलग-अलग लक्ष्य</strong>: लोग विकास से अलग-अलग चीज़ें चाहते हैं; भूमिहीन ग्रामीण मज़दूर अधिक दिनों का काम और बेहतर मज़दूरी चाहता है, समृद्ध किसान ऊँचे समर्थन मूल्य चाहता है, और शहर के धनी परिवार की लड़की अपने भाई जैसी स्वतंत्रता चाहती है।</li>
+<li>विकास के लक्ष्य टकरा सकते हैं: एक बाँध उद्योग को बिजली दे सकता है पर जनजातीय लोगों की भूमि डुबो सकता है;</li>
+<li>लोग <strong>अभौतिक</strong> लक्ष्य भी चाहते हैं: समान व्यवहार, स्वतंत्रता, सुरक्षा, सम्मान और सुरक्षित कार्य वातावरण।</li>
+<li><strong>आय और अन्य लक्ष्य</strong>: आय महत्वपूर्ण है, पर लोग <strong>समान व्यवहार</strong>, <strong>स्वतंत्रता</strong>, <strong>सुरक्षा</strong> और <strong>सम्मान</strong> भी चाहते हैं।</li>
+<li><strong>राष्ट्रीय विकास</strong>: देशों की तुलना <strong>औसत आय</strong> (प्रति व्यक्ति आय) से की जाती है — कुल राष्ट्रीय आय को कुल जनसंख्या से भाग देकर।</li>
+<li><strong>विश्व बैंक</strong> प्रति व्यक्ति आय के आधार पर देशों को <strong>निम्न आय</strong>, <strong>निम्न मध्यम आय</strong>, <strong>उच्च मध्यम आय</strong> और <strong>उच्च आय</strong> में बाँटता है; भारत <strong>निम्न मध्यम आय</strong> वाला देश है;</li>
+<li>औसत <strong>असमानताओं</strong> को छिपा देता है: समान औसत आय वाले दो देशों में वितरण बहुत अलग हो सकता है।</li>
+<li><strong>आय और अन्य मापदंड</strong>: राज्यों की तुलना से पता चलता है कि केवल आय पर्याप्त नहीं है।</li>
+<li><strong>हरियाणा</strong> की प्रति व्यक्ति आय <strong>केरल</strong> से अधिक है, पर केरल में <strong>शिशु मृत्यु दर</strong> बहुत कम और <strong>साक्षरता दर</strong> अधिक है, क्योंकि वहाँ पर्याप्त बुनियादी स्वास्थ्य और शिक्षा सुविधाएँ हैं;</li>
+<li><strong>बिहार</strong> की प्रति व्यक्ति आय सबसे कम है और स्वास्थ्य तथा शिक्षा के संकेतक कमज़ोर हैं;</li>
+<li>केरल में <strong>सार्वजनिक वितरण प्रणाली (PDS)</strong> अच्छी तरह काम करती है, इसलिए लोगों का स्वास्थ्य और पोषण बेहतर है;</li>
+<li><strong>हिमाचल प्रदेश</strong> दिखाता है कि स्कूलों में सरकारी निवेश से शिक्षा का स्तर कैसे बढ़ा।</li>
+<li><strong>शरीर द्रव्यमान सूचकांक (BMI)</strong>: किलोग्राम में भार को मीटर में लंबाई के वर्ग से भाग देकर; <strong>18.5</strong> से कम BMI अल्पपोषण और <strong>25</strong> से अधिक अधिक भार दर्शाता है।</li>
+<li><strong>मानव विकास सूचकांक (HDI)</strong>: <strong>UNDP</strong> अपनी <strong>मानव विकास रिपोर्ट</strong> में प्रकाशित करता है; इसमें <strong>जीवन प्रत्याशा</strong>, <strong>शिक्षा</strong> (स्कूली शिक्षा के औसत और अपेक्षित वर्ष) और <strong>प्रति व्यक्ति आय</strong> (PPP डॉलर में) शामिल हैं।</li>
+<li>छोटी अर्थव्यवस्था के बावजूद <strong>श्रीलंका</strong> भारत से काफ़ी ऊपर है, जबकि भारत के पड़ोसी नेपाल, बांग्लादेश और पाकिस्तान नीचे हैं।</li>
+<li><strong>विकास की धारणीयता</strong>: विकास से पर्यावरण या भावी पीढ़ियों की आवश्यकताओं को हानि नहीं होनी चाहिए।</li>
+<li>देश के कई भागों में, विशेषकर पंजाब और पश्चिमी उत्तर प्रदेश के कृषि-समृद्ध क्षेत्रों और मध्य व दक्षिण भारत के कठोर चट्टानी पठारी क्षेत्रों में, <strong>भौम जल</strong> का अति उपयोग हो रहा है;</li>
+<li>वर्तमान दर से उपयोग होने पर कच्चे तेल जैसे <strong>अनवीकरणीय संसाधन</strong> समाप्त हो जाएँगे;</li>
+<li>पर्यावरणीय क्षति राष्ट्रीय या राज्य की सीमाओं तक सीमित नहीं रहती।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p><strong>मानव विकास रिपोर्ट 2026</strong> (1 दिसंबर 2026 को जारी) ने 2025 के लिए भारत का HDI <strong>0.700</strong> आँका, जिससे भारत पहली बार <strong>उच्च मानव विकास</strong> श्रेणी में पहुँचा, 193 में <strong>127</strong>वें स्थान पर; 2025 की रिपोर्ट में भारत 130वें स्थान (HDI 0.685) पर था। 2026-27 के लिए विश्व बैंक <strong>निम्न मध्यम आय</strong> को <strong>$1,176–4,635</strong> प्रति व्यक्ति GNI के रूप में परिभाषित करता है; भारत इसी समूह में है।</p></div></div></section><div class="qz noprint" data-rk="eco-10-understanding-economic-development#1"><a class="btn pri" href="../ncert-quiz/eco-10-understanding-economic-development-ch01.html" data-tid="eco-10-understanding-economic-development-ch01"><span class="l-en">Take the chapter 1 quiz (11 questions)</span><span class="l-hi sub">अध्याय 1 की प्रश्नोत्तरी दें (11 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-10-understanding-economic-development-ch01-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: Sectors of the Indian Economy</h2>
+<ul>
+<li><strong>Sectors of economic activity</strong>:</li>
+<li><strong>primary sector</strong>: activities that directly use natural resources (agriculture, dairy, fishing, forestry, mining); also called the <strong>agriculture and related sector</strong>;</li>
+<li><strong>secondary sector</strong>: natural products changed into other forms through manufacturing; also called the <strong>industrial sector</strong>;</li>
+<li><strong>tertiary sector</strong>: activities that support the other two (transport, storage, communication, banking, trade), plus services such as teaching, health care and IT; also called the <strong>service sector</strong>.</li>
+<li><strong>Gross Domestic Product (GDP)</strong>: the value of all <strong>final goods and services</strong> produced within a country during a particular year.</li>
+<li>only final goods are counted, not <strong>intermediate goods</strong> (such as wheat used to make biscuits), to avoid <strong>double counting</strong>;</li>
+<li>the central government ministry collects data from states and union territories to estimate GDP.</li>
+<li><strong>Historical change</strong>: in most developed countries, the primary sector came first, then manufacturing, then services.</li>
+<li>in India, the <strong>tertiary sector</strong> became the largest producing sector by <strong>2013-14</strong>, overtaking the primary sector;</li>
+<li>reasons for the growth of services: basic services (hospitals, schools, post offices, police, courts, banks) are provided by government; growth of agriculture and industry needs transport, trade and storage; rising incomes create demand for services such as eating out, tourism and private schools; new services based on <strong>information and communication technology</strong>;</li>
+<li>but not all of the tertiary sector is growing well: many people work as small shopkeepers, repair persons and transport workers, barely earning a living.</li>
+<li><strong>Employment</strong>: even though the primary sector's share of GDP has fallen, it remains the <strong>largest employer</strong>.</li>
+<li>industry and services have not created enough jobs, so there is <strong>underemployment</strong> or <strong>disguised unemployment</strong>, mainly in agriculture: more people work than are needed, and taking some away would not reduce output;</li>
+<li>ways to create jobs: loans and irrigation for farmers, better roads and storage, agro-processing industries, and more schools and health centres;</li>
+<li>the <strong>Mahatma Gandhi National Rural Employment Guarantee Act (MGNREGA), 2005</strong> gave a <strong>right to work</strong>: <strong>100 days</strong> of guaranteed work a year in rural areas, or unemployment allowance if work was not given.</li>
+<li><strong>Organised and unorganised sectors</strong>:</li>
+<li>the <strong>organised sector</strong> covers enterprises registered with the government that follow rules such as the <strong>Factories Act</strong>, <strong>Minimum Wages Act</strong>, <strong>Payment of Gratuity Act</strong> and <strong>Shops and Establishments Act</strong>; workers get job security, fixed hours, paid leave, provident fund and medical benefits;</li>
+<li>the <strong>unorganised sector</strong> has small, scattered units largely outside government control, with low pay, no job security and no paid leave;</li>
+<li>most workers in India are in the unorganised sector; landless labourers, small farmers, artisans, street vendors and casual workers in towns need protection.</li>
+<li><strong>Public and private sectors</strong>:</li>
+<li>in the <strong>public sector</strong>, the government owns most assets and provides services (railways, post offices); it runs some activities that private firms find unprofitable, such as cheap electricity or health and education for all;</li>
+<li>in the <strong>private sector</strong>, assets are owned by individuals or companies (such as Tata Iron and Steel Company or Reliance Industries) to earn profits.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>Services now produce more than half of India's gross value added, while agriculture still employs about <strong>43%</strong> of workers (PLFS 2025). From <strong>1 July 2026</strong>, the <strong>VB-G RAM G Act, 2025</strong> replaced MGNREGA and guarantees <strong>125 days</strong> of wage work a year. The four labour codes, in force from <strong>21 November 2025</strong>, replaced 29 central labour laws, including the Factories Act and the Minimum Wages Act, and extend social security to gig and platform workers.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 2: भारतीय अर्थव्यवस्था के क्षेत्रक</h2>
+<ul>
+<li><strong>आर्थिक गतिविधियों के क्षेत्रक</strong>:</li>
+<li><strong>प्राथमिक क्षेत्रक</strong>: प्राकृतिक संसाधनों का सीधे उपयोग करने वाली गतिविधियाँ (कृषि, डेयरी, मत्स्यन, वानिकी, खनन); इसे <strong>कृषि और सहायक क्षेत्रक</strong> भी कहते हैं;</li>
+<li><strong>द्वितीयक क्षेत्रक</strong>: विनिर्माण द्वारा प्राकृतिक उत्पादों को अन्य रूपों में बदलना; इसे <strong>औद्योगिक क्षेत्रक</strong> भी कहते हैं;</li>
+<li><strong>तृतीयक क्षेत्रक</strong>: अन्य दो क्षेत्रकों की सहायता करने वाली गतिविधियाँ (परिवहन, भंडारण, संचार, बैंकिंग, व्यापार), साथ ही शिक्षण, स्वास्थ्य सेवा और IT जैसी सेवाएँ; इसे <strong>सेवा क्षेत्रक</strong> भी कहते हैं।</li>
+<li><strong>सकल घरेलू उत्पाद (GDP)</strong>: किसी देश में एक विशेष वर्ष में उत्पादित सभी <strong>अंतिम वस्तुओं और सेवाओं</strong> का मूल्य।</li>
+<li><strong>दोहरी गणना</strong> से बचने के लिए केवल अंतिम वस्तुएँ गिनी जाती हैं, <strong>मध्यवर्ती वस्तुएँ</strong> (जैसे बिस्कुट बनाने में प्रयुक्त गेहूँ) नहीं;</li>
+<li>केंद्र सरकार का मंत्रालय GDP के अनुमान के लिए राज्यों और केंद्रशासित प्रदेशों से आँकड़े एकत्र करता है।</li>
+<li><strong>ऐतिहासिक परिवर्तन</strong>: अधिकतर विकसित देशों में पहले प्राथमिक क्षेत्रक, फिर विनिर्माण, फिर सेवाएँ आईं।</li>
+<li>भारत में <strong>2013-14</strong> तक <strong>तृतीयक क्षेत्रक</strong> प्राथमिक क्षेत्रक को पीछे छोड़कर सबसे बड़ा उत्पादक क्षेत्रक बन गया;</li>
+<li>सेवाओं की वृद्धि के कारण: बुनियादी सेवाएँ (अस्पताल, स्कूल, डाकघर, पुलिस, न्यायालय, बैंक) सरकार देती है; कृषि और उद्योग की वृद्धि के लिए परिवहन, व्यापार और भंडारण चाहिए; बढ़ती आय से बाहर खाने, पर्यटन और निजी स्कूलों जैसी सेवाओं की माँग बढ़ती है; <strong>सूचना और संचार प्रौद्योगिकी</strong> पर आधारित नई सेवाएँ;</li>
+<li>पर पूरा तृतीयक क्षेत्रक अच्छी तरह नहीं बढ़ रहा: बहुत से लोग छोटे दुकानदार, मरम्मत करने वाले और परिवहन कर्मचारी हैं, जो मुश्किल से गुज़ारा करते हैं।</li>
+<li><strong>रोज़गार</strong>: GDP में प्राथमिक क्षेत्रक का भाग घटने पर भी यह <strong>सबसे बड़ा नियोक्ता</strong> बना हुआ है।</li>
+<li>उद्योग और सेवाओं ने पर्याप्त रोज़गार नहीं दिए, इसलिए मुख्यतः कृषि में <strong>अल्प रोज़गार</strong> या <strong>प्रच्छन्न बेरोज़गारी</strong> है: ज़रूरत से अधिक लोग काम करते हैं, और कुछ को हटाने से उत्पादन नहीं घटेगा;</li>
+<li>रोज़गार बढ़ाने के तरीके: किसानों को ऋण और सिंचाई, बेहतर सड़कें और भंडारण, कृषि-प्रसंस्करण उद्योग, और अधिक स्कूल व स्वास्थ्य केंद्र;</li>
+<li><strong>महात्मा गांधी राष्ट्रीय ग्रामीण रोज़गार गारंटी अधिनियम (मनरेगा), 2005</strong> ने <strong>काम का अधिकार</strong> दिया: ग्रामीण क्षेत्रों में वर्ष में <strong>100 दिन</strong> का गारंटीशुदा काम, या काम न मिलने पर बेरोज़गारी भत्ता।</li>
+<li><strong>संगठित और असंगठित क्षेत्रक</strong>:</li>
+<li><strong>संगठित क्षेत्रक</strong> में सरकार द्वारा पंजीकृत उद्यम आते हैं जो <strong>कारख़ाना अधिनियम</strong>, <strong>न्यूनतम मज़दूरी अधिनियम</strong>, <strong>उपदान भुगतान अधिनियम</strong> और <strong>दुकान एवं प्रतिष्ठान अधिनियम</strong> जैसे नियमों का पालन करते हैं; श्रमिकों को रोज़गार सुरक्षा, निश्चित घंटे, सवेतन छुट्टी, भविष्य निधि और चिकित्सा लाभ मिलते हैं;</li>
+<li><strong>असंगठित क्षेत्रक</strong> में छोटी, बिखरी इकाइयाँ हैं जो प्रायः सरकारी नियंत्रण से बाहर हैं, जहाँ वेतन कम, रोज़गार असुरक्षित और सवेतन छुट्टी नहीं है;</li>
+<li>भारत के अधिकतर श्रमिक असंगठित क्षेत्रक में हैं; भूमिहीन मज़दूरों, छोटे किसानों, कारीगरों, फेरीवालों और शहरों के अनियत श्रमिकों को संरक्षण चाहिए।</li>
+<li><strong>सार्वजनिक और निजी क्षेत्रक</strong>:</li>
+<li><strong>सार्वजनिक क्षेत्रक</strong> में अधिकांश परिसंपत्तियों पर सरकार का स्वामित्व होता है और वह सेवाएँ देती है (रेलवे, डाकघर); यह कुछ ऐसे काम करता है जिन्हें निजी कंपनियाँ लाभहीन मानती हैं, जैसे सस्ती बिजली या सबके लिए स्वास्थ्य और शिक्षा;</li>
+<li><strong>निजी क्षेत्रक</strong> में परिसंपत्तियों पर व्यक्तियों या कंपनियों (जैसे टाटा आयरन एंड स्टील कंपनी या रिलायंस इंडस्ट्रीज़) का स्वामित्व होता है, जो लाभ कमाने के लिए काम करती हैं।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>सेवाएँ अब भारत के सकल मूल्य वर्धन का आधे से अधिक भाग देती हैं, जबकि कृषि में अब भी लगभग <strong>43%</strong> श्रमिक लगे हैं (PLFS 2025)। <strong>1 जुलाई 2026</strong> से <strong>VB-G RAM G अधिनियम, 2025</strong> ने मनरेगा का स्थान लिया और वर्ष में <strong>125 दिन</strong> के मज़दूरी काम की गारंटी देता है। <strong>21 नवंबर 2025</strong> से लागू चार श्रम संहिताओं ने कारख़ाना अधिनियम और न्यूनतम मज़दूरी अधिनियम सहित 29 केंद्रीय श्रम कानूनों का स्थान लिया और गिग तथा प्लेटफ़ॉर्म श्रमिकों तक सामाजिक सुरक्षा पहुँचाई।</p></div></div></section><div class="qz noprint" data-rk="eco-10-understanding-economic-development#2"><a class="btn pri" href="../ncert-quiz/eco-10-understanding-economic-development-ch02.html" data-tid="eco-10-understanding-economic-development-ch02"><span class="l-en">Take the chapter 2 quiz (10 questions)</span><span class="l-hi sub">अध्याय 2 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-10-understanding-economic-development-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: Money and Credit</h2>
+<ul>
+<li><strong>Money as a medium of exchange</strong>: in a <strong>barter system</strong>, goods are exchanged directly, which needs a <strong>double coincidence of wants</strong> (each party wants what the other has); money removes this need.</li>
+<li><strong>Modern forms of money</strong>: <strong>currency</strong> (paper notes and coins) and <strong>deposits with banks</strong>.</li>
+<li>the <strong>Reserve Bank of India (RBI)</strong> issues currency notes on behalf of the central government; no one can refuse to accept the rupee, as it is legal tender;</li>
+<li><strong>demand deposits</strong> can be withdrawn on demand, and payments can be made by <strong>cheque</strong>, which instructs the bank to pay a specific amount; demand deposits share the essential features of money.</li>
+<li><strong>Loan activities of banks</strong>: banks keep only a small share of deposits (about <strong>15%</strong>) as cash, and lend the rest; the difference between the interest charged on loans and paid on deposits is their main income.</li>
+<li><strong>Credit</strong>: an agreement in which the lender supplies money, goods or services to the borrower in return for a promise of future payment.</li>
+<li>credit can help: <strong>Salim</strong>, a shoe manufacturer, took credit during the festival season and earned a profit;</li>
+<li>credit can hurt: <strong>Swapna</strong>, a small farmer, borrowed to grow groundnut, but the crop failed and she fell into a <strong>debt trap</strong>, having to sell part of her land.</li>
+<li><strong>Terms of credit</strong>: <strong>interest rate</strong>, <strong>collateral</strong> (an asset such as land, a building, a vehicle or livestock, which the lender can sell if the loan is not repaid), <strong>documentation</strong> and <strong>mode of repayment</strong>.</li>
+<li><strong>Formal and informal credit</strong>:</li>
+<li><strong>formal sector</strong>: banks and cooperatives; the <strong>RBI</strong> supervises them, for example by checking that banks keep a minimum cash balance and lend to small borrowers and farmers, not just profit-making businesses;</li>
+<li><strong>informal sector</strong>: moneylenders, traders, employers, relatives and friends; no organisation supervises them, interest rates are much higher, and they may use unfair means to recover loans;</li>
+<li>poor households depend largely on informal sources, while richer households borrow mainly from formal sources; the aim is cheaper formal credit for all, especially the rural poor.</li>
+<li><strong>Self Help Groups (SHGs)</strong>: groups of <strong>15–20</strong> members, usually women from one neighbourhood, who pool savings.</li>
+<li>members can take small loans from the group; after a year or two, the group can get bank loans, without collateral, in its own name;</li>
+<li>SHGs help women become financially self-reliant and give them a platform to discuss social issues.</li>
+<li><strong>Grameen Bank of Bangladesh</strong>: founded by <strong>Muhammad Yunus</strong>, it lends to the poor, most of them women; Yunus and the bank won the <strong>Nobel Peace Prize</strong> in <strong>2006</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>Digital payments, especially <strong>UPI</strong>, are now the most common way to pay in India. The RBI's <strong>digital rupee (e₹)</strong> pilot began in 2022, and the <strong>₹2,000 note</strong> was withdrawn from circulation in May 2023 but remains legal tender. The RBI raised the repo rate to <strong>6.00%</strong> on 4 December 2026. About <strong>10 crore</strong> women are members of SHGs under the <strong>Deendayal Antyodaya Yojana – National Rural Livelihoods Mission</strong>.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 3: मुद्रा और साख</h2>
+<ul>
+<li><strong>विनिमय के माध्यम के रूप में मुद्रा</strong>: <strong>वस्तु विनिमय प्रणाली</strong> में वस्तुओं का सीधा आदान-प्रदान होता है, जिसके लिए <strong>आवश्यकताओं का दोहरा संयोग</strong> (हर पक्ष को वही चाहिए जो दूसरे के पास है) चाहिए; मुद्रा इसकी आवश्यकता समाप्त करती है।</li>
+<li><strong>मुद्रा के आधुनिक रूप</strong>: <strong>करेंसी</strong> (कागज़ के नोट और सिक्के) और <strong>बैंकों में जमा</strong>।</li>
+<li><strong>भारतीय रिज़र्व बैंक (RBI)</strong> केंद्र सरकार की ओर से करेंसी नोट जारी करता है; रुपया वैध मुद्रा है, इसलिए कोई इसे लेने से मना नहीं कर सकता;</li>
+<li><strong>माँग जमा</strong> माँगने पर निकाली जा सकती है, और <strong>चेक</strong> से भुगतान किया जा सकता है, जो बैंक को एक निश्चित राशि देने का आदेश है; माँग जमा में मुद्रा की आवश्यक विशेषताएँ हैं।</li>
+<li><strong>बैंकों की ऋण गतिविधियाँ</strong>: बैंक जमा का केवल छोटा भाग (लगभग <strong>15%</strong>) नक़द रखते हैं और शेष उधार देते हैं; ऋणों पर लिए और जमा पर दिए ब्याज का अंतर उनकी आय का मुख्य स्रोत है।</li>
+<li><strong>साख (ऋण)</strong>: एक सहमति जिसमें ऋणदाता भविष्य में भुगतान के वादे के बदले कर्ज़दार को धन, वस्तुएँ या सेवाएँ देता है।</li>
+<li>साख सहायक हो सकती है: जूता निर्माता <strong>सलीम</strong> ने त्योहारी मौसम में ऋण लिया और लाभ कमाया;</li>
+<li>साख नुक़सान भी कर सकती है: छोटी किसान <strong>स्वप्ना</strong> ने मूँगफली उगाने के लिए उधार लिया, पर फ़सल नष्ट हो गई और वह <strong>ऋण-जाल</strong> में फँस गई, जिससे उसे अपनी ज़मीन का एक भाग बेचना पड़ा।</li>
+<li><strong>ऋण की शर्तें</strong>: <strong>ब्याज दर</strong>, <strong>समर्थक ऋणाधार</strong> (भूमि, भवन, वाहन या पशु जैसी परिसंपत्ति, जिसे ऋण न चुकाने पर ऋणदाता बेच सकता है), <strong>कागज़ात</strong> और <strong>भुगतान का तरीका</strong>।</li>
+<li><strong>औपचारिक और अनौपचारिक साख</strong>:</li>
+<li><strong>औपचारिक क्षेत्रक</strong>: बैंक और सहकारी समितियाँ; <strong>RBI</strong> इनकी निगरानी करता है, जैसे यह देखना कि बैंक न्यूनतम नक़द शेष रखें और केवल लाभ कमाने वाले व्यवसायों को नहीं, छोटे कर्ज़दारों और किसानों को भी ऋण दें;</li>
+<li><strong>अनौपचारिक क्षेत्रक</strong>: साहूकार, व्यापारी, मालिक, रिश्तेदार और मित्र; कोई संस्था इनकी निगरानी नहीं करती, ब्याज दरें बहुत ऊँची होती हैं, और ये ऋण वसूलने के लिए अनुचित तरीके अपना सकते हैं;</li>
+<li>निर्धन परिवार मुख्यतः अनौपचारिक स्रोतों पर निर्भर हैं, जबकि धनी परिवार मुख्यतः औपचारिक स्रोतों से उधार लेते हैं; लक्ष्य सबके लिए, विशेषकर ग्रामीण निर्धनों के लिए, सस्ती औपचारिक साख है।</li>
+<li><strong>स्वयं सहायता समूह (SHG)</strong>: <strong>15–20</strong> सदस्यों के समूह, प्रायः एक ही मोहल्ले की स्त्रियाँ, जो अपनी बचत एकत्र करती हैं।</li>
+<li>सदस्य समूह से छोटे ऋण ले सकते हैं; एक-दो वर्ष बाद समूह अपने नाम से बिना ऋणाधार के बैंक ऋण ले सकता है;</li>
+<li>SHG स्त्रियों को आर्थिक रूप से आत्मनिर्भर बनाते हैं और उन्हें सामाजिक मुद्दों पर चर्चा का मंच देते हैं।</li>
+<li><strong>बांग्लादेश का ग्रामीण बैंक</strong>: <strong>मुहम्मद यूनुस</strong> द्वारा स्थापित, यह निर्धनों को, जिनमें अधिकतर स्त्रियाँ हैं, ऋण देता है; यूनुस और बैंक को <strong>2006</strong> में <strong>नोबेल शांति पुरस्कार</strong> मिला।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>डिजिटल भुगतान, विशेषकर <strong>UPI</strong>, अब भारत में भुगतान का सबसे आम तरीका है। RBI का <strong>डिजिटल रुपया (e₹)</strong> पायलट 2022 में शुरू हुआ, और <strong>₹2,000 का नोट</strong> मई 2023 में चलन से वापस लिया गया पर वैध मुद्रा बना हुआ है। RBI ने 4 दिसंबर 2026 को रेपो दर बढ़ाकर <strong>6.00%</strong> की। <strong>दीनदयाल अंत्योदय योजना – राष्ट्रीय ग्रामीण आजीविका मिशन</strong> के अंतर्गत लगभग <strong>10 करोड़</strong> स्त्रियाँ SHG की सदस्य हैं।</p></div></div></section><div class="qz noprint" data-rk="eco-10-understanding-economic-development#3"><a class="btn pri" href="../ncert-quiz/eco-10-understanding-economic-development-ch03.html" data-tid="eco-10-understanding-economic-development-ch03"><span class="l-en">Take the chapter 3 quiz (10 questions)</span><span class="l-hi sub">अध्याय 3 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-10-understanding-economic-development-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: Globalisation and the Indian Economy</h2>
+<ul>
+<li><strong>Production across countries</strong>: a <strong>multinational corporation (MNC)</strong> owns or controls production in more than one country.</li>
+<li>MNCs set up offices and factories where they can get cheap labour, closeness to markets, other resources and favourable government policies;</li>
+<li>ways MNCs spread: setting up <strong>joint production</strong> with local companies; <strong>buying up local companies</strong> (for example, <strong>Cargill Foods</strong> bought <strong>Parakh Foods</strong>); and <strong>placing orders with small producers</strong> (for garments, footwear and sports items, sold under the MNC's brand);</li>
+<li><strong>Ford Motors</strong>, an American company, came to India in <strong>1995</strong> and set up a large plant near <strong>Chennai</strong> with <strong>Mahindra and Mahindra</strong>.</li>
+<li><strong>Interlinking of markets</strong>: foreign trade gives producers access to markets beyond their own country and gives buyers more choice; for example, <strong>Chinese toys</strong> reached Indian markets at lower prices.</li>
+<li><strong>Globalisation</strong>: the rapid integration or interconnection between countries, through MNCs, <strong>foreign trade</strong> and <strong>foreign investment</strong>, along with movement of people.</li>
+<li><strong>technology</strong>, especially <strong>information and communication technology</strong>, helped: telecommunications, computers and the internet allow services such as call centres, data entry and designing to be done from distant places;</li>
+<li><strong>liberalisation</strong>: India had put barriers on foreign trade and investment after independence, to protect its producers; from <strong>1991</strong>, the government removed many of these barriers;</li>
+<li>the <strong>World Trade Organisation (WTO)</strong>, set up in <strong>1995</strong>, aims to liberalise international trade; developed countries, however, have kept trade barriers such as <strong>farm subsidies</strong> while asking developing countries to remove theirs.</li>
+<li><strong>Impact on India</strong>:</li>
+<li>consumers, especially the well-off in urban areas, gained greater choice and better quality at lower prices;</li>
+<li>MNCs increased investment in cell phones, automobiles, electronics, soft drinks, fast food and banking;</li>
+<li>top Indian companies such as <strong>Tata Motors</strong>, <strong>Infosys</strong>, <strong>Ranbaxy</strong>, <strong>Asian Paints</strong> and <strong>Sundaram Fasteners</strong> became MNCs themselves;</li>
+<li><strong>special economic zones (SEZs)</strong> with world-class facilities were set up to attract foreign companies; labour laws were made more flexible;</li>
+<li>small producers of batteries, capacitors, plastics, toys, tyres, dairy products and vegetable oil were hit hard by competition (for example, <strong>Ravi's</strong> capacitor company in <strong>Hosur</strong>, Tamil Nadu);</li>
+<li>workers face more insecure jobs, longer hours and lower pay, as employers hire temporarily to cut costs.</li>
+<li><strong>Fair globalisation</strong>: benefits should be shared more widely; the government can protect labour laws, support small producers, use trade barriers where needed, and negotiate at the WTO for fairer rules.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The WTO has <strong>166</strong> members since Comoros and Timor-Leste joined in 2024. India's trade agreements now include the <strong>India–EFTA Trade and Economic Partnership Agreement</strong> (in force from 1 October 2025), a free trade agreement with the <strong>United Kingdom</strong> signed in July 2025, and the <strong>India–EU FTA</strong>, concluded on 27 January 2026.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 4: वैश्वीकरण और भारतीय अर्थव्यवस्था</h2>
+<ul>
+<li><strong>देशों के बीच उत्पादन</strong>: <strong>बहुराष्ट्रीय कंपनी (MNC)</strong> एक से अधिक देशों में उत्पादन पर स्वामित्व या नियंत्रण रखती है।</li>
+<li>MNC वहाँ कार्यालय और कारख़ाने लगाती हैं जहाँ सस्ता श्रम, बाज़ार की निकटता, अन्य संसाधन और अनुकूल सरकारी नीतियाँ मिलें;</li>
+<li>MNC के फैलने के तरीके: स्थानीय कंपनियों के साथ <strong>संयुक्त उत्पादन</strong>; <strong>स्थानीय कंपनियों को ख़रीदना</strong> (जैसे <strong>कारगिल फ़ूड्स</strong> ने <strong>पराख फ़ूड्स</strong> को ख़रीदा); और <strong>छोटे उत्पादकों को ऑर्डर देना</strong> (कपड़े, जूते और खेल का सामान, जो MNC के ब्रांड से बिकते हैं);</li>
+<li>अमेरिकी कंपनी <strong>फ़ोर्ड मोटर्स</strong> <strong>1995</strong> में भारत आई और <strong>महिंद्रा एंड महिंद्रा</strong> के साथ <strong>चेन्नई</strong> के पास बड़ा संयंत्र लगाया।</li>
+<li><strong>बाज़ारों का जुड़ना</strong>: विदेश व्यापार उत्पादकों को अपने देश से बाहर के बाज़ार देता है और ख़रीदारों को अधिक विकल्प देता है; उदाहरण के लिए, <strong>चीनी खिलौने</strong> कम कीमत पर भारतीय बाज़ारों में पहुँचे।</li>
+<li><strong>वैश्वीकरण</strong>: MNC, <strong>विदेश व्यापार</strong> और <strong>विदेशी निवेश</strong> के माध्यम से, लोगों की आवाजाही के साथ, देशों का तेज़ी से एकीकरण या अंतर्संबंध।</li>
+<li><strong>प्रौद्योगिकी</strong>, विशेषकर <strong>सूचना और संचार प्रौद्योगिकी</strong>, ने सहायता की: दूरसंचार, कंप्यूटर और इंटरनेट से कॉल सेंटर, डेटा एंट्री और डिज़ाइनिंग जैसी सेवाएँ दूर से की जा सकती हैं;</li>
+<li><strong>उदारीकरण</strong>: स्वतंत्रता के बाद भारत ने अपने उत्पादकों की रक्षा के लिए विदेश व्यापार और निवेश पर अवरोधक लगाए थे; <strong>1991</strong> से सरकार ने इनमें से बहुत से हटा दिए;</li>
+<li><strong>1995</strong> में बने <strong>विश्व व्यापार संगठन (WTO)</strong> का उद्देश्य अंतर्राष्ट्रीय व्यापार का उदारीकरण है; पर विकसित देशों ने <strong>कृषि सब्सिडी</strong> जैसे व्यापार अवरोधक बनाए रखे, जबकि विकासशील देशों से उन्हें हटाने को कहा।</li>
+<li><strong>भारत पर प्रभाव</strong>:</li>
+<li>उपभोक्ताओं, विशेषकर शहरों के संपन्न वर्ग, को कम कीमत पर अधिक विकल्प और बेहतर गुणवत्ता मिली;</li>
+<li>MNC ने सेलफ़ोन, मोटरगाड़ियों, इलेक्ट्रॉनिक्स, ठंडे पेय, फ़ास्ट फ़ूड और बैंकिंग में निवेश बढ़ाया;</li>
+<li><strong>टाटा मोटर्स</strong>, <strong>इन्फ़ोसिस</strong>, <strong>रैनबैक्सी</strong>, <strong>एशियन पेंट्स</strong> और <strong>सुंदरम फ़ास्टनर्स</strong> जैसी शीर्ष भारतीय कंपनियाँ स्वयं MNC बन गईं;</li>
+<li>विदेशी कंपनियों को आकर्षित करने के लिए विश्व स्तरीय सुविधाओं वाले <strong>विशेष आर्थिक क्षेत्र (SEZ)</strong> बनाए गए; श्रम कानूनों में लचीलापन लाया गया;</li>
+<li>बैटरी, संधारित्र, प्लास्टिक, खिलौने, टायर, डेयरी उत्पाद और वनस्पति तेल के छोटे उत्पादकों को प्रतिस्पर्धा से भारी चोट पहुँची (जैसे तमिलनाडु के <strong>होसुर</strong> में <strong>रवि</strong> की संधारित्र कंपनी);</li>
+<li>श्रमिकों को अधिक असुरक्षित नौकरियाँ, लंबे घंटे और कम वेतन मिलते हैं, क्योंकि मालिक लागत घटाने के लिए अस्थायी रूप से काम पर रखते हैं।</li>
+<li><strong>न्यायसंगत वैश्वीकरण</strong>: लाभ अधिक व्यापक रूप से बँटने चाहिए; सरकार श्रम कानूनों की रक्षा कर सकती है, छोटे उत्पादकों की सहायता कर सकती है, आवश्यकता पड़ने पर व्यापार अवरोधक लगा सकती है, और WTO में न्यायसंगत नियमों के लिए बातचीत कर सकती है।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>2024 में कोमोरोस और तिमोर-लेस्ते के शामिल होने के बाद से WTO के <strong>166</strong> सदस्य हैं। भारत के व्यापार समझौतों में अब <strong>भारत–EFTA व्यापार और आर्थिक भागीदारी समझौता</strong> (1 अक्टूबर 2025 से लागू), जुलाई 2025 में हस्ताक्षरित <strong>ब्रिटेन</strong> के साथ मुक्त व्यापार समझौता, और 27 जनवरी 2026 को संपन्न <strong>भारत–EU FTA</strong> शामिल हैं।</p></div></div></section><div class="qz noprint" data-rk="eco-10-understanding-economic-development#4"><a class="btn pri" href="../ncert-quiz/eco-10-understanding-economic-development-ch04.html" data-tid="eco-10-understanding-economic-development-ch04"><span class="l-en">Take the chapter 4 quiz (11 questions)</span><span class="l-hi sub">अध्याय 4 की प्रश्नोत्तरी दें (11 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-10-understanding-economic-development-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Dropped chapter worth reading: Consumer Rights</h2>
+<p>This chapter was removed in the 2022-23 rationalisation.</p>
+<ul>
+<li><strong>Consumers in the marketplace</strong>: individual consumers are often weak against powerful sellers; they may face under-weighing, adulteration, false information, high prices and poor after-sales service.</li>
+<li><strong>The consumer movement</strong> in India arose from dissatisfaction with unfair trade practices; it led to the <strong>Consumer Protection Act, 1986 (COPRA)</strong>.</li>
+<li><strong>Consumer rights</strong>: the <strong>right to safety</strong>, the <strong>right to be informed</strong> (labels with ingredients, price, batch number, date of manufacture and expiry), the <strong>right to choose</strong>, the <strong>right to seek redressal</strong>, the <strong>right to represent</strong> and the right to <strong>consumer education</strong>.</li>
+<li>the <strong>Right to Information (RTI) Act, 2005</strong> lets citizens get information about the functioning of government departments.</li>
+<li><strong>Redressal</strong>: COPRA set up a <strong>three-tier quasi-judicial machinery</strong> at the <strong>district</strong>, <strong>state</strong> and <strong>national</strong> levels (consumer courts), where consumers can file complaints without hiring a lawyer.</li>
+<li><strong>Standardisation marks</strong>: <strong>ISI</strong> (industrial products), <strong>Agmark</strong> (agricultural products) and <strong>Hallmark</strong> (jewellery) certify quality.</li>
+<li><strong>Days</strong>: India observes <strong>24 December</strong> as <strong>National Consumers' Day</strong> (COPRA was enacted on that day in 1986); <strong>15 March</strong> is <strong>World Consumer Rights Day</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The <strong>Consumer Protection Act, 2019</strong> replaced COPRA from July 2020. It set up the <strong>Central Consumer Protection Authority (CCPA)</strong>, renamed consumer forums as <strong>Consumer Disputes Redressal Commissions</strong>, covers e-commerce and misleading advertisements, and allows complaints to be filed online through the <strong>e-Daakhil</strong> portal.</p></div></div><div class="l-hi" lang="hi"><h2>हटाया गया अध्याय जो पढ़ने योग्य है: उपभोक्ता अधिकार</h2>
+<p>यह अध्याय 2022-23 के पाठ्यक्रम पुनर्संयोजन में हटा दिया गया।</p>
+<ul>
+<li><strong>बाज़ार में उपभोक्ता</strong>: व्यक्तिगत उपभोक्ता प्रायः शक्तिशाली विक्रेताओं के आगे कमज़ोर होते हैं; उन्हें कम तौल, मिलावट, ग़लत जानकारी, ऊँची कीमतों और बिक्री के बाद ख़राब सेवा का सामना करना पड़ सकता है।</li>
+<li>भारत में <strong>उपभोक्ता आंदोलन</strong> अनुचित व्यापार प्रथाओं से असंतोष से उभरा; इससे <strong>उपभोक्ता संरक्षण अधिनियम, 1986 (कोपरा)</strong> बना।</li>
+<li><strong>उपभोक्ता अधिकार</strong>: <strong>सुरक्षा का अधिकार</strong>, <strong>सूचना का अधिकार</strong> (सामग्री, कीमत, बैच संख्या, निर्माण और समाप्ति तिथि वाले लेबल), <strong>चुनने का अधिकार</strong>, <strong>क्षतिपूर्ति निवारण का अधिकार</strong>, <strong>प्रतिनिधित्व का अधिकार</strong> और <strong>उपभोक्ता शिक्षा</strong> का अधिकार।</li>
+<li><strong>सूचना का अधिकार (RTI) अधिनियम, 2005</strong> नागरिकों को सरकारी विभागों के कामकाज की जानकारी पाने का अधिकार देता है।</li>
+<li><strong>निवारण</strong>: कोपरा ने <strong>ज़िला</strong>, <strong>राज्य</strong> और <strong>राष्ट्रीय</strong> स्तर पर <strong>त्रिस्तरीय अर्ध-न्यायिक तंत्र</strong> (उपभोक्ता अदालतें) बनाया, जहाँ उपभोक्ता बिना वकील के शिकायत दर्ज कर सकते हैं।</li>
+<li><strong>मानकीकरण चिह्न</strong>: <strong>ISI</strong> (औद्योगिक उत्पाद), <strong>एगमार्क</strong> (कृषि उत्पाद) और <strong>हॉलमार्क</strong> (आभूषण) गुणवत्ता प्रमाणित करते हैं।</li>
+<li><strong>दिवस</strong>: भारत <strong>24 दिसंबर</strong> को <strong>राष्ट्रीय उपभोक्ता दिवस</strong> मनाता है (कोपरा 1986 में इसी दिन बना); <strong>15 मार्च</strong> <strong>विश्व उपभोक्ता अधिकार दिवस</strong> है।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p><strong>उपभोक्ता संरक्षण अधिनियम, 2019</strong> ने जुलाई 2020 से कोपरा का स्थान लिया। इसने <strong>केंद्रीय उपभोक्ता संरक्षण प्राधिकरण (CCPA)</strong> बनाया, उपभोक्ता मंचों का नाम <strong>उपभोक्ता विवाद निवारण आयोग</strong> किया, ई-कॉमर्स और भ्रामक विज्ञापनों को शामिल किया, और <strong>ई-दाखिल</strong> पोर्टल से ऑनलाइन शिकायत दर्ज करने की सुविधा दी।</p></div></div></section><div class="qz noprint" data-rk="eco-10-understanding-economic-development#5"><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>
