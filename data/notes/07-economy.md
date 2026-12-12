@@ -112,7 +112,7 @@ Balance of payments
 |---|---|
 | Poverty measures | Tendulkar (2009) and Rangarajan (2014) committees; NITI Aayog's Multidimensional Poverty Index (health, education, standard of living) |
 | PLFS | Periodic Labour Force Survey by NSO; quarterly urban and now monthly estimates |
-| MGNREGA | 100 days of wage work per rural household per year; demand-driven legal right (2005) |
+| MGNREGA → VB-G RAM G | MGNREGA (2005) gave a legal right to 100 days of wage work per rural household a year; from **1 July 2026** the **VB-G RAM G Act, 2025** replaced it, guaranteeing **125 days** |
 | PMJDY | Financial inclusion, zero-balance accounts (2014) |
 | Unified Pension Scheme | For Central government employees from 1 April 2025; assured pension of 50% of average basic pay for 25 years of service |
 | Atal Pension Yojana | Pension for unorganised workers aged 18–40 |
