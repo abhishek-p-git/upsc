@@ -1,0 +1,1170 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>&quot;Class 11: Fundamentals of Physical Geography&quot;</title><meta name="description" content="Chapter-wise short notes on all 14 chapters of the current edition, from the origin of the earth to oceans and biodiversity, plus the two chapters dropped in 2022 (Minerals and Rocks; Life on the Earth)."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../ncert/index.html"><span class="l-en">NCERT notes</span><span class="l-hi">NCERT नोट्स</span></a></div><h1><span class="l-en">&quot;Class 11: Fundamentals of Physical Geography&quot;</span><span class="l-hi sub">&quot;कक्षा 11: भौतिक भूगोल के मूल सिद्धांत&quot;</span></h1><p class="lede"><span class="l-en">Chapter-wise short notes on all 14 chapters of the current edition, from the origin of the earth to oceans and biodiversity, plus the two chapters dropped in 2022 (Minerals and Rocks; Life on the Earth).</span><span class="l-hi sub">वर्तमान संस्करण के सभी 14 अध्यायों के अध्यायवार संक्षिप्त नोट्स, पृथ्वी की उत्पत्ति से महासागरों और जैव-विविधता तक, साथ ही 2022 में हटाए गए दो अध्याय (खनिज एवं शैल; पृथ्वी पर जीवन)।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/geography-india-01.html"><span class="l-en">Practise: Geography Test 02</span><span class="l-hi sub">अभ्यास: भूगोल टेस्ट 02</span></a><a class="btn pri" href="../other-questions/geography-physical-world-01.html"><span class="l-en">Practise: Geography Test 01</span><span class="l-hi sub">अभ्यास: भूगोल टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: Geography as a Discipline</span><span class="l-hi">अध्याय 1: भूगोल एक विषय के रूप में</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: The Origin and Evolution of the Earth</span><span class="l-hi">अध्याय 2: पृथ्वी की उत्पत्ति एवं विकास</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: Interior of the Earth</span><span class="l-hi">अध्याय 3: पृथ्वी की आंतरिक संरचना</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: Distribution of Oceans and Continents</span><span class="l-hi">अध्याय 4: महासागरों और महाद्वीपों का वितरण</span></a></li><li><a href="#s4"><span class="l-en">Chapter 5: Geomorphic Processes</span><span class="l-hi">अध्याय 5: भू-आकृतिक प्रक्रियाएँ</span></a></li><li><a href="#s5"><span class="l-en">Chapter 6: Landforms and their Evolution</span><span class="l-hi">अध्याय 6: भू-आकृतियाँ तथा उनका विकास</span></a></li><li><a href="#s6"><span class="l-en">Chapter 7: Composition and Structure of Atmosphere</span><span class="l-hi">अध्याय 7: वायुमंडल का संघटन तथा संरचना</span></a></li><li><a href="#s7"><span class="l-en">Chapter 8: Solar Radiation, Heat Balance and Temperature</span><span class="l-hi">अध्याय 8: सौर विकिरण, ऊष्मा संतुलन एवं तापमान</span></a></li><li><a href="#s8"><span class="l-en">Chapter 9: Atmospheric Circulation and Weather Systems</span><span class="l-hi">अध्याय 9: वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ</span></a></li><li><a href="#s9"><span class="l-en">Chapter 10: Water in the Atmosphere</span><span class="l-hi">अध्याय 10: वायुमंडल में जल</span></a></li><li><a href="#s10"><span class="l-en">Chapter 11: World Climate and Climate Change</span><span class="l-hi">अध्याय 11: विश्व की जलवायु एवं जलवायु परिवर्तन</span></a></li><li><a href="#s11"><span class="l-en">Chapter 12: Water (Oceans)</span><span class="l-hi">अध्याय 12: महासागरीय जल</span></a></li><li><a href="#s12"><span class="l-en">Chapter 13: Movements of Ocean Water</span><span class="l-hi">अध्याय 13: महासागरीय जल संचलन</span></a></li><li><a href="#s13"><span class="l-en">Chapter 14: Biodiversity and Conservation</span><span class="l-hi">अध्याय 14: जैव-विविधता एवं संरक्षण</span></a></li><li><a href="#s14"><span class="l-en">Dropped chapters worth reading: Minerals and Rocks; Life on the Earth</span><span class="l-hi">हटाए गए अध्याय जो पढ़ने योग्य हैं: खनिज एवं शैल; पृथ्वी पर जीवन</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: Geography as a Discipline</h2>
+<ul>
+<li>The word <strong>geography</strong> was first used by the Greek scholar <strong>Eratosthenes</strong> (geo, earth; graphos, description). Geography studies <strong>areal differentiation</strong>: how and why places differ, and how nature and humans interact across space.</li>
+<li><strong>Two approaches</strong>:</li>
+<li><strong>systematic</strong>, introduced by the German geographer <strong>Alexander von Humboldt</strong>: one phenomenon (such as climate or population) is studied across the world;</li>
+<li><strong>regional</strong>, developed by his contemporary <strong>Carl Ritter</strong>: one region is studied in all its aspects.</li>
+<li><strong>Branches</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Branches</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Physical geography</td>
+<td>geomorphology (landforms), climatology, hydrology (water), soil geography</td>
+</tr>
+<tr>
+<td>Human geography</td>
+<td>social and cultural, population and settlement, economic, historical, political</td>
+</tr>
+<tr>
+<td>Biogeography</td>
+<td>plant geography, zoogeography, ecology, environmental geography</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Geography is an <strong>integrating</strong> discipline: it draws on physics, geology, economics, history and other subjects, and is linked to them by its focus on <strong>space</strong>, as history is linked by its focus on <strong>time</strong>.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 1: भूगोल एक विषय के रूप में</h2>
+<ul>
+<li><strong>भूगोल</strong> (जियोग्राफ़ी) शब्द का प्रयोग सबसे पहले यूनानी विद्वान <strong>इरेटॉस्थनीज़</strong> ने किया (जियो, पृथ्वी; ग्राफ़ोस, वर्णन)। भूगोल <strong>क्षेत्रीय विभेदन</strong> का अध्ययन करता है: स्थान एक-दूसरे से कैसे और क्यों भिन्न हैं, और प्रकृति और मनुष्य स्थान के आर-पार कैसे परस्पर क्रिया करते हैं।</li>
+<li><strong>दो उपागम</strong>:</li>
+<li><strong>क्रमबद्ध (सिस्टमैटिक)</strong>, जर्मन भूगोलवेत्ता <strong>अलेक्ज़ेंडर वॉन हम्बोल्ट</strong> द्वारा प्रस्तुत: एक परिघटना (जैसे जलवायु या जनसंख्या) का पूरे विश्व में अध्ययन;</li>
+<li><strong>प्रादेशिक (रीजनल)</strong>, उनके समकालीन <strong>कार्ल रिटर</strong> द्वारा विकसित: एक प्रदेश का उसके सभी पहलुओं में अध्ययन।</li>
+<li><strong>शाखाएँ</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>समूह</th>
+<th>शाखाएँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>भौतिक भूगोल</td>
+<td>भू-आकृति विज्ञान (स्थलरूप), जलवायु विज्ञान, जल विज्ञान, मृदा भूगोल</td>
+</tr>
+<tr>
+<td>मानव भूगोल</td>
+<td>सामाजिक और सांस्कृतिक, जनसंख्या और अधिवास, आर्थिक, ऐतिहासिक, राजनीतिक</td>
+</tr>
+<tr>
+<td>जैव भूगोल</td>
+<td>पादप भूगोल, जंतु भूगोल, पारिस्थितिकी, पर्यावरण भूगोल</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>भूगोल एक <strong>समाकलित</strong> विषय है: यह भौतिकी, भूविज्ञान, अर्थशास्त्र, इतिहास और अन्य विषयों से सामग्री लेता है, और <strong>स्थान (दिक्)</strong> पर अपने ध्यान से उनसे जुड़ता है, जैसे इतिहास <strong>काल</strong> पर ध्यान से जुड़ता है।</li>
+</ul></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#1"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch01.html" data-tid="geo-11-physical-geography-ch01"><span class="l-en">Take the chapter 1 quiz (8 questions)</span><span class="l-hi sub">अध्याय 1 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch01-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: The Origin and Evolution of the Earth</h2>
+<ul>
+<li><strong>Early theories</strong>:</li>
+<li>the <strong>nebular hypothesis</strong> of <strong>Immanuel Kant</strong> (1755), revised by <strong>Laplace</strong> (1796): planets formed from a cloud of material around a slowly rotating young sun;</li>
+<li><strong>Chamberlin and Moulton</strong> (1900): a wandering star approached the sun and pulled out material that formed the planets; <strong>James Jeans</strong> and <strong>Harold Jeffreys</strong> supported similar ideas;</li>
+<li><strong>Otto Schmidt</strong> and <strong>Carl Weizsäcker</strong> (about 1950) revised the nebular idea: the sun was surrounded by a <strong>solar nebula</strong> of hydrogen, helium and dust, from which the planets formed.</li>
+<li><strong>The Big Bang</strong>:</li>
+<li>the universe began from a tiny ball of unimaginable density that exploded about <strong>13.7 billion years ago</strong> and has been expanding since; <strong>Edwin Hubble</strong> (1920s) showed that galaxies are moving apart;</li>
+<li>stars formed from clumps of gas; galaxies contain billions of stars.</li>
+<li><strong>Planets</strong>: the four <strong>inner or terrestrial</strong> planets (Mercury, Venus, Earth, Mars) are small and rocky; the four <strong>outer or Jovian</strong> planets (Jupiter, Saturn, Uranus, Neptune) are large and gaseous. The terrestrial planets formed close to the sun, where it was too hot for gases to condense.</li>
+<li><strong>The Moon</strong>: thought to have formed from debris after a body one to three times the size of Mars collided with the young earth, about <strong>4.44 billion years ago</strong>.</li>
+<li><strong>The earth's evolution</strong>:</li>
+<li>the earth is about <strong>4.6 billion years</strong> old; heavier materials sank to the centre and lighter ones rose (<strong>differentiation</strong>), forming layers from crust to core;</li>
+<li>the <strong>atmosphere</strong> evolved in three stages: the loss of the early hydrogen and helium atmosphere to the solar wind; <strong>degassing</strong> of gases and water vapour from the interior; and the addition of oxygen by <strong>photosynthesis</strong>;</li>
+<li><strong>life</strong> began about <strong>3.8 billion years</strong> ago; the geological time scale divides the earth's history into eons, eras, periods and epochs.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 2: पृथ्वी की उत्पत्ति एवं विकास</h2>
+<ul>
+<li><strong>आरंभिक सिद्धांत</strong>:</li>
+<li><strong>इमैनुअल कांट</strong> (1755) की <strong>नीहारिका परिकल्पना</strong>, जिसे <strong>लाप्लास</strong> (1796) ने संशोधित किया: ग्रह धीरे-धीरे घूमते युवा सूर्य के चारों ओर पदार्थ के बादल से बने;</li>
+<li><strong>चैंबरलिन और मोल्टन</strong> (1900): एक भटकता तारा सूर्य के पास आया और उसने पदार्थ खींचा जिससे ग्रह बने; <strong>जेम्स जींस</strong> और <strong>हेरोल्ड जेफ़रीज़</strong> ने भी मिलते-जुलते विचारों का समर्थन किया;</li>
+<li><strong>ओटो श्मिट</strong> और <strong>कार्ल वाइज़ास्कर</strong> (लगभग 1950) ने नीहारिका विचार को संशोधित किया: सूर्य हाइड्रोजन, हीलियम और धूल की <strong>सौर नीहारिका</strong> से घिरा था, जिससे ग्रह बने।</li>
+<li><strong>बिग बैंग (महाविस्फोट)</strong>:</li>
+<li>ब्रह्मांड एक अकल्पनीय घनत्व वाले छोटे गोले से शुरू हुआ, जिसमें लगभग <strong>13.7 अरब वर्ष पहले</strong> विस्फोट हुआ और तब से यह फैल रहा है; <strong>एडविन हबल</strong> (1920 का दशक) ने दिखाया कि आकाशगंगाएँ एक-दूसरे से दूर जा रही हैं;</li>
+<li>गैस के पुंजों से तारे बने; आकाशगंगाओं में अरबों तारे हैं।</li>
+<li><strong>ग्रह</strong>: चार <strong>आंतरिक या पार्थिव</strong> ग्रह (बुध, शुक्र, पृथ्वी, मंगल) छोटे और चट्टानी हैं; चार <strong>बाहरी या जोवियन</strong> ग्रह (बृहस्पति, शनि, यूरेनस, नेपच्यून) बड़े और गैसीय हैं। पार्थिव ग्रह सूर्य के पास बने, जहाँ गैसों के संघनन के लिए बहुत गर्मी थी।</li>
+<li><strong>चंद्रमा</strong>: माना जाता है कि यह लगभग <strong>4.44 अरब वर्ष पहले</strong> मंगल के एक से तीन गुना आकार के एक पिंड के युवा पृथ्वी से टकराने के बाद बने मलबे से बना।</li>
+<li><strong>पृथ्वी का विकास</strong>:</li>
+<li>पृथ्वी लगभग <strong>4.6 अरब वर्ष</strong> पुरानी है; भारी पदार्थ केंद्र की ओर डूबे और हल्के ऊपर आए (<strong>विभेदन</strong>), जिससे भूपर्पटी से क्रोड तक परतें बनीं;</li>
+<li><strong>वायुमंडल</strong> तीन चरणों में विकसित हुआ: आरंभिक हाइड्रोजन और हीलियम वायुमंडल का सौर पवनों द्वारा छिन जाना; भीतर से गैसों और जलवाष्प का <strong>गैस-उत्सर्जन (डीगैसिंग)</strong>; और <strong>प्रकाश-संश्लेषण</strong> द्वारा ऑक्सीजन का जुड़ना;</li>
+<li><strong>जीवन</strong> लगभग <strong>3.8 अरब वर्ष</strong> पहले शुरू हुआ; भूवैज्ञानिक काल-मापक्रम पृथ्वी के इतिहास को महाकल्पों, कल्पों, युगों और उपयुगों में बाँटता है।</li>
+</ul></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#2"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch02.html" data-tid="geo-11-physical-geography-ch02"><span class="l-en">Take the chapter 2 quiz (8 questions)</span><span class="l-hi sub">अध्याय 2 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: Interior of the Earth</h2>
+<ul>
+<li><strong>Direct sources</strong>: rocks from mines (such as the gold mines of South Africa, 3–4 km deep), deep drilling projects (the <strong>Kola Superdeep Borehole</strong> in the Arctic reached about <strong>12 km</strong>; the Deep Ocean Drilling Project) and volcanic eruptions.</li>
+<li><strong>Indirect sources</strong>: increase of temperature, pressure and density with depth; <strong>meteors</strong>; <strong>gravity anomalies</strong>; magnetic surveys; and, above all, <strong>seismic waves</strong>.</li>
+<li><strong>Earthquake waves</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Wave</th>
+<th>Travels through</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P (primary)</td>
+<td>solids, liquids and gases</td>
+<td>fastest; first to arrive; vibrate parallel to the direction of the wave</td>
+</tr>
+<tr>
+<td>S (secondary)</td>
+<td>solids only</td>
+<td>arrive later; vibrate perpendicular to the direction of the wave</td>
+</tr>
+<tr>
+<td>Surface waves</td>
+<td>along the surface</td>
+<td>arrive last; the most destructive</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Shadow zone</strong>: seismographs within <strong>105°</strong> of the epicentre record both P and S waves; beyond <strong>145°</strong> only P waves arrive. The belt between <strong>105° and 145°</strong> is a shadow zone for both, and no S waves are recorded anywhere beyond 105°. Since S waves cannot pass through liquids, this shows that the <strong>outer core is liquid</strong>.</li>
+<li><strong>Measuring earthquakes</strong>: the <strong>Richter scale</strong> measures <strong>magnitude</strong> (energy released, 0 to 10); the <strong>Mercalli scale</strong> measures <strong>intensity</strong> (visible damage, 1 to 12). The point of origin inside the earth is the <strong>focus (hypocentre)</strong>; the point directly above it on the surface is the <strong>epicentre</strong>.</li>
+<li><strong>Types of earthquakes</strong>: tectonic (the most common), volcanic, collapse (in mining areas), explosion, and <strong>reservoir-induced</strong>.</li>
+<li><strong>Structure of the earth</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Depth and features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crust</td>
+<td>oceanic crust about 5 km thick; continental crust about 30 km, up to 70 km under the Himalayas; density about 3 g/cm³</td>
+</tr>
+<tr>
+<td>Mantle</td>
+<td>from the <strong>Moho discontinuity</strong> to about 2,900 km; its upper part, the <strong>asthenosphere</strong> (up to about 400 km), is the main source of magma; the crust and the uppermost mantle form the <strong>lithosphere</strong></td>
+</tr>
+<tr>
+<td>Core</td>
+<td>from 2,900 km; outer core liquid, inner core solid; made mostly of <strong>nickel and iron (nife)</strong>; density about 13 g/cm³ at the centre</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Volcanoes</strong>: <strong>shield</strong> volcanoes (basalt, gentle slopes, the largest, such as those of Hawaii), <strong>composite</strong> volcanoes (more viscous andesite lava, explosive eruptions), <strong>calderas</strong> (the most explosive, collapsing into themselves), <strong>flood basalt provinces</strong> (such as the <strong>Deccan Traps</strong>) and <strong>mid-ocean ridge</strong> volcanoes.</li>
+<li><strong>Intrusive forms</strong> (magma that cools inside the crust): <strong>batholiths</strong> (large dome-shaped granite bodies), <strong>laccoliths</strong> (dome-shaped with a level base), <strong>lapoliths</strong> (saucer-shaped), <strong>phacoliths</strong> (wavy, at the base of folds), <strong>sills</strong> (horizontal sheets) and <strong>dykes</strong> (vertical walls, common in the western Deccan).</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The Bureau of Indian Standards issued a revised earthquake design code in November 2025 with a new highest-risk Zone VI covering the whole Himalayan arc, but withdrew it in March 2026; the earlier code with Zones II to V remains in force. Check the updates log for any later change.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 3: पृथ्वी की आंतरिक संरचना</h2>
+<ul>
+<li><strong>प्रत्यक्ष स्रोत</strong>: खदानों की चट्टानें (जैसे दक्षिण अफ़्रीका की 3–4 किमी गहरी सोने की खदानें), गहरी प्रवेधन परियोजनाएँ (आर्कटिक का <strong>कोला सुपरडीप बोरहोल</strong> लगभग <strong>12 किमी</strong> तक पहुँचा; गहन समुद्र प्रवेधन परियोजना) और ज्वालामुखी उद्गार।</li>
+<li><strong>अप्रत्यक्ष स्रोत</strong>: गहराई के साथ तापमान, दबाव और घनत्व में वृद्धि; <strong>उल्काएँ</strong>; <strong>गुरुत्व विसंगतियाँ</strong>; चुंबकीय सर्वेक्षण; और सबसे बढ़कर <strong>भूकंपीय तरंगें</strong>।</li>
+<li><strong>भूकंपीय तरंगें</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>तरंग</th>
+<th>किसमें से गुज़रती है</th>
+<th>टिप्पणी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>P (प्राथमिक)</td>
+<td>ठोस, द्रव और गैस</td>
+<td>सबसे तेज़; सबसे पहले पहुँचती है; तरंग की दिशा के समानांतर कंपन</td>
+</tr>
+<tr>
+<td>S (द्वितीयक)</td>
+<td>केवल ठोस</td>
+<td>बाद में पहुँचती है; तरंग की दिशा के लंबवत कंपन</td>
+</tr>
+<tr>
+<td>धरातलीय तरंगें</td>
+<td>सतह के साथ</td>
+<td>सबसे अंत में पहुँचती हैं; सबसे विनाशकारी</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>छाया क्षेत्र</strong>: अधिकेंद्र से <strong>105°</strong> के भीतर के भूकंपलेखी P और S दोनों तरंगें दर्ज करते हैं; <strong>145°</strong> से आगे केवल P तरंगें पहुँचती हैं। <strong>105° और 145°</strong> के बीच की पट्टी दोनों के लिए छाया क्षेत्र है, और 105° के आगे कहीं भी S तरंगें दर्ज नहीं होतीं। चूँकि S तरंगें द्रव से नहीं गुज़र सकतीं, इससे पता चलता है कि <strong>बाहरी क्रोड द्रव</strong> है।</li>
+<li><strong>भूकंप का मापन</strong>: <strong>रिक्टर पैमाना</strong> <strong>परिमाण</strong> (मुक्त ऊर्जा, 0 से 10) मापता है; <strong>मरकैली पैमाना</strong> <strong>तीव्रता</strong> (दिखने वाली क्षति, 1 से 12) मापता है। पृथ्वी के भीतर उत्पत्ति का बिंदु <strong>उद्गम केंद्र (अवकेंद्र)</strong> है; सतह पर उसके ठीक ऊपर का बिंदु <strong>अधिकेंद्र</strong> है।</li>
+<li><strong>भूकंप के प्रकार</strong>: विवर्तनिक (सबसे सामान्य), ज्वालामुखीय, नियात (खनन क्षेत्रों में), विस्फोट, और <strong>बाँध (जलाशय) जनित</strong>।</li>
+<li><strong>पृथ्वी की संरचना</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>परत</th>
+<th>गहराई और विशेषताएँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>भूपर्पटी</td>
+<td>महासागरीय भूपर्पटी लगभग 5 किमी मोटी; महाद्वीपीय लगभग 30 किमी, हिमालय के नीचे 70 किमी तक; घनत्व लगभग 3 ग्राम/सेमी³</td>
+</tr>
+<tr>
+<td>मैंटल</td>
+<td><strong>मोहो असांतत्य</strong> से लगभग 2,900 किमी तक; इसका ऊपरी भाग, <strong>दुर्बलता मंडल (एस्थेनोस्फ़ीयर)</strong> (लगभग 400 किमी तक), मैग्मा का मुख्य स्रोत है; भूपर्पटी और मैंटल का सबसे ऊपरी भाग मिलकर <strong>स्थलमंडल</strong> बनाते हैं</td>
+</tr>
+<tr>
+<td>क्रोड</td>
+<td>2,900 किमी से; बाहरी क्रोड द्रव, आंतरिक क्रोड ठोस; मुख्यतः <strong>निकेल और लोहे (निफ़े)</strong> से बना; केंद्र पर घनत्व लगभग 13 ग्राम/सेमी³</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>ज्वालामुखी</strong>: <strong>शील्ड</strong> ज्वालामुखी (बेसाल्ट, हल्की ढलान, सबसे बड़े, जैसे हवाई के), <strong>मिश्रित</strong> ज्वालामुखी (अधिक गाढ़ा एंडेसाइट लावा, विस्फोटक उद्गार), <strong>काल्डेरा</strong> (सबसे विस्फोटक, अपने भीतर धँस जाने वाले), <strong>बाढ़ बेसाल्ट प्रांत</strong> (जैसे <strong>दक्कन ट्रैप</strong>) और <strong>मध्य-महासागरीय कटक</strong> ज्वालामुखी।</li>
+<li><strong>अंतर्वेधी आकृतियाँ</strong> (भूपर्पटी के भीतर ठंडा हुआ मैग्मा): <strong>बैथोलिथ</strong> (बड़े गुंबदाकार ग्रेनाइट पिंड), <strong>लैकोलिथ</strong> (समतल आधार वाले गुंबदाकार), <strong>लैपोलिथ</strong> (तश्तरी के आकार के), <strong>फैकोलिथ</strong> (वलनों के आधार पर लहरदार), <strong>सिल</strong> (क्षैतिज परतें) और <strong>डाइक</strong> (ऊर्ध्वाधर दीवारें, पश्चिमी दक्कन में सामान्य)।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>भारतीय मानक ब्यूरो ने नवंबर 2025 में संशोधित भूकंप डिज़ाइन संहिता जारी की, जिसमें पूरे हिमालयी चाप को नए सर्वाधिक जोखिम वाले ज़ोन VI में रखा गया, पर मार्च 2026 में उसे वापस ले लिया; ज़ोन II से V वाली पिछली संहिता लागू है। बाद के किसी बदलाव के लिए अपडेट लॉग देखें।</p></div></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#3"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch03.html" data-tid="geo-11-physical-geography-ch03"><span class="l-en">Take the chapter 3 quiz (10 questions)</span><span class="l-hi sub">अध्याय 3 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: Distribution of Oceans and Continents</h2>
+<ul>
+<li><strong>Continental drift</strong>: proposed by <strong>Alfred Wegener</strong> in <strong>1912</strong>. All continents formed one supercontinent, <strong>Pangaea</strong>, surrounded by one ocean, <strong>Panthalassa</strong>; about 200 million years ago Pangaea split into <strong>Laurasia</strong> (north) and <strong>Gondwanaland</strong> (south).</li>
+<li><strong>Evidence</strong>:</li>
+<li>the <strong>jig-saw fit</strong> of South America and Africa (a computer map by <strong>Edward Bullard</strong> in 1964, at the 1,000-fathom line);</li>
+<li><strong>rocks of the same age</strong> on both sides of the Atlantic (a 2,000-million-year-old belt in Brazil and West Africa);</li>
+<li><strong>tillite</strong> (glacial deposits): the Gondwana sediments of India have counterparts in Africa, the Falkland Islands, Madagascar, Antarctica and Australia;</li>
+<li><strong>placer gold</strong> on the Ghana coast, whose source rocks lie in Brazil;</li>
+<li><strong>fossils</strong>: lemurs in India, Madagascar and Africa; the reptile <strong>Mesosaurus</strong> in South Africa and Brazil.</li>
+<li>Wegener suggested the <strong>pole-fleeing force</strong> and the <strong>tidal force</strong> moved the continents, but these were considered too weak.</li>
+<li><strong>Convection currents</strong>: <strong>Arthur Holmes</strong> (1930s) suggested heat-driven currents in the mantle could move continents.</li>
+<li><strong>Sea-floor spreading</strong>: proposed by <strong>Harry Hess</strong> (1961). New crust forms at <strong>mid-oceanic ridges</strong> and spreads outward; ocean-floor rocks are young (none older than about 200 million years), while some continental rocks are about 3,200 million years old; rocks on either side of a ridge show matching <strong>magnetic stripes</strong>.</li>
+<li><strong>Plate tectonics</strong> (1967): the lithosphere is broken into plates that move over the asthenosphere.</li>
+<li><strong>seven major plates</strong>: Antarctic, North American, South American, Pacific, India–Australia–New Zealand, African, and Eurasian;</li>
+<li><strong>minor plates</strong> include the Cocos, Nazca, Arabian, Philippine, Caroline and Fuji plates;</li>
+<li><strong>boundaries</strong>: <strong>divergent</strong> (plates move apart; new crust forms, for example the Mid-Atlantic Ridge), <strong>convergent</strong> (one plate sinks under another, <strong>subduction</strong>; crust is destroyed) and <strong>transform</strong> (plates slide past each other; crust is neither created nor destroyed, for example the <strong>San Andreas</strong> fault);</li>
+<li>spreading is slowest at the <strong>Arctic Ridge</strong> (under 2.5 cm a year) and fastest at the <strong>East Pacific Rise</strong> (over 15 cm a year).</li>
+<li><strong>The Indian plate</strong>: about 140 million years ago it lay as far south as 50°S; it moved north, and the <strong>Deccan Traps</strong> erupted about 60 million years ago; it collided with Asia about <strong>40–50 million years ago</strong>, raising the <strong>Himalayas</strong>, which are still rising.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Match the scientist to the idea: Wegener (drift, 1912), Holmes (convection currents), Hess (sea-floor spreading, 1961). Know the three types of plate boundary with one example each, and the evidence for drift (tillite, placer gold, Mesosaurus).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 4: महासागरों और महाद्वीपों का वितरण</h2>
+<ul>
+<li><strong>महाद्वीपीय विस्थापन</strong>: <strong>अल्फ़्रेड वेगनर</strong> ने <strong>1912</strong> में प्रस्तुत किया। सभी महाद्वीप एक महाद्वीप <strong>पैंजिया</strong> के रूप में थे, जो एक महासागर <strong>पैंथालसा</strong> से घिरा था; लगभग 20 करोड़ वर्ष पहले पैंजिया <strong>लॉरेशिया</strong> (उत्तर) और <strong>गोंडवानालैंड</strong> (दक्षिण) में टूटा।</li>
+<li><strong>प्रमाण</strong>:</li>
+<li>दक्षिण अमेरिका और अफ़्रीका का <strong>साम्य (जिग-सॉ फ़िट)</strong> (1964 में <strong>एडवर्ड बुलार्ड</strong> का कंप्यूटर मानचित्र, 1,000 फ़ैदम रेखा पर);</li>
+<li>अटलांटिक के दोनों ओर <strong>समान आयु की चट्टानें</strong> (ब्राज़ील और पश्चिम अफ़्रीका में 200 करोड़ वर्ष पुरानी पट्टी);</li>
+<li><strong>टिलाइट</strong> (हिमनदीय निक्षेप): भारत के गोंडवाना अवसादों के समरूप अफ़्रीका, फ़ॉकलैंड द्वीप, मेडागास्कर, अंटार्कटिका और ऑस्ट्रेलिया में मिलते हैं;</li>
+<li>घाना तट पर <strong>प्लेसर सोना</strong>, जिसकी स्रोत चट्टानें ब्राज़ील में हैं;</li>
+<li><strong>जीवाश्म</strong>: भारत, मेडागास्कर और अफ़्रीका में लेमूर; दक्षिण अफ़्रीका और ब्राज़ील में सरीसृप <strong>मेसोसॉरस</strong>।</li>
+<li>वेगनर ने सुझाया कि <strong>ध्रुव-पलायन बल</strong> और <strong>ज्वारीय बल</strong> ने महाद्वीपों को खिसकाया, पर ये बहुत कमज़ोर माने गए।</li>
+<li><strong>संवहन धाराएँ</strong>: <strong>आर्थर होम्स</strong> (1930 का दशक) ने सुझाया कि मैंटल में ऊष्मा से चलने वाली धाराएँ महाद्वीपों को खिसका सकती हैं।</li>
+<li><strong>सागर-नितल प्रसरण</strong>: <strong>हैरी हेस</strong> (1961) ने प्रस्तुत किया। <strong>मध्य-महासागरीय कटकों</strong> पर नई भूपर्पटी बनती है और बाहर की ओर फैलती है; महासागर-तल की चट्टानें नई हैं (लगभग 20 करोड़ वर्ष से पुरानी कोई नहीं), जबकि कुछ महाद्वीपीय चट्टानें लगभग 320 करोड़ वर्ष पुरानी हैं; कटक के दोनों ओर की चट्टानों में समान <strong>चुंबकीय पट्टियाँ</strong> दिखती हैं।</li>
+<li><strong>प्लेट विवर्तनिकी</strong> (1967): स्थलमंडल प्लेटों में टूटा है जो दुर्बलता मंडल पर चलती हैं।</li>
+<li><strong>सात बड़ी प्लेटें</strong>: अंटार्कटिक, उत्तर अमेरिकी, दक्षिण अमेरिकी, प्रशांत, भारत–ऑस्ट्रेलिया–न्यूज़ीलैंड, अफ़्रीकी, और यूरेशियाई;</li>
+<li><strong>छोटी प्लेटों</strong> में कोकोस, नाज़का, अरब, फ़िलीपीन, कैरोलिन और फ़ूजी प्लेटें शामिल हैं;</li>
+<li><strong>सीमाएँ</strong>: <strong>अपसारी</strong> (प्लेटें दूर जाती हैं; नई भूपर्पटी बनती है, जैसे मध्य-अटलांटिक कटक), <strong>अभिसारी</strong> (एक प्लेट दूसरी के नीचे धँसती है, <strong>प्रविष्ठन</strong>; भूपर्पटी नष्ट होती है) और <strong>रूपांतर</strong> (प्लेटें एक-दूसरे के बगल से खिसकती हैं; भूपर्पटी न बनती है न नष्ट होती है, जैसे <strong>सैन एंड्रियास</strong> भ्रंश);</li>
+<li>प्रसरण <strong>आर्कटिक कटक</strong> पर सबसे धीमा (प्रति वर्ष 2.5 सेमी से कम) और <strong>पूर्वी प्रशांत उभार</strong> पर सबसे तेज़ (प्रति वर्ष 15 सेमी से अधिक) है।</li>
+<li><strong>भारतीय प्लेट</strong>: लगभग 14 करोड़ वर्ष पहले यह 50° दक्षिण तक थी; यह उत्तर की ओर बढ़ी, और लगभग 6 करोड़ वर्ष पहले <strong>दक्कन ट्रैप</strong> का उद्गार हुआ; लगभग <strong>4–5 करोड़ वर्ष पहले</strong> यह एशिया से टकराई, जिससे <strong>हिमालय</strong> उठा, जो अब भी ऊँचा हो रहा है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>वैज्ञानिक को विचार से मिलाइए: वेगनर (विस्थापन, 1912), होम्स (संवहन धाराएँ), हेस (सागर-नितल प्रसरण, 1961)। तीनों प्रकार की प्लेट सीमाएँ एक-एक उदाहरण के साथ, और विस्थापन के प्रमाण (टिलाइट, प्लेसर सोना, मेसोसॉरस) जानिए।</p></div></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#4"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch04.html" data-tid="geo-11-physical-geography-ch04"><span class="l-en">Take the chapter 4 quiz (10 questions)</span><span class="l-hi sub">अध्याय 4 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Chapter 5: Geomorphic Processes</h2>
+<ul>
+<li><strong>Endogenic</strong> forces come from within the earth (heat): <strong>diastrophism</strong> (orogeny or mountain building, <strong>epeirogeny</strong> or continental uplift and warping, earthquakes, plate movements) and <strong>volcanism</strong>. <strong>Exogenic</strong> forces work at the surface, driven by the sun: weathering, mass movements, erosion and deposition.</li>
+<li><strong>Weathering</strong> (the breakdown of rocks in place):</li>
+<li><strong>chemical</strong>: solution, <strong>carbonation</strong> (important in limestone), hydration, oxidation and reduction;</li>
+<li><strong>physical</strong>: unloading and expansion (which produces <strong>exfoliation</strong> domes), temperature changes, <strong>frost wedging</strong> (freezing and thawing of water in cracks), and salt weathering;</li>
+<li><strong>biological</strong>: burrowing animals, plant roots and human activity.</li>
+<li><strong>Importance of weathering</strong>: it is the first step in <strong>soil formation</strong> and in the <strong>enrichment of ores</strong> such as iron, manganese, aluminium (bauxite) and copper.</li>
+<li><strong>Mass movements</strong> (movement of rock debris down slopes under gravity):</li>
+<li><strong>slow</strong>: <strong>creep</strong> and <strong>solifluction</strong> (slow downslope flow of waterlogged soil, common in cold regions);</li>
+<li><strong>rapid</strong>: earthflows, <strong>mudflows</strong> and debris avalanches;</li>
+<li><strong>landslides</strong>: slumps, debris slides, rockslides and rock falls; frequent in the Himalayas and Western Ghats.</li>
+<li><strong>Soil formation</strong> depends on <strong>parent material, topography, climate, biological activity and time</strong>; climate is the most important active factor.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 5: भू-आकृतिक प्रक्रियाएँ</h2>
+<ul>
+<li><strong>अंतर्जात</strong> बल पृथ्वी के भीतर (ऊष्मा) से आते हैं: <strong>पटल विरूपण (डायस्ट्रोफ़िज़्म)</strong> (पर्वत निर्माण या ओरोजेनी, <strong>महाद्वीप निर्माण (एपिरोजेनी)</strong> यानी महाद्वीपों का उत्थान और विरूपण, भूकंप, प्लेट संचलन) और <strong>ज्वालामुखीयता</strong>। <strong>बहिर्जात</strong> बल सतह पर काम करते हैं, सूर्य से संचालित: अपक्षय, बृहत संचलन, अपरदन और निक्षेपण।</li>
+<li><strong>अपक्षय</strong> (चट्टानों का अपने स्थान पर टूटना):</li>
+<li><strong>रासायनिक</strong>: विलयन, <strong>कार्बोनेटीकरण</strong> (चूना पत्थर में महत्वपूर्ण), जलयोजन, ऑक्सीकरण और न्यूनीकरण;</li>
+<li><strong>भौतिक</strong>: भार-विहीनीकरण और विस्तार (जिससे <strong>अपशल्कन (एक्सफ़ोलिएशन)</strong> गुंबद बनते हैं), तापमान परिवर्तन, <strong>तुषार अपक्षय</strong> (दरारों में पानी का जमना और पिघलना), और लवण अपक्षय;</li>
+<li><strong>जैविक</strong>: बिल बनाने वाले जीव, पौधों की जड़ें और मानव गतिविधि।</li>
+<li><strong>अपक्षय का महत्व</strong>: यह <strong>मृदा निर्माण</strong> और लोहा, मैंगनीज़, एल्युमिनियम (बॉक्साइट) और ताँबे जैसे <strong>अयस्कों के संवर्धन</strong> का पहला चरण है।</li>
+<li><strong>बृहत संचलन</strong> (गुरुत्व के कारण ढलानों पर शैल मलबे का खिसकना):</li>
+<li><strong>मंद</strong>: <strong>मृदा सर्पण (क्रीप)</strong> और <strong>मृदा प्रवाह (सॉलिफ़्लक्शन)</strong> (जलभरी मिट्टी का ढलान पर धीमा बहाव, ठंडे क्षेत्रों में सामान्य);</li>
+<li><strong>तीव्र</strong>: भू-प्रवाह, <strong>पंक प्रवाह</strong> और मलबा अवधाव;</li>
+<li><strong>भूस्खलन</strong>: स्लंप, मलबा स्खलन, शैल स्खलन और शैल पतन; हिमालय और पश्चिमी घाट में बार-बार होते हैं।</li>
+<li><strong>मृदा निर्माण</strong> <strong>मूल पदार्थ, स्थलाकृति, जलवायु, जैविक क्रिया और समय</strong> पर निर्भर है; जलवायु सबसे महत्वपूर्ण सक्रिय कारक है।</li>
+</ul></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#5"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch05.html" data-tid="geo-11-physical-geography-ch05"><span class="l-en">Take the chapter 5 quiz (8 questions)</span><span class="l-hi sub">अध्याय 5 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch05-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s5"><div class="l-en"><h2>Chapter 6: Landforms and their Evolution</h2>
+<ul>
+<li><strong>Running water</strong> (in youth, maturity and old age of a landscape):</li>
+<li>erosional: <strong>V-shaped valleys</strong>, <strong>gorges</strong> and <strong>canyons</strong>, <strong>potholes</strong>, <strong>plunge pools</strong>, <strong>incised meanders</strong> and <strong>river terraces</strong>;</li>
+<li>depositional: <strong>alluvial fans</strong>, <strong>deltas</strong>, <strong>floodplains</strong>, <strong>natural levees</strong>, <strong>point bars</strong>, <strong>meanders</strong>, <strong>oxbow lakes</strong> and <strong>braided channels</strong>.</li>
+<li><strong>Groundwater</strong> in limestone (<strong>karst</strong> topography, named after the Karst region of the Balkans near the Adriatic): <strong>swallow holes</strong> and <strong>sinkholes</strong>, <strong>lapies</strong> (grooves and ridges), <strong>caves</strong>, and deposits of <strong>stalactites</strong> (hanging from the roof), <strong>stalagmites</strong> (rising from the floor) and <strong>pillars</strong> (where the two join).</li>
+<li><strong>Glaciers</strong>:</li>
+<li>erosional: <strong>cirques</strong>, <strong>horns</strong> and <strong>arêtes</strong> (serrated ridges), <strong>U-shaped valleys</strong>, and <strong>fjords</strong> (drowned glacial valleys along coasts, as in Norway);</li>
+<li>depositional: <strong>moraines</strong> (terminal, lateral, medial and ground), <strong>eskers</strong> (winding ridges of sand and gravel), <strong>outwash plains</strong> and <strong>drumlins</strong>.</li>
+<li><strong>Waves and currents</strong>:</li>
+<li>on <strong>high rocky coasts</strong>: <strong>cliffs</strong>, wave-cut terraces, sea caves and <strong>sea stacks</strong>;</li>
+<li>on <strong>low sedimentary coasts</strong>: <strong>beaches</strong>, dunes, <strong>bars</strong>, <strong>barriers</strong> and <strong>spits</strong>; a bar that closes off a bay creates a <strong>lagoon</strong>.</li>
+<li><strong>Winds</strong> (in deserts):</li>
+<li>erosional: <strong>pediments</strong> and <strong>pediplains</strong>, <strong>playas</strong> (shallow lakes in basins that leave salt crusts, called alkali flats, when they dry), <strong>deflation hollows</strong>, and <strong>mushroom rocks</strong>;</li>
+<li>depositional: <strong>sand dunes</strong>: <strong>barchans</strong> (crescent-shaped, with the horns pointing away from the wind direction, that is, downwind), <strong>parabolic</strong> dunes (the reverse of barchans), <strong>seifs</strong> (with only one wing), <strong>longitudinal</strong> dunes (parallel to the wind) and <strong>transverse</strong> dunes (at right angles to the wind).</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Sort landforms by agent and by process (erosion or deposition). Stalactites hang from the roof; stalagmites rise from the floor. Fjords and cirques are glacial; oxbow lakes and levees are river landforms; barchans and seifs are wind landforms.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 6: भू-आकृतियाँ तथा उनका विकास</h2>
+<ul>
+<li><strong>प्रवाहित जल</strong> (भूदृश्य की युवा, प्रौढ़ और वृद्ध अवस्था में):</li>
+<li>अपरदनात्मक: <strong>V-आकार की घाटियाँ</strong>, <strong>गॉर्ज</strong> और <strong>कैनियन</strong>, <strong>जलगर्तिका (पॉटहोल)</strong>, <strong>अवनमित कुंड (प्लंज पूल)</strong>, <strong>अधःकर्तित विसर्प</strong> और <strong>नदी वेदिकाएँ</strong>;</li>
+<li>निक्षेपणात्मक: <strong>जलोढ़ पंख</strong>, <strong>डेल्टा</strong>, <strong>बाढ़ के मैदान</strong>, <strong>प्राकृतिक तटबंध</strong>, <strong>विसर्पी रोधिकाएँ (पॉइंट बार)</strong>, <strong>विसर्प</strong>, <strong>गोखुर झीलें</strong> और <strong>गुंफित वाहिकाएँ</strong>।</li>
+<li>चूना पत्थर में <strong>भौमजल</strong> (<strong>कार्स्ट</strong> स्थलाकृति, एड्रियाटिक के पास बाल्कन के कार्स्ट क्षेत्र के नाम पर): <strong>घोल रंध्र</strong> और <strong>विलयन रंध्र (सिंकहोल)</strong>, <strong>लैपीज़</strong> (खाँचे और कटक), <strong>कंदराएँ</strong>, और <strong>स्टैलेक्टाइट</strong> (छत से लटकते), <strong>स्टैलेग्माइट</strong> (फ़र्श से उठते) और <strong>स्तंभ</strong> (जहाँ दोनों मिलते हैं) के निक्षेप।</li>
+<li><strong>हिमनद</strong>:</li>
+<li>अपरदनात्मक: <strong>सर्क</strong>, <strong>हॉर्न</strong> और <strong>अरेत</strong> (दाँतेदार कटक), <strong>U-आकार की घाटियाँ</strong>, और <strong>फ़ियोर्ड</strong> (तटों पर जलमग्न हिमनदीय घाटियाँ, जैसे नॉर्वे में);</li>
+<li>निक्षेपणात्मक: <strong>हिमोढ़ (मोरेन)</strong> (अंतस्थ, पार्श्विक, मध्यस्थ और तलस्थ), <strong>एस्कर</strong> (रेत और बजरी के घुमावदार कटक), <strong>हिमानी धौत मैदान</strong> और <strong>ड्रमलिन</strong>।</li>
+<li><strong>तरंगें और धाराएँ</strong>:</li>
+<li><strong>ऊँचे चट्टानी तटों</strong> पर: <strong>भृगु (क्लिफ़)</strong>, तरंग-घर्षित वेदिकाएँ, समुद्री गुफाएँ और <strong>समुद्री स्तंभ (स्टैक)</strong>;</li>
+<li><strong>निम्न अवसादी तटों</strong> पर: <strong>पुलिन (बीच)</strong>, टिब्बे, <strong>अपतट रोधिकाएँ</strong>, <strong>रोध</strong> और <strong>स्पिट</strong>; खाड़ी को बंद करने वाली रोधिका <strong>लैगून</strong> बनाती है।</li>
+<li><strong>पवन</strong> (मरुस्थलों में):</li>
+<li>अपरदनात्मक: <strong>पेडिमेंट</strong> और <strong>पेडीप्लेन</strong>, <strong>प्लाया</strong> (बेसिनों की उथली झीलें, जो सूखने पर लवण की परत छोड़ती हैं, जिसे क्षारीय समतल कहते हैं), <strong>अपवाहन गर्त</strong>, और <strong>छत्रक शिलाएँ</strong>;</li>
+<li>निक्षेपणात्मक: <strong>बालू टिब्बे</strong>: <strong>बरखान</strong> (अर्धचंद्राकार, जिनके सिरे पवन जिस ओर बह रही है उसी ओर, यानी पवनानुवर्ती दिशा में, होते हैं), <strong>परवलयिक</strong> टिब्बे (बरखान के उलट), <strong>सीफ़</strong> (केवल एक भुजा वाले), <strong>अनुदैर्ध्य</strong> टिब्बे (पवन के समानांतर) और <strong>अनुप्रस्थ</strong> टिब्बे (पवन के समकोण पर)।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>स्थलरूपों को कारक और प्रक्रिया (अपरदन या निक्षेपण) के अनुसार छाँटिए। स्टैलेक्टाइट छत से लटकते हैं; स्टैलेग्माइट फ़र्श से उठते हैं। फ़ियोर्ड और सर्क हिमनदीय हैं; गोखुर झीलें और तटबंध नदी के स्थलरूप हैं; बरखान और सीफ़ पवन के स्थलरूप हैं।</p></div></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#6"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch06.html" data-tid="geo-11-physical-geography-ch06"><span class="l-en">Take the chapter 6 quiz (10 questions)</span><span class="l-hi sub">अध्याय 6 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch06-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s6"><div class="l-en"><h2>Chapter 7: Composition and Structure of Atmosphere</h2>
+<ul>
+<li><strong>Composition</strong> of dry air: <strong>nitrogen</strong> 78.08%, <strong>oxygen</strong> 20.95%, <strong>argon</strong> 0.93%, <strong>carbon dioxide</strong> about 0.04% (over 420 ppm today and rising), and traces of neon, helium, ozone and hydrogen.</li>
+<li><strong>Water vapour</strong> varies from up to 4% of the air in the warm, wet tropics to less than 1% in deserts and polar regions; it absorbs heat and makes clouds and rain possible.</li>
+<li><strong>Dust particles</strong> act as nuclei on which water vapour condenses.</li>
+<li><strong>Ozone</strong> is found mainly in the stratosphere, 10–50 km above the surface, and absorbs <strong>ultraviolet</strong> radiation.</li>
+<li><strong>Layers of the atmosphere</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Height</th>
+<th>Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Troposphere</td>
+<td>average 13 km; about 8 km at the poles and 18 km at the equator</td>
+<td>all weather occurs here; temperature falls about 6.5°C per km of height (normal lapse rate)</td>
+</tr>
+<tr>
+<td>Tropopause</td>
+<td>boundary</td>
+<td>about −80°C over the equator, −45°C over the poles</td>
+</tr>
+<tr>
+<td>Stratosphere</td>
+<td>up to about 50 km</td>
+<td>contains the <strong>ozone layer</strong></td>
+</tr>
+<tr>
+<td>Mesosphere</td>
+<td>50–80 km</td>
+<td>temperature falls to about −100°C at 80 km</td>
+</tr>
+<tr>
+<td>Thermosphere (ionosphere)</td>
+<td>80–400 km</td>
+<td>electrically charged particles reflect <strong>radio waves</strong></td>
+</tr>
+<tr>
+<td>Exosphere</td>
+<td>above</td>
+<td>the thinnest outer layer</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Elements of weather and climate</strong>: temperature, pressure, winds, humidity, clouds and precipitation.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 7: वायुमंडल का संघटन तथा संरचना</h2>
+<ul>
+<li>शुष्क वायु का <strong>संघटन</strong>: <strong>नाइट्रोजन</strong> 78.08%, <strong>ऑक्सीजन</strong> 20.95%, <strong>आर्गन</strong> 0.93%, <strong>कार्बन डाइऑक्साइड</strong> लगभग 0.04% (आज 420 ppm से अधिक और बढ़ रही), और नियॉन, हीलियम, ओज़ोन और हाइड्रोजन की सूक्ष्म मात्राएँ।</li>
+<li><strong>जलवाष्प</strong> गर्म और आर्द्र उष्णकटिबंध में वायु के 4% तक से लेकर मरुस्थलों और ध्रुवीय क्षेत्रों में 1% से कम तक बदलती है; यह ऊष्मा सोखती है और बादल व वर्षा संभव बनाती है।</li>
+<li><strong>धूल कण</strong> ऐसे केंद्रक का काम करते हैं जिन पर जलवाष्प संघनित होती है।</li>
+<li><strong>ओज़ोन</strong> मुख्यतः समतापमंडल में, सतह से 10–50 किमी ऊपर, पाई जाती है और <strong>पराबैंगनी</strong> विकिरण सोखती है।</li>
+<li><strong>वायुमंडल की परतें</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>परत</th>
+<th>ऊँचाई</th>
+<th>विशेषताएँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>क्षोभमंडल</td>
+<td>औसत 13 किमी; ध्रुवों पर लगभग 8 किमी और विषुवत वृत्त पर 18 किमी</td>
+<td>सारा मौसम यहीं होता है; ऊँचाई के हर किमी पर तापमान लगभग 6.5°C घटता है (सामान्य ह्रास दर)</td>
+</tr>
+<tr>
+<td>क्षोभसीमा</td>
+<td>सीमा</td>
+<td>विषुवत वृत्त के ऊपर लगभग −80°C, ध्रुवों के ऊपर −45°C</td>
+</tr>
+<tr>
+<td>समतापमंडल</td>
+<td>लगभग 50 किमी तक</td>
+<td><strong>ओज़ोन परत</strong> यहीं है</td>
+</tr>
+<tr>
+<td>मध्यमंडल</td>
+<td>50–80 किमी</td>
+<td>80 किमी पर तापमान लगभग −100°C तक गिरता है</td>
+</tr>
+<tr>
+<td>बाह्य वायुमंडल (आयनमंडल)</td>
+<td>80–400 किमी</td>
+<td>विद्युत आवेशित कण <strong>रेडियो तरंगों</strong> को परावर्तित करते हैं</td>
+</tr>
+<tr>
+<td>बहिर्मंडल</td>
+<td>ऊपर</td>
+<td>सबसे विरल बाहरी परत</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>मौसम और जलवायु के तत्व</strong>: तापमान, दबाव, पवनें, आर्द्रता, बादल और वर्षण।</li>
+</ul></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#7"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch07.html" data-tid="geo-11-physical-geography-ch07"><span class="l-en">Take the chapter 7 quiz (8 questions)</span><span class="l-hi sub">अध्याय 7 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch07-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s7"><div class="l-en"><h2>Chapter 8: Solar Radiation, Heat Balance and Temperature</h2>
+<ul>
+<li><strong>Insolation</strong>: the energy received from the sun as short waves. The earth is farthest from the sun (<strong>aphelion</strong>, about 152 million km) around <strong>4 July</strong> and nearest (<strong>perihelion</strong>, about 147 million km) around <strong>3 January</strong>.</li>
+<li><strong>Factors affecting insolation</strong>: rotation of the earth, the <strong>angle of the sun's rays</strong>, the <strong>length of the day</strong>, the transparency of the atmosphere and the configuration of land. The highest insolation is received over the <strong>subtropical deserts</strong>, where clouds are fewest.</li>
+<li><strong>Heating and cooling of the atmosphere</strong>: <strong>conduction</strong>, <strong>convection</strong> (vertical), <strong>advection</strong> (horizontal movement of air, such as the hot <strong>loo</strong> winds of north India in summer) and <strong>terrestrial radiation</strong> (long-wave heat given off by the earth, which the atmosphere absorbs).</li>
+<li><strong>Heat budget</strong> (of 100 units of incoming radiation):</li>
+<li>35 units are reflected back to space before reaching the surface (27 from the tops of clouds, 2 from snow and ice, and 6 scattered by the atmosphere); this reflected share is the earth's <strong>albedo</strong>;</li>
+<li>65 units are absorbed: 14 by the atmosphere and 51 by the earth's surface;</li>
+<li>the earth radiates 51 units: 17 go directly to space and 34 are absorbed by the atmosphere; the atmosphere radiates 48 units (14 + 34) to space; in all, 65 units leave, balancing what was absorbed.</li>
+<li><strong>Latitudinal balance</strong>: there is a heat <strong>surplus</strong> between about 40°N and 40°S and a <strong>deficit</strong> towards the poles; winds and ocean currents carry heat poleward.</li>
+<li><strong>Factors controlling temperature</strong>: latitude, <strong>altitude</strong>, distance from the sea, <strong>air masses</strong> and <strong>ocean currents</strong>.</li>
+<li><strong>Inversion of temperature</strong>: on long winter nights with clear skies and still air, the ground cools quickly and the air near it becomes colder than the air above; cold air also drains down slopes into valleys, causing <strong>frost</strong> in valley floors while slopes stay warmer.</li>
+<li><strong>Temperature range</strong>: the largest annual range, over 60°C, is in north-eastern Eurasia (Siberia), because of continentality; the smallest, about 3°C, is between 20°S and 15°N.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Know the heat budget numbers (35 reflected, 14 absorbed by the atmosphere, 51 by the surface), aphelion (4 July) and perihelion (3 January), and the conditions for temperature inversion.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 8: सौर विकिरण, ऊष्मा संतुलन एवं तापमान</h2>
+<ul>
+<li><strong>सूर्यातप</strong>: सूर्य से लघु तरंगों के रूप में प्राप्त ऊर्जा। पृथ्वी <strong>4 जुलाई</strong> के आसपास सूर्य से सबसे दूर (<strong>अपसौर</strong>, लगभग 15.2 करोड़ किमी) और <strong>3 जनवरी</strong> के आसपास सबसे पास (<strong>उपसौर</strong>, लगभग 14.7 करोड़ किमी) होती है।</li>
+<li><strong>सूर्यातप को प्रभावित करने वाले कारक</strong>: पृथ्वी का घूर्णन, <strong>सूर्य की किरणों का कोण</strong>, <strong>दिन की अवधि</strong>, वायुमंडल की पारदर्शिता और स्थल का विन्यास। सबसे अधिक सूर्यातप <strong>उपोष्ण मरुस्थलों</strong> पर प्राप्त होता है, जहाँ बादल सबसे कम होते हैं।</li>
+<li><strong>वायुमंडल का गर्म और ठंडा होना</strong>: <strong>चालन</strong>, <strong>संवहन</strong> (ऊर्ध्वाधर), <strong>अभिवहन</strong> (वायु की क्षैतिज गति, जैसे गर्मियों में उत्तर भारत की गर्म <strong>लू</strong>) और <strong>पार्थिव विकिरण</strong> (पृथ्वी द्वारा छोड़ी गई दीर्घ तरंग ऊष्मा, जिसे वायुमंडल सोखता है)।</li>
+<li><strong>ऊष्मा बजट</strong> (आने वाले विकिरण की 100 इकाइयों में से):</li>
+<li>35 इकाइयाँ सतह तक पहुँचने से पहले ही अंतरिक्ष में परावर्तित हो जाती हैं (27 बादलों के शीर्ष से, 2 हिम और बर्फ़ से, और 6 वायुमंडल द्वारा प्रकीर्णित); यह परावर्तित भाग पृथ्वी का <strong>ऐल्बिडो</strong> है;</li>
+<li>65 इकाइयाँ सोखी जाती हैं: 14 वायुमंडल द्वारा और 51 पृथ्वी की सतह द्वारा;</li>
+<li>पृथ्वी 51 इकाइयाँ विकिरित करती है: 17 सीधे अंतरिक्ष में जाती हैं और 34 वायुमंडल सोखता है; वायुमंडल 48 इकाइयाँ (14 + 34) अंतरिक्ष में विकिरित करता है; कुल 65 इकाइयाँ लौटती हैं, जो सोखी गई मात्रा के बराबर हैं।</li>
+<li><strong>अक्षांशीय संतुलन</strong>: लगभग 40° उत्तर और 40° दक्षिण के बीच ऊष्मा का <strong>अधिशेष</strong> और ध्रुवों की ओर <strong>कमी</strong> है; पवनें और महासागरीय धाराएँ ऊष्मा को ध्रुवों की ओर ले जाती हैं।</li>
+<li><strong>तापमान को नियंत्रित करने वाले कारक</strong>: अक्षांश, <strong>ऊँचाई</strong>, समुद्र से दूरी, <strong>वायुराशियाँ</strong> और <strong>महासागरीय धाराएँ</strong>।</li>
+<li><strong>तापमान का व्युत्क्रमण</strong>: स्वच्छ आकाश और शांत वायु वाली लंबी शीत रातों में भूमि जल्दी ठंडी होती है और उसके पास की वायु ऊपर की वायु से ठंडी हो जाती है; ठंडी वायु ढलानों से घाटियों में भी उतरती है, जिससे घाटी के तल में <strong>पाला</strong> पड़ता है जबकि ढलानें गर्म रहती हैं।</li>
+<li><strong>तापांतर</strong>: सबसे बड़ा वार्षिक तापांतर, 60°C से अधिक, उत्तर-पूर्वी यूरेशिया (साइबेरिया) में है, महाद्वीपीयता के कारण; सबसे छोटा, लगभग 3°C, 20° दक्षिण और 15° उत्तर के बीच है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>ऊष्मा बजट के अंक (35 परावर्तित, 14 वायुमंडल द्वारा, 51 सतह द्वारा सोखे), अपसौर (4 जुलाई) और उपसौर (3 जनवरी), और तापमान व्युत्क्रमण की दशाएँ जानिए।</p></div></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#8"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch08.html" data-tid="geo-11-physical-geography-ch08"><span class="l-en">Take the chapter 8 quiz (10 questions)</span><span class="l-hi sub">अध्याय 8 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch08-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s8"><div class="l-en"><h2>Chapter 9: Atmospheric Circulation and Weather Systems</h2>
+<ul>
+<li><strong>Pressure</strong> falls with height, about 1 mb for every 10 m in the lower atmosphere. Lines joining places of equal pressure are <strong>isobars</strong>.</li>
+<li><strong>Pressure belts</strong>: the <strong>equatorial low</strong>, the <strong>subtropical highs</strong> (about 30°N and S), the <strong>sub-polar lows</strong> (about 60°N and S) and the <strong>polar highs</strong>. The belts shift with the apparent movement of the sun.</li>
+<li><strong>Forces affecting winds</strong>:</li>
+<li>the <strong>pressure gradient force</strong> (wind blows from high to low pressure);</li>
+<li><strong>friction</strong> (greatest at the surface);</li>
+<li>the <strong>Coriolis force</strong> (described by <strong>Gaspard de Coriolis</strong> in 1844): it deflects winds to the <strong>right in the northern hemisphere</strong> and to the <strong>left in the southern</strong>; it is greatest at the poles and absent at the equator;</li>
+<li>away from the surface, where friction is low, winds blow parallel to the isobars (<strong>geostrophic winds</strong>).</li>
+<li><strong>Cyclones</strong> (low pressure) circulate <strong>anticlockwise</strong> in the northern hemisphere and clockwise in the southern; anticyclones do the opposite.</li>
+<li><strong>General circulation</strong>: three cells in each hemisphere, the <strong>Hadley</strong>, <strong>Ferrel</strong> and <strong>polar</strong> cells; the <strong>trade winds</strong>, <strong>westerlies</strong> and <strong>polar easterlies</strong>; the <strong>Inter-Tropical Convergence Zone (ITCZ)</strong>, where the trade winds meet near the equator.</li>
+<li><strong>El Niño and the Southern Oscillation (ENSO)</strong>: El Niño is the appearance of warm water off the coast of <strong>Peru</strong>, every 2 to 5 years, replacing the cold Peru current; it is linked to a see-saw of pressure across the Pacific (the Southern Oscillation) and affects the Indian monsoon.</li>
+<li><strong>Local winds</strong>: land and sea breezes; mountain and valley winds (cold air flowing down slopes at night is a <strong>katabatic</strong> wind).</li>
+<li><strong>Air masses and fronts</strong>: air masses take on the properties of their <strong>source regions</strong> (maritime or continental, tropical or polar); fronts are <strong>cold, warm, stationary</strong> or <strong>occluded</strong>.</li>
+<li><strong>Extra-tropical cyclones</strong> form along the polar front in the middle and high latitudes, cover large areas, and move <strong>west to east</strong>.</li>
+<li><strong>Tropical cyclones</strong> form over warm seas with a surface temperature above <strong>27°C</strong>, need the <strong>Coriolis force</strong> (so they do not form at the equator), small variations in vertical wind speed and a pre-existing weak low. They are called <strong>cyclones</strong> in the Indian Ocean, <strong>hurricanes</strong> in the Atlantic, <strong>typhoons</strong> in the western Pacific and South China Sea, and <strong>willy-willies</strong> in western Australia. The calm centre is the <strong>eye</strong>; the cyclone weakens after <strong>landfall</strong>.</li>
+<li><strong>Thunderstorms and tornadoes</strong>: a <strong>tornado</strong> is a violent, funnel-shaped storm; over the sea it is a <strong>waterspout</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>Cyclones in the north Indian Ocean are named from a list of 169 names adopted in 2020, with 13 names from each of 13 member countries of the WMO/ESCAP Panel on Tropical Cyclones; India Meteorological Department's centre in New Delhi issues the advisories.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 9: वायुमंडलीय परिसंचरण तथा मौसम प्रणालियाँ</h2>
+<ul>
+<li>निचले वायुमंडल में ऊँचाई के साथ <strong>दबाव</strong> हर 10 मीटर पर लगभग 1 मिलीबार घटता है। समान दबाव वाले स्थानों को मिलाने वाली रेखाएँ <strong>समदाब रेखाएँ</strong> हैं।</li>
+<li><strong>दाब पेटियाँ</strong>: <strong>विषुवतीय निम्न</strong>, <strong>उपोष्ण उच्च</strong> (लगभग 30° उत्तर और दक्षिण), <strong>उपध्रुवीय निम्न</strong> (लगभग 60° उत्तर और दक्षिण) और <strong>ध्रुवीय उच्च</strong>। सूर्य की आभासी गति के साथ पेटियाँ खिसकती हैं।</li>
+<li><strong>पवनों को प्रभावित करने वाले बल</strong>:</li>
+<li><strong>दाब प्रवणता बल</strong> (पवन उच्च से निम्न दबाव की ओर बहती है);</li>
+<li><strong>घर्षण</strong> (सतह पर सबसे अधिक);</li>
+<li><strong>कोरिऑलिस बल</strong> (1844 में <strong>गैस्पर्ड डी कोरिऑलिस</strong> द्वारा वर्णित): यह पवनों को <strong>उत्तरी गोलार्ध में दाईं ओर</strong> और <strong>दक्षिणी में बाईं ओर</strong> मोड़ता है; ध्रुवों पर सबसे अधिक और विषुवत वृत्त पर अनुपस्थित;</li>
+<li>सतह से दूर, जहाँ घर्षण कम है, पवनें समदाब रेखाओं के समानांतर बहती हैं (<strong>भू-विक्षेपी पवनें</strong>)।</li>
+<li><strong>चक्रवात</strong> (निम्न दाब) उत्तरी गोलार्ध में <strong>वामावर्त</strong> और दक्षिणी में दक्षिणावर्त घूमते हैं; प्रतिचक्रवात इसके उलट।</li>
+<li><strong>सामान्य परिसंचरण</strong>: हर गोलार्ध में तीन कोष्ठ, <strong>हैडले</strong>, <strong>फ़ेरल</strong> और <strong>ध्रुवीय</strong> कोष्ठ; <strong>व्यापारिक पवनें</strong>, <strong>पछुआ पवनें</strong> और <strong>ध्रुवीय पूर्वी पवनें</strong>; <strong>अंतः-उष्णकटिबंधीय अभिसरण क्षेत्र (ITCZ)</strong>, जहाँ विषुवत वृत्त के पास व्यापारिक पवनें मिलती हैं।</li>
+<li><strong>एल नीनो और दक्षिणी दोलन (ENSO)</strong>: एल नीनो <strong>पेरू</strong> के तट पर हर 2 से 5 वर्ष में गर्म जल का प्रकट होना है, जो ठंडी पेरू धारा का स्थान ले लेता है; यह प्रशांत के आर-पार दबाव के झूले (दक्षिणी दोलन) से जुड़ा है और भारतीय मानसून को प्रभावित करता है।</li>
+<li><strong>स्थानीय पवनें</strong>: स्थल और समुद्र समीर; पर्वत और घाटी समीर (रात में ढलानों से नीचे बहने वाली ठंडी वायु <strong>कैटाबेटिक</strong> पवन है)।</li>
+<li><strong>वायुराशियाँ और वाताग्र</strong>: वायुराशियाँ अपने <strong>उद्गम क्षेत्रों</strong> के गुण ग्रहण करती हैं (समुद्री या महाद्वीपीय, उष्ण या ध्रुवीय); वाताग्र <strong>शीत, उष्ण, अचर</strong> या <strong>अधिविष्ट</strong> होते हैं।</li>
+<li><strong>शीतोष्ण (बहिरूष्ण) चक्रवात</strong> मध्य और उच्च अक्षांशों में ध्रुवीय वाताग्र के साथ बनते हैं, बड़े क्षेत्र घेरते हैं, और <strong>पश्चिम से पूर्व</strong> चलते हैं।</li>
+<li><strong>उष्णकटिबंधीय चक्रवात</strong> <strong>27°C</strong> से अधिक सतही तापमान वाले गर्म समुद्रों पर बनते हैं, उन्हें <strong>कोरिऑलिस बल</strong> चाहिए (इसलिए विषुवत वृत्त पर नहीं बनते), ऊर्ध्वाधर पवन गति में कम अंतर और पहले से मौजूद कमज़ोर निम्न दाब चाहिए। हिंद महासागर में इन्हें <strong>चक्रवात</strong>, अटलांटिक में <strong>हरीकेन</strong>, पश्चिमी प्रशांत और दक्षिण चीन सागर में <strong>टाइफ़ून</strong>, और पश्चिमी ऑस्ट्रेलिया में <strong>विली-विलीज़</strong> कहते हैं। शांत केंद्र <strong>अक्षु (आई)</strong> है; <strong>स्थलावतरण</strong> के बाद चक्रवात कमज़ोर पड़ता है।</li>
+<li><strong>तड़ित झंझा और टॉरनेडो</strong>: <strong>टॉरनेडो</strong> एक प्रचंड, कीप के आकार का तूफ़ान है; समुद्र पर यह <strong>जल स्तंभ (वॉटरस्पाउट)</strong> कहलाता है।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>उत्तर हिंद महासागर के चक्रवातों के नाम 2020 में अपनाई गई 169 नामों की सूची से रखे जाते हैं, जिसमें उष्णकटिबंधीय चक्रवातों पर WMO/ESCAP पैनल के 13 सदस्य देशों के 13-13 नाम हैं; भारत मौसम विज्ञान विभाग का नई दिल्ली केंद्र परामर्श जारी करता है।</p></div></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#9"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch09.html" data-tid="geo-11-physical-geography-ch09"><span class="l-en">Take the chapter 9 quiz (10 questions)</span><span class="l-hi sub">अध्याय 9 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch09-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s9"><div class="l-en"><h2>Chapter 10: Water in the Atmosphere</h2>
+<ul>
+<li><strong>Humidity</strong>: <strong>absolute</strong> humidity is the actual amount of water vapour in the air; <strong>relative</strong> humidity is the percentage of moisture present compared with what the air could hold at that temperature. Air that holds all it can is <strong>saturated</strong>; the temperature at which this happens is the <strong>dew point</strong>.</li>
+<li><strong>Forms of condensation</strong>: <strong>dew</strong> (when the dew point is above freezing), <strong>frost</strong> (below freezing), <strong>fog</strong> and <strong>mist</strong> (fog mixed with smoke is <strong>smog</strong>), and <strong>clouds</strong>.</li>
+<li><strong>Clouds</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cirrus</td>
+<td>high (8–12 km), thin and feathery</td>
+</tr>
+<tr>
+<td>Cumulus</td>
+<td>4–7 km, like cotton wool</td>
+</tr>
+<tr>
+<td>Stratus</td>
+<td>layered, covering large parts of the sky</td>
+</tr>
+<tr>
+<td>Nimbus</td>
+<td>black or dark grey, low, bringing rain</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Precipitation</strong>: rain, <strong>snow</strong>, <strong>sleet</strong> (frozen raindrops and refrozen meltwater) and <strong>hail</strong> (layered balls of ice).</li>
+<li><strong>Types of rainfall</strong>:</li>
+<li><strong>convectional</strong>: heated air rises and cools, giving afternoon showers, common in the equatorial belt;</li>
+<li><strong>orographic (relief)</strong>: moist air forced up a mountain; the <strong>windward</strong> side gets heavy rain, and the <strong>leeward</strong> side lies in a <strong>rain-shadow</strong> area;</li>
+<li><strong>cyclonic</strong>: from cyclones and fronts.</li>
+<li>The equatorial belt and the windward slopes of coastal mountains get more than 200 cm of rain a year; interior continents and leeward sides get much less.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 10: वायुमंडल में जल</h2>
+<ul>
+<li><strong>आर्द्रता</strong>: <strong>निरपेक्ष</strong> आर्द्रता वायु में जलवाष्प की वास्तविक मात्रा है; <strong>सापेक्ष</strong> आर्द्रता उस तापमान पर वायु जितनी नमी रख सकती है, उसकी तुलना में उपस्थित नमी का प्रतिशत है। जितनी नमी रख सकती है उतनी रखने वाली वायु <strong>संतृप्त</strong> है; जिस तापमान पर ऐसा होता है वह <strong>ओसांक</strong> है।</li>
+<li><strong>संघनन के रूप</strong>: <strong>ओस</strong> (जब ओसांक हिमांक से ऊपर हो), <strong>तुषार/पाला</strong> (हिमांक से नीचे), <strong>कोहरा</strong> और <strong>कुहासा</strong> (धुएँ से मिला कोहरा <strong>धूम्र-कोहरा (स्मॉग)</strong> है), और <strong>बादल</strong>।</li>
+<li><strong>बादल</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>विशेषताएँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>पक्षाभ (सिरस)</td>
+<td>ऊँचे (8–12 किमी), पतले और पंख जैसे</td>
+</tr>
+<tr>
+<td>कपासी (क्यूम्यलस)</td>
+<td>4–7 किमी, रुई जैसे</td>
+</tr>
+<tr>
+<td>स्तरी (स्ट्रेटस)</td>
+<td>परतदार, आकाश के बड़े भाग को ढकने वाले</td>
+</tr>
+<tr>
+<td>वर्षा मेघ (निंबस)</td>
+<td>काले या गहरे धूसर, नीचे, वर्षा लाने वाले</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>वर्षण</strong>: वर्षा, <strong>हिमपात</strong>, <strong>सहिम वृष्टि (स्लीट)</strong> (जमी हुई वर्षा बूँदें और दोबारा जमा पिघला जल) और <strong>ओलावृष्टि</strong> (बर्फ़ की परतदार गोलियाँ)।</li>
+<li><strong>वर्षा के प्रकार</strong>:</li>
+<li><strong>संवहनीय</strong>: गर्म वायु ऊपर उठकर ठंडी होती है, जिससे दोपहर बाद बौछारें आती हैं, विषुवतीय पेटी में सामान्य;</li>
+<li><strong>पर्वतीय (उच्चावच)</strong>: नम वायु को पर्वत के ऊपर चढ़ना पड़ता है; <strong>पवनमुखी</strong> ढलान पर भारी वर्षा होती है, और <strong>पवनविमुखी</strong> ढलान <strong>वृष्टि-छाया</strong> क्षेत्र में रहती है;</li>
+<li><strong>चक्रवाती</strong>: चक्रवातों और वाताग्रों से।</li>
+<li>विषुवतीय पेटी और तटीय पर्वतों की पवनमुखी ढलानों पर वर्ष में 200 सेमी से अधिक वर्षा होती है; महाद्वीपों के भीतरी भागों और पवनविमुखी ओर बहुत कम।</li>
+</ul></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#10"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch10.html" data-tid="geo-11-physical-geography-ch10"><span class="l-en">Take the chapter 10 quiz (8 questions)</span><span class="l-hi sub">अध्याय 10 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch10-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s10"><div class="l-en"><h2>Chapter 11: World Climate and Climate Change</h2>
+<ul>
+<li><strong>Köppen's classification</strong> uses mean annual and mean monthly <strong>temperature and precipitation</strong>, with capital letters for groups and small letters for seasons of rainfall:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Type</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A: tropical humid</td>
+<td>Af (tropical wet), Am (monsoon), Aw (tropical wet and dry)</td>
+<td>Amazon basin, western coast of India, savanna</td>
+</tr>
+<tr>
+<td>B: dry</td>
+<td>BS (steppe), BW (desert)</td>
+<td>Thar, Sahara</td>
+</tr>
+<tr>
+<td>C: warm temperate</td>
+<td>Cfa (humid subtropical), Cs (Mediterranean), Cfb (marine west coast)</td>
+<td>eastern China, Mediterranean coasts, western Europe</td>
+</tr>
+<tr>
+<td>D: cold snow forest</td>
+<td>Df, Dw</td>
+<td>Canada, Siberia</td>
+</tr>
+<tr>
+<td>E: cold</td>
+<td>ET (tundra), EF (ice cap)</td>
+<td>Arctic coasts, Greenland, Antarctica</td>
+</tr>
+<tr>
+<td>H: highland</td>
+<td></td>
+<td>high mountains</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Small letters: <strong>f</strong> (no dry season), <strong>m</strong> (monsoon), <strong>w</strong> (winter dry season) and <strong>s</strong> (summer dry season).</li>
+<li><strong>Climate in the past</strong>: the earth has had warm and cold periods; the "<strong>Little Ice Age</strong>" in Europe lasted roughly from the 16th to the mid-19th century.</li>
+<li><strong>Causes of climate change</strong>: astronomical (variations in <strong>sunspot</strong> activity and <strong>Milankovitch oscillations</strong> in the earth's orbit and tilt), <strong>volcanic eruptions</strong> (which cool the earth for a while), and human activity, mainly the emission of <strong>greenhouse gases</strong> (carbon dioxide, methane, nitrous oxide, CFCs).</li>
+<li><strong>Global warming</strong>: the <strong>Kyoto Protocol</strong> (1997, in force from 2005) set binding emission cuts for developed countries.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The Paris Agreement (2015) aims to keep warming well below 2°C and to try for 1.5°C. India's target is net-zero emissions by 2070 (announced at COP26, Glasgow, 2021). The World Meteorological Organization confirmed 2024 as the warmest year on record, about 1.55°C above pre-industrial levels.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 11: विश्व की जलवायु एवं जलवायु परिवर्तन</h2>
+<ul>
+<li><strong>कोपेन का वर्गीकरण</strong> औसत वार्षिक और औसत मासिक <strong>तापमान और वर्षण</strong> का उपयोग करता है, समूहों के लिए बड़े अक्षरों और वर्षा की ऋतुओं के लिए छोटे अक्षरों के साथ:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>समूह</th>
+<th>प्रकार</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A: उष्णकटिबंधीय आर्द्र</td>
+<td>Af (उष्ण आर्द्र), Am (मानसून), Aw (उष्ण आर्द्र और शुष्क)</td>
+<td>अमेज़न बेसिन, भारत का पश्चिमी तट, सवाना</td>
+</tr>
+<tr>
+<td>B: शुष्क</td>
+<td>BS (स्टेपी), BW (मरुस्थल)</td>
+<td>थार, सहारा</td>
+</tr>
+<tr>
+<td>C: कोष्ण शीतोष्ण</td>
+<td>Cfa (आर्द्र उपोष्ण), Cs (भूमध्यसागरीय), Cfb (समुद्री पश्चिमी तट)</td>
+<td>पूर्वी चीन, भूमध्यसागरीय तट, पश्चिमी यूरोप</td>
+</tr>
+<tr>
+<td>D: शीत हिम वन</td>
+<td>Df, Dw</td>
+<td>कनाडा, साइबेरिया</td>
+</tr>
+<tr>
+<td>E: शीत</td>
+<td>ET (टुंड्रा), EF (हिमटोपी)</td>
+<td>आर्कटिक तट, ग्रीनलैंड, अंटार्कटिका</td>
+</tr>
+<tr>
+<td>H: उच्चभूमि</td>
+<td></td>
+<td>ऊँचे पर्वत</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>छोटे अक्षर: <strong>f</strong> (कोई शुष्क ऋतु नहीं), <strong>m</strong> (मानसून), <strong>w</strong> (शुष्क शीत ऋतु) और <strong>s</strong> (शुष्क ग्रीष्म ऋतु)।</li>
+<li><strong>अतीत की जलवायु</strong>: पृथ्वी पर गर्म और ठंडे काल आते रहे हैं; यूरोप में "<strong>लघु हिमयुग</strong>" मोटे तौर पर 16वीं से 19वीं सदी के मध्य तक रहा।</li>
+<li><strong>जलवायु परिवर्तन के कारण</strong>: खगोलीय (<strong>सौर कलंक</strong> गतिविधि में परिवर्तन और पृथ्वी की कक्षा व झुकाव में <strong>मिलैंकोविच दोलन</strong>), <strong>ज्वालामुखी उद्गार</strong> (जो कुछ समय के लिए पृथ्वी को ठंडा करते हैं), और मानव गतिविधि, मुख्यतः <strong>ग्रीनहाउस गैसों</strong> (कार्बन डाइऑक्साइड, मीथेन, नाइट्रस ऑक्साइड, CFC) का उत्सर्जन।</li>
+<li><strong>वैश्विक तापन</strong>: <strong>क्योटो प्रोटोकॉल</strong> (1997, 2005 से लागू) ने विकसित देशों के लिए बाध्यकारी उत्सर्जन कटौती तय की।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>पेरिस समझौता (2015) तापवृद्धि को 2°C से काफ़ी नीचे रखने और 1.5°C तक सीमित करने का प्रयास करने का लक्ष्य रखता है। भारत का लक्ष्य 2070 तक नेट-ज़ीरो उत्सर्जन है (COP26, ग्लासगो, 2021 में घोषित)। विश्व मौसम विज्ञान संगठन ने 2024 को अब तक का सबसे गर्म वर्ष बताया, जो पूर्व-औद्योगिक स्तर से लगभग 1.55°C अधिक रहा।</p></div></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#11"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch11.html" data-tid="geo-11-physical-geography-ch11"><span class="l-en">Take the chapter 11 quiz (8 questions)</span><span class="l-hi sub">अध्याय 11 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch11-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s11"><div class="l-en"><h2>Chapter 12: Water (Oceans)</h2>
+<ul>
+<li><strong>The hydrological cycle</strong>: water moves between the oceans, atmosphere and land through evaporation, condensation, precipitation, runoff and infiltration; about 71% of the earth's surface is water, and about 97% of the earth's water is in the oceans.</li>
+<li><strong>Relief of the ocean floor</strong>:</li>
+<li>the <strong>continental shelf</strong>: the gently sloping edge of the continent, on average about 80 km wide; its depth varies from about 30 m to 600 m, and it ends at a steep <strong>shelf break</strong>; rich in fish, oil and gas;</li>
+<li>the <strong>continental slope</strong>: from about 200 m to 3,000 m deep; cut by <strong>submarine canyons</strong>;</li>
+<li>the <strong>continental rise</strong> and the <strong>deep-sea (abyssal) plain</strong>, 3,000–6,000 m deep;</li>
+<li><strong>oceanic deeps (trenches)</strong>: there are about 57, of which 32 are in the Pacific, 19 in the Atlantic and 6 in the Indian Ocean; the <strong>Mariana Trench</strong> is the deepest, about 11 km;</li>
+<li>minor features: <strong>mid-oceanic ridges</strong>, <strong>seamounts</strong> (pointed underwater volcanoes), <strong>guyots</strong> (flat-topped seamounts) and <strong>atolls</strong> (ring-shaped coral islands around a lagoon).</li>
+<li><strong>Temperature</strong>: the surface is warmest near the equator, though the highest temperatures are slightly north of it; there is a warm top layer about 500 m thick, then the <strong>thermocline</strong>, where temperature falls rapidly with depth, then very cold deep water.</li>
+<li><strong>Salinity</strong>: the grams of salt in 1,000 grams of seawater (shown as ‰); the average is about <strong>35‰</strong>.</li>
+<li>it depends on <strong>evaporation</strong>, <strong>precipitation</strong>, inflow of <strong>fresh water</strong> from rivers and melting ice, and <strong>winds and currents</strong>;</li>
+<li>high: the <strong>Red Sea</strong> (about 41‰) and the Mediterranean; low: the <strong>Baltic Sea</strong>, which receives much river water;</li>
+<li>inland water bodies can be far saltier: <strong>Lake Van</strong> in Turkey (330‰), the <strong>Dead Sea</strong> (238‰) and the <strong>Great Salt Lake</strong> (220‰).</li>
+<li>a layer where salinity changes sharply with depth is a <strong>halocline</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>India's Deep Ocean Mission (approved in 2021) includes Samudrayaan, which plans to take three people to a depth of 6,000 m in the submersible Matsya-6000.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 12: महासागरीय जल</h2>
+<ul>
+<li><strong>जलीय चक्र</strong>: जल वाष्पीकरण, संघनन, वर्षण, अपवाह और अंतःस्यंदन के माध्यम से महासागरों, वायुमंडल और स्थल के बीच घूमता है; पृथ्वी की सतह का लगभग 71% भाग जल है, और पृथ्वी का लगभग 97% जल महासागरों में है।</li>
+<li><strong>महासागरीय तल का उच्चावच</strong>:</li>
+<li><strong>महाद्वीपीय मग्नतट</strong>: महाद्वीप का हल्की ढलान वाला किनारा, औसतन लगभग 80 किमी चौड़ा; इसकी गहराई लगभग 30 मीटर से 600 मीटर तक बदलती है, और यह एक तीव्र <strong>मग्नतट विच्छेद (शेल्फ़ ब्रेक)</strong> पर समाप्त होता है; मछली, तेल और गैस से समृद्ध;</li>
+<li><strong>महाद्वीपीय ढाल</strong>: लगभग 200 मीटर से 3,000 मीटर गहराई तक; <strong>अंतःसमुद्री कैनियनों</strong> से कटी हुई;</li>
+<li><strong>महाद्वीपीय उभार</strong> और <strong>गहरे समुद्री (वितलीय) मैदान</strong>, 3,000–6,000 मीटर गहरे;</li>
+<li><strong>महासागरीय गर्त (खाइयाँ)</strong>: लगभग 57 हैं, जिनमें 32 प्रशांत, 19 अटलांटिक और 6 हिंद महासागर में हैं; <strong>मेरियाना गर्त</strong> सबसे गहरा है, लगभग 11 किमी;</li>
+<li>छोटी आकृतियाँ: <strong>मध्य-महासागरीय कटक</strong>, <strong>समुद्री टीले (सीमाउंट)</strong> (नुकीले अंतःसमुद्री ज्वालामुखी), <strong>निमग्न द्वीप (गयोट)</strong> (सपाट शीर्ष वाले समुद्री टीले) और <strong>प्रवाल वलय (एटॉल)</strong> (लैगून को घेरे वलयाकार प्रवाल द्वीप)।</li>
+<li><strong>तापमान</strong>: सतह विषुवत वृत्त के पास सबसे गर्म है, हालाँकि सबसे अधिक तापमान उसके थोड़ा उत्तर में है; लगभग 500 मीटर मोटी गर्म ऊपरी परत, फिर <strong>ताप-प्रवणता (थर्मोक्लाइन)</strong> परत, जहाँ गहराई के साथ तापमान तेज़ी से घटता है, फिर बहुत ठंडा गहरा जल।</li>
+<li><strong>लवणता</strong>: 1,000 ग्राम समुद्री जल में घुले लवण के ग्राम (‰ के रूप में दिखाए जाते हैं); औसत लगभग <strong>35‰</strong> है।</li>
+<li>यह <strong>वाष्पीकरण</strong>, <strong>वर्षण</strong>, नदियों और पिघलती बर्फ़ से <strong>ताज़े जल</strong> के प्रवाह, और <strong>पवनों और धाराओं</strong> पर निर्भर है;</li>
+<li>अधिक: <strong>लाल सागर</strong> (लगभग 41‰) और भूमध्य सागर; कम: <strong>बाल्टिक सागर</strong>, जिसमें नदियों का बहुत जल आता है;</li>
+<li>अंतःस्थलीय जलाशय कहीं अधिक खारे हो सकते हैं: तुर्की की <strong>वान झील</strong> (330‰), <strong>मृत सागर</strong> (238‰) और <strong>ग्रेट साल्ट लेक</strong> (220‰);</li>
+<li>जिस परत में गहराई के साथ लवणता तेज़ी से बदलती है वह <strong>लवण-प्रवणता (हैलोक्लाइन)</strong> है।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>भारत के गहन महासागर मिशन (2021 में स्वीकृत) में समुद्रयान शामिल है, जिसकी योजना पनडुब्बी मत्स्य-6000 में तीन लोगों को 6,000 मीटर की गहराई तक ले जाने की है।</p></div></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#12"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch12.html" data-tid="geo-11-physical-geography-ch12"><span class="l-en">Take the chapter 12 quiz (9 questions)</span><span class="l-hi sub">अध्याय 12 की प्रश्नोत्तरी दें (9 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch12-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s12"><div class="l-en"><h2>Chapter 13: Movements of Ocean Water</h2>
+<ul>
+<li><strong>Waves</strong>: energy, mostly from wind, moves through water while the water itself moves in small circles. Parts: <strong>crest</strong>, <strong>trough</strong>, <strong>wave height</strong>, <strong>wavelength</strong>, <strong>wave period</strong> and <strong>frequency</strong>.</li>
+<li><strong>Tides</strong>: the periodic rise and fall of the sea, caused by the <strong>gravitational pull</strong> of the moon (mainly) and the sun, and the <strong>centrifugal force</strong>.</li>
+<li><strong>spring tides</strong>: when the sun, moon and earth are in a line (<strong>new moon and full moon</strong>); tides are highest;</li>
+<li><strong>neap tides</strong>: about seven days after spring tides, when the sun and moon are at right angles to the earth (first and third quarters); tides are lowest;</li>
+<li>tides are also higher when the moon is nearest the earth (<strong>perigee</strong>) and lower at <strong>apogee</strong>;</li>
+<li>the world's highest tides are in the <strong>Bay of Fundy</strong> (Nova Scotia, Canada), about 15–16 m;</li>
+<li>tides help <strong>navigation</strong> (ships enter shallow harbours at high tide), clear sediment from river mouths, and can produce <strong>tidal energy</strong>; the <strong>Gulfs of Khambhat and Kachchh</strong> and the <strong>Sundarbans</strong> have tidal power potential in India.</li>
+<li><strong>Ocean currents</strong> are driven by <strong>solar heating</strong>, <strong>winds</strong>, <strong>gravity</strong> and the <strong>Coriolis force</strong>, and by differences in <strong>density</strong> (temperature and salinity). Large circular flows are called <strong>gyres</strong>.</li>
+<li><strong>warm currents</strong> flow from low to high latitudes, usually along the <strong>east coasts</strong> of continents in low and middle latitudes;</li>
+<li><strong>cold currents</strong> flow from high to low latitudes, usually along the <strong>west coasts</strong> of continents in low and middle latitudes, where they are linked with deserts (such as the <strong>Atacama</strong> next to the cold <strong>Humboldt (Peru)</strong> current).</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Warm currents</th>
+<th>Cold currents</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Gulf Stream (North Atlantic), Kuroshio (off Japan), Brazil, Agulhas (south-east Africa), East Australian, North and South Equatorial</td>
+<td>Labrador, Canary, Benguela (south-west Africa), Humboldt (Peru), California, West Australian, Oyashio, Falkland</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Where warm and cold currents meet, plankton thrive and the world's best <strong>fishing grounds</strong> develop: the <strong>Grand Banks</strong> off Newfoundland (Gulf Stream and Labrador) and the waters off <strong>Japan</strong> (Kuroshio and Oyashio).</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Know spring tides (new and full moon) and neap tides (quarter moons), the Bay of Fundy, and which currents are warm or cold. Cold currents along west coasts of continents are linked with deserts (Atacama, Namib, west Australian deserts).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 13: महासागरीय जल संचलन</h2>
+<ul>
+<li><strong>तरंगें</strong>: ऊर्जा, अधिकतर पवन से, जल में आगे बढ़ती है जबकि जल स्वयं छोटे वृत्तों में घूमता है। भाग: <strong>शृंग</strong>, <strong>गर्त</strong>, <strong>तरंग की ऊँचाई</strong>, <strong>तरंगदैर्ध्य</strong>, <strong>तरंग काल</strong> और <strong>आवृत्ति</strong>।</li>
+<li><strong>ज्वार-भाटा</strong>: समुद्र का आवधिक उठना और गिरना, जो चंद्रमा (मुख्यतः) और सूर्य के <strong>गुरुत्वाकर्षण</strong> और <strong>अपकेंद्री बल</strong> के कारण होता है।</li>
+<li><strong>दीर्घ ज्वार</strong>: जब सूर्य, चंद्रमा और पृथ्वी एक सीध में हों (<strong>अमावस्या और पूर्णिमा</strong>); ज्वार सबसे ऊँचे होते हैं;</li>
+<li><strong>लघु ज्वार</strong>: दीर्घ ज्वार के लगभग सात दिन बाद, जब सूर्य और चंद्रमा पृथ्वी से समकोण पर हों (प्रथम और तृतीय चतुर्थांश); ज्वार सबसे नीचे होते हैं;</li>
+<li>जब चंद्रमा पृथ्वी के सबसे पास हो (<strong>उपभू</strong>) तब ज्वार अधिक ऊँचे और <strong>अपभू</strong> पर कम होते हैं;</li>
+<li>विश्व के सबसे ऊँचे ज्वार <strong>फ़ंडी की खाड़ी</strong> (नोवा स्कोशिया, कनाडा) में आते हैं, लगभग 15–16 मीटर;</li>
+<li>ज्वार <strong>नौवहन</strong> में सहायक हैं (जहाज़ उच्च ज्वार में उथले बंदरगाहों में प्रवेश करते हैं), नदी मुहानों से अवसाद हटाते हैं, और <strong>ज्वारीय ऊर्जा</strong> दे सकते हैं; भारत में <strong>खंभात और कच्छ की खाड़ियों</strong> और <strong>सुंदरबन</strong> में ज्वारीय ऊर्जा की संभावना है।</li>
+<li><strong>महासागरीय धाराएँ</strong> <strong>सौर ताप</strong>, <strong>पवनों</strong>, <strong>गुरुत्व</strong> और <strong>कोरिऑलिस बल</strong> से, और <strong>घनत्व</strong> (तापमान और लवणता) के अंतर से चलती हैं। बड़े वृत्ताकार प्रवाह <strong>वलय (जायर)</strong> कहलाते हैं।</li>
+<li><strong>गर्म धाराएँ</strong> निम्न से उच्च अक्षांशों की ओर बहती हैं, निम्न और मध्य अक्षांशों में प्रायः महाद्वीपों के <strong>पूर्वी तटों</strong> के साथ;</li>
+<li><strong>ठंडी धाराएँ</strong> उच्च से निम्न अक्षांशों की ओर बहती हैं, निम्न और मध्य अक्षांशों में प्रायः महाद्वीपों के <strong>पश्चिमी तटों</strong> के साथ, जहाँ वे मरुस्थलों से जुड़ी हैं (जैसे ठंडी <strong>हम्बोल्ट (पेरू)</strong> धारा के पास <strong>अटाकामा</strong>)।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>गर्म धाराएँ</th>
+<th>ठंडी धाराएँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>गल्फ़ स्ट्रीम (उत्तरी अटलांटिक), क्यूरोशियो (जापान के पास), ब्राज़ील, अगुलहास (दक्षिण-पूर्व अफ़्रीका), पूर्वी ऑस्ट्रेलियाई, उत्तरी और दक्षिणी विषुवतीय</td>
+<td>लैब्राडोर, कैनरी, बेंगुएला (दक्षिण-पश्चिम अफ़्रीका), हम्बोल्ट (पेरू), कैलिफ़ोर्निया, पश्चिम ऑस्ट्रेलियाई, ओयाशियो, फ़ॉकलैंड</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>जहाँ गर्म और ठंडी धाराएँ मिलती हैं, वहाँ प्लवक पनपते हैं और विश्व के सबसे अच्छे <strong>मत्स्य क्षेत्र</strong> विकसित होते हैं: न्यूफ़ाउंडलैंड के पास <strong>ग्रैंड बैंक्स</strong> (गल्फ़ स्ट्रीम और लैब्राडोर) और <strong>जापान</strong> के पास का जल (क्यूरोशियो और ओयाशियो)।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>दीर्घ ज्वार (अमावस्या और पूर्णिमा) और लघु ज्वार (चतुर्थांश), फ़ंडी की खाड़ी, और कौन-सी धाराएँ गर्म या ठंडी हैं, जानिए। महाद्वीपों के पश्चिमी तटों की ठंडी धाराएँ मरुस्थलों से जुड़ी हैं (अटाकामा, नामीब, पश्चिम ऑस्ट्रेलियाई मरुस्थल)।</p></div></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#13"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch13.html" data-tid="geo-11-physical-geography-ch13"><span class="l-en">Take the chapter 13 quiz (10 questions)</span><span class="l-hi sub">अध्याय 13 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch13-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s13"><div class="l-en"><h2>Chapter 14: Biodiversity and Conservation</h2>
+<ul>
+<li><strong>Levels of biodiversity</strong>: <strong>genetic</strong> (variety within a species), <strong>species</strong> (number of species in an area) and <strong>ecosystem</strong> (variety of habitats and communities). The <strong>tropics</strong> have the greatest diversity.</li>
+<li><strong>Importance</strong>: ecological (each species has a role in the ecosystem), economic (food, medicines, fibres, timber) and scientific.</li>
+<li><strong>Loss of biodiversity</strong>: habitat destruction, poaching, pollution, introduction of <strong>exotic species</strong>, and natural calamities.</li>
+<li><strong>IUCN categories</strong> used in the book: endangered, vulnerable, rare, indeterminate, out of danger and insufficiently known.</li>
+<li><strong>Mega-diversity countries</strong>: the book lists 12 that hold most of the world's species, including <strong>India</strong>, Brazil, Colombia, Ecuador, Peru, Mexico, the Democratic Republic of the Congo, Madagascar, China, Malaysia, Indonesia and Australia.</li>
+<li><strong>Hotspots</strong>: regions with very high species richness and <strong>endemism</strong> that are under threat.</li>
+<li><strong>Conservation</strong>: <strong>in situ</strong> (in natural habitats, such as national parks and biosphere reserves) and <strong>ex situ</strong> (outside, such as zoos, botanical gardens and seed banks). India passed the <strong>Wild Life (Protection) Act</strong> in <strong>1972</strong>; the <strong>Convention on Biological Diversity</strong> was signed at the <strong>Earth Summit</strong> in Rio de Janeiro in <strong>1992</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>India has parts of four of the world's 36 biodiversity hotspots: the Himalaya, Indo-Burma, the Western Ghats and Sri Lanka, and Sundaland (Nicobar Islands). The Kunming–Montreal Global Biodiversity Framework (2022) aims to protect 30% of land and sea by 2030. India amended the Wild Life (Protection) Act in 2022 and the Biological Diversity Act in 2023. The IUCN Red List today uses the categories Extinct, Extinct in the Wild, Critically Endangered, Endangered, Vulnerable, Near Threatened and Least Concern.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 14: जैव-विविधता एवं संरक्षण</h2>
+<ul>
+<li><strong>जैव-विविधता के स्तर</strong>: <strong>आनुवंशिक</strong> (एक प्रजाति के भीतर विविधता), <strong>प्रजातीय</strong> (किसी क्षेत्र में प्रजातियों की संख्या) और <strong>पारितंत्रीय</strong> (आवासों और समुदायों की विविधता)। <strong>उष्णकटिबंध</strong> में सबसे अधिक विविधता है।</li>
+<li><strong>महत्व</strong>: पारिस्थितिक (हर प्रजाति की पारितंत्र में भूमिका है), आर्थिक (भोजन, औषधियाँ, रेशे, लकड़ी) और वैज्ञानिक।</li>
+<li><strong>जैव-विविधता की हानि</strong>: आवास विनाश, अवैध शिकार, प्रदूषण, <strong>विदेशी प्रजातियों</strong> का प्रवेश, और प्राकृतिक आपदाएँ।</li>
+<li>पुस्तक में प्रयुक्त <strong>IUCN श्रेणियाँ</strong>: संकटापन्न, सुभेद्य, दुर्लभ, अनिर्धारित, संकट से बाहर और अपर्याप्त रूप से ज्ञात।</li>
+<li><strong>महाविविधता वाले देश</strong>: पुस्तक ऐसे 12 देशों की सूची देती है जिनमें विश्व की अधिकांश प्रजातियाँ हैं, जिनमें <strong>भारत</strong>, ब्राज़ील, कोलंबिया, इक्वाडोर, पेरू, मेक्सिको, कांगो लोकतांत्रिक गणराज्य, मेडागास्कर, चीन, मलेशिया, इंडोनेशिया और ऑस्ट्रेलिया शामिल हैं।</li>
+<li><strong>हॉटस्पॉट</strong>: बहुत अधिक प्रजाति-समृद्धि और <strong>स्थानिकता</strong> वाले क्षेत्र जो ख़तरे में हैं।</li>
+<li><strong>संरक्षण</strong>: <strong>स्व-स्थाने (इन सीटू)</strong> (प्राकृतिक आवासों में, जैसे राष्ट्रीय उद्यान और जैवमंडल आरक्षित क्षेत्र) और <strong>बाह्य-स्थाने (एक्स सीटू)</strong> (बाहर, जैसे चिड़ियाघर, वनस्पति उद्यान और बीज बैंक)। भारत ने <strong>1972</strong> में <strong>वन्यजीव (संरक्षण) अधिनियम</strong> पारित किया; <strong>जैव-विविधता सम्मेलन (CBD)</strong> पर <strong>1992</strong> में रियो डी जनेरियो के <strong>पृथ्वी शिखर सम्मेलन</strong> में हस्ताक्षर हुए।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>भारत में विश्व के 36 जैव-विविधता हॉटस्पॉट में से चार के भाग हैं: हिमालय, इंडो-बर्मा, पश्चिमी घाट और श्रीलंका, और सुंडालैंड (निकोबार द्वीप)। कुनमिंग–मॉन्ट्रियल वैश्विक जैव-विविधता फ़्रेमवर्क (2022) का लक्ष्य 2030 तक 30% भूमि और समुद्र की रक्षा करना है। भारत ने 2022 में वन्यजीव (संरक्षण) अधिनियम और 2023 में जैव-विविधता अधिनियम में संशोधन किया। IUCN रेड लिस्ट आज विलुप्त, वन्य में विलुप्त, गंभीर रूप से संकटग्रस्त, संकटग्रस्त, सुभेद्य, निकट संकटग्रस्त और कम चिंताजनक श्रेणियों का उपयोग करती है।</p></div></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#14"><a class="btn pri" href="../ncert-quiz/geo-11-physical-geography-ch14.html" data-tid="geo-11-physical-geography-ch14"><span class="l-en">Take the chapter 14 quiz (8 questions)</span><span class="l-hi sub">अध्याय 14 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/geo-11-physical-geography-ch14-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s14"><div class="l-en"><h2>Dropped chapters worth reading: Minerals and Rocks; Life on the Earth</h2>
+<p>These two chapters were removed in the 2022-23 rationalisation. Their content is still asked in Prelims.</p>
+<ul>
+<li><strong>Elements in the earth's crust</strong> (by weight): <strong>oxygen</strong> 46.6%, <strong>silicon</strong> 27.7%, <strong>aluminium</strong> 8.1%, <strong>iron</strong> 5.0%, calcium 3.6%, sodium 2.8%, potassium 2.6% and magnesium 2.1%.</li>
+<li><strong>Minerals</strong>: <strong>feldspar</strong> makes up about half of the crust; <strong>quartz</strong> is a major part of sand and granite; others include pyroxene, amphibole, <strong>mica</strong> and olivine. <strong>Mohs' scale</strong> of hardness runs from <strong>talc</strong> (1) to <strong>diamond</strong> (10).</li>
+<li><strong>Rocks</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>How formed</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Igneous (primary)</td>
+<td>from cooled magma or lava</td>
+<td>granite (intrusive), basalt (extrusive), gabbro, pumice</td>
+</tr>
+<tr>
+<td>Sedimentary</td>
+<td>from layers of deposited sediment, hardened by <strong>lithification</strong></td>
+<td>sandstone, shale, limestone, conglomerate, coal</td>
+</tr>
+<tr>
+<td>Metamorphic</td>
+<td>changed by heat and pressure</td>
+<td>marble (from limestone), quartzite (from sandstone), slate (from shale), gneiss (from granite), schist</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Sedimentary rocks cover about <strong>75%</strong> of the earth's surface but make up only about <strong>5%</strong> of the crust by volume. Rocks change from one type to another in the <strong>rock cycle</strong>.</li>
+<li><strong>Life on the earth</strong>: an <strong>ecosystem</strong> includes living (biotic) and non-living (abiotic) parts; energy flows through <strong>food chains</strong> from producers to consumers and decomposers, and only about 10% passes from one <strong>trophic level</strong> to the next.</li>
+<li><strong>Biomes</strong>: forest, desert, grassland, aquatic and high-altitude biomes.</li>
+<li><strong>Biogeochemical cycles</strong>: the <strong>carbon</strong>, <strong>oxygen</strong> and <strong>nitrogen</strong> cycles; nitrogen is <strong>fixed</strong> from the air mainly by bacteria such as those in the root nodules of leguminous plants (<strong>Rhizobium</strong>), and to a small extent by lightning.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Remember the order of elements in the crust (O &gt; Si &gt; Al &gt; Fe), the parent rock of each metamorphic rock (limestone to marble, sandstone to quartzite, shale to slate), and Mohs' scale (talc 1, diamond 10).</p></div></div><div class="l-hi" lang="hi"><h2>हटाए गए अध्याय जो पढ़ने योग्य हैं: खनिज एवं शैल; पृथ्वी पर जीवन</h2>
+<p>ये दो अध्याय 2022-23 के पाठ्यक्रम पुनर्संयोजन में हटा दिए गए। इनकी सामग्री अब भी प्रारंभिक परीक्षा में पूछी जाती है।</p>
+<ul>
+<li><strong>भूपर्पटी के तत्व</strong> (भार के अनुसार): <strong>ऑक्सीजन</strong> 46.6%, <strong>सिलिकॉन</strong> 27.7%, <strong>एल्युमिनियम</strong> 8.1%, <strong>लोहा</strong> 5.0%, कैल्शियम 3.6%, सोडियम 2.8%, पोटैशियम 2.6% और मैग्नीशियम 2.1%।</li>
+<li><strong>खनिज</strong>: <strong>फ़ेल्डस्पार</strong> भूपर्पटी का लगभग आधा भाग है; <strong>क्वार्ट्ज़</strong> रेत और ग्रेनाइट का प्रमुख भाग है; अन्य में पाइरॉक्सीन, एम्फ़ीबोल, <strong>अभ्रक</strong> और ओलिवीन शामिल हैं। कठोरता का <strong>मोह्स पैमाना</strong> <strong>टैल्क</strong> (1) से <strong>हीरे</strong> (10) तक है।</li>
+<li><strong>शैलें</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>कैसे बनीं</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>आग्नेय (प्राथमिक)</td>
+<td>ठंडे हुए मैग्मा या लावा से</td>
+<td>ग्रेनाइट (अंतर्वेधी), बेसाल्ट (बहिर्वेधी), गैब्रो, प्यूमिस</td>
+</tr>
+<tr>
+<td>अवसादी</td>
+<td>जमा अवसाद की परतों से, <strong>दृढ़ीकरण (लिथिफ़िकेशन)</strong> द्वारा कठोर</td>
+<td>बलुआ पत्थर, शेल, चूना पत्थर, संगुटिकाश्म, कोयला</td>
+</tr>
+<tr>
+<td>कायांतरित</td>
+<td>ताप और दबाव से परिवर्तित</td>
+<td>संगमरमर (चूना पत्थर से), क्वार्ट्ज़ाइट (बलुआ पत्थर से), स्लेट (शेल से), नाइस (ग्रेनाइट से), शिस्ट</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>अवसादी शैलें पृथ्वी की सतह का लगभग <strong>75%</strong> भाग ढकती हैं पर आयतन में भूपर्पटी का केवल लगभग <strong>5%</strong> हैं। <strong>शैल चक्र</strong> में शैलें एक प्रकार से दूसरे में बदलती रहती हैं।</li>
+<li><strong>पृथ्वी पर जीवन</strong>: <strong>पारितंत्र</strong> में जीवित (जैविक) और निर्जीव (अजैविक) भाग होते हैं; ऊर्जा <strong>खाद्य शृंखलाओं</strong> में उत्पादकों से उपभोक्ताओं और अपघटकों तक बहती है, और एक <strong>पोषण स्तर</strong> से अगले तक केवल लगभग 10% पहुँचती है।</li>
+<li><strong>बायोम</strong>: वन, मरुस्थल, घास के मैदान, जलीय और उच्च-पर्वतीय बायोम।</li>
+<li><strong>जैव-भू-रासायनिक चक्र</strong>: <strong>कार्बन</strong>, <strong>ऑक्सीजन</strong> और <strong>नाइट्रोजन</strong> चक्र; वायु से नाइट्रोजन का <strong>स्थिरीकरण</strong> मुख्यतः फलीदार पौधों की जड़ ग्रंथियों में रहने वाले <strong>राइज़ोबियम</strong> जैसे जीवाणुओं द्वारा, और कुछ हद तक तड़ित द्वारा होता है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>भूपर्पटी में तत्वों का क्रम (O &gt; Si &gt; Al &gt; Fe), हर कायांतरित शैल की मूल शैल (चूना पत्थर से संगमरमर, बलुआ पत्थर से क्वार्ट्ज़ाइट, शेल से स्लेट), और मोह्स पैमाना (टैल्क 1, हीरा 10) याद रखें।</p></div></div></section><div class="qz noprint" data-rk="geo-11-physical-geography#15"><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>
