@@ -11,6 +11,7 @@ How to read this page: each entry is dated (Indian time). "Weekly fact check" en
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
 ### 2026-12-12
+- Fact check: the economy notes now give the new base years: GDP 2022-23 (new series from 27 February 2026), CPI 2024=100 (from February 2026), and WPI 2022-23 (from June 2026, alongside the new Producer Price Indices). One current-affairs explanation on the WPI was corrected to match; its answer does not change. / तथ्य-जाँच: अर्थव्यवस्था नोट्स में अब नए आधार वर्ष हैं: GDP 2022-23 (27 फ़रवरी 2026 से नई शृंखला), CPI 2024=100 (फ़रवरी 2026 से), और WPI 2022-23 (जून 2026 से, नए उत्पादक मूल्य सूचकांकों के साथ)। WPI पर करेंट अफेयर्स की एक व्याख्या भी इसी के अनुसार सुधारी गई; उसका उत्तर नहीं बदला।
 - NCERT notes: Class 12 *Themes in Indian History II*, chapters 5 to 8 plus the dropped chapter *Kings and Chronicles*, with chapter quizzes (57 questions). / NCERT नोट्स: कक्षा 12 *भारतीय इतिहास के कुछ विषय II*, अध्याय 5 से 8 और हटाया गया अध्याय *राजा और विभिन्न वृत्तांत*, अध्याय क्विज़ (57 प्रश्न) के साथ।
 
 ### 2026-12-11

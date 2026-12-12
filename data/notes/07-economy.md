@@ -15,7 +15,7 @@ order: 7
 GVA at basic prices > + product taxes − product subsidies = GDP at market prices > + net factor income from abroad = GNP > − depreciation = NNP at market prices > − net indirect taxes = NNP at factor cost (national income)
 ```
 
-- **GDP** measures output within the country; **GNP** adds income earned by residents abroad minus income earned by foreigners here. Base year for national accounts: **2011-12** (a revision to a newer base year is under way; check the updates log).
+- **GDP** measures output within the country; **GNP** adds income earned by residents abroad minus income earned by foreigners here. Base year for national accounts: **2022-23** (new series released on 27 February 2026, replacing 2011-12). The IIP also moved to a 2022-23 base in 2026.
 - **Real vs nominal**: real GDP removes the effect of price changes; **GDP deflator** = nominal ÷ real × 100 (covers all goods and services produced, excludes imports).
 - Data agency: **National Statistics Office (NSO)** under MoSPI. Sectors: primary (agriculture, mining), secondary (manufacturing, construction, utilities), tertiary (services, now over half of GDP).
 
@@ -23,8 +23,8 @@ GVA at basic prices > + product taxes − product subsidies = GDP at market pric
 
 | Index | Who publishes | Remember |
 |---|---|---|
-| CPI (Combined) | NSO | Used by the RBI for its inflation target; food has the largest weight |
-| WPI | Office of the Economic Adviser, DPIIT | No services; base year being revised from 2011-12 |
+| CPI (Combined) | NSO | Base **2024=100** since February 2026 (was 2012); used by the RBI for its inflation target; food still has the largest weight, though it fell to about 37% |
+| WPI | Office of the Economic Adviser, DPIIT | Base **2022-23** since June 2026 (957 items); no services. New **Producer Price Indices** (PPI) started alongside it, and the WPI is to be phased out over five years |
 | CPI-IW | Labour Bureau | Used for dearness allowance |
 | GDP deflator | NSO | Widest coverage |
 
