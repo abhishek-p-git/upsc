@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>&quot;Class 9: Economics&quot;</title><meta name="description" content="Chapter-wise short notes on all 4 chapters (the story of village Palampur, people as resource, poverty, food security), with current figures such as PLFS 2025, the World Bank&#x27;s poverty estimate, the VB-G RAM G Act and free foodgrains under PMGKAY."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../ncert/index.html"><span class="l-en">NCERT notes</span><span class="l-hi">NCERT नोट्स</span></a></div><h1><span class="l-en">&quot;Class 9: Economics&quot;</span><span class="l-hi sub">&quot;कक्षा 9: अर्थशास्त्र&quot;</span></h1><p class="lede"><span class="l-en">Chapter-wise short notes on all 4 chapters (the story of village Palampur, people as resource, poverty, food security), with current figures such as PLFS 2025, the World Bank&#x27;s poverty estimate, the VB-G RAM G Act and free foodgrains under PMGKAY.</span><span class="l-hi sub">सभी 4 अध्यायों (पालमपुर गाँव की कहानी, संसाधन के रूप में लोग, निर्धनता, खाद्य सुरक्षा) के अध्यायवार संक्षिप्त नोट्स, PLFS 2025, विश्व बैंक के निर्धनता अनुमान, VB-G RAM G अधिनियम और PMGKAY के अंतर्गत मुफ़्त अनाज जैसे वर्तमान आँकड़ों के साथ।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/economy-01.html"><span class="l-en">Practise: Economy Test 01</span><span class="l-hi sub">अभ्यास: अर्थव्यवस्था टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: The Story of Village Palampur</span><span class="l-hi">अध्याय 1: पालमपुर गाँव की कहानी</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: People as Resource</span><span class="l-hi">अध्याय 2: संसाधन के रूप में लोग</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: Poverty as a Challenge</span><span class="l-hi">अध्याय 3: निर्धनता: एक चुनौती</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: Food Security in India</span><span class="l-hi">अध्याय 4: भारत में खाद्य सुरक्षा</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: The Story of Village Palampur</h2>
+<ul>
+<li><strong>Palampur</strong> is a hypothetical village used to explain the basic ideas of production.</li>
+<li>it has about <strong>450 families</strong>; <strong>Raiganj</strong>, a big village, is <strong>3 km</strong> away, and an all-weather road links it to the small town of <strong>Shahpur</strong>;</li>
+<li>about <strong>80 upper caste families</strong> own most of the land; <strong>dalits</strong> (SCs) make up about <strong>one-third</strong> of the population and live in a small corner of the village;</li>
+<li>most houses have electricity, which runs the <strong>tubewells</strong> used for irrigation; the village has schools and a primary health centre.</li>
+<li><strong>Factors of production</strong>:</li>
+<li><strong>land</strong> and other natural resources (water, forests, minerals);</li>
+<li><strong>labour</strong> (people who do the work);</li>
+<li><strong>physical capital</strong>: <strong>fixed capital</strong> (tools, machines, buildings, used for many years) and <strong>working capital</strong> (raw materials and money in hand, used up in production);</li>
+<li><strong>human capital</strong>: the knowledge and enterprise to put the other factors together.</li>
+<li><strong>Farming in Palampur</strong>: farming is the main activity, and land is fixed, so production rises only through better use of the land.</li>
+<li><strong>multiple cropping</strong> (growing more than one crop a year on the same land) is the most common way to raise production: <strong>jowar</strong> and <strong>bajra</strong> in the rainy (kharif) season, <strong>potato</strong> between October and December, and <strong>wheat</strong> in the winter (rabi) season; some land grows <strong>sugarcane</strong>, harvested once a year;</li>
+<li>irrigation spread with electricity: tubewells replaced the Persian wheel;</li>
+<li><strong>modern farming methods</strong>: the <strong>Green Revolution</strong> of the late <strong>1960s</strong> introduced <strong>high-yielding variety (HYV)</strong> seeds, which need plenty of water, chemical fertilisers and pesticides; farmers in <strong>Punjab</strong>, <strong>Haryana</strong> and western <strong>Uttar Pradesh</strong> tried them first;</li>
+<li>with HYV seeds, wheat yields rose from about <strong>1,300 kg</strong> to <strong>3,200 kg</strong> per hectare;</li>
+<li>overuse of chemical fertilisers has reduced soil fertility, and overuse of tubewells has lowered the <strong>groundwater</strong> table.</li>
+<li><strong>Distribution of land</strong>: about <strong>150</strong> of Palampur's 450 families (mostly dalits) are <strong>landless</strong>; <strong>240</strong> families cultivate small plots of <strong>less than 2 hectares</strong>; <strong>60</strong> families of medium and large farmers cultivate more than 2 hectares, and a few have <strong>10 hectares or more</strong>.</li>
+<li><strong>Labour and capital</strong>:</li>
+<li>landless farm labourers such as <strong>Dala</strong> and <strong>Ramkali</strong> are paid less than the minimum wage set by the government, because there is heavy competition for work;</li>
+<li>small farmers such as <strong>Savita</strong> borrow from large farmers or moneylenders at high interest (<strong>24%</strong> for four months in her case) and may have to work on the lender's fields;</li>
+<li>medium and large farmers such as <strong>Tejpal Singh</strong> have surplus produce to sell, and use the earnings as capital.</li>
+<li><strong>Non-farm activities</strong>: only about <strong>25%</strong> of the people working in Palampur do non-farm work.</li>
+<li><strong>dairy</strong> (milk sold at the collection-cum-chilling centre in Raiganj);</li>
+<li>small-scale <strong>manufacturing</strong>, such as <strong>Mishrilal's</strong> sugarcane crushing machine that makes jaggery;</li>
+<li><strong>shopkeeping</strong>, and services such as <strong>Kareem's</strong> computer classes;</li>
+<li><strong>transport</strong>: rickshaws, tongas, jeeps, tractors and bullock carts; <strong>Kishora</strong> bought a buffalo with a bank loan and uses a cart with it.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The four labour codes, in force since 21 November 2025, provide for a national floor wage below which states cannot fix minimum wages. Small farmers now get ₹6,000 a year under <strong>PM-KISAN</strong> (2019), and the <strong>Kisan Credit Card</strong> gives them cheaper bank credit than moneylenders.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 1: पालमपुर गाँव की कहानी</h2>
+<ul>
+<li><strong>पालमपुर</strong> एक काल्पनिक गाँव है, जिससे उत्पादन की मूल बातें समझाई गई हैं।</li>
+<li>इसमें लगभग <strong>450 परिवार</strong> हैं; बड़ा गाँव <strong>रायगंज</strong> <strong>3 किमी</strong> दूर है, और हर मौसम में चलने लायक सड़क इसे छोटे क़स्बे <strong>शाहपुर</strong> से जोड़ती है;</li>
+<li>लगभग <strong>80 उच्च जाति के परिवार</strong> अधिकांश भूमि के स्वामी हैं; <strong>दलित</strong> (अनुसूचित जाति) जनसंख्या का लगभग <strong>एक-तिहाई</strong> हैं और गाँव के एक छोटे कोने में रहते हैं;</li>
+<li>अधिकतर घरों में बिजली है, जिससे सिंचाई के <strong>नलकूप</strong> चलते हैं; गाँव में स्कूल और एक प्राथमिक स्वास्थ्य केंद्र है।</li>
+<li><strong>उत्पादन के कारक</strong>:</li>
+<li><strong>भूमि</strong> और अन्य प्राकृतिक संसाधन (जल, वन, खनिज);</li>
+<li><strong>श्रम</strong> (काम करने वाले लोग);</li>
+<li><strong>भौतिक पूँजी</strong>: <strong>स्थायी पूँजी</strong> (औज़ार, मशीनें, भवन, जो कई वर्षों तक प्रयुक्त होते हैं) और <strong>कार्यशील पूँजी</strong> (कच्चा माल और नक़द पैसा, जो उत्पादन में खप जाते हैं);</li>
+<li><strong>मानव पूँजी</strong>: अन्य कारकों को एक साथ लगाने के लिए ज्ञान और उद्यम।</li>
+<li><strong>पालमपुर में खेती</strong>: खेती मुख्य गतिविधि है, और भूमि सीमित है, इसलिए उत्पादन केवल भूमि के बेहतर उपयोग से बढ़ता है।</li>
+<li><strong>बहुविध फ़सल प्रणाली</strong> (एक वर्ष में एक ही भूमि पर एक से अधिक फ़सल उगाना) उत्पादन बढ़ाने का सबसे सामान्य तरीका है: बरसात (ख़रीफ़) में <strong>ज्वार</strong> और <strong>बाजरा</strong>, अक्टूबर से दिसंबर के बीच <strong>आलू</strong>, और सर्दियों (रबी) में <strong>गेहूँ</strong>; कुछ भूमि पर <strong>गन्ना</strong> उगाया जाता है, जो वर्ष में एक बार काटा जाता है;</li>
+<li>बिजली के साथ सिंचाई फैली: नलकूपों ने रहट की जगह ली;</li>
+<li><strong>खेती के आधुनिक तरीके</strong>: 1960 के दशक के अंत की <strong>हरित क्रांति</strong> ने <strong>अधिक उपज वाले बीज (HYV)</strong> दिए, जिन्हें भरपूर पानी, रासायनिक उर्वरक और कीटनाशक चाहिए; <strong>पंजाब</strong>, <strong>हरियाणा</strong> और पश्चिमी <strong>उत्तर प्रदेश</strong> के किसानों ने इन्हें सबसे पहले अपनाया;</li>
+<li>HYV बीजों से गेहूँ की उपज लगभग <strong>1,300 किग्रा</strong> से बढ़कर <strong>3,200 किग्रा</strong> प्रति हेक्टेयर हो गई;</li>
+<li>रासायनिक उर्वरकों के अति प्रयोग से मिट्टी की उर्वरता घटी है, और नलकूपों के अति प्रयोग से <strong>भौम जल</strong> स्तर नीचे गया है।</li>
+<li><strong>भूमि का वितरण</strong>: पालमपुर के 450 परिवारों में से लगभग <strong>150</strong> (अधिकतर दलित) <strong>भूमिहीन</strong> हैं; <strong>240</strong> परिवार <strong>2 हेक्टेयर से कम</strong> के छोटे भूखंडों पर खेती करते हैं; मझोले और बड़े किसानों के <strong>60</strong> परिवार 2 हेक्टेयर से अधिक पर खेती करते हैं, और कुछ के पास <strong>10 हेक्टेयर या अधिक</strong> भूमि है।</li>
+<li><strong>श्रम और पूँजी</strong>:</li>
+<li><strong>डाला</strong> और <strong>रामकली</strong> जैसे भूमिहीन खेतिहर मज़दूरों को सरकार द्वारा तय न्यूनतम मज़दूरी से कम मिलता है, क्योंकि काम के लिए भारी प्रतिस्पर्धा है;</li>
+<li><strong>सविता</strong> जैसे छोटे किसान बड़े किसानों या साहूकारों से ऊँचे ब्याज पर उधार लेते हैं (उसके मामले में चार महीने के लिए <strong>24%</strong>) और उन्हें ऋणदाता के खेतों पर काम करना पड़ सकता है;</li>
+<li><strong>तेजपाल सिंह</strong> जैसे मझोले और बड़े किसानों के पास बेचने को अधिशेष उपज होती है, और वे कमाई को पूँजी के रूप में लगाते हैं।</li>
+<li><strong>ग़ैर-कृषि गतिविधियाँ</strong>: पालमपुर में काम करने वालों में से केवल लगभग <strong>25%</strong> ग़ैर-कृषि काम करते हैं।</li>
+<li><strong>डेयरी</strong> (दूध रायगंज के संग्रह एवं शीतलन केंद्र पर बेचा जाता है);</li>
+<li>छोटे पैमाने का <strong>विनिर्माण</strong>, जैसे <strong>मिश्रीलाल</strong> की गन्ना पेरने की मशीन जो गुड़ बनाती है;</li>
+<li><strong>दुकानदारी</strong>, और <strong>करीम</strong> की कंप्यूटर कक्षाओं जैसी सेवाएँ;</li>
+<li><strong>परिवहन</strong>: रिक्शा, ताँगा, जीप, ट्रैक्टर और बैलगाड़ी; <strong>किशोर</strong> ने बैंक ऋण से भैंस ख़रीदी और उसके साथ गाड़ी चलाता है।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>21 नवंबर 2025 से लागू चार श्रम संहिताओं में राष्ट्रीय न्यूनतम मज़दूरी (फ़्लोर वेज) का प्रावधान है, जिससे कम न्यूनतम मज़दूरी राज्य तय नहीं कर सकते। छोटे किसानों को अब <strong>पीएम-किसान</strong> (2019) के अंतर्गत ₹6,000 वार्षिक मिलते हैं, और <strong>किसान क्रेडिट कार्ड</strong> उन्हें साहूकारों से सस्ता बैंक ऋण देता है।</p></div></div></section><div class="qz noprint" data-rk="eco-9-economics#1"><a class="btn pri" href="../ncert-quiz/eco-9-economics-ch01.html" data-tid="eco-9-economics-ch01"><span class="l-en">Take the chapter 1 quiz (11 questions)</span><span class="l-hi sub">अध्याय 1 की प्रश्नोत्तरी दें (11 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-9-economics-ch01-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: People as Resource</h2>
+<ul>
+<li><strong>People as resource</strong> means looking at a country's working people in terms of their skills and abilities.</li>
+<li><strong>human capital formation</strong>: investment in <strong>education</strong>, <strong>training</strong> and <strong>health</strong> turns people into human capital, just as investment turns land into physical capital;</li>
+<li>countries like <strong>Japan</strong> invested in people because they had few natural resources.</li>
+<li><strong>Economic activities</strong>:</li>
+<li><strong>primary sector</strong>: agriculture, forestry, animal husbandry, fishing, poultry farming, mining and quarrying;</li>
+<li><strong>secondary sector</strong>: manufacturing;</li>
+<li><strong>tertiary (service) sector</strong>: trade, transport, communication, banking, education, health, tourism and insurance;</li>
+<li><strong>market activities</strong> are done for pay or profit; <strong>non-market activities</strong> are production for self-consumption.</li>
+<li><strong>Women's work</strong>: women mostly do household work that is not paid and not counted in national income; in paid work they often earn less than men and have less job security.</li>
+<li><strong>Quality of population</strong> depends on the <strong>literacy rate</strong>, <strong>health</strong> (life expectancy) and <strong>skills</strong>.</li>
+<li>literacy rose from about <strong>18%</strong> in <strong>1951</strong> to about <strong>74%</strong> in <strong>2011</strong>, but it is lower among women and in rural areas;</li>
+<li>the <strong>Sarva Shiksha Abhiyan</strong> aimed to give elementary education to all children aged <strong>6–14</strong>; the <strong>mid-day meal</strong> scheme encourages attendance and improves nutrition; bridge courses and back-to-school camps help those who drop out;</li>
+<li>better health care has raised life expectancy and lowered the infant mortality rate.</li>
+<li><strong>Unemployment</strong>: people willing and able to work at going wages cannot find jobs.</li>
+<li><strong>seasonal unemployment</strong>: in rural areas, when people cannot find work during some months of the year, as farm work is seasonal;</li>
+<li><strong>disguised unemployment</strong>: more people work on a plot than are needed, so some add nothing to output; common in agriculture;</li>
+<li><strong>educated unemployment</strong> is a problem in urban areas, with many graduates unable to find jobs;</li>
+<li>unemployment wastes manpower, increases economic overload and leads to poverty.</li>
+<li><strong>Stories of Sakal and Vilas</strong>: Sakal's education and training made him a skilled worker; Vilas, without schooling or good health, stayed poor; the contrast shows the value of investment in people.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The <strong>PLFS 2025</strong> found an unemployment rate of <strong>3.1%</strong> (urban 4.8%, rural 2.4%) and a labour force participation rate of 59.3% (40.0% for women). The <strong>National Education Policy 2020</strong> replaced the 10+2 structure with <strong>5+3+3+4</strong>. <strong>Samagra Shiksha</strong> (2018) merged the Sarva Shiksha Abhiyan with secondary education schemes, and <strong>PM POSHAN</strong> (2021) replaced the mid-day meal scheme.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 2: संसाधन के रूप में लोग</h2>
+<ul>
+<li><strong>संसाधन के रूप में लोग</strong> का अर्थ है किसी देश के कामकाजी लोगों को उनके कौशल और क्षमताओं के रूप में देखना।</li>
+<li><strong>मानव पूँजी निर्माण</strong>: <strong>शिक्षा</strong>, <strong>प्रशिक्षण</strong> और <strong>स्वास्थ्य</strong> में निवेश लोगों को मानव पूँजी बनाता है, जैसे निवेश भूमि को भौतिक पूँजी बनाता है;</li>
+<li><strong>जापान</strong> जैसे देशों ने लोगों में निवेश किया क्योंकि उनके पास प्राकृतिक संसाधन कम थे।</li>
+<li><strong>आर्थिक क्रियाएँ</strong>:</li>
+<li><strong>प्राथमिक क्षेत्रक</strong>: कृषि, वानिकी, पशुपालन, मत्स्यन, मुर्गी पालन, खनन और उत्खनन;</li>
+<li><strong>द्वितीयक क्षेत्रक</strong>: विनिर्माण;</li>
+<li><strong>तृतीयक (सेवा) क्षेत्रक</strong>: व्यापार, परिवहन, संचार, बैंकिंग, शिक्षा, स्वास्थ्य, पर्यटन और बीमा;</li>
+<li><strong>बाज़ार क्रियाएँ</strong> वेतन या लाभ के लिए होती हैं; <strong>ग़ैर-बाज़ार क्रियाएँ</strong> स्व-उपभोग के लिए उत्पादन हैं।</li>
+<li><strong>स्त्रियों का काम</strong>: स्त्रियाँ अधिकतर घरेलू काम करती हैं, जिसका भुगतान नहीं होता और जो राष्ट्रीय आय में नहीं गिना जाता; भुगतान वाले काम में उन्हें अक्सर पुरुषों से कम वेतन और कम नौकरी सुरक्षा मिलती है।</li>
+<li><strong>जनसंख्या की गुणवत्ता</strong> <strong>साक्षरता दर</strong>, <strong>स्वास्थ्य</strong> (जीवन प्रत्याशा) और <strong>कौशल</strong> पर निर्भर करती है।</li>
+<li>साक्षरता <strong>1951</strong> में लगभग <strong>18%</strong> से बढ़कर <strong>2011</strong> में लगभग <strong>74%</strong> हो गई, पर स्त्रियों और ग्रामीण क्षेत्रों में यह कम है;</li>
+<li><strong>सर्व शिक्षा अभियान</strong> का उद्देश्य <strong>6–14</strong> वर्ष के सभी बच्चों को प्रारंभिक शिक्षा देना था; <strong>मध्याह्न भोजन</strong> योजना उपस्थिति बढ़ाती और पोषण सुधारती है; सेतु पाठ्यक्रम और स्कूल लौटो शिविर पढ़ाई छोड़ने वालों की सहायता करते हैं;</li>
+<li>बेहतर स्वास्थ्य सेवाओं से जीवन प्रत्याशा बढ़ी और शिशु मृत्यु दर घटी है।</li>
+<li><strong>बेरोज़गारी</strong>: प्रचलित मज़दूरी पर काम करने के इच्छुक और योग्य लोगों को काम नहीं मिलता।</li>
+<li><strong>मौसमी बेरोज़गारी</strong>: ग्रामीण क्षेत्रों में, जब लोगों को वर्ष के कुछ महीनों में काम नहीं मिलता, क्योंकि खेती का काम मौसमी है;</li>
+<li><strong>प्रच्छन्न बेरोज़गारी</strong>: किसी भूखंड पर ज़रूरत से अधिक लोग काम करते हैं, इसलिए कुछ का उत्पादन में कोई योगदान नहीं होता; कृषि में आम;</li>
+<li><strong>शिक्षित बेरोज़गारी</strong> नगरीय क्षेत्रों की समस्या है, जहाँ कई स्नातकों को नौकरी नहीं मिलती;</li>
+<li>बेरोज़गारी से जनशक्ति संसाधन व्यर्थ होता है, आर्थिक बोझ बढ़ता है और निर्धनता आती है।</li>
+<li><strong>सकल और विलास की कहानियाँ</strong>: शिक्षा और प्रशिक्षण से सकल कुशल श्रमिक बना; स्कूली शिक्षा और अच्छे स्वास्थ्य के बिना विलास निर्धन रहा; यह अंतर लोगों में निवेश का मूल्य दिखाता है।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p><strong>PLFS 2025</strong> के अनुसार बेरोज़गारी दर <strong>3.1%</strong> (नगरीय 4.8%, ग्रामीण 2.4%) और श्रम बल भागीदारी दर 59.3% (स्त्रियों की 40.0%) रही। <strong>राष्ट्रीय शिक्षा नीति 2020</strong> ने 10+2 ढाँचे की जगह <strong>5+3+3+4</strong> ढाँचा अपनाया। <strong>समग्र शिक्षा</strong> (2018) ने सर्व शिक्षा अभियान को माध्यमिक शिक्षा योजनाओं के साथ मिलाया, और <strong>पीएम पोषण</strong> (2021) ने मध्याह्न भोजन योजना का स्थान लिया।</p></div></div></section><div class="qz noprint" data-rk="eco-9-economics#2"><a class="btn pri" href="../ncert-quiz/eco-9-economics-ch02.html" data-tid="eco-9-economics-ch02"><span class="l-en">Take the chapter 2 quiz (10 questions)</span><span class="l-hi sub">अध्याय 2 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-9-economics-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: Poverty as a Challenge</h2>
+<ul>
+<li><strong>Poverty</strong> means hunger, lack of shelter, illiteracy, poor health, lack of clean water and sanitation, and a sense of helplessness; <strong>social exclusion</strong> and <strong>vulnerability</strong> are wider ways of seeing it.</li>
+<li><strong>The poverty line</strong>: a minimum level of income or consumption needed to meet basic needs.</li>
+<li>in India it was based on a calorie requirement of <strong>2,400 calories</strong> per person per day in <strong>rural</strong> areas and <strong>2,100 calories</strong> in <strong>urban</strong> areas (rural people do more physical work);</li>
+<li>for <strong>2011-12</strong>, the line was <strong>₹816</strong> per person per month in rural areas and <strong>₹1,000</strong> in urban areas;</li>
+<li>estimates are made from sample surveys by the <strong>National Sample Survey Office (NSSO)</strong>.</li>
+<li><strong>Poverty estimates</strong>: the poverty ratio fell from about <strong>45%</strong> in 1993-94 to about <strong>22%</strong> in 2011-12; the number of poor in 2011-12 was about <strong>27 crore</strong>.</li>
+<li><strong>Vulnerable groups</strong>: <strong>Scheduled Castes</strong> and <strong>Scheduled Tribes</strong>, <strong>rural agricultural labour</strong> households and <strong>urban casual labour</strong> households; within poor families, women, elderly people and girls suffer most.</li>
+<li><strong>Inter-state disparities</strong>: <strong>Bihar</strong> and <strong>Odisha</strong> had the highest poverty ratios; poverty fell in <strong>Kerala</strong> (through investment in human resources), <strong>West Bengal</strong> (land reforms), <strong>Punjab</strong> and <strong>Haryana</strong> (high agricultural growth), and <strong>Andhra Pradesh</strong> and <strong>Tamil Nadu</strong> (public distribution of foodgrains).</li>
+<li><strong>Global poverty</strong>: by the World Bank's line of <strong>$1.90</strong> a day, the share of people in extreme poverty in developing countries fell from <strong>36%</strong> in 1990 to <strong>10%</strong> in 2015; poverty fell sharply in China and South-East Asia, but remained high in sub-Saharan Africa.</li>
+<li><strong>Causes of poverty</strong>: low economic development under British rule, which ruined traditional handicrafts; high population growth; failure of the Green Revolution to spread to all regions; unequal distribution of land and failure of land reforms; social customs and indebtedness.</li>
+<li><strong>Anti-poverty measures</strong>: the government's strategy rests on promoting <strong>economic growth</strong> and <strong>targeted anti-poverty programmes</strong>.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Programme</th>
+<th>Year</th>
+<th>Aim</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Prime Minister Rozgar Yojana (PMRY)</strong></td>
+<td><strong>1993</strong></td>
+<td>self-employment for educated unemployed youth in rural areas and small towns</td>
+</tr>
+<tr>
+<td><strong>Rural Employment Generation Programme (REGP)</strong></td>
+<td><strong>1995</strong></td>
+<td>self-employment in rural areas and small towns, run by the <strong>KVIC</strong></td>
+</tr>
+<tr>
+<td><strong>Swarnajayanti Gram Swarozgar Yojana (SGSY)</strong></td>
+<td><strong>1999</strong></td>
+<td>bring poor families above the poverty line through self-help groups, bank credit and subsidy</td>
+</tr>
+<tr>
+<td><strong>Pradhan Mantri Gramodaya Yojana (PMGY)</strong></td>
+<td><strong>2000</strong></td>
+<td>additional central help for primary health, education, rural shelter, drinking water and electrification</td>
+</tr>
+<tr>
+<td><strong>Antyodaya Anna Yojana (AAY)</strong></td>
+<td><strong>2000</strong></td>
+<td>highly subsidised foodgrains for the poorest families</td>
+</tr>
+<tr>
+<td><strong>MGNREGA</strong></td>
+<td><strong>2005</strong></td>
+<td><strong>100 days</strong> of assured wage employment a year to every rural household; one-third of jobs reserved for <strong>women</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>The challenges ahead</strong>: poverty has fallen but remains widespread; the wider idea of poverty includes health care, education, job security, gender equality and dignity.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The <strong>VB-G RAM G Act, 2025</strong> replaced MGNREGA from <strong>1 July 2026</strong> and guarantees <strong>125 days</strong> of wage work a year to rural households. The World Bank, using its new <strong>$3-a-day</strong> line, puts India's extreme poverty at <strong>5.3%</strong> in 2022-23, down from 27.1% in 2011-12. NITI Aayog's <strong>multidimensional poverty</strong> estimate fell to about <strong>11.3%</strong> in 2022-23, with about <strong>24.8 crore</strong> people leaving multidimensional poverty from 2013-14.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 3: निर्धनता: एक चुनौती</h2>
+<ul>
+<li><strong>निर्धनता</strong> का अर्थ है भूख, आवास का अभाव, निरक्षरता, ख़राब स्वास्थ्य, स्वच्छ जल और स्वच्छता का अभाव, और असहायता की भावना; <strong>सामाजिक अपवर्जन</strong> और <strong>असुरक्षा</strong> इसे देखने के व्यापक तरीके हैं।</li>
+<li><strong>निर्धनता रेखा</strong>: बुनियादी आवश्यकताएँ पूरी करने के लिए आवश्यक आय या उपभोग का न्यूनतम स्तर।</li>
+<li>भारत में यह <strong>ग्रामीण</strong> क्षेत्रों में प्रति व्यक्ति प्रतिदिन <strong>2,400 कैलोरी</strong> और <strong>नगरीय</strong> क्षेत्रों में <strong>2,100 कैलोरी</strong> की आवश्यकता पर आधारित थी (ग्रामीण लोग अधिक शारीरिक काम करते हैं);</li>
+<li><strong>2011-12</strong> के लिए रेखा ग्रामीण क्षेत्रों में प्रति व्यक्ति प्रति माह <strong>₹816</strong> और नगरीय क्षेत्रों में <strong>₹1,000</strong> थी;</li>
+<li>अनुमान <strong>राष्ट्रीय प्रतिदर्श सर्वेक्षण कार्यालय (NSSO)</strong> के प्रतिदर्श सर्वेक्षणों से लगाए जाते हैं।</li>
+<li><strong>निर्धनता के अनुमान</strong>: निर्धनता अनुपात 1993-94 में लगभग <strong>45%</strong> से घटकर 2011-12 में लगभग <strong>22%</strong> हो गया; 2011-12 में निर्धनों की संख्या लगभग <strong>27 करोड़</strong> थी।</li>
+<li><strong>असुरक्षित समूह</strong>: <strong>अनुसूचित जातियाँ</strong> और <strong>अनुसूचित जनजातियाँ</strong>, <strong>ग्रामीण कृषि श्रमिक</strong> परिवार और <strong>नगरीय अनियत श्रमिक</strong> परिवार; निर्धन परिवारों में स्त्रियाँ, वृद्ध और बालिकाएँ सबसे अधिक कष्ट सहती हैं।</li>
+<li><strong>अंतर-राज्य असमानताएँ</strong>: <strong>बिहार</strong> और <strong>ओडिशा</strong> में निर्धनता अनुपात सबसे ऊँचा था; निर्धनता घटी <strong>केरल</strong> (मानव संसाधन में निवेश से), <strong>पश्चिम बंगाल</strong> (भूमि सुधार), <strong>पंजाब</strong> और <strong>हरियाणा</strong> (ऊँची कृषि वृद्धि), और <strong>आंध्र प्रदेश</strong> और <strong>तमिलनाडु</strong> (अनाज के सार्वजनिक वितरण) में।</li>
+<li><strong>वैश्विक निर्धनता</strong>: विश्व बैंक की <strong>$1.90</strong> प्रतिदिन की रेखा से विकासशील देशों में अत्यधिक निर्धनता में रहने वालों का अनुपात 1990 में <strong>36%</strong> से घटकर 2015 में <strong>10%</strong> हो गया; चीन और दक्षिण-पूर्व एशिया में निर्धनता तेज़ी से घटी, पर उप-सहारा अफ़्रीका में ऊँची रही।</li>
+<li><strong>निर्धनता के कारण</strong>: ब्रिटिश शासन में कम आर्थिक विकास, जिसने परंपरागत हस्तशिल्प नष्ट किए; ऊँची जनसंख्या वृद्धि; हरित क्रांति का सभी क्षेत्रों में न फैलना; भूमि का असमान वितरण और भूमि सुधारों की विफलता; सामाजिक रीति-रिवाज और ऋणग्रस्तता।</li>
+<li><strong>निर्धनता-निरोधी उपाय</strong>: सरकार की रणनीति <strong>आर्थिक संवृद्धि</strong> को बढ़ावा देने और <strong>लक्षित निर्धनता-निरोधी कार्यक्रमों</strong> पर आधारित है।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>कार्यक्रम</th>
+<th>वर्ष</th>
+<th>उद्देश्य</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>प्रधानमंत्री रोज़गार योजना (PMRY)</strong></td>
+<td><strong>1993</strong></td>
+<td>ग्रामीण क्षेत्रों और छोटे शहरों के शिक्षित बेरोज़गार युवाओं के लिए स्वरोज़गार</td>
+</tr>
+<tr>
+<td><strong>ग्रामीण रोज़गार सृजन कार्यक्रम (REGP)</strong></td>
+<td><strong>1995</strong></td>
+<td>ग्रामीण क्षेत्रों और छोटे शहरों में स्वरोज़गार, <strong>KVIC</strong> द्वारा संचालित</td>
+</tr>
+<tr>
+<td><strong>स्वर्णजयंती ग्राम स्वरोज़गार योजना (SGSY)</strong></td>
+<td><strong>1999</strong></td>
+<td>स्वयं सहायता समूहों, बैंक ऋण और अनुदान से निर्धन परिवारों को निर्धनता रेखा से ऊपर लाना</td>
+</tr>
+<tr>
+<td><strong>प्रधानमंत्री ग्रामोदय योजना (PMGY)</strong></td>
+<td><strong>2000</strong></td>
+<td>प्राथमिक स्वास्थ्य, शिक्षा, ग्रामीण आश्रय, पेयजल और विद्युतीकरण के लिए अतिरिक्त केंद्रीय सहायता</td>
+</tr>
+<tr>
+<td><strong>अंत्योदय अन्न योजना (AAY)</strong></td>
+<td><strong>2000</strong></td>
+<td>सबसे निर्धन परिवारों को अत्यधिक रियायती अनाज</td>
+</tr>
+<tr>
+<td><strong>मनरेगा</strong></td>
+<td><strong>2005</strong></td>
+<td>हर ग्रामीण परिवार को वर्ष में <strong>100 दिन</strong> का सुनिश्चित मज़दूरी रोज़गार; एक-तिहाई काम <strong>स्त्रियों</strong> के लिए आरक्षित</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>आगे की चुनौतियाँ</strong>: निर्धनता घटी है पर अब भी व्यापक है; निर्धनता के व्यापक विचार में स्वास्थ्य सेवा, शिक्षा, नौकरी की सुरक्षा, लैंगिक समानता और गरिमा शामिल हैं।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p><strong>VB-G RAM G अधिनियम, 2025</strong> ने <strong>1 जुलाई 2026</strong> से मनरेगा का स्थान लिया और ग्रामीण परिवारों को वर्ष में <strong>125 दिन</strong> के मज़दूरी काम की गारंटी देता है। विश्व बैंक अपनी नई <strong>$3 प्रतिदिन</strong> की रेखा से भारत की अत्यधिक निर्धनता 2022-23 में <strong>5.3%</strong> आँकता है, जो 2011-12 में 27.1% थी। नीति आयोग का <strong>बहुआयामी निर्धनता</strong> अनुमान 2022-23 में घटकर लगभग <strong>11.3%</strong> रह गया, और 2013-14 से लगभग <strong>24.8 करोड़</strong> लोग बहुआयामी निर्धनता से बाहर आए।</p></div></div></section><div class="qz noprint" data-rk="eco-9-economics#3"><a class="btn pri" href="../ncert-quiz/eco-9-economics-ch03.html" data-tid="eco-9-economics-ch03"><span class="l-en">Take the chapter 3 quiz (10 questions)</span><span class="l-hi sub">अध्याय 3 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-9-economics-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: Food Security in India</h2>
+<ul>
+<li><strong>Food security</strong> means <strong>availability</strong> of food (production, imports and stocks), <strong>accessibility</strong> (food within reach of every person) and <strong>affordability</strong> (enough money to buy safe, nutritious food).</li>
+<li>it is threatened most during <strong>disasters</strong> and <strong>famines</strong>; the <strong>Bengal famine of 1943</strong> killed about <strong>30 lakh</strong> people;</li>
+<li><strong>chronic hunger</strong> results from a diet persistently inadequate in quantity or quality; <strong>seasonal hunger</strong> is linked to the cycles of growing and harvesting crops, and is common in rural areas.</li>
+<li><strong>Who is food insecure</strong>: landless people, traditional artisans, providers of traditional services, petty self-employed workers and destitutes in rural areas; ill-paid casual workers in urban areas; SC, ST and some OBC groups; people affected by natural disasters; pregnant and nursing mothers and children under five.</li>
+<li><strong>Self-sufficiency in foodgrains</strong>: the Green Revolution made India self-sufficient; <strong>Indira Gandhi</strong> released a stamp called "<strong>Wheat Revolution</strong>" in <strong>July 1968</strong>; wheat yields grew most in Punjab and Haryana.</li>
+<li><strong>Buffer stock</strong>: the <strong>Food Corporation of India (FCI)</strong> buys wheat and rice from farmers in surplus states at the <strong>minimum support price (MSP)</strong>, announced before the sowing season; the stock is used in deficit areas and for the poor, at a price lower than the market called the <strong>issue price</strong>.</li>
+<li><strong>Public Distribution System (PDS)</strong>: food procured by the FCI is distributed to the poor through <strong>ration shops</strong> (fair price shops), which sell foodgrains, sugar and kerosene oil for cooking.</li>
+<li><strong>ration cards</strong>: <strong>Antyodaya</strong> cards for the poorest, <strong>BPL</strong> cards for those below the poverty line, and <strong>APL</strong> cards for others;</li>
+<li>the <strong>Revamped PDS (RPDS)</strong> was introduced in <strong>1992</strong> in <strong>1,700 blocks</strong> in remote and backward areas;</li>
+<li>the <strong>Targeted PDS (TPDS)</strong>, from <strong>June 1997</strong>, targeted the poor in all areas, with different prices for poor and non-poor;</li>
+<li>the <strong>Antyodaya Anna Yojana (AAY)</strong>, from <strong>December 2000</strong>, gave one crore of the poorest families foodgrains at <strong>₹2 a kg</strong> for wheat and <strong>₹3 a kg</strong> for rice; the quantity was raised from 25 kg to <strong>35 kg</strong> per family a month in 2002;</li>
+<li>the <strong>Annapurna Scheme (APS)</strong>, from <strong>2000</strong>, gave free foodgrains to indigent senior citizens;</li>
+<li>the <strong>National Food Security Act, 2013</strong> gives subsidised food to <strong>75%</strong> of the rural and <strong>50%</strong> of the urban population; <strong>priority households</strong> get <strong>5 kg</strong> per person per month;</li>
+<li>criticisms: overflowing FCI granaries alongside hunger, rising MSPs that encourage farmers to grow only rice and wheat, leakages, and poor-quality grain in ration shops.</li>
+<li><strong>Role of cooperatives</strong>: in <strong>Tamil Nadu</strong>, about <strong>94%</strong> of fair price shops are run by cooperatives; <strong>Mother Dairy</strong> supplies milk and vegetables in Delhi; <strong>Amul</strong> in Gujarat led the <strong>White Revolution</strong>; the <strong>Academy of Development Science (ADS)</strong> helped set up <strong>grain banks</strong> in Maharashtra.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>Under the <strong>PM Garib Kalyan Anna Yojana</strong>, foodgrains under the NFSA have been free since 1 January 2023; the scheme was extended for five years from 1 January 2024 and covers about <strong>81 crore</strong> people. <strong>One Nation One Ration Card</strong> lets beneficiaries draw their ration from any fair price shop in the country.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 4: भारत में खाद्य सुरक्षा</h2>
+<ul>
+<li><strong>खाद्य सुरक्षा</strong> का अर्थ है भोजन की <strong>उपलब्धता</strong> (उत्पादन, आयात और भंडार), <strong>पहुँच</strong> (हर व्यक्ति की पहुँच में भोजन) और <strong>सामर्थ्य</strong> (सुरक्षित, पौष्टिक भोजन ख़रीदने के लिए पर्याप्त धन)।</li>
+<li><strong>आपदाओं</strong> और <strong>अकालों</strong> के समय इसे सबसे अधिक ख़तरा होता है; <strong>1943 के बंगाल अकाल</strong> में लगभग <strong>30 लाख</strong> लोग मरे;</li>
+<li><strong>दीर्घकालिक भुखमरी</strong> मात्रा या गुणवत्ता में लगातार अपर्याप्त आहार से होती है; <strong>मौसमी भुखमरी</strong> फ़सल उगाने और काटने के चक्र से जुड़ी है और ग्रामीण क्षेत्रों में आम है।</li>
+<li><strong>खाद्य असुरक्षित कौन</strong>: ग्रामीण क्षेत्रों में भूमिहीन, परंपरागत कारीगर, परंपरागत सेवाएँ देने वाले, छोटे स्वरोज़गार वाले और निराश्रित; नगरीय क्षेत्रों में कम वेतन वाले अनियत श्रमिक; अनुसूचित जाति, अनुसूचित जनजाति और कुछ अन्य पिछड़े वर्ग; प्राकृतिक आपदाओं से प्रभावित लोग; गर्भवती और दूध पिलाने वाली माताएँ और पाँच वर्ष से कम आयु के बच्चे।</li>
+<li><strong>अनाज में आत्मनिर्भरता</strong>: हरित क्रांति ने भारत को आत्मनिर्भर बनाया; <strong>इंदिरा गांधी</strong> ने <strong>जुलाई 1968</strong> में "<strong>गेहूँ क्रांति</strong>" नाम का डाक टिकट जारी किया; गेहूँ की उपज सबसे अधिक पंजाब और हरियाणा में बढ़ी।</li>
+<li><strong>बफ़र स्टॉक</strong>: <strong>भारतीय खाद्य निगम (FCI)</strong> अधिशेष राज्यों के किसानों से गेहूँ और चावल <strong>न्यूनतम समर्थन मूल्य (MSP)</strong> पर ख़रीदता है, जो बुआई से पहले घोषित होता है; यह भंडार कमी वाले क्षेत्रों और निर्धनों के लिए बाज़ार से कम मूल्य पर प्रयुक्त होता है, जिसे <strong>निर्गम कीमत</strong> कहते हैं।</li>
+<li><strong>सार्वजनिक वितरण प्रणाली (PDS)</strong>: FCI द्वारा ख़रीदा गया अनाज <strong>राशन की दुकानों</strong> (उचित मूल्य की दुकानों) से निर्धनों में बाँटा जाता है, जो अनाज, चीनी और खाना पकाने का मिट्टी का तेल बेचती हैं।</li>
+<li><strong>राशन कार्ड</strong>: सबसे निर्धनों के लिए <strong>अंत्योदय</strong> कार्ड, निर्धनता रेखा से नीचे वालों के लिए <strong>BPL</strong> कार्ड, और अन्य के लिए <strong>APL</strong> कार्ड;</li>
+<li><strong>संशोधित PDS (RPDS)</strong> <strong>1992</strong> में दूरस्थ और पिछड़े क्षेत्रों के <strong>1,700 ब्लॉकों</strong> में शुरू हुई;</li>
+<li><strong>लक्षित PDS (TPDS)</strong>, <strong>जून 1997</strong> से, सभी क्षेत्रों के निर्धनों को लक्षित करती थी, जिसमें निर्धनों और ग़ैर-निर्धनों के लिए अलग-अलग कीमतें थीं;</li>
+<li><strong>अंत्योदय अन्न योजना (AAY)</strong>, <strong>दिसंबर 2000</strong> से, एक करोड़ सबसे निर्धन परिवारों को गेहूँ <strong>₹2 प्रति किग्रा</strong> और चावल <strong>₹3 प्रति किग्रा</strong> पर देती थी; 2002 में मात्रा 25 किग्रा से बढ़ाकर प्रति परिवार प्रति माह <strong>35 किग्रा</strong> की गई;</li>
+<li><strong>अन्नपूर्णा योजना (APS)</strong>, <strong>2000</strong> से, निराश्रित वरिष्ठ नागरिकों को मुफ़्त अनाज देती थी;</li>
+<li><strong>राष्ट्रीय खाद्य सुरक्षा अधिनियम, 2013</strong> ग्रामीण जनसंख्या के <strong>75%</strong> और नगरीय जनसंख्या के <strong>50%</strong> को रियायती अनाज देता है; <strong>प्राथमिकता वाले परिवारों</strong> को प्रति व्यक्ति प्रति माह <strong>5 किग्रा</strong> मिलता है;</li>
+<li>आलोचनाएँ: भुखमरी के साथ FCI के भरे भंडार, बढ़ते MSP जो किसानों को केवल चावल और गेहूँ उगाने को प्रेरित करते हैं, रिसाव, और राशन की दुकानों में घटिया अनाज।</li>
+<li><strong>सहकारी संस्थाओं की भूमिका</strong>: <strong>तमिलनाडु</strong> में लगभग <strong>94%</strong> उचित मूल्य की दुकानें सहकारी संस्थाएँ चलाती हैं; <strong>मदर डेयरी</strong> दिल्ली में दूध और सब्ज़ियाँ देती है; गुजरात में <strong>अमूल</strong> ने <strong>श्वेत क्रांति</strong> का नेतृत्व किया; <strong>एकेडमी ऑफ़ डेवलपमेंट साइंस (ADS)</strong> ने महाराष्ट्र में <strong>अनाज बैंक</strong> बनाने में सहायता की।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p><strong>प्रधानमंत्री ग़रीब कल्याण अन्न योजना</strong> के अंतर्गत 1 जनवरी 2023 से NFSA का अनाज मुफ़्त है; 1 जनवरी 2024 से योजना पाँच वर्ष के लिए बढ़ाई गई और लगभग <strong>81 करोड़</strong> लोगों को कवर करती है। <strong>एक राष्ट्र एक राशन कार्ड</strong> से लाभार्थी देश की किसी भी उचित मूल्य की दुकान से राशन ले सकते हैं।</p></div></div></section><div class="qz noprint" data-rk="eco-9-economics#4"><a class="btn pri" href="../ncert-quiz/eco-9-economics-ch04.html" data-tid="eco-9-economics-ch04"><span class="l-en">Take the chapter 4 quiz (11 questions)</span><span class="l-hi sub">अध्याय 4 की प्रश्नोत्तरी दें (11 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-9-economics-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>
