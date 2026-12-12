@@ -1,0 +1,958 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>&quot;Class 12: Biology (health, biotechnology and ecology chapters)&quot;</title><meta name="description" content="Chapter-wise short notes on the 8 chapters of Class 12 Biology that Prelims draws on most (reproductive health, human health and disease, microbes, biotechnology, populations, ecosystems, biodiversity), plus the dropped chapters on food production and environmental issues, with current updates."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../ncert/index.html"><span class="l-en">NCERT notes</span><span class="l-hi">NCERT नोट्स</span></a></div><h1><span class="l-en">&quot;Class 12: Biology (health, biotechnology and ecology chapters)&quot;</span><span class="l-hi sub">&quot;कक्षा 12: जीव विज्ञान (स्वास्थ्य, जैव प्रौद्योगिकी और पारिस्थितिकी अध्याय)&quot;</span></h1><p class="lede"><span class="l-en">Chapter-wise short notes on the 8 chapters of Class 12 Biology that Prelims draws on most (reproductive health, human health and disease, microbes, biotechnology, populations, ecosystems, biodiversity), plus the dropped chapters on food production and environmental issues, with current updates.</span><span class="l-hi sub">कक्षा 12 जीव विज्ञान के उन 8 अध्यायों (प्रजनन स्वास्थ्य, मानव स्वास्थ्य और रोग, सूक्ष्मजीव, जैव प्रौद्योगिकी, समष्टियाँ, पारितंत्र, जैव विविधता) के अध्यायवार संक्षिप्त नोट्स जिनसे प्रारंभिक परीक्षा सबसे अधिक पूछती है, साथ ही खाद्य उत्पादन और पर्यावरण के मुद्दों के हटाए गए अध्याय, वर्तमान अद्यतन के साथ।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/science-tech-01.html"><span class="l-en">Practise: Science &amp; Technology Test 01</span><span class="l-hi sub">अभ्यास: विज्ञान और प्रौद्योगिकी टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 3: Reproductive Health</span><span class="l-hi">अध्याय 3: जनन स्वास्थ्य</span></a></li><li><a href="#s1"><span class="l-en">Chapter 7: Human Health and Disease</span><span class="l-hi">अध्याय 7: मानव स्वास्थ्य तथा रोग</span></a></li><li><a href="#s2"><span class="l-en">Chapter 8: Microbes in Human Welfare</span><span class="l-hi">अध्याय 8: मानव कल्याण में सूक्ष्मजीव</span></a></li><li><a href="#s3"><span class="l-en">Chapter 9: Biotechnology: Principles and Processes</span><span class="l-hi">अध्याय 9: जैव प्रौद्योगिकी: सिद्धांत एवं प्रक्रम</span></a></li><li><a href="#s4"><span class="l-en">Chapter 10: Biotechnology and its Applications</span><span class="l-hi">अध्याय 10: जैव प्रौद्योगिकी एवं उसके उपयोग</span></a></li><li><a href="#s5"><span class="l-en">Chapter 11: Organisms and Populations</span><span class="l-hi">अध्याय 11: जीव और समष्टियाँ</span></a></li><li><a href="#s6"><span class="l-en">Chapter 12: Ecosystem</span><span class="l-hi">अध्याय 12: पारितंत्र</span></a></li><li><a href="#s7"><span class="l-en">Chapter 13: Biodiversity and Conservation</span><span class="l-hi">अध्याय 13: जैव विविधता एवं संरक्षण</span></a></li><li><a href="#s8"><span class="l-en">Dropped chapters worth reading: Strategies for Enhancement in Food Production, Environmental Issues</span><span class="l-hi">हटाए गए अध्याय जो पढ़ने योग्य हैं: खाद्य उत्पादन में वृद्धि की कार्यनीति, पर्यावरण के मुद्दे</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 3: Reproductive Health</h2>
+<ul>
+<li><strong>Reproductive health</strong> (WHO): total well-being in all aspects of reproduction: physical, emotional, behavioural and social.</li>
+<li>India was among the first countries to start action plans at the national level: <strong>family planning</strong> began in <strong>1951</strong>; it was later broadened into the <strong>Reproductive and Child Health Care (RCH)</strong> programmes.</li>
+<li><strong>Amniocentesis</strong> (testing the fluid around the foetus for genetic disorders) is <strong>banned for sex determination</strong>, to stop female foeticide.</li>
+<li><strong>Contraceptive methods</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Method</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Natural</td>
+<td>periodic abstinence, withdrawal, <strong>lactational amenorrhoea</strong> (no periods during intense breastfeeding, up to about six months)</td>
+</tr>
+<tr>
+<td>Barrier</td>
+<td>condoms, diaphragms, cervical caps, vaults</td>
+</tr>
+<tr>
+<td>Intra-uterine devices (IUDs)</td>
+<td>non-medicated (Lippes loop), <strong>copper-releasing</strong> (CuT, Cu7, Multiload 375), hormone-releasing (Progestasert, LNG-20)</td>
+</tr>
+<tr>
+<td>Oral pills</td>
+<td>progestogens or progestogen–oestrogen combinations; <strong>Saheli</strong>, a once-a-week non-steroidal pill, was developed by the <strong>Central Drug Research Institute (CDRI), Lucknow</strong></td>
+</tr>
+<tr>
+<td>Injections and implants</td>
+<td>progestogens under the skin</td>
+</tr>
+<tr>
+<td>Surgical (sterilisation)</td>
+<td><strong>vasectomy</strong> in men, <strong>tubectomy</strong> in women</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Medical termination of pregnancy (MTP)</strong> was legalised in <strong>1971</strong>; it is safest in the first trimester (up to 12 weeks).</li>
+<li><strong>Sexually transmitted infections (STIs)</strong>: gonorrhoea, syphilis, genital herpes, chlamydiasis, genital warts, trichomoniasis, <strong>hepatitis B</strong> and <strong>HIV/AIDS</strong>; hepatitis B, genital herpes and HIV infections are not completely curable.</li>
+<li><strong>Infertility</strong> and <strong>assisted reproductive technologies (ARTs)</strong>:</li>
+<li><strong>IVF–ET</strong> ("test tube baby"): fertilisation outside the body and embryo transfer; <strong>ZIFT</strong> (zygote into the fallopian tube) and <strong>IUT</strong> (embryo with more than 8 blastomeres into the uterus);</li>
+<li><strong>GIFT</strong> (gamete intrafallopian transfer), <strong>ICSI</strong> (intra-cytoplasmic sperm injection) and <strong>artificial insemination (AI/IUI)</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The MTP (Amendment) Act, 2021 allows termination up to 20 weeks on one doctor's opinion and up to 24 weeks for special categories of women on two doctors' opinion; beyond that only for substantial foetal abnormalities, on a medical board's approval. The Assisted Reproductive Technology (Regulation) Act and the Surrogacy (Regulation) Act, both of 2021, regulate clinics and allow only altruistic surrogacy. India's total fertility rate is 2.0 (NFHS-5, 2019–21).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 3: जनन स्वास्थ्य</h2>
+<ul>
+<li><strong>जनन स्वास्थ्य</strong> (WHO): जनन के सभी पहलुओं में पूर्ण कल्याण: शारीरिक, भावनात्मक, व्यवहारात्मक और सामाजिक।</li>
+<li>राष्ट्रीय स्तर पर कार्ययोजनाएँ शुरू करने वाले पहले देशों में भारत था: <strong>परिवार नियोजन</strong> <strong>1951</strong> में शुरू हुआ; बाद में इसे व्यापक बनाकर <strong>जनन और बाल स्वास्थ्य देखभाल (RCH)</strong> कार्यक्रम बनाए गए।</li>
+<li><strong>उल्बवेधन (एम्नियोसेंटेसिस)</strong> (आनुवंशिक विकारों के लिए भ्रूण के चारों ओर के द्रव की जाँच) पर कन्या भ्रूण हत्या रोकने के लिए <strong>लिंग निर्धारण हेतु प्रतिबंध</strong> है।</li>
+<li><strong>गर्भनिरोधक विधियाँ</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>विधि</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>प्राकृतिक</td>
+<td>आवधिक संयम, बाह्य स्खलन, <strong>स्तनपान अनार्तव</strong> (गहन स्तनपान के दौरान मासिक धर्म का न होना, लगभग छह महीने तक)</td>
+</tr>
+<tr>
+<td>रोधक</td>
+<td>कंडोम, डायाफ़्राम, गर्भाशय ग्रीवा टोपी, वॉल्ट</td>
+</tr>
+<tr>
+<td>अंतर्गर्भाशयी युक्तियाँ (IUD)</td>
+<td>औषधिरहित (लिप्पेस लूप), <strong>ताँबा मोचक</strong> (CuT, Cu7, मल्टीलोड 375), हॉर्मोन मोचक (प्रोजेस्टासर्ट, LNG-20)</td>
+</tr>
+<tr>
+<td>मुखीय गोलियाँ</td>
+<td>प्रोजेस्टोजन या प्रोजेस्टोजन–एस्ट्रोजन संयोजन; <strong>सहेली</strong>, सप्ताह में एक बार ली जाने वाली गैर-स्टेरॉयडल गोली, <strong>केंद्रीय औषधि अनुसंधान संस्थान (CDRI), लखनऊ</strong> ने विकसित की</td>
+</tr>
+<tr>
+<td>इंजेक्शन और अंतर्रोप</td>
+<td>त्वचा के नीचे प्रोजेस्टोजन</td>
+</tr>
+<tr>
+<td>शल्य (बंध्यकरण)</td>
+<td>पुरुषों में <strong>शुक्रवाहक-उच्छेदन (वैसेक्टॉमी)</strong>, स्त्रियों में <strong>डिंबवाहिनी-उच्छेदन (ट्यूबेक्टॉमी)</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>चिकित्सीय सगर्भता समापन (MTP)</strong> <strong>1971</strong> में वैध हुआ; यह पहली तिमाही (12 सप्ताह तक) में सबसे सुरक्षित है।</li>
+<li><strong>यौन संचारित संक्रमण (STI)</strong>: सुज़ाक, सिफ़लिस, जननिक परिसर्प, क्लैमिडियता, जननिक मस्से, ट्राइकोमोनसता, <strong>यकृतशोथ-B</strong> और <strong>HIV/AIDS</strong>; यकृतशोथ-B, जननिक परिसर्प और HIV संक्रमण पूरी तरह ठीक नहीं होते।</li>
+<li><strong>बंध्यता</strong> और <strong>सहायक जनन प्रौद्योगिकियाँ (ART)</strong>:</li>
+<li><strong>IVF–ET</strong> ("परखनली शिशु"): शरीर के बाहर निषेचन और भ्रूण स्थानांतरण; <strong>ZIFT</strong> (युग्मनज को डिंबवाहिनी में) और <strong>IUT</strong> (8 से अधिक कोरकखंडों वाले भ्रूण को गर्भाशय में);</li>
+<li><strong>GIFT</strong> (युग्मक अंतः डिंबवाहिनी स्थानांतरण), <strong>ICSI</strong> (अंतः कोशिकाद्रव्यी शुक्राणु निक्षेपण) और <strong>कृत्रिम वीर्यसेचन (AI/IUI)</strong>।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>MTP (संशोधन) अधिनियम, 2021 एक डॉक्टर की राय पर 20 सप्ताह तक और विशेष श्रेणियों की स्त्रियों के लिए दो डॉक्टरों की राय पर 24 सप्ताह तक समापन की अनुमति देता है; उसके बाद केवल गंभीर भ्रूण विकृतियों में, चिकित्सा बोर्ड की स्वीकृति पर। सहायक जनन प्रौद्योगिकी (विनियमन) अधिनियम और सरोगेसी (विनियमन) अधिनियम, दोनों 2021 के, क्लिनिकों का विनियमन करते हैं और केवल परोपकारी सरोगेसी की अनुमति देते हैं। भारत की कुल प्रजनन दर 2.0 है (NFHS-5, 2019–21)।</p></div></div></section><div class="qz noprint" data-rk="sci-12-biology-selected#3"><a class="btn pri" href="../ncert-quiz/sci-12-biology-selected-ch03.html" data-tid="sci-12-biology-selected-ch03"><span class="l-en">Take the chapter 3 quiz (10 questions)</span><span class="l-hi sub">अध्याय 3 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-12-biology-selected-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 7: Human Health and Disease</h2>
+<ul>
+<li><strong>Common diseases</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Disease</th>
+<th>Cause</th>
+<th>Key facts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Typhoid</td>
+<td>bacterium <em>Salmonella typhi</em></td>
+<td>spread by contaminated food and water; confirmed by the <strong>Widal test</strong>; "Typhoid Mary" was a cook who carried it</td>
+</tr>
+<tr>
+<td>Pneumonia</td>
+<td>bacteria <em>Streptococcus pneumoniae</em>, <em>Haemophilus influenzae</em></td>
+<td>infects the alveoli of the lungs</td>
+</tr>
+<tr>
+<td>Common cold</td>
+<td><strong>rhinoviruses</strong></td>
+<td>infects the nose and respiratory passage, not the lungs</td>
+</tr>
+<tr>
+<td>Malaria</td>
+<td>protozoan <em>Plasmodium</em> (<em>P. vivax</em>, <em>P. malariae</em>, <em>P. falciparum</em>, the most serious)</td>
+<td>spread by the <strong>female <em>Anopheles</em></strong> mosquito; the toxin <strong>haemozoin</strong> causes the chill and high fever</td>
+</tr>
+<tr>
+<td>Amoebiasis (amoebic dysentery)</td>
+<td>protozoan <em>Entamoeba histolytica</em></td>
+<td>houseflies carry the parasite to food</td>
+</tr>
+<tr>
+<td>Ascariasis</td>
+<td>roundworm <em>Ascaris</em></td>
+<td>eggs passed in faeces contaminate soil and water</td>
+</tr>
+<tr>
+<td>Filariasis (elephantiasis)</td>
+<td>filarial worms <em>Wuchereria</em></td>
+<td>spread by the female <em>Culex</em> mosquito</td>
+</tr>
+<tr>
+<td>Ringworm</td>
+<td>fungi <em>Microsporum</em>, <em>Trichophyton</em>, <em>Epidermophyton</em></td>
+<td>dry scaly lesions on skin, nails and scalp</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong><em>Aedes</em></strong> mosquitoes spread <strong>dengue</strong> and <strong>chikungunya</strong>.</li>
+<li><strong>Immunity</strong>:</li>
+<li><strong>innate</strong> (non-specific, present at birth): physical barriers (skin, mucus), physiological barriers (stomach acid, saliva, tears), cellular barriers (white blood cells, macrophages, natural killer cells) and cytokine barriers (<strong>interferons</strong> from virus-infected cells);</li>
+<li><strong>acquired</strong> (specific, with <strong>memory</strong>): the primary response is weak, the secondary (anamnestic) response is strong; <strong>B-lymphocytes</strong> make <strong>antibodies</strong> (humoral immunity) and <strong>T-lymphocytes</strong> give cell-mediated immunity, which is responsible for <strong>graft rejection</strong>;</li>
+<li>an antibody molecule has four peptide chains (H2L2); types are <strong>IgA, IgM, IgE and IgG</strong>;</li>
+<li><strong>active immunity</strong> comes from one's own antibodies after infection or vaccination; <strong>passive immunity</strong> comes from ready-made antibodies, such as <strong>colostrum</strong> (rich in <strong>IgA</strong>) and antibodies passing through the placenta, or anti-tetanus serum and snake antivenom;</li>
+<li><strong>vaccination</strong>: weakened or inactivated pathogens or their proteins train the immune memory; recombinant DNA technology is used for vaccines such as the <strong>hepatitis B</strong> vaccine made in yeast.</li>
+<li><strong>Allergy</strong>: an exaggerated response to allergens (dust mites, pollen, animal dander) through <strong>IgE</strong> antibodies and the release of <strong>histamine</strong> and serotonin; treated with antihistamines, adrenaline and steroids.</li>
+<li><strong>Autoimmunity</strong>: the body attacks its own cells, as in <strong>rheumatoid arthritis</strong>.</li>
+<li><strong>Lymphoid organs</strong>: <strong>primary</strong> (bone marrow and <strong>thymus</strong>, where lymphocytes mature) and <strong>secondary</strong> (spleen, lymph nodes, tonsils, Peyer's patches of the small intestine, appendix); the <strong>mucosa-associated lymphoid tissue (MALT)</strong> forms about 50% of the body's lymphoid tissue.</li>
+<li><strong>AIDS</strong>: caused by <strong>HIV</strong>, a <strong>retrovirus</strong> with RNA; it infects macrophages and destroys <strong>helper T-lymphocytes</strong>, so the body cannot fight infections; diagnosed by <strong>ELISA</strong>; treated with antiretroviral drugs that prolong life but do not cure it; the <strong>National AIDS Control Organisation (NACO)</strong> was set up in <strong>1992</strong>.</li>
+<li><strong>Cancer</strong>: cells lose <strong>contact inhibition</strong> and divide without control; <strong>benign</strong> tumours stay in place, <strong>malignant</strong> ones spread (<strong>metastasis</strong>); causes include physical (X-rays, UV rays), chemical (tobacco smoke) and biological (oncogenic viruses) <strong>carcinogens</strong>; detection by biopsy, CT, MRI and antibodies; treatment by surgery, radiation, chemotherapy and immunotherapy (such as <strong>α-interferon</strong>).</li>
+<li><strong>Drugs and alcohol abuse</strong>:</li>
+<li><strong>opioids</strong>: <strong>heroin</strong> (smack), chemically <strong>diacetylmorphine</strong>, made from morphine, which comes from the <strong>poppy</strong> (<em>Papaver somniferum</em>); a depressant;</li>
+<li><strong>cannabinoids</strong> (from <em>Cannabis sativa</em>): marijuana, hashish, charas and ganja; affect the heart and blood vessels;</li>
+<li><strong>cocaine</strong> (coke, crack), from the <strong>coca</strong> plant (<em>Erythroxylum coca</em>) of South America; a strong stimulant that interferes with <strong>dopamine</strong>;</li>
+<li>hallucinogens are found in <em>Atropa belladonna</em> and <em>Datura</em>; tobacco contains <strong>nicotine</strong>, which raises blood pressure.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The WHO certified India (with South-East Asia) polio-free in 2014 and validated India's elimination of trachoma as a public health problem in October 2024. Two malaria vaccines, RTS,S (2021) and R21/Matrix-M (2023, made by the Serum Institute of India), are recommended by the WHO. India's own HPV vaccine against cervical cancer, Cervavac, was launched in 2022.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 7: मानव स्वास्थ्य तथा रोग</h2>
+<ul>
+<li><strong>सामान्य रोग</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>रोग</th>
+<th>कारक</th>
+<th>प्रमुख तथ्य</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>टाइफ़ाइड (मियादी बुख़ार)</td>
+<td>जीवाणु <em>साल्मोनेला टाइफ़ी</em></td>
+<td>दूषित भोजन और जल से फैलता है; <strong>विडाल परीक्षण</strong> से पुष्टि; "टाइफ़ाइड मैरी" एक रसोइया थी जो इसकी वाहक थी</td>
+</tr>
+<tr>
+<td>न्यूमोनिया</td>
+<td>जीवाणु <em>स्ट्रेप्टोकोकस न्यूमोनी</em>, <em>हीमोफ़िलस इन्फ़्लुएंज़ी</em></td>
+<td>फेफड़ों की कूपिकाओं को संक्रमित करता है</td>
+</tr>
+<tr>
+<td>सामान्य ज़ुकाम</td>
+<td><strong>राइनो वायरस</strong></td>
+<td>नाक और श्वसन मार्ग को संक्रमित करता है, फेफड़ों को नहीं</td>
+</tr>
+<tr>
+<td>मलेरिया</td>
+<td>प्रोटोज़ोआ <em>प्लाज़्मोडियम</em> (<em>P. वाइवैक्स</em>, <em>P. मलेरिआई</em>, <em>P. फ़ैल्सीपेरम</em>, सबसे गंभीर)</td>
+<td><strong>मादा <em>एनोफ़िलीज़</em></strong> मच्छर से फैलता है; विष <strong>हीमोज़ोइन</strong> से ठंड लगकर तेज़ बुख़ार आता है</td>
+</tr>
+<tr>
+<td>अमीबता (अमीबी पेचिश)</td>
+<td>प्रोटोज़ोआ <em>एंटअमीबा हिस्टोलिटिका</em></td>
+<td>घरेलू मक्खियाँ परजीवी को भोजन तक ले जाती हैं</td>
+</tr>
+<tr>
+<td>ऐस्कैरिसता</td>
+<td>गोलकृमि <em>ऐस्कैरिस</em></td>
+<td>मल के साथ निकले अंडे मृदा और जल को दूषित करते हैं</td>
+</tr>
+<tr>
+<td>फ़ाइलेरियता (श्लीपद)</td>
+<td>फ़ाइलेरियल कृमि <em>वुचेरेरिया</em></td>
+<td>मादा <em>क्यूलेक्स</em> मच्छर से फैलता है</td>
+</tr>
+<tr>
+<td>दाद (रिंगवर्म)</td>
+<td>कवक <em>माइक्रोस्पोरम</em>, <em>ट्राइकोफ़ाइटॉन</em>, <em>एपिडर्मोफ़ाइटॉन</em></td>
+<td>त्वचा, नाख़ूनों और सिर पर सूखे पपड़ीदार घाव</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong><em>एडीज़</em></strong> मच्छर <strong>डेंगू</strong> और <strong>चिकनगुनिया</strong> फैलाते हैं।</li>
+<li><strong>प्रतिरक्षा</strong>:</li>
+<li><strong>सहज</strong> (अविशिष्ट, जन्म से): शारीरिक रोध (त्वचा, श्लेष्मा), कार्यिकीय रोध (आमाशय का अम्ल, लार, आँसू), कोशिकीय रोध (श्वेत रक्त कोशिकाएँ, महाभक्षकाणु, प्राकृतिक मारक कोशिकाएँ) और साइटोकाइन रोध (वायरस-संक्रमित कोशिकाओं से <strong>इंटरफ़ेरॉन</strong>);</li>
+<li><strong>उपार्जित</strong> (विशिष्ट, <strong>स्मृति</strong> के साथ): प्राथमिक अनुक्रिया कमज़ोर, द्वितीयक (पूर्ववृत्तीय) अनुक्रिया तीव्र होती है; <strong>B-लसीकाणु</strong> <strong>प्रतिरक्षी (एंटीबॉडी)</strong> बनाते हैं (तरल प्रतिरक्षा) और <strong>T-लसीकाणु</strong> कोशिका-माध्यित प्रतिरक्षा देते हैं, जो <strong>निरोप अस्वीकृति</strong> के लिए उत्तरदायी है;</li>
+<li>प्रतिरक्षी अणु में चार पेप्टाइड शृंखलाएँ (H2L2) होती हैं; प्रकार <strong>IgA, IgM, IgE और IgG</strong> हैं;</li>
+<li><strong>सक्रिय प्रतिरक्षा</strong> संक्रमण या टीकाकरण के बाद अपने प्रतिरक्षियों से आती है; <strong>निष्क्रिय प्रतिरक्षा</strong> तैयार प्रतिरक्षियों से, जैसे <strong>खीस (कोलोस्ट्रम)</strong> (<strong>IgA</strong> से भरपूर) और अपरा से होकर आने वाले प्रतिरक्षी, या टिटनेस-रोधी सीरम और सर्पविष-रोधी;</li>
+<li><strong>टीकाकरण</strong>: दुर्बल या निष्क्रिय रोगजनक या उनके प्रोटीन प्रतिरक्षा स्मृति को तैयार करते हैं; पुनर्योगज DNA प्रौद्योगिकी से यीस्ट में बना <strong>यकृतशोथ-B</strong> टीका इसका उदाहरण है।</li>
+<li><strong>एलर्जी</strong>: एलर्जनों (धूल के कीट, पराग, पशुओं की रूसी) के प्रति अतिरंजित अनुक्रिया, <strong>IgE</strong> प्रतिरक्षियों और <strong>हिस्टामिन</strong> और सेरोटोनिन के स्राव से; प्रतिहिस्टामिन, एड्रीनलिन और स्टेरॉयड से उपचार।</li>
+<li><strong>स्वप्रतिरक्षा</strong>: शरीर अपनी ही कोशिकाओं पर आक्रमण करता है, जैसे <strong>आमवाती संधिशोथ</strong> में।</li>
+<li><strong>लसीकाभ अंग</strong>: <strong>प्राथमिक</strong> (अस्थि मज्जा और <strong>थाइमस</strong>, जहाँ लसीकाणु परिपक्व होते हैं) और <strong>द्वितीयक</strong> (प्लीहा, लसीका ग्रंथियाँ, टॉन्सिल, छोटी आँत के पेयर पैच, परिशेषिका); <strong>श्लेष्मा-संबद्ध लसीकाभ ऊतक (MALT)</strong> शरीर के लसीकाभ ऊतक का लगभग 50% है।</li>
+<li><strong>AIDS</strong>: <strong>HIV</strong> से होता है, जो RNA वाला एक <strong>पश्चविषाणु (रेट्रोवायरस)</strong> है; यह महाभक्षकाणुओं को संक्रमित करता है और <strong>सहायक T-लसीकाणुओं</strong> को नष्ट करता है, जिससे शरीर संक्रमणों से नहीं लड़ पाता; <strong>ELISA</strong> से निदान; प्रतिपश्चविषाणु दवाओं से उपचार जो जीवन बढ़ाती हैं पर ठीक नहीं करतीं; <strong>राष्ट्रीय एड्स नियंत्रण संगठन (NACO)</strong> <strong>1992</strong> में बना।</li>
+<li><strong>कैंसर</strong>: कोशिकाएँ <strong>संपर्क संदमन</strong> खो देती हैं और अनियंत्रित विभाजित होती हैं; <strong>सुदम</strong> अर्बुद अपनी जगह रहते हैं, <strong>दुर्दम</strong> फैलते हैं (<strong>मेटास्टेसिस</strong>); कारणों में भौतिक (X-किरणें, UV किरणें), रासायनिक (तंबाकू का धुआँ) और जैविक (अर्बुदजनक वायरस) <strong>कैंसरजन</strong> हैं; जीवऊति परीक्षा, CT, MRI और प्रतिरक्षियों से पहचान; शल्य, विकिरण, रसायन चिकित्सा और प्रतिरक्षा चिकित्सा (जैसे <strong>α-इंटरफ़ेरॉन</strong>) से उपचार।</li>
+<li><strong>ड्रग्स और ऐल्कोहॉल का दुरुपयोग</strong>:</li>
+<li><strong>ओपिऑइड</strong>: <strong>हेरोइन</strong> (स्मैक), रासायनिक रूप से <strong>डाइऐसीटाइलमॉर्फ़ीन</strong>, मॉर्फ़ीन से बनती है, जो <strong>पोस्त</strong> (<em>पैपेवर सोम्नीफ़ेरम</em>) से आती है; यह अवसादक है;</li>
+<li><strong>कैनाबिनॉइड</strong> (<em>कैनाबिस सटाइवा</em> से): मारिजुआना, हशीश, चरस और गाँजा; हृदय और रक्त वाहिकाओं को प्रभावित करते हैं;</li>
+<li><strong>कोकेन</strong> (कोक, क्रैक), दक्षिण अमेरिका के <strong>कोका</strong> पौधे (<em>इरिथ्रॉक्सिलम कोका</em>) से; एक प्रबल उद्दीपक जो <strong>डोपामिन</strong> के परिवहन में बाधा डालता है;</li>
+<li>विभ्रमकारी पदार्थ <em>एट्रोपा बेलाडोना</em> और <em>धतूरा</em> में मिलते हैं; तंबाकू में <strong>निकोटिन</strong> होता है, जो रक्तचाप बढ़ाता है।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>WHO ने 2014 में भारत (दक्षिण-पूर्व एशिया के साथ) को पोलियो-मुक्त प्रमाणित किया और अक्टूबर 2024 में भारत में ट्रेकोमा के सार्वजनिक स्वास्थ्य समस्या के रूप में उन्मूलन की पुष्टि की। WHO दो मलेरिया टीकों, RTS,S (2021) और R21/Matrix-M (2023, सीरम इंस्टीट्यूट ऑफ़ इंडिया द्वारा निर्मित), की सिफ़ारिश करता है। गर्भाशय ग्रीवा कैंसर के विरुद्ध भारत का अपना HPV टीका, सर्वावैक, 2022 में आया।</p></div></div></section><div class="qz noprint" data-rk="sci-12-biology-selected#7"><a class="btn pri" href="../ncert-quiz/sci-12-biology-selected-ch07.html" data-tid="sci-12-biology-selected-ch07"><span class="l-en">Take the chapter 7 quiz (10 questions)</span><span class="l-hi sub">अध्याय 7 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-12-biology-selected-ch07-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 8: Microbes in Human Welfare</h2>
+<ul>
+<li><strong>In household products</strong>:</li>
+<li><strong>curd</strong>: <strong><em>Lactobacillus</em></strong> and other lactic acid bacteria (LAB) turn milk into curd and add <strong>vitamin B12</strong>; they also check harmful microbes in the stomach;</li>
+<li><strong>dough</strong> for idli, dosa and bread is fermented by bacteria and <strong>baker's yeast</strong> (<em>Saccharomyces cerevisiae</em>);</li>
+<li><strong>toddy</strong> is made by fermenting palm sap;</li>
+<li><strong>cheese</strong>: the large holes in <strong>Swiss cheese</strong> come from carbon dioxide made by <strong><em>Propionibacterium sharmanii</em></strong>; <strong>Roquefort cheese</strong> is ripened by fungi.</li>
+<li><strong>In industry</strong>:</li>
+<li><strong>beverages</strong>: <strong>brewer's yeast</strong> (<em>Saccharomyces cerevisiae</em>); wine and beer are made without distillation, whisky, brandy and rum with distillation;</li>
+<li><strong>antibiotics</strong>: <strong>penicillin</strong>, discovered by <strong>Alexander Fleming</strong> from the mould <strong><em>Penicillium notatum</em></strong>, which stopped the growth of <em>Staphylococcus</em>; its full potential was shown by <strong>Ernst Chain</strong> and <strong>Howard Florey</strong>;</li>
+<li><strong>chemicals</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Microbe</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Citric acid</td>
+<td><em>Aspergillus niger</em> (fungus)</td>
+</tr>
+<tr>
+<td>Acetic acid</td>
+<td><em>Acetobacter aceti</em> (bacterium)</td>
+</tr>
+<tr>
+<td>Butyric acid</td>
+<td><em>Clostridium butylicum</em> (bacterium)</td>
+</tr>
+<tr>
+<td>Lactic acid</td>
+<td><em>Lactobacillus</em> (bacterium)</td>
+</tr>
+<tr>
+<td>Ethanol</td>
+<td><em>Saccharomyces cerevisiae</em> (yeast)</td>
+</tr>
+<tr>
+<td><strong>Streptokinase</strong> (dissolves blood clots in heart attack patients)</td>
+<td><em>Streptococcus</em> (bacterium), now made by genetic engineering</td>
+</tr>
+<tr>
+<td><strong>Cyclosporin A</strong> (suppresses immunity in organ transplant patients)</td>
+<td><em>Trichoderma polysporum</em> (fungus)</td>
+</tr>
+<tr>
+<td><strong>Statins</strong> (lower blood cholesterol)</td>
+<td><em>Monascus purpureus</em> (yeast)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>enzymes</strong>: <strong>lipases</strong> in detergents remove oily stains; <strong>pectinases</strong> and <strong>proteases</strong> make bottled juices clearer.</li>
+<li><strong>Sewage treatment</strong>:</li>
+<li><strong>primary treatment</strong>: physical removal of debris and grit by filtration and sedimentation;</li>
+<li><strong>secondary (biological) treatment</strong>: aerobic microbes form <strong>flocs</strong> and consume organic matter, reducing the <strong>biochemical oxygen demand (BOD)</strong>; part of the <strong>activated sludge</strong> is returned to the tank, and the rest goes to <strong>anaerobic sludge digesters</strong>, where bacteria produce <strong>biogas</strong> (methane, hydrogen sulphide and carbon dioxide);</li>
+<li>the <strong>Ganga Action Plan</strong> and <strong>Yamuna Action Plan</strong> were started to build sewage treatment plants.</li>
+<li><strong>Biogas</strong>: made by <strong>methanogens</strong> such as <strong><em>Methanobacterium</em></strong>, also found in the rumen of cattle; the technology was developed in India mainly by the <strong>Indian Agricultural Research Institute (IARI)</strong> and the <strong>Khadi and Village Industries Commission (KVIC)</strong>.</li>
+<li><strong>Biocontrol agents</strong>: the <strong>ladybird</strong> (aphids) and <strong>dragonflies</strong> (mosquitoes); the bacterium <strong><em>Bacillus thuringiensis</em> (Bt)</strong> against butterfly caterpillars; the fungus <strong><em>Trichoderma</em></strong> against plant pathogens; <strong>baculoviruses</strong> (genus <em>Nucleopolyhedrovirus</em>) against insects, without harming other organisms; they suit <strong>integrated pest management (IPM)</strong>.</li>
+<li><strong>Biofertilisers</strong>: <strong><em>Rhizobium</em></strong> in the root nodules of legumes fixes nitrogen; free-living <strong><em>Azospirillum</em></strong> and <strong><em>Azotobacter</em></strong> also fix nitrogen; <strong>mycorrhiza</strong> fungi (such as <em>Glomus</em>) help plants absorb <strong>phosphorus</strong>; <strong>cyanobacteria</strong> (<em>Anabaena</em>, <em>Nostoc</em>, <em>Oscillatoria</em>) fix nitrogen in <strong>paddy fields</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Expect match-the-pair questions on microbes and products: Aspergillus niger with citric acid, Propionibacterium with Swiss cheese, Trichoderma with cyclosporin A, Monascus with statins and Streptococcus with streptokinase.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 8: मानव कल्याण में सूक्ष्मजीव</h2>
+<ul>
+<li><strong>घरेलू उत्पादों में</strong>:</li>
+<li><strong>दही</strong>: <strong><em>लैक्टोबैसिलस</em></strong> और अन्य लैक्टिक अम्ल जीवाणु (LAB) दूध को दही में बदलते हैं और <strong>विटामिन B12</strong> बढ़ाते हैं; ये आमाशय में हानिकारक सूक्ष्मजीवों को भी रोकते हैं;</li>
+<li>इडली, डोसा और ब्रेड का <strong>गुँधा आटा</strong> जीवाणुओं और <strong>बेकर यीस्ट</strong> (<em>सैकेरोमाइसीज़ सेरेविसी</em>) से किण्वित होता है;</li>
+<li><strong>ताड़ी</strong> ताड़ के रस के किण्वन से बनती है;</li>
+<li><strong>पनीर (चीज़)</strong>: <strong>स्विस चीज़</strong> के बड़े छिद्र <strong><em>प्रोपिओनिबैक्टीरियम शारमैनाई</em></strong> द्वारा बनी कार्बन डाइऑक्साइड से होते हैं; <strong>रॉक्यूफ़ोर्ट चीज़</strong> कवकों से परिपक्व होता है।</li>
+<li><strong>उद्योग में</strong>:</li>
+<li><strong>पेय</strong>: <strong>ब्रूअर यीस्ट</strong> (<em>सैकेरोमाइसीज़ सेरेविसी</em>); वाइन और बीयर आसवन के बिना, व्हिस्की, ब्रांडी और रम आसवन से बनती हैं;</li>
+<li><strong>प्रतिजैविक (एंटीबायोटिक)</strong>: <strong>पेनिसिलिन</strong>, जिसे <strong>अलेक्ज़ेंडर फ़्लेमिंग</strong> ने फफूँद <strong><em>पेनिसिलियम नोटेटम</em></strong> से खोजा, जिसने <em>स्टैफ़ाइलोकोकस</em> की वृद्धि रोक दी; इसकी पूरी क्षमता <strong>अर्नस्ट चेन</strong> और <strong>हॉवर्ड फ़्लोरी</strong> ने दिखाई;</li>
+<li><strong>रसायन</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>उत्पाद</th>
+<th>सूक्ष्मजीव</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सिट्रिक अम्ल</td>
+<td><em>ऐस्पर्जिलस नाइगर</em> (कवक)</td>
+</tr>
+<tr>
+<td>ऐसीटिक अम्ल</td>
+<td><em>ऐसीटोबैक्टर ऐसीटाई</em> (जीवाणु)</td>
+</tr>
+<tr>
+<td>ब्यूटिरिक अम्ल</td>
+<td><em>क्लॉस्ट्रिडियम ब्यूटिलिकम</em> (जीवाणु)</td>
+</tr>
+<tr>
+<td>लैक्टिक अम्ल</td>
+<td><em>लैक्टोबैसिलस</em> (जीवाणु)</td>
+</tr>
+<tr>
+<td>एथेनॉल</td>
+<td><em>सैकेरोमाइसीज़ सेरेविसी</em> (यीस्ट)</td>
+</tr>
+<tr>
+<td><strong>स्ट्रेप्टोकाइनेज़</strong> (हृदयाघात के रोगियों में रक्त के थक्के घोलता है)</td>
+<td><em>स्ट्रेप्टोकोकस</em> (जीवाणु), अब आनुवंशिक इंजीनियरी से बनता है</td>
+</tr>
+<tr>
+<td><strong>साइक्लोस्पोरिन A</strong> (अंग प्रत्यारोपण के रोगियों में प्रतिरक्षा दबाता है)</td>
+<td><em>ट्राइकोडर्मा पॉलीस्पोरम</em> (कवक)</td>
+</tr>
+<tr>
+<td><strong>स्टैटिन</strong> (रक्त कोलेस्टेरॉल घटाते हैं)</td>
+<td><em>मोनास्कस परप्यूरीअस</em> (यीस्ट)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>एंज़ाइम</strong>: अपमार्जकों में <strong>लाइपेज़</strong> तैलीय दाग़ हटाते हैं; <strong>पेक्टिनेज़</strong> और <strong>प्रोटिएज़</strong> बोतलबंद रसों को स्वच्छ बनाते हैं।</li>
+<li><strong>वाहित मल उपचार</strong>:</li>
+<li><strong>प्राथमिक उपचार</strong>: निस्यंदन और अवसादन से कचरा और कंकड़ हटाना;</li>
+<li><strong>द्वितीयक (जैविक) उपचार</strong>: वायवीय सूक्ष्मजीव <strong>ऊर्णक (फ़्लॉक)</strong> बनाकर जैव पदार्थ खाते हैं, जिससे <strong>जैव रासायनिक ऑक्सीजन माँग (BOD)</strong> घटती है; <strong>सक्रियित आपंक</strong> का एक भाग टंकी में लौटाया जाता है, और शेष <strong>अवायवीय आपंक संपाचित्रों</strong> में जाता है, जहाँ जीवाणु <strong>बायोगैस</strong> (मीथेन, हाइड्रोजन सल्फ़ाइड और कार्बन डाइऑक्साइड) बनाते हैं;</li>
+<li>वाहित मल उपचार संयंत्र बनाने के लिए <strong>गंगा कार्य योजना</strong> और <strong>यमुना कार्य योजना</strong> शुरू हुईं।</li>
+<li><strong>बायोगैस</strong>: <strong><em>मीथेनोबैक्टीरियम</em></strong> जैसे <strong>मीथेनोजन</strong> बनाते हैं, जो मवेशियों की रूमेन में भी मिलते हैं; भारत में यह तकनीक मुख्यतः <strong>भारतीय कृषि अनुसंधान संस्थान (IARI)</strong> और <strong>खादी और ग्रामोद्योग आयोग (KVIC)</strong> ने विकसित की।</li>
+<li><strong>जैव नियंत्रण कारक</strong>: <strong>लेडीबर्ड</strong> (एफ़िड) और <strong>ड्रैगनफ़्लाई</strong> (मच्छर); तितलियों की इल्लियों के विरुद्ध जीवाणु <strong><em>बैसिलस थुरिंजिएंसिस</em> (Bt)</strong>; पादप रोगजनकों के विरुद्ध कवक <strong><em>ट्राइकोडर्मा</em></strong>; कीटों के विरुद्ध <strong>बैकुलोवायरस</strong> (वंश <em>न्यूक्लियोपॉलीहेड्रोवायरस</em>), अन्य जीवों को हानि पहुँचाए बिना; ये <strong>समेकित कीट प्रबंधन (IPM)</strong> के उपयुक्त हैं।</li>
+<li><strong>जैव उर्वरक</strong>: फलीदार पौधों की मूल ग्रंथिकाओं में <strong><em>राइज़ोबियम</em></strong> नाइट्रोजन स्थिर करता है; मुक्तजीवी <strong><em>ऐज़ोस्पिरिलम</em></strong> और <strong><em>ऐज़ोटोबैक्टर</em></strong> भी नाइट्रोजन स्थिर करते हैं; <strong>कवकमूल (माइकोराइज़ा)</strong> कवक (जैसे <em>ग्लोमस</em>) पौधों को <strong>फ़ॉस्फ़ोरस</strong> अवशोषित करने में मदद करते हैं; <strong>सायनोबैक्टीरिया</strong> (<em>ऐनाबीना</em>, <em>नॉस्टॉक</em>, <em>ऑसिलैटोरिया</em>) <strong>धान के खेतों</strong> में नाइट्रोजन स्थिर करते हैं।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>सूक्ष्मजीवों और उत्पादों के मिलान वाले प्रश्नों की अपेक्षा करें: ऐस्पर्जिलस नाइगर के साथ सिट्रिक अम्ल, प्रोपिओनिबैक्टीरियम के साथ स्विस चीज़, ट्राइकोडर्मा के साथ साइक्लोस्पोरिन A, मोनास्कस के साथ स्टैटिन और स्ट्रेप्टोकोकस के साथ स्ट्रेप्टोकाइनेज़।</p></div></div></section><div class="qz noprint" data-rk="sci-12-biology-selected#8"><a class="btn pri" href="../ncert-quiz/sci-12-biology-selected-ch08.html" data-tid="sci-12-biology-selected-ch08"><span class="l-en">Take the chapter 8 quiz (10 questions)</span><span class="l-hi sub">अध्याय 8 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-12-biology-selected-ch08-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 9: Biotechnology: Principles and Processes</h2>
+<ul>
+<li><strong>Biotechnology</strong> (European Federation of Biotechnology): integrating natural science and organisms, cells, parts of them and molecular analogues for products and services.</li>
+<li><strong>Two core techniques</strong>: <strong>genetic engineering</strong> (changing DNA or RNA and moving it into a host) and keeping cultures <strong>sterile</strong> for large-scale production.</li>
+<li>The first <strong>recombinant DNA</strong> was made in <strong>1972</strong> by <strong>Stanley Cohen</strong> and <strong>Herbert Boyer</strong>, who joined a gene for antibiotic resistance to a plasmid of <em>Salmonella typhimurium</em>.</li>
+<li><strong>Tools</strong>:</li>
+<li><strong>restriction enzymes</strong> ("molecular scissors"): the first was <em>Hind II</em>; <strong>EcoRI</strong> comes from <em>Escherichia coli</em> RY 13; each recognises a specific <strong>palindromic</strong> sequence and cuts to leave <strong>sticky ends</strong>; they belong to the <strong>nucleases</strong> (exonucleases cut at the ends, endonucleases inside);</li>
+<li><strong>DNA ligase</strong> joins DNA fragments;</li>
+<li><strong>gel electrophoresis</strong> separates DNA fragments by size through an <strong>agarose</strong> gel (from seaweed); DNA stained with <strong>ethidium bromide</strong> shows orange bands under UV light; smaller fragments move farther;</li>
+<li><strong>cloning vectors</strong> need an <strong>origin of replication (ori)</strong>, a <strong>selectable marker</strong> (genes for resistance to antibiotics such as ampicillin, tetracycline or kanamycin) and <strong>cloning sites</strong>; <strong>pBR322</strong> is an <em>E. coli</em> plasmid vector;</li>
+<li><strong>insertional inactivation</strong>: inserting DNA into a gene for <strong>β-galactosidase</strong> stops it working, so recombinant colonies stay white instead of blue (<strong>blue–white selection</strong>);</li>
+<li>plant and animal vectors: the <strong>Ti plasmid</strong> of <strong><em>Agrobacterium tumefaciens</em></strong> (a natural genetic engineer of plants) and disarmed <strong>retroviruses</strong>.</li>
+<li><strong>Getting DNA into cells</strong>: bacteria made <strong>competent</strong> with <strong>calcium</strong> ions and heat shock; <strong>microinjection</strong> into an animal cell nucleus; <strong>biolistics (gene gun)</strong>, firing DNA-coated gold or tungsten particles into plant cells.</li>
+<li><strong>Process</strong>: isolate DNA (using lysozyme, cellulase or chitinase, then RNase and protease); cut it; amplify the gene by <strong>PCR</strong> (polymerase chain reaction), using a heat-stable <strong>Taq polymerase</strong> from the bacterium <strong><em>Thermus aquaticus</em></strong>; insert and transform; grow the host in <strong>bioreactors</strong> (stirred-tank type); purify the product (<strong>downstream processing</strong>).</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The CRISPR-Cas9 gene-editing method won the 2020 Nobel Prize in Chemistry (Jennifer Doudna and Emmanuelle Charpentier). India released the world's first genome-edited rice varieties, DRR Dhan 100 (Kamala) and Pusa DST Rice 1, made with CRISPR-based editing without foreign DNA, in May 2025.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 9: जैव प्रौद्योगिकी: सिद्धांत एवं प्रक्रम</h2>
+<ul>
+<li><strong>जैव प्रौद्योगिकी</strong> (यूरोपीय जैव प्रौद्योगिकी संघ): उत्पादों और सेवाओं के लिए प्राकृतिक विज्ञान और जीवों, कोशिकाओं, उनके भागों और आणविक अनुरूपों का समन्वय।</li>
+<li><strong>दो मुख्य तकनीकें</strong>: <strong>आनुवंशिक इंजीनियरी</strong> (DNA या RNA बदलकर उसे परपोषी में पहुँचाना) और बड़े पैमाने के उत्पादन के लिए संवर्धनों को <strong>जीवाणुरहित</strong> रखना।</li>
+<li>पहला <strong>पुनर्योगज DNA</strong> <strong>1972</strong> में <strong>स्टैनले कोहेन</strong> और <strong>हर्बर्ट बोयर</strong> ने बनाया, जिन्होंने प्रतिजैविक प्रतिरोध के एक जीन को <em>साल्मोनेला टाइफ़ीम्यूरियम</em> के प्लाज़्मिड से जोड़ा।</li>
+<li><strong>औज़ार</strong>:</li>
+<li><strong>प्रतिबंधन एंज़ाइम</strong> ("आणविक कैंची"): पहला <em>हिंड II</em> था; <strong>EcoRI</strong> <em>एशरिकिया कोलाई</em> RY 13 से आता है; हर एक विशिष्ट <strong>पैलिंड्रोमी</strong> अनुक्रम पहचानता है और काटकर <strong>चिपचिपे सिरे</strong> छोड़ता है; ये <strong>न्यूक्लिएज़</strong> के अंतर्गत आते हैं (एक्सोन्यूक्लिएज़ सिरों पर, एंडोन्यूक्लिएज़ भीतर काटते हैं);</li>
+<li><strong>DNA लाइगेज़</strong> DNA खंडों को जोड़ता है;</li>
+<li><strong>जेल वैद्युत कण संचलन</strong> DNA खंडों को आकार के अनुसार <strong>ऐगारोज़</strong> जेल (समुद्री शैवाल से) में अलग करता है; <strong>एथिडियम ब्रोमाइड</strong> से रँगा DNA UV प्रकाश में नारंगी पट्टियों के रूप में दिखता है; छोटे खंड अधिक दूर जाते हैं;</li>
+<li><strong>क्लोनिंग संवाहकों</strong> में <strong>प्रतिकृतियन का उद्भव (ori)</strong>, <strong>वरण योग्य चिह्नक</strong> (ऐम्पिसिलिन, टेट्रासाइक्लिन या कैनामाइसिन जैसे प्रतिजैविकों के प्रतिरोध के जीन) और <strong>क्लोनिंग स्थल</strong> चाहिए; <strong>pBR322</strong> एक <em>ई. कोलाई</em> प्लाज़्मिड संवाहक है;</li>
+<li><strong>निवेशी निष्क्रियता</strong>: <strong>β-गैलेक्टोसिडेज़</strong> के जीन में DNA डालने से वह काम नहीं करता, इसलिए पुनर्योगज कॉलोनियाँ नीली होने के बजाय सफ़ेद रहती हैं (<strong>नीली–सफ़ेद चयन विधि</strong>);</li>
+<li>पादप और जंतु संवाहक: <strong><em>एग्रोबैक्टीरियम ट्यूमीफ़ेसिएंस</em></strong> (पौधों का प्राकृतिक आनुवंशिक इंजीनियर) का <strong>Ti प्लाज़्मिड</strong> और निरस्त्रीकृत <strong>पश्चविषाणु</strong>।</li>
+<li><strong>कोशिकाओं में DNA पहुँचाना</strong>: <strong>कैल्शियम</strong> आयनों और ताप आघात से जीवाणुओं को <strong>सक्षम</strong> बनाना; जंतु कोशिका के केंद्रक में <strong>सूक्ष्म अंतःक्षेपण</strong>; <strong>जैविक प्रक्षेपण (जीन गन)</strong>, जिसमें DNA-लिपटे सोने या टंगस्टन के कण पादप कोशिकाओं में दागे जाते हैं।</li>
+<li><strong>प्रक्रम</strong>: DNA पृथक करना (लाइसोज़ाइम, सेल्युलेज़ या काइटिनेज़, फिर RNase और प्रोटिएज़ से); उसे काटना; <strong>PCR</strong> (पॉलीमरेज़ शृंखला अभिक्रिया) से जीन का प्रवर्धन, जिसमें जीवाणु <strong><em>थर्मस एक्वेटिकस</em></strong> से प्राप्त ताप-स्थिर <strong>Taq पॉलीमरेज़</strong> प्रयुक्त होता है; निवेशन और रूपांतरण; <strong>बायोरिएक्टरों</strong> (विलोडित-टंकी प्रकार) में परपोषी का संवर्धन; उत्पाद का शोधन (<strong>अनुप्रवाह संसाधन</strong>)।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>CRISPR-Cas9 जीन संपादन विधि को 2020 का रसायन नोबेल पुरस्कार मिला (जेनिफ़र डाउडना और इमैनुएल शार्पेंटिए)। भारत ने मई 2025 में विश्व की पहली जीनोम-संपादित धान किस्में, DRR धान 100 (कमला) और पूसा DST राइस 1, जारी कीं, जो विदेशी DNA के बिना CRISPR-आधारित संपादन से बनीं।</p></div></div></section><div class="qz noprint" data-rk="sci-12-biology-selected#9"><a class="btn pri" href="../ncert-quiz/sci-12-biology-selected-ch09.html" data-tid="sci-12-biology-selected-ch09"><span class="l-en">Take the chapter 9 quiz (10 questions)</span><span class="l-hi sub">अध्याय 9 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-12-biology-selected-ch09-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Chapter 10: Biotechnology and its Applications</h2>
+<ul>
+<li><strong>In agriculture</strong>: <strong>genetically modified (GM)</strong> crops can be more tolerant of drought, cold and salt, need fewer pesticides, lose less after harvest and be more nutritious.</li>
+<li><strong>Bt cotton</strong>: carries <strong>cry genes</strong> from <em>Bacillus thuringiensis</em>, which make a crystal protein that becomes toxic only in the alkaline gut of insects; <strong><em>cryIAc</em></strong> and <strong><em>cryIIAb</em></strong> control <strong>cotton bollworms</strong>, and <strong><em>cryIAb</em></strong> controls the <strong>corn borer</strong>;</li>
+<li><strong>pest-resistant plants by RNA interference (RNAi)</strong>: tobacco was protected from the nematode <strong><em>Meloidogyne incognita</em></strong> by silencing a gene of the nematode.</li>
+<li><strong>In medicine</strong>:</li>
+<li><strong>genetically engineered insulin</strong>: insulin has two chains, <strong>A and B</strong>, joined by disulphide bridges (it is made as proinsulin with an extra <strong>C-peptide</strong>); in <strong>1983</strong> the American company <strong>Eli Lilly</strong> made the two chains separately in <em>E. coli</em> and joined them to form human insulin;</li>
+<li><strong>gene therapy</strong>: the first clinical gene therapy was given in <strong>1990</strong> to a four-year-old girl with <strong>adenosine deaminase (ADA) deficiency</strong>;</li>
+<li><strong>molecular diagnosis</strong>: <strong>PCR</strong>, recombinant DNA technology and <strong>ELISA</strong> detect diseases early.</li>
+<li><strong>Transgenic animals</strong>: used to study disease, test vaccine safety and chemical safety, and make biological products; <strong>Rosie</strong>, the first transgenic cow (<strong>1997</strong>), gave milk containing the human protein <strong>alpha-lactalbumin</strong>.</li>
+<li><strong>Ethical issues</strong>: the <strong>Genetic Engineering Appraisal Committee (GEAC)</strong> decides on the validity of GM research and the safety of introducing GM organisms for public use.</li>
+<li><strong>biopiracy</strong>: use of bio-resources or traditional knowledge without permission or payment; a US company got a patent on <strong>basmati</strong> rice in <strong>1997</strong>; patents were also sought on <strong>turmeric</strong> and <strong>neem</strong>; India amended its Patents Act to guard against this.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>Bt cotton (2002) is still the only GM crop approved for commercial cultivation in India; the GEAC approved environmental release of GM mustard (DMH-11) in October 2022, but the matter is before the Supreme Court. The Genome India Project released data on 10,000 Indian genomes in January 2025.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 10: जैव प्रौद्योगिकी एवं उसके उपयोग</h2>
+<ul>
+<li><strong>कृषि में</strong>: <strong>आनुवंशिकतः रूपांतरित (GM)</strong> फ़सलें सूखा, ठंड और लवण के प्रति अधिक सहनशील हो सकती हैं, कम कीटनाशक माँगती हैं, कटाई के बाद कम नष्ट होती हैं और अधिक पौष्टिक हो सकती हैं।</li>
+<li><strong>Bt कपास</strong>: इसमें <em>बैसिलस थुरिंजिएंसिस</em> के <strong>cry जीन</strong> हैं, जो एक क्रिस्टल प्रोटीन बनाते हैं जो केवल कीटों की क्षारीय आँत में विषैला बनता है; <strong><em>cryIAc</em></strong> और <strong><em>cryIIAb</em></strong> <strong>कपास के मुकुल कृमि (बॉलवर्म)</strong> को और <strong><em>cryIAb</em></strong> <strong>मक्का छेदक</strong> को नियंत्रित करते हैं;</li>
+<li><strong>RNA अंतरक्षेप (RNAi) से पीड़क-प्रतिरोधी पौधे</strong>: सूत्रकृमि के एक जीन को निष्क्रिय करके तंबाकू को सूत्रकृमि <strong><em>मेलॉइडोगाइन इन्कॉग्निटा</em></strong> से बचाया गया।</li>
+<li><strong>चिकित्सा में</strong>:</li>
+<li><strong>आनुवंशिक इंजीनियरी से इंसुलिन</strong>: इंसुलिन में दो शृंखलाएँ, <strong>A और B</strong>, डाइसल्फ़ाइड बंधों से जुड़ी होती हैं (यह एक अतिरिक्त <strong>C-पेप्टाइड</strong> के साथ प्रोइंसुलिन के रूप में बनता है); <strong>1983</strong> में अमेरिकी कंपनी <strong>एली लिली</strong> ने दोनों शृंखलाएँ <em>ई. कोलाई</em> में अलग-अलग बनाकर जोड़ीं और मानव इंसुलिन बनाया;</li>
+<li><strong>जीन चिकित्सा</strong>: पहली नैदानिक जीन चिकित्सा <strong>1990</strong> में <strong>ऐडीनोसीन डीऐमिनेज़ (ADA) की कमी</strong> वाली चार वर्ष की एक बच्ची को दी गई;</li>
+<li><strong>आणविक निदान</strong>: <strong>PCR</strong>, पुनर्योगज DNA प्रौद्योगिकी और <strong>ELISA</strong> रोगों का शीघ्र पता लगाते हैं।</li>
+<li><strong>पारजीवी जंतु</strong>: रोगों के अध्ययन, टीकों और रसायनों की सुरक्षा जाँच और जैविक उत्पाद बनाने में प्रयुक्त; पहली पारजीवी गाय <strong>रोज़ी</strong> (<strong>1997</strong>) ने मानव प्रोटीन <strong>ऐल्फ़ा-लैक्टएल्बुमिन</strong> युक्त दूध दिया।</li>
+<li><strong>नैतिक मुद्दे</strong>: <strong>आनुवंशिक इंजीनियरी अनुमोदन समिति (GEAC)</strong> GM अनुसंधान की वैधता और सार्वजनिक उपयोग के लिए GM जीवों को लाने की सुरक्षा पर निर्णय लेती है।</li>
+<li><strong>जैव दस्युता (बायोपायरेसी)</strong>: अनुमति या भुगतान के बिना जैव संसाधनों या पारंपरिक ज्ञान का उपयोग; <strong>1997</strong> में एक अमेरिकी कंपनी ने <strong>बासमती</strong> चावल पर पेटेंट पाया; <strong>हल्दी</strong> और <strong>नीम</strong> पर भी पेटेंट माँगे गए; इसके विरुद्ध भारत ने अपना पेटेंट अधिनियम संशोधित किया।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>Bt कपास (2002) अब भी भारत में व्यावसायिक खेती के लिए स्वीकृत एकमात्र GM फ़सल है; GEAC ने अक्टूबर 2022 में GM सरसों (DMH-11) के पर्यावरणीय विमोचन को स्वीकृति दी, पर मामला सर्वोच्च न्यायालय में है। जीनोम इंडिया परियोजना ने जनवरी 2025 में 10,000 भारतीय जीनोमों के आँकड़े जारी किए।</p></div></div></section><div class="qz noprint" data-rk="sci-12-biology-selected#10"><a class="btn pri" href="../ncert-quiz/sci-12-biology-selected-ch10.html" data-tid="sci-12-biology-selected-ch10"><span class="l-en">Take the chapter 10 quiz (10 questions)</span><span class="l-hi sub">अध्याय 10 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-12-biology-selected-ch10-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s5"><div class="l-en"><h2>Chapter 11: Organisms and Populations</h2>
+<ul>
+<li><strong>Population attributes</strong>: birth rate, death rate, <strong>sex ratio</strong> and <strong>age distribution</strong> (pre-reproductive, reproductive and post-reproductive).</li>
+<li><strong>age pyramids</strong>: <strong>expanding</strong> (triangular, many young people), <strong>stable</strong> (bell-shaped) and <strong>declining</strong> (urn-shaped, few young people);</li>
+<li><strong>population density</strong> can be measured by numbers, biomass, percentage cover or indirect signs (such as tiger pugmarks and faecal pellets).</li>
+<li><strong>Population growth</strong> depends on <strong>natality</strong> and <strong>immigration</strong> (which add) and <strong>mortality</strong> and <strong>emigration</strong> (which subtract).</li>
+<li><strong>exponential growth</strong>: when resources are unlimited, growth follows a <strong>J-shaped</strong> curve (dN/dt = rN, where r is the <strong>intrinsic rate of natural increase</strong>);</li>
+<li><strong>logistic growth</strong>: with limited resources, growth slows as it nears the <strong>carrying capacity (K)</strong>, giving an <strong>S-shaped (sigmoid)</strong> curve (the <strong>Verhulst–Pearl</strong> logistic curve); it is more realistic.</li>
+<li><strong>Population interactions</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Interaction</th>
+<th>Effect on species A, B</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mutualism</td>
+<td>+, +</td>
+<td><strong>lichens</strong> (fungus and alga), <strong>mycorrhizae</strong>, <strong>fig and its wasp</strong>; the orchid <em>Ophrys</em> tricks bees through "sexual deceit"</td>
+</tr>
+<tr>
+<td>Competition</td>
+<td>−, −</td>
+<td>Abingdon tortoise lost out to goats on the Galapagos; flamingoes and fish compete for zooplankton</td>
+</tr>
+<tr>
+<td>Predation</td>
+<td>+, −</td>
+<td>the <strong>prickly pear cactus</strong> in Australia was controlled by a cactus-feeding moth; plants make <strong>nicotine</strong>, <strong>caffeine</strong> and <strong>quinine</strong> as defences</td>
+</tr>
+<tr>
+<td>Parasitism</td>
+<td>+, −</td>
+<td>the <strong>cuckoo</strong> lays its eggs in the <strong>crow's</strong> nest (<strong>brood parasitism</strong>); <em>Cuscuta</em> on hedge plants</td>
+</tr>
+<tr>
+<td>Commensalism</td>
+<td>+, 0</td>
+<td>an <strong>orchid</strong> growing on a mango branch, <strong>barnacles</strong> on whales, the <strong>cattle egret</strong> with grazing cattle, <strong>clownfish</strong> among sea anemones</td>
+</tr>
+<tr>
+<td>Amensalism</td>
+<td>−, 0</td>
+<td>one species is harmed while the other is unaffected</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Gause's competitive exclusion principle</strong>: two closely related species competing for the same resources cannot coexist indefinitely; but <strong>resource partitioning</strong> (as in MacArthur's five warbler species feeding on different parts of the same tree) allows coexistence.</li>
+<li>The <strong>monarch butterfly</strong> tastes bad to predators because of a chemical it gets as a caterpillar by feeding on a poisonous weed.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>India's tiger population was estimated at 3,682 (range 3,167–3,925) in the 2022 tiger estimation, about 75% of the world's wild tigers; the sixth estimation was carried out in 2026, with its report due in 2027. Cheetahs were reintroduced at Kuno National Park, Madhya Pradesh, in September 2022.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 11: जीव और समष्टियाँ</h2>
+<ul>
+<li><strong>समष्टि के गुण</strong>: जन्म दर, मृत्यु दर, <strong>लिंग अनुपात</strong> और <strong>आयु वितरण</strong> (जनन-पूर्व, जननक्षम और जनन-पश्च)।</li>
+<li><strong>आयु पिरैमिड</strong>: <strong>प्रसारी</strong> (त्रिभुजाकार, बहुत युवा), <strong>स्थिर</strong> (घंटी के आकार का) और <strong>ह्रासमान</strong> (कलश के आकार का, कम युवा);</li>
+<li><strong>समष्टि घनत्व</strong> संख्या, जैवभार, प्रतिशत आवरण या अप्रत्यक्ष संकेतों (जैसे बाघ के पगचिह्न और मल गुटिकाएँ) से मापा जा सकता है।</li>
+<li><strong>समष्टि वृद्धि</strong> <strong>जन्म दर</strong> और <strong>आप्रवासन</strong> (जो जोड़ते हैं) और <strong>मृत्यु दर</strong> और <strong>उत्प्रवासन</strong> (जो घटाते हैं) पर निर्भर है।</li>
+<li><strong>चरघातांकी वृद्धि</strong>: संसाधन असीमित हों तो वृद्धि <strong>J-आकार</strong> के वक्र में होती है (dN/dt = rN, जहाँ r <strong>प्राकृतिक वृद्धि की इंट्रिंसिक दर</strong> है);</li>
+<li><strong>संभार तंत्री (लॉजिस्टिक) वृद्धि</strong>: सीमित संसाधनों में <strong>पोषण क्षमता (K)</strong> के निकट वृद्धि धीमी होती है, जिससे <strong>S-आकार (सिग्मॉइड)</strong> वक्र बनता है (<strong>वरहुल्स्ट–पर्ल</strong> लॉजिस्टिक वक्र); यह अधिक यथार्थवादी है।</li>
+<li><strong>समष्टि पारस्परिक क्रियाएँ</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>पारस्परिक क्रिया</th>
+<th>जाति A, B पर प्रभाव</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सहोपकारिता</td>
+<td>+, +</td>
+<td><strong>लाइकेन</strong> (कवक और शैवाल), <strong>कवकमूल</strong>, <strong>अंजीर और उसकी बर्र</strong>; ऑर्किड <em>ओफ़्रिस</em> "लैंगिक कपट" से मधुमक्खियों को छलता है</td>
+</tr>
+<tr>
+<td>स्पर्धा</td>
+<td>−, −</td>
+<td>गैलापागोस में ऐबिंगडन कछुआ बकरियों से हार गया; फ़्लेमिंगो और मछलियाँ प्राणिप्लवकों के लिए स्पर्धा करती हैं</td>
+</tr>
+<tr>
+<td>परभक्षण</td>
+<td>+, −</td>
+<td>ऑस्ट्रेलिया में <strong>नागफनी (प्रिकली पियर)</strong> को कैक्टस खाने वाले शलभ से नियंत्रित किया गया; पौधे रक्षा के लिए <strong>निकोटिन</strong>, <strong>कैफ़ीन</strong> और <strong>क्विनीन</strong> बनाते हैं</td>
+</tr>
+<tr>
+<td>परजीविता</td>
+<td>+, −</td>
+<td><strong>कोयल</strong> अपने अंडे <strong>कौए</strong> के घोंसले में देती है (<strong>अंड परजीविता</strong>); बाड़ के पौधों पर <em>कस्कुटा</em> (अमरबेल)</td>
+</tr>
+<tr>
+<td>सहभोजिता</td>
+<td>+, 0</td>
+<td>आम की शाखा पर उगता <strong>ऑर्किड</strong>, ह्वेल पर <strong>बार्नेकल</strong>, चरते मवेशियों के साथ <strong>मवेशी बगुला</strong>, समुद्री ऐनीमोन के बीच <strong>क्लाउन मछली</strong></td>
+</tr>
+<tr>
+<td>अंतरजातीय परजीविता (ऐमेन्सलिज़्म)</td>
+<td>−, 0</td>
+<td>एक जाति को हानि होती है जबकि दूसरी अप्रभावित रहती है</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>गॉसे का स्पर्धी अपवर्जन सिद्धांत</strong>: एक ही संसाधनों के लिए स्पर्धा करने वाली दो निकट संबंधी जातियाँ अनिश्चित काल तक साथ नहीं रह सकतीं; पर <strong>संसाधन विभाजन</strong> (जैसे मैकआर्थर की पाँच वार्बलर जातियाँ, जो एक ही पेड़ के अलग-अलग भागों से भोजन लेती हैं) सहअस्तित्व संभव बनाता है।</li>
+<li><strong>मोनार्क तितली</strong> परभक्षियों को बुरी लगती है क्योंकि इल्ली अवस्था में एक विषैली खरपतवार खाकर उसे एक रसायन मिलता है।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>2022 के बाघ आकलन में भारत में बाघों की संख्या 3,682 (सीमा 3,167–3,925) आँकी गई, जो विश्व के जंगली बाघों का लगभग 75% है; छठा आकलन 2026 में हुआ, जिसकी रिपोर्ट 2027 में आनी है। सितंबर 2022 में मध्य प्रदेश के कूनो राष्ट्रीय उद्यान में चीतों को फिर से बसाया गया।</p></div></div></section><div class="qz noprint" data-rk="sci-12-biology-selected#11"><a class="btn pri" href="../ncert-quiz/sci-12-biology-selected-ch11.html" data-tid="sci-12-biology-selected-ch11"><span class="l-en">Take the chapter 11 quiz (10 questions)</span><span class="l-hi sub">अध्याय 11 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-12-biology-selected-ch11-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s6"><div class="l-en"><h2>Chapter 12: Ecosystem</h2>
+<ul>
+<li><strong>Structure</strong>: biotic (producers, consumers, decomposers) and abiotic components; <strong>stratification</strong> is the vertical layering of plants (trees, shrubs, herbs and grasses).</li>
+<li><strong>Productivity</strong>:</li>
+<li><strong>primary production</strong> is the biomass made by plants through photosynthesis; <strong>gross primary productivity (GPP)</strong> minus respiration losses gives <strong>net primary productivity (NPP)</strong>, which is available to consumers;</li>
+<li>the annual NPP of the whole biosphere is about <strong>170 billion tonnes</strong> (dry weight) of organic matter, of which the oceans, despite covering about 70% of the surface, make only about <strong>55 billion tonnes</strong>.</li>
+<li><strong>Decomposition</strong>: <strong>fragmentation</strong> (by detritivores such as earthworms), <strong>leaching</strong> (soluble nutrients go into the soil), <strong>catabolism</strong> (by bacterial and fungal enzymes), <strong>humification</strong> (forming dark, slow-decaying <strong>humus</strong>) and <strong>mineralisation</strong> (releasing inorganic nutrients); it is faster when warm and moist and when detritus is rich in nitrogen and sugars, and slower with lignin and chitin.</li>
+<li><strong>Energy flow</strong>:</li>
+<li>less than <strong>50%</strong> of incident solar radiation is <strong>photosynthetically active radiation (PAR)</strong>, and plants capture only about <strong>2–10%</strong> of PAR;</li>
+<li>energy flows <strong>one way</strong>; only about <strong>10%</strong> passes from one trophic level to the next (<strong>Lindeman's 10% law</strong>);</li>
+<li><strong>grazing food chain (GFC)</strong> starts with plants; <strong>detritus food chain (DFC)</strong> starts with dead organic matter; in an aquatic ecosystem the GFC carries more energy, in a terrestrial one the DFC does.</li>
+<li><strong>Ecological pyramids</strong>:</li>
+<li>the <strong>pyramid of energy</strong> is <strong>always upright</strong>;</li>
+<li>the pyramid of <strong>biomass</strong> is <strong>inverted</strong> in the sea (small standing crop of phytoplankton supports larger fish);</li>
+<li>the pyramid of <strong>numbers</strong> can be inverted, as for insects feeding on one big tree;</li>
+<li>pyramids do not account for species belonging to more than one trophic level, and they leave out <strong>saprophytes</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Remember which pyramid is always upright (energy) and which can be inverted (biomass in the sea, numbers in a tree). Also: oceans cover about 70% of the surface but make only about a third of the biosphere's net primary productivity.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 12: पारितंत्र</h2>
+<ul>
+<li><strong>संरचना</strong>: जैविक (उत्पादक, उपभोक्ता, अपघटक) और अजैविक घटक; <strong>स्तरविन्यास</strong> पौधों की ऊर्ध्वाधर परतें हैं (वृक्ष, झाड़ियाँ, शाक और घासें)।</li>
+<li><strong>उत्पादकता</strong>:</li>
+<li><strong>प्राथमिक उत्पादन</strong> प्रकाश संश्लेषण से पौधों द्वारा बना जैवभार है; <strong>सकल प्राथमिक उत्पादकता (GPP)</strong> में से श्वसन की हानि घटाने पर <strong>निवल प्राथमिक उत्पादकता (NPP)</strong> मिलती है, जो उपभोक्ताओं को उपलब्ध है;</li>
+<li>पूरे जैवमंडल की वार्षिक NPP लगभग <strong>170 अरब टन</strong> (शुष्क भार) जैव पदार्थ है, जिसमें से महासागर, सतह के लगभग 70% भाग पर फैले होने पर भी, केवल लगभग <strong>55 अरब टन</strong> बनाते हैं।</li>
+<li><strong>अपघटन</strong>: <strong>खंडन</strong> (केंचुए जैसे अपरदाहारियों द्वारा), <strong>निक्षालन</strong> (घुलनशील पोषक मृदा में जाते हैं), <strong>अपचय</strong> (जीवाणु और कवक एंज़ाइमों द्वारा), <strong>ह्यूमस भवन</strong> (गहरे रंग का, धीरे सड़ने वाला <strong>ह्यूमस</strong> बनना) और <strong>खनिजीकरण</strong> (अकार्बनिक पोषकों का मुक्त होना); गर्म और नम स्थितियों में और नाइट्रोजन और शर्करा से भरपूर अपरद में यह तेज़, और लिग्निन और काइटिन के साथ धीमा होता है।</li>
+<li><strong>ऊर्जा प्रवाह</strong>:</li>
+<li>आपतित सौर विकिरण का <strong>50%</strong> से कम भाग <strong>प्रकाश संश्लेषी सक्रिय विकिरण (PAR)</strong> है, और पौधे PAR का केवल लगभग <strong>2–10%</strong> ग्रहण करते हैं;</li>
+<li>ऊर्जा <strong>एक दिशा</strong> में बहती है; एक पोषी स्तर से अगले तक केवल लगभग <strong>10%</strong> जाती है (<strong>लिंडेमान का 10% नियम</strong>);</li>
+<li><strong>चारण खाद्य शृंखला (GFC)</strong> पौधों से शुरू होती है; <strong>अपरद खाद्य शृंखला (DFC)</strong> मृत जैव पदार्थ से; जलीय पारितंत्र में GFC अधिक ऊर्जा ले जाती है, स्थलीय में DFC।</li>
+<li><strong>पारिस्थितिक पिरैमिड</strong>:</li>
+<li><strong>ऊर्जा का पिरैमिड</strong> <strong>सदा सीधा</strong> होता है;</li>
+<li><strong>जैवभार</strong> का पिरैमिड समुद्र में <strong>उल्टा</strong> होता है (पादपप्लवकों की छोटी खड़ी फ़सल बड़ी मछलियों को सहारा देती है);</li>
+<li><strong>संख्या</strong> का पिरैमिड उल्टा हो सकता है, जैसे एक बड़े पेड़ पर पलने वाले कीट;</li>
+<li>पिरैमिड एक से अधिक पोषी स्तरों वाली जातियों का ध्यान नहीं रखते, और उनमें <strong>मृतजीवी</strong> छूट जाते हैं।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>याद रखें कि कौन-सा पिरैमिड सदा सीधा है (ऊर्जा) और कौन-से उल्टे हो सकते हैं (समुद्र में जैवभार, पेड़ पर संख्या)। साथ ही: महासागर सतह के लगभग 70% भाग पर हैं पर जैवमंडल की निवल प्राथमिक उत्पादकता का केवल लगभग एक-तिहाई बनाते हैं।</p></div></div></section><div class="qz noprint" data-rk="sci-12-biology-selected#12"><a class="btn pri" href="../ncert-quiz/sci-12-biology-selected-ch12.html" data-tid="sci-12-biology-selected-ch12"><span class="l-en">Take the chapter 12 quiz (10 questions)</span><span class="l-hi sub">अध्याय 12 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-12-biology-selected-ch12-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s7"><div class="l-en"><h2>Chapter 13: Biodiversity and Conservation</h2>
+<ul>
+<li><strong>Biodiversity</strong>, a term popularised by <strong>Edward Wilson</strong>, exists at three levels:</li>
+<li><strong>genetic diversity</strong>: the medicinal plant <strong><em>Rauwolfia vomitoria</em></strong> of the Himalayas varies in its content of the drug <strong>reserpine</strong>; India has more than <strong>50,000</strong> strains of rice and about <strong>1,000</strong> varieties of mango;</li>
+<li><strong>species diversity</strong>: the Western Ghats have more amphibian species than the Eastern Ghats;</li>
+<li><strong>ecological diversity</strong>: India's deserts, rainforests, mangroves, coral reefs, wetlands, estuaries and alpine meadows.</li>
+<li><strong>Numbers</strong>: the IUCN (2004) counted about <strong>1.5 million</strong> described species; <strong>Robert May</strong> estimated the global total at about <strong>7 million</strong>; animals make up more than <strong>70%</strong> of recorded species, and insects about 70% of animals.</li>
+<li><strong>India</strong> has only <strong>2.4%</strong> of the world's land area but about <strong>8.1%</strong> of its recorded species diversity, making it one of the world's <strong>megadiverse</strong> countries.</li>
+<li><strong>Patterns</strong>:</li>
+<li><strong>latitudinal gradient</strong>: diversity falls from the equator towards the poles; the tropics have more species because they have been undisturbed longer, have stable climates and get more solar energy; <strong>Amazonia</strong> has the greatest biodiversity on earth;</li>
+<li><strong>species–area relationship</strong>: <strong>Alexander von Humboldt</strong> found that species richness rises with area; on a log scale, log S = log C + Z log A, where <strong>Z</strong> (the slope) is about <strong>0.1–0.2</strong> for areas within a region but about <strong>0.6–1.2</strong> for very large areas such as whole continents.</li>
+<li><strong>Importance</strong>: <strong>Paul Ehrlich's "rivet popper" hypothesis</strong> compares species to rivets in an aeroplane; losing a few may not matter, but losing key ones endangers the whole; <strong>David Tilman's</strong> long-term experiments showed that plots with more species varied less in total biomass from year to year.</li>
+<li><strong>Loss of biodiversity</strong>: recent extinctions include the <strong>dodo</strong> (Mauritius), <strong>quagga</strong> (Africa), <strong>thylacine</strong> (Australia), <strong>Steller's sea cow</strong> (Russia) and three subspecies of tiger (Bali, Javan, Caspian).</li>
+<li><strong>the "evil quartet"</strong> of causes: <strong>habitat loss and fragmentation</strong> (the most important), <strong>over-exploitation</strong> (Steller's sea cow, passenger pigeon), <strong>alien species invasions</strong> (the <strong>Nile perch</strong> in <strong>Lake Victoria</strong> led to the extinction of over 200 cichlid fish species; <em>Parthenium</em>, <em>Lantana</em> and <strong>water hyacinth</strong> (<em>Eichhornia</em>); the African catfish <em>Clarias gariepinus</em> in Indian rivers) and <strong>co-extinctions</strong> (a host and its parasite, or a plant and its pollinator).</li>
+<li><strong>Conservation</strong>:</li>
+<li><strong>in situ</strong> (on site): <strong>biodiversity hotspots</strong> (regions with very high species richness and endemism; 34 worldwide, with India in the <strong>Western Ghats and Sri Lanka</strong>, <strong>Indo-Burma</strong> and <strong>Himalaya</strong> hotspots); biosphere reserves, national parks and sanctuaries; <strong>sacred groves</strong> in the <strong>Khasi and Jaintia Hills</strong> (Meghalaya), the <strong>Aravalli Hills</strong> (Rajasthan), the <strong>Western Ghats</strong> (Karnataka and Maharashtra) and <strong>Sarguja, Chanda and Bastar</strong> (Madhya Pradesh and Chhattisgarh);</li>
+<li><strong>ex situ</strong> (off site): zoos, botanical gardens, wildlife safari parks, <strong>seed banks</strong>, and <strong>cryopreservation</strong> of gametes at very low temperatures.</li>
+<li><strong>International efforts</strong>: the <strong>Earth Summit</strong> at <strong>Rio de Janeiro (1992)</strong> led to the <strong>Convention on Biological Diversity</strong>; the <strong>World Summit on Sustainable Development</strong> at <strong>Johannesburg (2002)</strong> pledged to cut the rate of biodiversity loss by 2010.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>India has 18 biosphere reserves, 13 of them in UNESCO's World Network; the Cold Desert (Himachal Pradesh) joined in September 2025. India has about 106 national parks and over 570 wildlife sanctuaries, 58 tiger reserves, and over 100 Ramsar wetlands. The Kunming–Montreal Global Biodiversity Framework (2022) aims to protect 30% of land and sea by 2030, and India amended its Biological Diversity Act in 2023.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 13: जैव विविधता एवं संरक्षण</h2>
+<ul>
+<li><strong>जैव विविधता</strong>, जिस शब्द को <strong>एडवर्ड विल्सन</strong> ने लोकप्रिय बनाया, तीन स्तरों पर है:</li>
+<li><strong>आनुवंशिक विविधता</strong>: हिमालय का औषधीय पौधा <strong><em>राउवोल्फ़िया वोमिटोरिया</em></strong> औषधि <strong>रेसरपीन</strong> की मात्रा में भिन्नता दिखाता है; भारत में धान की <strong>50,000</strong> से अधिक और आम की लगभग <strong>1,000</strong> किस्में हैं;</li>
+<li><strong>जातीय विविधता</strong>: पश्चिमी घाट में पूर्वी घाट से अधिक उभयचर जातियाँ हैं;</li>
+<li><strong>पारिस्थितिक विविधता</strong>: भारत के मरुस्थल, वर्षावन, मैंग्रोव, प्रवाल भित्तियाँ, आर्द्रभूमियाँ, ज्वारनदमुख और अल्पाइन घास के मैदान।</li>
+<li><strong>संख्याएँ</strong>: IUCN (2004) ने लगभग <strong>15 लाख</strong> वर्णित जातियाँ गिनीं; <strong>रॉबर्ट मे</strong> ने वैश्विक कुल लगभग <strong>70 लाख</strong> आँका; दर्ज जातियों में <strong>70%</strong> से अधिक जंतु हैं, और जंतुओं में लगभग 70% कीट।</li>
+<li><strong>भारत</strong> के पास विश्व के भूभाग का केवल <strong>2.4%</strong> पर उसकी दर्ज जातीय विविधता का लगभग <strong>8.1%</strong> है, जो उसे विश्व के <strong>महाविविधता</strong> वाले देशों में रखता है।</li>
+<li><strong>प्रतिरूप</strong>:</li>
+<li><strong>अक्षांशीय प्रवणता</strong>: भूमध्य रेखा से ध्रुवों की ओर विविधता घटती है; उष्णकटिबंध में अधिक जातियाँ हैं क्योंकि वे अधिक समय से अबाधित रहे हैं, उनकी जलवायु स्थिर है और उन्हें अधिक सौर ऊर्जा मिलती है; <strong>अमेज़न</strong> क्षेत्र में पृथ्वी की सबसे अधिक जैव विविधता है;</li>
+<li><strong>जाति–क्षेत्र संबंध</strong>: <strong>अलेक्ज़ेंडर वॉन हम्बोल्ट</strong> ने पाया कि क्षेत्र के साथ जातीय समृद्धि बढ़ती है; लघुगणकीय पैमाने पर log S = log C + Z log A, जहाँ <strong>Z</strong> (ढलान) किसी प्रदेश के भीतर के क्षेत्रों के लिए लगभग <strong>0.1–0.2</strong> पर पूरे महाद्वीप जैसे बहुत बड़े क्षेत्रों के लिए लगभग <strong>0.6–1.2</strong> है।</li>
+<li><strong>महत्व</strong>: <strong>पॉल एर्लिक की "रिवेट पॉपर" परिकल्पना</strong> जातियों की तुलना विमान के रिवेटों से करती है; कुछ के निकलने से फ़र्क़ न पड़े, पर मुख्य रिवेट निकलने से पूरा विमान ख़तरे में पड़ता है; <strong>डेविड टिलमैन</strong> के दीर्घकालिक प्रयोगों में अधिक जातियों वाले भूखंडों के कुल जैवभार में वर्ष-दर-वर्ष कम उतार-चढ़ाव दिखा।</li>
+<li><strong>जैव विविधता की हानि</strong>: हाल के विलोपनों में <strong>डोडो</strong> (मॉरिशस), <strong>क्वैगा</strong> (अफ़्रीका), <strong>थाइलेसिन</strong> (ऑस्ट्रेलिया), <strong>स्टेलर की समुद्री गाय</strong> (रूस) और बाघ की तीन उपजातियाँ (बाली, जावा, कैस्पियन) हैं।</li>
+<li>कारणों की <strong>"दुष्ट चौकड़ी"</strong>: <strong>आवासीय क्षति और विखंडन</strong> (सबसे महत्वपूर्ण), <strong>अतिदोहन</strong> (स्टेलर की समुद्री गाय, पैसेंजर कबूतर), <strong>विदेशी जातियों का आक्रमण</strong> (<strong>विक्टोरिया झील</strong> में <strong>नील पर्च</strong> से 200 से अधिक सिक्लिड मछली जातियाँ विलुप्त हुईं; <em>पार्थेनियम</em>, <em>लैंटाना</em> और <strong>जलकुंभी</strong> (<em>आइकॉर्निया</em>); भारतीय नदियों में अफ़्रीकी कैटफ़िश <em>क्लेरियस गैरीपिनस</em>) और <strong>सहविलुप्तता</strong> (एक परपोषी और उसका परजीवी, या एक पौधा और उसका परागणकर्ता)।</li>
+<li><strong>संरक्षण</strong>:</li>
+<li><strong>स्वस्थाने (इन सिटू)</strong>: <strong>जैव विविधता हॉटस्पॉट</strong> (बहुत अधिक जातीय समृद्धि और स्थानिकता वाले प्रदेश; विश्व में 34, जिनमें भारत <strong>पश्चिमी घाट और श्रीलंका</strong>, <strong>इंडो-बर्मा</strong> और <strong>हिमालय</strong> हॉटस्पॉट में है); जैवमंडल आरक्षित क्षेत्र, राष्ट्रीय उद्यान और अभयारण्य; <strong>खासी और जयंतिया पहाड़ियों</strong> (मेघालय), <strong>अरावली पहाड़ियों</strong> (राजस्थान), <strong>पश्चिमी घाट</strong> (कर्नाटक और महाराष्ट्र) और <strong>सरगुजा, चंदा और बस्तर</strong> (मध्य प्रदेश और छत्तीसगढ़) में <strong>पवित्र उपवन</strong>;</li>
+<li><strong>बहिःस्थाने (एक्स सिटू)</strong>: चिड़ियाघर, वनस्पति उद्यान, वन्यजीव सफ़ारी पार्क, <strong>बीज बैंक</strong>, और बहुत कम तापमान पर युग्मकों का <strong>निम्नताप परिरक्षण</strong>।</li>
+<li><strong>अंतर्राष्ट्रीय प्रयास</strong>: <strong>रियो डी जनेरियो (1992)</strong> के <strong>पृथ्वी सम्मेलन</strong> से <strong>जैव विविधता अभिसमय</strong> बना; <strong>जोहानिसबर्ग (2002)</strong> के <strong>सतत विकास विश्व शिखर सम्मेलन</strong> ने 2010 तक जैव विविधता हानि की दर घटाने का संकल्प लिया।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>भारत में 18 जैवमंडल आरक्षित क्षेत्र हैं, जिनमें से 13 यूनेस्को के विश्व नेटवर्क में हैं; शीत मरुस्थल (हिमाचल प्रदेश) सितंबर 2025 में जुड़ा। भारत में लगभग 106 राष्ट्रीय उद्यान और 570 से अधिक वन्यजीव अभयारण्य, 58 बाघ आरक्षित क्षेत्र और 100 से अधिक रामसर आर्द्रभूमियाँ हैं। कुनमिंग–मॉन्ट्रियल वैश्विक जैव विविधता ढाँचा (2022) 2030 तक 30% भूमि और समुद्र के संरक्षण का लक्ष्य रखता है, और भारत ने 2023 में अपना जैव विविधता अधिनियम संशोधित किया।</p></div></div></section><div class="qz noprint" data-rk="sci-12-biology-selected#13"><a class="btn pri" href="../ncert-quiz/sci-12-biology-selected-ch13.html" data-tid="sci-12-biology-selected-ch13"><span class="l-en">Take the chapter 13 quiz (10 questions)</span><span class="l-hi sub">अध्याय 13 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-12-biology-selected-ch13-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s8"><div class="l-en"><h2>Dropped chapters worth reading: Strategies for Enhancement in Food Production, Environmental Issues</h2>
+<p>These two chapters were removed in the 2022-23 rationalisation. Both are frequent Prelims topics.</p>
+<ul>
+<li><strong>Food production</strong>:</li>
+<li><strong>animal husbandry</strong>: dairy, poultry, fisheries and <strong>apiculture</strong> (beekeeping, mostly <em>Apis indica</em>); <strong>Blue Revolution</strong> for fisheries, as the Green Revolution was for crops; <strong>MOET</strong> (multiple ovulation embryo transfer) improves herds;</li>
+<li><strong>plant breeding</strong>: high-yielding wheat varieties (<strong>Sonalika</strong>, <strong>Kalyan Sona</strong>) and semi-dwarf rice (<strong>Jaya</strong>, <strong>Ratna</strong>) drove the Green Revolution; <strong>Norman Borlaug</strong> developed semi-dwarf wheat and <strong>M.S. Swaminathan</strong> led the effort in India;</li>
+<li><strong>biofortification</strong>: breeding crops richer in vitamins and minerals, such as <strong>Atlas 66</strong> wheat (more protein) and iron-rich rice;</li>
+<li><strong>single cell protein (SCP)</strong>: microbes such as <em>Spirulina</em> as a protein source;</li>
+<li><strong>tissue culture</strong> and <strong>micropropagation</strong>: whole plants from small explants (<strong>totipotency</strong>); <strong>somatic hybridisation</strong> fuses protoplasts, as in the <strong>pomato</strong> (potato and tomato).</li>
+<li><strong>Environmental issues</strong>:</li>
+<li><strong>air pollution</strong>: <strong>electrostatic precipitators</strong> remove over 99% of particulate matter in thermal power plant exhausts; <strong>scrubbers</strong> remove gases such as sulphur dioxide; <strong>catalytic converters</strong> in vehicles need <strong>unleaded petrol</strong>; particles of <strong>2.5 micrometres</strong> (PM2.5) or less harm the lungs most;</li>
+<li><strong>water pollution</strong>: sewage raises <strong>BOD</strong>; <strong>eutrophication</strong> (nutrient enrichment) causes <strong>algal blooms</strong>; <strong>biomagnification</strong> of DDT and mercury up the food chain thins eggshells of birds;</li>
+<li><strong>solid waste</strong>, <strong>e-waste</strong> and <strong>radioactive waste</strong>; <strong>Ahmed Khan</strong> of Bengaluru shredded plastic waste for road-laying (<strong>polyblend</strong>);</li>
+<li><strong>greenhouse effect and global warming</strong>, <strong>ozone depletion</strong> (the <strong>ozone hole</strong> over Antarctica; the <strong>Montreal Protocol, 1987</strong>), <strong>deforestation</strong> and <strong>jhum</strong> (slash-and-burn) cultivation;</li>
+<li>case studies: the <strong>Bishnois</strong> of Rajasthan and <strong>Amrita Devi</strong> (1731), the <strong>Chipko movement</strong> (1974, Garhwal) and <strong>Joint Forest Management</strong> (1980s).</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>India's National Clean Air Programme (2019) targets particulate pollution in over 130 cities, and the E-Waste (Management) Rules, 2022 set recycling targets for producers. The Kigali Amendment (2016) to the Montreal Protocol phases down hydrofluorocarbons (HFCs).</p></div></div><div class="l-hi" lang="hi"><h2>हटाए गए अध्याय जो पढ़ने योग्य हैं: खाद्य उत्पादन में वृद्धि की कार्यनीति, पर्यावरण के मुद्दे</h2>
+<p>ये दो अध्याय 2022-23 के पाठ्यक्रम पुनर्संयोजन में हटा दिए गए। दोनों प्रारंभिक परीक्षा के बार-बार आने वाले विषय हैं।</p>
+<ul>
+<li><strong>खाद्य उत्पादन</strong>:</li>
+<li><strong>पशुपालन</strong>: डेयरी, कुक्कुट, मत्स्यपालन और <strong>मधुमक्खी पालन</strong> (अधिकतर <em>एपिस इंडिका</em>); फ़सलों के लिए हरित क्रांति की तरह मत्स्यपालन के लिए <strong>नीली क्रांति</strong>; <strong>MOET</strong> (बहु अंडोत्सर्ग भ्रूण स्थानांतरण) से पशुधन सुधरता है;</li>
+<li><strong>पादप प्रजनन</strong>: गेहूँ की अधिक उपज वाली किस्मों (<strong>सोनालिका</strong>, <strong>कल्याण सोना</strong>) और अर्ध-बौनी धान (<strong>जया</strong>, <strong>रत्ना</strong>) ने हरित क्रांति को गति दी; <strong>नॉर्मन बोरलॉग</strong> ने अर्ध-बौना गेहूँ विकसित किया और <strong>एम.एस. स्वामीनाथन</strong> ने भारत में प्रयास का नेतृत्व किया;</li>
+<li><strong>जैव संपुष्टीकरण</strong>: अधिक विटामिन और खनिज वाली फ़सलें बनाना, जैसे <strong>एटलस 66</strong> गेहूँ (अधिक प्रोटीन) और लौह-समृद्ध धान;</li>
+<li><strong>एकल कोशिका प्रोटीन (SCP)</strong>: <em>स्पाइरुलिना</em> जैसे सूक्ष्मजीव प्रोटीन स्रोत के रूप में;</li>
+<li><strong>ऊतक संवर्धन</strong> और <strong>सूक्ष्मप्रवर्धन</strong>: छोटे कर्तोतकों से पूरे पौधे (<strong>पूर्णशक्तता</strong>); <strong>कायिक संकरण</strong> जीवद्रव्यकों को जोड़ता है, जैसे <strong>पोमैटो</strong> (आलू और टमाटर)।</li>
+<li><strong>पर्यावरण के मुद्दे</strong>:</li>
+<li><strong>वायु प्रदूषण</strong>: <strong>स्थिर वैद्युत अवक्षेपित्र</strong> तापीय विद्युत संयंत्रों के धुएँ से 99% से अधिक कणिकीय पदार्थ हटाते हैं; <strong>मार्जक (स्क्रबर)</strong> सल्फ़र डाइऑक्साइड जैसी गैसें हटाते हैं; वाहनों के <strong>उत्प्रेरक परिवर्तक</strong> को <strong>सीसा-रहित पेट्रोल</strong> चाहिए; <strong>2.5 माइक्रोमीटर</strong> (PM2.5) या उससे छोटे कण फेफड़ों को सबसे अधिक हानि पहुँचाते हैं;</li>
+<li><strong>जल प्रदूषण</strong>: वाहित मल से <strong>BOD</strong> बढ़ती है; <strong>सुपोषण</strong> (पोषकों की अधिकता) से <strong>शैवाल प्रस्फुटन</strong> होता है; DDT और पारे का खाद्य शृंखला में ऊपर की ओर <strong>जैव आवर्धन</strong> पक्षियों के अंडों के कवच पतले करता है;</li>
+<li><strong>ठोस अपशिष्ट</strong>, <strong>ई-अपशिष्ट</strong> और <strong>रेडियोधर्मी अपशिष्ट</strong>; बेंगलुरु के <strong>अहमद ख़ान</strong> ने सड़क बनाने के लिए प्लास्टिक अपशिष्ट को चूर्ण बनाया (<strong>पॉलीब्लेंड</strong>);</li>
+<li><strong>ग्रीनहाउस प्रभाव और वैश्विक उष्णता</strong>, <strong>ओज़ोन क्षय</strong> (अंटार्कटिका के ऊपर <strong>ओज़ोन छिद्र</strong>; <strong>मॉन्ट्रियल प्रोटोकॉल, 1987</strong>), <strong>वनोन्मूलन</strong> और <strong>झूम</strong> (कर्तन एवं दहन) खेती;</li>
+<li>केस अध्ययन: राजस्थान के <strong>बिश्नोई</strong> और <strong>अमृता देवी</strong> (1731), <strong>चिपको आंदोलन</strong> (1974, गढ़वाल) और <strong>संयुक्त वन प्रबंधन</strong> (1980 का दशक)।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>भारत का राष्ट्रीय स्वच्छ वायु कार्यक्रम (2019) 130 से अधिक नगरों में कणकीय प्रदूषण को लक्षित करता है, और ई-अपशिष्ट (प्रबंधन) नियम, 2022 उत्पादकों के लिए पुनर्चक्रण लक्ष्य तय करते हैं। मॉन्ट्रियल प्रोटोकॉल का किगाली संशोधन (2016) हाइड्रोफ़्लोरोकार्बन (HFC) को चरणबद्ध रूप से घटाता है।</p></div></div></section><div class="qz noprint" data-rk="sci-12-biology-selected#9"><a class="btn pri" href="../ncert-quiz/sci-12-biology-selected-ch09.html" data-tid="sci-12-biology-selected-ch09"><span class="l-en">Take the chapter 9 quiz (10 questions)</span><span class="l-hi sub">अध्याय 9 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-12-biology-selected-ch09-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>
