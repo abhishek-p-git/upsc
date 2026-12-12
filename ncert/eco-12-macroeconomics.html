@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>&quot;Class 12: Introductory Macroeconomics&quot;</title><meta name="description" content="Chapter-wise short notes on all 6 chapters (national income, money and banking, income determination, the budget, the open economy), with the current repo rate, base years, inflation target and budget figures."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../ncert/index.html"><span class="l-en">NCERT notes</span><span class="l-hi">NCERT नोट्स</span></a></div><h1><span class="l-en">&quot;Class 12: Introductory Macroeconomics&quot;</span><span class="l-hi sub">&quot;कक्षा 12: समष्टि अर्थशास्त्र: एक परिचय&quot;</span></h1><p class="lede"><span class="l-en">Chapter-wise short notes on all 6 chapters (national income, money and banking, income determination, the budget, the open economy), with the current repo rate, base years, inflation target and budget figures.</span><span class="l-hi sub">सभी 6 अध्यायों (राष्ट्रीय आय, मुद्रा और बैंकिंग, आय का निर्धारण, बजट, खुली अर्थव्यवस्था) के अध्यायवार संक्षिप्त नोट्स, वर्तमान रेपो दर, आधार वर्षों, मुद्रास्फीति लक्ष्य और बजट आँकड़ों के साथ।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/economy-01.html"><span class="l-en">Practise: Economy Test 01</span><span class="l-hi sub">अभ्यास: अर्थव्यवस्था टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: Introduction</span><span class="l-hi">अध्याय 1: परिचय</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: National Income Accounting</span><span class="l-hi">अध्याय 2: राष्ट्रीय आय का लेखांकन</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: Money and Banking</span><span class="l-hi">अध्याय 3: मुद्रा और बैंकिंग</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: Determination of Income and Employment</span><span class="l-hi">अध्याय 4: आय और रोज़गार के निर्धारण</span></a></li><li><a href="#s4"><span class="l-en">Chapter 5: Government Budget and the Economy</span><span class="l-hi">अध्याय 5: सरकारी बजट एवं अर्थव्यवस्था</span></a></li><li><a href="#s5"><span class="l-en">Chapter 6: Open Economy Macroeconomics</span><span class="l-hi">अध्याय 6: खुली अर्थव्यवस्था: समष्टि अर्थशास्त्र</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: Introduction</h2>
+<ul>
+<li><strong>Microeconomics</strong> studies individual markets and decision-makers; <strong>macroeconomics</strong> studies the economy as a whole: total output, employment, the general price level, interest rates and the balance of payments.</li>
+<li>Macroeconomics emerged as a separate branch after the <strong>Great Depression</strong> of <strong>1929</strong>, when output fell and unemployment soared in the USA and Europe. <strong>John Maynard Keynes</strong>'s <strong><em>The General Theory of Employment, Interest and Money</em> (1936)</strong> argued that markets do not always restore full employment by themselves, and that demand matters.</li>
+<li>Earlier <strong>classical</strong> economists believed that markets clear and the economy settles at full employment.</li>
+<li><strong>Features of a capitalist economy</strong>: private ownership of the means of production, production for sale in markets, and the sale and purchase of labour for a wage.</li>
+<li><strong>Four sectors</strong> in macroeconomic analysis: <strong>households</strong>, <strong>firms</strong>, the <strong>government</strong> and the <strong>external sector</strong> (the rest of the world).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 1: परिचय</h2>
+<ul>
+<li><strong>व्यष्टि अर्थशास्त्र</strong> अलग-अलग बाज़ारों और निर्णयकर्ताओं का अध्ययन करता है; <strong>समष्टि अर्थशास्त्र</strong> पूरी अर्थव्यवस्था का अध्ययन करता है: कुल उत्पादन, रोज़गार, सामान्य क़ीमत स्तर, ब्याज दरें और भुगतान संतुलन।</li>
+<li>समष्टि अर्थशास्त्र <strong>1929</strong> की <strong>महामंदी</strong> के बाद अलग शाखा के रूप में उभरा, जब अमेरिका और यूरोप में उत्पादन गिरा और बेरोज़गारी बहुत बढ़ी। <strong>जॉन मेनार्ड कीन्स</strong> की <strong><em>द जनरल थ्योरी ऑफ़ एम्प्लॉयमेंट, इंटरेस्ट एंड मनी</em> (1936)</strong> ने तर्क दिया कि बाज़ार हमेशा अपने आप पूर्ण रोज़गार नहीं ला पाते, और माँग महत्वपूर्ण है।</li>
+<li>पहले के <strong>प्रतिष्ठित (क्लासिकल)</strong> अर्थशास्त्री मानते थे कि बाज़ार संतुलन में आ जाते हैं और अर्थव्यवस्था पूर्ण रोज़गार पर टिकती है।</li>
+<li><strong>पूँजीवादी अर्थव्यवस्था की विशेषताएँ</strong>: उत्पादन के साधनों पर निजी स्वामित्व, बाज़ार में बिक्री के लिए उत्पादन, और मज़दूरी के बदले श्रम की ख़रीद-बिक्री।</li>
+<li>समष्टि आर्थिक विश्लेषण में <strong>चार क्षेत्रक</strong>: <strong>परिवार</strong>, <strong>फ़र्में</strong>, <strong>सरकार</strong> और <strong>बाह्य क्षेत्रक</strong> (शेष विश्व)।</li>
+</ul></div></section><div class="qz noprint" data-rk="eco-12-macroeconomics#1"><a class="btn pri" href="../ncert-quiz/eco-12-macroeconomics-ch01.html" data-tid="eco-12-macroeconomics-ch01"><span class="l-en">Take the chapter 1 quiz (8 questions)</span><span class="l-hi sub">अध्याय 1 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-12-macroeconomics-ch01-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: National Income Accounting</h2>
+<ul>
+<li><strong>Basic concepts</strong>:</li>
+<li><strong>final goods</strong> are bought for final use; <strong>intermediate goods</strong> are used up in producing other goods (counting them again would be <strong>double counting</strong>);</li>
+<li><strong>capital goods</strong> (machines, buildings) are durable final goods used in production;</li>
+<li><strong>stocks</strong> are measured at a point of time (wealth, capital); <strong>flows</strong> over a period (income, investment);</li>
+<li><strong>gross investment</strong> minus <strong>depreciation</strong> (wear and tear of capital) equals <strong>net investment</strong>.</li>
+<li><strong>Circular flow of income</strong>: households supply factors of production to firms and receive wages, rent, interest and profits; they spend this income on goods made by firms. Aggregate income, aggregate expenditure and the value of output are therefore equal.</li>
+<li><strong>Three methods of measuring GDP</strong>:</li>
+<li><strong>product (value added) method</strong>: add the <strong>gross value added</strong> of all producers (value of output minus intermediate inputs);</li>
+<li><strong>expenditure method</strong>: <strong>GDP = C + I + G + X − M</strong> (consumption + investment + government purchases + exports − imports);</li>
+<li><strong>income method</strong>: add wages, profits, rent and interest earned in production.</li>
+<li><strong>Aggregates</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Aggregate</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GNP</td>
+<td>GDP + net factor income from abroad</td>
+</tr>
+<tr>
+<td>NNP (at market prices)</td>
+<td>GNP − depreciation</td>
+</tr>
+<tr>
+<td>National income (NNP at factor cost)</td>
+<td>NNP at market prices − (indirect taxes − subsidies)</td>
+</tr>
+<tr>
+<td>Personal income</td>
+<td>national income − undistributed profits − corporate tax − net interest paid by households + transfer payments</td>
+</tr>
+<tr>
+<td>Personal disposable income</td>
+<td>personal income − personal tax payments − non-tax payments</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Nominal and real GDP</strong>: nominal GDP uses current prices; real GDP uses the prices of a <strong>base year</strong>. The <strong>GDP deflator</strong> = nominal GDP ÷ real GDP × 100; it covers all goods and services produced in the country, while the <strong>CPI</strong> covers a basket bought by consumers (including imports) and the <strong>WPI</strong> covers goods at the wholesale level.</li>
+<li><strong>GDP is not welfare</strong>: it ignores how income is <strong>distributed</strong>, <strong>non-monetary</strong> exchanges (such as work in the home), and <strong>externalities</strong> such as pollution.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>GNP = GDP + net factor income from abroad; NNP = GNP − depreciation; factor cost = market price − net indirect taxes. Know what the GDP deflator covers that the CPI does not (all domestic production; no imports).</p></div>
+<div class="callout"><div class="ct">Updates since the book</div><p>India's national accounts moved to a new base year, 2022-23 (replacing 2011-12), from 27 February 2026. The CPI moved to base 2024=100 in February 2026, and the WPI to base 2022-23 in June 2026, alongside new Producer Price Indices.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 2: राष्ट्रीय आय का लेखांकन</h2>
+<ul>
+<li><strong>मूल अवधारणाएँ</strong>:</li>
+<li><strong>अंतिम वस्तुएँ</strong> अंतिम उपयोग के लिए ख़रीदी जाती हैं; <strong>मध्यवर्ती वस्तुएँ</strong> अन्य वस्तुओं के उत्पादन में खप जाती हैं (इन्हें दोबारा गिनना <strong>दोहरी गणना</strong> होगी);</li>
+<li><strong>पूँजीगत वस्तुएँ</strong> (मशीनें, भवन) उत्पादन में प्रयुक्त टिकाऊ अंतिम वस्तुएँ हैं;</li>
+<li><strong>स्टॉक</strong> किसी समय-बिंदु पर मापे जाते हैं (संपत्ति, पूँजी); <strong>प्रवाह</strong> एक अवधि में (आय, निवेश);</li>
+<li><strong>सकल निवेश</strong> में से <strong>मूल्यह्रास</strong> (पूँजी की टूट-फूट) घटाने पर <strong>निवल निवेश</strong> मिलता है।</li>
+<li><strong>आय का चक्रीय प्रवाह</strong>: परिवार फ़र्मों को उत्पादन के साधन देते हैं और मज़दूरी, किराया, ब्याज और लाभ पाते हैं; वे यह आय फ़र्मों की बनाई वस्तुओं पर ख़र्च करते हैं। इसलिए कुल आय, कुल व्यय और उत्पादन का मूल्य बराबर होते हैं।</li>
+<li><strong>GDP मापने की तीन विधियाँ</strong>:</li>
+<li><strong>उत्पाद (मूल्य वर्धित) विधि</strong>: सभी उत्पादकों का <strong>सकल मूल्य वर्धन</strong> जोड़ें (उत्पादन का मूल्य घटा मध्यवर्ती आगत);</li>
+<li><strong>व्यय विधि</strong>: <strong>GDP = C + I + G + X − M</strong> (उपभोग + निवेश + सरकारी ख़रीद + निर्यात − आयात);</li>
+<li><strong>आय विधि</strong>: उत्पादन में अर्जित मज़दूरी, लाभ, किराया और ब्याज जोड़ें।</li>
+<li><strong>समुच्चय</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>समुच्चय</th>
+<th>सूत्र</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>GNP</td>
+<td>GDP + विदेशों से निवल साधन आय</td>
+</tr>
+<tr>
+<td>NNP (बाज़ार क़ीमत पर)</td>
+<td>GNP − मूल्यह्रास</td>
+</tr>
+<tr>
+<td>राष्ट्रीय आय (साधन लागत पर NNP)</td>
+<td>बाज़ार क़ीमत पर NNP − (अप्रत्यक्ष कर − आर्थिक सहायता)</td>
+</tr>
+<tr>
+<td>वैयक्तिक आय</td>
+<td>राष्ट्रीय आय − अवितरित लाभ − निगम कर − परिवारों द्वारा दिया गया निवल ब्याज + अंतरण भुगतान</td>
+</tr>
+<tr>
+<td>वैयक्तिक प्रयोज्य आय</td>
+<td>वैयक्तिक आय − वैयक्तिक कर भुगतान − ग़ैर-कर भुगतान</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>मौद्रिक और वास्तविक GDP</strong>: मौद्रिक GDP चालू क़ीमतों का उपयोग करता है; वास्तविक GDP एक <strong>आधार वर्ष</strong> की क़ीमतों का। <strong>GDP अवस्फीतिक</strong> = मौद्रिक GDP ÷ वास्तविक GDP × 100; यह देश में उत्पादित सभी वस्तुओं और सेवाओं को शामिल करता है, जबकि <strong>CPI</strong> उपभोक्ताओं द्वारा ख़रीदी गई टोकरी (आयात सहित) और <strong>WPI</strong> थोक स्तर की वस्तुओं को शामिल करता है।</li>
+<li><strong>GDP कल्याण नहीं है</strong>: यह आय के <strong>वितरण</strong>, <strong>ग़ैर-मौद्रिक</strong> विनिमयों (जैसे घर का काम) और प्रदूषण जैसी <strong>बाह्य अवस्थाओं</strong> की अनदेखी करता है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>GNP = GDP + विदेशों से निवल साधन आय; NNP = GNP − मूल्यह्रास; साधन लागत = बाज़ार क़ीमत − निवल अप्रत्यक्ष कर। जानिए GDP अवस्फीतिक में क्या शामिल है जो CPI में नहीं (पूरा घरेलू उत्पादन; आयात नहीं)।</p></div>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>भारत के राष्ट्रीय लेखे 27 फ़रवरी 2026 से नए आधार वर्ष 2022-23 (2011-12 के स्थान पर) पर आ गए। CPI फ़रवरी 2026 में आधार 2024=100 पर, और WPI जून 2026 में आधार 2022-23 पर आया, नए उत्पादक मूल्य सूचकांकों के साथ।</p></div></div></section><div class="qz noprint" data-rk="eco-12-macroeconomics#2"><a class="btn pri" href="../ncert-quiz/eco-12-macroeconomics-ch02.html" data-tid="eco-12-macroeconomics-ch02"><span class="l-en">Take the chapter 2 quiz (10 questions)</span><span class="l-hi sub">अध्याय 2 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-12-macroeconomics-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: Money and Banking</h2>
+<ul>
+<li><strong>Functions of money</strong>: a <strong>medium of exchange</strong> (it removes barter's need for a <strong>double coincidence of wants</strong>), a <strong>unit of account</strong>, a <strong>store of value</strong> and a <strong>standard of deferred payments</strong>.</li>
+<li><strong>Demand for money</strong>: the <strong>transaction motive</strong> (to pay for everyday purchases; rises with income) and the <strong>speculative motive</strong> (holding money instead of bonds; falls as the interest rate rises).</li>
+<li><strong>Supply of money</strong>: <strong>currency</strong> (notes and coins, which are <strong>fiat money</strong> and <strong>legal tender</strong>) and <strong>demand deposits</strong> in banks.</li>
+<li><strong>Measures of money supply (RBI)</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Measure</th>
+<th>Components</th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>currency held by the public + demand deposits with banks + other deposits with the RBI</td>
+<td>narrow money</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>M1 + savings deposits with post office savings banks</td>
+<td>narrow money</td>
+</tr>
+<tr>
+<td>M3</td>
+<td>M1 + net time deposits with banks</td>
+<td>broad money; the most commonly used</td>
+</tr>
+<tr>
+<td>M4</td>
+<td>M3 + total deposits with post office savings organisations (excluding National Savings Certificates)</td>
+<td>broad money</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Money creation by banks</strong>: banks keep only a fraction of deposits as reserves and lend the rest; loans become new deposits elsewhere. The <strong>money multiplier</strong> depends on the <strong>cash-deposit ratio</strong> of the public and the <strong>reserve-deposit ratio</strong> of banks; in a simple model it is 1 ÷ reserve ratio.</li>
+<li><strong>High-powered money (reserve money)</strong>: currency held by the public plus the reserves of commercial banks (cash in their vaults and deposits with the RBI); it is the base on which bank credit is built.</li>
+<li><strong>The Reserve Bank of India</strong>: issuer of currency, banker to the government, <strong>banker's bank</strong> and <strong>lender of last resort</strong>, and controller of credit.</li>
+<li><strong>Tools of monetary policy</strong>:</li>
+<li><strong>quantitative</strong>: the <strong>cash reserve ratio (CRR)</strong>, the <strong>statutory liquidity ratio (SLR)</strong>, the <strong>bank rate</strong>, the <strong>repo rate</strong> (at which the RBI lends to banks against securities), the <strong>reverse repo</strong> and <strong>open market operations</strong> (buying or selling government securities);</li>
+<li>raising these rates or ratios, or selling securities, <strong>reduces</strong> money supply and credit; cutting them or buying securities increases it;</li>
+<li><strong>sterilisation</strong>: the RBI's use of open market operations to offset the effect on money supply of large foreign-exchange inflows.</li>
+<li><strong>Demonetisation (8 November 2016)</strong>: the old ₹500 and ₹1,000 notes ceased to be legal tender; aims included curbing black money and counterfeit notes and promoting digital payments.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The Monetary Policy Committee, chaired by Governor Sanjay Malhotra, raised the repo rate by 50 basis points to 6.00% on 4 December 2026 (the Standing Deposit Facility rate is now 5.75%, and the Marginal Standing Facility and bank rate 6.25%). The Government retained the inflation target of 4% (with a band of 2–6%) for April 2026 to March 2031. The CRR was cut in stages to 3% in 2025. The RBI's digital rupee (e₹) pilot began in 2022, and the ₹2,000 note was withdrawn from circulation in May 2023 but remains legal tender.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 3: मुद्रा और बैंकिंग</h2>
+<ul>
+<li><strong>मुद्रा के कार्य</strong>: <strong>विनिमय का माध्यम</strong> (यह वस्तु-विनिमय की <strong>आवश्यकताओं के दोहरे संयोग</strong> की ज़रूरत हटाती है), <strong>लेखा की इकाई</strong>, <strong>मूल्य का संचय</strong> और <strong>स्थगित भुगतानों का मान</strong>।</li>
+<li><strong>मुद्रा की माँग</strong>: <strong>लेन-देन उद्देश्य</strong> (रोज़मर्रा की ख़रीद के लिए; आय के साथ बढ़ती है) और <strong>सट्टा उद्देश्य</strong> (बॉन्ड के बजाय मुद्रा रखना; ब्याज दर बढ़ने पर घटती है)।</li>
+<li><strong>मुद्रा की पूर्ति</strong>: <strong>करेंसी</strong> (नोट और सिक्के, जो <strong>फ़िएट मुद्रा</strong> और <strong>वैध मुद्रा (लीगल टेंडर)</strong> हैं) और बैंकों में <strong>माँग जमाएँ</strong>।</li>
+<li><strong>मुद्रा पूर्ति के माप (RBI)</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>माप</th>
+<th>घटक</th>
+<th>प्रकार</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>M1</td>
+<td>जनता के पास करेंसी + बैंकों में माँग जमाएँ + RBI के पास अन्य जमाएँ</td>
+<td>संकुचित मुद्रा</td>
+</tr>
+<tr>
+<td>M2</td>
+<td>M1 + डाकघर बचत बैंकों में बचत जमाएँ</td>
+<td>संकुचित मुद्रा</td>
+</tr>
+<tr>
+<td>M3</td>
+<td>M1 + बैंकों में निवल आवधिक जमाएँ</td>
+<td>व्यापक मुद्रा; सबसे अधिक प्रयुक्त</td>
+</tr>
+<tr>
+<td>M4</td>
+<td>M3 + डाकघर बचत संस्थाओं में कुल जमाएँ (राष्ट्रीय बचत पत्रों को छोड़कर)</td>
+<td>व्यापक मुद्रा</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>बैंकों द्वारा मुद्रा सृजन</strong>: बैंक जमाओं का केवल एक अंश आरक्षित रखते हैं और शेष उधार देते हैं; ऋण कहीं और नई जमाएँ बन जाते हैं। <strong>मुद्रा गुणक</strong> जनता के <strong>करेंसी-जमा अनुपात</strong> और बैंकों के <strong>आरक्षित-जमा अनुपात</strong> पर निर्भर है; सरल मॉडल में यह 1 ÷ आरक्षित अनुपात है।</li>
+<li><strong>उच्च शक्तिशाली मुद्रा (आरक्षित मुद्रा)</strong>: जनता के पास करेंसी और वाणिज्यिक बैंकों के आरक्षित कोष (उनकी तिजोरियों में नक़दी और RBI के पास जमाएँ); यही वह आधार है जिस पर बैंक साख बनती है।</li>
+<li><strong>भारतीय रिज़र्व बैंक</strong>: करेंसी का निर्गमनकर्ता, सरकार का बैंकर, <strong>बैंकों का बैंक</strong> और <strong>अंतिम ऋणदाता</strong>, और साख का नियंत्रक।</li>
+<li><strong>मौद्रिक नीति के उपकरण</strong>:</li>
+<li><strong>मात्रात्मक</strong>: <strong>नक़द आरक्षित अनुपात (CRR)</strong>, <strong>सांविधिक तरलता अनुपात (SLR)</strong>, <strong>बैंक दर</strong>, <strong>रेपो दर</strong> (जिस पर RBI प्रतिभूतियों के बदले बैंकों को उधार देता है), <strong>रिवर्स रेपो</strong> और <strong>खुले बाज़ार की क्रियाएँ</strong> (सरकारी प्रतिभूतियों की ख़रीद या बिक्री);</li>
+<li>इन दरों या अनुपातों को बढ़ाने, या प्रतिभूतियाँ बेचने से मुद्रा पूर्ति और साख <strong>घटती</strong> है; इन्हें घटाने या प्रतिभूतियाँ ख़रीदने से यह बढ़ती है;</li>
+<li><strong>निष्प्रभावीकरण (स्टेरलाइज़ेशन)</strong>: बड़े विदेशी मुद्रा अंतर्वाह के मुद्रा पूर्ति पर प्रभाव को संतुलित करने के लिए RBI द्वारा खुले बाज़ार की क्रियाओं का उपयोग।</li>
+<li><strong>विमुद्रीकरण (8 नवंबर 2016)</strong>: पुराने ₹500 और ₹1,000 के नोट वैध मुद्रा नहीं रहे; उद्देश्यों में काले धन और नक़ली नोटों पर अंकुश और डिजिटल भुगतान को बढ़ावा शामिल था।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>गवर्नर संजय मल्होत्रा की अध्यक्षता वाली मौद्रिक नीति समिति ने 4 दिसंबर 2026 को रेपो दर 50 आधार अंक बढ़ाकर 6.00% की (स्थायी जमा सुविधा दर अब 5.75%, और सीमांत स्थायी सुविधा और बैंक दर 6.25% है)। सरकार ने अप्रैल 2026 से मार्च 2031 के लिए 4% (2–6% के दायरे के साथ) मुद्रास्फीति लक्ष्य बनाए रखा। 2025 में CRR को चरणों में घटाकर 3% किया गया। RBI के डिजिटल रुपये (e₹) का प्रायोगिक चरण 2022 में शुरू हुआ, और ₹2,000 का नोट मई 2023 में चलन से वापस लिया गया पर वैध मुद्रा बना हुआ है।</p></div></div></section><div class="qz noprint" data-rk="eco-12-macroeconomics#3"><a class="btn pri" href="../ncert-quiz/eco-12-macroeconomics-ch03.html" data-tid="eco-12-macroeconomics-ch03"><span class="l-en">Take the chapter 3 quiz (10 questions)</span><span class="l-hi sub">अध्याय 3 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-12-macroeconomics-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: Determination of Income and Employment</h2>
+<ul>
+<li><strong>Aggregate demand (AD)</strong> in a simple two-sector economy = consumption (C) + investment (I).</li>
+<li><strong>Consumption function</strong>: C = C̄ + cY, where C̄ is <strong>autonomous consumption</strong> (spending even at zero income) and <strong>c</strong> is the <strong>marginal propensity to consume (MPC)</strong>, the share of extra income that is consumed.</li>
+<li><strong>MPC + MPS = 1</strong>, where MPS is the marginal propensity to save;</li>
+<li>the <strong>average propensity to consume (APC)</strong> = C ÷ Y.</li>
+<li><strong>Ex ante and ex post</strong>: ex ante means planned (intended); ex post means actual (realised). Equilibrium is where <strong>planned</strong> aggregate demand equals output.</li>
+<li><strong>Equilibrium income</strong>: Y = C + I; with autonomous investment, a rise in spending raises output by more than the initial rise.</li>
+<li><strong>The investment multiplier</strong> = 1 ÷ (1 − MPC) = 1 ÷ MPS. If MPC is 0.8, the multiplier is 5: an extra ₹100 crore of investment raises income by ₹500 crore.</li>
+<li><strong>The paradox of thrift</strong>: if everyone tries to save more, total spending and income fall, and total saving may not rise at all.</li>
+<li><strong>Unemployment</strong>: the economy can settle at an equilibrium below <strong>full employment</strong> if demand is deficient; Keynes argued that government spending can then raise output and jobs.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Practise the multiplier: multiplier = 1/(1 − MPC) = 1/MPS. A higher MPC means a larger multiplier. Remember MPC + MPS = 1 and the paradox of thrift.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 4: आय और रोज़गार के निर्धारण</h2>
+<ul>
+<li>सरल दो-क्षेत्रक अर्थव्यवस्था में <strong>समग्र माँग (AD)</strong> = उपभोग (C) + निवेश (I)।</li>
+<li><strong>उपभोग फलन</strong>: C = C̄ + cY, जहाँ C̄ <strong>स्वायत्त उपभोग</strong> (शून्य आय पर भी होने वाला व्यय) है और <strong>c</strong> <strong>सीमांत उपभोग प्रवृत्ति (MPC)</strong> है, यानी अतिरिक्त आय का वह भाग जो उपभोग पर ख़र्च होता है।</li>
+<li><strong>MPC + MPS = 1</strong>, जहाँ MPS सीमांत बचत प्रवृत्ति है;</li>
+<li><strong>औसत उपभोग प्रवृत्ति (APC)</strong> = C ÷ Y।</li>
+<li><strong>प्रत्याशित (एक्स एंटे) और यथार्थ (एक्स पोस्ट)</strong>: प्रत्याशित का अर्थ नियोजित (इच्छित); यथार्थ का अर्थ वास्तविक (प्राप्त)। संतुलन वहाँ है जहाँ <strong>नियोजित</strong> समग्र माँग उत्पादन के बराबर हो।</li>
+<li><strong>संतुलन आय</strong>: Y = C + I; स्वायत्त निवेश के साथ व्यय में वृद्धि उत्पादन को आरंभिक वृद्धि से अधिक बढ़ाती है।</li>
+<li><strong>निवेश गुणक</strong> = 1 ÷ (1 − MPC) = 1 ÷ MPS। यदि MPC 0.8 है, तो गुणक 5 है: ₹100 करोड़ का अतिरिक्त निवेश आय को ₹500 करोड़ बढ़ाता है।</li>
+<li><strong>मितव्ययिता का विरोधाभास</strong>: यदि सभी अधिक बचत करने का प्रयास करें, तो कुल व्यय और आय गिरते हैं, और कुल बचत शायद बिल्कुल न बढ़े।</li>
+<li><strong>बेरोज़गारी</strong>: माँग की कमी होने पर अर्थव्यवस्था <strong>पूर्ण रोज़गार</strong> से नीचे के संतुलन पर टिक सकती है; कीन्स का तर्क था कि तब सरकारी व्यय उत्पादन और रोज़गार बढ़ा सकता है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>गुणक का अभ्यास कीजिए: गुणक = 1/(1 − MPC) = 1/MPS। अधिक MPC का अर्थ बड़ा गुणक है। MPC + MPS = 1 और मितव्ययिता का विरोधाभास याद रखें।</p></div></div></section><div class="qz noprint" data-rk="eco-12-macroeconomics#4"><a class="btn pri" href="../ncert-quiz/eco-12-macroeconomics-ch04.html" data-tid="eco-12-macroeconomics-ch04"><span class="l-en">Take the chapter 4 quiz (10 questions)</span><span class="l-hi sub">अध्याय 4 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-12-macroeconomics-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Chapter 5: Government Budget and the Economy</h2>
+<ul>
+<li><strong>The budget</strong>: under <strong>Article 112</strong>, the Government presents the <strong>Annual Financial Statement</strong> of estimated receipts and expenditure for each financial year (1 April to 31 March).</li>
+<li><strong>Objectives</strong>: <strong>allocation</strong> (providing public goods such as defence and roads, which markets do not supply well), <strong>redistribution</strong> (through taxes and transfers) and <strong>stabilisation</strong> (smoothing booms and slumps).</li>
+<li><strong>Receipts</strong>:</li>
+<li><strong>revenue receipts</strong> neither create a liability nor reduce assets: <strong>tax revenue</strong> (direct taxes such as income tax and corporation tax; indirect taxes such as GST, customs and excise) and <strong>non-tax revenue</strong> (interest, dividends and profits of public enterprises, fees and fines);</li>
+<li><strong>capital receipts</strong> create a liability or reduce assets: <strong>borrowings</strong>, <strong>recovery of loans</strong> and <strong>disinvestment</strong> (sale of shares in public enterprises).</li>
+<li><strong>Expenditure</strong>:</li>
+<li><strong>revenue expenditure</strong> creates no assets: salaries, interest payments, subsidies, pensions;</li>
+<li><strong>capital expenditure</strong> creates assets or reduces liabilities: building roads and dams, buying machinery, giving loans, repaying debt.</li>
+<li><strong>Deficits</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Deficit</th>
+<th>Formula</th>
+<th>Shows</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Revenue deficit</td>
+<td>revenue expenditure − revenue receipts</td>
+<td>borrowing to meet day-to-day spending</td>
+</tr>
+<tr>
+<td>Fiscal deficit</td>
+<td>total expenditure − (revenue receipts + non-debt capital receipts)</td>
+<td>the government's total borrowing</td>
+</tr>
+<tr>
+<td>Primary deficit</td>
+<td>fiscal deficit − interest payments</td>
+<td>borrowing excluding the burden of past debt</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>FRBM Act, 2003</strong>: set targets to reduce the fiscal and revenue deficits and keep public debt in check.</li>
+<li><strong>GST</strong>: the <strong>Goods and Services Tax</strong> was introduced on <strong>1 July 2017</strong> under the <strong>101st Constitutional Amendment (2016)</strong>; it replaced many central and state indirect taxes, and is governed by the <strong>GST Council</strong>.</li>
+<li><strong>Fiscal policy</strong>: an increase in government spending or a cut in taxes raises demand (expansionary); the opposite reduces it (contractionary).</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The Union Budget 2026-27 projects a fiscal deficit of 4.3% of GDP and aims to bring Central government debt to about 50% (±1) of GDP by 2030-31. From 22 September 2025 GST moved to two main rates, 5% and 18%, with a 40% rate for a few luxury and sin goods. The 16th Finance Commission (chair Arvind Panagariya; 2026-27 to 2030-31) kept the states' share of central taxes at 41%.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 5: सरकारी बजट एवं अर्थव्यवस्था</h2>
+<ul>
+<li><strong>बजट</strong>: <strong>अनुच्छेद 112</strong> के अंतर्गत सरकार हर वित्तीय वर्ष (1 अप्रैल से 31 मार्च) की अनुमानित प्राप्तियों और व्यय का <strong>वार्षिक वित्तीय विवरण</strong> प्रस्तुत करती है।</li>
+<li><strong>उद्देश्य</strong>: <strong>आवंटन</strong> (रक्षा और सड़कों जैसी सार्वजनिक वस्तुएँ देना, जिन्हें बाज़ार ठीक से नहीं देते), <strong>पुनर्वितरण</strong> (करों और अंतरणों के माध्यम से) और <strong>स्थिरीकरण</strong> (तेज़ी और मंदी को संतुलित करना)।</li>
+<li><strong>प्राप्तियाँ</strong>:</li>
+<li><strong>राजस्व प्राप्तियाँ</strong> न देनदारी बनाती हैं न परिसंपत्तियाँ घटाती हैं: <strong>कर राजस्व</strong> (आयकर और निगम कर जैसे प्रत्यक्ष कर; GST, सीमा शुल्क और उत्पाद शुल्क जैसे अप्रत्यक्ष कर) और <strong>ग़ैर-कर राजस्व</strong> (ब्याज, सार्वजनिक उद्यमों के लाभांश और लाभ, शुल्क और जुर्माने);</li>
+<li><strong>पूँजीगत प्राप्तियाँ</strong> देनदारी बनाती हैं या परिसंपत्तियाँ घटाती हैं: <strong>उधार</strong>, <strong>ऋणों की वसूली</strong> और <strong>विनिवेश</strong> (सार्वजनिक उद्यमों के शेयरों की बिक्री)।</li>
+<li><strong>व्यय</strong>:</li>
+<li><strong>राजस्व व्यय</strong> कोई परिसंपत्ति नहीं बनाता: वेतन, ब्याज भुगतान, आर्थिक सहायता, पेंशन;</li>
+<li><strong>पूँजीगत व्यय</strong> परिसंपत्तियाँ बनाता है या देनदारी घटाता है: सड़कें और बाँध बनाना, मशीनरी ख़रीदना, ऋण देना, क़र्ज़ चुकाना।</li>
+<li><strong>घाटे</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>घाटा</th>
+<th>सूत्र</th>
+<th>क्या दिखाता है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>राजस्व घाटा</td>
+<td>राजस्व व्यय − राजस्व प्राप्तियाँ</td>
+<td>रोज़मर्रा के ख़र्च के लिए उधार</td>
+</tr>
+<tr>
+<td>राजकोषीय घाटा</td>
+<td>कुल व्यय − (राजस्व प्राप्तियाँ + ग़ैर-ऋण पूँजीगत प्राप्तियाँ)</td>
+<td>सरकार का कुल उधार</td>
+</tr>
+<tr>
+<td>प्राथमिक घाटा</td>
+<td>राजकोषीय घाटा − ब्याज भुगतान</td>
+<td>पुराने क़र्ज़ के बोझ को छोड़कर उधार</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>FRBM अधिनियम, 2003</strong>: राजकोषीय और राजस्व घाटे घटाने और सार्वजनिक ऋण नियंत्रित रखने के लक्ष्य तय किए।</li>
+<li><strong>GST</strong>: <strong>वस्तु एवं सेवा कर</strong> <strong>101वें संविधान संशोधन (2016)</strong> के अंतर्गत <strong>1 जुलाई 2017</strong> को लागू हुआ; इसने अनेक केंद्रीय और राज्य अप्रत्यक्ष करों का स्थान लिया, और यह <strong>GST परिषद</strong> द्वारा संचालित है।</li>
+<li><strong>राजकोषीय नीति</strong>: सरकारी व्यय में वृद्धि या करों में कटौती माँग बढ़ाती है (विस्तारवादी); इसका उलटा माँग घटाता है (संकुचनकारी)।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>केंद्रीय बजट 2026-27 में राजकोषीय घाटा GDP का 4.3% अनुमानित है और 2030-31 तक केंद्र सरकार के ऋण को GDP के लगभग 50% (±1) तक लाने का लक्ष्य है। 22 सितंबर 2025 से GST दो मुख्य दरों, 5% और 18%, पर आ गया, और कुछ विलासिता व हानिकारक वस्तुओं के लिए 40% की दर रखी गई। 16वें वित्त आयोग (अध्यक्ष अरविंद पनगढ़िया; 2026-27 से 2030-31) ने केंद्रीय करों में राज्यों का हिस्सा 41% बनाए रखा।</p></div></div></section><div class="qz noprint" data-rk="eco-12-macroeconomics#5"><a class="btn pri" href="../ncert-quiz/eco-12-macroeconomics-ch05.html" data-tid="eco-12-macroeconomics-ch05"><span class="l-en">Take the chapter 5 quiz (10 questions)</span><span class="l-hi sub">अध्याय 5 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-12-macroeconomics-ch05-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s5"><div class="l-en"><h2>Chapter 6: Open Economy Macroeconomics</h2>
+<ul>
+<li><strong>An open economy</strong> trades with other countries in three ways: in <strong>goods and services</strong>, in <strong>financial assets</strong> (capital flows), and in <strong>labour</strong> (migration).</li>
+<li><strong>Balance of payments (BoP)</strong>: a record of all transactions between residents of a country and the rest of the world in a year.</li>
+<li><strong>current account</strong>: trade in goods (<strong>visibles</strong>), and trade in services, income (such as interest and dividends) and transfers (such as remittances), together called <strong>invisibles</strong>; a <strong>trade deficit</strong> arises when imports of goods exceed exports;</li>
+<li><strong>capital account</strong>: foreign direct investment (FDI), foreign portfolio investment (FPI), external borrowings and banking capital;</li>
+<li><strong>autonomous</strong> transactions are made for their own sake; <strong>accommodating</strong> transactions (such as changes in official reserves) fill the gap; <strong>errors and omissions</strong> reflect imperfect recording;</li>
+<li>a BoP <strong>surplus</strong> adds to the <strong>foreign exchange reserves</strong>; a deficit is met by running them down.</li>
+<li><strong>Foreign exchange rate</strong>: the price of one currency in terms of another.</li>
+<li><strong>flexible (floating)</strong> rates are set by demand and supply; a fall in the rupee's value is <strong>depreciation</strong>, a rise <strong>appreciation</strong>;</li>
+<li><strong>fixed</strong> rates are set by the government or central bank; a deliberate cut in value is <strong>devaluation</strong>, a rise <strong>revaluation</strong>;</li>
+<li><strong>managed floating</strong> ("dirty floating"): the rate is largely market-determined, but the central bank intervenes to smooth sharp moves; India follows this system.</li>
+<li><strong>History of exchange-rate systems</strong>:</li>
+<li>the <strong>gold standard</strong> (roughly 1870–1914): currencies were tied to gold;</li>
+<li>the <strong>Bretton Woods system</strong> (1944): created the <strong>IMF</strong> and the <strong>World Bank (IBRD)</strong>; currencies were fixed to the US dollar, which was convertible into gold at <strong>$35 an ounce</strong>; it broke down in <strong>1971</strong> when the USA ended gold convertibility;</li>
+<li>since then, most major currencies float.</li>
+<li><strong>India</strong>: the rupee became market-determined in <strong>1993</strong>, after a brief dual-rate system (1992); the rupee became <strong>convertible on the current account</strong> in <strong>1994</strong>; capital account convertibility remains partial.</li>
+<li><strong>Purchasing power parity</strong>: in the long run, exchange rates tend to move so that the same basket of goods costs the same in different countries. The <strong>real exchange rate</strong> adjusts the nominal rate for price levels at home and abroad.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Know what goes into the current and capital accounts (remittances are current transfers; FDI and FPI are capital), the difference between depreciation (market) and devaluation (official), and the Bretton Woods dates (1944 to 1971).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 6: खुली अर्थव्यवस्था: समष्टि अर्थशास्त्र</h2>
+<ul>
+<li><strong>खुली अर्थव्यवस्था</strong> अन्य देशों से तीन प्रकार से लेन-देन करती है: <strong>वस्तुओं और सेवाओं</strong> में, <strong>वित्तीय परिसंपत्तियों</strong> में (पूँजी प्रवाह), और <strong>श्रम</strong> में (प्रवास)।</li>
+<li><strong>भुगतान संतुलन (BoP)</strong>: एक वर्ष में किसी देश के निवासियों और शेष विश्व के बीच सभी लेन-देनों का लेखा।</li>
+<li><strong>चालू खाता</strong>: वस्तुओं का व्यापार (<strong>दृश्य मदें</strong>), और सेवाओं का व्यापार, आय (जैसे ब्याज और लाभांश) और अंतरण (जैसे विप्रेषण), जिन्हें मिलाकर <strong>अदृश्य मदें</strong> कहते हैं; जब वस्तुओं का आयात निर्यात से अधिक हो तो <strong>व्यापार घाटा</strong> होता है;</li>
+<li><strong>पूँजी खाता</strong>: प्रत्यक्ष विदेशी निवेश (FDI), विदेशी पोर्टफ़ोलियो निवेश (FPI), बाह्य उधार और बैंकिंग पूँजी;</li>
+<li><strong>स्वायत्त</strong> लेन-देन अपने लिए किए जाते हैं; <strong>समायोजक</strong> लेन-देन (जैसे आधिकारिक आरक्षित कोष में परिवर्तन) अंतर भरते हैं; <strong>भूल-चूक</strong> अपूर्ण लेखांकन दर्शाती है;</li>
+<li>BoP <strong>अधिशेष</strong> <strong>विदेशी मुद्रा भंडार</strong> में जुड़ता है; घाटा भंडार घटाकर पूरा किया जाता है।</li>
+<li><strong>विदेशी विनिमय दर</strong>: एक मुद्रा की क़ीमत दूसरी मुद्रा में।</li>
+<li><strong>नम्य (तिरती)</strong> दरें माँग और पूर्ति से तय होती हैं; रुपये के मूल्य में गिरावट <strong>मूल्यह्रास</strong>, वृद्धि <strong>मूल्य-वृद्धि (अधिमूल्यन)</strong> है;</li>
+<li><strong>स्थिर</strong> दरें सरकार या केंद्रीय बैंक तय करते हैं; मूल्य में जान-बूझकर कटौती <strong>अवमूल्यन</strong>, वृद्धि <strong>पुनर्मूल्यन</strong> है;</li>
+<li><strong>प्रबंधित तिरती दर</strong> ("डर्टी फ़्लोटिंग"): दर मुख्यतः बाज़ार से तय होती है, पर केंद्रीय बैंक तीव्र उतार-चढ़ाव कम करने के लिए हस्तक्षेप करता है; भारत यही प्रणाली अपनाता है।</li>
+<li><strong>विनिमय दर प्रणालियों का इतिहास</strong>:</li>
+<li><strong>स्वर्णमान</strong> (लगभग 1870–1914): मुद्राएँ सोने से जुड़ी थीं;</li>
+<li><strong>ब्रेटन वुड्स प्रणाली</strong> (1944): इससे <strong>IMF</strong> और <strong>विश्व बैंक (IBRD)</strong> बने; मुद्राएँ अमेरिकी डॉलर से स्थिर रूप से जुड़ी थीं, जो <strong>35 डॉलर प्रति औंस</strong> पर सोने में परिवर्तनीय था; यह <strong>1971</strong> में टूटी जब अमेरिका ने सोने में परिवर्तनीयता समाप्त की;</li>
+<li>तब से अधिकांश प्रमुख मुद्राएँ तिरती हैं।</li>
+<li><strong>भारत</strong>: एक संक्षिप्त दोहरी दर प्रणाली (1992) के बाद <strong>1993</strong> में रुपया बाज़ार-निर्धारित हुआ; <strong>1994</strong> में रुपया <strong>चालू खाते पर परिवर्तनीय</strong> हुआ; पूँजी खाते पर परिवर्तनीयता आंशिक बनी हुई है।</li>
+<li><strong>क्रय शक्ति समता</strong>: दीर्घकाल में विनिमय दरें इस प्रकार बदलती हैं कि वस्तुओं की एक ही टोकरी अलग-अलग देशों में समान क़ीमत की हो। <strong>वास्तविक विनिमय दर</strong> मौद्रिक दर को देश और विदेश के क़ीमत स्तरों के अनुसार समायोजित करती है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>जानिए चालू और पूँजी खातों में क्या आता है (विप्रेषण चालू अंतरण हैं; FDI और FPI पूँजी हैं), मूल्यह्रास (बाज़ार) और अवमूल्यन (आधिकारिक) का अंतर, और ब्रेटन वुड्स की तिथियाँ (1944 से 1971)।</p></div></div></section><div class="qz noprint" data-rk="eco-12-macroeconomics#6"><a class="btn pri" href="../ncert-quiz/eco-12-macroeconomics-ch06.html" data-tid="eco-12-macroeconomics-ch06"><span class="l-en">Take the chapter 6 quiz (10 questions)</span><span class="l-hi sub">अध्याय 6 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/eco-12-macroeconomics-ch06-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>
