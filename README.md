@@ -1,8 +1,8 @@
 # UPSC Prelims 2027 / यूपीएससी प्रारंभिक परीक्षा 2027
 
-A bilingual (English and Hindi) Prelims preparation site: **more than 1,500 practice questions** with explanations for every option, short notes and mind maps for every subject, a CSAT test, a previous-papers and NCERT guide, and current affairs that update every 3 days until the exam on **23 May 2027**.
+A bilingual (English and Hindi) Prelims preparation site: **more than 2,200 practice questions** with explanations for every option, short notes and mind maps for every subject, chapter-wise NCERT notes with a quiz after every chapter, map practice, a daily task board, CSAT tests, a previous-papers and NCERT guide, and current affairs that update every 3 days until the exam on **23 May 2027**.
 
-अंग्रेज़ी और हिन्दी में प्रारंभिक परीक्षा की तैयारी की साइट: हर विकल्प की व्याख्या के साथ **1,500 से अधिक अभ्यास प्रश्न**, हर विषय के संक्षिप्त नोट्स और माइंड मैप, CSAT टेस्ट, पिछले प्रश्नपत्रों और NCERT की मार्गदर्शिका, और करेंट अफेयर्स जो **23 मई 2027** की परीक्षा तक हर 3 दिन में अपडेट होते हैं।
+अंग्रेज़ी और हिन्दी में प्रारंभिक परीक्षा की तैयारी की साइट: हर विकल्प की व्याख्या के साथ **2,200 से अधिक अभ्यास प्रश्न**, हर विषय के संक्षिप्त नोट्स और माइंड मैप, हर अध्याय के बाद क्विज़ वाले NCERT अध्यायवार नोट्स, मानचित्र अभ्यास, दैनिक टास्क बोर्ड, CSAT टेस्ट, पिछले प्रश्नपत्रों और NCERT की मार्गदर्शिका, और करेंट अफेयर्स जो **23 मई 2027** की परीक्षा तक हर 3 दिन में अपडेट होते हैं।
 
 ---
 
@@ -16,8 +16,8 @@ A bilingual (English and Hindi) Prelims preparation site: **more than 1,500 prac
 2. ऊपर के **EN / हिन्दी / EN + हिं** स्विच से अंग्रेज़ी, हिन्दी या दोनों साथ-साथ पढ़ें। आपकी पसंद हर पृष्ठ पर याद रहती है।
 3. मुख पृष्ठ पर परीक्षा की उलटी गिनती, आज क्या करें, विषयवार प्रगति और नीचे दी हर चीज़ के लिंक हैं।
 
-**Use it on your phone (optional) / फ़ोन पर उपयोग (वैकल्पिक):** on GitHub open *Settings → Pages*, set *Source* to "Deploy from a branch", choose `main` and `/ (root)`, and save. The site will be at `https://abhishek-p-git.github.io/upsc/`. Your scores and bookmarks are saved in your browser only.
-GitHub पर *Settings → Pages* खोलें, *Source* में "Deploy from a branch" चुनें, `main` और `/ (root)` चुनकर सेव करें। साइट `https://abhishek-p-git.github.io/upsc/` पर खुलेगी। आपके अंक और बुकमार्क केवल आपके ब्राउज़र में सहेजे जाते हैं।
+**On your phone / फ़ोन पर:** the site is live at **https://abhishek-p-git.github.io/upsc/**. Your scores, bookmarks and task-board ticks are saved in that browser only, so use the same phone or computer each day.
+साइट **https://abhishek-p-git.github.io/upsc/** पर चालू है। आपके अंक, बुकमार्क और टास्क बोर्ड के निशान केवल उसी ब्राउज़र में सहेजे जाते हैं, इसलिए रोज़ एक ही फ़ोन या कंप्यूटर का उपयोग करें।
 
 ---
 
@@ -25,11 +25,14 @@ GitHub पर *Settings → Pages* खोलें, *Source* में "Deploy f
 
 | Section / खंड | What it is / क्या है |
 |---|---|
+| [Task board](plan.html) | What to read, which test to take and what to revise today, on a weekly routine that changes as the exam gets closer; tests tick themselves off when you submit them, and you tick reading tasks yourself / आज क्या पढ़ें, कौन-सा टेस्ट दें और क्या दोहराएँ, एक साप्ताहिक दिनचर्या के अनुसार जो परीक्षा पास आने पर बदलती है; टेस्ट जमा करने पर अपने-आप चिह्नित होते हैं, पढ़ाई के काम आप स्वयं चिह्नित करें |
 | [GS tests](other-questions/index.html) | 9 tests of 100 questions on Polity, History, Art and Culture, Geography, Economy, Environment, Science and Technology / 9 विषयवार टेस्ट, 100-100 प्रश्न |
 | [Current affairs](current-affairs-questions/index.html) | 5 tests covering December 2024 to December 2026 / दिसंबर 2024 से दिसंबर 2026 तक के 5 टेस्ट |
 | [CA live](ca-live/index.html) | A dated set of about 25 questions every 3 days until the exam, with a one-page digest; sets are combined into a monthly test / परीक्षा तक हर 3 दिन में लगभग 25 प्रश्नों का दिनांकित सेट और एक-पृष्ठ सार; हर महीने का संयुक्त टेस्ट |
 | [CSAT](csat-questions/index.html) | Two full 80-question Paper II tests with CSAT marking and the qualifying line / CSAT अंकन और अर्हक रेखा के साथ 80-80 प्रश्नों के दो पूरे टेस्ट |
 | [Notes](notes/index.html) | 11 pages of short notes, tables, flow diagrams and mind maps, one per subject plus current-affairs revision and CSAT formulas; print or save as PDF / 11 पृष्ठों के संक्षिप्त नोट्स, तालिकाएँ, प्रवाह आरेख और माइंड मैप |
+| [NCERT notes](ncert/index.html) | Chapter-wise short notes for NCERT books, each with a Prelims angle and updates since the book was printed, and a 10-question quiz after every chapter. Done so far: Class 11 *Indian Constitution at Work*, Class 12 *Politics in India since Independence*, Class 6, 7 and 8 *Our Pasts*, Class 12 *Themes in Indian History* I and II (554 quiz questions). More books are added in batches / NCERT पुस्तकों के अध्यायवार संक्षिप्त नोट्स, प्रारंभिक परीक्षा दृष्टिकोण और पुस्तक के बाद के बदलावों के साथ, और हर अध्याय के बाद 10 प्रश्नों की क्विज़। अब तक 7 पुस्तकें (554 क्विज़ प्रश्न); बाकी पुस्तकें बैच में जुड़ती हैं |
+| [Map practice](map-practice/index.html) | 4 sets, 85 questions: rivers and lakes; mountains and passes; national parks, tiger reserves and wetlands; places in the news / 4 सेट, 85 प्रश्न: नदियाँ और झीलें; पर्वत और दर्रे; राष्ट्रीय उद्यान, बाघ अभयारण्य और आर्द्रभूमियाँ; ख़बरों में रहे स्थान |
 | [PYQ & NCERT](pyq-ncert.html) | Official links for past papers and answer keys, the 2025 and 2026 subject mix, recurring themes, and an NCERT reading list by subject / पिछले प्रश्नपत्रों और उत्तर कुंजियों के आधिकारिक लिंक, विषयवार भार, बार-बार आने वाले विषय, NCERT सूची |
 | [Mock](mock.html) | A random 100-question GS mock in UPSC-like subject proportions; resumes if you leave midway / UPSC जैसे विषय-अनुपात में यादृच्छिक 100-प्रश्न मॉक |
 | [Revision](revision.html) | Every question you got wrong or bookmarked, ready to retest / आपके हर ग़लत या बुकमार्क किए प्रश्न, दोबारा परखने के लिए |
@@ -37,7 +40,10 @@ GitHub पर *Settings → Pages* खोलें, *Source* में "Deploy f
 | [Updates](updates.html) | Log of every new set and every correction / हर नए सेट और हर सुधार का लॉग |
 
 **Marking / अंकन:** GS tests use +2 for a correct answer and −0.66 for a wrong one. CSAT uses +2.5 and −0.83, and shows whether you crossed the qualifying 66.67 marks (33%). Each test has an Exam mode (answers after submitting) and a Practice mode (explanation after each answer).
+
+**PDF answer sheets / PDF उत्तर पत्रक:** every test, chapter quiz and map set has a **PDF** button beside it. It opens a printable sheet with each question, your answer marked right or wrong, the correct answer and the explanation for every option; choose *Print → Save as PDF*. If you have not taken the test yet, the sheet shows the answers and explanations only.
 GS टेस्ट में सही उत्तर पर +2 और ग़लत पर −0.66। CSAT में +2.5 और −0.83, और यह भी दिखता है कि आपने अर्हक 66.67 अंक (33%) पार किए या नहीं। हर टेस्ट में परीक्षा मोड (जमा करने के बाद उत्तर) और अभ्यास मोड (हर उत्तर के बाद व्याख्या) है।
+हर टेस्ट, अध्याय क्विज़ और मानचित्र सेट के पास **PDF** बटन है। इससे छापने योग्य पत्रक खुलता है जिसमें हर प्रश्न, आपका उत्तर (सही या ग़लत चिह्नित), सही उत्तर और हर विकल्प की व्याख्या होती है; *Print → Save as PDF* चुनें। अगर आपने टेस्ट अभी नहीं दिया है, तो पत्रक में केवल उत्तर और व्याख्याएँ होती हैं।
 
 ---
 
@@ -55,17 +61,19 @@ GS टेस्ट में सही उत्तर पर +2 और ग़�
 
 ## How to use it well / इसका सही उपयोग कैसे करें
 
-1. **Read** a subject's NCERTs and its notes page; skim that subject's past questions first to see the depth UPSC wants.
-2. **Test** yourself with the subject test in Practice mode, then later in Exam mode.
-3. **Review** every option, including the ones you got right. Wrong answers go to *Revision* automatically.
-4. **Keep up** with *CA live* every 3 days and take the monthly combined test.
-5. **From March 2027**: one timed mock and one CSAT test a week, and retest your mistakes.
+1. **Start each day** on the *Task board* and do what it lists.
+2. **Read** an NCERT chapter (or its notes page here) and take that chapter's 10-question quiz straight away; skim the subject's past questions first to see the depth UPSC wants.
+3. **Test** yourself with the subject test in Practice mode, then later in Exam mode.
+4. **Review** every option, including the ones you got right. Wrong answers go to *Revision* automatically.
+5. **Keep up** with *CA live* every 3 days and take the monthly combined test; do one map set a week.
+6. **From March 2027**: one timed mock and one CSAT test a week, and retest your mistakes.
 
-1. किसी विषय की NCERT और उसका नोट्स पृष्ठ **पढ़ें**; पहले उस विषय के पिछले प्रश्न देख लें ताकि गहराई समझ आए।
-2. विषय टेस्ट से अभ्यास मोड में, फिर बाद में परीक्षा मोड में स्वयं को **परखें**।
-3. हर विकल्प की **समीक्षा** करें, सही किए गए विकल्पों की भी। ग़लत उत्तर अपने-आप *पुनरावृत्ति* में चले जाते हैं।
-4. हर 3 दिन *CA लाइव* से **अद्यतन** रहें और मासिक संयुक्त टेस्ट दें।
-5. **मार्च 2027 से**: हर सप्ताह एक समयबद्ध मॉक और एक CSAT टेस्ट, और अपनी ग़लतियाँ दोबारा परखें।
+1. **हर दिन की शुरुआत** *टास्क बोर्ड* से करें और उसमें दिए काम करें।
+2. NCERT का एक अध्याय (या यहाँ उसका नोट्स पृष्ठ) **पढ़ें** और तुरंत उस अध्याय की 10 प्रश्नों की क्विज़ दें; पहले उस विषय के पिछले प्रश्न देख लें ताकि गहराई समझ आए।
+3. विषय टेस्ट से अभ्यास मोड में, फिर बाद में परीक्षा मोड में स्वयं को **परखें**।
+4. हर विकल्प की **समीक्षा** करें, सही किए गए विकल्पों की भी। ग़लत उत्तर अपने-आप *पुनरावृत्ति* में चले जाते हैं।
+5. हर 3 दिन *CA लाइव* से **अद्यतन** रहें और मासिक संयुक्त टेस्ट दें; हर सप्ताह एक मानचित्र सेट करें।
+6. **मार्च 2027 से**: हर सप्ताह एक समयबद्ध मॉक और एक CSAT टेस्ट, और अपनी ग़लतियाँ दोबारा परखें।
 
 ### Honest limits / ईमानदार सीमाएँ
 
@@ -85,12 +93,14 @@ python3 tools/build.py
 
 | Content | Source files |
 |---|---|
-| Tests | `data/<folder>/<name>.txt` (English) and `<name>.hi.txt` (Hindi, same questions, same order, same answer letters). Folders: `other`, `current-affairs`, `csat`, `ca-live` |
+| Tests | `data/<folder>/<name>.txt` (English) and `<name>.hi.txt` (Hindi, same questions, same order, same answer letters). Folders: `other`, `current-affairs`, `csat`, `ca-live`, `map` |
+| NCERT notes | `data/ncert/<book-id>.md` + `.hi.md`, one `## Chapter N: …` section per chapter (same count in both files); the book list is `data/ncert/plan.json` |
+| Chapter quizzes | `data/ncert-quiz/<book-id>.txt` + `.hi.txt`, topics `T: Chapter N: …` (Hindi `T: अध्याय N: …`); the build splits them into one page per chapter |
 | CA live sets | `data/ca-live/ca-live-YYYY-MM-DD.txt` + `.hi.txt`, with a digest in `.digest.md` + `.digest.hi.md` |
 | Notes | `data/notes/NN-<name>.md` + `.hi.md`; both files need the same number of `## ` sections. Extra blocks: `mindmap`, `flow`, `box` |
 | Pages | `data/pages/pyq-ncert.md`, `data/pages/updates.md` (+ `.hi.md`) |
 
-The build checks that Hindi answer letters match the English ones, warns about duplicate questions, and regenerates every page, `assets/bank.js` and `catalog.json`. The question format is described at the top of `tools/build.py`. `python3 tools/smoke.py` opens every page in a headless browser and reports errors.
+Every test page also gets a `-pdf.html` answer sheet. `python3 tools/rebalance.py <file>` evens out answer letters in an English file (run it before writing the Hindi file). The build checks that Hindi answer letters match the English ones, warns about duplicate questions, and regenerates every page, `assets/bank.js` and `catalog.json`. The question format is described at the top of `tools/build.py`. `python3 tools/smoke.py` opens every page in a headless browser and reports errors.
 
 ```
 upsc/
@@ -100,6 +110,9 @@ upsc/
 ├── ca-live/                      dated sets every 3 days, monthly tests
 ├── csat-questions/               CSAT (Paper II) tests
 ├── notes/                        notes and mind maps
+├── ncert/, ncert-quiz/           NCERT chapter notes and chapter quizzes
+├── map-practice/                 map sets
+├── plan.html                     daily task board
 ├── pyq-ncert.html                past papers and NCERT guide
 ├── mock.html, revision.html, search.html, updates.html
 ├── assets/bank.js                all questions (used by mock, search, revision)
