@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-12
+- NCERT notes: Class 12 *Themes in Indian History II*, chapters 5 to 8 plus the dropped chapter *Kings and Chronicles*, with chapter quizzes (57 questions). / NCERT नोट्स: कक्षा 12 *भारतीय इतिहास के कुछ विषय II*, अध्याय 5 से 8 और हटाया गया अध्याय *राजा और विभिन्न वृत्तांत*, अध्याय क्विज़ (57 प्रश्न) के साथ।
+
 ### 2026-12-11
 - Chapter quizzes: 10 questions after every chapter of Class 11 *Indian Constitution at Work* (100) and Class 12 *Politics in India since Independence* (80), each with an answers PDF. / अध्याय क्विज़: कक्षा 11 *भारत का संविधान: सिद्धांत और व्यवहार* (100) और कक्षा 12 *स्वतंत्र भारत में राजनीति* (80) के हर अध्याय के बाद 10 प्रश्न, हर एक के साथ उत्तर PDF।
 - Map practice: four sets, 85 questions: rivers, lakes and waterfalls; mountains, passes and peaks; national parks, tiger reserves and wetlands (58 tiger reserves, 103 Ramsar sites, checked December 2026); places in the news 2025–26. / मानचित्र अभ्यास: चार सेट, 85 प्रश्न: नदियाँ, झीलें और जलप्रपात; पर्वत, दर्रे और चोटियाँ; राष्ट्रीय उद्यान, बाघ अभयारण्य और आर्द्रभूमियाँ (58 बाघ अभयारण्य, 103 रामसर स्थल, दिसंबर 2026 में जाँचे गए); 2025–26 में ख़बरों में रहे स्थान।
