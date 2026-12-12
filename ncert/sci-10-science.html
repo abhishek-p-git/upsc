@@ -1,0 +1,1174 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>&quot;Class 10: Science&quot;</title><meta name="description" content="Chapter-wise short notes on all 13 chapters of the current edition (chemical reactions, acids and salts, metals, carbon, life processes, control and coordination, reproduction, heredity, light, the eye, electricity, magnetism, environment), plus the dropped chapters on the periodic table, energy and natural resources."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../ncert/index.html"><span class="l-en">NCERT notes</span><span class="l-hi">NCERT नोट्स</span></a></div><h1><span class="l-en">&quot;Class 10: Science&quot;</span><span class="l-hi sub">&quot;कक्षा 10: विज्ञान&quot;</span></h1><p class="lede"><span class="l-en">Chapter-wise short notes on all 13 chapters of the current edition (chemical reactions, acids and salts, metals, carbon, life processes, control and coordination, reproduction, heredity, light, the eye, electricity, magnetism, environment), plus the dropped chapters on the periodic table, energy and natural resources.</span><span class="l-hi sub">वर्तमान संस्करण के सभी 13 अध्यायों (रासायनिक अभिक्रियाएँ, अम्ल और लवण, धातुएँ, कार्बन, जैव प्रक्रम, नियंत्रण और समन्वय, जनन, आनुवंशिकता, प्रकाश, नेत्र, विद्युत, चुंबकत्व, पर्यावरण) के अध्यायवार संक्षिप्त नोट्स, साथ ही आवर्त सारणी, ऊर्जा और प्राकृतिक संसाधनों के हटाए गए अध्याय।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/science-tech-01.html"><span class="l-en">Practise: Science &amp; Technology Test 01</span><span class="l-hi sub">अभ्यास: विज्ञान और प्रौद्योगिकी टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: Chemical Reactions and Equations</span><span class="l-hi">अध्याय 1: रासायनिक अभिक्रियाएँ एवं समीकरण</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: Acids, Bases and Salts</span><span class="l-hi">अध्याय 2: अम्ल, क्षारक एवं लवण</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: Metals and Non-metals</span><span class="l-hi">अध्याय 3: धातु एवं अधातु</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: Carbon and its Compounds</span><span class="l-hi">अध्याय 4: कार्बन एवं उसके यौगिक</span></a></li><li><a href="#s4"><span class="l-en">Chapter 5: Life Processes</span><span class="l-hi">अध्याय 5: जैव प्रक्रम</span></a></li><li><a href="#s5"><span class="l-en">Chapter 6: Control and Coordination</span><span class="l-hi">अध्याय 6: नियंत्रण एवं समन्वय</span></a></li><li><a href="#s6"><span class="l-en">Chapter 7: How do Organisms Reproduce?</span><span class="l-hi">अध्याय 7: जीव जनन कैसे करते हैं?</span></a></li><li><a href="#s7"><span class="l-en">Chapter 8: Heredity</span><span class="l-hi">अध्याय 8: आनुवंशिकता</span></a></li><li><a href="#s8"><span class="l-en">Chapter 9: Light: Reflection and Refraction</span><span class="l-hi">अध्याय 9: प्रकाश: परावर्तन तथा अपवर्तन</span></a></li><li><a href="#s9"><span class="l-en">Chapter 10: The Human Eye and the Colourful World</span><span class="l-hi">अध्याय 10: मानव नेत्र तथा रंगबिरंगा संसार</span></a></li><li><a href="#s10"><span class="l-en">Chapter 11: Electricity</span><span class="l-hi">अध्याय 11: विद्युत</span></a></li><li><a href="#s11"><span class="l-en">Chapter 12: Magnetic Effects of Electric Current</span><span class="l-hi">अध्याय 12: विद्युत धारा के चुंबकीय प्रभाव</span></a></li><li><a href="#s12"><span class="l-en">Chapter 13: Our Environment</span><span class="l-hi">अध्याय 13: हमारा पर्यावरण</span></a></li><li><a href="#s13"><span class="l-en">Dropped chapters worth reading: Periodic Classification of Elements, Sources of Energy, Sustainable Management of Natural Resources</span><span class="l-hi">हटाए गए अध्याय जो पढ़ने योग्य हैं: तत्वों का आवर्त वर्गीकरण, ऊर्जा के स्रोत, प्राकृतिक संसाधनों का संपोषित प्रबंधन</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: Chemical Reactions and Equations</h2>
+<ul>
+<li>A chemical reaction is shown by a <strong>chemical equation</strong>, which must be <strong>balanced</strong> (equal numbers of each atom on both sides, by the law of conservation of mass).</li>
+<li><strong>Types of reactions</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Combination</td>
+<td>quicklime + water → <strong>slaked lime</strong> (calcium hydroxide), with a lot of heat; whitewash forms a shiny coat of calcium carbonate as it reacts with carbon dioxide in air</td>
+</tr>
+<tr>
+<td>Decomposition</td>
+<td><strong>thermal</strong>: limestone → quicklime + carbon dioxide; <strong>electrolytic</strong>: water → hydrogen + oxygen; <strong>photolytic</strong>: silver chloride turns grey in sunlight (used in black-and-white photography)</td>
+</tr>
+<tr>
+<td>Displacement</td>
+<td>iron nail in copper sulphate solution: iron displaces copper, and the blue solution turns green</td>
+</tr>
+<tr>
+<td>Double displacement</td>
+<td>sodium sulphate + barium chloride gives a white <strong>precipitate</strong> of barium sulphate</td>
+</tr>
+<tr>
+<td>Redox</td>
+<td>oxidation (gain of oxygen or loss of hydrogen) and reduction (the reverse) happen together</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Exothermic</strong> reactions release heat (burning natural gas, <strong>respiration</strong>, decomposition of vegetable matter into compost); <strong>endothermic</strong> reactions absorb it.</li>
+<li><strong>Corrosion</strong>: metals are attacked by moisture, air and acids; <strong>rusting</strong> of iron, a black coat on silver, a green coat on copper.</li>
+<li><strong>Rancidity</strong>: oxidation of fats and oils changes their smell and taste; prevented by <strong>antioxidants</strong>, airtight containers and flushing chip packets with <strong>nitrogen</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Respiration is an exothermic reaction; photosynthesis needs energy from sunlight. Chip packets are filled with nitrogen to stop oxidation, not to add weight.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 1: रासायनिक अभिक्रियाएँ एवं समीकरण</h2>
+<ul>
+<li>रासायनिक अभिक्रिया को <strong>रासायनिक समीकरण</strong> से दर्शाया जाता है, जो <strong>संतुलित</strong> होना चाहिए (द्रव्यमान संरक्षण के नियम के अनुसार दोनों ओर हर परमाणु की संख्या समान)।</li>
+<li><strong>अभिक्रियाओं के प्रकार</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>संयोजन</td>
+<td>बिना बुझा चूना + जल → <strong>बुझा चूना</strong> (कैल्शियम हाइड्रॉक्साइड), बहुत ऊष्मा के साथ; सफ़ेदी वायु की कार्बन डाइऑक्साइड से अभिक्रिया करके कैल्शियम कार्बोनेट की चमकदार परत बनाती है</td>
+</tr>
+<tr>
+<td>वियोजन</td>
+<td><strong>ऊष्मीय</strong>: चूना पत्थर → बिना बुझा चूना + कार्बन डाइऑक्साइड; <strong>विद्युत अपघटनी</strong>: जल → हाइड्रोजन + ऑक्सीजन; <strong>प्रकाश अपघटनी</strong>: सिल्वर क्लोराइड धूप में धूसर हो जाता है (श्वेत-श्याम फ़ोटोग्राफ़ी में प्रयुक्त)</td>
+</tr>
+<tr>
+<td>विस्थापन</td>
+<td>कॉपर सल्फ़ेट विलयन में लोहे की कील: लोहा कॉपर को विस्थापित करता है, और नीला विलयन हरा हो जाता है</td>
+</tr>
+<tr>
+<td>द्विविस्थापन</td>
+<td>सोडियम सल्फ़ेट + बेरियम क्लोराइड से बेरियम सल्फ़ेट का सफ़ेद <strong>अवक्षेप</strong> बनता है</td>
+</tr>
+<tr>
+<td>अपचयोपचय (रेडॉक्स)</td>
+<td>ऑक्सीकरण (ऑक्सीजन की प्राप्ति या हाइड्रोजन की हानि) और अपचयन (इसका उल्टा) साथ-साथ होते हैं</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>ऊष्माक्षेपी</strong> अभिक्रियाएँ ऊष्मा छोड़ती हैं (प्राकृतिक गैस का दहन, <strong>श्वसन</strong>, वनस्पति पदार्थ का कम्पोस्ट में अपघटन); <strong>ऊष्माशोषी</strong> अभिक्रियाएँ ऊष्मा लेती हैं।</li>
+<li><strong>संक्षारण</strong>: नमी, वायु और अम्ल धातुओं पर आक्रमण करते हैं; लोहे पर <strong>जंग लगना</strong>, चाँदी पर काली परत, ताँबे पर हरी परत।</li>
+<li><strong>विकृतगंधिता</strong>: वसा और तेलों के ऑक्सीकरण से उनकी गंध और स्वाद बदल जाता है; <strong>प्रतिऑक्सीकारकों</strong>, वायुरुद्ध पात्रों और चिप्स के पैकेटों में <strong>नाइट्रोजन</strong> भरकर इसे रोका जाता है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>श्वसन एक ऊष्माक्षेपी अभिक्रिया है; प्रकाश संश्लेषण को सूर्य के प्रकाश की ऊर्जा चाहिए। चिप्स के पैकेटों में नाइट्रोजन ऑक्सीकरण रोकने के लिए भरी जाती है, भार बढ़ाने के लिए नहीं।</p></div></div></section><div class="qz noprint" data-rk="sci-10-science#1"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch01.html" data-tid="sci-10-science-ch01"><span class="l-en">Take the chapter 1 quiz (8 questions)</span><span class="l-hi sub">अध्याय 1 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch01-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: Acids, Bases and Salts</h2>
+<ul>
+<li><strong>Indicators</strong>: <strong>litmus</strong> (extracted from <strong>lichen</strong>; acids turn blue litmus red), turmeric, red cabbage, and <strong>olfactory</strong> indicators (onion, vanilla and clove, whose smell changes in acids or bases).</li>
+<li><strong>Acids</strong> give <strong>hydrogen ions</strong> (H⁺, as hydronium ions H₃O⁺) in water; <strong>bases</strong> give <strong>hydroxide ions</strong> (OH⁻); bases soluble in water are <strong>alkalis</strong>.</li>
+<li>Acids react with metals to give <strong>hydrogen gas</strong>, and with metal carbonates to give <strong>carbon dioxide</strong>; acid and base <strong>neutralise</strong> each other to form salt and water.</li>
+<li><strong>Dilution</strong>: always add acid slowly to water, never water to acid, because the process is highly exothermic.</li>
+<li><strong>pH scale</strong> (0 to 14; "p" from the German <em>potenz</em>, power): 7 is neutral, below 7 acidic, above 7 basic.</li>
+<li>our body works within a narrow range of <strong>7.0 to 7.8</strong>; rain with pH below <strong>5.6</strong> is <strong>acid rain</strong>;</li>
+<li><strong>tooth decay</strong> begins when the pH in the mouth falls below <strong>5.5</strong>; toothpastes are basic;</li>
+<li>the stomach makes <strong>hydrochloric acid</strong>; excess acid is relieved by <strong>antacids</strong> such as <strong>milk of magnesia</strong> (magnesium hydroxide);</li>
+<li>bee stings (methanoic acid) are treated with <strong>baking soda</strong>; the sting of a <strong>nettle</strong> is soothed by rubbing the leaf of the <strong>dock</strong> plant.</li>
+<li><strong>Natural acids</strong>: vinegar (acetic acid), orange and lemon (citric acid), tamarind (tartaric acid), tomato (oxalic acid), sour milk and curd (lactic acid), ant and nettle sting (methanoic acid).</li>
+<li><strong>Important salts</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Salt</th>
+<th>Formula</th>
+<th>Uses and facts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sodium hydroxide</td>
+<td>NaOH</td>
+<td>made by the <strong>chlor-alkali process</strong> (electrolysis of brine), which also gives chlorine and hydrogen</td>
+</tr>
+<tr>
+<td>Bleaching powder</td>
+<td>CaOCl₂</td>
+<td>made from chlorine and slaked lime; bleaches and disinfects drinking water</td>
+</tr>
+<tr>
+<td>Baking soda</td>
+<td>NaHCO₃</td>
+<td>antacid; with a mild acid it is <strong>baking powder</strong>, releasing carbon dioxide that makes cakes rise; used in soda-acid fire extinguishers</td>
+</tr>
+<tr>
+<td>Washing soda</td>
+<td>Na₂CO₃·10H₂O</td>
+<td>removes permanent hardness of water; used in glass, soap and paper industries</td>
+</tr>
+<tr>
+<td>Plaster of Paris</td>
+<td>CaSO₄·½H₂O</td>
+<td>made by heating <strong>gypsum</strong> (CaSO₄·2H₂O); sets hard with water; used for plasters on fractures, toys and decoration</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Water of crystallisation</strong>: blue copper sulphate crystals have five molecules of water; on heating they turn white.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Questions often pair foods with their natural acids (tamarind–tartaric, tomato–oxalic, curd–lactic) and salts with formulae or uses (Plaster of Paris for fractures, bleaching powder for water disinfection).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 2: अम्ल, क्षारक एवं लवण</h2>
+<ul>
+<li><strong>सूचक</strong>: <strong>लिटमस</strong> (<strong>लाइकेन</strong> से निकाला जाता है; अम्ल नीले लिटमस को लाल करते हैं), हल्दी, लाल पत्तागोभी, और <strong>गंधीय</strong> सूचक (प्याज़, वनीला और लौंग, जिनकी गंध अम्ल या क्षारक में बदलती है)।</li>
+<li><strong>अम्ल</strong> जल में <strong>हाइड्रोजन आयन</strong> (H⁺, हाइड्रोनियम आयन H₃O⁺ के रूप में) देते हैं; <strong>क्षारक</strong> <strong>हाइड्रॉक्साइड आयन</strong> (OH⁻) देते हैं; जल में घुलनशील क्षारक <strong>क्षार</strong> कहलाते हैं।</li>
+<li>अम्ल धातुओं से अभिक्रिया करके <strong>हाइड्रोजन गैस</strong> और धातु कार्बोनेटों से <strong>कार्बन डाइऑक्साइड</strong> देते हैं; अम्ल और क्षारक एक-दूसरे को <strong>उदासीन</strong> करके लवण और जल बनाते हैं।</li>
+<li><strong>तनुकरण</strong>: सदा अम्ल को धीरे-धीरे जल में मिलाएँ, जल को अम्ल में कभी नहीं, क्योंकि यह प्रक्रम अत्यधिक ऊष्माक्षेपी है।</li>
+<li><strong>pH स्केल</strong> (0 से 14; "p" जर्मन शब्द <em>पुसांस</em> (शक्ति) से): 7 उदासीन, 7 से कम अम्लीय, 7 से अधिक क्षारीय।</li>
+<li>हमारा शरीर <strong>7.0 से 7.8</strong> की संकरी सीमा में काम करता है; <strong>5.6</strong> से कम pH वाली वर्षा <strong>अम्लीय वर्षा</strong> है;</li>
+<li>मुँह का pH <strong>5.5</strong> से कम होने पर <strong>दंतक्षय</strong> शुरू होता है; टूथपेस्ट क्षारीय होते हैं;</li>
+<li>आमाशय <strong>हाइड्रोक्लोरिक अम्ल</strong> बनाता है; अधिक अम्ल से <strong>प्रतिअम्ल</strong> जैसे <strong>मिल्क ऑफ़ मैग्नीशिया</strong> (मैग्नीशियम हाइड्रॉक्साइड) राहत देते हैं;</li>
+<li>मधुमक्खी के डंक (मेथेनॉइक अम्ल) का उपचार <strong>बेकिंग सोडा</strong> से होता है; <strong>नेटल (बिच्छू बूटी)</strong> के डंक पर <strong>डॉक</strong> पौधे की पत्ती रगड़ने से राहत मिलती है।</li>
+<li><strong>प्राकृतिक अम्ल</strong>: सिरका (ऐसीटिक अम्ल), संतरा और नींबू (सिट्रिक अम्ल), इमली (टार्टरिक अम्ल), टमाटर (ऑक्सैलिक अम्ल), खट्टा दूध और दही (लैक्टिक अम्ल), चींटी और नेटल का डंक (मेथेनॉइक अम्ल)।</li>
+<li><strong>महत्वपूर्ण लवण</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>लवण</th>
+<th>सूत्र</th>
+<th>उपयोग और तथ्य</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सोडियम हाइड्रॉक्साइड</td>
+<td>NaOH</td>
+<td><strong>क्लोर-क्षार प्रक्रिया</strong> (लवण जल का विद्युत अपघटन) से बनता है, जिसमें क्लोरीन और हाइड्रोजन भी मिलते हैं</td>
+</tr>
+<tr>
+<td>विरंजक चूर्ण</td>
+<td>CaOCl₂</td>
+<td>क्लोरीन और बुझे चूने से बनता है; विरंजन करता है और पेयजल को रोगाणुमुक्त करता है</td>
+</tr>
+<tr>
+<td>बेकिंग सोडा</td>
+<td>NaHCO₃</td>
+<td>प्रतिअम्ल; मंद अम्ल के साथ यह <strong>बेकिंग पाउडर</strong> है, जो कार्बन डाइऑक्साइड छोड़कर केक फुलाता है; सोडा-अम्ल अग्निशामकों में प्रयुक्त</td>
+</tr>
+<tr>
+<td>धोने का सोडा</td>
+<td>Na₂CO₃·10H₂O</td>
+<td>जल की स्थायी कठोरता हटाता है; काँच, साबुन और काग़ज़ उद्योगों में प्रयुक्त</td>
+</tr>
+<tr>
+<td>प्लास्टर ऑफ़ पेरिस</td>
+<td>CaSO₄·½H₂O</td>
+<td><strong>जिप्सम</strong> (CaSO₄·2H₂O) को गर्म करके बनता है; जल के साथ कठोर हो जाता है; टूटी हड्डियों के प्लास्टर, खिलौनों और सजावट में प्रयुक्त</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>क्रिस्टलन जल</strong>: कॉपर सल्फ़ेट के नीले क्रिस्टलों में जल के पाँच अणु होते हैं; गर्म करने पर वे सफ़ेद हो जाते हैं।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>प्रश्न प्रायः खाद्य पदार्थों को उनके प्राकृतिक अम्लों से (इमली–टार्टरिक, टमाटर–ऑक्सैलिक, दही–लैक्टिक) और लवणों को सूत्रों या उपयोगों से जोड़ते हैं (टूटी हड्डियों के लिए प्लास्टर ऑफ़ पेरिस, जल को रोगाणुमुक्त करने के लिए विरंजक चूर्ण)।</p></div></div></section><div class="qz noprint" data-rk="sci-10-science#2"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch02.html" data-tid="sci-10-science-ch02"><span class="l-en">Take the chapter 2 quiz (8 questions)</span><span class="l-hi sub">अध्याय 2 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: Metals and Non-metals</h2>
+<ul>
+<li><strong>Metals</strong> are lustrous, <strong>malleable</strong>, <strong>ductile</strong>, good conductors of heat and electricity, and <strong>sonorous</strong>.</li>
+<li><strong>gold and silver</strong> are the most malleable and ductile metals; <strong>silver and copper</strong> are the best conductors; <strong>lead and mercury</strong> are poor conductors of heat;</li>
+<li><strong>mercury</strong> is liquid at room temperature; <strong>gallium</strong> and <strong>caesium</strong> melt on the palm;</li>
+<li><strong>sodium</strong> and <strong>potassium</strong> are so soft they can be cut with a knife and are kept under <strong>kerosene</strong> because they react violently with air and water.</li>
+<li><strong>Non-metals</strong>: exceptions include <strong>iodine</strong> (lustrous), <strong>diamond</strong> (a form of carbon, the hardest natural substance, with a high melting point) and <strong>graphite</strong> (another form of carbon, which conducts electricity).</li>
+<li><strong>Reactivity series</strong> (most to least reactive): potassium, sodium, calcium, magnesium, aluminium, zinc, iron, lead, <strong>[hydrogen]</strong>, copper, mercury, silver, gold.</li>
+<li><strong>Ionic compounds</strong> (formed by transfer of electrons) have high melting points, dissolve in water and conduct electricity when molten or dissolved.</li>
+<li><strong>Extraction of metals</strong>: metals low in the series (gold, silver) are found free; sulphide ores are <strong>roasted</strong> and carbonate ores <strong>calcined</strong> to oxides, then <strong>reduced</strong>; very reactive metals are obtained by <strong>electrolysis</strong>; impure copper is purified by <strong>electrolytic refining</strong>.</li>
+<li>the <strong>thermit reaction</strong> (iron oxide with aluminium) gives molten iron, used to <strong>join railway tracks</strong> and cracked machine parts.</li>
+<li><strong>Corrosion and its prevention</strong>: silver turns black (silver sulphide), copper turns green (basic copper carbonate), iron rusts; prevented by painting, oiling, greasing, <strong>galvanising</strong> (a coat of <strong>zinc</strong>), chrome plating, anodising and making <strong>alloys</strong>.</li>
+<li><strong>Alloys</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Alloy</th>
+<th>Made of</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Brass</td>
+<td>copper and zinc</td>
+</tr>
+<tr>
+<td>Bronze</td>
+<td>copper and tin</td>
+</tr>
+<tr>
+<td>Solder</td>
+<td>lead and tin (low melting point, for welding wires)</td>
+</tr>
+<tr>
+<td>Stainless steel</td>
+<td>iron with nickel and chromium (does not rust)</td>
+</tr>
+<tr>
+<td>Amalgam</td>
+<td>any alloy with <strong>mercury</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Pure gold is 24 carat</strong>; ornaments are usually <strong>22 carat</strong> (gold with copper or silver to make it harder).</li>
+<li>The <strong>iron pillar near the Qutub Minar</strong> in Delhi, more than 1,600 years old, has hardly rusted.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 3: धातु एवं अधातु</h2>
+<ul>
+<li><strong>धातुएँ</strong> चमकीली, <strong>आघातवर्ध्य</strong>, <strong>तन्य</strong>, ऊष्मा और विद्युत की अच्छी चालक, और <strong>ध्वानिक</strong> होती हैं।</li>
+<li><strong>सोना और चाँदी</strong> सबसे अधिक आघातवर्ध्य और तन्य धातुएँ हैं; <strong>चाँदी और ताँबा</strong> सबसे अच्छे चालक हैं; <strong>सीसा और पारा</strong> ऊष्मा के कुचालक हैं;</li>
+<li><strong>पारा</strong> कमरे के ताप पर द्रव है; <strong>गैलियम</strong> और <strong>सीज़ियम</strong> हथेली पर पिघल जाते हैं;</li>
+<li><strong>सोडियम</strong> और <strong>पोटैशियम</strong> इतने नरम हैं कि चाकू से कट जाते हैं, और वायु और जल से तीव्र अभिक्रिया के कारण <strong>केरोसिन</strong> में रखे जाते हैं।</li>
+<li><strong>अधातुएँ</strong>: अपवादों में <strong>आयोडीन</strong> (चमकीली), <strong>हीरा</strong> (कार्बन का एक रूप, सबसे कठोर प्राकृतिक पदार्थ, ऊँचे गलनांक वाला) और <strong>ग्रेफ़ाइट</strong> (कार्बन का एक अन्य रूप, जो विद्युत का चालक है) हैं।</li>
+<li><strong>सक्रियता श्रेणी</strong> (सबसे अधिक से सबसे कम सक्रिय): पोटैशियम, सोडियम, कैल्शियम, मैग्नीशियम, ऐलुमिनियम, ज़िंक, लोहा, सीसा, <strong>[हाइड्रोजन]</strong>, ताँबा, पारा, चाँदी, सोना।</li>
+<li><strong>आयनिक यौगिकों</strong> (इलेक्ट्रॉनों के स्थानांतरण से बने) के गलनांक ऊँचे होते हैं, वे जल में घुलते हैं और पिघली या घुली अवस्था में विद्युत का चालन करते हैं।</li>
+<li><strong>धातुओं का निष्कर्षण</strong>: श्रेणी में नीचे की धातुएँ (सोना, चाँदी) मुक्त अवस्था में मिलती हैं; सल्फ़ाइड अयस्कों का <strong>भर्जन</strong> और कार्बोनेट अयस्कों का <strong>निस्तापन</strong> करके ऑक्साइड बनाए जाते हैं, फिर <strong>अपचयन</strong> होता है; अत्यधिक सक्रिय धातुएँ <strong>विद्युत अपघटन</strong> से प्राप्त होती हैं; अशुद्ध ताँबे का शोधन <strong>विद्युत अपघटनी परिष्करण</strong> से होता है।</li>
+<li><strong>थर्मिट अभिक्रिया</strong> (आयरन ऑक्साइड के साथ ऐलुमिनियम) से पिघला लोहा मिलता है, जिससे <strong>रेल की पटरियाँ जोड़ी जाती हैं</strong> और मशीनों के टूटे भाग जोड़े जाते हैं।</li>
+<li><strong>संक्षारण और उसकी रोकथाम</strong>: चाँदी काली (सिल्वर सल्फ़ाइड), ताँबा हरा (क्षारीय कॉपर कार्बोनेट) हो जाता है, लोहे पर जंग लगता है; पेंट, तेल, ग्रीज़, <strong>यशदलेपन</strong> (<strong>ज़िंक</strong> की परत), क्रोमियम लेपन, ऐनोडीकरण और <strong>मिश्रातु</strong> बनाकर रोका जाता है।</li>
+<li><strong>मिश्रातु</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>मिश्रातु</th>
+<th>किससे बनी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>पीतल</td>
+<td>ताँबा और ज़िंक</td>
+</tr>
+<tr>
+<td>काँसा</td>
+<td>ताँबा और टिन</td>
+</tr>
+<tr>
+<td>सोल्डर (टाँका)</td>
+<td>सीसा और टिन (कम गलनांक, तारों को जोड़ने के लिए)</td>
+</tr>
+<tr>
+<td>स्टेनलेस स्टील</td>
+<td>लोहा, निकेल और क्रोमियम के साथ (जंग नहीं लगता)</td>
+</tr>
+<tr>
+<td>अमलगम (संरस)</td>
+<td><strong>पारे</strong> के साथ कोई भी मिश्रातु</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>शुद्ध सोना 24 कैरेट</strong> होता है; आभूषण प्रायः <strong>22 कैरेट</strong> के होते हैं (कठोर बनाने के लिए सोने में ताँबा या चाँदी)।</li>
+<li>दिल्ली में <strong>क़ुतुब मीनार के पास का लौह स्तंभ</strong>, 1,600 वर्ष से अधिक पुराना, लगभग जंग-मुक्त है।</li>
+</ul></div></section><div class="qz noprint" data-rk="sci-10-science#3"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch03.html" data-tid="sci-10-science-ch03"><span class="l-en">Take the chapter 3 quiz (8 questions)</span><span class="l-hi sub">अध्याय 3 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: Carbon and its Compounds</h2>
+<ul>
+<li>Carbon forms <strong>covalent bonds</strong> (sharing electrons) because it can neither easily gain nor lose four electrons.</li>
+<li><strong>Catenation</strong> (bonding with other carbon atoms in long chains, branches and rings) and <strong>tetravalency</strong> (valency of four) explain the huge number of carbon compounds.</li>
+<li><strong>Allotropes of carbon</strong>: <strong>diamond</strong> (each carbon bonded to four others in a rigid 3-D structure; hardest), <strong>graphite</strong> (layers of hexagons; smooth, slippery, conducts electricity) and <strong>fullerenes</strong> (C-60, called <strong>buckminsterfullerene</strong>, shaped like a football).</li>
+<li><strong>Hydrocarbons</strong>: <strong>saturated</strong> (single bonds; <strong>alkanes</strong> such as methane) and <strong>unsaturated</strong> (double or triple bonds; <strong>alkenes</strong> and <strong>alkynes</strong>).</li>
+<li>a <strong>homologous series</strong> is a family of compounds that differ by a CH₂ unit and have similar chemical properties;</li>
+<li><strong>functional groups</strong> (such as alcohol, aldehyde, ketone, carboxylic acid and halogens) give compounds their properties.</li>
+<li><strong>Combustion</strong>: saturated hydrocarbons burn with a clean blue flame; unsaturated ones give a yellow, sooty flame.</li>
+<li><strong>Hydrogenation</strong>: vegetable oils (unsaturated) are turned into <strong>vanaspati ghee</strong> (saturated) by adding hydrogen with a <strong>nickel</strong> catalyst; saturated fats are worse for health.</li>
+<li><strong>Ethanol</strong>: the active ingredient of alcoholic drinks; <strong>denatured alcohol</strong> has methanol and dyes added to stop drinking; it is also a fuel blended with petrol.</li>
+<li><strong>Ethanoic acid</strong> (acetic acid): a 5–8% solution in water is <strong>vinegar</strong>; pure ethanoic acid freezes in cold weather and is called <strong>glacial acetic acid</strong>.</li>
+<li><strong>esterification</strong>: acid + alcohol → a sweet-smelling <strong>ester</strong> (used in perfumes and flavours); <strong>saponification</strong>: ester + alkali → <strong>soap</strong>.</li>
+<li><strong>Soaps and detergents</strong>: soap molecules form <strong>micelles</strong>, trapping oily dirt in the centre; in <strong>hard water</strong> (with calcium and magnesium salts), soap forms an insoluble <strong>scum</strong>; <strong>detergents</strong> work in hard water as well.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>India achieved 20% ethanol blending in petrol (E20) in 2025, five years ahead of the original 2030 target.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 4: कार्बन एवं उसके यौगिक</h2>
+<ul>
+<li>कार्बन <strong>सहसंयोजक आबंध</strong> (इलेक्ट्रॉनों की साझेदारी) बनाता है क्योंकि वह चार इलेक्ट्रॉन आसानी से न ले सकता है न खो सकता है।</li>
+<li><strong>शृंखलन</strong> (अन्य कार्बन परमाणुओं से लंबी शृंखलाओं, शाखाओं और वलयों में आबंध) और <strong>चतुःसंयोजकता</strong> (संयोजकता चार) कार्बन यौगिकों की विशाल संख्या को समझाते हैं।</li>
+<li><strong>कार्बन के अपररूप</strong>: <strong>हीरा</strong> (हर कार्बन चार अन्य से दृढ़ त्रिविमीय संरचना में जुड़ा; सबसे कठोर), <strong>ग्रेफ़ाइट</strong> (षट्कोणों की परतें; चिकना, फिसलनदार, विद्युत चालक) और <strong>फ़ुलरीन</strong> (C-60, जिसे <strong>बकमिंस्टरफ़ुलरीन</strong> कहते हैं, फ़ुटबॉल के आकार का)।</li>
+<li><strong>हाइड्रोकार्बन</strong>: <strong>संतृप्त</strong> (एकल आबंध; मेथेन जैसे <strong>ऐल्केन</strong>) और <strong>असंतृप्त</strong> (द्वि या त्रि आबंध; <strong>ऐल्कीन</strong> और <strong>ऐल्काइन</strong>)।</li>
+<li><strong>समजातीय श्रेणी</strong> ऐसे यौगिकों का परिवार है जो CH₂ इकाई से भिन्न होते हैं और जिनके रासायनिक गुण समान होते हैं;</li>
+<li><strong>प्रकार्यात्मक समूह</strong> (जैसे ऐल्कोहॉल, ऐल्डिहाइड, कीटोन, कार्बोक्सिलिक अम्ल और हैलोजन) यौगिकों को उनके गुण देते हैं।</li>
+<li><strong>दहन</strong>: संतृप्त हाइड्रोकार्बन साफ़ नीली ज्वाला से जलते हैं; असंतृप्त पीली, कालिख वाली ज्वाला देते हैं।</li>
+<li><strong>हाइड्रोजनीकरण</strong>: <strong>निकेल</strong> उत्प्रेरक के साथ हाइड्रोजन मिलाकर वनस्पति तेलों (असंतृप्त) को <strong>वनस्पति घी</strong> (संतृप्त) में बदला जाता है; संतृप्त वसा स्वास्थ्य के लिए अधिक हानिकारक है।</li>
+<li><strong>एथेनॉल</strong>: मादक पेयों का सक्रिय घटक; <strong>विकृत ऐल्कोहॉल</strong> में पीने से रोकने के लिए मेथेनॉल और रंग मिलाए जाते हैं; यह पेट्रोल में मिलाया जाने वाला ईंधन भी है।</li>
+<li><strong>एथेनॉइक अम्ल</strong> (ऐसीटिक अम्ल): जल में इसका 5–8% विलयन <strong>सिरका</strong> है; शुद्ध एथेनॉइक अम्ल ठंड में जम जाता है और <strong>ग्लेशियल ऐसीटिक अम्ल</strong> कहलाता है।</li>
+<li><strong>एस्टरीकरण</strong>: अम्ल + ऐल्कोहॉल → मीठी गंध वाला <strong>एस्टर</strong> (इत्र और सुगंध में प्रयुक्त); <strong>साबुनीकरण</strong>: एस्टर + क्षार → <strong>साबुन</strong>।</li>
+<li><strong>साबुन और अपमार्जक</strong>: साबुन के अणु <strong>मिसेल</strong> बनाते हैं, जिनके केंद्र में तैलीय मैल फँस जाता है; <strong>कठोर जल</strong> (कैल्शियम और मैग्नीशियम लवणों वाला) में साबुन अघुलनशील <strong>झाग (स्कम)</strong> बनाता है; <strong>अपमार्जक</strong> कठोर जल में भी काम करते हैं।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>भारत ने 2025 में पेट्रोल में 20% एथेनॉल मिश्रण (E20) प्राप्त किया, 2030 के मूल लक्ष्य से पाँच वर्ष पहले।</p></div></div></section><div class="qz noprint" data-rk="sci-10-science#4"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch04.html" data-tid="sci-10-science-ch04"><span class="l-en">Take the chapter 4 quiz (8 questions)</span><span class="l-hi sub">अध्याय 4 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Chapter 5: Life Processes</h2>
+<ul>
+<li><strong>Nutrition</strong>:</li>
+<li><strong>autotrophic</strong>: green plants make food by <strong>photosynthesis</strong>, using sunlight, chlorophyll, carbon dioxide and water; gas exchange happens through <strong>stomata</strong>, opened and closed by <strong>guard cells</strong>;</li>
+<li><strong>heterotrophic</strong>: animals and fungi; <em>Amoeba</em> engulfs food, while parasites such as <em>Cuscuta</em> (amarbel), ticks and tapeworms get food from hosts.</li>
+<li><strong>Human digestion</strong>:</li>
+<li><strong>mouth</strong>: saliva contains <strong>salivary amylase</strong>, which breaks starch into sugar;</li>
+<li><strong>stomach</strong>: gastric glands release <strong>hydrochloric acid</strong> (acidic medium), <strong>pepsin</strong> (digests proteins) and <strong>mucus</strong> (protects the stomach lining);</li>
+<li><strong>small intestine</strong> (the longest part of the gut): <strong>bile</strong> from the <strong>liver</strong> makes the food alkaline and breaks fats into small globules; <strong>pancreatic juice</strong> contains <strong>trypsin</strong> (proteins) and <strong>lipase</strong> (fats); finger-like <strong>villi</strong> absorb digested food;</li>
+<li><strong>large intestine</strong>: absorbs water.</li>
+<li><strong>Respiration</strong>:</li>
+<li><strong>aerobic</strong> (with oxygen, in <strong>mitochondria</strong>): glucose → carbon dioxide + water + much energy;</li>
+<li><strong>anaerobic</strong> (without oxygen): in <strong>yeast</strong>, glucose → ethanol + carbon dioxide; in <strong>muscles</strong> during hard exercise, glucose → <strong>lactic acid</strong>, which causes <strong>cramps</strong>;</li>
+<li>energy is stored as <strong>ATP</strong>; in the lungs, exchange of gases happens in the <strong>alveoli</strong>; <strong>haemoglobin</strong> in red blood cells carries oxygen.</li>
+<li><strong>Transport in humans</strong>:</li>
+<li>the human heart has <strong>four chambers</strong>; oxygen-rich and oxygen-poor blood do not mix, giving <strong>double circulation</strong> (also in birds; amphibians and many reptiles have three chambers, fish two);</li>
+<li>normal blood pressure is about <strong>120/80 mm Hg</strong>, measured with a <strong>sphygmomanometer</strong>; high blood pressure is <strong>hypertension</strong>;</li>
+<li><strong>platelets</strong> help blood clot; <strong>lymph</strong> carries digested fats and drains excess fluid back into the blood.</li>
+<li><strong>Transport in plants</strong>: <strong>xylem</strong> carries water and minerals up from the roots; <strong>phloem</strong> carries food (<strong>translocation</strong>); <strong>transpiration</strong> (loss of water through leaves) helps pull water up and regulates temperature.</li>
+<li><strong>Excretion</strong>: the <strong>nephron</strong> is the filtration unit of the <strong>kidney</strong>; when kidneys fail, an <strong>artificial kidney</strong> (<strong>haemodialysis</strong>) filters the blood; plants get rid of wastes as resins and gums in old xylem, and by shedding leaves.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 5: जैव प्रक्रम</h2>
+<ul>
+<li><strong>पोषण</strong>:</li>
+<li><strong>स्वपोषी</strong>: हरे पौधे सूर्य के प्रकाश, क्लोरोफ़िल, कार्बन डाइऑक्साइड और जल से <strong>प्रकाश संश्लेषण</strong> द्वारा भोजन बनाते हैं; गैसों का आदान-प्रदान <strong>रंध्रों</strong> से होता है, जिन्हें <strong>द्वार कोशिकाएँ</strong> खोलती और बंद करती हैं;</li>
+<li><strong>विषमपोषी</strong>: जंतु और कवक; <em>अमीबा</em> भोजन को निगलता है, जबकि <em>कस्कुटा</em> (अमरबेल), जूँ और फ़ीताकृमि जैसे परजीवी परपोषियों से भोजन लेते हैं।</li>
+<li><strong>मानव पाचन</strong>:</li>
+<li><strong>मुँह</strong>: लार में <strong>लार एमिलेस</strong> होता है, जो मंड को शर्करा में तोड़ता है;</li>
+<li><strong>आमाशय</strong>: जठर ग्रंथियाँ <strong>हाइड्रोक्लोरिक अम्ल</strong> (अम्लीय माध्यम), <strong>पेप्सिन</strong> (प्रोटीन पचाता है) और <strong>श्लेष्मा</strong> (आमाशय के आस्तर की रक्षा) छोड़ती हैं;</li>
+<li><strong>क्षुद्रांत्र</strong> (आहार नाल का सबसे लंबा भाग): <strong>यकृत</strong> से आया <strong>पित्त</strong> भोजन को क्षारीय बनाता और वसा को छोटी गोलिकाओं में तोड़ता है; <strong>अग्न्याशयिक रस</strong> में <strong>ट्रिप्सिन</strong> (प्रोटीन) और <strong>लाइपेज़</strong> (वसा) होते हैं; उँगली जैसे <strong>दीर्घरोम</strong> पचा भोजन अवशोषित करते हैं;</li>
+<li><strong>बृहदांत्र</strong>: जल अवशोषित करता है।</li>
+<li><strong>श्वसन</strong>:</li>
+<li><strong>वायवीय</strong> (ऑक्सीजन के साथ, <strong>माइटोकॉन्ड्रिया</strong> में): ग्लूकोज़ → कार्बन डाइऑक्साइड + जल + बहुत ऊर्जा;</li>
+<li><strong>अवायवीय</strong> (ऑक्सीजन के बिना): <strong>यीस्ट</strong> में ग्लूकोज़ → एथेनॉल + कार्बन डाइऑक्साइड; कठिन व्यायाम में <strong>पेशियों</strong> में ग्लूकोज़ → <strong>लैक्टिक अम्ल</strong>, जिससे <strong>क्रैम्प</strong> होते हैं;</li>
+<li>ऊर्जा <strong>ATP</strong> के रूप में संचित होती है; फेफड़ों में गैसों का विनिमय <strong>कूपिकाओं</strong> में होता है; लाल रक्त कोशिकाओं का <strong>हीमोग्लोबिन</strong> ऑक्सीजन ले जाता है।</li>
+<li><strong>मनुष्य में परिवहन</strong>:</li>
+<li>मानव हृदय में <strong>चार कोष्ठ</strong> होते हैं; ऑक्सीजनित और विऑक्सीजनित रक्त नहीं मिलते, जिससे <strong>दोहरा परिसंचरण</strong> होता है (पक्षियों में भी; उभयचरों और कई सरीसृपों में तीन कोष्ठ, मछलियों में दो);</li>
+<li>सामान्य रक्तदाब लगभग <strong>120/80 mm Hg</strong> है, जिसे <strong>स्फ़ाइग्मोमैनोमीटर</strong> से मापा जाता है; उच्च रक्तदाब <strong>अति तनाव (हाइपरटेंशन)</strong> है;</li>
+<li><strong>प्लेटलेट्स</strong> रक्त का थक्का बनाने में मदद करते हैं; <strong>लसीका</strong> पची वसा ले जाती है और अतिरिक्त द्रव को रक्त में लौटाती है।</li>
+<li><strong>पौधों में परिवहन</strong>: <strong>जाइलम</strong> जड़ों से जल और खनिज ऊपर ले जाता है; <strong>फ़्लोएम</strong> भोजन ले जाता है (<strong>स्थानांतरण</strong>); <strong>वाष्पोत्सर्जन</strong> (पत्तियों से जल की हानि) जल को ऊपर खींचने और ताप नियंत्रण में मदद करता है।</li>
+<li><strong>उत्सर्जन</strong>: <strong>वृक्क</strong> की निस्यंदन इकाई <strong>वृक्काणु (नेफ़्रॉन)</strong> है; वृक्क के काम न करने पर <strong>कृत्रिम वृक्क</strong> (<strong>अपोहन / हीमोडायलिसिस</strong>) रक्त का निस्यंदन करता है; पौधे पुराने जाइलम में रेज़िन और गोंद के रूप में और पत्तियाँ गिराकर अपशिष्ट से छुटकारा पाते हैं।</li>
+</ul></div></section><div class="qz noprint" data-rk="sci-10-science#5"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch05.html" data-tid="sci-10-science-ch05"><span class="l-en">Take the chapter 5 quiz (8 questions)</span><span class="l-hi sub">अध्याय 5 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch05-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s5"><div class="l-en"><h2>Chapter 6: Control and Coordination</h2>
+<ul>
+<li><strong>Nervous system</strong>: the <strong>neuron</strong> carries messages as electrical impulses; the gap between neurons is a <strong>synapse</strong>, crossed by chemicals.</li>
+<li><strong>Reflex action</strong>: a quick automatic response (like pulling the hand from a flame) through a <strong>reflex arc</strong> in the <strong>spinal cord</strong>, without waiting for the brain.</li>
+<li><strong>Brain</strong>:</li>
+<li><strong>forebrain</strong>: thinking, and centres for hearing, smell, sight and hunger;</li>
+<li><strong>midbrain</strong> and <strong>hindbrain</strong> (the <strong>pons</strong>, <strong>medulla</strong> and <strong>cerebellum</strong>) control involuntary actions;</li>
+<li>the <strong>medulla</strong> controls blood pressure, salivation and vomiting; the <strong>cerebellum</strong> controls <strong>posture and balance</strong> (walking in a straight line, riding a bicycle);</li>
+<li>the brain is protected by the skull and fluid; the spinal cord by the vertebral column.</li>
+<li><strong>Movement in plants</strong>:</li>
+<li><strong>touch-me-not</strong> (<em>Mimosa</em>) leaves fold on touch through changes in water content of cells, without growth;</li>
+<li><strong>tropisms</strong> (growth movements): <strong>phototropism</strong> (shoots bend towards light), <strong>geotropism</strong> (roots grow down), <strong>hydrotropism</strong> (towards water) and <strong>chemotropism</strong> (pollen tubes grow towards ovules).</li>
+<li><strong>Plant hormones</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Hormone</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Auxin</strong></td>
+<td>made at shoot tips; makes cells on the shaded side grow longer, so the shoot bends towards light</td>
+</tr>
+<tr>
+<td><strong>Gibberellins</strong></td>
+<td>help the growth of the stem</td>
+</tr>
+<tr>
+<td><strong>Cytokinins</strong></td>
+<td>promote cell division; found in fruits and seeds</td>
+</tr>
+<tr>
+<td><strong>Abscisic acid</strong></td>
+<td>inhibits growth; causes wilting of leaves</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Animal hormones (endocrine glands)</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Gland</th>
+<th>Hormone</th>
+<th>Role and disorders</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thyroid</td>
+<td><strong>thyroxin</strong> (needs <strong>iodine</strong>)</td>
+<td>controls metabolism; lack of iodine causes <strong>goitre</strong> (swollen neck), hence <strong>iodised salt</strong></td>
+</tr>
+<tr>
+<td>Pituitary</td>
+<td><strong>growth hormone</strong></td>
+<td>too little in childhood causes <strong>dwarfism</strong>, too much <strong>gigantism</strong></td>
+</tr>
+<tr>
+<td>Pancreas</td>
+<td><strong>insulin</strong></td>
+<td>controls blood sugar; lack of it causes <strong>diabetes</strong></td>
+</tr>
+<tr>
+<td>Adrenal</td>
+<td><strong>adrenaline</strong></td>
+<td>prepares the body for emergencies ("fight or flight"): faster heartbeat and breathing</td>
+</tr>
+<tr>
+<td>Testes / ovaries</td>
+<td><strong>testosterone</strong> / <strong>oestrogen</strong></td>
+<td>changes at puberty</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Hormone levels are controlled by <strong>feedback mechanisms</strong> (for example, rising blood sugar makes the pancreas release more insulin).</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 6: नियंत्रण एवं समन्वय</h2>
+<ul>
+<li><strong>तंत्रिका तंत्र</strong>: <strong>तंत्रिका कोशिका (न्यूरॉन)</strong> संदेशों को विद्युत आवेगों के रूप में ले जाती है; न्यूरॉनों के बीच का अंतराल <strong>सिनेप्स (अंतर्ग्रथन)</strong> है, जिसे रसायन पार करते हैं।</li>
+<li><strong>प्रतिवर्ती क्रिया</strong>: एक त्वरित स्वचालित अनुक्रिया (जैसे लौ से हाथ खींचना), <strong>मेरुरज्जु</strong> में <strong>प्रतिवर्ती चाप</strong> द्वारा, मस्तिष्क की प्रतीक्षा किए बिना।</li>
+<li><strong>मस्तिष्क</strong>:</li>
+<li><strong>अग्रमस्तिष्क</strong>: सोचना, और सुनने, सूँघने, देखने और भूख के केंद्र;</li>
+<li><strong>मध्यमस्तिष्क</strong> और <strong>पश्चमस्तिष्क</strong> (<strong>पोंस</strong>, <strong>मेडुला</strong> और <strong>अनुमस्तिष्क</strong>) अनैच्छिक क्रियाएँ नियंत्रित करते हैं;</li>
+<li><strong>मेडुला</strong> रक्तदाब, लार आना और वमन नियंत्रित करता है; <strong>अनुमस्तिष्क</strong> <strong>शरीर की स्थिति और संतुलन</strong> नियंत्रित करता है (सीधी रेखा में चलना, साइकिल चलाना);</li>
+<li>मस्तिष्क की रक्षा खोपड़ी और द्रव करते हैं; मेरुरज्जु की कशेरुक दंड।</li>
+<li><strong>पौधों में गति</strong>:</li>
+<li><strong>छुई-मुई</strong> (<em>माइमोसा</em>) की पत्तियाँ छूने पर कोशिकाओं में जल की मात्रा बदलने से मुड़ जाती हैं, वृद्धि के बिना;</li>
+<li><strong>अनुवर्तन</strong> (वृद्धि गतियाँ): <strong>प्रकाशानुवर्तन</strong> (प्ररोह प्रकाश की ओर मुड़ते हैं), <strong>गुरुत्वानुवर्तन</strong> (जड़ें नीचे बढ़ती हैं), <strong>जलानुवर्तन</strong> (जल की ओर) और <strong>रसायनानुवर्तन</strong> (पराग नलिकाएँ बीजांडों की ओर बढ़ती हैं)।</li>
+<li><strong>पादप हॉर्मोन</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>हॉर्मोन</th>
+<th>भूमिका</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ऑक्सिन</strong></td>
+<td>प्ररोह के शीर्ष पर बनता है; छाया वाली ओर की कोशिकाओं को लंबा करता है, जिससे प्ररोह प्रकाश की ओर मुड़ता है</td>
+</tr>
+<tr>
+<td><strong>जिब्बेरेलिन</strong></td>
+<td>तने की वृद्धि में मदद करते हैं</td>
+</tr>
+<tr>
+<td><strong>साइटोकाइनिन</strong></td>
+<td>कोशिका विभाजन को बढ़ावा देते हैं; फलों और बीजों में मिलते हैं</td>
+</tr>
+<tr>
+<td><strong>ऐब्सिसिक अम्ल</strong></td>
+<td>वृद्धि रोकता है; पत्तियों का मुरझाना</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>जंतु हॉर्मोन (अंतःस्रावी ग्रंथियाँ)</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>ग्रंथि</th>
+<th>हॉर्मोन</th>
+<th>भूमिका और विकार</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>अवटु (थायरॉइड)</td>
+<td><strong>थायरॉक्सिन</strong> (<strong>आयोडीन</strong> चाहिए)</td>
+<td>उपापचय नियंत्रित करता है; आयोडीन की कमी से <strong>घेंघा (गॉयटर)</strong> (सूजी गर्दन), इसलिए <strong>आयोडीन युक्त नमक</strong></td>
+</tr>
+<tr>
+<td>पीयूष (पिट्यूटरी)</td>
+<td><strong>वृद्धि हॉर्मोन</strong></td>
+<td>बचपन में कमी से <strong>बौनापन</strong>, अधिकता से <strong>अतिकायता</strong></td>
+</tr>
+<tr>
+<td>अग्न्याशय</td>
+<td><strong>इंसुलिन</strong></td>
+<td>रक्त शर्करा नियंत्रित करता है; इसकी कमी से <strong>मधुमेह</strong></td>
+</tr>
+<tr>
+<td>अधिवृक्क</td>
+<td><strong>एड्रीनलिन</strong></td>
+<td>शरीर को आपात स्थिति के लिए तैयार करता है ("लड़ो या भागो"): तेज़ धड़कन और श्वास</td>
+</tr>
+<tr>
+<td>वृषण / अंडाशय</td>
+<td><strong>टेस्टोस्टेरॉन</strong> / <strong>एस्ट्रोजन</strong></td>
+<td>यौवनारंभ के बदलाव</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>हॉर्मोन का स्तर <strong>पुनर्भरण (फ़ीडबैक) क्रियाविधि</strong> से नियंत्रित होता है (जैसे रक्त शर्करा बढ़ने पर अग्न्याशय अधिक इंसुलिन छोड़ता है)।</li>
+</ul></div></section><div class="qz noprint" data-rk="sci-10-science#6"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch06.html" data-tid="sci-10-science-ch06"><span class="l-en">Take the chapter 6 quiz (8 questions)</span><span class="l-hi sub">अध्याय 6 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch06-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s6"><div class="l-en"><h2>Chapter 7: How do Organisms Reproduce?</h2>
+<ul>
+<li>Reproduction involves <strong>copying DNA</strong>; small errors create <strong>variations</strong>, which help species survive changes in the environment.</li>
+<li><strong>Asexual reproduction</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mode</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Binary fission</td>
+<td><em>Amoeba</em>; <em>Leishmania</em> (causes <strong>kala-azar</strong>) splits along a definite plane</td>
+</tr>
+<tr>
+<td>Multiple fission</td>
+<td><em>Plasmodium</em> (malaria parasite)</td>
+</tr>
+<tr>
+<td>Fragmentation</td>
+<td><em>Spirogyra</em> (an alga)</td>
+</tr>
+<tr>
+<td>Regeneration</td>
+<td><em>Planaria</em> and <em>Hydra</em> grow whole bodies from pieces</td>
+</tr>
+<tr>
+<td>Budding</td>
+<td><em>Hydra</em>, yeast</td>
+</tr>
+<tr>
+<td>Vegetative propagation</td>
+<td><em>Bryophyllum</em> buds on leaf margins; banana, orange, rose and jasmine by layering or grafting; sugarcane, grapes</td>
+</tr>
+<tr>
+<td>Spore formation</td>
+<td>bread mould <em>Rhizopus</em></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Vegetative propagation</strong> gives plants identical to the parent and grows plants (such as banana, orange, rose and jasmine) that have lost the ability to make seeds.</li>
+<li><strong>Sexual reproduction in flowering plants</strong>: <strong>stamen</strong> (male: anther and filament) and <strong>pistil</strong> (female: stigma, style and ovary); <strong>pollination</strong> (self or cross, by wind, water or animals); the <strong>pollen tube</strong> grows to the ovule for <strong>fertilisation</strong>; the ovule becomes the seed and the ovary the fruit.</li>
+<li><strong>Human reproduction</strong>:</li>
+<li><strong>puberty</strong> brings changes such as hair growth, voice changes, breast development and menstruation;</li>
+<li><strong>male</strong>: <strong>testes</strong> make sperm and <strong>testosterone</strong>; they lie outside the abdomen in the <strong>scrotum</strong> because sperm need a lower temperature;</li>
+<li><strong>female</strong>: <strong>ovaries</strong> release one egg a month and make <strong>oestrogen</strong> and progesterone; fertilisation takes place in the <strong>fallopian tube (oviduct)</strong>; the embryo implants in the <strong>uterus</strong>, and the <strong>placenta</strong> supplies food and oxygen;</li>
+<li>if the egg is not fertilised, the uterine lining breaks down as <strong>menstruation</strong>, about every month.</li>
+<li><strong>Reproductive health</strong>: contraception (barrier methods, oral pills, copper-T, surgery), prevention of sexually transmitted diseases (gonorrhoea, syphilis, <strong>HIV-AIDS</strong>), and the ban on <strong>sex determination</strong> to stop <strong>female foeticide</strong>.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 7: जीव जनन कैसे करते हैं?</h2>
+<ul>
+<li>जनन में <strong>DNA की प्रतिकृति</strong> बनती है; छोटी त्रुटियाँ <strong>विभिन्नताएँ</strong> लाती हैं, जो पर्यावरण के बदलावों में जातियों को बचे रहने में मदद करती हैं।</li>
+<li><strong>अलैंगिक जनन</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>विधि</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>द्विखंडन</td>
+<td><em>अमीबा</em>; <em>लेस्मानिया</em> (<strong>काला-अज़ार</strong> का कारक) एक निश्चित तल में विभाजित होता है</td>
+</tr>
+<tr>
+<td>बहुखंडन</td>
+<td><em>प्लाज़्मोडियम</em> (मलेरिया परजीवी)</td>
+</tr>
+<tr>
+<td>खंडन</td>
+<td><em>स्पाइरोगाइरा</em> (एक शैवाल)</td>
+</tr>
+<tr>
+<td>पुनरुद्भवन</td>
+<td><em>प्लेनेरिया</em> और <em>हाइड्रा</em> टुकड़ों से पूरा शरीर बना लेते हैं</td>
+</tr>
+<tr>
+<td>मुकुलन</td>
+<td><em>हाइड्रा</em>, यीस्ट</td>
+</tr>
+<tr>
+<td>कायिक प्रवर्धन</td>
+<td>पत्ती के किनारों पर <em>ब्रायोफ़िलम</em> की कलियाँ; केला, संतरा, गुलाब और चमेली दाब-लेयरिंग या रोपण से; गन्ना, अंगूर</td>
+</tr>
+<tr>
+<td>बीजाणु समासंघ</td>
+<td>ब्रेड का फफूँद <em>राइज़ोपस</em></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>कायिक प्रवर्धन</strong> जनक जैसे ही पौधे देता है और उन पौधों (जैसे केला, संतरा, गुलाब और चमेली) को उगाता है जो बीज बनाने की क्षमता खो चुके हैं।</li>
+<li><strong>पुष्पी पौधों में लैंगिक जनन</strong>: <strong>पुंकेसर</strong> (नर: परागकोश और तंतु) और <strong>स्त्रीकेसर</strong> (मादा: वर्तिकाग्र, वर्तिका और अंडाशय); <strong>परागण</strong> (स्व या पर, वायु, जल या जंतुओं द्वारा); <strong>निषेचन</strong> के लिए <strong>पराग नलिका</strong> बीजांड तक बढ़ती है; बीजांड बीज और अंडाशय फल बनता है।</li>
+<li><strong>मानव जनन</strong>:</li>
+<li><strong>यौवनारंभ</strong> में बालों की वृद्धि, आवाज़ में बदलाव, स्तनों का विकास और रजोधर्म जैसे बदलाव आते हैं;</li>
+<li><strong>नर</strong>: <strong>वृषण</strong> शुक्राणु और <strong>टेस्टोस्टेरॉन</strong> बनाते हैं; वे उदर गुहा के बाहर <strong>वृषण कोष</strong> में होते हैं क्योंकि शुक्राणुओं को कम ताप चाहिए;</li>
+<li><strong>मादा</strong>: <strong>अंडाशय</strong> हर महीने एक अंडाणु छोड़ते हैं और <strong>एस्ट्रोजन</strong> और प्रोजेस्टेरॉन बनाते हैं; निषेचन <strong>अंडवाहिनी (फ़ैलोपियन नलिका)</strong> में होता है; भ्रूण <strong>गर्भाशय</strong> में रोपित होता है, और <strong>प्लेसेंटा</strong> भोजन और ऑक्सीजन देता है;</li>
+<li>अंडाणु निषेचित न होने पर गर्भाशय का आस्तर लगभग हर महीने <strong>रजोधर्म</strong> के रूप में टूटकर निकलता है।</li>
+<li><strong>जनन स्वास्थ्य</strong>: गर्भनिरोध (रोधिका विधियाँ, मुखीय गोलियाँ, कॉपर-T, शल्यक्रिया), यौन संचारित रोगों (गोनोरिया, सिफ़लिस, <strong>HIV-AIDS</strong>) की रोकथाम, और <strong>कन्या भ्रूण हत्या</strong> रोकने के लिए <strong>लिंग निर्धारण</strong> पर प्रतिबंध।</li>
+</ul></div></section><div class="qz noprint" data-rk="sci-10-science#7"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch07.html" data-tid="sci-10-science-ch07"><span class="l-en">Take the chapter 7 quiz (8 questions)</span><span class="l-hi sub">अध्याय 7 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch07-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s7"><div class="l-en"><h2>Chapter 8: Heredity</h2>
+<ul>
+<li><strong>Heredity</strong> is the passing of traits from parents to offspring; sexual reproduction creates more <strong>variation</strong> than asexual reproduction.</li>
+<li><strong>Gregor Mendel</strong>, an Austrian monk, worked out the basic rules of inheritance from experiments on the <strong>garden pea</strong>.</li>
+<li><strong>monohybrid cross</strong>: crossing tall (TT) with short (tt) plants gave an F1 generation in which <strong>all were tall</strong>; selfing the F1 gave an F2 generation of tall and short plants in a <strong>3 : 1</strong> ratio;</li>
+<li>so traits are controlled by pairs of factors (now called <strong>genes</strong>); one form (<strong>dominant</strong>) can hide the other (<strong>recessive</strong>);</li>
+<li><strong>dihybrid cross</strong> (two traits, such as seed shape and colour) gave a <strong>9 : 3 : 3 : 1</strong> ratio in F2, showing that traits are inherited <strong>independently</strong>.</li>
+<li>Genes are segments of <strong>DNA</strong> that carry information to make <strong>proteins</strong>; they lie on <strong>chromosomes</strong>.</li>
+<li><strong>Sex determination</strong>:</li>
+<li>in some reptiles, the <strong>temperature</strong> at which eggs are incubated decides the sex; some animals, like snails, can change sex;</li>
+<li>in <strong>humans</strong>, women have two <strong>X</strong> chromosomes (XX) and men have one X and one <strong>Y</strong> (XY); a child who inherits an X from the father is a girl, and one who inherits a Y is a boy, so the <strong>father's chromosome decides the sex</strong> of the child.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>The father's sperm (X or Y) decides the sex of a child. Mendel's ratios: 3 : 1 for one trait, 9 : 3 : 3 : 1 for two.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 8: आनुवंशिकता</h2>
+<ul>
+<li><strong>आनुवंशिकता</strong> जनकों से संतति में लक्षणों का जाना है; अलैंगिक जनन की तुलना में लैंगिक जनन अधिक <strong>विभिन्नता</strong> लाता है।</li>
+<li>ऑस्ट्रियाई भिक्षु <strong>ग्रेगर मेंडल</strong> ने <strong>उद्यान मटर</strong> पर प्रयोगों से वंशागति के मूल नियम खोजे।</li>
+<li><strong>एकसंकर संकरण</strong>: लंबे (TT) और बौने (tt) पौधों के संकरण से F1 पीढ़ी में <strong>सभी लंबे</strong> हुए; F1 के स्वपरागण से F2 पीढ़ी में लंबे और बौने पौधे <strong>3 : 1</strong> के अनुपात में हुए;</li>
+<li>अतः लक्षण कारकों के युग्मों (अब <strong>जीन</strong> कहलाते हैं) से नियंत्रित होते हैं; एक रूप (<strong>प्रभावी</strong>) दूसरे (<strong>अप्रभावी</strong>) को छिपा सकता है;</li>
+<li><strong>द्विसंकर संकरण</strong> (दो लक्षण, जैसे बीज का आकार और रंग) से F2 में <strong>9 : 3 : 3 : 1</strong> का अनुपात मिला, जिससे पता चला कि लक्षण <strong>स्वतंत्र</strong> रूप से वंशागत होते हैं।</li>
+<li>जीन <strong>DNA</strong> के खंड हैं जो <strong>प्रोटीन</strong> बनाने की सूचना रखते हैं; वे <strong>गुणसूत्रों</strong> पर होते हैं।</li>
+<li><strong>लिंग निर्धारण</strong>:</li>
+<li>कुछ सरीसृपों में अंडों को सेने का <strong>ताप</strong> लिंग तय करता है; घोंघे जैसे कुछ जंतु लिंग बदल सकते हैं;</li>
+<li><strong>मनुष्यों</strong> में स्त्रियों में दो <strong>X</strong> गुणसूत्र (XX) और पुरुषों में एक X और एक <strong>Y</strong> (XY) होते हैं; पिता से X पाने वाली संतान लड़की और Y पाने वाली लड़का होती है, अतः <strong>पिता का गुणसूत्र संतान का लिंग तय करता है</strong>।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>पिता का शुक्राणु (X या Y) संतान का लिंग तय करता है। मेंडल के अनुपात: एक लक्षण के लिए 3 : 1, दो के लिए 9 : 3 : 3 : 1।</p></div></div></section><div class="qz noprint" data-rk="sci-10-science#8"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch08.html" data-tid="sci-10-science-ch08"><span class="l-en">Take the chapter 8 quiz (8 questions)</span><span class="l-hi sub">अध्याय 8 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch08-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s8"><div class="l-en"><h2>Chapter 9: Light: Reflection and Refraction</h2>
+<ul>
+<li><strong>Laws of reflection</strong>: the angle of incidence equals the angle of reflection, and both rays and the normal lie in the same plane.</li>
+<li><strong>Spherical mirrors</strong>:</li>
+<li><strong>concave</strong> (converging) mirrors: used in <strong>torches</strong>, <strong>vehicle headlights</strong>, <strong>shaving mirrors</strong>, by <strong>dentists</strong> to see large images of teeth, and in <strong>solar furnaces</strong>;</li>
+<li><strong>convex</strong> (diverging) mirrors always give an erect, smaller image with a <strong>wider field of view</strong>, so they are used as <strong>rear-view mirrors</strong> in vehicles;</li>
+<li><strong>mirror formula</strong>: 1/v + 1/u = 1/f; focal length is half the radius of curvature.</li>
+<li><strong>Refraction</strong>: light bends when it passes from one medium to another because its speed changes.</li>
+<li>light travels at <strong>3 × 10⁸ m/s</strong> in vacuum; the <strong>refractive index</strong> of a medium is the ratio of the speed of light in vacuum to that in the medium;</li>
+<li><strong>diamond</strong> has the highest refractive index among common materials (about <strong>2.42</strong>); water is about 1.33 and glass about 1.5.</li>
+<li><strong>Lenses</strong>: <strong>convex</strong> lenses converge light; <strong>concave</strong> lenses diverge it; <strong>lens formula</strong>: 1/v − 1/u = 1/f.</li>
+<li><strong>Power of a lens</strong> P = 1/f (f in metres), measured in <strong>dioptres (D)</strong>; convex lenses have <strong>positive</strong> power and concave lenses <strong>negative</strong> power; powers of lenses in contact add up.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 9: प्रकाश: परावर्तन तथा अपवर्तन</h2>
+<ul>
+<li><strong>परावर्तन के नियम</strong>: आपतन कोण परावर्तन कोण के बराबर होता है, और दोनों किरणें और अभिलंब एक ही तल में होते हैं।</li>
+<li><strong>गोलीय दर्पण</strong>:</li>
+<li><strong>अवतल</strong> (अभिसारी) दर्पण: <strong>टॉर्च</strong>, <strong>वाहनों की हेडलाइट</strong>, <strong>हजामत के दर्पण</strong> में, <strong>दंत चिकित्सकों</strong> द्वारा दाँतों के बड़े प्रतिबिंब देखने में, और <strong>सौर भट्ठियों</strong> में प्रयुक्त;</li>
+<li><strong>उत्तल</strong> (अपसारी) दर्पण सदा सीधा, छोटा प्रतिबिंब <strong>विस्तृत दृष्टि क्षेत्र</strong> के साथ देते हैं, इसलिए वाहनों में <strong>पश्च-दृश्य दर्पण</strong> के रूप में प्रयुक्त होते हैं;</li>
+<li><strong>दर्पण सूत्र</strong>: 1/v + 1/u = 1/f; फ़ोकस दूरी वक्रता त्रिज्या की आधी होती है।</li>
+<li><strong>अपवर्तन</strong>: एक माध्यम से दूसरे में जाने पर प्रकाश मुड़ता है क्योंकि उसकी चाल बदलती है।</li>
+<li>निर्वात में प्रकाश की चाल <strong>3 × 10⁸ m/s</strong> है; किसी माध्यम का <strong>अपवर्तनांक</strong> निर्वात में प्रकाश की चाल और उस माध्यम में चाल का अनुपात है;</li>
+<li>सामान्य पदार्थों में <strong>हीरे</strong> का अपवर्तनांक सबसे अधिक (लगभग <strong>2.42</strong>) है; जल का लगभग 1.33 और काँच का लगभग 1.5।</li>
+<li><strong>लेंस</strong>: <strong>उत्तल</strong> लेंस प्रकाश को अभिसारित और <strong>अवतल</strong> लेंस अपसारित करते हैं; <strong>लेंस सूत्र</strong>: 1/v − 1/u = 1/f।</li>
+<li><strong>लेंस की क्षमता</strong> P = 1/f (f मीटर में), <strong>डाइऑप्टर (D)</strong> में मापी जाती है; उत्तल लेंस की क्षमता <strong>धनात्मक</strong> और अवतल की <strong>ऋणात्मक</strong> होती है; संपर्क में रखे लेंसों की क्षमताएँ जुड़ जाती हैं।</li>
+</ul></div></section><div class="qz noprint" data-rk="sci-10-science#9"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch09.html" data-tid="sci-10-science-ch09"><span class="l-en">Take the chapter 9 quiz (8 questions)</span><span class="l-hi sub">अध्याय 9 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch09-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s9"><div class="l-en"><h2>Chapter 10: The Human Eye and the Colourful World</h2>
+<ul>
+<li><strong>Parts of the eye</strong>: <strong>cornea</strong> (most refraction happens here), <strong>iris</strong> (controls the size of the <strong>pupil</strong>), the <strong>eye lens</strong> (its focal length is changed by <strong>ciliary muscles</strong>) and the <strong>retina</strong> (light-sensitive screen; signals go to the brain through the optic nerve).</li>
+<li><strong>Power of accommodation</strong>: the eye can focus on near and far objects; the <strong>near point</strong> of a normal eye is about <strong>25 cm</strong> and the <strong>far point</strong> is at <strong>infinity</strong>.</li>
+<li><strong>Defects of vision</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Defect</th>
+<th>Problem</th>
+<th>Correction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Myopia</strong> (near-sightedness)</td>
+<td>cannot see distant objects clearly; image forms in front of the retina</td>
+<td><strong>concave</strong> lens</td>
+</tr>
+<tr>
+<td><strong>Hypermetropia</strong> (far-sightedness)</td>
+<td>cannot see nearby objects clearly; image forms behind the retina</td>
+<td><strong>convex</strong> lens</td>
+</tr>
+<tr>
+<td><strong>Presbyopia</strong></td>
+<td>with age, ciliary muscles weaken and the near point recedes</td>
+<td>often <strong>bifocal</strong> lenses</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Cataract</strong>: the lens becomes milky and cloudy; corrected by surgery.</li>
+<li><strong>Dispersion</strong>: a glass <strong>prism</strong> splits white light into seven colours (<strong>VIBGYOR</strong>); <strong>Isaac Newton</strong> first used a prism to obtain the spectrum of sunlight; <strong>red</strong> bends the least and <strong>violet</strong> the most.</li>
+<li><strong>Rainbow</strong>: formed by <strong>dispersion</strong>, <strong>refraction</strong> and <strong>internal reflection</strong> of sunlight in raindrops; it appears in the sky <strong>opposite the sun</strong>.</li>
+<li><strong>Atmospheric refraction</strong>:</li>
+<li><strong>stars twinkle</strong> because their light is refracted by changing layers of air; <strong>planets do not twinkle</strong> because they are closer and act as extended sources;</li>
+<li>the sun is visible about <strong>2 minutes before</strong> actual sunrise and <strong>2 minutes after</strong> actual sunset.</li>
+<li><strong>Scattering of light</strong>:</li>
+<li>the <strong>Tyndall effect</strong>: a beam of light becomes visible through smoke, dust or mist;</li>
+<li>the <strong>sky is blue</strong> because air molecules scatter shorter (blue) wavelengths more; at very high altitudes the sky looks <strong>dark</strong>;</li>
+<li><strong>danger signals are red</strong> because red light is scattered least and can be seen from far away;</li>
+<li>the sun looks <strong>reddish at sunrise and sunset</strong> because its light travels through more air, and most blue light is scattered away.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Classic pairs: blue sky and red sunsets (scattering), twinkling stars (atmospheric refraction), rainbows (dispersion, refraction and internal reflection), myopia with a concave lens and hypermetropia with a convex lens.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 10: मानव नेत्र तथा रंगबिरंगा संसार</h2>
+<ul>
+<li><strong>नेत्र के भाग</strong>: <strong>कॉर्निया</strong> (अधिकांश अपवर्तन यहीं होता है), <strong>परितारिका</strong> (<strong>पुतली</strong> का आकार नियंत्रित करती है), <strong>नेत्र लेंस</strong> (इसकी फ़ोकस दूरी <strong>पक्ष्माभी पेशियाँ</strong> बदलती हैं) और <strong>दृष्टिपटल (रेटिना)</strong> (प्रकाश-संवेदी पर्दा; संकेत दृक् तंत्रिका से मस्तिष्क जाते हैं)।</li>
+<li><strong>समंजन क्षमता</strong>: नेत्र पास और दूर की वस्तुओं पर फ़ोकस कर सकता है; सामान्य नेत्र का <strong>निकट बिंदु</strong> लगभग <strong>25 cm</strong> और <strong>दूर बिंदु</strong> <strong>अनंत</strong> पर है।</li>
+<li><strong>दृष्टि दोष</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>दोष</th>
+<th>समस्या</th>
+<th>संशोधन</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>निकट-दृष्टि दोष (मायोपिया)</strong></td>
+<td>दूर की वस्तुएँ स्पष्ट नहीं दिखतीं; प्रतिबिंब दृष्टिपटल के आगे बनता है</td>
+<td><strong>अवतल</strong> लेंस</td>
+</tr>
+<tr>
+<td><strong>दीर्घ-दृष्टि दोष (हाइपरमेट्रोपिया)</strong></td>
+<td>पास की वस्तुएँ स्पष्ट नहीं दिखतीं; प्रतिबिंब दृष्टिपटल के पीछे बनता है</td>
+<td><strong>उत्तल</strong> लेंस</td>
+</tr>
+<tr>
+<td><strong>जरा-दूरदृष्टिता (प्रेसबायोपिया)</strong></td>
+<td>आयु के साथ पक्ष्माभी पेशियाँ कमज़ोर होती हैं और निकट बिंदु दूर हट जाता है</td>
+<td>प्रायः <strong>द्विफ़ोकसी</strong> लेंस</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>मोतियाबिंद</strong>: लेंस दूधिया और धुँधला हो जाता है; शल्यक्रिया से ठीक होता है।</li>
+<li><strong>विक्षेपण</strong>: काँच का <strong>प्रिज़्म</strong> श्वेत प्रकाश को सात रंगों (<strong>बैंनीआहपीनाला</strong>) में बाँटता है; <strong>आइज़क न्यूटन</strong> ने पहली बार प्रिज़्म से सूर्य के प्रकाश का स्पेक्ट्रम प्राप्त किया; <strong>लाल</strong> सबसे कम और <strong>बैंगनी</strong> सबसे अधिक मुड़ता है।</li>
+<li><strong>इंद्रधनुष</strong>: वर्षा की बूँदों में सूर्य के प्रकाश के <strong>विक्षेपण</strong>, <strong>अपवर्तन</strong> और <strong>आंतरिक परावर्तन</strong> से बनता है; यह आकाश में <strong>सूर्य के विपरीत</strong> दिशा में दिखता है।</li>
+<li><strong>वायुमंडलीय अपवर्तन</strong>:</li>
+<li><strong>तारे टिमटिमाते हैं</strong> क्योंकि उनका प्रकाश वायु की बदलती परतों में अपवर्तित होता है; <strong>ग्रह नहीं टिमटिमाते</strong> क्योंकि वे निकट हैं और विस्तृत स्रोत की तरह काम करते हैं;</li>
+<li>सूर्य वास्तविक सूर्योदय से लगभग <strong>2 मिनट पहले</strong> और वास्तविक सूर्यास्त के लगभग <strong>2 मिनट बाद</strong> तक दिखता है।</li>
+<li><strong>प्रकाश का प्रकीर्णन</strong>:</li>
+<li><strong>टिंडल प्रभाव</strong>: धुएँ, धूल या कोहरे से गुज़रता प्रकाश पुंज दिखने लगता है;</li>
+<li><strong>आकाश नीला</strong> है क्योंकि वायु के अणु छोटी (नीली) तरंगदैर्ध्य का अधिक प्रकीर्णन करते हैं; बहुत ऊँचाई पर आकाश <strong>काला</strong> दिखता है;</li>
+<li><strong>ख़तरे के संकेत लाल</strong> होते हैं क्योंकि लाल प्रकाश का सबसे कम प्रकीर्णन होता है और वह दूर से दिखता है;</li>
+<li><strong>सूर्योदय और सूर्यास्त पर सूर्य लाल</strong> दिखता है क्योंकि उसका प्रकाश अधिक वायु से गुज़रता है, और अधिकांश नीला प्रकाश प्रकीर्णित हो जाता है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>प्रसिद्ध जोड़े: नीला आकाश और लाल सूर्यास्त (प्रकीर्णन), टिमटिमाते तारे (वायुमंडलीय अपवर्तन), इंद्रधनुष (विक्षेपण, अपवर्तन और आंतरिक परावर्तन), अवतल लेंस से निकट-दृष्टि दोष और उत्तल लेंस से दीर्घ-दृष्टि दोष का संशोधन।</p></div></div></section><div class="qz noprint" data-rk="sci-10-science#10"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch10.html" data-tid="sci-10-science-ch10"><span class="l-en">Take the chapter 10 quiz (8 questions)</span><span class="l-hi sub">अध्याय 10 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch10-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s10"><div class="l-en"><h2>Chapter 11: Electricity</h2>
+<ul>
+<li><strong>Electric current</strong> is the rate of flow of charge, measured in <strong>amperes</strong> with an <strong>ammeter</strong> connected <strong>in series</strong>; <strong>potential difference</strong> is measured in <strong>volts</strong> with a <strong>voltmeter</strong> connected <strong>in parallel</strong>.</li>
+<li><strong>Ohm's law</strong>: V = IR at constant temperature; resistance is measured in <strong>ohms (Ω)</strong>.</li>
+<li><strong>Resistance</strong> of a wire increases with its <strong>length</strong>, decreases with its <strong>cross-sectional area</strong>, and depends on the material (<strong>resistivity</strong>) and temperature.</li>
+<li><strong>alloys</strong> such as <strong>nichrome</strong> have high resistivity and do not oxidise easily at high temperatures, so they are used in <strong>heaters</strong> and <strong>irons</strong>;</li>
+<li><strong>copper</strong> and <strong>aluminium</strong> have low resistivity, so they are used for transmission wires;</li>
+<li>bulb filaments are made of <strong>tungsten</strong>, which has a very high melting point (<strong>3,380 °C</strong>); bulbs are filled with inert <strong>nitrogen</strong> and <strong>argon</strong> to make the filament last longer.</li>
+<li><strong>Resistors in series</strong> add up (R = R₁ + R₂ + …); in <strong>parallel</strong>, 1/R = 1/R₁ + 1/R₂ + …; household appliances are connected <strong>in parallel</strong>, so each gets the full voltage and can be switched on or off separately.</li>
+<li><strong>Heating effect</strong> (<strong>Joule's law</strong>): heat H = I²Rt; used in heaters, toasters, irons and <strong>fuses</strong>.</li>
+<li>a <strong>fuse</strong> wire has a low melting point and melts to break the circuit when too much current flows.</li>
+<li><strong>Electric power</strong> P = VI = I²R = V²/R, measured in <strong>watts</strong>; the commercial unit is the <strong>kilowatt-hour (kWh)</strong>, or "unit", equal to <strong>3.6 × 10⁶ joules</strong>.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 11: विद्युत</h2>
+<ul>
+<li><strong>विद्युत धारा</strong> आवेश के प्रवाह की दर है, जो <strong>ऐम्पियर</strong> में <strong>श्रेणी में</strong> जुड़े <strong>ऐमीटर</strong> से मापी जाती है; <strong>विभवांतर</strong> <strong>वोल्ट</strong> में <strong>पार्श्व में</strong> जुड़े <strong>वोल्टमीटर</strong> से मापा जाता है।</li>
+<li><strong>ओम का नियम</strong>: स्थिर ताप पर V = IR; प्रतिरोध <strong>ओम (Ω)</strong> में मापा जाता है।</li>
+<li>तार का <strong>प्रतिरोध</strong> उसकी <strong>लंबाई</strong> के साथ बढ़ता है, <strong>अनुप्रस्थ काट के क्षेत्रफल</strong> के साथ घटता है, और पदार्थ (<strong>प्रतिरोधकता</strong>) और ताप पर निर्भर करता है।</li>
+<li><strong>नाइक्रोम</strong> जैसी <strong>मिश्रातुओं</strong> की प्रतिरोधकता अधिक होती है और वे ऊँचे ताप पर आसानी से ऑक्सीकृत नहीं होतीं, इसलिए <strong>हीटरों</strong> और <strong>इस्त्रियों</strong> में प्रयुक्त होती हैं;</li>
+<li><strong>ताँबे</strong> और <strong>ऐलुमिनियम</strong> की प्रतिरोधकता कम है, इसलिए वे संचरण तारों में प्रयुक्त होते हैं;</li>
+<li>बल्ब के तंतु <strong>टंगस्टन</strong> के होते हैं, जिसका गलनांक बहुत ऊँचा (<strong>3,380 °C</strong>) है; तंतु को अधिक समय तक चलाने के लिए बल्बों में निष्क्रिय <strong>नाइट्रोजन</strong> और <strong>आर्गन</strong> भरी जाती है।</li>
+<li><strong>श्रेणीक्रम में प्रतिरोधक</strong> जुड़ते हैं (R = R₁ + R₂ + …); <strong>पार्श्वक्रम</strong> में 1/R = 1/R₁ + 1/R₂ + …; घरेलू उपकरण <strong>पार्श्वक्रम में</strong> जुड़े होते हैं, ताकि हर एक को पूरा विभवांतर मिले और हर एक को अलग से चालू या बंद किया जा सके।</li>
+<li><strong>तापीय प्रभाव</strong> (<strong>जूल का नियम</strong>): ऊष्मा H = I²Rt; हीटर, टोस्टर, इस्त्री और <strong>फ़्यूज़</strong> में प्रयुक्त।</li>
+<li><strong>फ़्यूज़</strong> तार का गलनांक कम होता है और अधिक धारा बहने पर वह पिघलकर परिपथ तोड़ देता है।</li>
+<li><strong>विद्युत शक्ति</strong> P = VI = I²R = V²/R, <strong>वाट</strong> में मापी जाती है; व्यावसायिक मात्रक <strong>किलोवाट घंटा (kWh)</strong> या "यूनिट" है, जो <strong>3.6 × 10⁶ जूल</strong> के बराबर है।</li>
+</ul></div></section><div class="qz noprint" data-rk="sci-10-science#11"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch11.html" data-tid="sci-10-science-ch11"><span class="l-en">Take the chapter 11 quiz (8 questions)</span><span class="l-hi sub">अध्याय 11 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch11-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s11"><div class="l-en"><h2>Chapter 12: Magnetic Effects of Electric Current</h2>
+<ul>
+<li><strong>Hans Christian Oersted</strong> found in <strong>1820</strong> that a current-carrying wire deflects a compass needle; the unit of magnetic field strength (in the CGS system) is named after him.</li>
+<li><strong>Magnetic field lines</strong> run from the north pole to the south pole outside a magnet; they never cross, and closer lines show a stronger field.</li>
+<li><strong>Right-hand thumb rule</strong>: if the thumb points along the current, the curled fingers show the direction of the magnetic field around a straight wire.</li>
+<li>A <strong>solenoid</strong> (a long coil of wire) produces a field like a bar magnet; with a soft iron core it becomes an <strong>electromagnet</strong>.</li>
+<li><strong>Fleming's left-hand rule</strong>: the thumb, forefinger and middle finger, held at right angles, show the <strong>force</strong> (motion), <strong>field</strong> and <strong>current</strong>; this force is used in <strong>electric motors</strong> and loudspeakers; <strong>MRI</strong> machines use magnetic fields to image the inside of the body.</li>
+<li><strong>Domestic electric circuits</strong> in India:</li>
+<li>supply is <strong>AC at 220 V and 50 Hz</strong>;</li>
+<li>the <strong>live</strong> wire has red insulation, the <strong>neutral</strong> black, and the <strong>earth</strong> wire green;</li>
+<li><strong>earthing</strong> protects users from shocks by carrying any leaked current safely to the ground;</li>
+<li><strong>short-circuit</strong> (live and neutral touching) and <strong>overloading</strong> (too many appliances on one socket) cause sudden high currents; <strong>fuses</strong> and <strong>MCBs</strong> protect circuits.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 12: विद्युत धारा के चुंबकीय प्रभाव</h2>
+<ul>
+<li><strong>हैंस क्रिश्चियन ऑर्स्टेड</strong> ने <strong>1820</strong> में पाया कि धारावाही तार दिक्सूचक सुई को विक्षेपित करता है; चुंबकीय क्षेत्र सामर्थ्य का एक मात्रक (CGS पद्धति में) उनके नाम पर है।</li>
+<li><strong>चुंबकीय क्षेत्र रेखाएँ</strong> चुंबक के बाहर उत्तर ध्रुव से दक्षिण ध्रुव की ओर जाती हैं; वे कभी एक-दूसरे को नहीं काटतीं, और पास-पास की रेखाएँ प्रबल क्षेत्र दिखाती हैं।</li>
+<li><strong>दक्षिण-हस्त अंगुष्ठ नियम</strong>: यदि अँगूठा धारा की दिशा में हो, तो मुड़ी उँगलियाँ सीधे तार के चारों ओर चुंबकीय क्षेत्र की दिशा दिखाती हैं।</li>
+<li><strong>परिनालिका</strong> (तार की लंबी कुंडली) छड़ चुंबक जैसा क्षेत्र बनाती है; नरम लोहे की क्रोड के साथ वह <strong>विद्युत चुंबक</strong> बन जाती है।</li>
+<li><strong>फ़्लेमिंग का वामहस्त नियम</strong>: परस्पर लंबवत रखे अँगूठा, तर्जनी और मध्यमा <strong>बल</strong> (गति), <strong>क्षेत्र</strong> और <strong>धारा</strong> दिखाते हैं; यह बल <strong>विद्युत मोटरों</strong> और लाउडस्पीकरों में प्रयुक्त होता है; <strong>MRI</strong> मशीनें शरीर के भीतर का चित्र लेने के लिए चुंबकीय क्षेत्रों का उपयोग करती हैं।</li>
+<li>भारत में <strong>घरेलू विद्युत परिपथ</strong>:</li>
+<li>आपूर्ति <strong>220 V और 50 Hz की AC</strong> है;</li>
+<li><strong>विद्युन्मय (लाइव)</strong> तार का विद्युतरोधी आवरण लाल, <strong>उदासीन</strong> का काला और <strong>भूसंपर्क (अर्थ)</strong> तार का हरा होता है;</li>
+<li><strong>भूसंपर्कण</strong> किसी भी रिसी धारा को सुरक्षित रूप से भूमि में ले जाकर उपयोगकर्ताओं को झटकों से बचाता है;</li>
+<li><strong>लघुपथन</strong> (विद्युन्मय और उदासीन तारों का छू जाना) और <strong>अतिभारण</strong> (एक सॉकेट पर बहुत अधिक उपकरण) से अचानक बहुत धारा बहती है; <strong>फ़्यूज़</strong> और <strong>MCB</strong> परिपथों की रक्षा करते हैं।</li>
+</ul></div></section><div class="qz noprint" data-rk="sci-10-science#12"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch12.html" data-tid="sci-10-science-ch12"><span class="l-en">Take the chapter 12 quiz (8 questions)</span><span class="l-hi sub">अध्याय 12 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch12-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s12"><div class="l-en"><h2>Chapter 13: Our Environment</h2>
+<ul>
+<li>An <strong>ecosystem</strong> has biotic and abiotic components; <strong>producers</strong> (green plants), <strong>consumers</strong> (herbivores, carnivores, omnivores, parasites) and <strong>decomposers</strong> (bacteria and fungi).</li>
+<li><strong>Food chains</strong> and <strong>food webs</strong>: energy flows <strong>one way</strong>, and only about <strong>10%</strong> of energy passes from one <strong>trophic level</strong> to the next, so food chains usually have only three or four steps.</li>
+<li><strong>Biological magnification</strong>: harmful non-biodegradable chemicals such as pesticides accumulate in organisms and reach the highest concentration at the <strong>top of the food chain</strong> (human beings).</li>
+<li><strong>Ozone layer</strong>: ozone (O₃) in the upper atmosphere shields the earth from harmful <strong>ultraviolet (UV) radiation</strong>; it has been depleted by <strong>chlorofluorocarbons (CFCs)</strong> used in refrigerants and fire extinguishers; in <strong>1987</strong> countries agreed under the <strong>United Nations Environment Programme (UNEP)</strong> to freeze CFC production at <strong>1986</strong> levels.</li>
+<li><strong>Garbage</strong>: <strong>biodegradable</strong> wastes (vegetable peels, paper) are broken down by microbes; <strong>non-biodegradable</strong> wastes (plastics, glass, metals) persist and harm the environment; reduce use, separate waste and recycle.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>India banned identified single-use plastic items from 1 July 2022 under the Plastic Waste Management Rules. The Kigali Amendment (2016) to the Montreal Protocol phases down hydrofluorocarbons (HFCs), which replaced CFCs but are strong greenhouse gases.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 13: हमारा पर्यावरण</h2>
+<ul>
+<li><strong>पारितंत्र</strong> में जैव और अजैव घटक होते हैं; <strong>उत्पादक</strong> (हरे पौधे), <strong>उपभोक्ता</strong> (शाकाहारी, मांसाहारी, सर्वाहारी, परजीवी) और <strong>अपघटक</strong> (जीवाणु और कवक)।</li>
+<li><strong>आहार शृंखलाएँ</strong> और <strong>आहार जाल</strong>: ऊर्जा <strong>एक दिशा</strong> में बहती है, और एक <strong>पोषी स्तर</strong> से अगले तक केवल लगभग <strong>10%</strong> ऊर्जा जाती है, इसलिए आहार शृंखलाओं में प्रायः तीन या चार चरण ही होते हैं।</li>
+<li><strong>जैव आवर्धन</strong>: कीटनाशकों जैसे हानिकारक अजैव निम्नीकरणीय रसायन जीवों में जमा होते हैं और <strong>आहार शृंखला के शीर्ष</strong> (मनुष्य) पर सबसे अधिक सांद्रता में पहुँचते हैं।</li>
+<li><strong>ओज़ोन परत</strong>: ऊपरी वायुमंडल की ओज़ोन (O₃) पृथ्वी को हानिकारक <strong>पराबैंगनी (UV) विकिरण</strong> से बचाती है; प्रशीतकों और अग्निशामकों में प्रयुक्त <strong>क्लोरोफ़्लोरोकार्बन (CFC)</strong> से इसका क्षय हुआ है; <strong>1987</strong> में देशों ने <strong>संयुक्त राष्ट्र पर्यावरण कार्यक्रम (UNEP)</strong> के अंतर्गत CFC उत्पादन को <strong>1986</strong> के स्तर पर सीमित करने पर सहमति दी।</li>
+<li><strong>कचरा</strong>: <strong>जैव निम्नीकरणीय</strong> अपशिष्ट (सब्ज़ियों के छिलके, काग़ज़) सूक्ष्मजीवों द्वारा तोड़े जाते हैं; <strong>अजैव निम्नीकरणीय</strong> अपशिष्ट (प्लास्टिक, काँच, धातुएँ) बने रहते हैं और पर्यावरण को हानि पहुँचाते हैं; उपयोग घटाएँ, कचरा अलग करें और पुनर्चक्रण करें।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>प्लास्टिक अपशिष्ट प्रबंधन नियमों के अंतर्गत भारत ने 1 जुलाई 2022 से चिह्नित एकल-उपयोग प्लास्टिक वस्तुओं पर प्रतिबंध लगाया। मॉन्ट्रियल प्रोटोकॉल का किगाली संशोधन (2016) हाइड्रोफ़्लोरोकार्बन (HFC) को चरणबद्ध रूप से घटाता है, जिन्होंने CFC की जगह ली पर जो प्रबल ग्रीनहाउस गैसें हैं।</p></div></div></section><div class="qz noprint" data-rk="sci-10-science#13"><a class="btn pri" href="../ncert-quiz/sci-10-science-ch13.html" data-tid="sci-10-science-ch13"><span class="l-en">Take the chapter 13 quiz (8 questions)</span><span class="l-hi sub">अध्याय 13 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-10-science-ch13-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s13"><div class="l-en"><h2>Dropped chapters worth reading: Periodic Classification of Elements, Sources of Energy, Sustainable Management of Natural Resources</h2>
+<p>These three chapters were removed in the 2022-23 rationalisation. Their content is still asked in Prelims.</p>
+<ul>
+<li><strong>Periodic classification</strong>:</li>
+<li><strong>Döbereiner's triads</strong> (such as lithium, sodium and potassium): the middle element's atomic mass is about the average of the other two;</li>
+<li><strong>Newlands' law of octaves</strong> (1866): every eighth element had properties like the first, like notes of music; it worked only up to calcium;</li>
+<li><strong>Mendeléev's periodic table</strong> arranged the 63 known elements by <strong>atomic mass</strong> and left gaps for undiscovered elements, predicting <strong>eka-aluminium</strong> (later <strong>gallium</strong>) and <strong>eka-silicon</strong> (later <strong>germanium</strong>);</li>
+<li>the <strong>modern periodic table</strong> arranges elements by <strong>atomic number</strong> (shown by <strong>Henry Moseley</strong> in 1913) in <strong>18 groups</strong> and <strong>7 periods</strong>.</li>
+<li><strong>Sources of energy</strong>:</li>
+<li>fossil fuels (coal, petroleum) cause air pollution and are non-renewable; <strong>thermal power plants</strong> are set up near coalfields or oilfields;</li>
+<li><strong>hydropower</strong> needs dams, which displace people and submerge forests; <strong>biogas</strong> (mostly <strong>methane</strong>, up to about 75%) is made from cow dung in an anaerobic digester, leaving good manure;</li>
+<li><strong>wind energy</strong>: Denmark is called the "country of winds"; <strong>solar cells</strong> are made of <strong>silicon</strong>; <strong>solar cookers</strong> use black surfaces and glass covers;</li>
+<li>energy from the sea: <strong>tidal</strong>, <strong>wave</strong> and <strong>ocean thermal energy conversion (OTEC)</strong>, which needs a temperature difference of at least <strong>20 °C</strong> between surface and deep water; <strong>geothermal</strong> energy from hot spots;</li>
+<li><strong>nuclear fission</strong> (splitting heavy nuclei such as <strong>uranium</strong>) is used in power plants; <strong>fusion</strong> of hydrogen into helium powers the <strong>sun</strong> and the hydrogen bomb.</li>
+<li><strong>Sustainable management of natural resources</strong>:</li>
+<li>the <strong>3 Rs</strong>: reduce, recycle, reuse; the <strong>Ganga Action Plan</strong> (1985) tried to clean the Ganga, whose water had high levels of <strong>coliform bacteria</strong>;</li>
+<li>forests and people: the <strong>Bishnoi</strong> community of Rajasthan, the <strong>Amrita Devi Bishnoi</strong> National Award for wildlife conservation; the <strong>Chipko Andolan</strong> began in <strong>Reni</strong> village in Garhwal in the early 1970s; the <strong>Arabari forest range</strong> in Midnapore, West Bengal (1972), where villagers helped revive sal forests, led to <strong>joint forest management</strong>;</li>
+<li>big dams (such as the <strong>Tehri</strong> on the Bhagirathi and <strong>Sardar Sarovar</strong> on the Narmada) raise social, economic and environmental problems;</li>
+<li><strong>traditional water harvesting</strong>: <strong>khadins</strong> and <strong>nadis</strong> (Rajasthan), <strong>bandharas</strong> (Maharashtra), <strong>bundhis</strong> (Madhya Pradesh and Uttar Pradesh), <strong>ahars and pynes</strong> (Bihar), <strong>kulhs</strong> (Himachal Pradesh), <strong>eris</strong> (Tamil Nadu), <strong>surangams</strong> (Kerala) and <strong>kattas</strong> (Karnataka).</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>India's installed solar capacity crossed 100 GW in January 2025, and non-fossil sources reached half of installed electricity capacity in June 2025. The SHANTI Act, 2025 opened nuclear power to private companies. The modern periodic table has 118 confirmed elements.</p></div></div><div class="l-hi" lang="hi"><h2>हटाए गए अध्याय जो पढ़ने योग्य हैं: तत्वों का आवर्त वर्गीकरण, ऊर्जा के स्रोत, प्राकृतिक संसाधनों का संपोषित प्रबंधन</h2>
+<p>ये तीन अध्याय 2022-23 के पाठ्यक्रम पुनर्संयोजन में हटा दिए गए। इनकी सामग्री अब भी प्रारंभिक परीक्षा में पूछी जाती है।</p>
+<ul>
+<li><strong>आवर्त वर्गीकरण</strong>:</li>
+<li><strong>डॉबेराइनर के त्रिक</strong> (जैसे लीथियम, सोडियम और पोटैशियम): बीच वाले तत्व का परमाणु द्रव्यमान बाक़ी दो के औसत के लगभग बराबर होता है;</li>
+<li><strong>न्यूलैंड्स का अष्टक नियम</strong> (1866): हर आठवें तत्व के गुण पहले जैसे थे, संगीत के स्वरों की तरह; यह केवल कैल्शियम तक लागू हुआ;</li>
+<li><strong>मेंडेलीफ़ की आवर्त सारणी</strong> ने ज्ञात 63 तत्वों को <strong>परमाणु द्रव्यमान</strong> के अनुसार रखा और अज्ञात तत्वों के लिए स्थान छोड़े, जिससे <strong>एका-ऐलुमिनियम</strong> (बाद में <strong>गैलियम</strong>) और <strong>एका-सिलिकॉन</strong> (बाद में <strong>जर्मेनियम</strong>) की भविष्यवाणी हुई;</li>
+<li><strong>आधुनिक आवर्त सारणी</strong> तत्वों को <strong>परमाणु संख्या</strong> (जिसे 1913 में <strong>हेनरी मोज़ले</strong> ने दिखाया) के अनुसार <strong>18 समूहों</strong> और <strong>7 आवर्तों</strong> में रखती है।</li>
+<li><strong>ऊर्जा के स्रोत</strong>:</li>
+<li>जीवाश्म ईंधन (कोयला, पेट्रोलियम) वायु प्रदूषण करते हैं और अनवीकरणीय हैं; <strong>तापीय विद्युत संयंत्र</strong> कोयला या तेल क्षेत्रों के पास लगाए जाते हैं;</li>
+<li><strong>जलविद्युत</strong> के लिए बाँध चाहिए, जो लोगों को विस्थापित करते और वनों को डुबोते हैं; <strong>बायोगैस</strong> (अधिकतर <strong>मेथेन</strong>, लगभग 75% तक) अवायवीय संयंत्र में गोबर से बनती है, और अच्छी खाद बचती है;</li>
+<li><strong>पवन ऊर्जा</strong>: डेनमार्क को "पवनों का देश" कहते हैं; <strong>सौर सेल</strong> <strong>सिलिकॉन</strong> से बनते हैं; <strong>सौर कुकर</strong> काली सतहों और काँच के ढक्कनों का उपयोग करते हैं;</li>
+<li>समुद्र से ऊर्जा: <strong>ज्वारीय</strong>, <strong>तरंग</strong> और <strong>महासागरीय तापीय ऊर्जा रूपांतरण (OTEC)</strong>, जिसके लिए सतह और गहरे जल के बीच कम से कम <strong>20 °C</strong> का ताप अंतर चाहिए; तप्त स्थलों से <strong>भूतापीय</strong> ऊर्जा;</li>
+<li><strong>नाभिकीय विखंडन</strong> (<strong>यूरेनियम</strong> जैसे भारी नाभिकों का टूटना) विद्युत संयंत्रों में प्रयुक्त होता है; हाइड्रोजन का हीलियम में <strong>संलयन</strong> <strong>सूर्य</strong> और हाइड्रोजन बम की ऊर्जा का स्रोत है।</li>
+<li><strong>प्राकृतिक संसाधनों का संपोषित प्रबंधन</strong>:</li>
+<li><strong>3 R</strong>: कम उपयोग, पुनर्चक्रण, पुनः उपयोग; <strong>गंगा कार्य योजना</strong> (1985) ने गंगा की सफ़ाई का प्रयास किया, जिसके जल में <strong>कोलिफ़ॉर्म जीवाणु</strong> बहुत अधिक थे;</li>
+<li>वन और लोग: राजस्थान का <strong>बिश्नोई</strong> समुदाय, वन्यजीव संरक्षण के लिए <strong>अमृता देवी बिश्नोई</strong> राष्ट्रीय पुरस्कार; <strong>चिपको आंदोलन</strong> 1970 के दशक के आरंभ में गढ़वाल के <strong>रेणी</strong> गाँव में शुरू हुआ; पश्चिम बंगाल के मिदनापुर के <strong>अराबाड़ी वन क्षेत्र</strong> (1972), जहाँ ग्रामीणों ने साल वनों को पुनर्जीवित करने में मदद की, से <strong>संयुक्त वन प्रबंधन</strong> का मार्ग बना;</li>
+<li>बड़े बाँध (जैसे भागीरथी पर <strong>टिहरी</strong> और नर्मदा पर <strong>सरदार सरोवर</strong>) सामाजिक, आर्थिक और पर्यावरणीय समस्याएँ उठाते हैं;</li>
+<li><strong>पारंपरिक जल संग्रहण</strong>: <strong>खादिन</strong> और <strong>नाड़ी</strong> (राजस्थान), <strong>बंधारा</strong> (महाराष्ट्र), <strong>बंधिस</strong> (मध्य प्रदेश और उत्तर प्रदेश), <strong>आहर और पाइन</strong> (बिहार), <strong>कुल्ह</strong> (हिमाचल प्रदेश), <strong>एरी</strong> (तमिलनाडु), <strong>सुरंगम</strong> (केरल) और <strong>कट्टा</strong> (कर्नाटक)।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>जनवरी 2025 में भारत की स्थापित सौर क्षमता 100 GW से अधिक हो गई, और जून 2025 में ग़ैर-जीवाश्म स्रोत स्थापित विद्युत क्षमता के आधे तक पहुँचे। शांति अधिनियम, 2025 ने परमाणु ऊर्जा निजी कंपनियों के लिए खोल दी। आधुनिक आवर्त सारणी में 118 पुष्ट तत्व हैं।</p></div></div></section><div class="qz noprint" data-rk="sci-10-science#14"><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>
