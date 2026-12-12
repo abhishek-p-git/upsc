@@ -1,0 +1,604 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>&quot;Class 9: Democratic Politics I&quot;</title><meta name="description" content="Chapter-wise short notes on all 5 chapters (what is democracy, constitutional design, electoral politics, working of institutions, democratic rights), plus the dropped chapter Democracy in the Contemporary World, with updates such as the 2024 Lok Sabha election, the 2023 law on appointing election commissioners and current office-holders."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../ncert/index.html"><span class="l-en">NCERT notes</span><span class="l-hi">NCERT नोट्स</span></a></div><h1><span class="l-en">&quot;Class 9: Democratic Politics I&quot;</span><span class="l-hi sub">&quot;कक्षा 9: लोकतांत्रिक राजनीति भाग 1&quot;</span></h1><p class="lede"><span class="l-en">Chapter-wise short notes on all 5 chapters (what is democracy, constitutional design, electoral politics, working of institutions, democratic rights), plus the dropped chapter Democracy in the Contemporary World, with updates such as the 2024 Lok Sabha election, the 2023 law on appointing election commissioners and current office-holders.</span><span class="l-hi sub">सभी 5 अध्यायों (लोकतंत्र क्या है, संविधान निर्माण, चुनावी राजनीति, संस्थाओं का कामकाज, लोकतांत्रिक अधिकार) और हटाए गए अध्याय समकालीन विश्व में लोकतंत्र के अध्यायवार संक्षिप्त नोट्स, 2024 के लोकसभा चुनाव, निर्वाचन आयुक्तों की नियुक्ति के 2023 के कानून और वर्तमान पदधारियों जैसे अद्यतनों के साथ।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/polity-01.html"><span class="l-en">Practise: Polity Test 01</span><span class="l-hi sub">अभ्यास: राजव्यवस्था टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: What is Democracy? Why Democracy?</span><span class="l-hi">अध्याय 1: लोकतंत्र क्या? लोकतंत्र क्यों?</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: Constitutional Design</span><span class="l-hi">अध्याय 2: संविधान निर्माण</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: Electoral Politics</span><span class="l-hi">अध्याय 3: चुनावी राजनीति</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: Working of Institutions</span><span class="l-hi">अध्याय 4: संस्थाओं का कामकाज</span></a></li><li><a href="#s4"><span class="l-en">Chapter 5: Democratic Rights</span><span class="l-hi">अध्याय 5: लोकतांत्रिक अधिकार</span></a></li><li><a href="#s5"><span class="l-en">Dropped chapter worth reading: Democracy in the Contemporary World</span><span class="l-hi">हटाया गया अध्याय जो पढ़ने योग्य है: समकालीन विश्व में लोकतंत्र</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: What is Democracy? Why Democracy?</h2>
+<ul>
+<li><strong>Definition</strong>: democracy is a form of government in which the rulers are elected by the people; <strong>Abraham Lincoln</strong> called it "government of the people, by the people, for the people".</li>
+<li><strong>Features of democracy</strong>, with the chapter's examples:</li>
+<li><strong>major decisions by elected leaders</strong>: in <strong>Pakistan</strong>, General <strong>Pervez Musharraf</strong> led a military coup in <strong>October 1999</strong>; elections were later held, but real power stayed with the military and the President, so it was not a democracy;</li>
+<li><strong>free and fair electoral competition</strong>: in <strong>China</strong>, elections to the <strong>National People's Congress</strong> are held, but candidates need the approval of the <strong>Communist Party</strong>; in <strong>Mexico</strong>, the <strong>PRI</strong> won every presidential election from <strong>1930</strong> to <strong>2000</strong>, using unfair means;</li>
+<li><strong>one person, one vote, one value</strong>: until <strong>2015</strong>, women in <strong>Saudi Arabia</strong> did not have the right to vote; <strong>Estonia</strong> made citizenship rules that kept many of its Russian minority from voting; in <strong>Fiji</strong>, the vote of an indigenous Fijian had more value than that of an Indian-Fijian;</li>
+<li><strong>rule of law and respect for rights</strong>: in <strong>Zimbabwe</strong>, <strong>ZANU-PF</strong> under <strong>Robert Mugabe</strong> ruled from independence in <strong>1980</strong>, using unfair practices and curbing protests and the media.</li>
+<li><strong>A definition</strong>: democracy is a form of government in which the rulers elected by the people take all major decisions; elections offer a choice and fair opportunity to change the rulers; this choice is available to all people equally; and the government's power is limited by constitutional law and citizens' rights.</li>
+<li><strong>Arguments against democracy</strong>: leaders keep changing, causing instability; it is about political competition, with no scope for morality; many people must be consulted, causing delays; ordinary people do not know what is good for them; it leads to corruption, as it is based on electoral competition.</li>
+<li><strong>Arguments for democracy</strong>:</li>
+<li>it is a <strong>more accountable</strong> form of government;</li>
+<li>it improves the <strong>quality of decision-making</strong>, as decisions follow discussion;</li>
+<li>it provides a method to deal with <strong>differences and conflicts</strong>;</li>
+<li>it enhances the <strong>dignity of citizens</strong>;</li>
+<li>it allows us to <strong>correct our own mistakes</strong>;</li>
+<li>the chapter contrasts <strong>China's famine of 1958–61</strong>, in which nearly <strong>three crore</strong> people died, with democratic <strong>India</strong>, where a famine of that scale did not happen, as the government had to respond to the press and opposition.</li>
+<li><strong>Broader meanings</strong>: democracy can also describe ways of making decisions in families and organisations; <strong>direct democracy</strong> is possible only in small communities, so modern democracies are <strong>representative</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>Women in Saudi Arabia voted for the first time in municipal elections in December 2015. Robert Mugabe was forced out in November 2017 and died in 2019. Mexico elected its first woman President, <strong>Claudia Sheinbaum</strong>, who took office in October 2024.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 1: लोकतंत्र क्या? लोकतंत्र क्यों?</h2>
+<ul>
+<li><strong>परिभाषा</strong>: लोकतंत्र शासन का वह रूप है जिसमें शासक लोगों द्वारा चुने जाते हैं; <strong>अब्राहम लिंकन</strong> ने इसे "जनता का, जनता द्वारा, जनता के लिए शासन" कहा।</li>
+<li><strong>लोकतंत्र की विशेषताएँ</strong>, अध्याय के उदाहरणों के साथ:</li>
+<li><strong>प्रमुख निर्णय निर्वाचित नेताओं द्वारा</strong>: <strong>पाकिस्तान</strong> में जनरल <strong>परवेज़ मुशर्रफ़</strong> ने <strong>अक्टूबर 1999</strong> में सैनिक तख़्तापलट किया; बाद में चुनाव हुए, पर वास्तविक शक्ति सेना और राष्ट्रपति के पास रही, इसलिए यह लोकतंत्र नहीं था;</li>
+<li><strong>स्वतंत्र और निष्पक्ष चुनावी मुक़ाबला</strong>: <strong>चीन</strong> में <strong>नेशनल पीपल्स कांग्रेस</strong> के चुनाव होते हैं, पर उम्मीदवारों को <strong>कम्युनिस्ट पार्टी</strong> की स्वीकृति चाहिए; <strong>मेक्सिको</strong> में <strong>PRI</strong> ने <strong>1930</strong> से <strong>2000</strong> तक हर राष्ट्रपति चुनाव अनुचित तरीकों से जीता;</li>
+<li><strong>एक व्यक्ति, एक वोट, एक मूल्य</strong>: <strong>2015</strong> तक <strong>सऊदी अरब</strong> में स्त्रियों को मताधिकार नहीं था; <strong>एस्टोनिया</strong> ने ऐसे नागरिकता नियम बनाए जिनसे उसके रूसी अल्पसंख्यकों में से बहुत से मतदान नहीं कर सके; <strong>फ़िजी</strong> में मूल फ़िजी निवासी के वोट का मूल्य भारतीय-फ़िजी निवासी से अधिक था;</li>
+<li><strong>कानून का राज और अधिकारों का सम्मान</strong>: <strong>ज़िम्बाब्वे</strong> में <strong>रॉबर्ट मुगाबे</strong> के नेतृत्व में <strong>ZANU-PF</strong> ने <strong>1980</strong> में स्वतंत्रता से शासन किया, अनुचित तरीकों का प्रयोग करते हुए और विरोध व मीडिया पर अंकुश लगाते हुए।</li>
+<li><strong>एक परिभाषा</strong>: लोकतंत्र शासन का वह रूप है जिसमें लोगों द्वारा चुने गए शासक सभी प्रमुख निर्णय लेते हैं; चुनाव शासकों को बदलने का विकल्प और उचित अवसर देते हैं; यह विकल्प सभी लोगों को समान रूप से उपलब्ध है; और सरकार की शक्ति संवैधानिक कानून और नागरिकों के अधिकारों से सीमित होती है।</li>
+<li><strong>लोकतंत्र के विरुद्ध तर्क</strong>: नेता बदलते रहते हैं, जिससे अस्थिरता आती है; यह राजनीतिक प्रतिस्पर्धा है, नैतिकता की गुंजाइश नहीं; बहुत लोगों से सलाह करनी पड़ती है, जिससे देरी होती है; साधारण लोग नहीं जानते कि उनके लिए क्या अच्छा है; चुनावी प्रतिस्पर्धा पर आधारित होने से भ्रष्टाचार बढ़ता है।</li>
+<li><strong>लोकतंत्र के पक्ष में तर्क</strong>:</li>
+<li>यह <strong>अधिक जवाबदेह</strong> शासन है;</li>
+<li>यह <strong>निर्णयों की गुणवत्ता</strong> सुधारता है, क्योंकि निर्णय चर्चा के बाद होते हैं;</li>
+<li>यह <strong>मतभेदों और टकरावों</strong> से निपटने का तरीका देता है;</li>
+<li>यह <strong>नागरिकों की गरिमा</strong> बढ़ाता है;</li>
+<li>यह हमें <strong>अपनी ग़लतियाँ सुधारने</strong> का अवसर देता है;</li>
+<li>अध्याय <strong>चीन के 1958–61 के अकाल</strong>, जिसमें लगभग <strong>तीन करोड़</strong> लोग मरे, की तुलना लोकतांत्रिक <strong>भारत</strong> से करता है, जहाँ इतना बड़ा अकाल नहीं पड़ा, क्योंकि सरकार को प्रेस और विपक्ष के प्रति जवाब देना पड़ता था।</li>
+<li><strong>व्यापक अर्थ</strong>: लोकतंत्र परिवारों और संगठनों में निर्णय लेने के तरीकों का भी वर्णन कर सकता है; <strong>प्रत्यक्ष लोकतंत्र</strong> केवल छोटे समुदायों में संभव है, इसलिए आधुनिक लोकतंत्र <strong>प्रतिनिधि</strong> लोकतंत्र हैं।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>सऊदी अरब में स्त्रियों ने दिसंबर 2015 में पहली बार नगर निकाय चुनावों में मतदान किया। रॉबर्ट मुगाबे को नवंबर 2017 में पद छोड़ना पड़ा और 2019 में उनकी मृत्यु हुई। मेक्सिको ने अपनी पहली महिला राष्ट्रपति <strong>क्लाउडिया शेनबाउम</strong> को चुना, जिन्होंने अक्टूबर 2024 में पद संभाला।</p></div></div></section><div class="qz noprint" data-rk="pol-9-democratic-politics-1#1"><a class="btn pri" href="../ncert-quiz/pol-9-democratic-politics-1-ch01.html" data-tid="pol-9-democratic-politics-1-ch01"><span class="l-en">Take the chapter 1 quiz (10 questions)</span><span class="l-hi sub">अध्याय 1 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/pol-9-democratic-politics-1-ch01-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: Constitutional Design</h2>
+<ul>
+<li><strong>Democratic constitution in South Africa</strong>:</li>
+<li><strong>apartheid</strong> was a system of racial discrimination imposed by the white minority; non-whites were denied voting rights and kept apart in housing, transport, schools and public places;</li>
+<li>the <strong>African National Congress (ANC)</strong> led the struggle; <strong>Nelson Mandela</strong> was sentenced to life imprisonment in <strong>1964</strong> and spent <strong>28 years</strong> in prison, mostly on <strong>Robben Island</strong>;</li>
+<li>apartheid ended through negotiation; the first democratic election was held in <strong>April 1994</strong>, and Mandela became President; South Africa adopted a new constitution in <strong>1996</strong>, among the finest in the world.</li>
+<li><strong>Why we need a constitution</strong>: it generates trust among different groups; specifies how the government is constituted and who takes which decisions; lays down limits on the government's powers and the rights of citizens; and expresses the aspirations of the people.</li>
+<li><strong>Making of the Indian Constitution</strong>:</li>
+<li>in <strong>1928</strong>, <strong>Motilal Nehru</strong> and eight other Congress leaders drafted a constitution for India; the <strong>Karachi session (1931)</strong> of the Congress set out what independent India's constitution should look like;</li>
+<li>the <strong>Constituent Assembly</strong> was elected in <strong>July 1946</strong> and first met in <strong>December 1946</strong>; after partition it had <strong>299</strong> members;</li>
+<li>the Constitution was adopted on <strong>26 November 1949</strong> and came into effect on <strong>26 January 1950</strong> (<strong>Republic Day</strong>);</li>
+<li>the Assembly worked for three years and held <strong>114 days</strong> of discussion; the <strong>Drafting Committee</strong> was chaired by <strong>B.R. Ambedkar</strong>.</li>
+<li><strong>Guiding values</strong>: Gandhi's dream of an India without high and low classes ("India of my dreams", 1931); Ambedkar's warning about the contradiction of political equality alongside social and economic inequality; Nehru's "<strong>Tryst with destiny</strong>" speech on the night of <strong>14–15 August 1947</strong>.</li>
+<li><strong>The Preamble</strong>:</li>
+<li><strong>We, the people of India</strong>: the Constitution was made by the people's representatives;</li>
+<li><strong>sovereign</strong>: people have the supreme right to decide internal and external matters;</li>
+<li><strong>socialist</strong>: wealth is generated socially and should be shared equally;</li>
+<li><strong>secular</strong>: no official religion; equal respect for all religions;</li>
+<li><strong>democratic</strong>: people enjoy equal political rights and elect their rulers;</li>
+<li><strong>republic</strong>: the head of the state is elected, not a hereditary position;</li>
+<li><strong>justice</strong> (social, economic and political), <strong>liberty</strong> (of thought, expression, belief, faith and worship), <strong>equality</strong> (of status and opportunity) and <strong>fraternity</strong> (assuring the dignity of the individual and the unity of the nation).</li>
+<li><strong>Institutional design</strong>: the Constitution lays down procedures for choosing rulers, divides powers among institutions, and can be <strong>amended</strong> to keep it in tune with people's aspirations.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>India marked 75 years of the Constitution on 26 November 2024 (<strong>Samvidhan Divas</strong>). On 25 November 2024, the Supreme Court upheld the words "socialist" and "secular", added to the Preamble in 1976. The latest amendment, the <strong>106th</strong> (2023), reserves one-third of seats in the Lok Sabha and state assemblies for women.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 2: संविधान निर्माण</h2>
+<ul>
+<li><strong>दक्षिण अफ़्रीका में लोकतांत्रिक संविधान</strong>:</li>
+<li><strong>रंगभेद</strong> श्वेत अल्पसंख्यकों द्वारा थोपी गई नस्ली भेदभाव की व्यवस्था थी; अश्वेतों को मताधिकार नहीं था और उन्हें आवास, परिवहन, स्कूलों और सार्वजनिक स्थानों में अलग रखा जाता था;</li>
+<li><strong>अफ़्रीकन नेशनल कांग्रेस (ANC)</strong> ने संघर्ष का नेतृत्व किया; <strong>नेल्सन मंडेला</strong> को <strong>1964</strong> में आजीवन कारावास की सज़ा मिली और उन्होंने <strong>28 वर्ष</strong> जेल में, अधिकतर <strong>रॉबेन द्वीप</strong> पर, बिताए;</li>
+<li>रंगभेद बातचीत से समाप्त हुआ; पहला लोकतांत्रिक चुनाव <strong>अप्रैल 1994</strong> में हुआ, और मंडेला राष्ट्रपति बने; दक्षिण अफ़्रीका ने <strong>1996</strong> में नया संविधान अपनाया, जो विश्व के श्रेष्ठ संविधानों में है।</li>
+<li><strong>संविधान की आवश्यकता क्यों</strong>: यह विभिन्न समूहों में विश्वास पैदा करता है; बताता है कि सरकार कैसे बनेगी और कौन क्या निर्णय लेगा; सरकार की शक्तियों की सीमाएँ और नागरिकों के अधिकार तय करता है; और लोगों की आकांक्षाओं को व्यक्त करता है।</li>
+<li><strong>भारतीय संविधान का निर्माण</strong>:</li>
+<li><strong>1928</strong> में <strong>मोतीलाल नेहरू</strong> और कांग्रेस के आठ अन्य नेताओं ने भारत का संविधान तैयार किया; कांग्रेस के <strong>कराची अधिवेशन (1931)</strong> ने बताया कि स्वतंत्र भारत का संविधान कैसा हो;</li>
+<li><strong>संविधान सभा</strong> <strong>जुलाई 1946</strong> में चुनी गई और <strong>दिसंबर 1946</strong> में इसकी पहली बैठक हुई; विभाजन के बाद इसमें <strong>299</strong> सदस्य थे;</li>
+<li>संविधान <strong>26 नवंबर 1949</strong> को अंगीकृत हुआ और <strong>26 जनवरी 1950</strong> (<strong>गणतंत्र दिवस</strong>) को लागू हुआ;</li>
+<li>सभा ने तीन वर्ष काम किया और <strong>114 दिन</strong> चर्चा की; <strong>प्रारूप समिति</strong> के अध्यक्ष <strong>बी.आर. आंबेडकर</strong> थे।</li>
+<li><strong>मार्गदर्शक मूल्य</strong>: ऊँच-नीच के वर्गों से रहित भारत का गांधी का सपना ("मेरे सपनों का भारत", 1931); सामाजिक और आर्थिक असमानता के साथ राजनीतिक समानता के विरोधाभास पर आंबेडकर की चेतावनी; <strong>14–15 अगस्त 1947</strong> की रात नेहरू का "<strong>नियति से साक्षात्कार</strong>" भाषण।</li>
+<li><strong>प्रस्तावना</strong>:</li>
+<li><strong>हम, भारत के लोग</strong>: संविधान लोगों के प्रतिनिधियों ने बनाया;</li>
+<li><strong>संप्रभु</strong>: आंतरिक और बाहरी मामलों में निर्णय का सर्वोच्च अधिकार लोगों के पास;</li>
+<li><strong>समाजवादी</strong>: संपदा समाज द्वारा पैदा होती है और इसे समान रूप से बाँटा जाना चाहिए;</li>
+<li><strong>पंथनिरपेक्ष</strong>: कोई आधिकारिक धर्म नहीं; सभी धर्मों का समान सम्मान;</li>
+<li><strong>लोकतांत्रिक</strong>: लोगों को समान राजनीतिक अधिकार हैं और वे अपने शासक चुनते हैं;</li>
+<li><strong>गणराज्य</strong>: राज्य का प्रमुख चुना जाता है, वंशानुगत नहीं;</li>
+<li><strong>न्याय</strong> (सामाजिक, आर्थिक और राजनीतिक), <strong>स्वतंत्रता</strong> (विचार, अभिव्यक्ति, विश्वास, धर्म और उपासना की), <strong>समता</strong> (प्रतिष्ठा और अवसर की) और <strong>बंधुता</strong> (व्यक्ति की गरिमा और राष्ट्र की एकता का आश्वासन)।</li>
+<li><strong>संस्थाओं का स्वरूप</strong>: संविधान शासक चुनने की प्रक्रियाएँ तय करता है, संस्थाओं में शक्तियाँ बाँटता है, और लोगों की आकांक्षाओं के अनुरूप रहने के लिए इसमें <strong>संशोधन</strong> हो सकता है।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>भारत ने 26 नवंबर 2024 को संविधान के 75 वर्ष पूरे किए (<strong>संविधान दिवस</strong>)। 25 नवंबर 2024 को सर्वोच्च न्यायालय ने 1976 में प्रस्तावना में जोड़े गए "समाजवादी" और "पंथनिरपेक्ष" शब्दों को सही ठहराया। नवीनतम संशोधन, <strong>106वाँ</strong> (2023), लोकसभा और राज्य विधानसभाओं में एक-तिहाई सीटें स्त्रियों के लिए आरक्षित करता है।</p></div></div></section><div class="qz noprint" data-rk="pol-9-democratic-politics-1#2"><a class="btn pri" href="../ncert-quiz/pol-9-democratic-politics-1-ch02.html" data-tid="pol-9-democratic-politics-1-ch02"><span class="l-en">Take the chapter 2 quiz (10 questions)</span><span class="l-hi sub">अध्याय 2 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/pol-9-democratic-politics-1-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: Electoral Politics</h2>
+<ul>
+<li><strong>Assembly election in Haryana, 1987</strong>: the <strong>Lok Dal</strong>, led by <strong>Chaudhary Devi Lal</strong>, campaigned as a "<strong>Nyaya Yudh</strong>" (struggle for justice); the Lok Dal and its partners won <strong>76 of 90</strong> seats, and the Congress won only 5; Devi Lal became Chief Minister, showing how voters can change governments.</li>
+<li><strong>Why elections</strong>: in a large democracy, people choose representatives through elections; voters choose who makes laws, who forms the government, and which party's policies guide it.</li>
+<li><strong>What makes an election democratic</strong>: everyone has one vote of equal value; parties and candidates are free to contest; choice is offered at regular intervals; the candidate preferred by the people is elected; elections are free and fair.</li>
+<li><strong>Political competition</strong> has demerits (divisions, mud-slinging) but forces parties and leaders to serve the people.</li>
+<li><strong>India's system of elections</strong>:</li>
+<li><strong>Lok Sabha</strong> elections (general elections) are held every <strong>five years</strong>; the country is divided into <strong>543</strong> constituencies, each electing one <strong>Member of Parliament (MP)</strong>; states are divided into <strong>assembly constituencies</strong>, each electing a <strong>Member of Legislative Assembly (MLA)</strong>;</li>
+<li><strong>reserved constituencies</strong>: <strong>84</strong> Lok Sabha seats are reserved for <strong>Scheduled Castes</strong> and <strong>47</strong> for <strong>Scheduled Tribes</strong>; in panchayats and municipalities, one-third of seats are reserved for <strong>women</strong>;</li>
+<li><strong>voters' list</strong> (electoral roll): every citizen aged <strong>18</strong> or above can vote; the list is revised regularly, and voters get an <strong>Electoral Photo Identity Card (EPIC)</strong>;</li>
+<li><strong>nomination</strong>: candidates file a nomination form, pay a <strong>security deposit</strong>, and make a legal declaration of serious criminal cases, assets and liabilities, and educational qualifications;</li>
+<li><strong>campaign</strong>: parties appeal to voters with slogans such as "<strong>Garibi Hatao</strong>" (Congress, 1971), "<strong>Save Democracy</strong>" (Janata Party, 1977) and "<strong>Land to the Tiller</strong>" (Left Front, West Bengal, 1977); the <strong>Model Code of Conduct</strong> bars use of places of worship, government vehicles and officials for campaigning;</li>
+<li><strong>polling and counting</strong>: voters vote on <strong>electronic voting machines (EVMs)</strong>; votes are counted and results declared.</li>
+<li><strong>What makes elections in India democratic</strong>:</li>
+<li>an <strong>independent Election Commission</strong>, headed by the <strong>Chief Election Commissioner</strong>, who is appointed by the President but cannot be removed easily; it controls election officials during elections and implements the code of conduct;</li>
+<li><strong>popular participation</strong>: voter turnout in India has stayed high, and the poor, illiterate and underprivileged vote in larger proportion than the rich;</li>
+<li><strong>acceptance of results</strong>: ruling parties often lose, and losing candidates accept the verdict.</li>
+<li><strong>Challenges</strong>: candidates with a lot of money, candidates with criminal links, a few families dominating parties, little real choice for ordinary voters, and small parties at a disadvantage.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>In the 2024 Lok Sabha election, the turnout was about <strong>65.8%</strong>; the BJP won 240 seats and the NDA formed the government. The <strong>Chief Election Commissioner and Other Election Commissioners Act, 2023</strong> provides for appointment on the recommendation of a committee of the Prime Minister, the Leader of the Opposition in the Lok Sabha and a Union Cabinet Minister. <strong>Gyanesh Kumar</strong> became Chief Election Commissioner in February 2025.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 3: चुनावी राजनीति</h2>
+<ul>
+<li><strong>1987 का हरियाणा विधानसभा चुनाव</strong>: <strong>चौधरी देवीलाल</strong> के नेतृत्व में <strong>लोकदल</strong> ने "<strong>न्याय युद्ध</strong>" के रूप में प्रचार किया; लोकदल और उसके सहयोगियों ने <strong>90 में से 76</strong> सीटें जीतीं, और कांग्रेस केवल 5 जीत सकी; देवीलाल मुख्यमंत्री बने, जिससे दिखा कि मतदाता सरकारें कैसे बदल सकते हैं।</li>
+<li><strong>चुनाव क्यों</strong>: बड़े लोकतंत्र में लोग चुनावों से प्रतिनिधि चुनते हैं; मतदाता तय करते हैं कि कौन कानून बनाएगा, कौन सरकार बनाएगा, और किस दल की नीतियाँ उसका मार्गदर्शन करेंगी।</li>
+<li><strong>चुनाव को लोकतांत्रिक क्या बनाता है</strong>: हर एक का एक वोट और उसका समान मूल्य; दल और उम्मीदवार चुनाव लड़ने के लिए स्वतंत्र; नियमित अंतराल पर विकल्प; लोगों की पसंद का उम्मीदवार चुना जाए; चुनाव स्वतंत्र और निष्पक्ष हों।</li>
+<li><strong>राजनीतिक प्रतिस्पर्धा</strong> के दोष हैं (विभाजन, कीचड़ उछालना), पर यह दलों और नेताओं को लोगों की सेवा के लिए विवश करती है।</li>
+<li><strong>भारत की चुनाव व्यवस्था</strong>:</li>
+<li><strong>लोकसभा</strong> चुनाव (आम चुनाव) हर <strong>पाँच वर्ष</strong> में होते हैं; देश <strong>543</strong> निर्वाचन क्षेत्रों में बँटा है, जिनमें से हर एक <strong>सांसद (MP)</strong> चुनता है; राज्य <strong>विधानसभा निर्वाचन क्षेत्रों</strong> में बँटे हैं, जिनमें से हर एक <strong>विधायक (MLA)</strong> चुनता है;</li>
+<li><strong>आरक्षित निर्वाचन क्षेत्र</strong>: लोकसभा की <strong>84</strong> सीटें <strong>अनुसूचित जातियों</strong> और <strong>47</strong> <strong>अनुसूचित जनजातियों</strong> के लिए आरक्षित हैं; पंचायतों और नगरपालिकाओं में एक-तिहाई सीटें <strong>स्त्रियों</strong> के लिए आरक्षित हैं;</li>
+<li><strong>मतदाता सूची</strong>: <strong>18</strong> वर्ष या अधिक आयु का हर नागरिक मत दे सकता है; सूची नियमित रूप से संशोधित होती है, और मतदाताओं को <strong>मतदाता फ़ोटो पहचान पत्र (EPIC)</strong> मिलता है;</li>
+<li><strong>नामांकन</strong>: उम्मीदवार नामांकन पत्र भरते हैं, <strong>ज़मानत राशि</strong> जमा करते हैं, और गंभीर आपराधिक मामलों, संपत्ति और देनदारियों तथा शैक्षिक योग्यता की कानूनी घोषणा करते हैं;</li>
+<li><strong>प्रचार</strong>: दल "<strong>ग़रीबी हटाओ</strong>" (कांग्रेस, 1971), "<strong>लोकतंत्र बचाओ</strong>" (जनता पार्टी, 1977) और "<strong>ज़मीन जोतने वाले को</strong>" (वाम मोर्चा, पश्चिम बंगाल, 1977) जैसे नारों से मतदाताओं से अपील करते हैं; <strong>आदर्श आचार संहिता</strong> प्रचार के लिए उपासना स्थलों, सरकारी वाहनों और अधिकारियों के प्रयोग पर रोक लगाती है;</li>
+<li><strong>मतदान और गिनती</strong>: मतदाता <strong>इलेक्ट्रॉनिक वोटिंग मशीनों (EVM)</strong> पर मत देते हैं; मतों की गिनती होती है और परिणाम घोषित होते हैं।</li>
+<li><strong>भारत में चुनाव लोकतांत्रिक क्यों हैं</strong>:</li>
+<li><strong>मुख्य चुनाव आयुक्त</strong> की अध्यक्षता वाला <strong>स्वतंत्र निर्वाचन आयोग</strong>, जिसे राष्ट्रपति नियुक्त करते हैं पर आसानी से हटाया नहीं जा सकता; चुनावों के दौरान यह चुनाव अधिकारियों पर नियंत्रण रखता है और आचार संहिता लागू करता है;</li>
+<li><strong>जन भागीदारी</strong>: भारत में मतदान प्रतिशत ऊँचा रहा है, और निर्धन, निरक्षर और वंचित लोग धनी लोगों से अधिक अनुपात में मतदान करते हैं;</li>
+<li><strong>परिणामों की स्वीकृति</strong>: सत्तारूढ़ दल अक्सर हारते हैं, और हारने वाले उम्मीदवार फ़ैसला स्वीकार करते हैं।</li>
+<li><strong>चुनौतियाँ</strong>: बहुत धन वाले उम्मीदवार, आपराधिक संबंधों वाले उम्मीदवार, दलों पर कुछ परिवारों का वर्चस्व, साधारण मतदाताओं के लिए वास्तविक विकल्पों की कमी, और छोटे दलों का नुक़सान।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>2024 के लोकसभा चुनाव में मतदान लगभग <strong>65.8%</strong> रहा; भाजपा ने 240 सीटें जीतीं और राजग ने सरकार बनाई। <strong>मुख्य निर्वाचन आयुक्त और अन्य निर्वाचन आयुक्त अधिनियम, 2023</strong> के अनुसार नियुक्ति प्रधानमंत्री, लोकसभा में विपक्ष के नेता और एक केंद्रीय कैबिनेट मंत्री की समिति की सिफ़ारिश पर होती है। <strong>ज्ञानेश कुमार</strong> फ़रवरी 2025 में मुख्य चुनाव आयुक्त बने।</p></div></div></section><div class="qz noprint" data-rk="pol-9-democratic-politics-1#3"><a class="btn pri" href="../ncert-quiz/pol-9-democratic-politics-1-ch03.html" data-tid="pol-9-democratic-politics-1-ch03"><span class="l-en">Take the chapter 3 quiz (10 questions)</span><span class="l-hi sub">अध्याय 3 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/pol-9-democratic-politics-1-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: Working of Institutions</h2>
+<ul>
+<li><strong>A government order</strong>: on <strong>13 August 1990</strong>, the Government of India issued an <strong>Office Memorandum</strong> reserving <strong>27%</strong> of vacancies in central government jobs for the <strong>socially and educationally backward classes (SEBC)</strong>.</li>
+<li>it followed the <strong>Second Backward Classes Commission</strong> (<strong>Mandal Commission</strong>), set up in <strong>1979</strong> under <strong>B.P. Mandal</strong>, which reported in <strong>1980</strong>;</li>
+<li>the decision was taken by the <strong>Union Cabinet</strong> under Prime Minister <strong>V.P. Singh</strong>; it led to protests and court cases;</li>
+<li>in the <strong>Indira Sawhney</strong> case (<strong>1992</strong>), the Supreme Court upheld the order but asked the government to exclude the well-off among the backward classes (the <strong>creamy layer</strong>).</li>
+<li><strong>Parliament</strong>: the <strong>Lok Sabha</strong> (House of the People) and the <strong>Rajya Sabha</strong> (Council of States), along with the <strong>President</strong>.</li>
+<li>Parliament makes laws, controls the government, controls finances, and is the highest forum of debate;</li>
+<li>the <strong>Lok Sabha</strong> is more powerful: an ordinary law needs both Houses, but in a <strong>joint sitting</strong> the Lok Sabha's larger numbers usually prevail; on <strong>money matters</strong>, the Rajya Sabha can only delay a bill for <strong>14 days</strong> or suggest changes; the <strong>Council of Ministers</strong> is responsible only to the Lok Sabha.</li>
+<li><strong>Political executive</strong>:</li>
+<li>the <strong>political executive</strong> (elected for a fixed term) and the <strong>permanent executive</strong> (civil servants who stay even when governments change);</li>
+<li>the <strong>Prime Minister</strong> is appointed by the President, who must appoint the leader of the majority party or coalition in the Lok Sabha; the PM chooses ministers;</li>
+<li>the <strong>Council of Ministers</strong> has <strong>Cabinet Ministers</strong> (top-level leaders in charge of major ministries), <strong>Ministers of State with independent charge</strong>, and <strong>Ministers of State</strong> (attached to and assisting Cabinet Ministers);</li>
+<li>the <strong>President</strong> is the head of state, elected indirectly by elected MPs and MLAs; all major decisions are taken in the President's name, but on the advice of the Council of Ministers; the President has discretion mainly in appointing the PM when no party has a majority.</li>
+<li><strong>The judiciary</strong>:</li>
+<li>India has an <strong>integrated judiciary</strong>, with the <strong>Supreme Court</strong> at the top, then the High Courts and district courts; Supreme Court decisions are binding on all courts;</li>
+<li><strong>independence of the judiciary</strong>: judges are appointed by the President on the advice of the PM and in consultation with the Chief Justice of India; in practice, senior judges largely select new judges; a judge can be removed only by <strong>impeachment</strong>, passed by a two-thirds majority of members present in each House;</li>
+<li><strong>judicial review</strong>: courts can declare laws or actions invalid if they violate the Constitution; through <strong>public interest litigation (PIL)</strong>, anyone can approach the courts when public interest is hurt.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The <strong>103rd Amendment (2019)</strong> added 10% reservation for economically weaker sections, upheld by the Supreme Court in November 2022. Current office-holders: President <strong>Droupadi Murmu</strong> (since 2022), Vice-President <strong>C.P. Radhakrishnan</strong> (since September 2025), Prime Minister <strong>Narendra Modi</strong> (third term from June 2024) and Chief Justice <strong>Surya Kant</strong> (since November 2025). The new Parliament building was inaugurated on 28 May 2023.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 4: संस्थाओं का कामकाज</h2>
+<ul>
+<li><strong>एक सरकारी आदेश</strong>: <strong>13 अगस्त 1990</strong> को भारत सरकार ने एक <strong>कार्यालय ज्ञापन</strong> जारी किया, जिसमें केंद्र सरकार की नौकरियों में <strong>27%</strong> रिक्तियाँ <strong>सामाजिक और शैक्षिक रूप से पिछड़े वर्गों (SEBC)</strong> के लिए आरक्षित की गईं।</li>
+<li>यह <strong>दूसरे पिछड़ा वर्ग आयोग</strong> (<strong>मंडल आयोग</strong>) के बाद आया, जो <strong>1979</strong> में <strong>बी.पी. मंडल</strong> की अध्यक्षता में बना और जिसने <strong>1980</strong> में रिपोर्ट दी;</li>
+<li>निर्णय प्रधानमंत्री <strong>वी.पी. सिंह</strong> के अधीन <strong>केंद्रीय मंत्रिमंडल</strong> ने लिया; इससे विरोध और मुक़दमे हुए;</li>
+<li><strong>इंदिरा साहनी</strong> मामले (<strong>1992</strong>) में सर्वोच्च न्यायालय ने आदेश को सही ठहराया पर सरकार से पिछड़े वर्गों के संपन्न लोगों (<strong>क्रीमी लेयर</strong>) को बाहर रखने को कहा।</li>
+<li><strong>संसद</strong>: <strong>लोकसभा</strong> (लोक सभा) और <strong>राज्यसभा</strong> (राज्य परिषद), <strong>राष्ट्रपति</strong> के साथ।</li>
+<li>संसद कानून बनाती है, सरकार पर नियंत्रण रखती है, वित्त पर नियंत्रण रखती है, और बहस का सर्वोच्च मंच है;</li>
+<li><strong>लोकसभा</strong> अधिक शक्तिशाली है: साधारण कानून के लिए दोनों सदन चाहिए, पर <strong>संयुक्त बैठक</strong> में लोकसभा की बड़ी संख्या प्रायः भारी पड़ती है; <strong>धन संबंधी मामलों</strong> में राज्यसभा विधेयक को केवल <strong>14 दिन</strong> रोक सकती है या बदलाव सुझा सकती है; <strong>मंत्रिपरिषद</strong> केवल लोकसभा के प्रति उत्तरदायी है।</li>
+<li><strong>राजनीतिक कार्यपालिका</strong>:</li>
+<li><strong>राजनीतिक कार्यपालिका</strong> (निश्चित अवधि के लिए निर्वाचित) और <strong>स्थायी कार्यपालिका</strong> (लोक सेवक, जो सरकारें बदलने पर भी बने रहते हैं);</li>
+<li><strong>प्रधानमंत्री</strong> को राष्ट्रपति नियुक्त करते हैं, जिन्हें लोकसभा में बहुमत वाले दल या गठबंधन के नेता को नियुक्त करना होता है; प्रधानमंत्री मंत्रियों को चुनते हैं;</li>
+<li><strong>मंत्रिपरिषद</strong> में <strong>कैबिनेट मंत्री</strong> (प्रमुख मंत्रालयों के प्रभारी शीर्ष नेता), <strong>स्वतंत्र प्रभार वाले राज्य मंत्री</strong>, और <strong>राज्य मंत्री</strong> (कैबिनेट मंत्रियों के सहायक) होते हैं;</li>
+<li><strong>राष्ट्रपति</strong> राज्य का प्रमुख है, जिसे निर्वाचित सांसद और विधायक अप्रत्यक्ष रूप से चुनते हैं; सभी प्रमुख निर्णय राष्ट्रपति के नाम पर, पर मंत्रिपरिषद की सलाह पर होते हैं; किसी दल को बहुमत न मिलने पर प्रधानमंत्री की नियुक्ति में राष्ट्रपति को मुख्य रूप से विवेकाधिकार होता है।</li>
+<li><strong>न्यायपालिका</strong>:</li>
+<li>भारत में <strong>एकीकृत न्यायपालिका</strong> है, जिसके शीर्ष पर <strong>सर्वोच्च न्यायालय</strong>, फिर उच्च न्यायालय और ज़िला अदालतें हैं; सर्वोच्च न्यायालय के निर्णय सभी अदालतों पर बाध्यकारी हैं;</li>
+<li><strong>न्यायपालिका की स्वतंत्रता</strong>: न्यायाधीशों को राष्ट्रपति प्रधानमंत्री की सलाह पर और भारत के मुख्य न्यायाधीश से परामर्श करके नियुक्त करते हैं; व्यवहार में वरिष्ठ न्यायाधीश ही नए न्यायाधीशों का चयन करते हैं; न्यायाधीश को केवल <strong>महाभियोग</strong> से हटाया जा सकता है, जिसे हर सदन में उपस्थित सदस्यों के दो-तिहाई बहुमत से पारित होना होता है;</li>
+<li><strong>न्यायिक समीक्षा</strong>: संविधान का उल्लंघन करने वाले कानूनों या कार्यों को अदालतें अवैध घोषित कर सकती हैं; <strong>जनहित याचिका (PIL)</strong> से कोई भी व्यक्ति सार्वजनिक हित को चोट पहुँचने पर अदालत जा सकता है।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p><strong>103वें संशोधन (2019)</strong> ने आर्थिक रूप से कमज़ोर वर्गों के लिए 10% आरक्षण जोड़ा, जिसे सर्वोच्च न्यायालय ने नवंबर 2022 में सही ठहराया। वर्तमान पदधारी: राष्ट्रपति <strong>द्रौपदी मुर्मू</strong> (2022 से), उपराष्ट्रपति <strong>सी.पी. राधाकृष्णन</strong> (सितंबर 2025 से), प्रधानमंत्री <strong>नरेंद्र मोदी</strong> (जून 2024 से तीसरा कार्यकाल) और मुख्य न्यायाधीश <strong>सूर्यकांत</strong> (नवंबर 2025 से)। नए संसद भवन का उद्घाटन 28 मई 2023 को हुआ।</p></div></div></section><div class="qz noprint" data-rk="pol-9-democratic-politics-1#4"><a class="btn pri" href="../ncert-quiz/pol-9-democratic-politics-1-ch04.html" data-tid="pol-9-democratic-politics-1-ch04"><span class="l-en">Take the chapter 4 quiz (10 questions)</span><span class="l-hi sub">अध्याय 4 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/pol-9-democratic-politics-1-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Chapter 5: Democratic Rights</h2>
+<ul>
+<li><strong>Life without rights</strong>: the chapter's examples are the <strong>Guantanamo Bay</strong> prison run by the US, where about <strong>600</strong> people were held without trial; and <strong>Kosovo</strong>, a province of the former <strong>Yugoslavia</strong>, where ethnic Albanians were massacred under <strong>Slobodan Milosevic</strong>, who was later tried by an international court; <strong>Amnesty International</strong> reports on such violations.</li>
+<li><strong>What are rights</strong>: reasonable claims of persons, recognised by society and sanctioned by law; in a democracy, rights limit the government and protect citizens, especially minorities.</li>
+<li><strong>Fundamental Rights in the Indian Constitution</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Right</th>
+<th>Articles</th>
+<th>Key content</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Right to Equality</strong></td>
+<td><strong>14–18</strong></td>
+<td>equality before the law; no discrimination on grounds of religion, caste, ethnicity, sex or place of birth; equality of opportunity in public employment; <strong>abolition of untouchability</strong>; abolition of titles</td>
+</tr>
+<tr>
+<td><strong>Right to Freedom</strong></td>
+<td><strong>19–22</strong></td>
+<td>freedom of speech and expression, peaceful assembly, association, movement, residence and profession; <strong>protection of life and personal liberty</strong>; an arrested person must be told the reasons, produced before a magistrate within <strong>24 hours</strong>, and allowed a lawyer</td>
+</tr>
+<tr>
+<td><strong>Right against Exploitation</strong></td>
+<td><strong>23–24</strong></td>
+<td>bans <strong>traffic in human beings</strong>, forced labour (<strong>begar</strong>) and employment of children below <strong>14</strong> in hazardous work</td>
+</tr>
+<tr>
+<td><strong>Right to Freedom of Religion</strong></td>
+<td><strong>25–28</strong></td>
+<td>freedom to profess, practise and propagate religion; no religious instruction in government educational institutions</td>
+</tr>
+<tr>
+<td><strong>Cultural and Educational Rights</strong></td>
+<td><strong>29–30</strong></td>
+<td>minorities can conserve their language and culture, and set up and run their own educational institutions</td>
+</tr>
+<tr>
+<td><strong>Right to Constitutional Remedies</strong></td>
+<td><strong>32</strong></td>
+<td>citizens can go directly to the Supreme Court or High Courts to enforce rights; <strong>Ambedkar</strong> called it the "<strong>heart and soul</strong>" of the Constitution</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Enforcement</strong>: courts can issue orders called <strong>writs</strong>; the <strong>National Human Rights Commission (NHRC)</strong>, set up in <strong>1993</strong>, investigates complaints of rights violations.</li>
+<li><strong>Expanding scope of rights</strong>:</li>
+<li><strong>Right to Information Act, 2005</strong>: citizens can seek information from government offices;</li>
+<li><strong>Right to Education</strong>: free and compulsory education for children aged <strong>6–14</strong> (amendment of 2002, law of 2009);</li>
+<li>the Supreme Court has expanded the <strong>right to life</strong> to include the <strong>right to food</strong>;</li>
+<li>the <strong>right to property</strong> is no longer a Fundamental Right (removed in <strong>1978</strong>) but remains a constitutional right;</li>
+<li><strong>South Africa's</strong> Constitution guarantees rights such as privacy, adequate housing, health care, sufficient food and water, and social security.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>The Supreme Court declared <strong>privacy</strong> a Fundamental Right in 2017 (Puttaswamy case) and decriminalised consensual same-sex relations in 2018. The <strong>Digital Personal Data Protection Act, 2023</strong> protects personal data, with rules notified in November 2025. The <strong>Bharatiya Nyaya Sanhita</strong> replaced the Indian Penal Code from 1 July 2024, without the old sedition section.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 5: लोकतांत्रिक अधिकार</h2>
+<ul>
+<li><strong>अधिकारों के बिना जीवन</strong>: अध्याय के उदाहरण हैं अमेरिका द्वारा चलाई जाने वाली <strong>ग्वांतानामो बे</strong> जेल, जहाँ लगभग <strong>600</strong> लोगों को बिना मुक़दमे के रखा गया; और पूर्व <strong>यूगोस्लाविया</strong> का प्रांत <strong>कोसोवो</strong>, जहाँ <strong>स्लोबोदान मिलोशेविच</strong> के शासन में अल्बानियाई लोगों का नरसंहार हुआ, जिन पर बाद में एक अंतर्राष्ट्रीय अदालत में मुक़दमा चला; <strong>एमनेस्टी इंटरनेशनल</strong> ऐसे उल्लंघनों पर रिपोर्ट करता है।</li>
+<li><strong>अधिकार क्या हैं</strong>: व्यक्तियों के तर्कसंगत दावे, जिन्हें समाज मान्यता देता है और कानून स्वीकृति देता है; लोकतंत्र में अधिकार सरकार को सीमित करते हैं और नागरिकों, विशेषकर अल्पसंख्यकों, की रक्षा करते हैं।</li>
+<li><strong>भारतीय संविधान में मौलिक अधिकार</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>अधिकार</th>
+<th>अनुच्छेद</th>
+<th>मुख्य विषयवस्तु</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>समानता का अधिकार</strong></td>
+<td><strong>14–18</strong></td>
+<td>कानून के समक्ष समानता; धर्म, जाति, नस्ल, लिंग या जन्म स्थान के आधार पर भेदभाव नहीं; सार्वजनिक रोज़गार में अवसर की समानता; <strong>छुआछूत का उन्मूलन</strong>; उपाधियों का अंत</td>
+</tr>
+<tr>
+<td><strong>स्वतंत्रता का अधिकार</strong></td>
+<td><strong>19–22</strong></td>
+<td>अभिव्यक्ति, शांतिपूर्ण सभा, संगठन, आवागमन, निवास और व्यवसाय की स्वतंत्रता; <strong>जीवन और व्यक्तिगत स्वतंत्रता की रक्षा</strong>; गिरफ़्तार व्यक्ति को कारण बताना, <strong>24 घंटे</strong> के भीतर मजिस्ट्रेट के सामने पेश करना और वकील की अनुमति देना ज़रूरी</td>
+</tr>
+<tr>
+<td><strong>शोषण के विरुद्ध अधिकार</strong></td>
+<td><strong>23–24</strong></td>
+<td><strong>मानव व्यापार</strong>, बेगार (<strong>बंधुआ मज़दूरी</strong>) और <strong>14</strong> वर्ष से कम आयु के बच्चों से ख़तरनाक काम कराने पर रोक</td>
+</tr>
+<tr>
+<td><strong>धार्मिक स्वतंत्रता का अधिकार</strong></td>
+<td><strong>25–28</strong></td>
+<td>धर्म मानने, आचरण और प्रचार की स्वतंत्रता; सरकारी शिक्षण संस्थाओं में धार्मिक शिक्षा नहीं</td>
+</tr>
+<tr>
+<td><strong>सांस्कृतिक और शैक्षिक अधिकार</strong></td>
+<td><strong>29–30</strong></td>
+<td>अल्पसंख्यक अपनी भाषा और संस्कृति बचा सकते हैं, और अपनी शिक्षण संस्थाएँ बना और चला सकते हैं</td>
+</tr>
+<tr>
+<td><strong>संवैधानिक उपचारों का अधिकार</strong></td>
+<td><strong>32</strong></td>
+<td>नागरिक अधिकार लागू कराने के लिए सीधे सर्वोच्च न्यायालय या उच्च न्यायालयों में जा सकते हैं; <strong>आंबेडकर</strong> ने इसे संविधान का "<strong>हृदय और आत्मा</strong>" कहा</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>लागू कराना</strong>: अदालतें <strong>रिट</strong> नामक आदेश जारी कर सकती हैं; <strong>1993</strong> में बना <strong>राष्ट्रीय मानवाधिकार आयोग (NHRC)</strong> अधिकारों के उल्लंघन की शिकायतों की जाँच करता है।</li>
+<li><strong>अधिकारों का बढ़ता दायरा</strong>:</li>
+<li><strong>सूचना का अधिकार अधिनियम, 2005</strong>: नागरिक सरकारी कार्यालयों से जानकारी माँग सकते हैं;</li>
+<li><strong>शिक्षा का अधिकार</strong>: <strong>6–14</strong> वर्ष के बच्चों के लिए निःशुल्क और अनिवार्य शिक्षा (2002 का संशोधन, 2009 का कानून);</li>
+<li>सर्वोच्च न्यायालय ने <strong>जीवन के अधिकार</strong> में <strong>भोजन का अधिकार</strong> शामिल किया है;</li>
+<li><strong>संपत्ति का अधिकार</strong> अब मौलिक अधिकार नहीं है (<strong>1978</strong> में हटाया गया), पर यह संवैधानिक अधिकार बना हुआ है;</li>
+<li><strong>दक्षिण अफ़्रीका</strong> का संविधान निजता, पर्याप्त आवास, स्वास्थ्य सेवा, पर्याप्त भोजन और पानी, और सामाजिक सुरक्षा जैसे अधिकारों की गारंटी देता है।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>सर्वोच्च न्यायालय ने 2017 में <strong>निजता</strong> को मौलिक अधिकार घोषित किया (पुट्टास्वामी मामला) और 2018 में सहमति से बने समलैंगिक संबंधों को अपराध की श्रेणी से बाहर किया। <strong>डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023</strong> व्यक्तिगत डेटा की रक्षा करता है, जिसके नियम नवंबर 2025 में अधिसूचित हुए। <strong>भारतीय न्याय संहिता</strong> ने 1 जुलाई 2024 से भारतीय दंड संहिता का स्थान लिया, पुरानी राजद्रोह धारा के बिना।</p></div></div></section><div class="qz noprint" data-rk="pol-9-democratic-politics-1#5"><a class="btn pri" href="../ncert-quiz/pol-9-democratic-politics-1-ch05.html" data-tid="pol-9-democratic-politics-1-ch05"><span class="l-en">Take the chapter 5 quiz (10 questions)</span><span class="l-hi sub">अध्याय 5 की प्रश्नोत्तरी दें (10 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/pol-9-democratic-politics-1-ch05-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s5"><div class="l-en"><h2>Dropped chapter worth reading: Democracy in the Contemporary World</h2>
+<p>This chapter was removed from the book in the 2019 revision.</p>
+<ul>
+<li><strong>Chile</strong>: <strong>Salvador Allende</strong> of the Socialist Party, elected President in 1970, was killed in a military coup on <strong>11 September 1973</strong> led by General <strong>Augusto Pinochet</strong>; Pinochet ruled until a <strong>1988</strong> referendum went against him; democracy returned in 1990, and <strong>Michelle Bachelet</strong> became the first woman President in <strong>2006</strong>.</li>
+<li><strong>Poland</strong>: in <strong>August 1980</strong>, workers at the <strong>Lenin Shipyard in Gdansk</strong>, led by <strong>Lech Walesa</strong>, went on strike; they formed <strong>Solidarity</strong> (Solidarnosc), the first independent trade union in a communist country; after years of struggle, Walesa was elected President in <strong>1990</strong>.</li>
+<li><strong>Waves of democracy</strong>: many colonies, such as <strong>Ghana</strong> (independent in <strong>1957</strong> under <strong>Kwame Nkrumah</strong>), became democracies but later fell to dictators or military rule; in <strong>Myanmar</strong>, <strong>Aung San Suu Kyi</strong>, whose party won the 1990 election, was kept under house arrest for years and won the Nobel Peace Prize in <strong>1991</strong>.</li>
+<li><strong>Democracy at the global level</strong>: the <strong>UN Security Council</strong> has five permanent members (US, Russia, UK, France and China) with a <strong>veto</strong>; voting power in the <strong>IMF</strong> and <strong>World Bank</strong> depends on financial contribution, so these bodies are not fully democratic.</li>
+</ul>
+<div class="callout"><div class="ct">Updates since the book</div><p>Myanmar's military seized power again on 1 February 2021, detaining Aung San Suu Kyi.</p></div></div><div class="l-hi" lang="hi"><h2>हटाया गया अध्याय जो पढ़ने योग्य है: समकालीन विश्व में लोकतंत्र</h2>
+<p>यह अध्याय 2019 के संशोधन में पुस्तक से हटा दिया गया।</p>
+<ul>
+<li><strong>चिली</strong>: 1970 में राष्ट्रपति चुने गए सोशलिस्ट पार्टी के <strong>सल्वाडोर अलेंदे</strong> <strong>11 सितंबर 1973</strong> को जनरल <strong>ऑगस्तो पिनोशे</strong> के नेतृत्व में हुए सैनिक तख़्तापलट में मारे गए; पिनोशे ने तब तक शासन किया जब तक <strong>1988</strong> का जनमत संग्रह उनके विरुद्ध नहीं गया; 1990 में लोकतंत्र लौटा, और <strong>मिशेल बैशलेट</strong> <strong>2006</strong> में पहली महिला राष्ट्रपति बनीं।</li>
+<li><strong>पोलैंड</strong>: <strong>अगस्त 1980</strong> में <strong>ग्दांस्क के लेनिन शिपयार्ड</strong> के श्रमिकों ने <strong>लेक वालेसा</strong> के नेतृत्व में हड़ताल की; उन्होंने किसी साम्यवादी देश की पहली स्वतंत्र मज़दूर यूनियन <strong>सॉलिडैरिटी</strong> (सोलिदार्नोस्च) बनाई; वर्षों के संघर्ष के बाद वालेसा <strong>1990</strong> में राष्ट्रपति चुने गए।</li>
+<li><strong>लोकतंत्र की लहरें</strong>: <strong>घाना</strong> (<strong>1957</strong> में <strong>क्वामे नक्रूमा</strong> के नेतृत्व में स्वतंत्र) जैसे कई उपनिवेश लोकतंत्र बने पर बाद में तानाशाहों या सैनिक शासन के अधीन आ गए; <strong>म्यांमार</strong> में <strong>आंग सान सू की</strong>, जिनकी पार्टी ने 1990 का चुनाव जीता, वर्षों तक नज़रबंद रहीं और उन्हें <strong>1991</strong> में नोबेल शांति पुरस्कार मिला।</li>
+<li><strong>वैश्विक स्तर पर लोकतंत्र</strong>: <strong>संयुक्त राष्ट्र सुरक्षा परिषद</strong> के पाँच स्थायी सदस्यों (अमेरिका, रूस, ब्रिटेन, फ़्रांस और चीन) के पास <strong>वीटो</strong> है; <strong>IMF</strong> और <strong>विश्व बैंक</strong> में मतदान शक्ति वित्तीय योगदान पर निर्भर है, इसलिए ये संस्थाएँ पूरी तरह लोकतांत्रिक नहीं हैं।</li>
+</ul>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>1 फ़रवरी 2021 को म्यांमार की सेना ने फिर सत्ता हथिया ली और आंग सान सू की को हिरासत में ले लिया।</p></div></div></section><div class="qz noprint" data-rk="pol-9-democratic-politics-1#6"><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>
