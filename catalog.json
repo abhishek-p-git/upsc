@@ -1,6 +1,6 @@
 {
- "total": 3800,
- "hindi": 3800,
+ "total": 3825,
+ "hindi": 3825,
  "folders": [
   {
    "folder": "other-questions",
@@ -973,14 +973,54 @@
      "date": "2026-12-10",
      "period": "7–9 Dec 2026",
      "digest": "ca-live-2026-12-10-digest.html"
+    },
+    {
+     "id": "ca-live-2026-12-13",
+     "title": "CA Live: 10–12 Dec 2026",
+     "title_hi": "CA लाइव: 10–12 दिसंबर 2026",
+     "desc": "Constitution (107th Amendment) Act, renaming West Bengal, the MAITRI portal, NSA detentions, Human Rights Day, Nasha Mukti Sankalp Diwas, RBI's AI guidance, the India–Canada CEPA, mineral exploration, the PM's Prague visit, Israel's new PM, the UN Secretary-General race, the lapsed Ganga treaty, the High Seas Treaty, Global Land Outlook 3, International Mountain Day, the Jojari–Luni case, quantum risk, Matsya6000, solar spicules, the World Ayurveda Congress, December anniversaries, Khelo India, the world chess title and Cyclone Kaani in the Maldives.",
+     "desc_hi": "संविधान (107वाँ संशोधन) अधिनियम, पश्चिम बंगाल का नाम बदलना, MAITRI पोर्टल, NSA के तहत निरोध, मानवाधिकार दिवस, नशा मुक्ति संकल्प दिवस, AI पर RBI का मार्गदर्शन, भारत–कनाडा CEPA, खनिज अन्वेषण, प्रधानमंत्री की प्राग यात्रा, इज़राइल के नए प्रधानमंत्री, संयुक्त राष्ट्र महासचिव की दौड़, समाप्त हुई गंगा संधि, हाई सीज़ संधि, ग्लोबल लैंड आउटलुक 3, अंतरराष्ट्रीय पर्वत दिवस, जोजरी–लूणी मामला, क्वांटम जोखिम, मत्स्य6000, सौर स्पिक्यूल, विश्व आयुर्वेद कांग्रेस, दिसंबर की जयंतियाँ, खेलो इंडिया, विश्व शतरंज खिताब और मालदीव में चक्रवात कानी।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Polity and Governance",
+       6
+      ],
+      [
+       "International Relations",
+       4
+      ],
+      [
+       "Environment",
+       4
+      ],
+      [
+       "Science and Technology",
+       4
+      ],
+      [
+       "Places and Culture",
+       4
+      ],
+      [
+       "Economy",
+       3
+      ]
+     ],
+     "file": "ca-live/ca-live-2026-12-13.html",
+     "date": "2026-12-13",
+     "period": "10–12 Dec 2026",
+     "digest": "ca-live-2026-12-13-digest.html"
     }
    ],
    "months": [
     {
      "key": "2026-12",
      "id": "ca-live-month-2026-12",
-     "n": 50,
-     "sets": 2,
+     "n": 75,
+     "sets": 3,
      "file": "ca-live/ca-live-month-2026-12.html"
     }
    ]

@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-13
+- Added CA live set for 10–12 Dec 2026 (25 questions) and its news digest. / 10–12 दिसंबर 2026 का CA लाइव सेट (25 प्रश्न) और समाचार सार जोड़ा।
+
 ### 2026-12-12
 - NCERT notes: Class 7 *Our Environment*, the 7 chapters of the rationalised edition plus the dropped chapters on vegetation, settlements and transport, and temperate grasslands, with chapter quizzes (52 questions) and updates such as current CO₂ levels, ozone recovery, COP30 at Belém and the rejected Al Azizia temperature record. / NCERT नोट्स: कक्षा 7 *हमारा पर्यावरण*, युक्तिसंगत संस्करण के 7 अध्याय और वनस्पति, बस्तियाँ और परिवहन तथा शीतोष्ण घास के मैदानों के हटाए गए अध्याय, अध्याय क्विज़ (52 प्रश्न) और वर्तमान CO₂ स्तर, ओज़ोन की बहाली, बेलेम में COP30 और अस्वीकृत अल अज़ीज़िया तापमान रिकॉर्ड जैसे अद्यतनों के साथ।
 - NCERT notes: Class 6 *The Earth: Our Habitat*, the 7 chapters of the rationalised edition plus the dropped chapter on landforms, with chapter quizzes (56 questions) and updates such as Chandrayaan-3, Everest's revised height (8,848.86 m) and 58 tiger reserves. NCERT replaced this book for schools in 2024, but it remains the best first book on basic geography. / NCERT नोट्स: कक्षा 6 *पृथ्वी: हमारा आवास*, युक्तिसंगत संस्करण के 7 अध्याय और भू-आकृतियों का हटाया गया अध्याय, अध्याय क्विज़ (56 प्रश्न) और चंद्रयान-3, एवरेस्ट की संशोधित ऊँचाई (8,848.86 मीटर) और 58 बाघ आरक्षित क्षेत्रों जैसे अद्यतनों के साथ। NCERT ने 2024 में स्कूलों के लिए यह पुस्तक बदल दी, पर बुनियादी भूगोल की यह अब भी सबसे अच्छी पहली पुस्तक है।
