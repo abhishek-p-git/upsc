@@ -66,7 +66,7 @@ Timor-Leste became ASEAN's 11th member on 26 October 2025. India and the EU conc
 - **Outside powers**: China and the United States are deeply involved in the region.
 
 ```box Updates since the book
-After the Pahalgam terror attack (April 2025), India put the Indus Waters Treaty "in abeyance" and carried out Operation Sindoor in May 2025. In Bangladesh, Sheikh Hasina was ousted in August 2024; the BNP won the February 2026 election and Tarique Rahman became Prime Minister. In Nepal, the Gen Z protests of September 2025 brought down the government; the Rastriya Swatantra Party won the March 2026 election and Balendra Shah became Prime Minister. The 30-year Ganga Water Treaty was due to expire on 12 December 2026, and renewal talks had not produced an agreement by early December.
+After the Pahalgam terror attack (April 2025), India put the Indus Waters Treaty "in abeyance" and carried out Operation Sindoor in May 2025. In Bangladesh, Sheikh Hasina was ousted in August 2024; the BNP won the February 2026 election and Tarique Rahman became Prime Minister. In Nepal, the Gen Z protests of September 2025 brought down the government; the Rastriya Swatantra Party won the March 2026 election and Balendra Shah became Prime Minister. The 30-year Ganga Water Treaty lapsed on 12 December 2026 with no successor or interim arrangement agreed; the two sides say talks on a new deal will continue.
 ```
 
 ## Chapter 4: International Organisations

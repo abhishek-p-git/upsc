@@ -95,7 +95,7 @@ Fundamental Rights
 
 ## Parliament
 
-- Lok Sabha: maximum 550 elected (530 states, 20 UTs) under Art 81; current strength 543. Rajya Sabha: maximum 250 (238 elected + 12 nominated for literature, science, art and social service); a permanent body, one-third retiring every second year.
+- Lok Sabha: maximum 550 elected (530 states, 20 UTs) under Art 81; current strength 543. The Constitution (107th Amendment) Act, 2026 (assent 12 December 2026) raises the ceiling to 850 (815 states, 35 UTs) and the Assembly ceiling to 650, from a date the Centre will notify. Rajya Sabha: maximum 250 (238 elected + 12 nominated for literature, science, art and social service); a permanent body, one-third retiring every second year.
 - **Money Bill (Art 110)**: introduced only in the Lok Sabha with the President's recommendation; Speaker certifies; Rajya Sabha can only recommend within 14 days. No joint sitting.
 - **Joint sitting (Art 108)**: for ordinary bills in deadlock; presided by the Speaker. Not for Money Bills or constitutional amendments. Held only three times (Dowry Prohibition 1961, Banking Service Commission (Repeal) 1978, Prevention of Terrorism 2002).
 

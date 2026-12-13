@@ -92,7 +92,7 @@ Know the three systems with examples, the President's electoral college, impeach
 - **Anti-defection law**: the **52nd Amendment (1985)** added the Tenth Schedule; the Speaker or Chairman decides disqualification. The 91st Amendment (2003) removed the exemption for a "split" of one-third of a party.
 
 ```box Updates since the book
-The 104th Amendment (2019) ended nomination of Anglo-Indian members to the Lok Sabha. In December 2026 Parliament passed the Constitution (132nd Amendment) Bill to raise the Lok Sabha ceiling to 850; it needs ratification by half the states before it takes effect.
+The 104th Amendment (2019) ended nomination of Anglo-Indian members to the Lok Sabha. In December 2026 Parliament passed the Constitution (132nd Amendment) Bill to raise the Lok Sabha ceiling to 850; after half the states ratified it, the President gave assent on 12 December 2026 and it became the Constitution (107th Amendment) Act, 2026, which takes effect from dates the Centre will notify.
 ```
 
 ## Chapter 6: Judiciary

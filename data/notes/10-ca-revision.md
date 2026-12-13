@@ -22,7 +22,7 @@ order: 10
 
 - **Women's reservation**: the 106th Amendment (2023) was brought into force in April 2026, but seats can be reserved only after a fresh delimitation.
 - The **Constitution (131st Amendment) Bill, 2026**, which would have enlarged the Lok Sabha to as many as 850 seats to operationalise the quota from 2029, was **defeated** in the Lok Sabha on 17 April 2026 for want of the special majority under Article 368.
-- A revised **Constitution (132nd Amendment) Bill, 2026** then **passed Parliament** in December 2026 (Lok Sabha 1 December, 363–166; Rajya Sabha 3 December, 177–65), with the Delimitation (Second) Bill. It raises the Lok Sabha ceiling to 850 (815 from States, 35 from UTs) and the Assembly ceiling to 650, increases every State's seats by 50%, bases delimitation on the 2011 Census and lets women's reservation apply from 2029. Because it affects representation of States, it needs ratification by at least half the State legislatures (proviso to Article 368(2)).
+- A revised **Constitution (132nd Amendment) Bill, 2026** then **passed Parliament** in December 2026 (Lok Sabha 1 December, 363–166; Rajya Sabha 3 December, 177–65), with the Delimitation (Second) Bill. It raises the Lok Sabha ceiling to 850 (815 from States, 35 from UTs) and the Assembly ceiling to 650, increases every State's seats by 50%, bases delimitation on the 2011 Census and lets women's reservation apply from 2029. Because it affects representation of States, it needed ratification by at least half the State legislatures (proviso to Article 368(2)). After half the States ratified it, the President gave assent on **12 December 2026**, and it was published as the **Constitution (107th Amendment) Act, 2026**, along with the **Delimitation Act, 2026**. Both take effect from dates the Centre will notify, and the freeze on the allocation of seats among States is extended to 2051.
 - **Census 2027**: reference date 1 March 2027 (1 October 2026 for snow-bound areas); first digital census; caste is being enumerated.
 - New laws to remember: **SHANTI Act, 2025** (nuclear sector opened to private firms; Atomic Energy Act 1962 and nuclear liability law repealed), **DPDP Rules** (notified November 2025, phased over 18 months), **VB-G RAM G Act** (above).
 
@@ -35,6 +35,8 @@ order: 10
 | Chief of Defence Staff | Gen N.S. Raja Subramani (from 31 May 2026) |
 | Chief of the Army Staff | Gen Dhiraj Seth (from 30 June 2026; first armoured corps chief since 1997) |
 | Chief of the Naval Staff | Adm Krishna Swaminathan (appointed May 2026) |
+| Chief of the Air Staff | Air Chief Marshal Ashutosh Dixit (29th chief, from 31 October 2026) |
+| Comptroller and Auditor General | K. Sanjay Murthy (since November 2024) |
 
 ## States and elections
 
@@ -42,7 +44,7 @@ order: 10
 |---|---|---|
 | West Bengal | BJP won 207 of 294, its first government in the state | Suvendu Adhikari (sworn in 9 May 2026) |
 | Tamil Nadu | TVK, led by actor Vijay, won 108 of 234 | Vijay (sworn in 10 May 2026) |
-| Kerala | Congress-led UDF won 102 of 140 | V.D. Satheesan (sworn in 18 May 2026) |
+| Kerala (officially Keralam from 25 August 2026) | Congress-led UDF won 102 of 140 | V.D. Satheesan (sworn in 18 May 2026) |
 | Assam | BJP won a third straight term | Himanta Biswa Sarma (second term) |
 | Puducherry | NDA retained power | N. Rangaswamy |
 

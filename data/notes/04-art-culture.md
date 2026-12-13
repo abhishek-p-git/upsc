@@ -111,6 +111,6 @@ The Sangeet Natak Akademi recognises eight classical dances (above). The Ministr
 
 ## Heritage: UNESCO and GI
 
-- **World Heritage Sites** added in recent years: Santiniketan and the Hoysala temples (2023), **Moidams of Assam** (2024), **Maratha Military Landscapes** (2025, 12 forts). India's tally changes; check the updates log for the latest count.
-- **Intangible Cultural Heritage**: Vedic chanting, Ramlila, Kutiyattam, Ramman (Garhwal), Mudiyettu, Kalbelia, Chhau, Buddhist chanting of Ladakh, Sankirtana of Manipur, thathera brass-craft of Jandiala Guru, Yoga (2016), Nowruz, Kumbh Mela (2017), Durga Puja in Kolkata (2021), Garba (2023) and Deepavali (2025).
+- **World Heritage Sites** added in recent years: Santiniketan and the Hoysala temples (2023), **Moidams of Assam** (2024), **Maratha Military Landscapes** (2025, 12 forts), **Ancient Buddhist Site of Sarnath** (July 2026, 48th session at Busan). India has **45** World Heritage Sites (37 cultural, 7 natural, 1 mixed) as of December 2026; the tally changes, so check the updates log.
+- **Intangible Cultural Heritage**: Vedic chanting, Ramlila, Kutiyattam, Ramman (Garhwal), Mudiyettu, Kalbelia, Chhau, Buddhist chanting of Ladakh, Sankirtana of Manipur, thathera brass-craft of Jandiala Guru, Yoga (2016), Nowruz, Kumbh Mela (2017), Durga Puja in Kolkata (2021), Garba (2023), Deepavali (2025) and Henna (December 2026, India added to a multinational listing); 17 Indian elements in all.
 - **GI tags** are registered under the Geographical Indications of Goods (Registration and Protection) Act, 1999; the first Indian GI was **Darjeeling tea (2004)**. The registry is in Chennai.
