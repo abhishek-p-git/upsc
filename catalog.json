@@ -1,6 +1,6 @@
 {
- "total": 3825,
- "hindi": 3825,
+ "total": 3850,
+ "hindi": 3850,
  "folders": [
   {
    "folder": "other-questions",
@@ -1013,14 +1013,54 @@
      "date": "2026-12-13",
      "period": "10–12 Dec 2026",
      "digest": "ca-live-2026-12-13-digest.html"
+    },
+    {
+     "id": "ca-live-2026-12-16",
+     "title": "CA Live: 13–15 Dec 2026",
+     "title_hi": "CA लाइव: 13–15 दिसंबर 2026",
+     "desc": "The challenge to the 107th Amendment, Rajasthan's UCC Bill, the Mahanadi dispute, repeal of the Sarais Act, November inflation (CPI and WPI), the India–US interim trade pact, PLFS, the Chinakuri mine blast, the G20 Doral Declaration, DEEP–FAIR–FAST, the TRIPP corridor, Sri Lanka, Bhutan's Dorjilung project, the Palar tanneries, energy conservation, dam safety awards, the Geminids, electron–photon entanglement, a fossil turtle from Karnataka, the SHER rifle, TRAI's connectivity ratings, Dholavira, Guru Tegh Bahadur and December anniversaries.",
+     "desc_hi": "107वें संशोधन को चुनौती, राजस्थान का समान नागरिक संहिता विधेयक, महानदी विवाद, सराय अधिनियम का निरसन, नवंबर की मुद्रास्फीति (CPI और WPI), भारत–अमेरिका अंतरिम व्यापार समझौता, PLFS, चिनाकुड़ी खदान विस्फोट, G20 का डोरल घोषणापत्र, DEEP–FAIR–FAST, TRIPP गलियारा, श्रीलंका, भूटान की दोरजीलुंग परियोजना, पालार के चर्मशोधन कारखाने, ऊर्जा संरक्षण, बाँध सुरक्षा पुरस्कार, जेमिनिड उल्का वर्षा, इलेक्ट्रॉन–फोटॉन उलझाव, कर्नाटक का जीवाश्म कछुआ, SHER राइफल, TRAI की कनेक्टिविटी रेटिंग, धोलावीरा, गुरु तेग बहादुर और दिसंबर की वर्षगाँठें।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Economy",
+       5
+      ],
+      [
+       "International Relations",
+       5
+      ],
+      [
+       "Science and Technology",
+       5
+      ],
+      [
+       "Polity and Governance",
+       4
+      ],
+      [
+       "Environment",
+       3
+      ],
+      [
+       "Places and Culture",
+       3
+      ]
+     ],
+     "file": "ca-live/ca-live-2026-12-16.html",
+     "date": "2026-12-16",
+     "period": "13–15 Dec 2026",
+     "digest": "ca-live-2026-12-16-digest.html"
     }
    ],
    "months": [
     {
      "key": "2026-12",
      "id": "ca-live-month-2026-12",
-     "n": 75,
-     "sets": 3,
+     "n": 100,
+     "sets": 4,
      "file": "ca-live/ca-live-month-2026-12.html"
     }
    ]
