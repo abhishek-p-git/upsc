@@ -37,6 +37,7 @@ A bilingual (English and Hindi) Prelims preparation site: **more than 2,600 prac
 | [Mock](mock.html) | A random 100-question GS mock in UPSC-like subject proportions; resumes if you leave midway / UPSC जैसे विषय-अनुपात में यादृच्छिक 100-प्रश्न मॉक |
 | [Revision](revision.html) | Every question you got wrong or bookmarked, ready to retest / आपके हर ग़लत या बुकमार्क किए प्रश्न, दोबारा परखने के लिए |
 | [Search](search.html) | Search all questions in English or Hindi by word or subject / सभी प्रश्नों में अंग्रेज़ी या हिन्दी में खोज |
+| [The Hindu](hindu.html) | Sign-in link to The Hindu's own e-paper, and a date-wise daily analysis in our own words (`assets/hindu-days.js`); the paper itself is never hosted / द हिंदू के अपने ई-पेपर का साइन-इन लिंक, और हमारे अपने शब्दों में तिथिवार दैनिक विश्लेषण; अख़बार स्वयं कभी होस्ट नहीं होता |
 | [Updates](updates.html) | Log of every new set and every correction / हर नए सेट और हर सुधार का लॉग |
 
 **Marking / अंकन:** GS tests use +2 for a correct answer and −0.66 for a wrong one. CSAT uses +2.5 and −0.83, and shows whether you crossed the qualifying 66.67 marks (33%). Each test has an Exam mode (answers after submitting) and a Practice mode (explanation after each answer).

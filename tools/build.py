@@ -77,6 +77,7 @@ NAV = [('index.html', 'Home', 'मुख पृष्ठ', 'home'),
        ('ncert/index.html', 'NCERT', 'NCERT', 'ncert'),
        ('pyq-ncert.html', 'PYQs', 'PYQ', 'pyq'),
        ('revision.html', 'Revision', 'दोहराव', 'rev'),
+       ('hindu.html', 'The Hindu', 'द हिंदू', 'hindu'),
        ('search.html', 'Search', 'खोज', 'search')]
 
 MOCK_QUOTAS = {'Current Affairs': 20, 'Polity': 14, 'History': 10, 'Art & Culture': 5, 'Geography': 14,
@@ -505,6 +506,7 @@ def build():
     (ROOT / 'assets' / 'bank.js').write_text('window.BANK=' + js_data(bank) + ';\n', encoding='utf-8')
     (ROOT / 'mock.html').write_text(mock_page(), encoding='utf-8')
     (ROOT / 'search.html').write_text(search_page(catalog), encoding='utf-8')
+    (ROOT / 'hindu.html').write_text(hindu_page(), encoding='utf-8')
     (ROOT / 'revision.html').write_text(revision_page(), encoding='utf-8')
     (ROOT / 'plan.html').write_text(plan_page(catalog, note_list, ncert), encoding='utf-8')
     (ROOT / 'index.html').write_text(home_page(catalog, note_list, live_months, updates, stats, hi_stats, ncert), encoding='utf-8')
@@ -694,6 +696,45 @@ def mock_page():
           "UPSC.start(T);})();")
     body = ('<div id="app"></div><script src="assets/bank.js"></script><script>' + tool_js('engine.js') + '</script><script>' + js + '</script>')
     return shell('Random UPSC mock', body, depth=0, active='', lang_toggle=False)
+
+
+def hindu_page():
+    """The Hindu: links to The Hindu's own sign-in/e-paper pages and a date-wise daily analysis archive.
+    Daily entries live in assets/hindu-days.js (var EDITORIALS=[...]), written in our own words only:
+    never the paper's PDF or copied article text. tools/hindu.js renders them."""
+    def p(en, hi):
+        return f'<p>{bi(en, hi)}</p>'
+    def li(en, hi):
+        return f'<li>{bi(en, hi)}</li>'
+    body = ('<main class="page hd"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
+            f'<h1>{bih("The Hindu, read for Prelims", "द हिंदू, प्रारंभिक परीक्षा के लिए")}</h1>'
+            f'<p class="lede">{bi("Sign in on The Hindu's own site to read the day's paper, then use the date-wise analysis below to revise what UPSC can ask.", "द हिंदू की अपनी साइट पर साइन इन करके दिन का अख़बार पढ़ें, फिर नीचे के तिथिवार विश्लेषण से वह दोहराएँ जो UPSC पूछ सकता है।")}</p>'
+            '<div class="card" style="margin:16px 0">'
+            f'<h2>{bih("Sign in and read today's paper", "साइन इन करें और आज का अख़बार पढ़ें")}</h2>'
+            + p("This opens The Hindu's own e-paper reader. Sign in there with your subscription; this site never sees or stores your login.",
+                "यह द हिंदू का अपना ई-पेपर रीडर खोलता है। वहाँ अपनी सदस्यता से साइन इन करें; यह साइट आपका लॉगिन न देखती है, न सहेजती है।") +
+            '<div class="row" style="margin-top:12px;gap:10px;flex-wrap:wrap">'
+            f'<a class="btn pri" href="https://epaper.thehindu.com/reader" target="_blank" rel="noopener">{bi("Sign in to the e-paper", "ई-पेपर में साइन इन करें")}</a>'
+            f'<a class="btn" href="https://www.thehindu.com/opinion/editorial/" target="_blank" rel="noopener">{bi("Editorials", "संपादकीय")}</a>'
+            f'<a class="btn" href="https://www.thehindu.com/" target="_blank" rel="noopener">{bi("Website", "वेबसाइट")}</a></div>'
+            + '<p class="small muted" style="margin-top:12px">' + bi("The e-paper is The Hindu's paid, copyrighted content, so this site links to it and never hosts the PDF.",
+                "ई-पेपर द हिंदू की सशुल्क, कॉपीराइट सामग्री है, इसलिए यह साइट केवल उसका लिंक देती है और पीडीएफ़ कभी होस्ट नहीं करती।") + '</p></div>'
+            f'<h2>{bih("How to read it for Prelims in 30 minutes", "30 मिनट में प्रारंभिक परीक्षा के लिए कैसे पढ़ें")}</h2><ol>'
+            + li("Skip political drama, crime, city news and opinion about parties.", "राजनीतिक नाटक, अपराध, शहर की खबरें और दलों पर राय छोड़ें।")
+            + li("Read new laws, judgments, schemes, reports and indices, RBI decisions, places, species and defence exercises in the news.", "नए कानून, निर्णय, योजनाएँ, रिपोर्ट और सूचकांक, आरबीआई के फ़ैसले, चर्चित स्थान, प्रजातियाँ और रक्षा अभ्यास पढ़ें।")
+            + li("For each item ask the Prelims question: which article, which ministry, which body, where on the map.", "हर खबर पर प्रारंभिक प्रश्न पूछें: कौन सा अनुच्छेद, कौन सा मंत्रालय, कौन सी संस्था, नक्शे पर कहाँ।")
+            + li("Link it to a static concept, then write one line in a single notebook and revise it every Sunday.", "उसे किसी स्थिर अवधारणा से जोड़ें, फिर एक ही नोटबुक में एक पंक्ति लिखें और हर रविवार दोहराएँ।")
+            + '</ol>'
+            f'<h2 id="eds-h">{bih("Daily analysis, date-wise", "दैनिक विश्लेषण, तिथि अनुसार")}</h2>'
+            + '<p class="muted">' + bi("One entry per day, newest first: Prelims news by GS subject, the editorials' key points, and 3 to 5 practice questions with answers. Written in our own words from the day's paper.",
+                "हर दिन की एक प्रविष्टि, नवीनतम सबसे ऊपर: जीएस विषयवार प्रारंभिक परीक्षा की खबरें, संपादकीयों के मुख्य बिंदु, और उत्तर सहित 3 से 5 अभ्यास प्रश्न। दिन के अख़बार से हमारे अपने शब्दों में।") + '</p>'
+            '<div id="eds"></div></main>'
+            '<style>.hd #eds details{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:0 18px;margin:10px 0}'
+            '.hd #eds details[open]{padding-bottom:14px}.hd #eds summary{cursor:pointer;padding:14px 0;font-weight:600}'
+            '.hd #eds .qcard-a details{border:0;padding:0;margin:6px 0}.hd #eds h3{margin:18px 0 6px}.hd #eds .tag{margin-right:6px}</style>')
+    cfg = "<script>window.HINDU_CLS={en:'l-en',hi:'l-hi sub',card:'card',pill:'tag',lead:'lede',muted:'muted',small:'small',list:'',row:'row'};</script>"
+    return shell('The Hindu: daily analysis', body, depth=0, active='hindu',
+                 scripts=cfg + '<script src="assets/hindu-days.js"></script><script>' + tool_js('hindu.js') + '</script>')
 
 
 def search_page(catalog):
