@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>News digest: 16–18 Dec 2026</title><meta name="description" content="The news of 16–18 Dec 2026 in short, with the Prelims angle for each item."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html" class=on aria-current=page><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-ncert.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a></div><h1><span class="l-en">News digest: 16–18 Dec 2026</span><span class="l-hi sub">समाचार सार: 16–18 दिसंबर 2026</span></h1><p class="lede"><span class="l-en">The news of 16–18 Dec 2026 in short, with the Prelims angle for each item.</span><span class="l-hi sub">16–18 दिसंबर 2026 के समाचार संक्षेप में, हर विषय के प्रारंभिक परीक्षा दृष्टिकोण के साथ।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="ca-live-2026-12-19.html"><span class="l-en">Take this set's test</span><span class="l-hi">इस सेट का टेस्ट दें</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Polity and governance</span><span class="l-hi">राजव्यवस्था और शासन</span></a></li><li><a href="#s1"><span class="l-en">Economy</span><span class="l-hi">अर्थव्यवस्था</span></a></li><li><a href="#s2"><span class="l-en">International relations</span><span class="l-hi">अंतरराष्ट्रीय संबंध</span></a></li><li><a href="#s3"><span class="l-en">Environment</span><span class="l-hi">पर्यावरण</span></a></li><li><a href="#s4"><span class="l-en">Science and technology</span><span class="l-hi">विज्ञान और प्रौद्योगिकी</span></a></li><li><a href="#s5"><span class="l-en">Culture, places and days</span><span class="l-hi">संस्कृति, स्थान और दिवस</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Polity and governance</h2>
+<ul>
+<li><strong>No building on Ganga floodplains</strong>: on 16 December the Supreme Court barred construction in the active floodplain and the 25-year and 100-year flood zones, ordered unauthorised structures removed, and asked the 11 basin States and UTs to demarcate the zones, with satellite monitoring by ISRO centres. Next hearing: 24 February 2027. <em>Prelims angle:</em> a 100-year flood has a 1% chance in any year; the River Ganga Authorities Order, 2016 was made under the Environment (Protection) Act, 1986; NMCG began in 2011 as a registered society.</li>
+<li><strong>RTI and pending trials</strong>: in <em>Union of India v. Prabodh Saxena</em> (16 December) the Court held that Section 8(1)(h) can still protect information after a chargesheet is filed if disclosure would hamper the prosecution. <em>Prelims angle:</em> Section 8(2) public-interest override; Section 24 exempts Second Schedule security bodies except on corruption and human rights; since 2019 the information commissioners' term is set by the Centre (three years).</li>
+<li><strong>Resigning to escape the anti-defection law?</strong>: on 17 December the Supreme Court issued notice on a plea about six AIADMK MLAs in Tamil Nadu who defied the whip, resigned during disqualification proceedings and joined the TVK. <em>Prelims angle:</em> Article 190(3)(b) and the 33rd Amendment (1974); <em>Shrimanth Balasaheb Patil</em> (2019) allowed disqualified members to contest by-elections; Articles 75(1B), 164(1B) and 361B (91st Amendment).</li>
+<li><strong>Reach of human rights commissions</strong>: on 17 December the Court held that State commissions can look into abuses by private persons only where the State failed to act, cannot decide private disputes, and make recommendations that are not binding. An India Justice Report study (15 December) found only 10 of 27 State commissions at full strength. <em>Prelims angle:</em> Protection of Human Rights Act, 1993; SHRC chair is a former High Court Chief Justice or Judge; members are appointed by the Governor but removed by the President.</li>
+<li><strong>J&amp;K Assembly reaches 95</strong>: the Lieutenant Governor nominated two women, two Kashmiri migrants and one person displaced from PoJK. <em>Prelims angle:</em> Sections 15, 15A and 15B of the J&amp;K Reorganisation Act (15A and 15B added in 2023); 90 elected seats (Kashmir 47, Jammu 43); unicameral legislature since 2019.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>राजव्यवस्था और शासन</h2>
+<ul>
+<li><strong>गंगा के बाढ़ मैदानों में निर्माण पर रोक</strong>: 16 दिसंबर को सर्वोच्च न्यायालय ने सक्रिय बाढ़ मैदान तथा 25 वर्षीय और 100 वर्षीय बाढ़ क्षेत्रों में निर्माण पर रोक लगाई, अनधिकृत ढाँचे हटाने का आदेश दिया, और बेसिन के 11 राज्यों तथा केंद्रशासित प्रदेशों से इसरो केंद्रों की उपग्रह निगरानी के साथ क्षेत्रों का सीमांकन करने को कहा। अगली सुनवाई: 24 फ़रवरी 2027। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> 100 वर्षीय बाढ़ की किसी भी वर्ष में संभावना 1% है; गंगा नदी प्राधिकरण आदेश, 2016 पर्यावरण (संरक्षण) अधिनियम, 1986 के तहत बना; NMCG 2011 में पंजीकृत सोसाइटी के रूप में शुरू हुआ।</li>
+<li><strong>RTI और लंबित मुकदमे</strong>: <em>भारत संघ बनाम प्रबोध सक्सेना</em> (16 दिसंबर) में न्यायालय ने कहा कि आरोप-पत्र दाखिल होने के बाद भी धारा 8(1)(h) सूचना को संरक्षण दे सकती है, यदि प्रकटीकरण से अभियोजन में बाधा पड़े। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> धारा 8(2) का लोकहित प्रावधान; धारा 24 दूसरी अनुसूची के सुरक्षा निकायों को छूट देती है, भ्रष्टाचार और मानवाधिकार को छोड़कर; 2019 से सूचना आयुक्तों का कार्यकाल केंद्र तय करता है (तीन वर्ष)।</li>
+<li><strong>दल-बदल कानून से बचने के लिए त्यागपत्र?</strong>: 17 दिसंबर को सर्वोच्च न्यायालय ने तमिलनाडु के उन छह AIADMK विधायकों से जुड़ी याचिका पर नोटिस जारी किया जिन्होंने व्हिप की अवहेलना की, निरर्हता कार्यवाही के दौरान त्यागपत्र दिया और TVK में शामिल हो गए। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> अनुच्छेद 190(3)(b) और 33वाँ संशोधन (1974); <em>श्रीमंत बालासाहेब पाटिल</em> (2019) ने निरर्हित सदस्यों को उपचुनाव लड़ने दिया; अनुच्छेद 75(1B), 164(1B) और 361B (91वाँ संशोधन)।</li>
+<li><strong>मानवाधिकार आयोगों का दायरा</strong>: 17 दिसंबर को न्यायालय ने कहा कि राज्य आयोग निजी व्यक्तियों द्वारा उत्पीड़न की जाँच तभी कर सकते हैं जब राज्य कार्रवाई में विफल रहा हो, वे निजी विवादों का निर्णय नहीं कर सकते, और उनकी सिफ़ारिशें बाध्यकारी नहीं हैं। इंडिया जस्टिस रिपोर्ट के एक अध्ययन (15 दिसंबर) में 27 में से केवल 10 राज्य आयोग पूर्ण सदस्य संख्या वाले पाए गए। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> मानवाधिकार संरक्षण अधिनियम, 1993; SHRC का अध्यक्ष उच्च न्यायालय का पूर्व मुख्य न्यायाधीश या न्यायाधीश होता है; सदस्यों की नियुक्ति राज्यपाल करते हैं, पर हटाते राष्ट्रपति हैं।</li>
+<li><strong>जम्मू-कश्मीर विधानसभा 95 की हुई</strong>: उपराज्यपाल ने दो महिलाओं, दो कश्मीरी प्रवासियों और PoJK से विस्थापित एक व्यक्ति को मनोनीत किया। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> जम्मू-कश्मीर पुनर्गठन अधिनियम की धारा 15, 15A और 15B (15A और 15B 2023 में जोड़ी गईं); 90 निर्वाचित सीटें (कश्मीर 47, जम्मू 43); 2019 से एकसदनीय विधानमंडल।</li>
+</ul></div></section><section class="pair" id="s1"><div class="l-en"><h2>Economy</h2>
+<ul>
+<li><strong>India–EU FTA signed</strong>: Piyush Goyal and Maroš Šefčovič signed it in Brussels on 16 December; leaders also agreed to upgrade the Trade and Technology Council. Dairy is excluded, EU cars get 10% duty only within a 2,50,000 quota, and there is no CBAM exemption. <em>Prelims angle:</em> talks concluded on 27 January 2026; in India treaties are an executive act (Article 73), with Article 253 for implementing laws; the EU's first TTC was with the US (2021).</li>
+<li><strong>Climate Finance Taxonomy</strong>: released by the Department of Economic Affairs on 17 December, it is voluntary, follows an "adaptation first" approach and sorts activities into climate-supportive Tiers 1 and 2 and transition-supportive. <em>Prelims angle:</em> announced in the 2024-25 Budget; "do no significant harm" test; net zero by 2070 (COP26).</li>
+<li><strong>Fuel export duties cut</strong>: from 17 December the export duty on diesel fell from ₹8 to ₹0.50 a litre and the duty on ATF exports was removed. <em>Prelims angle:</em> Article 279A(5) keeps five petroleum products outside GST until the Council recommends a date; cesses and surcharges are outside the divisible pool (Article 270); the first windfall tax ran from July 2022 to December 2024.</li>
+<li><strong>Bengal's GI rice reaches the US</strong>: 5 tonnes of Tulaipanji and 8 tonnes of Gobindabhog were exported for the first time with APEDA's help. <em>Prelims angle:</em> both got GI tags in 2017; GI Act, 1999, registry in Chennai, ten-year renewable registration; Chak-hao is from Manipur and Pokkali from Kerala.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अर्थव्यवस्था</h2>
+<ul>
+<li><strong>भारत–EU मुक्त व्यापार समझौते पर हस्ताक्षर</strong>: पीयूष गोयल और मारोश शेफ़चोविच ने 16 दिसंबर को ब्रसेल्स में हस्ताक्षर किए; नेता व्यापार और प्रौद्योगिकी परिषद को उन्नत करने पर भी सहमत हुए। डेयरी बाहर है, EU की कारों पर 10% शुल्क केवल 2,50,000 के कोटे के भीतर है, और CBAM से कोई छूट नहीं है। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> वार्ता 27 जनवरी 2026 को पूरी हुई; भारत में संधि करना कार्यपालिका का कार्य है (अनुच्छेद 73), और लागू करने वाले कानूनों के लिए अनुच्छेद 253 है; EU की पहली TTC अमेरिका के साथ (2021) थी।</li>
+<li><strong>जलवायु वित्त वर्गीकरण</strong>: 17 दिसंबर को आर्थिक कार्य विभाग द्वारा जारी यह वर्गीकरण स्वैच्छिक है, "अनुकूलन पहले" दृष्टिकोण अपनाता है और गतिविधियों को जलवायु-सहायक टियर 1 और 2 तथा संक्रमण-सहायक श्रेणियों में बाँटता है। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> 2024-25 के बजट में घोषणा; "कोई उल्लेखनीय हानि नहीं" की कसौटी; 2070 तक शुद्ध-शून्य (COP26)।</li>
+<li><strong>ईंधन निर्यात शुल्क में कटौती</strong>: 17 दिसंबर से डीज़ल पर निर्यात शुल्क ₹8 से घटकर ₹0.50 प्रति लीटर हुआ और ATF निर्यात पर शुल्क हटा दिया गया। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> अनुच्छेद 279A(5) पाँच पेट्रोलियम उत्पादों को तब तक GST से बाहर रखता है जब तक परिषद तिथि न सुझाए; उपकर और अधिभार विभाज्य पूल से बाहर हैं (अनुच्छेद 270); पहला अप्रत्याशित लाभ कर जुलाई 2022 से दिसंबर 2024 तक रहा।</li>
+<li><strong>बंगाल का GI चावल अमेरिका पहुँचा</strong>: APEDA की सहायता से पहली बार 5 टन तुलाईपांजी और 8 टन गोबिंदभोग का निर्यात हुआ। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> दोनों को 2017 में GI टैग मिला; GI अधिनियम, 1999, रजिस्ट्री चेन्नई में, दस वर्ष का नवीकरणीय पंजीकरण; चाक-हाओ मणिपुर का और पोक्काली केरल का है।</li>
+</ul></div></section><section class="pair" id="s2"><div class="l-en"><h2>International relations</h2>
+<ul>
+<li><strong>India–Belgium Strategic Partnership</strong>: agreed on 16 December, with eight outcomes, including a migration and mobility MoU and a counter-terrorism working group; Belgium is joining the IPOI and CDRI. <em>Prelims angle:</em> IPOI announced at the East Asia Summit, Bangkok, 2019 (seven pillars); CDRI launched in New York in 2019, secretariat in New Delhi.</li>
+<li><strong>UNIFIL to leave Lebanon</strong>: Security Council resolution 2844 of 18 December (13–0, Russia and China abstaining) provides for a phased withdrawal through 2027 after the mandate ends on 31 December 2026. <em>Prelims angle:</em> UNIFIL set up in 1978 (resolutions 425 and 426); resolution 1701 (2006); a permanent member's abstention is not a veto; Indian troops have served since 1998.</li>
+<li><strong>All EU accession clusters open for Ukraine and Moldova</strong>: Clusters 4 and 5 were opened on 18 December. <em>Prelims angle:</em> 33 chapters in six clusters; Article 49 TEU needs unanimity and ratification by all members; Copenhagen criteria (1993); Moldova is landlocked, with the Prut on its border with Romania.</li>
+<li><strong>Attack off Djibouti</strong>: MT Lilac, with 12 Indian seafarers, was attacked on 16 December; two Indians were feared missing and the Indian Navy joined the search. <em>Prelims angle:</em> Djibouti lies on the Bab-el-Mandeb, borders Eritrea, Ethiopia and Somalia, hosts China's first overseas base (2017) and is in the Arab League.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अंतरराष्ट्रीय संबंध</h2>
+<ul>
+<li><strong>भारत–बेल्जियम रणनीतिक साझेदारी</strong>: 16 दिसंबर को तय हुई, आठ परिणामों के साथ, जिनमें प्रवासन और गतिशीलता पर समझौता ज्ञापन और आतंकवाद-रोधी कार्य समूह शामिल हैं; बेल्जियम IPOI और CDRI में शामिल हो रहा है। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> IPOI की घोषणा पूर्वी एशिया शिखर सम्मेलन, बैंकॉक, 2019 में हुई (सात स्तंभ); CDRI 2019 में न्यूयॉर्क में शुरू हुआ, सचिवालय नई दिल्ली में।</li>
+<li><strong>UNIFIL लेबनान से हटेगा</strong>: 18 दिसंबर के सुरक्षा परिषद संकल्प 2844 (13–0, रूस और चीन अलग रहे) में 31 दिसंबर 2026 को अधिदेश समाप्त होने के बाद 2027 भर चरणबद्ध वापसी का प्रावधान है। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> UNIFIL 1978 में बना (संकल्प 425 और 426); संकल्प 1701 (2006); स्थायी सदस्य का अलग रहना वीटो नहीं है; भारतीय सैनिक 1998 से तैनात हैं।</li>
+<li><strong>यूक्रेन और मोल्दोवा के लिए EU सदस्यता के सभी क्लस्टर खुले</strong>: 18 दिसंबर को क्लस्टर 4 और 5 खोले गए। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> छह क्लस्टरों में 33 अध्याय; यूरोपीय संघ संधि का अनुच्छेद 49 सर्वसम्मति और सभी सदस्यों का अनुसमर्थन माँगता है; कोपेनहेगन मानदंड (1993); मोल्दोवा स्थलरुद्ध है, और रोमानिया से उसकी सीमा पर प्रुत नदी है।</li>
+<li><strong>जिबूती के पास हमला</strong>: 12 भारतीय नाविकों वाले MT लिलैक पर 16 दिसंबर को हमला हुआ; दो भारतीयों के लापता होने की आशंका थी और भारतीय नौसेना खोज में शामिल हुई। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> जिबूती बाब-अल-मंदेब पर स्थित है, इसकी सीमाएँ इरिट्रिया, इथियोपिया और सोमालिया से लगती हैं, यहाँ चीन का पहला विदेशी अड्डा (2017) है और यह अरब लीग का सदस्य है।</li>
+</ul></div></section><section class="pair" id="s3"><div class="l-en"><h2>Environment</h2>
+<ul>
+<li><strong>First international flight on Indian SAF</strong>: Air India flew Delhi–London on 18 December on fuel made at IndianOil's Panipat refinery from used cooking oil. <em>Prelims angle:</em> CORSIA is an ICAO scheme, mandatory for most states from 2027; India's indicative SAF blending targets are 1% (2027), 2% (2028) and 5% (2030).</li>
+<li><strong>Kadar's river loach</strong>: a new golden-yellow loach from the Sholayar, a headwater of the Chalakudy river in Thrissur district, was named after the Kadar community. <em>Prelims angle:</em> the Kadar are a PVTG of Kerala; Athirappilly falls are on the Chalakudy.</li>
+<li><strong>Delhi–NCR air review</strong>: on 16 December the Environment Minister reported a 4% fall in Delhi's average AQI and 10% in PM2.5 for January–November 2026, and set deadlines for action plans. <em>Prelims angle:</em> CAQM was set up under a 2021 Act and covers adjoining areas of Punjab, which is not part of the NCR; PM2.5 means particles of 2.5 micrometres or less.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>पर्यावरण</h2>
+<ul>
+<li><strong>भारतीय SAF पर पहली अंतरराष्ट्रीय उड़ान</strong>: एयर इंडिया ने 18 दिसंबर को इंडियन ऑयल की पानीपत रिफ़ाइनरी में प्रयुक्त खाद्य तेल से बने ईंधन पर दिल्ली–लंदन उड़ान भरी। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> CORSIA ICAO की योजना है, जो 2027 से अधिकांश देशों के लिए अनिवार्य है; भारत के सांकेतिक SAF मिश्रण लक्ष्य 1% (2027), 2% (2028) और 5% (2030) हैं।</li>
+<li><strong>कादर की नदी लोच</strong>: त्रिशूर ज़िले में चालाकुडी नदी की उद्गम धारा शोलयार से मिली एक नई सुनहरी-पीली लोच का नाम कादर समुदाय पर रखा गया। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> कादर केरल का एक PVTG है; अथिरापल्ली जलप्रपात चालाकुडी पर है।</li>
+<li><strong>दिल्ली–NCR वायु समीक्षा</strong>: 16 दिसंबर को पर्यावरण मंत्री ने बताया कि जनवरी–नवंबर 2026 में दिल्ली का औसत AQI 4% और PM2.5 10% घटा, और कार्य योजनाओं की समय-सीमाएँ तय कीं। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> CAQM 2021 के अधिनियम से बना और पंजाब के निकटवर्ती क्षेत्रों पर भी लागू है, जबकि पंजाब NCR का हिस्सा नहीं है; PM2.5 का अर्थ 2.5 माइक्रोमीटर या उससे छोटे कण है।</li>
+</ul></div></section><section class="pair" id="s4"><div class="l-en"><h2>Science and technology</h2>
+<ul>
+<li><strong>Space year in review</strong>: the Department of Space's review of 17 December listed EOS-05, India's first imaging satellite for geosynchronous orbit, Skyroot's Vikram-I (the first private orbital launch from Indian soil, from Sriharikota) and NavIC's restoration by NVS-03. <em>Prelims angle:</em> a geosynchronous orbit takes one sidereal day (about 23 h 56 min); only the equatorial, zero-inclination case is geostationary.</li>
+<li><strong>New platforms</strong>: the Navy commissioned the anti-submarine shallow water craft Amini and the diving support craft DSC A22 at Visakhapatnam on 18 December; the Coast Guard inducted its second pollution control vessel, Samudra Prachet, on 17 December; an IAF C-17 flew the Zorawar light tank to Leh; and three HTT-40 trainers are due on 22 December. <em>Prelims angle:</em> the Coast Guard is under the Ministry of Defence and coordinates oil-spill response; HTT-40 is a basic trainer, HAL's light combat helicopter is Prachand.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>विज्ञान और प्रौद्योगिकी</h2>
+<ul>
+<li><strong>अंतरिक्ष वर्ष की समीक्षा</strong>: 17 दिसंबर की अंतरिक्ष विभाग की समीक्षा में भू-तुल्यकालिक कक्षा के लिए भारत का पहला इमेजिंग उपग्रह EOS-05, स्काईरूट का विक्रम-I (श्रीहरिकोटा से भारतीय भूमि से पहला निजी कक्षीय प्रक्षेपण) और NVS-03 द्वारा NavIC की बहाली गिनाई गई। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> भू-तुल्यकालिक कक्षा की अवधि एक नाक्षत्र दिवस (लगभग 23 घंटे 56 मिनट) है; केवल भूमध्यरेखीय, शून्य झुकाव वाली कक्षा भूस्थिर होती है।</li>
+<li><strong>नए प्लेटफ़ॉर्म</strong>: नौसेना ने 18 दिसंबर को विशाखापत्तनम में पनडुब्बी-रोधी उथले जल पोत अमिनी और गोताखोरी सहायता पोत DSC A22 को कमीशन किया; तटरक्षक बल ने 17 दिसंबर को अपना दूसरा प्रदूषण नियंत्रण पोत समुद्र प्रचेत शामिल किया; वायुसेना के C-17 ने ज़ोरावर हल्के टैंक को लेह पहुँचाया; और तीन HTT-40 प्रशिक्षक विमान 22 दिसंबर को शामिल होने हैं। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> तटरक्षक बल रक्षा मंत्रालय के अधीन है और तेल रिसाव प्रतिक्रिया का समन्वय करता है; HTT-40 बुनियादी प्रशिक्षक विमान है, HAL का हल्का लड़ाकू हेलीकॉप्टर प्रचंड है।</li>
+</ul></div></section><section class="pair" id="s5"><div class="l-en"><h2>Culture, places and days</h2>
+<ul>
+<li><strong>Kakori martyrs and December days</strong>: 17 and 19 December marked 99 years since the hanging of Rajendra Nath Lahiri, Ram Prasad Bismil, Ashfaqulla Khan and Roshan Singh; 16 December was Vijay Diwas (55 years since 1971) and 18 December both Minorities Rights Day and International Migrants Day. <em>Prelims angle:</em> Kakori train action, 9 August 1925, by the HRA; HSRA formed at Feroz Shah Kotla in 1928; UN minorities declaration of 18 December 1992; National Energy Conservation Day is 14 December.</li>
+<li><strong>Music Academy at 100</strong>: the Chennai academy is holding its 100th annual conference, and veena player Jayanthi Kumaresh is to receive the Sangita Kalanidhi, the first veena artiste so honoured in 34 years. <em>Prelims angle:</em> founded in 1928 after the 1927 Madras Congress; the Natya Shastra classes the veena as a tata (stringed) instrument; Chennai has been a UNESCO City of Music since 2017.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>संस्कृति, स्थान और दिवस</h2>
+<ul>
+<li><strong>काकोरी के शहीद और दिसंबर के दिवस</strong>: 17 और 19 दिसंबर को राजेंद्र नाथ लाहिड़ी, राम प्रसाद बिस्मिल, अशफ़ाक़उल्ला ख़ान और रोशन सिंह की फाँसी के 99 वर्ष पूरे हुए; 16 दिसंबर को विजय दिवस (1971 के 55 वर्ष) और 18 दिसंबर को अल्पसंख्यक अधिकार दिवस तथा अंतरराष्ट्रीय प्रवासी दिवस दोनों थे। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> काकोरी ट्रेन एक्शन, 9 अगस्त 1925, HRA द्वारा; HSRA 1928 में फ़िरोज़शाह कोटला में बना; 18 दिसंबर 1992 की संयुक्त राष्ट्र अल्पसंख्यक घोषणा; राष्ट्रीय ऊर्जा संरक्षण दिवस 14 दिसंबर को है।</li>
+<li><strong>म्यूज़िक अकादमी के 100 वर्ष</strong>: चेन्नई की यह अकादमी अपना 100वाँ वार्षिक सम्मेलन आयोजित कर रही है, और वीणा वादक जयंती कुमारेश को संगीत कलानिधि मिलना है, 34 वर्षों में यह सम्मान पाने वाली पहली वीणा कलाकार। <em>प्रारंभिक परीक्षा दृष्टिकोण:</em> 1927 के मद्रास कांग्रेस अधिवेशन के बाद 1928 में स्थापना; नाट्यशास्त्र वीणा को तत (तार) वाद्य मानता है; चेन्नई 2017 से यूनेस्को का संगीत नगर है।</li>
+</ul></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>

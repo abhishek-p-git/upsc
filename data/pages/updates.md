@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-19
+- Added CA live set for 16–18 Dec 2026 (25 questions) and its news digest. / 16–18 दिसंबर 2026 का CA लाइव सेट (25 प्रश्न) और समाचार सार जोड़ा।
+
 ### 2026-12-16
 - Added CA live set for 13–15 Dec 2026 (25 questions) and its news digest. / 13–15 दिसंबर 2026 का CA लाइव सेट (25 प्रश्न) और समाचार सार जोड़ा।
 

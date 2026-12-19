@@ -1,6 +1,6 @@
 {
- "total": 3850,
- "hindi": 3850,
+ "total": 3875,
+ "hindi": 3875,
  "folders": [
   {
    "folder": "other-questions",
@@ -1053,14 +1053,54 @@
      "date": "2026-12-16",
      "period": "13–15 Dec 2026",
      "digest": "ca-live-2026-12-16-digest.html"
+    },
+    {
+     "id": "ca-live-2026-12-19",
+     "title": "CA Live: 16–18 Dec 2026",
+     "title_hi": "CA लाइव: 16–18 दिसंबर 2026",
+     "desc": "The Ganga floodplain ban, RTI and pending prosecutions, resignations and the anti-defection law, human rights commissions, J&K's nominated MLAs, Maharashtra's clinical establishments Bill, a Supreme Court judge from the Bar, the India–EU FTA, the climate finance taxonomy, fuel export duties, GI rice exports, India–Belgium ties, the India–EU leaders' meeting, UNIFIL's exit, EU talks with Ukraine and Moldova, the attack off Djibouti, sustainable aviation fuel, a new loach from Kerala, a pollution control vessel, Delhi–NCR air, EOS-05, naval inductions, the Kakori martyrs, December days and the Music Academy centenary.",
+     "desc_hi": "गंगा बाढ़ के मैदानों में निर्माण पर रोक, RTI और लंबित अभियोजन, त्यागपत्र और दल-बदल विरोधी कानून, मानवाधिकार आयोग, जम्मू-कश्मीर के मनोनीत विधायक, महाराष्ट्र का नैदानिक प्रतिष्ठान विधेयक, बार से सर्वोच्च न्यायालय का न्यायाधीश, भारत–EU मुक्त व्यापार समझौता, जलवायु वित्त वर्गीकरण, ईंधन निर्यात शुल्क, GI चावल का निर्यात, भारत–बेल्जियम संबंध, भारत–EU नेताओं की बैठक, UNIFIL की वापसी, यूक्रेन और मोल्दोवा से EU की वार्ता, जिबूती के पास हमला, सतत विमानन ईंधन, केरल की नई लोच मछली, प्रदूषण नियंत्रण पोत, दिल्ली–NCR की वायु, EOS-05, नौसेना में शामिल पोत, काकोरी के शहीद, दिसंबर के दिवस और म्यूज़िक अकादमी का शताब्दी सम्मेलन।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Polity and Governance",
+       7
+      ],
+      [
+       "International Relations",
+       5
+      ],
+      [
+       "Economy",
+       4
+      ],
+      [
+       "Environment",
+       4
+      ],
+      [
+       "Places and Culture",
+       3
+      ],
+      [
+       "Science and Technology",
+       2
+      ]
+     ],
+     "file": "ca-live/ca-live-2026-12-19.html",
+     "date": "2026-12-19",
+     "period": "16–18 Dec 2026",
+     "digest": "ca-live-2026-12-19-digest.html"
     }
    ],
    "months": [
     {
      "key": "2026-12",
      "id": "ca-live-month-2026-12",
-     "n": 100,
-     "sets": 4,
+     "n": 125,
+     "sets": 5,
      "file": "ca-live/ca-live-month-2026-12.html"
     }
    ]
