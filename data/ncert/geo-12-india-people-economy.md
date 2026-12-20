@@ -187,7 +187,7 @@ Vande Bharat trains began in 2019; the Eastern Dedicated Freight Corridor was co
 | Tuticorin (V.O. Chidambaranar) | handles cargo for south Tamil Nadu and Sri Lanka |
 
 ```box Updates since the book
-Vizhinjam International Seaport in Kerala, India's first deep-water container transshipment port and its first semi-automated port, was commissioned on 2 May 2025. A new deep-draught port is being built at Vadhavan in Maharashtra. Trade deals include the India–EFTA TEPA (2025), the India–UK CETA (2025) and the India–EU FTA (concluded 2026).
+Vizhinjam International Seaport in Kerala, India's first deep-water container transshipment port and its first semi-automated port, was commissioned on 2 May 2025. A new deep-draught port is being built at Vadhavan in Maharashtra. Trade deals include the India–EFTA TEPA (2025), the India–UK CETA (2025) and the India–EU FTA (concluded and signed in 2026).
 ```
 
 ## Chapter 9: Geographical Perspective on Selected Issues and Problems

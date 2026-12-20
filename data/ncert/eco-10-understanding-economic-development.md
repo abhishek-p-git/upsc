@@ -107,7 +107,7 @@ Digital payments, especially **UPI**, are now the most common way to pay in Indi
 - **Fair globalisation**: benefits should be shared more widely; the government can protect labour laws, support small producers, use trade barriers where needed, and negotiate at the WTO for fairer rules.
 
 ```box Updates since the book
-The WTO has **166** members since Comoros and Timor-Leste joined in 2024. India's trade agreements now include the **India–EFTA Trade and Economic Partnership Agreement** (in force from 1 October 2025), a free trade agreement with the **United Kingdom** signed in July 2025, and the **India–EU FTA**, concluded on 27 January 2026.
+The WTO has **166** members since Comoros and Timor-Leste joined in 2024. India's trade agreements now include the **India–EFTA Trade and Economic Partnership Agreement** (in force from 1 October 2025), a free trade agreement with the **United Kingdom** signed in July 2025, and the **India–EU FTA**, concluded on 27 January 2026 and signed on 16 December 2026.
 ```
 
 ## Dropped chapter worth reading: Consumer Rights

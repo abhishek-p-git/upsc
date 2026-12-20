@@ -165,7 +165,7 @@ Know the termini of the major railway lines, which canal has locks (Panama, six)
   - by **function**: **oil ports** (such as Maracaibo in Venezuela), **ports of call** on main sea routes (Singapore, Aden, Honolulu), **packet stations** or ferry ports (Dover and Calais), **entrepôt ports** that collect goods for re-export (**Singapore** for Asia, **Rotterdam** for Europe, Copenhagen for the Baltic) and **naval ports** (Kochi, Karwar).
 
 ```box Updates since the book
-NAFTA was replaced by the United States–Mexico–Canada Agreement (USMCA) in July 2020. India's recent trade deals include the India–EFTA TEPA (in force from 1 October 2025), the India–UK Comprehensive Economic and Trade Agreement (signed July 2025) and the India–EU FTA (concluded in January 2026).
+NAFTA was replaced by the United States–Mexico–Canada Agreement (USMCA) in July 2020. India's recent trade deals include the India–EFTA TEPA (in force from 1 October 2025), the India–UK Comprehensive Economic and Trade Agreement (signed July 2025) and the India–EU FTA (concluded in January 2026, signed in December 2026).
 ```
 
 ## Dropped chapters worth reading: Population Composition and Human Settlements

@@ -85,7 +85,7 @@ After the Pahalgam terror attack (April 2025), India put the Indus Waters Treaty
 - **The UN in a unipolar world**: it remains the forum where states can discuss and negotiate, even if powerful states sometimes bypass it.
 
 ```box Updates since the book
-António Guterres's second term ends on 31 December 2026, and the selection of the tenth Secretary-General was under way in late 2026; no woman has yet held the post. India is a candidate for a non-permanent Security Council seat for 2028–29. The United States left the WHO in January 2026.
+António Guterres's second term ends on 31 December 2026, and the selection of the tenth Secretary-General was under way in late 2026 (the Security Council's eleventh straw poll, on 16 December, again produced no agreed candidate, so a caretaker was expected from 1 January 2027); no woman has yet held the post. India is a candidate for a non-permanent Security Council seat for 2028–29. The United States left the WHO in January 2026.
 ```
 
 ## Chapter 5: Security in the Contemporary World
@@ -136,7 +136,7 @@ The Paris Agreement (2015) replaced Kyoto's approach with national pledges from 
 - **Resistance**: left-wing critics call it **imperialism**; right-wing critics worry about culture and the state; the **World Social Forum** (first held at **Porto Alegre, Brazil, in 2001**; held in **Mumbai in 2004**) brings together opponents of neoliberal globalisation.
 
 ```box Updates since the book
-India's trade agreements now include the India–EFTA TEPA (in force October 2025), the India–UK CETA (signed July 2025) and the India–EU FTA (concluded January 2026).
+India's trade agreements now include the India–EFTA TEPA (in force October 2025), the India–UK CETA (signed July 2025) and the India–EU FTA (concluded January 2026, signed December 2026).
 ```
 
 ## Dropped chapters worth reading: The Cold War Era, US Hegemony in World Politics
