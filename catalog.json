@@ -1,6 +1,6 @@
 {
- "total": 3900,
- "hindi": 3900,
+ "total": 3918,
+ "hindi": 3918,
  "folders": [
   {
    "folder": "other-questions",
@@ -1133,14 +1133,58 @@
      "date": "2026-12-22",
      "period": "19–21 Dec 2026",
      "digest": "ca-live-2026-12-22-digest.html"
+    },
+    {
+     "id": "ca-live-2026-12-23",
+     "title": "CA Live: 22 Dec 2026",
+     "title_hi": "CA लाइव: 22 दिसंबर 2026",
+     "desc": "Delhi's unauthorised colonies, the supplementary demands, new limits on OCI cardholders, removal of Public Service Commission members, the RBI's government securities directions, all-India financial institutions, ports and waterways, the DPIIT review, rooftop solar, sulphur and fertilisers, the Prime Minister in Varanasi, the four-nation tour, places in West Asia, the gharial action plan, MERS in China, reusable rockets, the Barabar and Nagarjuni caves and the Khelo India Youth Games.",
+     "desc_hi": "दिल्ली की अनधिकृत कॉलोनियाँ, अनुपूरक माँगें, OCI कार्डधारकों पर नई सीमाएँ, लोक सेवा आयोग के सदस्यों को हटाना, सरकारी प्रतिभूतियों पर RBI के निदेश, अखिल भारतीय वित्तीय संस्थाएँ, पत्तन और जलमार्ग, DPIIT की समीक्षा, रूफ़टॉप सोलर, सल्फर और उर्वरक, वाराणसी में प्रधानमंत्री, चार देशों की यात्रा, पश्चिम एशिया के स्थान, घड़ियाल कार्य योजना, चीन में MERS, पुनः प्रयोज्य रॉकेट, बराबर और नागार्जुनी गुफाएँ तथा खेलो इंडिया यूथ गेम्स।",
+     "n": 18,
+     "n_hi": 18,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Polity and Governance",
+       4
+      ],
+      [
+       "Economy",
+       4
+      ],
+      [
+       "Schemes and Agriculture",
+       3
+      ],
+      [
+       "International Relations",
+       2
+      ],
+      [
+       "Science and Technology",
+       2
+      ],
+      [
+       "Culture and Sports",
+       2
+      ],
+      [
+       "Environment",
+       1
+      ]
+     ],
+     "file": "ca-live/ca-live-2026-12-23.html",
+     "date": "2026-12-23",
+     "period": "22 Dec 2026",
+     "digest": "ca-live-2026-12-23-digest.html"
     }
    ],
    "months": [
     {
      "key": "2026-12",
      "id": "ca-live-month-2026-12",
-     "n": 150,
-     "sets": 6,
+     "n": 168,
+     "sets": 7,
      "file": "ca-live/ca-live-month-2026-12.html"
     }
    ]
