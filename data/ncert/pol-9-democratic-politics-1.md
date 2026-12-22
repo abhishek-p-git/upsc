@@ -54,7 +54,7 @@ Women in Saudi Arabia voted for the first time in municipal elections in Decembe
 - **Institutional design**: the Constitution lays down procedures for choosing rulers, divides powers among institutions, and can be **amended** to keep it in tune with people's aspirations.
 
 ```box Updates since the book
-India marked 75 years of the Constitution on 26 November 2024 (**Samvidhan Divas**). On 25 November 2024, the Supreme Court upheld the words "socialist" and "secular", added to the Preamble in 1976. The latest amendment, the **106th** (2023), reserves one-third of seats in the Lok Sabha and state assemblies for women.
+India marked 75 years of the Constitution on 26 November 2024 (**Samvidhan Divas**). On 25 November 2024, the Supreme Court upheld the words "socialist" and "secular", added to the Preamble in 1976. The **106th** Amendment (2023) reserves one-third of seats in the Lok Sabha and state assemblies for women. The latest, the **107th** (assent 12 December 2026), raises the maximum strength of the Lok Sabha to 850, from a date to be notified.
 ```
 
 ## Chapter 3: Electoral Politics

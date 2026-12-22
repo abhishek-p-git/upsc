@@ -136,7 +136,7 @@ The Paris Agreement (2015) replaced Kyoto's approach with national pledges from 
 - **Resistance**: left-wing critics call it **imperialism**; right-wing critics worry about culture and the state; the **World Social Forum** (first held at **Porto Alegre, Brazil, in 2001**; held in **Mumbai in 2004**) brings together opponents of neoliberal globalisation.
 
 ```box Updates since the book
-India's trade agreements now include the India–EFTA TEPA (in force October 2025), the India–UK CETA (signed July 2025) and the India–EU FTA (concluded January 2026, signed December 2026).
+India's trade agreements now include the India–EFTA TEPA (in force October 2025), the India–UK CETA (signed July 2025, in force July 2026) and the India–EU FTA (concluded January 2026, signed December 2026).
 ```
 
 ## Dropped chapters worth reading: The Cold War Era, US Hegemony in World Politics

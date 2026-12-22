@@ -97,7 +97,7 @@ Balance of payments
 - India's current account deficit is driven by the goods trade deficit, partly offset by **services exports** and **remittances** (India is the world's largest recipient of remittances).
 - Exchange rate: market-determined with RBI intervention (managed float). **Rupee depreciation** helps exports, makes imports costlier. **Current account convertibility** since 1994; partial capital account convertibility.
 - Institutions: **IMF** (Bretton Woods 1944; quota-based votes; Special Drawing Rights), **World Bank** group (IBRD, IDA, IFC, MIGA, ICSID), **WTO** (1995; replaced GATT; most-favoured-nation principle), **New Development Bank** (BRICS, Shanghai), **AIIB** (Beijing; India the second-largest shareholder).
-- Trade deals: India–UAE CEPA (2022), India–Australia ECTA (2022), **India–EFTA TEPA** (in force 1 October 2025), **India–UK CETA** (signed July 2025).
+- Trade deals: India–UAE CEPA (2022), India–Australia ECTA (2022), **India–EFTA TEPA** (in force 1 October 2025), **India–UK CETA** (signed July 2025, in force 15 July 2026), India–Oman CEPA (in force 1 June 2026).
 
 ## Agriculture, industry and labour
 

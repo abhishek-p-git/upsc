@@ -16,7 +16,7 @@ order: 10
 - **16th Finance Commission** (chair Arvind Panagariya; award period 2026-27 to 2030-31): states' share of the divisible pool kept at **41%**. Horizontal weights: income distance 42.5%, population 17.5%, area 10%, forest and ecology 10%, demographic performance 10%, and a new **contribution to GDP** criterion at 10%. Tax effort was dropped.
 - **RBI repo rate**: cut to 5.25% in December 2025; raised to 5.50% in October 2026 with the stance changed to "calibrated tightening"; raised by 50 basis points to **6.00%** on 4 December 2026 (64th MPC meeting). Governor: Sanjay Malhotra.
 - **VB-G RAM G Act, 2025** (Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin)): replaced MGNREGA from **1 July 2026**; guarantees **125 days** of wage work a year to rural households (up from 100); funding moves to state-wise normative allocations.
-- Trade: India–UK Comprehensive Economic and Trade Agreement signed July 2025; **India–EU FTA** concluded 27 January 2026 at the India–EU Summit in New Delhi and signed in Brussels on 16 December 2026. The 8th Central Pay Commission is chaired by Justice Ranjana Prakash Desai.
+- Trade: India–UK Comprehensive Economic and Trade Agreement signed July 2025, in force 15 July 2026; **India–EU FTA** concluded 27 January 2026 at the India–EU Summit in New Delhi and signed in Brussels on 16 December 2026. The 8th Central Pay Commission is chaired by Justice Ranjana Prakash Desai.
 
 ## Polity and governance
 
