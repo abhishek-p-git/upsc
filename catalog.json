@@ -1,6 +1,6 @@
 {
- "total": 3875,
- "hindi": 3875,
+ "total": 3900,
+ "hindi": 3900,
  "folders": [
   {
    "folder": "other-questions",
@@ -1093,14 +1093,54 @@
      "date": "2026-12-19",
      "period": "16–18 Dec 2026",
      "digest": "ca-live-2026-12-19-digest.html"
+    },
+    {
+     "id": "ca-live-2026-12-22",
+     "title": "CA Live: 19–21 Dec 2026",
+     "title_hi": "CA लाइव: 19–21 दिसंबर 2026",
+     "desc": "The Winter Session and its Bills, the GST amendments, forest rights and PESA, the Supreme Court at full strength, public sector bank reform, the revised core industries index, the Egmont Group meetings, Gujarat's semiconductor policy, the BRICS handover, a caretaker UN Secretary-General, the NBWL and tiger reserves, Chilika's revival, places in the news, the December solstice, the Hokkaido earthquake, a 10-qubit processor, ICGS Aparajit, Goa's liberation, World Meditation Day, Kumartuli's GI tag, Rashtrapati Nilayam, Ramanujan, Siddha Day and the days at the end of December.",
+     "desc_hi": "शीतकालीन सत्र और उसके विधेयक, GST संशोधन, वन अधिकार और पेसा, पूर्ण संख्या वाला सर्वोच्च न्यायालय, सार्वजनिक क्षेत्र के बैंकों में सुधार, प्रमुख उद्योगों का संशोधित सूचकांक, एग्मोंट समूह की बैठकें, गुजरात की सेमीकंडक्टर नीति, ब्रिक्स अध्यक्षता का हस्तांतरण, संयुक्त राष्ट्र के कार्यवाहक महासचिव, राष्ट्रीय वन्यजीव बोर्ड और बाघ अभयारण्य, चिल्का का पुनरुद्धार, ख़बरों में रहे स्थान, दिसंबर संक्रांति, होक्काइडो भूकंप, 10-क्यूबिट प्रोसेसर, ICGS अपराजित, गोवा की मुक्ति, विश्व ध्यान दिवस, कुमारटुली का GI टैग, राष्ट्रपति निलयम, रामानुजन, सिद्ध दिवस और दिसंबर के अंतिम सप्ताह के दिवस।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Places and Culture",
+       7
+      ],
+      [
+       "Polity and Governance",
+       5
+      ],
+      [
+       "Environment",
+       5
+      ],
+      [
+       "Economy",
+       4
+      ],
+      [
+       "International Relations",
+       2
+      ],
+      [
+       "Science and Technology",
+       2
+      ]
+     ],
+     "file": "ca-live/ca-live-2026-12-22.html",
+     "date": "2026-12-22",
+     "period": "19–21 Dec 2026",
+     "digest": "ca-live-2026-12-22-digest.html"
     }
    ],
    "months": [
     {
      "key": "2026-12",
      "id": "ca-live-month-2026-12",
-     "n": 125,
-     "sets": 5,
+     "n": 150,
+     "sets": 6,
      "file": "ca-live/ca-live-month-2026-12.html"
     }
    ]
