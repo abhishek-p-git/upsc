@@ -1,6 +1,6 @@
 {
- "total": 4518,
- "hindi": 4518,
+ "total": 4618,
+ "hindi": 4618,
  "folders": [
   {
    "folder": "other-questions",
@@ -598,6 +598,231 @@
    "blurb": "Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.",
    "blurb_hi": "UPSC प्रारंभिक परीक्षा के असली प्रश्नपत्र टाइमर वाले टेस्ट के रूप में: आधिकारिक कुंजी, पूरी व्याख्या और हर विकल्प पर टिप्पणी। नवीनतम पहले।",
    "tests": [
+    {
+     "id": "pyq-2020-gs1",
+     "title": "UPSC Prelims 2020: GS Paper I",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2020: सामान्य अध्ययन I",
+     "desc": "The real paper of 4 October 2020, Set A, with answers from UPSC's final key. UPSC dropped Questions 27 and 52, so they are not scored. The general category cut-off that year was 92.51 out of 200.",
+     "desc_hi": "4 अक्टूबर 2020 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम कुंजी के उत्तरों के साथ। UPSC ने प्रश्न 27 और 52 हटा दिए थे, इसलिए उन पर अंक नहीं हैं। उस साल सामान्य वर्ग का कट-ऑफ 200 में से 92.51 था।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Agriculture",
+       13
+      ],
+      [
+       "Protected areas",
+       5
+      ],
+      [
+       "Rights, duties and directive principles",
+       4
+      ],
+      [
+       "Economic history of British India",
+       4
+      ],
+      [
+       "External sector",
+       4
+      ],
+      [
+       "Parliament",
+       3
+      ],
+      [
+       "Governance and public ethics",
+       3
+      ],
+      [
+       "Buddhism",
+       3
+      ],
+      [
+       "Biotechnology and health",
+       3
+      ],
+      [
+       "Emerging technologies",
+       3
+      ],
+      [
+       "Pollution",
+       3
+      ],
+      [
+       "Energy",
+       3
+      ],
+      [
+       "Welfare laws and schemes",
+       2
+      ],
+      [
+       "Public finance",
+       2
+      ],
+      [
+       "Social reform movements",
+       2
+      ],
+      [
+       "Gupta age",
+       2
+      ],
+      [
+       "Computers and AI",
+       2
+      ],
+      [
+       "Money and monetary policy",
+       2
+      ],
+      [
+       "Banking and financial inclusion",
+       2
+      ],
+      [
+       "Species in the news",
+       2
+      ],
+      [
+       "Government schemes",
+       1
+      ],
+      [
+       "Fundamental Rights",
+       1
+      ],
+      [
+       "Summits and declarations",
+       1
+      ],
+      [
+       "Judiciary and writs",
+       1
+      ],
+      [
+       "Parts and schedules of the Constitution",
+       1
+      ],
+      [
+       "World Bank and IMF",
+       1
+      ],
+      [
+       "Elections and delimitation",
+       1
+      ],
+      [
+       "Early medieval kingdoms",
+       1
+      ],
+      [
+       "Early medieval economy",
+       1
+      ],
+      [
+       "National movement, 1885–1919",
+       1
+      ],
+      [
+       "Gandhi and mass movements",
+       1
+      ],
+      [
+       "Mauryan empire",
+       1
+      ],
+      [
+       "Peasant movements",
+       1
+      ],
+      [
+       "Ancient texts and authors",
+       1
+      ],
+      [
+       "Digital economy",
+       1
+      ],
+      [
+       "Space",
+       1
+      ],
+      [
+       "Biology",
+       1
+      ],
+      [
+       "Minerals and energy resources",
+       1
+      ],
+      [
+       "Insurance and pensions",
+       1
+      ],
+      [
+       "India and its neighbours",
+       1
+      ],
+      [
+       "International organisations and treaties",
+       1
+      ],
+      [
+       "Demand, supply and inflation",
+       1
+      ],
+      [
+       "World mapping",
+       1
+      ],
+      [
+       "Financial markets",
+       1
+      ],
+      [
+       "Infrastructure and transport",
+       1
+      ],
+      [
+       "Biodiversity conservation",
+       1
+      ],
+      [
+       "Climate change",
+       1
+      ],
+      [
+       "Minerals and mining",
+       1
+      ],
+      [
+       "Climate of India",
+       1
+      ],
+      [
+       "Physiography of India",
+       1
+      ],
+      [
+       "Archaeological sites",
+       1
+      ],
+      [
+       "Drainage of India",
+       1
+      ],
+      [
+       "Climatology",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2020-gs1.html"
+    },
     {
      "id": "pyq-2021-gs1",
      "title": "UPSC Prelims 2021: GS Paper I",

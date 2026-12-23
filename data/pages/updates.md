@@ -10,6 +10,10 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-23 (solved paper: 2020)
+
+- Added the real [2020 GS Paper I](pyq-papers/pyq-2020-gs1.html): all 100 questions of Set A with the answers of UPSC's final key, an explanation and a note on every option. UPSC dropped Questions 27 and 52, so they are not scored. Where UPSC's answer is debatable (Questions 13, 38, 41, 48 and 90), the explanation says so. / असली [2020 GS प्रश्नपत्र I](pyq-papers/pyq-2020-gs1.html) जोड़ा: सेट A के सभी 100 प्रश्न, UPSC की अंतिम कुंजी के उत्तर, व्याख्या और हर विकल्प पर टिप्पणी के साथ। UPSC ने प्रश्न 27 और 52 हटा दिए थे, इसलिए उन पर अंक नहीं हैं। जहाँ UPSC का उत्तर विवादित है (प्रश्न 13, 38, 41, 48 और 90), वहाँ व्याख्या में यह लिखा है।
+
 ### 2026-12-23 (solved paper: 2021)
 - Added the real [2021 GS Paper I](pyq-papers/pyq-2021-gs1.html): all 100 questions of Set A with the answers of UPSC's final key, an explanation and a note on every option. UPSC dropped Question 80, so it is not scored. Where UPSC's answer is debatable (Questions 2, 20, 48 and 88), the explanation says so. / असली [2021 GS प्रश्नपत्र I](pyq-papers/pyq-2021-gs1.html) जोड़ा: सेट A के सभी 100 प्रश्न, UPSC की अंतिम कुंजी के उत्तर, व्याख्या और हर विकल्प पर टिप्पणी के साथ। UPSC ने प्रश्न 80 हटा दिया था, इसलिए उसका अंक नहीं है। जहाँ UPSC का उत्तर विवादित है (प्रश्न 2, 20, 48 और 88), वहाँ व्याख्या में यह लिखा है।
 
