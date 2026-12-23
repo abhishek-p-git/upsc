@@ -90,6 +90,8 @@
   function home() {
     setView('home'); clearInterval(tick); document.onkeydown = null;
     var saved = ld(KEY()), hist = ld(HKEY()) || [];
+    // a saved attempt stores question positions, so it only fits the same list of questions
+    if (saved && saved.qids && saved.qids.join() !== T.questions.map(function (q) { return q.id; }).join()) saved = null;
     var n = T.questions.length, topics = {}, topicsHi = {};
     T.questions.forEach(function (q) { var g = grp(q); topics[g] = (topics[g] || 0) + 1; topicsHi[g] = grpHi(q) || topicsHi[g]; });
     var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
@@ -234,8 +236,8 @@
         var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
         if (q.x) return;
         if (a == null) { x.k++; return; }
-        if (a === q.a) { x.c++; delete W[q.id]; }
-        else { x.w++; W[q.id] = { n: ((W[q.id] && W[q.id].n) || 0) + 1, d: now, t: T.id }; }
+        if (a === q.a) { x.c++; if (W[q.id]) { var nw = SRS.right(W[q.id]); if (nw) W[q.id] = nw; else delete W[q.id]; } }
+        else { x.w++; W[q.id] = SRS.wrong(W[q.id], T.id); }
       });
       sv('upsc-wrong', W); sv('upsc-stats', S);
       sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });

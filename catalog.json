@@ -1667,7 +1667,17 @@
    "desc_hi": "संविधान, अधिकार, संसद, कार्यपालिका, न्यायपालिका, संघवाद, स्थानीय शासन, संवैधानिक निकाय और ऐतिहासिक निर्णय।",
    "group": "GS Paper I",
    "file": "notes/polity.html",
-   "subject": "Polity"
+   "subject": "Polity",
+   "parts": [
+    [
+     0,
+     1359
+    ],
+    [
+     6,
+     902
+    ]
+   ]
   },
   {
    "id": "history-modern",
@@ -1677,7 +1687,17 @@
    "desc_hi": "यूरोपीयों का आगमन, ब्रिटिश विस्तार, राजस्व व्यवस्थाएँ, 1857, सुधार आंदोलन, राष्ट्रीय आंदोलन और 1947 तक का मार्ग।",
    "group": "GS Paper I",
    "file": "notes/history-modern.html",
-   "subject": "History"
+   "subject": "History",
+   "parts": [
+    [
+     0,
+     1344
+    ],
+    [
+     9,
+     123
+    ]
+   ]
   },
   {
    "id": "history-ancient-medieval",
@@ -1687,7 +1707,13 @@
    "desc_hi": "प्रागैतिहास, हड़प्पा, वैदिक काल, बौद्ध और जैन धर्म, मौर्य, गुप्त, दक्षिणी राज्य, दिल्ली सल्तनत, विजयनगर, भक्ति-सूफ़ी, मुग़ल और मराठा।",
    "group": "GS Paper I",
    "file": "notes/history-ancient-medieval.html",
-   "subject": "History"
+   "subject": "History",
+   "parts": [
+    [
+     0,
+     1202
+    ]
+   ]
   },
   {
    "id": "art-culture",
@@ -1697,7 +1723,13 @@
    "desc_hi": "मंदिर शैलियाँ, बौद्ध और इंडो-इस्लामिक स्थापत्य, चित्रकला, संगीत, नृत्य, रंगमंच और कठपुतली, साहित्य, और यूनेस्को विरासत सूचियाँ।",
    "group": "GS Paper I",
    "file": "notes/art-culture.html",
-   "subject": "Art & Culture"
+   "subject": "Art & Culture",
+   "parts": [
+    [
+     0,
+     1150
+    ]
+   ]
   },
   {
    "id": "geography-physical",
@@ -1707,7 +1739,13 @@
    "desc_hi": "पृथ्वी और समय, आंतरिक भाग और प्लेट विवर्तनिकी, स्थलरूप और चट्टानें, वायुमंडल, पवनें और चक्रवात, जलवायु, महासागर, और विश्व मानचित्र तथ्य।",
    "group": "GS Paper I",
    "file": "notes/geography-physical.html",
-   "subject": "Geography"
+   "subject": "Geography",
+   "parts": [
+    [
+     0,
+     1212
+    ]
+   ]
   },
   {
    "id": "geography-india",
@@ -1717,7 +1755,13 @@
    "desc_hi": "अवस्थिति, भू-आकृतिक विभाग, हिमालयी दर्रे, नदियाँ, मानसून, मृदा और वनस्पति, कृषि, खनिज और ऊर्जा, उद्योग और परिवहन।",
    "group": "GS Paper I",
    "file": "notes/geography-india.html",
-   "subject": "Geography"
+   "subject": "Geography",
+   "parts": [
+    [
+     0,
+     1203
+    ]
+   ]
   },
   {
    "id": "economy",
@@ -1727,7 +1771,17 @@
    "desc_hi": "राष्ट्रीय आय, मुद्रास्फीति, मुद्रा और बैंकिंग, RBI के उपकरण, बाज़ार, बजट और घाटे, कराधान और GST, बाह्य क्षेत्र, कृषि, श्रम और योजनाएँ।",
    "group": "GS Paper I",
    "file": "notes/economy.html",
-   "subject": "Economy"
+   "subject": "Economy",
+   "parts": [
+    [
+     0,
+     1227
+    ],
+    [
+     8,
+     203
+    ]
+   ]
   },
   {
    "id": "environment",
@@ -1737,7 +1791,13 @@
    "desc_hi": "पारिस्थितिकी की मूल बातें, जैव विविधता, संरक्षित क्षेत्र और कानून, अंतरराष्ट्रीय अभिसमय, जलवायु परिवर्तन और भारत की प्रतिबद्धताएँ, प्रदूषण और अपशिष्ट नियम, प्रजातियाँ।",
    "group": "GS Paper I",
    "file": "notes/environment.html",
-   "subject": "Environment"
+   "subject": "Environment",
+   "parts": [
+    [
+     0,
+     1179
+    ]
+   ]
   },
   {
    "id": "science-tech",
@@ -1747,7 +1807,17 @@
    "desc_hi": "अंतरिक्ष और इसरो, परमाणु ऊर्जा, जैव प्रौद्योगिकी, स्वास्थ्य और रोग, रक्षा प्रौद्योगिकी, डिजिटल और AI, दैनिक विज्ञान, और 2025–26 की S&T ख़बरें।",
    "group": "GS Paper I",
    "file": "notes/science-tech.html",
-   "subject": "Science & Technology"
+   "subject": "Science & Technology",
+   "parts": [
+    [
+     0,
+     1363
+    ],
+    [
+     6,
+     370
+    ]
+   ]
   },
   {
    "id": "ca-revision",
@@ -1757,7 +1827,17 @@
    "desc_hi": "बजट और अर्थव्यवस्था, राजव्यवस्था, राज्य और पदधारी, अंतरराष्ट्रीय संबंध, पर्यावरण, विज्ञान, पुरस्कार और खेल, दिसंबर 2026 तक आधिकारिक स्रोतों से जाँचे हुए।",
    "group": "Current affairs",
    "file": "notes/ca-revision.html",
-   "subject": "Current Affairs"
+   "subject": "Current Affairs",
+   "parts": [
+    [
+     0,
+     1239
+    ],
+    [
+     6,
+     312
+    ]
+   ]
   },
   {
    "id": "csat",
@@ -1767,7 +1847,17 @@
    "desc_hi": "प्रश्नपत्र का स्वरूप और अर्हक अंक, बोधगम्यता की विधि, संख्या पद्धति, प्रतिशत और ब्याज, चाल और कार्य, औसत और मिश्रण, गणना और प्रायिकता, तर्कशक्ति और आँकड़ा निर्वचन।",
    "group": "CSAT",
    "file": "notes/csat.html",
-   "subject": "CSAT"
+   "subject": "CSAT",
+   "parts": [
+    [
+     0,
+     1216
+    ],
+    [
+     7,
+     209
+    ]
+   ]
   }
  ]
 }

@@ -37,6 +37,7 @@ import json, re, sys, html, collections, pathlib, datetime
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import notes_md  # noqa: E402
+import flashcards  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / 'tools'
@@ -237,7 +238,10 @@ def js_data(obj):
 
 
 def tool_js(name):
-    return (TOOLS / name).read_text(encoding='utf-8')
+    src = (TOOLS / name).read_text(encoding='utf-8')
+    if name in ('engine.js', 'home.js', 'plan.js', 'cards.js'):   # these use the spaced-repetition scheduler
+        src = (TOOLS / 'srs.js').read_text(encoding='utf-8') + src
+    return src
 
 
 def bi(en, hi, tag='span', cls=''):
@@ -381,6 +385,18 @@ b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.s
 if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>"""
 
 
+def note_parts(nid, en, size=1300):
+    """Split a notes page into sittings of about `size` words for the study plan: [(section index, words)]"""
+    parts = []
+    for i, (_, md) in enumerate(notes_md.sections(en)):
+        w = len(md.split())
+        if parts and parts[-1][1] + w / 2 <= size:
+            parts[-1][1] += w
+        else:
+            parts.append([i, w])
+    return parts
+
+
 def note_page(meta, en, hi, depth, active, crumbs, practice='', after=None):
     toc, body = notes_md.render_pair(en, hi, after)
     title, title_hi = meta.get('title', ''), meta.get('title_hi', '')
@@ -503,7 +519,8 @@ def build():
         (nout / f'{meta["id"]}.html').write_text(note_page(meta, en, hi, 1, 'notes', [('index.html', 'Home', 'मुख पृष्ठ'), ('notes/index.html', 'Notes', 'नोट्स')], practice), encoding='utf-8')
         note_list.append({'id': meta['id'], 'title': meta.get('title', ''), 'title_hi': meta.get('title_hi', ''),
                           'desc': meta.get('desc', ''), 'desc_hi': meta.get('desc_hi', ''), 'group': meta.get('group', 'GS Paper I'),
-                          'file': f'notes/{meta["id"]}.html', 'subject': meta.get('subject', '')})
+                          'file': f'notes/{meta["id"]}.html', 'subject': meta.get('subject', ''),
+                          'parts': note_parts(meta['id'], en)})
     (nout / 'index.html').write_text(notes_index(note_list), encoding='utf-8')
 
     # NCERT chapter-wise notes
@@ -527,6 +544,7 @@ def build():
     (ROOT / 'search.html').write_text(search_page(catalog), encoding='utf-8')
     (ROOT / 'hindu.html').write_text(hindu_page(), encoding='utf-8')
     (ROOT / 'revision.html').write_text(revision_page(), encoding='utf-8')
+    (ROOT / 'flashcards.html').write_text(flashcards_page(notes), encoding='utf-8')
     (ROOT / 'plan.html').write_text(plan_page(catalog, note_list, ncert), encoding='utf-8')
     (ROOT / 'index.html').write_text(home_page(catalog, note_list, live_months, updates, stats, hi_stats, ncert), encoding='utf-8')
     (ROOT / 'catalog.json').write_text(json.dumps({'total': sum(stats.values()), 'hindi': sum(hi_stats.values()),
@@ -615,9 +633,12 @@ def build_ncert(sub_test, bank=None, seen=None, stats=None, hi_stats=None):
                     stats['ncert-quiz'] += len(qt['questions'])
                     hi_stats['ncert-quiz'] += sum(1 for q in qt['questions'] if q.get('h'))
             after, b['chapter_list'] = [], []
+            numbered = {int(m.group(1)) for m in (re.match(r'Chapter (\d+)', hd) for hd in heads) if m}
             for i, hd in enumerate(heads):
                 m = re.match(r'Chapter (\d+)', hd)
                 n = int(m.group(1)) if m else i + 1
+                if not m and n in numbered:      # an unnumbered section must not share a real chapter's quiz and read mark
+                    n = max(numbered) + 1
                 qt = quizzes.get(n)
                 rk = f"{b['id']}#{n}"
                 bar = (f'<div class="qz noprint" data-rk="{E(rk)}">'
@@ -774,11 +795,30 @@ def search_page(catalog):
 def revision_page():
     body = ('<main class="page" id="rv-top"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
             '<h1><span class="l-en">Revision: your mistakes and bookmarks</span><span class="l-hi sub">दोहराव: आपकी गलतियाँ और बुकमार्क</span></h1>'
-            '<p class="lede"><span class="l-en">Every question you answer wrongly in any test lands here. Answer it correctly in a later test and it leaves the list. Bookmark anything you want to see again.</span>'
-            '<span class="l-hi sub">किसी भी टेस्ट में गलत हुआ हर प्रश्न यहाँ आता है। बाद के किसी टेस्ट में सही करने पर वह सूची से हट जाता है। जो दोबारा देखना हो, उसे बुकमार्क करें।</span></p>'
+            '<p class="lede">' + bi('Every question you answer wrongly in any test lands here and returns the next day. Each time you get it right on the day it is due, it returns after a longer gap: 3 days, then 7, then 21. One more right answer and it leaves the list.',
+                                    'किसी भी टेस्ट में गलत हुआ हर प्रश्न यहाँ आता है और अगले दिन लौटता है। नियत दिन पर सही करने पर वह हर बार लंबे अंतर के बाद लौटता है: 3 दिन, फिर 7, फिर 21। उसके बाद एक बार और सही करने पर वह सूची से हट जाता है।') + '</p>'
+            '<p><a class="btn" href="flashcards.html">' + bih('Flashcards from the notes', 'नोट्स से बने फ़्लैशकार्ड') + '</a></p>'
             '<div class="filters" id="tabs"></div><div class="row" id="acts" style="margin:8px 0 4px"></div><div id="list"></div></main><div id="app"></div>')
     return shell('Revision', body, depth=0, active='rev',
                  scripts='<script src="assets/bank.js"></script><script>' + tool_js('engine.js') + '</script><script>' + tool_js('revision.js') + '</script>')
+
+
+def flashcards_page(notes):
+    metas = [(m, en, hi) for m, en, hi in notes]
+    cards = flashcards.build(metas)
+    decks = [{'id': m['id'], 't': m['title'].split(':')[0], 'th': m['title_hi'].split(':')[0]} for m, _, _ in metas if any(c['d'] == m['id'] for c in cards)]
+    print('flashcards', len(cards), dict(collections.Counter(c['d'] for c in cards)))
+    body = ('<main class="page"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> '
+            '<a href="revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a></div>'
+            '<h1><span class="l-en">Flashcards</span><span class="l-hi sub">फ़्लैशकार्ड</span></h1>'
+            '<p class="lede">' + bi(f'{len(cards)} facts from the notes. Say the answer to yourself, then check. Cards you know return after 3, 7, 21 and 45 days; cards you miss return tomorrow.',
+                                    f'नोट्स से {len(cards)} तथ्य। पहले मन में उत्तर बोलें, फिर जाँचें। जो कार्ड याद हों वे 3, 7, 21 और 45 दिन बाद लौटेंगे; जो छूटें वे कल।') + '</p>'
+            '<div class="filters" id="decks"></div>'
+            '<div class="tb-top"><div class="tb-prog"><div class="pgbar"><i id="cbar"></i></div></div><label class="tb-pace"><span class="l-en">New cards a day</span><span class="l-hi">प्रतिदिन नए कार्ड</span> '
+            '<select id="newn"><option>10</option><option>20</option><option>30</option><option>50</option></select></label></div>'
+            '<p class="sub" id="cstat"></p><div id="card" aria-live="polite"></div>'
+            '<p class="kbd noprint">' + bi('Keys: Space shows the answer, 1 = missed it, 2 = knew it.', 'कुंजियाँ: Space से उत्तर, 1 = याद नहीं था, 2 = याद था।') + '</p></main>')
+    return shell('Flashcards', body, depth=0, active='rev', scripts='<script>window.CARDS=' + js_data({'cards': cards, 'decks': decks}) + ';</script><script>' + tool_js('cards.js') + '</script>')
 
 
 def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
@@ -922,100 +962,81 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
 
 
 # ---------------------------------------------------------------- task board
+# Order of study: (notes page, NCERT books, subject tests taken once the reading is finished)
+STUDY_BLOCKS = [
+    ('polity', ['pol-11-constitution-at-work', 'pol-12-politics-since-independence'], ['polity-01']),
+    ('csat', [], []),
+    ('history-modern', ['his-8-our-pasts-3', 'his-12-themes-indian-history-3'], ['history-modern-01']),
+    ('geography-physical', ['geo-11-physical-geography', 'geo-12-human-geography'], ['geography-physical-world-01']),
+    ('geography-india', ['geo-11-india-physical-environment', 'geo-12-india-people-economy'], ['geography-india-01']),
+    ('economy', ['eco-12-macroeconomics', 'eco-11-indian-economic-development'], ['economy-01']),
+    ('environment', ['sci-12-biology-selected'], ['environment-01']),
+    ('history-ancient-medieval', ['his-6-our-pasts-1', 'his-7-our-pasts-2', 'his-12-themes-indian-history-1',
+                                  'his-12-themes-indian-history-2'], ['history-ancient-medieval-01']),
+    ('art-culture', ['art-11-introduction-indian-art'], ['art-culture-01']),
+    ('science-tech', ['sci-10-science'], ['science-tech-01']),
+    ('ca-revision', [], []),
+]
+
+
 def plan_page(catalog, note_list, ncert):
     tests = []
     for c in catalog:
         for t in c['tests']:
             tests.append({'id': t['id'], 'u': t['file'], 't': t['title'], 'th': t.get('title_hi', ''), 'k': c['kind'],
                           's': t['subject'], 'n': t['n'], 'd': t.get('date', ''), 'g': t.get('digest', '')})
-    chapters = []
-    if ncert:
-        books = [b for b in ncert['books'] if b['ready']]
-        books.sort(key=lambda b: 0 if b['tier'] == 'first' else 1)
-        for b in books:
-            for ch in b.get('chapter_list', []):
-                title = re.sub(r'^Chapter \d+\s*:\s*', '', ch['title'])
-                chapters.append({'k': f"{b['id']}#{ch['n']}", 'b': f"Class {b['class']}: {b['title']}", 'bh': f"कक्षा {b['class']}: {b['title_hi']}",
-                                 'n': ch['n'], 't': title, 'th': ch.get('title_hi', ''), 'u': f"ncert/{b['id']}.html#s{ch['sec']}", 'q': ch['quiz'], 'qid': ch['qid']})
-    notes = [{'t': n['title'], 'th': n['title_hi'], 'u': n['file'], 's': n['subject']} for n in note_list]
-    data = {'exam': EXAM, 'tests': tests, 'ch': chapters, 'notes': notes}
-    js = r"""(function(){var D=window.TB,$=function(i){return document.getElementById(i)};
-function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}function sv(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
-function ymd(d){return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')}
-function esc(s){return String(s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
-function bi(en,hi){return '<span class="l-en">'+esc(en)+'</span>'+(hi?'<span class="l-hi sub">'+esc(hi)+'</span>':'')}
-var today=new Date();today.setHours(0,0,0,0);var exam=new Date(D.exam+'T00:00:00');
-var left=Math.round((exam-today)/864e5);
-var R=g('upsc-read')||{},W=g('upsc-wrong')||{},pace=+(g('upsc-tb-pace')||2);
-function hist(id){return g('upsc-hist:'+id)||[]}
-function best(id){var h=hist(id);if(!h.length)return -1;return h.reduce(function(a,x){return Math.max(a,x.s/(x.m||1))},-1)}
-function phase(d){var m=ymd(d);if(m<'2027-03-01')return 'build';if(m<'2027-05-01')return 'revise';if(m<D.exam)return 'final';return 'exam'}
-function pick(kind,filter){var ts=D.tests.filter(function(t){return t.k===kind&&(!filter||filter(t))});if(!ts.length)return null;
- var un=ts.filter(function(t){return !hist(t.id).length});if(un.length)return un[0];
- return ts.slice().sort(function(a,b){return best(a.id)-best(b.id)})[0];}
-function tasksFor(d){var dow=d.getDay(),ph=phase(d),L=[],key=ymd(d);
- if(ph==='exam'){L.push({id:'exam',t:'Prelims day: GS Paper I 9:30–11:30, CSAT 2:30–4:30. Carry your admit card and photo ID; reach early.',th:'प्रारंभिक परीक्षा का दिन: GS प्रश्नपत्र I 9:30–11:30, CSAT 2:30–4:30। प्रवेश पत्र और फ़ोटो पहचान पत्र साथ रखें; जल्दी पहुँचें।'});return L;}
- // 1. reading
- if(ph==='build'){var n=dow===0?0:(dow===6?1:pace),unread=D.ch.filter(function(c){return !R[c.k]});
-  unread.slice(0,n).forEach(function(c){L.push({id:'read:'+c.k,read:c.k,u:c.u,t:'Read '+c.b+', chapter '+c.n+': '+c.t,th:'पढ़ें: '+c.bh+', अध्याय '+c.n+': '+(c.th||c.t),tag:'Read'});
-   if(c.q)L.push({id:'quiz:'+c.qid,test:c.qid,u:c.q,t:'Take the chapter '+c.n+' quiz right after reading',th:'पढ़ने के तुरंत बाद अध्याय '+c.n+' की प्रश्नोत्तरी दें',tag:'Quiz'});});
-  if(n&&!unread.length&&D.notes.length){var nt=D.notes[(d.getDate())%D.notes.length];L.push({id:'note:'+nt.u,u:nt.u,t:'Read the short notes: '+nt.t,th:'संक्षिप्त नोट्स पढ़ें: '+nt.th,tag:'Read'});}}
- else if(ph!=='exam'&&D.notes.length){var nt2=D.notes[(Math.floor((d-new Date('2027-01-01'))/864e5))%D.notes.length];L.push({id:'note:'+nt2.u,u:nt2.u,t:'Revise the short notes: '+nt2.t,th:'संक्षिप्त नोट्स दोहराएँ: '+nt2.th,tag:'Revise'});}
- // 2. main practice by weekday
- var mock={id:'mock',u:'mock.html',t:'Full-length GS mock (100 questions, 2 hours, exam timing 9:30–11:30)',th:'पूर्ण-लंबाई GS मॉक (100 प्रश्न, 2 घंटे, परीक्षा समय 9:30–11:30)',tag:'Mock',test:'mock'};
- var main=null;
- if(ph==='build'){if(dow===1||dow===3||dow===5)main=pick('gs');else if(dow===2)main=pick('ca');else if(dow===4)main=pick('map')||pick('ca');else if(dow===6)main=pick('csat');else main=null;
-  if(dow===0)L.push(mock);}
- else if(ph==='revise'){if(dow===3||dow===0)L.push(mock);else if(dow===6||dow===2)main=pick('csat');else if(dow===1)main=pick('gs');else if(dow===4)main=pick('map')||pick('ca');else main=pick('ca');}
- else{if(dow%2===0)L.push(mock);else main=pick('csat');}
- if(main)L.push({id:'test:'+main.id,test:main.id,u:main.u,t:'Take the test: '+main.t+' ('+main.n+' questions)',th:'टेस्ट दें: '+(main.th||main.t)+' ('+main.n+' प्रश्न)',tag:'Test'});
- // 3. current affairs
- var lv=D.tests.filter(function(t){return t.k==='live'&&t.d&&!/month/.test(t.id)}).sort(function(a,b){return a.d<b.d?1:-1});
- var nx=lv.filter(function(t){return !hist(t.id).length});
- if(nx.length){var c=nx[nx.length-1];if(c.g)L.push({id:'dig:'+c.id,u:c.u.replace(/[^/]+$/,'')+c.g,t:'Read the news digest: '+c.t,th:'समाचार सार पढ़ें: '+(c.th||c.t),tag:'CA'});
-  L.push({id:'test:'+c.id,test:c.id,u:c.u,t:'Take the current-affairs set: '+c.t,th:'करेंट अफेयर्स सेट दें: '+(c.th||c.t),tag:'CA'});}
- // 4. mistakes
- var nw=Object.keys(W).length;if(nw>=10&&(dow===2||dow===5||ph!=='build'))L.push({id:'rev',u:'revision.html',test:'revision',t:'Retest your mistakes ('+nw+' questions in your list)',th:'अपनी ग़लतियाँ दोबारा परखें (सूची में '+nw+' प्रश्न)',tag:'Revise'});
- return L;}
-function doneAuto(t,key){if(t.read)return !!R[t.read];if(t.test){var dl=g('upsc-day:'+key)||[];return dl.indexOf(t.test)>=0||(t.test==='revision'&&dl.some(function(x){return /^rev/.test(x)}));}return false}
-function render(){var key=ymd(today),L=tasksFor(today),M=g('upsc-tb:'+key)||{},done=0;
- var h=L.map(function(t){var ok=doneAuto(t,key)||!!M[t.id];if(ok)done++;
-  return '<label class="task'+(ok?' ok':'')+'"><input type="checkbox" data-id="'+esc(t.id)+'"'+(t.read?' data-read="'+esc(t.read)+'"':'')+(ok?' checked':'')+'><span class="tg">'+esc(t.tag||'')+'</span><span class="tx">'+bi(t.t,t.th)+'</span>'+(t.u?'<a class="btn" href="'+esc(t.u)+'"><span class="l-en">Open</span><span class="l-hi">खोलें</span></a>':'')+'</label>'}).join('');
- $('tasks').innerHTML=h||'<p class="sub">'+bi('Nothing scheduled. Rest well.','आज कुछ निर्धारित नहीं। अच्छी तरह आराम करें।')+'</p>';
- $('bar').style.width=(L.length?Math.round(done*100/L.length):0)+'%';$('cnt').innerHTML=bi(done+' of '+L.length+' done',L.length+' में से '+done+' पूरे');
- var hs={};$('tasks').querySelectorAll('input').forEach(function(c){c.onchange=function(){var id=c.getAttribute('data-id'),rk=c.getAttribute('data-read');
-  if(rk){if(c.checked)R[rk]=Date.now();else delete R[rk];sv('upsc-read',R);}else{M[id]=c.checked;sv('upsc-tb:'+key,M);}render();};});
- sv('upsc-tbsum:'+key,{d:done,n:L.length});week();}
-function week(){var out='',streak=0,s=true;for(var i=6;i>=0;i--){var d=new Date(today);d.setDate(d.getDate()-i);var k=ymd(d),r=g('upsc-tbsum:'+k),p=r&&r.n?Math.round(r.d*100/r.n):0;
-  out+='<div class="wd'+(i===0?' now':'')+'"><b>'+['Su','Mo','Tu','We','Th','Fr','Sa'][d.getDay()]+'</b><i style="height:'+Math.max(4,p)+'%"></i><span>'+p+'%</span></div>';}
- for(var j=0;j<365;j++){var d2=new Date(today);d2.setDate(d2.getDate()-j);var r2=g('upsc-tbsum:'+ymd(d2));if(r2&&r2.n&&r2.d>=r2.n)streak++;else if(j>0)break;}
- $('week').innerHTML=out;$('streak').innerHTML=bi('Streak: '+streak+' day'+(streak===1?'':'s')+' with every task done','लगातार '+streak+' दिन सभी काम पूरे');}
-var ph=phase(today),PN={build:['Build the base: NCERTs, notes and subject tests','नींव: NCERT, नोट्स और विषय टेस्ट'],revise:['Revise and test: mocks twice a week, CSAT practice','दोहराव और टेस्ट: हफ़्ते में दो मॉक, CSAT अभ्यास'],final:['Final stretch: mocks, mistakes and current affairs; no new books','अंतिम चरण: मॉक, ग़लतियाँ और करेंट अफेयर्s; कोई नई पुस्तक नहीं'],exam:['Exam day','परीक्षा का दिन']}[ph];
-$('ph').innerHTML=bi(PN[0],PN[1]);$('left').innerHTML=bi(left>0?left+' days to Prelims':'Prelims','प्रारंभिक परीक्षा में '+left+' दिन');
-var rd=D.ch.filter(function(c){return R[c.k]}).length;$('ncp').innerHTML=bi('NCERT chapters read: '+rd+' of '+D.ch.length,'पढ़े गए NCERT अध्याय: '+D.ch.length+' में से '+rd);
-var ps=$('pace');ps.value=String(pace);ps.onchange=function(){pace=+ps.value;sv('upsc-tb-pace',pace);render();};
-$('dt').textContent=today.toLocaleDateString(undefined,{weekday:'long',day:'numeric',month:'long',year:'numeric'});render();
-document.addEventListener('langchange',render);})();"""
-    js = js.replace('करेंट अफेयर्s', 'करेंट अफेयर्स')
+    chapters, by_book = {}, {}
+    for b in (ncert['books'] if ncert else []):
+        if not b['ready']:
+            continue
+        by_book[b['id']] = []
+        for ch in b.get('chapter_list', []):
+            key = f"{b['id']}#{ch['n']}"
+            by_book[b['id']].append(key)
+            chapters[key] = {'b': f"Class {b['class']}: {b['title']}", 'bh': f"कक्षा {b['class']}: {b['title_hi']}",
+                             'n': ch['n'], 't': re.sub(r'^Chapter \d+\s*:\s*', '', ch['title']), 'th': ch.get('title_hi', ''),
+                             'u': f"ncert/{b['id']}.html#s{ch['sec']}", 'q': ch['quiz'], 'qid': ch['qid']}
+    notes, known = {n['id']: n for n in note_list}, {t['id'] for t in tests}
+    missing = [x for n, books, ts in STUDY_BLOCKS for x in [n] * (n not in notes) + [i for i in books if i not in by_book] + [t for t in ts if t not in known]]
+    unplanned = [n for n in notes if n not in {b[0] for b in STUDY_BLOCKS}]
+    if missing or unplanned:
+        raise SystemExit(f'STUDY_BLOCKS in tools/build.py: not found {missing}, notes missing from the plan {unplanned}')
+    blocks, used = [], set()
+    for nid, books, ts in STUDY_BLOCKS:
+        n, ps = notes[nid], notes[nid]['parts']
+        parts = [{'k': f'{nid}:{i}', 't': n['title'].split(':')[0], 'th': n['title_hi'].split(':')[0], 'i': i, 'of': len(ps),
+                  'u': n['file'] + (f'#s{sec}' if i > 1 else ''), 'm': max(10, round(words / 90 / 5) * 5)} for i, (sec, words) in enumerate(ps, 1)]
+        blocks.append({'parts': parts, 'ch': [k for b in books for k in by_book[b]], 'tests': ts})
+        used.update(books)
+    data = {'v': 1, 'exam': EXAM, 'ms': MILESTONES, 'tests': tests, 'ch': chapters, 'blocks': blocks,
+            'parts': [p for b in blocks for p in b['parts']], 'more': [k for b, ks in by_book.items() if b not in used for k in ks]}
     body = ('<main class="page"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
             '<h1><span class="l-en">Today\'s task board</span><span class="l-hi sub">आज के काम</span></h1>'
             '<p class="lede"><span id="dt"></span> · <b id="left"></b><br><span id="ph"></span></p>'
             '<div class="tb-top"><div class="tb-prog"><div class="pgbar"><i id="bar"></i></div><span id="cnt"></span></div>'
-            '<label class="tb-pace"><span class="l-en">NCERT chapters a day</span><span class="l-hi">प्रतिदिन NCERT अध्याय</span> '
-            '<select id="pace"><option value="1">1</option><option value="2">2</option><option value="3">3</option></select></label></div>'
+            '<label class="tb-pace"><span class="l-en">Chapters or note sections a day</span><span class="l-hi">प्रतिदिन अध्याय या नोट्स के भाग</span> '
+            '<select id="pace"><option value="auto">Auto: finish by February / फ़रवरी तक पूरा</option>' + ''.join(f'<option value="{i}">{i}</option>' for i in range(1, 9)) + '</select></label></div>'
             '<div id="tasks" class="tasks"></div>'
             '<section class="sec"><h2><span class="l-en">This week</span><span class="l-hi sub">यह सप्ताह</span></h2><div id="week" class="week"></div><p class="sub" id="streak"></p><p class="sub" id="ncp"></p></section>'
+            '<section class="sec"><h2><span class="l-en">Every day to 23 May</span><span class="l-hi sub">23 मई तक हर दिन</span></h2>'
+            '<p class="sub"><span id="fin"></span> ' + bi('The plan is worked out again from your real progress each time you open this page, so a missed day only moves the rest.',
+                                                          'यह पेज खोलते ही योजना आपकी असली प्रगति से दोबारा बनती है, इसलिए छूटा हुआ दिन बाकी काम को बस आगे खिसकाता है।') + '</p>'
+            '<div id="ahead"></div></section>'
             '<section class="sec"><h2><span class="l-en">How the plan works</span><span class="l-hi sub">योजना कैसे काम करती है</span></h2><ul class="howto">'
-            '<li>' + bi('Until February: NCERT chapters with a quiz after each, a subject test on Monday, Wednesday and Friday, current affairs on Tuesday, map practice on Thursday, CSAT on Saturday and a full mock on Sunday.',
-                         'फ़रवरी तक: हर अध्याय के बाद प्रश्नोत्तरी के साथ NCERT अध्याय, सोमवार, बुधवार और शुक्रवार को विषय टेस्ट, मंगलवार को करेंट अफेयर्स, गुरुवार को मानचित्र अभ्यास, शनिवार को CSAT और रविवार को पूरा मॉक।') + '</li>'
-            '<li>' + bi('March and April: revise the notes, two full mocks a week (Wednesday and Sunday), CSAT twice a week, and retest mistakes.',
-                         'मार्च और अप्रैल: नोट्स दोहराएँ, हफ़्ते में दो पूरे मॉक (बुधवार और रविवार), हफ़्ते में दो बार CSAT, और ग़लतियाँ दोबारा परखें।') + '</li>'
-            '<li>' + bi('May: a mock every other day, CSAT on the rest, current affairs and your mistakes list. No new material.',
-                         'मई: हर दूसरे दिन मॉक, बाक़ी दिन CSAT, करेंट अफेयर्स और ग़लतियों की सूची। कोई नई सामग्री नहीं।') + '</li>'
-            '<li>' + bi('A new current-affairs set appears here as soon as it is published. Tests tick themselves off when you submit them; tick reading tasks yourself. Progress is saved in this browser.',
-                         'नया करेंट अफेयर्स सेट प्रकाशित होते ही यहाँ दिखता है। टेस्ट जमा करते ही अपने-आप पूरे हो जाते हैं; पढ़ने वाले काम स्वयं चिह्नित करें। प्रगति इसी ब्राउज़र में सहेजी जाती है।') + '</li>'
+            '<li>' + bi('Until 28 February: one subject at a time. Read its notes, then its first-priority NCERT chapters with a quiz after each, then take its 100-question test. Current-affairs test on Tuesday, maps on Thursday, CSAT on Saturday, a full GS paper on Sunday.',
+                         '28 फ़रवरी तक: एक समय में एक विषय। पहले उसके नोट्स पढ़ें, फिर पहली प्राथमिकता वाले NCERT अध्याय और हर अध्याय के बाद प्रश्नोत्तरी, फिर उसका 100 प्रश्नों का टेस्ट। मंगलवार को करेंट अफेयर्स टेस्ट, गुरुवार को मानचित्र, शनिवार को CSAT, रविवार को पूरा GS प्रश्नपत्र।') + '</li>'
+            '<li>' + bi('March and April: second and third reading of all notes, the remaining NCERT books, a full GS paper on Wednesday and Sunday, CSAT on Saturday, and your weakest subject and current-affairs tests on the other days.',
+                         'मार्च और अप्रैल: सभी नोट्स का दूसरा और तीसरा पाठ, बाकी NCERT पुस्तकें, बुधवार और रविवार को पूरा GS प्रश्नपत्र, शनिवार को CSAT, और बाकी दिन आपके सबसे कमज़ोर विषय और करेंट अफेयर्स के टेस्ट।') + '</li>'
+            '<li>' + bi('May: a full GS paper every other day, CSAT every fourth day, and one more reading of the notes. No full test on the last two days.',
+                         'मई: हर दूसरे दिन पूरा GS प्रश्नपत्र, हर चौथे दिन CSAT, और नोट्स का एक और पाठ। अंतिम दो दिन कोई पूरा टेस्ट नहीं।') + '</li>'
+            '<li>' + bi('Every day: flashcards and the mistakes that are due. Do these even on a day you cannot do anything else.',
+                         'हर दिन: फ़्लैशकार्ड और उस दिन की ग़लतियाँ। जिस दिन और कुछ न हो सके, उस दिन भी इन्हें करें।') + '</li>'
+            '<li>' + bi('Chapter pages here are condensed. For Polity, History, Geography and Economy, read the NCERT chapter itself as well; the times shown count only the reading on this site.',
+                         'यहाँ के अध्याय पृष्ठ संक्षिप्त हैं। राजव्यवस्था, इतिहास, भूगोल और अर्थव्यवस्था के लिए मूल NCERT अध्याय भी पढ़ें; दिखाया गया समय केवल इस साइट के पाठ का है।') + '</li>'
+            '<li>' + bi('Tests, flashcards and mistakes tick themselves off when you finish them; tick reading yourself. Today’s list stays fixed through the day. Progress is saved in this browser.',
+                         'टेस्ट, फ़्लैशकार्ड और ग़लतियाँ पूरी होते ही अपने-आप चिह्नित हो जाती हैं; पढ़ाई स्वयं चिह्नित करें। आज की सूची दिन भर वही रहती है। प्रगति इसी ब्राउज़र में सहेजी जाती है।') + '</li>'
             '</ul></section></main>'
-            '<script>window.TB=' + js_data(data) + ';</script><script>' + js + '</script>')
+            '<script>window.TB=' + js_data(data) + ';</script><script>' + tool_js('plan.js') + '</script>')
     return shell("Today's task board", body, depth=0, active='plan')
 
 

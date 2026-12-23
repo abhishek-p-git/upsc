@@ -63,7 +63,7 @@
   function tiles() {
     var box = document.getElementById('today'); if (!box) return;
     var W = g('upsc-wrong') || {}, BM = g('upsc-bm') || {}, last = g('upsc-last'), sv = savedAttempts();
-    var nw = Object.keys(W).length, nb = Object.keys(BM).length, h = '';
+    var nw = Object.keys(W).length, nd = SRS.dueIds(W).length, nb = Object.keys(BM).length, nc = SRS.dueIds(g('upsc-cards')).length, h = '';
     if (sv.length) {
       var s = sv[0].s, n = Object.keys(s.ans || {}).length;
       h += '<a class="tile go" href="' + esc(s.u) + '"><span class="t">' + bi('Resume your test', 'अपना टेस्ट जारी रखें') + '</span><span class="d">' + bi(s.ti + ': ' + n + ' answered', (s.th || s.ti) + ': ' + n + ' उत्तरित') + '</span></a>';
@@ -72,10 +72,11 @@
     } else {
       h += '<a class="tile go" href="other-questions/polity-01.html"><span class="t">' + bi('Start with Polity', 'राजव्यवस्था से शुरू करें') + '</span><span class="d">' + bi('The subject UPSC tests most consistently. Use Practice mode the first time.', 'वह विषय जिसे UPSC सबसे नियमित रूप से पूछता है। पहली बार अभ्यास मोड चुनें।') + '</span></a>';
     }
-    h += '<a class="tile" href="revision.html"><span class="t">' + (nw ? bi('Revise ' + nw + ' mistakes', nw + ' गलतियाँ दोहराएँ') : bi('Mistakes list is empty', 'गलतियों की सूची खाली है')) + '</span><span class="d">' +
-      (nw ? bi('Wrong answers from every test, ready to practise again.', 'हर टेस्ट के गलत उत्तर, दोबारा अभ्यास के लिए तैयार।') : bi('Wrong answers from any test will collect here.', 'किसी भी टेस्ट के गलत उत्तर यहाँ जमा होंगे।')) + '</span></a>';
+    h += '<a class="tile" href="revision.html"><span class="t">' + (nd ? bi('Revise ' + nd + (nd === 1 ? ' mistake' : ' mistakes') + ' due today', 'आज ' + nd + ' गलतियाँ दोहराएँ') : nw ? bi('No mistakes due today', 'आज कोई गलती नहीं दोहरानी') : bi('Mistakes list is empty', 'गलतियों की सूची खाली है')) + '</span><span class="d">' +
+      (nw ? bi(nw + ' in your list. Each returns after 1, 3, 7 and 21 days until you know it.', 'सूची में ' + nw + ' प्रश्न। हर प्रश्न याद होने तक 1, 3, 7 और 21 दिन बाद लौटता है।') : bi('Wrong answers from any test will collect here.', 'किसी भी टेस्ट के गलत उत्तर यहाँ जमा होंगे।'))
+      + (nb ? ' ' + bi(nb + ' bookmarked.', nb + ' बुकमार्क।') : '') + '</span></a>';
+    h += '<a class="tile" href="flashcards.html"><span class="t">' + (nc ? bi(nc + (nc === 1 ? ' flashcard' : ' flashcards') + ' due today', 'आज ' + nc + ' फ़्लैशकार्ड') : bi('Flashcards', 'फ़्लैशकार्ड')) + '</span><span class="d">' + bi('Key facts from the notes, a few minutes a day.', 'नोट्स के मुख्य तथ्य, रोज़ कुछ मिनट।') + '</span></a>';
     h += '<a class="tile" href="mock.html"><span class="t">' + bi('Random full mock', 'यादृच्छिक पूर्ण मॉक') + '</span><span class="d">' + bi('100 fresh GS questions in UPSC proportions, 2 hours.', 'UPSC अनुपात में 100 नए सामान्य अध्ययन प्रश्न, 2 घंटे।') + '</span></a>';
-    h += '<a class="tile" href="revision.html#bm"><span class="t">' + bi(nb + ' bookmarked', nb + ' बुकमार्क') + '</span><span class="d">' + bi('Questions you starred during tests and reviews.', 'टेस्ट और समीक्षा के दौरान चिह्नित प्रश्न।') + '</span></a>';
     box.innerHTML = h;
   }
 

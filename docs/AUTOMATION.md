@@ -2,6 +2,8 @@
 
 Two scheduled tasks keep this site current until UPSC Prelims on **Sunday 23 May 2027**. Each run starts fresh, so it must follow this file exactly.
 
+Flashcards and the study plan are generated from `data/notes`, so keep each English note and its Hindi twin in step line by line (same bullets, table rows and mind-map lines); the build stops with an error if they do not match.
+
 ## 0. Setup for every run
 
 1. Work in `/home/claude/upsc`. If that folder is not a git checkout of `abhishek-p-git/upsc`, attach the repository with push access (owner `abhishek-p-git`, repo `upsc`), clone it as the tool instructs, and `cd` into it.

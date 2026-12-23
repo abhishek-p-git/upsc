@@ -5,6 +5,7 @@
   python3 tools/smoke.py path/to/page.html [--shots DIR]
 
 Test pages: start in EN+HI, answer 3 questions, submit, check the review renders.
+revision.html, flashcards.html: practise a due mistake; answer two cards.
 Other pages: load and check there are no JavaScript errors.
 Exit code 1 if anything fails.
 """
@@ -42,6 +43,16 @@ def check(b, path, shots=None):
             pg.click('#nx')
         pg.click('#sub'); pg.click('#yes'); pg.wait_for_selector('#rvl')
         info = 'review cards %d' % pg.locator('#rvl .rv').count()
+    elif path.name == 'revision.html':       # a mistake that is due must be practisable from here
+        pg.evaluate("localStorage.setItem('upsc-wrong', JSON.stringify({[BANK[0].id]: {n: 1, d: 0, t: 'x'}}))")
+        pg.reload(); pg.click('#rv-go'); pg.click('#go'); pg.click('.opt >> nth=0')
+        pg.click('#sub'); pg.click('#yes'); pg.wait_for_selector('#rvl')
+        info = 'due question practised'
+    elif path.name == 'flashcards.html':
+        pg.click('#show'); pg.click('#yes'); pg.click('#show'); pg.click('#no')
+        info = pg.inner_text('#cstat').split('\n')[0]
+    elif path.name == 'plan.html':
+        info = '%d tasks today, %d weeks ahead' % (pg.locator('.task').count(), pg.locator('.wk').count())
     if shots:
         pg.screenshot(path=str(pathlib.Path(shots) / (str(path.relative_to(ROOT)).replace('/', '_')[:-5] + '.png')), full_page=False)
     pg.close()

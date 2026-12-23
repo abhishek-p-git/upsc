@@ -25,7 +25,7 @@ A bilingual (English and Hindi) Prelims preparation site: **4,000+ practice ques
 
 | Section / खंड | What it is / क्या है |
 |---|---|
-| [Task board](plan.html) | What to read, which test to take and what to revise today, on a weekly routine that changes as the exam gets closer; tests tick themselves off when you submit them, and you tick reading tasks yourself / आज क्या पढ़ें, कौन-सा टेस्ट दें और क्या दोहराएँ, एक साप्ताहिक दिनचर्या के अनुसार जो परीक्षा पास आने पर बदलती है; टेस्ट जमा करने पर अपने-आप चिह्नित होते हैं, पढ़ाई के काम आप स्वयं चिह्नित करें |
+| [Task board](plan.html) | Today's reading, test and revision, plus every day's plan up to 23 May 2027. The plan is rebuilt from your real progress, so a missed day only moves the rest; tests tick themselves off, and you tick reading yourself / आज का पाठ, टेस्ट और दोहराव, और 23 मई 2027 तक हर दिन की योजना। योजना आपकी असली प्रगति से दोबारा बनती है, इसलिए छूटा दिन बाकी काम को बस आगे खिसकाता है; टेस्ट अपने-आप चिह्नित होते हैं, पढ़ाई आप चिह्नित करें |
 | [GS tests](other-questions/index.html) | 9 tests of 100 questions on Polity, History, Art and Culture, Geography, Economy, Environment, Science and Technology / 9 विषयवार टेस्ट, 100-100 प्रश्न |
 | [Current affairs](current-affairs-questions/index.html) | 5 tests covering December 2024 to December 2026 / दिसंबर 2024 से दिसंबर 2026 तक के 5 टेस्ट |
 | [CA live](ca-live/index.html) | A dated set of about 25 questions every 3 days until the exam, with a one-page digest; sets are combined into a monthly test / परीक्षा तक हर 3 दिन में लगभग 25 प्रश्नों का दिनांकित सेट और एक-पृष्ठ सार; हर महीने का संयुक्त टेस्ट |
@@ -36,7 +36,8 @@ A bilingual (English and Hindi) Prelims preparation site: **4,000+ practice ques
 | [Map practice](map-practice/index.html) | 4 sets, 85 questions: rivers and lakes; mountains and passes; national parks, tiger reserves and wetlands; places in the news / 4 सेट, 85 प्रश्न: नदियाँ और झीलें; पर्वत और दर्रे; राष्ट्रीय उद्यान, बाघ अभयारण्य और आर्द्रभूमियाँ; ख़बरों में रहे स्थान |
 | [PYQ & NCERT](pyq-ncert.html) | Official links for past papers and answer keys, the 2025 and 2026 subject mix, recurring themes, and an NCERT reading list by subject / पिछले प्रश्नपत्रों और उत्तर कुंजियों के आधिकारिक लिंक, विषयवार भार, बार-बार आने वाले विषय, NCERT सूची |
 | [Mock](mock.html) | A random 100-question GS mock in UPSC-like subject proportions; resumes if you leave midway / UPSC जैसे विषय-अनुपात में यादृच्छिक 100-प्रश्न मॉक |
-| [Revision](revision.html) | Every question you got wrong or bookmarked, ready to retest / आपके हर ग़लत या बुकमार्क किए प्रश्न, दोबारा परखने के लिए |
+| [Revision](revision.html) | Every question you got wrong comes back the next day, then after 3, 7 and 21 days until you know it; bookmarks are kept here too / हर ग़लत प्रश्न अगले दिन लौटता है, फिर याद होने तक 3, 7 और 21 दिन बाद; बुकमार्क भी यहीं हैं |
+| [Flashcards](flashcards.html) | More than 500 facts taken straight from the notes, with the same spaced repetition / नोट्स से सीधे लिए गए 500 से अधिक तथ्य, इसी अंतराल वाले दोहराव के साथ |
 | [Search](search.html) | Search all questions in English or Hindi by word or subject / सभी प्रश्नों में अंग्रेज़ी या हिन्दी में खोज |
 | [The Hindu](hindu.html) | Sign-in link to The Hindu's own e-paper, and a date-wise daily analysis in our own words (`assets/hindu-days.js`); the paper itself is never hosted / द हिंदू के अपने ई-पेपर का साइन-इन लिंक, और हमारे अपने शब्दों में तिथिवार दैनिक विश्लेषण; अख़बार स्वयं कभी होस्ट नहीं होता |
 | [Updates](updates.html) | Log of every new set and every correction / हर नए सेट और हर सुधार का लॉग |
@@ -52,11 +53,11 @@ GS टेस्ट में सही उत्तर पर +2 और ग़�
 ## Automatic updates until the exam / परीक्षा तक स्वचालित अपडेट
 
 - **Every 3 days**: a new current-affairs set (questions, explanations and a digest, in English and Hindi) is added to *CA live*, built from official sources such as PIB, ministries and RBI.
-- **Every Sunday**: dated facts across the bank and the notes (office-holders, policy rates, schemes, rankings) are checked against official sources, and anything that has changed is corrected in both languages.
+- **Every Saturday**: dated facts across the bank and the notes (office-holders, policy rates, schemes, rankings) are checked against official sources, and anything that has changed is corrected in both languages.
 - Every run is logged on the [Updates](updates.html) page. The procedure is in [`docs/AUTOMATION.md`](docs/AUTOMATION.md). Updates stop after 23 May 2027.
 
 - **हर 3 दिन**: *CA लाइव* में नया करेंट अफेयर्स सेट (प्रश्न, व्याख्याएँ और सार, अंग्रेज़ी और हिन्दी में), PIB, मंत्रालयों और RBI जैसे आधिकारिक स्रोतों से।
-- **हर रविवार**: बैंक और नोट्स के दिनांकित तथ्य (पदधारी, नीतिगत दरें, योजनाएँ, रैंकिंग) आधिकारिक स्रोतों से जाँचे जाते हैं, और जो बदला है उसे दोनों भाषाओं में सुधारा जाता है।
+- **हर शनिवार**: बैंक और नोट्स के दिनांकित तथ्य (पदधारी, नीतिगत दरें, योजनाएँ, रैंकिंग) आधिकारिक स्रोतों से जाँचे जाते हैं, और जो बदला है उसे दोनों भाषाओं में सुधारा जाता है।
 - हर अपडेट [अपडेट](updates.html) पृष्ठ पर दर्ज होता है। प्रक्रिया [`docs/AUTOMATION.md`](docs/AUTOMATION.md) में है। अपडेट 23 मई 2027 के बाद रुक जाएँगे।
 
 ---
@@ -114,7 +115,8 @@ upsc/
 ├── notes/                        notes and mind maps
 ├── ncert/, ncert-quiz/           NCERT chapter notes and chapter quizzes
 ├── map-practice/                 map sets
-├── plan.html                     daily task board
+├── plan.html                     today's tasks and the day-by-day plan (order of study: STUDY_BLOCKS in tools/build.py)
+├── flashcards.html               cards generated from data/notes by tools/flashcards.py
 ├── pyq-ncert.html                past papers and NCERT guide
 ├── mock.html, revision.html, search.html, updates.html
 ├── assets/bank.js                all questions (used by mock, search, revision)

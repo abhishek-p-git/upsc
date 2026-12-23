@@ -10,6 +10,11 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-23 (study plan, smart revision, flashcards)
+- [Task board](plan.html): now shows every day's plan up to 23 May 2027, one subject at a time, rebuilt from your real progress. Ticking a task no longer brings in a new one, so a day can be finished. / [आज के काम](plan.html): अब 23 मई 2027 तक हर दिन की योजना दिखती है, एक समय में एक विषय, आपकी असली प्रगति से दोबारा बनती हुई। काम चिह्नित करने पर अब नया काम नहीं जुड़ता, इसलिए दिन का काम पूरा हो सकता है।
+- [Revision](revision.html): a wrong answer returns after 1, 3, 7 and 21 days until you know it. Fixed the Start button for practising mistakes, which did nothing before. / [दोहराव](revision.html): गलत उत्तर याद होने तक 1, 3, 7 और 21 दिन बाद लौटता है। गलतियों के अभ्यास का "टेस्ट शुरू करें" बटन ठीक किया, जो पहले काम नहीं करता था।
+- [Flashcards](flashcards.html): 511 facts taken from the notes, in English and Hindi. / [फ़्लैशकार्ड](flashcards.html): नोट्स से लिए गए 511 तथ्य, अंग्रेज़ी और हिन्दी में।
+
 ### 2026-12-23 (solved previous papers)
 - Added a new section, [Previous papers, solved](pyq-papers/index.html), starting with the real 2026 GS Paper I: all 100 questions with UPSC's answer, an explanation and a note on every option. Answers follow UPSC's provisional key of 27 May 2026; Question 64 was dropped by UPSC and is not scored. Earlier years will follow. / नया खंड [पिछले वर्षों के प्रश्नपत्र, हल सहित](pyq-papers/index.html) जोड़ा, जिसकी शुरुआत 2026 के असली GS प्रश्नपत्र I से है: सभी 100 प्रश्न, UPSC का उत्तर, व्याख्या और हर विकल्प पर टिप्पणी। उत्तर UPSC की 27 मई 2026 की अनंतिम कुंजी के अनुसार हैं; प्रश्न 64 UPSC ने हटा दिया, इसलिए उसके अंक नहीं हैं। पिछले वर्ष आगे जोड़े जाएँगे।
 
