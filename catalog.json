@@ -1,6 +1,6 @@
 {
- "total": 4218,
- "hindi": 4218,
+ "total": 4318,
+ "hindi": 4318,
  "folders": [
   {
    "folder": "other-questions",
@@ -598,6 +598,247 @@
    "blurb": "Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.",
    "blurb_hi": "UPSC प्रारंभिक परीक्षा के असली प्रश्नपत्र टाइमर वाले टेस्ट के रूप में: आधिकारिक कुंजी, पूरी व्याख्या और हर विकल्प पर टिप्पणी। नवीनतम पहले।",
    "tests": [
+    {
+     "id": "pyq-2023-gs1",
+     "title": "UPSC Prelims 2023: GS Paper I",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2023: सामान्य अध्ययन I",
+     "desc": "The real paper of 28 May 2023, Set A, with answers from UPSC's final key. UPSC dropped Question 34, so it is not scored. The general category cut-off that year was 75.41 out of 200, the lowest in recent years.",
+     "desc_hi": "28 मई 2023 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम उत्तर कुंजी के साथ। UPSC ने प्रश्न 34 हटा दिया था, इसलिए उस पर अंक नहीं मिलते। उस वर्ष सामान्य वर्ग का कट-ऑफ 200 में से 75.41 था, जो हाल के वर्षों में सबसे कम है।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "World events",
+       5
+      ],
+      [
+       "Species in the news",
+       4
+      ],
+      [
+       "Biology",
+       4
+      ],
+      [
+       "International organisations and treaties",
+       4
+      ],
+      [
+       "Economic geography",
+       3
+      ],
+      [
+       "Energy",
+       3
+      ],
+      [
+       "Climate change",
+       3
+      ],
+      [
+       "Financial markets",
+       3
+      ],
+      [
+       "Industry and exports",
+       3
+      ],
+      [
+       "Climatology",
+       3
+      ],
+      [
+       "Biotechnology and health",
+       3
+      ],
+      [
+       "Geomorphology",
+       2
+      ],
+      [
+       "Minerals and energy resources",
+       2
+      ],
+      [
+       "World mapping",
+       2
+      ],
+      [
+       "Money and monetary policy",
+       2
+      ],
+      [
+       "Agriculture",
+       2
+      ],
+      [
+       "Rights, duties and directive principles",
+       2
+      ],
+      [
+       "Making of the Constitution",
+       2
+      ],
+      [
+       "Government bodies",
+       2
+      ],
+      [
+       "President and Governor",
+       2
+      ],
+      [
+       "Buddhism",
+       2
+      ],
+      [
+       "Sangam age",
+       2
+      ],
+      [
+       "Government schemes",
+       2
+      ],
+      [
+       "Everyday technology",
+       2
+      ],
+      [
+       "Space",
+       2
+      ],
+      [
+       "Banking and financial inclusion",
+       2
+      ],
+      [
+       "Security and defence",
+       2
+      ],
+      [
+       "Drainage of India",
+       1
+      ],
+      [
+       "Infrastructure: ports and shipping",
+       1
+      ],
+      [
+       "Ecology and ecosystems",
+       1
+      ],
+      [
+       "Physiography of India",
+       1
+      ],
+      [
+       "India and its neighbours",
+       1
+      ],
+      [
+       "International bodies and conferences",
+       1
+      ],
+      [
+       "Finance Commission",
+       1
+      ],
+      [
+       "Union and States",
+       1
+      ],
+      [
+       "Fundamental Rights",
+       1
+      ],
+      [
+       "Parliament",
+       1
+      ],
+      [
+       "Protected areas",
+       1
+      ],
+      [
+       "Scheduled and Tribal Areas",
+       1
+      ],
+      [
+       "Special provisions for SCs and STs",
+       1
+      ],
+      [
+       "Early medieval kingdoms",
+       1
+      ],
+      [
+       "Ancient texts and authors",
+       1
+      ],
+      [
+       "Jainism",
+       1
+      ],
+      [
+       "Vijayanagara empire",
+       1
+      ],
+      [
+       "Europeans in India",
+       1
+      ],
+      [
+       "Constitutional development",
+       1
+      ],
+      [
+       "Defence technology",
+       1
+      ],
+      [
+       "Pollution",
+       1
+      ],
+      [
+       "Digital economy",
+       1
+      ],
+      [
+       "Welfare laws and schemes",
+       1
+      ],
+      [
+       "Institutions and schemes",
+       1
+      ],
+      [
+       "Archaeological sites",
+       1
+      ],
+      [
+       "Temple architecture",
+       1
+      ],
+      [
+       "National movement, 1885–1919",
+       1
+      ],
+      [
+       "Public finance",
+       1
+      ],
+      [
+       "Awards and people",
+       1
+      ],
+      [
+       "Sports",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2023-gs1.html"
+    },
     {
      "id": "pyq-2024-gs1",
      "title": "UPSC Prelims 2024: GS Paper I",
