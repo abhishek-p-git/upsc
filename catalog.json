@@ -1,6 +1,6 @@
 {
- "total": 4718,
- "hindi": 4718,
+ "total": 4818,
+ "hindi": 4818,
  "folders": [
   {
    "folder": "other-questions",
@@ -598,6 +598,267 @@
    "blurb": "Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.",
    "blurb_hi": "UPSC प्रारंभिक परीक्षा के असली प्रश्नपत्र टाइमर वाले टेस्ट के रूप में: आधिकारिक कुंजी, पूरी व्याख्या और हर विकल्प पर टिप्पणी। नवीनतम पहले।",
    "tests": [
+    {
+     "id": "pyq-2018-gs1",
+     "title": "UPSC Prelims 2018: GS Paper I",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2018: सामान्य अध्ययन I",
+     "desc": "The real paper of 3 June 2018, Set A, with answers from UPSC's final key. No question was dropped. The general category cut-off that year was 98.00 out of 200.",
+     "desc_hi": "3 जून 2018 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम कुंजी के उत्तरों के साथ। कोई प्रश्न हटाया नहीं गया। उस साल सामान्य वर्ग का कट-ऑफ 200 में से 98.00 था।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Agriculture",
+       6
+      ],
+      [
+       "International organisations and treaties",
+       5
+      ],
+      [
+       "Digital economy",
+       4
+      ],
+      [
+       "Constitutional development",
+       4
+      ],
+      [
+       "Parliament",
+       3
+      ],
+      [
+       "Public finance",
+       3
+      ],
+      [
+       "World mapping",
+       3
+      ],
+      [
+       "Banking and financial inclusion",
+       3
+      ],
+      [
+       "Climate change",
+       3
+      ],
+      [
+       "Emerging technologies",
+       3
+      ],
+      [
+       "Biology",
+       2
+      ],
+      [
+       "Government bodies",
+       2
+      ],
+      [
+       "National movement, 1885–1919",
+       2
+      ],
+      [
+       "World events",
+       2
+      ],
+      [
+       "Welfare laws and schemes",
+       2
+      ],
+      [
+       "Intangible heritage",
+       2
+      ],
+      [
+       "Minerals and mining",
+       2
+      ],
+      [
+       "Union and States",
+       2
+      ],
+      [
+       "Poverty and human development",
+       2
+      ],
+      [
+       "Economic history of British India",
+       2
+      ],
+      [
+       "Space",
+       2
+      ],
+      [
+       "Parts and schedules of the Constitution",
+       1
+      ],
+      [
+       "Citizenship",
+       1
+      ],
+      [
+       "International bodies and conferences",
+       1
+      ],
+      [
+       "Physiography of India",
+       1
+      ],
+      [
+       "Elections and delimitation",
+       1
+      ],
+      [
+       "Rights, duties and directive principles",
+       1
+      ],
+      [
+       "President and Governor",
+       1
+      ],
+      [
+       "Paintings",
+       1
+      ],
+      [
+       "Defence technology",
+       1
+      ],
+      [
+       "Music and dance",
+       1
+      ],
+      [
+       "Governance and public ethics",
+       1
+      ],
+      [
+       "Money and monetary policy",
+       1
+      ],
+      [
+       "Demand, supply and inflation",
+       1
+      ],
+      [
+       "Sectors of the economy",
+       1
+      ],
+      [
+       "Peasant movements",
+       1
+      ],
+      [
+       "Everyday technology",
+       1
+      ],
+      [
+       "Financial markets",
+       1
+      ],
+      [
+       "Earth and its motions",
+       1
+      ],
+      [
+       "Computers and AI",
+       1
+      ],
+      [
+       "Biodiversity conservation",
+       1
+      ],
+      [
+       "Physics in everyday life",
+       1
+      ],
+      [
+       "Biotechnology and health",
+       1
+      ],
+      [
+       "Energy",
+       1
+      ],
+      [
+       "Gandhi and mass movements",
+       1
+      ],
+      [
+       "National movement, 1935–47",
+       1
+      ],
+      [
+       "Jainism",
+       1
+      ],
+      [
+       "Mughal empire",
+       1
+      ],
+      [
+       "Economic history of medieval India",
+       1
+      ],
+      [
+       "Buddhism",
+       1
+      ],
+      [
+       "Europeans in India",
+       1
+      ],
+      [
+       "Drainage of India",
+       1
+      ],
+      [
+       "Government schemes",
+       1
+      ],
+      [
+       "Social reform movements",
+       1
+      ],
+      [
+       "Sustainable development",
+       1
+      ],
+      [
+       "Geomorphology",
+       1
+      ],
+      [
+       "Species in the news",
+       1
+      ],
+      [
+       "Wetlands and coastal ecosystems",
+       1
+      ],
+      [
+       "Political parties after 1947",
+       1
+      ],
+      [
+       "Fundamental Rights",
+       1
+      ],
+      [
+       "Protected areas",
+       1
+      ],
+      [
+       "Tribes and languages",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2018-gs1.html"
+    },
     {
      "id": "pyq-2019-gs1",
      "title": "UPSC Prelims 2019: GS Paper I",
