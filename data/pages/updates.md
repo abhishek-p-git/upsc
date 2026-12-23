@@ -10,6 +10,10 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-23 (solved paper: 2025)
+- Added the real [2025 GS Paper I](pyq-papers/pyq-2025-gs1.html): all 100 questions of Set A with the answers of UPSC's final key, an explanation and a note on every option. No question was dropped that year. / असली [2025 GS प्रश्नपत्र I](pyq-papers/pyq-2025-gs1.html) जोड़ा: सेट A के सभी 100 प्रश्न, UPSC की अंतिम कुंजी के उत्तर, व्याख्या और हर विकल्प पर टिप्पणी के साथ। उस वर्ष कोई प्रश्न नहीं हटाया गया।
+- 2026 paper, Financial Inclusion Index question: removed a line on the month of release that could not be confirmed. / 2026 प्रश्नपत्र, वित्तीय समावेशन सूचकांक वाला प्रश्न: जारी होने के महीने की वह बात हटाई, जिसकी पुष्टि नहीं हो सकी।
+
 ### 2026-12-23 (study plan, smart revision, flashcards)
 - [Task board](plan.html): now shows every day's plan up to 23 May 2027, one subject at a time, rebuilt from your real progress. Ticking a task no longer brings in a new one, so a day can be finished. / [आज के काम](plan.html): अब 23 मई 2027 तक हर दिन की योजना दिखती है, एक समय में एक विषय, आपकी असली प्रगति से दोबारा बनती हुई। काम चिह्नित करने पर अब नया काम नहीं जुड़ता, इसलिए दिन का काम पूरा हो सकता है।
 - [Revision](revision.html): a wrong answer returns after 1, 3, 7 and 21 days until you know it. Fixed the Start button for practising mistakes, which did nothing before. / [दोहराव](revision.html): गलत उत्तर याद होने तक 1, 3, 7 और 21 दिन बाद लौटता है। गलतियों के अभ्यास का "टेस्ट शुरू करें" बटन ठीक किया, जो पहले काम नहीं करता था।

@@ -1,6 +1,6 @@
 {
- "total": 4018,
- "hindi": 4018,
+ "total": 4118,
+ "hindi": 4118,
  "folders": [
   {
    "folder": "other-questions",
@@ -598,6 +598,243 @@
    "blurb": "Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.",
    "blurb_hi": "UPSC प्रारंभिक परीक्षा के असली प्रश्नपत्र टाइमर वाले टेस्ट के रूप में: आधिकारिक कुंजी, पूरी व्याख्या और हर विकल्प पर टिप्पणी। नवीनतम पहले।",
    "tests": [
+    {
+     "id": "pyq-2025-gs1",
+     "title": "UPSC Prelims 2025: GS Paper I",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2025: सामान्य अध्ययन I",
+     "desc": "The real paper of 25 May 2025, Set A, with answers from UPSC's final key. No question was dropped. The General cut-off that year was 92.66 out of 200.",
+     "desc_hi": "25 मई 2025 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम कुंजी के उत्तरों के साथ। कोई प्रश्न नहीं हटाया गया। उस वर्ष सामान्य वर्ग का कट-ऑफ 200 में से 92.66 था।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "World mapping",
+       5
+      ],
+      [
+       "Climate change",
+       5
+      ],
+      [
+       "Financial markets",
+       4
+      ],
+      [
+       "Public finance",
+       4
+      ],
+      [
+       "International organisations and treaties",
+       4
+      ],
+      [
+       "President and Governor",
+       4
+      ],
+      [
+       "Government bodies",
+       3
+      ],
+      [
+       "Non-Cooperation Movement",
+       3
+      ],
+      [
+       "Climatology",
+       3
+      ],
+      [
+       "Defence technology",
+       3
+      ],
+      [
+       "Chemistry",
+       3
+      ],
+      [
+       "Minerals and mining",
+       2
+      ],
+      [
+       "Social reform movements",
+       2
+      ],
+      [
+       "Pallavas and Cholas",
+       2
+      ],
+      [
+       "Geomorphology",
+       2
+      ],
+      [
+       "Government schemes",
+       2
+      ],
+      [
+       "Biology",
+       2
+      ],
+      [
+       "Electric vehicles and batteries",
+       2
+      ],
+      [
+       "Pollution",
+       2
+      ],
+      [
+       "Economic geography",
+       2
+      ],
+      [
+       "Digital economy",
+       2
+      ],
+      [
+       "Gandhi and mass movements",
+       2
+      ],
+      [
+       "Space",
+       2
+      ],
+      [
+       "Parliament",
+       2
+      ],
+      [
+       "Sports",
+       2
+      ],
+      [
+       "Money and monetary policy",
+       1
+      ],
+      [
+       "Sustainable development",
+       1
+      ],
+      [
+       "Early medieval economy",
+       1
+      ],
+      [
+       "Gupta age",
+       1
+      ],
+      [
+       "Mahajanapadas and early towns",
+       1
+      ],
+      [
+       "Music and dance",
+       1
+      ],
+      [
+       "Mauryan empire",
+       1
+      ],
+      [
+       "Agriculture",
+       1
+      ],
+      [
+       "Earth and its motions",
+       1
+      ],
+      [
+       "Emerging technologies",
+       1
+      ],
+      [
+       "Species in the news",
+       1
+      ],
+      [
+       "Ecology and ecosystems",
+       1
+      ],
+      [
+       "Computers and AI",
+       1
+      ],
+      [
+       "Biotechnology and health",
+       1
+      ],
+      [
+       "Union and States",
+       1
+      ],
+      [
+       "Centre-State relations",
+       1
+      ],
+      [
+       "Rights, duties and directive principles",
+       1
+      ],
+      [
+       "Scheduled and Tribal Areas",
+       1
+      ],
+      [
+       "Amendment of the Constitution",
+       1
+      ],
+      [
+       "Energy",
+       1
+      ],
+      [
+       "India's foreign relations",
+       1
+      ],
+      [
+       "Finance Commission",
+       1
+      ],
+      [
+       "World Bank and IMF",
+       1
+      ],
+      [
+       "Sculpture",
+       1
+      ],
+      [
+       "Europeans in India",
+       1
+      ],
+      [
+       "Infrastructure and transport",
+       1
+      ],
+      [
+       "Biodiversity conservation",
+       1
+      ],
+      [
+       "Local government",
+       1
+      ],
+      [
+       "Awards and people",
+       1
+      ],
+      [
+       "Summits and declarations",
+       1
+      ],
+      [
+       "International years",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2025-gs1.html"
+    },
     {
      "id": "pyq-2026-gs1",
      "title": "UPSC Prelims 2026: GS Paper I",
