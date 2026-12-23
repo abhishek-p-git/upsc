@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-23 (solved paper: 2024)
+- Added the real [2024 GS Paper I](pyq-papers/pyq-2024-gs1.html): all 100 questions of Set A with the answers of UPSC's final key, an explanation and a note on every option. UPSC dropped Questions 20, 52 and 57, so they are not scored. Where UPSC's answer is debatable (Questions 36, 42 and 85), the explanation says so. / असली [2024 GS प्रश्नपत्र I](pyq-papers/pyq-2024-gs1.html) जोड़ा: सेट A के सभी 100 प्रश्न, UPSC की अंतिम कुंजी के उत्तर, व्याख्या और हर विकल्प पर टिप्पणी के साथ। UPSC ने प्रश्न 20, 52 और 57 हटा दिए थे, इसलिए उनके अंक नहीं हैं। जहाँ UPSC का उत्तर विवादित है (प्रश्न 36, 42 और 85), वहाँ व्याख्या में यह लिखा है।
+
 ### 2026-12-23 (solved paper: 2025)
 - Added the real [2025 GS Paper I](pyq-papers/pyq-2025-gs1.html): all 100 questions of Set A with the answers of UPSC's final key, an explanation and a note on every option. No question was dropped that year. / असली [2025 GS प्रश्नपत्र I](pyq-papers/pyq-2025-gs1.html) जोड़ा: सेट A के सभी 100 प्रश्न, UPSC की अंतिम कुंजी के उत्तर, व्याख्या और हर विकल्प पर टिप्पणी के साथ। उस वर्ष कोई प्रश्न नहीं हटाया गया।
 - 2026 paper, Financial Inclusion Index question: removed a line on the month of release that could not be confirmed. / 2026 प्रश्नपत्र, वित्तीय समावेशन सूचकांक वाला प्रश्न: जारी होने के महीने की वह बात हटाई, जिसकी पुष्टि नहीं हो सकी।

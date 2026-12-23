@@ -1,6 +1,6 @@
 {
- "total": 4118,
- "hindi": 4118,
+ "total": 4218,
+ "hindi": 4218,
  "folders": [
   {
    "folder": "other-questions",
@@ -598,6 +598,235 @@
    "blurb": "Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.",
    "blurb_hi": "UPSC प्रारंभिक परीक्षा के असली प्रश्नपत्र टाइमर वाले टेस्ट के रूप में: आधिकारिक कुंजी, पूरी व्याख्या और हर विकल्प पर टिप्पणी। नवीनतम पहले।",
    "tests": [
+    {
+     "id": "pyq-2024-gs1",
+     "title": "UPSC Prelims 2024: GS Paper I",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2024: सामान्य अध्ययन I",
+     "desc": "The real paper of 16 June 2024, Set A, with answers from UPSC's final key. UPSC dropped Questions 20, 52 and 57, so they are not scored. The general category cut-off that year was 87.98 out of 200.",
+     "desc_hi": "16 जून 2024 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम उत्तर कुंजी के साथ। UPSC ने प्रश्न 20, 52 और 57 हटा दिए थे, इसलिए उन पर अंक नहीं मिलते। उस वर्ष सामान्य वर्ग का कट-ऑफ 200 में से 87.98 था।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Climatology",
+       6
+      ],
+      [
+       "Parliament",
+       6
+      ],
+      [
+       "World mapping",
+       4
+      ],
+      [
+       "Biology",
+       4
+      ],
+      [
+       "Species in the news",
+       4
+      ],
+      [
+       "Financial markets",
+       4
+      ],
+      [
+       "Security and defence",
+       4
+      ],
+      [
+       "Geomorphology",
+       3
+      ],
+      [
+       "Pollution",
+       3
+      ],
+      [
+       "Energy",
+       3
+      ],
+      [
+       "Ancient texts and authors",
+       3
+      ],
+      [
+       "World events",
+       3
+      ],
+      [
+       "Drainage of India",
+       2
+      ],
+      [
+       "Ecology and ecosystems",
+       2
+      ],
+      [
+       "International organisations and treaties",
+       2
+      ],
+      [
+       "Space",
+       2
+      ],
+      [
+       "Everyday technology",
+       2
+      ],
+      [
+       "Population",
+       2
+      ],
+      [
+       "Sectors of the economy",
+       2
+      ],
+      [
+       "Banking and financial inclusion",
+       2
+      ],
+      [
+       "Elections and delimitation",
+       2
+      ],
+      [
+       "Parts and schedules of the Constitution",
+       2
+      ],
+      [
+       "Welfare laws and schemes",
+       2
+      ],
+      [
+       "Economic geography",
+       1
+      ],
+      [
+       "Infrastructure and transport",
+       1
+      ],
+      [
+       "Earth and its motions",
+       1
+      ],
+      [
+       "Wetlands and coastal ecosystems",
+       1
+      ],
+      [
+       "International bodies and conferences",
+       1
+      ],
+      [
+       "Defence technology",
+       1
+      ],
+      [
+       "Emerging technologies",
+       1
+      ],
+      [
+       "Electric vehicles and batteries",
+       1
+      ],
+      [
+       "Computers and AI",
+       1
+      ],
+      [
+       "Industry and exports",
+       1
+      ],
+      [
+       "Public finance",
+       1
+      ],
+      [
+       "Digital economy",
+       1
+      ],
+      [
+       "Religious movements",
+       1
+      ],
+      [
+       "Archaeological sites",
+       1
+      ],
+      [
+       "Vijayanagara empire",
+       1
+      ],
+      [
+       "Economic history of British India",
+       1
+      ],
+      [
+       "Intangible heritage",
+       1
+      ],
+      [
+       "Making of the Constitution",
+       1
+      ],
+      [
+       "Constitutional development",
+       1
+      ],
+      [
+       "World Heritage Sites",
+       1
+      ],
+      [
+       "Amendment of the Constitution",
+       1
+      ],
+      [
+       "Government bodies",
+       1
+      ],
+      [
+       "Political parties after 1947",
+       1
+      ],
+      [
+       "Union and States",
+       1
+      ],
+      [
+       "Fundamental Rights",
+       1
+      ],
+      [
+       "Judiciary and writs",
+       1
+      ],
+      [
+       "Special provisions for SCs and STs",
+       1
+      ],
+      [
+       "Awards and people",
+       1
+      ],
+      [
+       "India's foreign relations",
+       1
+      ],
+      [
+       "Climate change",
+       1
+      ],
+      [
+       "Insurance and pensions",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2024-gs1.html"
+    },
     {
      "id": "pyq-2025-gs1",
      "title": "UPSC Prelims 2025: GS Paper I",
