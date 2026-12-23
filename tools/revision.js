@@ -51,7 +51,7 @@
       return '<div class="qcard"><div class="meta"><span>' + esc(q.s) + ' / ' + tx(q.t, h.t) + (w ? ' / ' + tx('wrong ' + w.n + '×', w.n + ' बार गलत') : '') + '</span>' +
         '<button class="btn" data-rm="' + esc(id) + '" style="padding:3px 10px;font-size:.85rem">' + tx('Remove', 'हटाएँ') + '</button></div>' +
         '<div class="q">' + tx(q.q, h.q, true) + '</div><ol>' + opts + '</ol>' +
-        '<details><summary>' + tx('Answer and explanation', 'उत्तर और व्याख्या') + '</summary><div class="ex"><b>(' + L[q.a] + ')</b> ' + tx(q.ex, h.ex, true) + '</div><div class="why">' + why + '</div></details></div>';
+        '<details><summary>' + tx('Answer and explanation', 'उत्तर और व्याख्या') + '</summary><div class="ex"><b>(' + (q.x ? 'x' : L[q.a]) + ')</b> ' + tx(q.ex, h.ex, true) + '</div><div class="why">' + why + '</div></details></div>';
     }).join('');
     list.querySelectorAll('[data-rm]').forEach(function (b) {
       b.onclick = function () { var k = tab === 'bm' ? 'upsc-bm' : 'upsc-wrong', o = g(k) || {}; delete o[b.getAttribute('data-rm')]; s(k, o); render(); };

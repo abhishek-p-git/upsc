@@ -1,6 +1,6 @@
 {
- "total": 3918,
- "hindi": 3918,
+ "total": 4018,
+ "hindi": 4018,
  "folders": [
   {
    "folder": "other-questions",
@@ -586,6 +586,282 @@
       ]
      ],
      "file": "other-questions/science-tech-01.html"
+    }
+   ],
+   "months": []
+  },
+  {
+   "folder": "pyq-papers",
+   "kind": "pyq",
+   "label": "Previous papers, solved",
+   "label_hi": "पिछले वर्षों के प्रश्नपत्र, हल सहित",
+   "blurb": "Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.",
+   "blurb_hi": "UPSC प्रारंभिक परीक्षा के असली प्रश्नपत्र टाइमर वाले टेस्ट के रूप में: आधिकारिक कुंजी, पूरी व्याख्या और हर विकल्प पर टिप्पणी। नवीनतम पहले।",
+   "tests": [
+    {
+     "id": "pyq-2026-gs1",
+     "title": "UPSC Prelims 2026: GS Paper I",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2026: सामान्य अध्ययन I",
+     "desc": "The real paper of 24 May 2026, Set A. Answers follow UPSC's provisional key of 27 May 2026, because the final key comes only after the final result. UPSC dropped Question 64, so 99 questions are scored.",
+     "desc_hi": "24 मई 2026 का असली प्रश्नपत्र, सेट A। उत्तर UPSC की 27 मई 2026 की अनंतिम कुंजी के अनुसार हैं, क्योंकि अंतिम कुंजी अंतिम परिणाम के बाद ही आती है। UPSC ने प्रश्न 64 हटा दिया, इसलिए अंक 99 प्रश्नों पर हैं।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "International organisations and treaties",
+       7
+      ],
+      [
+       "Vedic age",
+       3
+      ],
+      [
+       "Species in the news",
+       3
+      ],
+      [
+       "World mapping",
+       3
+      ],
+      [
+       "Computers and AI",
+       3
+      ],
+      [
+       "Defence technology",
+       3
+      ],
+      [
+       "Governance and public ethics",
+       3
+      ],
+      [
+       "Security and defence",
+       3
+      ],
+      [
+       "India and its neighbours",
+       3
+      ],
+      [
+       "Digital economy",
+       3
+      ],
+      [
+       "Banking and financial inclusion",
+       3
+      ],
+      [
+       "Music and dance",
+       2
+      ],
+      [
+       "Drainage of India",
+       2
+      ],
+      [
+       "Buddhism",
+       2
+      ],
+      [
+       "Climate change",
+       2
+      ],
+      [
+       "Infrastructure: ports and shipping",
+       2
+      ],
+      [
+       "Industry and exports",
+       2
+      ],
+      [
+       "Climate of India",
+       2
+      ],
+      [
+       "Biotechnology and health",
+       2
+      ],
+      [
+       "Parliament",
+       2
+      ],
+      [
+       "Awards and people",
+       2
+      ],
+      [
+       "Financial markets",
+       2
+      ],
+      [
+       "Economic history of British India",
+       1
+      ],
+      [
+       "Mahajanapadas and early towns",
+       1
+      ],
+      [
+       "Temple architecture",
+       1
+      ],
+      [
+       "Jainism",
+       1
+      ],
+      [
+       "Paintings",
+       1
+      ],
+      [
+       "Science and mathematics in early India",
+       1
+      ],
+      [
+       "Harappan civilisation",
+       1
+      ],
+      [
+       "Peasant movements",
+       1
+      ],
+      [
+       "Sangam age",
+       1
+      ],
+      [
+       "National movement, 1935–47",
+       1
+      ],
+      [
+       "Revolt of 1857",
+       1
+      ],
+      [
+       "Constitutional development",
+       1
+      ],
+      [
+       "Wetlands and coastal ecosystems",
+       1
+      ],
+      [
+       "States and borders",
+       1
+      ],
+      [
+       "Agriculture",
+       1
+      ],
+      [
+       "Protected areas",
+       1
+      ],
+      [
+       "Physiography of India",
+       1
+      ],
+      [
+       "World Heritage Sites",
+       1
+      ],
+      [
+       "International bodies and conferences",
+       1
+      ],
+      [
+       "Everyday technology",
+       1
+      ],
+      [
+       "Energy",
+       1
+      ],
+      [
+       "Space",
+       1
+      ],
+      [
+       "Emerging technologies",
+       1
+      ],
+      [
+       "Oceans and polar science",
+       1
+      ],
+      [
+       "Fundamental Rights",
+       1
+      ],
+      [
+       "Making of the Constitution",
+       1
+      ],
+      [
+       "Welfare laws and schemes",
+       1
+      ],
+      [
+       "Special provisions for SCs and STs",
+       1
+      ],
+      [
+       "Criminal law reforms",
+       1
+      ],
+      [
+       "Government bodies",
+       1
+      ],
+      [
+       "Summits and declarations",
+       1
+      ],
+      [
+       "Local government",
+       1
+      ],
+      [
+       "Institutions and schemes",
+       1
+      ],
+      [
+       "India's foreign relations",
+       1
+      ],
+      [
+       "Sports",
+       1
+      ],
+      [
+       "Money and monetary policy",
+       1
+      ],
+      [
+       "Public finance",
+       1
+      ],
+      [
+       "Minerals and energy resources",
+       1
+      ],
+      [
+       "Insurance and pensions",
+       1
+      ],
+      [
+       "Committees and commissions",
+       1
+      ],
+      [
+       "Poverty and human development",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2026-gs1.html"
     }
    ],
    "months": []
