@@ -1,6 +1,6 @@
 {
- "total": 4418,
- "hindi": 4418,
+ "total": 4518,
+ "hindi": 4518,
  "folders": [
   {
    "folder": "other-questions",
@@ -598,6 +598,231 @@
    "blurb": "Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.",
    "blurb_hi": "UPSC प्रारंभिक परीक्षा के असली प्रश्नपत्र टाइमर वाले टेस्ट के रूप में: आधिकारिक कुंजी, पूरी व्याख्या और हर विकल्प पर टिप्पणी। नवीनतम पहले।",
    "tests": [
+    {
+     "id": "pyq-2021-gs1",
+     "title": "UPSC Prelims 2021: GS Paper I",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2021: सामान्य अध्ययन I",
+     "desc": "The real paper of 10 October 2021, Set A, with answers from UPSC's final key. UPSC dropped Question 80, so it is not scored. The general category cut-off that year was 87.54 out of 200.",
+     "desc_hi": "10 अक्टूबर 2021 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम उत्तर कुंजी के साथ। UPSC ने प्रश्न 80 हटा दिया था, इसलिए उस पर अंक नहीं मिलते। उस वर्ष सामान्य वर्ग का कट-ऑफ 200 में से 87.54 था।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Ecology and ecosystems",
+       5
+      ],
+      [
+       "Money and monetary policy",
+       4
+      ],
+      [
+       "Pollution",
+       4
+      ],
+      [
+       "Biology",
+       4
+      ],
+      [
+       "Agriculture",
+       4
+      ],
+      [
+       "Biotechnology and health",
+       4
+      ],
+      [
+       "Governance and public ethics",
+       4
+      ],
+      [
+       "International organisations and treaties",
+       3
+      ],
+      [
+       "Climate change",
+       3
+      ],
+      [
+       "Drainage of India",
+       3
+      ],
+      [
+       "Climatology",
+       3
+      ],
+      [
+       "Chemistry",
+       3
+      ],
+      [
+       "Sports",
+       3
+      ],
+      [
+       "Demand, supply and inflation",
+       2
+      ],
+      [
+       "Financial markets",
+       2
+      ],
+      [
+       "External sector",
+       2
+      ],
+      [
+       "Public finance",
+       2
+      ],
+      [
+       "Europeans in India",
+       2
+      ],
+      [
+       "Gandhi and mass movements",
+       2
+      ],
+      [
+       "Archaeological sites",
+       2
+      ],
+      [
+       "Ancient texts and authors",
+       2
+      ],
+      [
+       "National movement, 1935–47",
+       2
+      ],
+      [
+       "Oceans and polar science",
+       2
+      ],
+      [
+       "Fundamental Rights",
+       2
+      ],
+      [
+       "Criminal law reforms",
+       2
+      ],
+      [
+       "Rights, duties and directive principles",
+       2
+      ],
+      [
+       "Welfare laws and schemes",
+       1
+      ],
+      [
+       "Banking and financial inclusion",
+       1
+      ],
+      [
+       "Biodiversity conservation",
+       1
+      ],
+      [
+       "Temple architecture",
+       1
+      ],
+      [
+       "Harappan civilisation",
+       1
+      ],
+      [
+       "Early medieval kingdoms",
+       1
+      ],
+      [
+       "Vijayanagara empire",
+       1
+      ],
+      [
+       "Delhi Sultanate",
+       1
+      ],
+      [
+       "Constitutional development",
+       1
+      ],
+      [
+       "Mughal empire",
+       1
+      ],
+      [
+       "Social reform movements",
+       1
+      ],
+      [
+       "Eighteenth-century states",
+       1
+      ],
+      [
+       "International years",
+       1
+      ],
+      [
+       "Physiography of India",
+       1
+      ],
+      [
+       "Physics in everyday life",
+       1
+      ],
+      [
+       "Everyday technology",
+       1
+      ],
+      [
+       "Space",
+       1
+      ],
+      [
+       "Parliament",
+       1
+      ],
+      [
+       "Government bodies",
+       1
+      ],
+      [
+       "Elections and delimitation",
+       1
+      ],
+      [
+       "Scheduled and Tribal Areas",
+       1
+      ],
+      [
+       "Centre-State relations",
+       1
+      ],
+      [
+       "Judiciary and writs",
+       1
+      ],
+      [
+       "Citizenship",
+       1
+      ],
+      [
+       "Making of the Constitution",
+       1
+      ],
+      [
+       "Tribes and languages",
+       1
+      ],
+      [
+       "Awards and people",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2021-gs1.html"
+    },
     {
      "id": "pyq-2022-gs1",
      "title": "UPSC Prelims 2022: GS Paper I",
