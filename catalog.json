@@ -1,6 +1,6 @@
 {
- "total": 4318,
- "hindi": 4318,
+ "total": 4418,
+ "hindi": 4418,
  "folders": [
   {
    "folder": "other-questions",
@@ -598,6 +598,235 @@
    "blurb": "Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.",
    "blurb_hi": "UPSC प्रारंभिक परीक्षा के असली प्रश्नपत्र टाइमर वाले टेस्ट के रूप में: आधिकारिक कुंजी, पूरी व्याख्या और हर विकल्प पर टिप्पणी। नवीनतम पहले।",
    "tests": [
+    {
+     "id": "pyq-2022-gs1",
+     "title": "UPSC Prelims 2022: GS Paper I",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2022: सामान्य अध्ययन I",
+     "desc": "The real paper of 5 June 2022, Set A, with answers from UPSC's final key. UPSC dropped Question 61, so it is not scored. The general category cut-off that year was 88.22 out of 200.",
+     "desc_hi": "5 जून 2022 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम उत्तर कुंजी के साथ। UPSC ने प्रश्न 61 हटा दिया था, इसलिए उस पर अंक नहीं मिलते। उस वर्ष सामान्य वर्ग का कट-ऑफ 200 में से 88.22 था।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "International organisations and treaties",
+       6
+      ],
+      [
+       "Government bodies",
+       5
+      ],
+      [
+       "Public finance",
+       4
+      ],
+      [
+       "Parliament",
+       4
+      ],
+      [
+       "World mapping",
+       4
+      ],
+      [
+       "Emerging technologies",
+       4
+      ],
+      [
+       "Biology",
+       4
+      ],
+      [
+       "World events",
+       4
+      ],
+      [
+       "External sector",
+       3
+      ],
+      [
+       "Judiciary and writs",
+       3
+      ],
+      [
+       "Climate change",
+       3
+      ],
+      [
+       "Wetlands and coastal ecosystems",
+       3
+      ],
+      [
+       "World Bank and IMF",
+       2
+      ],
+      [
+       "Money and monetary policy",
+       2
+      ],
+      [
+       "Drainage of India",
+       2
+      ],
+      [
+       "Biotechnology and health",
+       2
+      ],
+      [
+       "Pollution",
+       2
+      ],
+      [
+       "Species in the news",
+       2
+      ],
+      [
+       "Ecology and ecosystems",
+       2
+      ],
+      [
+       "Ancient texts and authors",
+       2
+      ],
+      [
+       "Delhi Sultanate",
+       2
+      ],
+      [
+       "Mauryan empire",
+       2
+      ],
+      [
+       "Financial markets",
+       2
+      ],
+      [
+       "Sectors of the economy",
+       1
+      ],
+      [
+       "Amendment of the Constitution",
+       1
+      ],
+      [
+       "Government schemes",
+       1
+      ],
+      [
+       "Agriculture",
+       1
+      ],
+      [
+       "Physiography of India",
+       1
+      ],
+      [
+       "Minerals and energy resources",
+       1
+      ],
+      [
+       "Earth and its motions",
+       1
+      ],
+      [
+       "Digital economy",
+       1
+      ],
+      [
+       "Computers and AI",
+       1
+      ],
+      [
+       "Defence technology",
+       1
+      ],
+      [
+       "Everyday technology",
+       1
+      ],
+      [
+       "Space",
+       1
+      ],
+      [
+       "Chemistry",
+       1
+      ],
+      [
+       "Constitutional development",
+       1
+      ],
+      [
+       "Economic history of medieval India",
+       1
+      ],
+      [
+       "National movement, 1885–1919",
+       1
+      ],
+      [
+       "National movement, 1935–47",
+       1
+      ],
+      [
+       "Europeans in India",
+       1
+      ],
+      [
+       "Economic geography",
+       1
+      ],
+      [
+       "Banking and financial inclusion",
+       1
+      ],
+      [
+       "Minerals and mining",
+       1
+      ],
+      [
+       "Scheduled and Tribal Areas",
+       1
+      ],
+      [
+       "Sustainable development",
+       1
+      ],
+      [
+       "Climatology",
+       1
+      ],
+      [
+       "Energy",
+       1
+      ],
+      [
+       "Biodiversity conservation",
+       1
+      ],
+      [
+       "Early medieval kingdoms",
+       1
+      ],
+      [
+       "Sangam age",
+       1
+      ],
+      [
+       "Mughal empire",
+       1
+      ],
+      [
+       "Religious movements",
+       1
+      ],
+      [
+       "Temple architecture",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2022-gs1.html"
+    },
     {
      "id": "pyq-2023-gs1",
      "title": "UPSC Prelims 2023: GS Paper I",
