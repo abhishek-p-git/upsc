@@ -441,7 +441,9 @@ def build():
             for q in qs:
                 key = re.sub(r'\W+', '', q['q'].lower())
                 if key in seen:
-                    print(f'WARNING duplicate question: {q["id"]} == {seen[key]}', file=sys.stderr)
+                    # UPSC itself repeats a question now and then, so two real papers may share one
+                    if not (f['kind'] == 'pyq' and seen[key].startswith('pyq-')):
+                        print(f'WARNING duplicate question: {q["id"]} == {seen[key]}', file=sys.stderr)
                 seen[key] = q['id']
             subject = meta.get('subject', 'Current Affairs' if f['kind'] in ('ca', 'live') else 'CSAT' if f['kind'] == 'csat' else 'Other')
             test = {'id': tid, 'title': meta.get('title', tid), 'title_hi': hmeta.get('title', ''),

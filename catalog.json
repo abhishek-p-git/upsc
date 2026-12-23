@@ -1,6 +1,6 @@
 {
- "total": 4618,
- "hindi": 4618,
+ "total": 4718,
+ "hindi": 4718,
  "folders": [
   {
    "folder": "other-questions",
@@ -598,6 +598,247 @@
    "blurb": "Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.",
    "blurb_hi": "UPSC प्रारंभिक परीक्षा के असली प्रश्नपत्र टाइमर वाले टेस्ट के रूप में: आधिकारिक कुंजी, पूरी व्याख्या और हर विकल्प पर टिप्पणी। नवीनतम पहले।",
    "tests": [
+    {
+     "id": "pyq-2019-gs1",
+     "title": "UPSC Prelims 2019: GS Paper I",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2019: सामान्य अध्ययन I",
+     "desc": "The real paper of 2 June 2019, Set A, with answers from UPSC's final key. No question was dropped. The general category cut-off that year was 98.00 out of 200.",
+     "desc_hi": "2 जून 2019 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम कुंजी के उत्तरों के साथ। कोई प्रश्न हटाया नहीं गया। उस साल सामान्य वर्ग का कट-ऑफ 200 में से 98.00 था।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Pollution",
+       7
+      ],
+      [
+       "Biotechnology and health",
+       5
+      ],
+      [
+       "Agriculture",
+       4
+      ],
+      [
+       "Government bodies",
+       4
+      ],
+      [
+       "Banking and financial inclusion",
+       4
+      ],
+      [
+       "External sector",
+       4
+      ],
+      [
+       "International organisations and treaties",
+       3
+      ],
+      [
+       "Drainage of India",
+       3
+      ],
+      [
+       "Biology",
+       3
+      ],
+      [
+       "Judiciary and writs",
+       3
+      ],
+      [
+       "Welfare laws and schemes",
+       3
+      ],
+      [
+       "Digital economy",
+       3
+      ],
+      [
+       "Gandhi and mass movements",
+       2
+      ],
+      [
+       "Protected areas",
+       2
+      ],
+      [
+       "Species in the news",
+       2
+      ],
+      [
+       "Poverty and human development",
+       2
+      ],
+      [
+       "Climate change",
+       2
+      ],
+      [
+       "Space",
+       2
+      ],
+      [
+       "Minerals and mining",
+       2
+      ],
+      [
+       "President and Governor",
+       2
+      ],
+      [
+       "Everyday technology",
+       2
+      ],
+      [
+       "Mughal empire",
+       1
+      ],
+      [
+       "Constitutional development",
+       1
+      ],
+      [
+       "National movement, 1885–1919",
+       1
+      ],
+      [
+       "Harappan civilisation",
+       1
+      ],
+      [
+       "Mauryan empire",
+       1
+      ],
+      [
+       "Buddhism",
+       1
+      ],
+      [
+       "Gupta age",
+       1
+      ],
+      [
+       "Temple architecture",
+       1
+      ],
+      [
+       "Delhi Sultanate",
+       1
+      ],
+      [
+       "Religious movements",
+       1
+      ],
+      [
+       "National movement, 1935–47",
+       1
+      ],
+      [
+       "Music and dance",
+       1
+      ],
+      [
+       "Paintings",
+       1
+      ],
+      [
+       "Government schemes",
+       1
+      ],
+      [
+       "Earth and its motions",
+       1
+      ],
+      [
+       "World events",
+       1
+      ],
+      [
+       "Biodiversity conservation",
+       1
+      ],
+      [
+       "World mapping",
+       1
+      ],
+      [
+       "Wetlands and coastal ecosystems",
+       1
+      ],
+      [
+       "Energy",
+       1
+      ],
+      [
+       "Climatology",
+       1
+      ],
+      [
+       "Amendment of the Constitution",
+       1
+      ],
+      [
+       "Parts and schedules of the Constitution",
+       1
+      ],
+      [
+       "Parliament",
+       1
+      ],
+      [
+       "Scheduled and Tribal Areas",
+       1
+      ],
+      [
+       "Tribes and languages",
+       1
+      ],
+      [
+       "Fundamental Rights",
+       1
+      ],
+      [
+       "Institutions and schemes",
+       1
+      ],
+      [
+       "Financial markets",
+       1
+      ],
+      [
+       "Public finance",
+       1
+      ],
+      [
+       "World Bank and IMF",
+       1
+      ],
+      [
+       "Sectors of the economy",
+       1
+      ],
+      [
+       "Governance and public ethics",
+       1
+      ],
+      [
+       "India's foreign relations",
+       1
+      ],
+      [
+       "Money and monetary policy",
+       1
+      ],
+      [
+       "Emerging technologies",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2019-gs1.html"
+    },
     {
      "id": "pyq-2020-gs1",
      "title": "UPSC Prelims 2020: GS Paper I",
