@@ -1,0 +1,1432 @@
+# id: pyq-2025-csat
+# title: UPSC Prelims 2025: CSAT (Paper II)
+# subject: Previous papers
+# desc: The real paper of 25 May 2025, Set A, with answers from UPSC's final key. No question was dropped. This paper is qualifying: you need 33%, which is 66 out of 200.
+# minutes: 120
+# mark: 2.5
+# neg: 0.3333
+# qual: 66.67
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Maintaining an ecosystem just to conserve biodiversity will affect its commercial potential as well as the livelihoods dependent on the ecosystem. There is also a conflict between using an ecosystem only for livelihoods, for commercial exploitation, or strictly for conservation. Deforestation caused due to commercial exploitation will lead to indirect harm like floods, siltation problems and microclimatic instability, apart from adversely affecting livelihoods dependent on forests. These conflicts are particularly acute in developing countries where the dependence of people on the ecosystem is significant, and commercial exploitation has the potential to boost national income."
+Which one of the following statements best reflects the critical message conveyed by the author of the passage?
+a) Conservation of biodiversity is not an issue to be worried about when some people depend on ecosystems for their livelihoods.
+b) Commercial exploitation of forests goes against the fundamental rights of the people dependent on forests for food and shelter.
+c) Sustenance of livelihood and degradation of ecosystem while being together exacerbate one another, leading to conflicts and imbalance.
+d) Commercial exploitation of ecosystems should be completely stopped.
+ANS: c
+EXP: The whole passage is about uses that pull against one another: livelihoods, commercial use and conservation. It uses the word "conflict" twice and lists the harm that follows. Only option (c) carries that idea of conflict and imbalance.
+Tip: when a passage only describes a conflict, reject options that take one side or order a ban.
+a= Wrong: the author does not dismiss conservation; it is one of the three competing uses.
+b= Wrong: harm to livelihoods is mentioned, but fundamental rights are not.
+c= Correct: it states the conflict between livelihood and ecosystem damage that runs through the passage.
+d= Wrong: "completely stopped" is too strong; the author even notes that commercial use can raise national income.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Maintaining an ecosystem just to conserve biodiversity will affect its commercial potential as well as the livelihoods dependent on the ecosystem. There is also a conflict between using an ecosystem only for livelihoods, for commercial exploitation, or strictly for conservation. Deforestation caused due to commercial exploitation will lead to indirect harm like floods, siltation problems and microclimatic instability, apart from adversely affecting livelihoods dependent on forests. These conflicts are particularly acute in developing countries where the dependence of people on the ecosystem is significant, and commercial exploitation has the potential to boost national income."
+With reference to the above passage, the following assumptions have been made:
+I. No country needs to depend on ecosystems to boost national income.
+II. Resource-rich countries need to share their resources with those of scant resources so as to prevent the degradation of ecosystems.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: d
+EXP: An assumption is something the author must take for granted.
+Statement I is not valid: the last line says commercial use of ecosystems can boost national income in developing countries.
+Statement II is not valid: sharing resources between countries is never discussed.
+a= Wrong: the passage says nearly the opposite of Statement I.
+b= Wrong: Statement II brings in an idea from outside the passage.
+c= Wrong: neither statement is supported.
+d= Correct: the first contradicts the passage and the second is outside it.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The history of renewable energy suggests there is a steep learning curve, meaning that, as more is produced, costs fall rapidly because of economies of scale and learning by doing. The firms' green innovation is path-dependent: the more a firm does, the more it is likely to do in the future. The strongest evidence for this is the collapse in the price of solar energy, which became about 90% cheaper during the 2010s, repeatedly beating forecasts. Moving early and gradually gives economies more time to adjust, allowing them to reap the benefits of path-dependent green investment without much disruption. A late, more chaotic transition is costlier."
+Which one of the following statements best reflects the central idea of the passage?
+a) Economies of scale is essential for transition to green growth.
+b) Modern technological progress is intensely linked to path-dependent innovations.
+c) Countries with large economies are in a better position to adopt green technologies.
+d) Timing plays a crucial role in the case of green technology development.
+ANS: d
+EXP: The facts on learning and falling costs all lead to the closing point: starting early and gradually is easier, while a late transition is costlier. So the central idea is timing.
+Tip: in short passages the conclusion often sits in the last two lines.
+a= Wrong: economies of scale explain falling costs; they are a supporting point, not the conclusion.
+b= Wrong: the passage speaks of green innovation, not of all modern technology.
+c= Wrong: the size of a country's economy is not mentioned.
+d= Correct: the author compares moving early with moving late, which is a point about timing.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The history of renewable energy suggests there is a steep learning curve, meaning that, as more is produced, costs fall rapidly because of economies of scale and learning by doing. The firms' green innovation is path-dependent: the more a firm does, the more it is likely to do in the future. The strongest evidence for this is the collapse in the price of solar energy, which became about 90% cheaper during the 2010s, repeatedly beating forecasts. Moving early and gradually gives economies more time to adjust, allowing them to reap the benefits of path-dependent green investment without much disruption. A late, more chaotic transition is costlier."
+With reference to the above passage, the following assumptions have been made:
+I. Path-dependent green investments will eventually most likely benefit growth as well as public finances in a country like India.
+II. If other green technologies follow the same pattern as that of solar energy, there will most likely be an easy green transition.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: c
+EXP: Statement I is valid: the passage says early movers reap the benefits of such investment without much disruption, while late movers pay more.
+Statement II is valid: solar became about 90% cheaper as output grew, so the same pattern elsewhere would make the change easier.
+Both statements say "most likely", and such careful wording is easier to accept than "always" or "only".
+a= Wrong: Statement II also follows from the solar example.
+b= Wrong: Statement I also follows from the benefits of moving early.
+c= Correct: both extend the passage's argument in the same direction.
+d= Wrong: both are supported by the argument on costs and timing.
+
+S: CSAT
+T: Number System
+Q: A natural number N is such that it can be expressed as N = p + q + r, where p, q and r are distinct factors of N. How many numbers below 50 have this property?
+a) 6
+b) 7
+c) 8
+d) 9
+ANS: c
+EXP: Divide both sides by N. The three factors become fractions of the form 1/a, 1/b and 1/c, all different, that add up to 1. The only such set is 1/2 + 1/3 + 1/6.
+So N = N/2 + N/3 + N/6, which needs N to be a multiple of 6.
+Multiples of 6 below 50: 6, 12, 18, 24, 30, 36, 42, 48. That is 8 numbers.
+Check: 6 = 1 + 2 + 3 and 12 = 2 + 4 + 6.
+a= Wrong: this misses two multiples of 6.
+b= Wrong: this misses one multiple of 6.
+c= Correct: the eight multiples of 6 from 6 to 48 all work.
+d= Wrong: the ninth multiple is 54, which is above 50.
+
+S: CSAT
+T: Number System
+Q: Three prime numbers p, q and r, each less than 20, are such that p - q = q - r. How many distinct possible values can we get for (p + q + r)?
+a) 4
+b) 5
+c) 6
+d) More than 6
+ANS: d
+EXP: From p - q = q - r we get p + r = 2q, so the sum is always 3q. We only need to count the possible values of q.
+The question does not say the primes are different. If p = q = r is allowed, q can be any of the 8 primes below 20 (2, 3, 5, 7, 11, 13, 17, 19), which gives 8 sums.
+UPSC's answer rests on this reading. If the primes had to differ, only q = 5, 7, 11 and 13 would work, giving 4 sums, which is option (a).
+Tip: the next question in this paper says "not necessarily distinct". Where a question is silent, do not add a condition of your own.
+a= Wrong: this is the count if the three primes must be different, a condition the question does not state.
+b= Wrong: neither reading gives 5.
+c= Wrong: neither reading gives 6.
+d= Correct: with equal primes allowed there are 8 sums.
+
+S: CSAT
+T: Number System
+Q: How many possible values of (p + q + r) are there satisfying 1/p + 1/q + 1/r = 1, where p, q and r are natural numbers (not necessarily distinct)?
+a) None
+b) One
+c) Three
+d) More than three
+ANS: c
+EXP: Let p be the smallest. It cannot be 1, and it cannot be more than 3, because then the sum would be below 1.
+If p = 3, all three must be 3. The sum is 9.
+If p = 2, the other two must add to 1/2: (4, 4) or (3, 6). The sums are 10 and 11.
+So there are three values: 9, 10 and 11.
+a= Wrong: (3, 3, 3) is one easy solution.
+b= Wrong: (2, 4, 4) and (2, 3, 6) also work.
+c= Correct: the sums are 9, 10 and 11.
+d= Wrong: no other set of natural numbers satisfies the equation.
+
+S: CSAT
+T: Clocks and Calendars
+Q: What comes at X and Y respectively in the following sequence?
+January, January, December, October, X, March, October, Y, September
+a) July, May
+b) July, April
+c) June, May
+d) June, April
+ANS: b
+EXP: Count the months backwards. The steps are 0, 1, 2, 3, 4, 5, 6 and 7.
+January to January is 0 back, to December 1 back, to October 2 back.
+Then 3 back from October is July (X), 4 back is March, 5 back is October, 6 back is April (Y) and 7 back is September.
+a= Wrong: six months back from October is April, not May.
+b= Correct: the steps back rise by one each time and give July and April.
+c= Wrong: June is four months back from October, and May is five back.
+d= Wrong: three months back from October is July, not June.
+
+S: CSAT
+T: Time, Work and Speed
+Q: Team X scored a total of N runs in 20 overs. Team Y tied the score in 10% less overs. Had team Y's average run rate (runs per over) been 50% higher, the scores would have been tied in 12 overs. How many runs were scored by team X?
+a) 72
+b) 144
+c) 216
+d) Cannot be determined
+ANS: d
+EXP: Team Y took 10% fewer overs, so 18 overs. Its run rate was N/18.
+At a rate 50% higher, 12 overs give 1.5 × (N/18) × 12 = N.
+This is true for every N, so the last condition adds no new information and N cannot be found.
+a= Wrong: 72 fits, but so do many other scores.
+b= Wrong: 144 fits, but it is not the only value.
+c= Wrong: 216 fits, but nothing in the question selects it.
+d= Correct: the condition reduces to N = N.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: The price (p) of a commodity is first increased by k%; then decreased by k%; again increased by k%; and again decreased by k%. If the new price is q, then what is the relation between p and q?
+a) p(10⁴ - k²)² = q × 10⁸
+b) p(10⁴ - k²)² = q × 10⁴
+c) p(10⁴ - k²) = q × 10⁴
+d) p(10⁴ - k²) = q × 10⁸
+ANS: a
+EXP: One rise and one fall of k% multiply the price by (1 + k/100)(1 - k/100) = (10⁴ - k²)/10⁴.
+This happens twice, so q = p × (10⁴ - k²)²/10⁸.
+Therefore p(10⁴ - k²)² = q × 10⁸.
+Check with k = 10 and p = 100: the price goes 110, 99, 108.9, 98.01, and the formula also gives 98.01.
+a= Correct: two rounds give the square on both sides.
+b= Wrong: the bracket is squared, so 10⁴ must be squared too.
+c= Wrong: this is the result after only one rise and one fall.
+d= Wrong: the bracket needs to be squared here.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Each State in India faces a distinctive set of challenges regarding the impact of warming, but also offers its own set of opportunities for reducing emissions depending on its natural resources. For example, coastal States need to take action to protect their shores from sea level rise, districts that are drier need to prepare for variable monsoon precipitation. Himalayan regions have their own unique challenges, and selected parts of peninsular India and offshore areas offer great opportunities for harnessing wind power. These various aspects need to be considered for developing clear and sustainable goals for the future."
+Which one of the following statements best reflects the most logical, rational and pragmatic message conveyed by the author of the passage?
+a) The mitigation and adaptation strategies to address/tackle the climate change is essentially the responsibility of each State.
+b) India is too diverse to implement any effective strategy or programme to address/tackle the climate change.
+c) It is basically the responsibility of the Union Government to implement the climate action plans and ensure net zero emissions.
+d) India needs to formulate effective climate change mitigation and adaptation strategies at the State/region level.
+ANS: d
+EXP: The author says each State has its own challenges (adaptation) and its own chances to cut emissions (mitigation), and that both must shape future goals. That calls for strategies made at State or region level.
+a= Wrong: the passage says plans should suit each State; it does not put the whole duty on the States.
+b= Wrong: the author treats diversity as something to plan for, not as a reason for failure.
+c= Wrong: the Union Government and net zero are not mentioned.
+d= Correct: it covers both cutting emissions and coping with impacts, State by State.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Each State in India faces a distinctive set of challenges regarding the impact of warming, but also offers its own set of opportunities for reducing emissions depending on its natural resources. For example, coastal States need to take action to protect their shores from sea level rise, districts that are drier need to prepare for variable monsoon precipitation. Himalayan regions have their own unique challenges, and selected parts of peninsular India and offshore areas offer great opportunities for harnessing wind power. These various aspects need to be considered for developing clear and sustainable goals for the future."
+With reference to the above passage, the following assumptions have been made:
+I. Green energy production can be linked to/integrated with the climate change mitigation and adaptation strategies.
+II. Effects of climate change are much more severe in coastal and mountainous regions.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: a
+EXP: Statement I is valid: wind power is given as an opportunity to cut emissions within the goals for the future.
+Statement II is not valid: the passage says coasts and the Himalaya face their own challenges. It does not say the effects are more severe there than elsewhere.
+Tip: watch for comparisons such as "much more". If the passage does not compare, the statement fails.
+a= Correct: the wind power example supports Statement I, and Statement II makes a comparison the passage does not.
+b= Wrong: Statement II ranks regions by severity, which the passage never does.
+c= Wrong: Statement II is not supported.
+d= Wrong: Statement I is supported.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"If the social inequality is the most acutely felt social problem in India, insecurity, more than poverty, is the most acutely felt economic problem. Besides those below the official poverty line, even those just over the poverty line are subject to multiple economic insecurities of various kinds (due to wealth and/or health risks, market fluctuations, job-related uncertainties). Many Government policies are actually intended towards mitigating these insecurities."
+Which one of the following statements best reflects the critical message conveyed by the passage?
+a) India's political executive should be aware that poverty and social inequality and the consequent sense of insecurity is the main social problem.
+b) In India, poverty is the primary reason for social inequality and insecurity.
+c) Poverty and social inequality are so intricately linked that they pose an unmanageable crisis for India.
+d) Insecurity, more than poverty, is the main economic issue that Government policies must address.
+ANS: d
+EXP: The first sentence names insecurity, more than poverty, as the most acutely felt economic problem. The last sentence says many policies aim to reduce it. Option (d) joins the two.
+a= Wrong: it mixes the two problems; the passage calls insecurity an economic problem, not a social one.
+b= Wrong: the passage does not say that poverty causes inequality or insecurity.
+c= Wrong: "unmanageable crisis" is not in the passage.
+d= Correct: it repeats the author's main claim and links it to policy.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"If the social inequality is the most acutely felt social problem in India, insecurity, more than poverty, is the most acutely felt economic problem. Besides those below the official poverty line, even those just over the poverty line are subject to multiple economic insecurities of various kinds (due to wealth and/or health risks, market fluctuations, job-related uncertainties). Many Government policies are actually intended towards mitigating these insecurities."
+With reference to the above passage, the following assumptions have been made:
+I. People above the poverty line also are prone to suffer from anxiety about economic insecurity.
+II. Eradication of poverty can result in peace and social equality in the country.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: a
+EXP: Statement I is valid: the passage says even those just over the poverty line face several economic insecurities.
+Statement II is not valid: peace is not mentioned, and the passage does not claim that ending poverty brings social equality.
+a= Correct: only Statement I rests on the text.
+b= Wrong: Statement II goes beyond the passage.
+c= Wrong: Statement II is not supported.
+d= Wrong: Statement I is almost stated in the passage.
+
+S: CSAT
+T: Geometry and Mensuration
+Q: A solid cube is painted yellow on all its faces. The cube is then cut into 60 smaller but equal pieces by making the minimum number of cuts. Which of the following statements is/are correct?
+I. The minimum number of cuts is 9.
+II. The number of smaller pieces which are not painted on any face is 6.
+Select the correct answer using the code given below:
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: c
+EXP: To use the fewest cuts, split 60 into three factors as close to each other as possible: 3 × 4 × 5.
+Statement I is correct: the cuts are (3 - 1) + (4 - 1) + (5 - 1) = 9.
+Statement II is correct: the inner, unpainted pieces are (3 - 2) × (4 - 2) × (5 - 2) = 1 × 2 × 3 = 6.
+a= Wrong: Statement II is also correct.
+b= Wrong: Statement I is also correct.
+c= Correct: with a 3 × 4 × 5 division, both numbers come out right.
+d= Wrong: both statements are correct.
+
+S: CSAT
+T: Coding and Decoding
+Q: If 7 * 24 = 25 and 12 * 16 = 20, then what is 16 * 63 equal to?
+a) 70
+b) 66
+c) 65
+d) 64
+ANS: c
+EXP: Test squares: 7² + 24² = 49 + 576 = 625 = 25², and 12² + 16² = 144 + 256 = 400 = 20². So a * b means √(a² + b²).
+16² + 63² = 256 + 3969 = 4225 = 65².
+Tip: 7-24-25, 3-4-5 (so 12-16-20) and 16-63-65 are right-triangle triples worth remembering.
+a= Wrong: 70² is 4900, not 4225.
+b= Wrong: 66² is 4356.
+c= Correct: 65² is 4225.
+d= Wrong: 64² is 4096.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: The petrol price shot up by 10% as a result of the hike in crude oil prices. The price of petrol before the hike was ₹90 per litre. A person travels 2200 km every month and his car gives a mileage of 16 km per litre. By how many km should he reduce his travel if he wants to maintain his expenditure at the previous level?
+a) 180 km
+b) 200 km
+c) 220 km
+d) 240 km
+ANS: b
+EXP: If the price becomes 11/10 of the old price, the distance must fall to 10/11 for the same spending.
+2200 × 10/11 = 2000 km, so the cut is 200 km.
+The price of ₹90 and the mileage of 16 km are not needed.
+a= Wrong: travelling 2020 km would still cost more than before.
+b= Correct: 2000 km at the new price costs the same as 2200 km at the old price.
+c= Wrong: this takes 10% of 2200; the right share is 1/11, not 1/10.
+d= Wrong: this cuts more than needed.
+
+S: CSAT
+T: Number System
+Q: A 4-digit number N is such that when divided by 3, 5, 6, 9 leaves a remainder 1, 3, 4, 7 respectively. What is the smallest value of N?
+a) 1068
+b) 1072
+c) 1078
+d) 1082
+ANS: c
+EXP: Each remainder is 2 less than its divisor: 3 - 1, 5 - 3, 6 - 4 and 9 - 7 are all 2. So N + 2 is divisible by 3, 5, 6 and 9.
+Their LCM is 90. The smallest 4-digit multiple of 90 is 1080, so N = 1078.
+Tip: you can also test options. The remainder on dividing by 5 must be 3, so N ends in 3 or 8, which leaves only 1068 and 1078.
+a= Wrong: 1068 is divisible by 3, so the remainder is 0, not 1.
+b= Wrong: 1072 leaves 2 when divided by 5.
+c= Correct: 1078 + 2 = 1080, which is divisible by all four numbers.
+d= Wrong: 1082 leaves 2 when divided by 5.
+
+S: CSAT
+T: Logical Reasoning
+Q: Consider the following statements:
+I. If A ≤ B > C < D > E > F ≥ G = H; then B is always greater than E.
+II. If P > Q = R ≥ S = T ≤ U = V > W; then S is always less than V.
+Which of the statements given above is/are correct?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: d
+EXP: Statement I is not correct: B > C and C < D, so B cannot be compared with D or E. For example, C = 1, B = 2, D = 5, E = 4 fits, and here B is less than E.
+Statement II is not correct: S = T ≤ U = V gives S ≤ V, so S and V can be equal.
+Tip: a chain works only if all the signs point the same way, and one "≤" means equality is possible.
+a= Wrong: the signs change direction between B and E.
+b= Wrong: S can be equal to V, so "always less" fails.
+c= Wrong: both statements fail.
+d= Correct: the first pair cannot be compared and the second can be equal.
+
+S: CSAT
+T: Number System
+Q: What is the unit digit in the multiplication of 1 × 3 × 5 × 7 × 9 × ... × 999?
+a) 1
+b) 3
+c) 5
+d) 9
+ANS: c
+EXP: All the numbers are odd and one of them is 5. An odd number multiplied by 5 always ends in 5, so the unit digit is 5.
+If even one number were even, the last digit would be 0.
+a= Wrong: a product with 5 as a factor cannot end in 1.
+b= Wrong: a multiple of 5 ends only in 0 or 5.
+c= Correct: the product is an odd multiple of 5.
+d= Wrong: a multiple of 5 cannot end in 9.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"One of the dismal realities of the agricultural sector in independent India has been that it never experienced a high-growth phase, unlike the non-agricultural economy. The highest decadal growth (compound annual growth rate or CAGR) for agriculture has been just 3-5% in the 1980s. Also, after experiencing a spurt in decadal growth during the 1980s, agricultural growth suffered relative stagnation thereafter. This is in sharp contrast to non-agricultural growth, which consistently increased from the 1980s to 2000s."
+Which one of the following statements best reflects the corollary to the above passage?
+a) The benefit of economic reforms percolates down more slowly to the agriculture sector than in other sectors of the economy.
+b) For India, the green revolution was not as useful as it was expected to be.
+c) India lagged behind other countries in adapting mechanized and modern farming.
+d) Rural-to-urban migration resulted in the stagnant agriculture sector.
+ANS: a
+EXP: A corollary is something that follows from what is said. From the 1980s to the 2000s, the years that include the economic reforms, the rest of the economy grew faster and faster while agriculture stagnated. So the gains reached agriculture more slowly. The other options bring in causes the passage never mentions.
+a= Correct: it follows from the contrast between farm and non-farm growth in these decades.
+b= Wrong: the green revolution is not mentioned.
+c= Wrong: there is no comparison with other countries.
+d= Wrong: migration is not mentioned.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"One of the dismal realities of the agricultural sector in independent India has been that it never experienced a high-growth phase, unlike the non-agricultural economy. The highest decadal growth (compound annual growth rate or CAGR) for agriculture has been just 3-5% in the 1980s. Also, after experiencing a spurt in decadal growth during the 1980s, agricultural growth suffered relative stagnation thereafter. This is in sharp contrast to non-agricultural growth, which consistently increased from the 1980s to 2000s."
+With reference to the passage, the following assumptions have been made:
+The growing divergence between the fortunes of the agricultural and non-agricultural economy in India could have been reduced/contained by:
+I. adapting large-scale cultivation of commercial crops and viable corporate farming.
+II. providing free insurance for all crops and heavily subsidizing seeds, fertilizers, electricity and farm machinery at par with developed countries.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: d
+EXP: The passage only describes the gap in growth. It suggests no remedy.
+Statement I is not valid: commercial crops and corporate farming are not mentioned.
+Statement II is not valid: insurance and subsidies are not mentioned.
+Tip: a policy may sound sensible in real life, but in CSAT it must come from the passage.
+a= Wrong: corporate farming is outside the passage.
+b= Wrong: insurance and subsidies are outside the passage.
+c= Wrong: neither remedy has any support in the text.
+d= Correct: the passage states a problem and gives no solution.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"In our country, handlooms are equated with a culture that ensures a continuity of tradition. This idea has become part of the public policy-framing and provides a legitimate basis for the State to support the sector. But the notion of tradition as a single, linear entity is being strongly contested today. The narratives dominant in defining culture/tradition in a particular way are seen to have emerged as the identities and histories of large sections. The discounted and, at times, forcibly stifled identities are fighting for their rightful place in history. Against this backdrop, when we promote handloom as a traditional industry, it is not surprising that large sections of our population choose to ignore it."
+Which one of the following statements best reflects the most logical and rational message conveyed by the author of the passage?
+a) We need to free the handloom industry from the limited narrative linked to preserving cultural heritage.
+b) Continued State support to the handloom industry ensures the preservation of some of our glorious art forms and old traditions.
+c) Household units of the handloom sector should be modernized and made an economically viable organized industry.
+d) Handloom products need to be converted to machine-made designer products so as to make them more popular.
+ANS: a
+EXP: The author's point is that calling handloom only a "traditional industry" ties it to one contested idea of tradition, and so many people ignore it. The message is to move beyond that narrow story.
+a= Correct: it matches the author's criticism of the single, linear idea of tradition.
+b= Wrong: this is the very view the author is questioning.
+c= Wrong: modernising household units is not discussed.
+d= Wrong: machine-made goods are not discussed.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"In our country, handlooms are equated with a culture that ensures a continuity of tradition. This idea has become part of the public policy-framing and provides a legitimate basis for the State to support the sector. But the notion of tradition as a single, linear entity is being strongly contested today. The narratives dominant in defining culture/tradition in a particular way are seen to have emerged as the identities and histories of large sections. The discounted and, at times, forcibly stifled identities are fighting for their rightful place in history. Against this backdrop, when we promote handloom as a traditional industry, it is not surprising that large sections of our population choose to ignore it."
+With reference to the above passage, the following assumptions have been made:
+I. There is no need for the State to be involved in any manner in the handloom sector.
+II. Handloom products are no longer appealing and attractive in the rapidly changing modern world.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: d
+EXP: Statement I is not valid: the author questions the reason given for State support, not State support as such. "In any manner" is also extreme.
+Statement II is not valid: people ignore handloom because of the way it is promoted. The passage does not say the products are unattractive.
+a= Wrong: the author never asks the State to withdraw.
+b= Wrong: the quality or look of the products is not discussed.
+c= Wrong: both statements go beyond the passage.
+d= Correct: neither idea is taken for granted by the author.
+
+S: CSAT
+T: Number System
+Q: Consider the first 100 natural numbers. How many of them are not divisible by any one of 2, 3, 5, 7 and 9?
+a) 20
+b) 21
+c) 22
+d) 23
+ANS: c
+EXP: A number not divisible by 3 is not divisible by 9 either, so 9 can be ignored.
+Divisible by 2, 3 or 5: 50 + 33 + 20 - 16 - 10 - 6 + 3 = 74. So 26 numbers are left.
+Of these 26, the multiples of 7 are 7, 49, 77 and 91. Removing them leaves 22.
+Check: these are 1 and the 21 primes from 11 to 97.
+a= Wrong: this leaves out two valid numbers.
+b= Wrong: this counts the 21 primes from 11 to 97 but forgets 1.
+c= Correct: 1 and the 21 primes from 11 to 97 make 22.
+d= Wrong: only 22 numbers survive the test.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: If 4 ≤ x ≤ 8 and 2 ≤ y ≤ 7, then what is the ratio of maximum value of (x + y) to minimum value of (x - y)?
+a) 6
+b) 15/2
+c) -15/2
+d) None of the above
+ANS: d
+EXP: The maximum of x + y is 8 + 7 = 15.
+For the minimum of x - y take the smallest x and the largest y: 4 - 7 = -3.
+The ratio is 15/(-3) = -5, which is not among the first three options.
+a= Wrong: 6 does not come from any correct pair of values.
+b= Wrong: this needs a minimum of 2, which comes from wrongly taking 4 - 2.
+c= Wrong: this needs a minimum of -2; the real minimum is -3.
+d= Correct: the ratio is -5.
+
+S: CSAT
+T: Number System
+Q: Let both p and k be prime numbers such that (p² + k) is also a prime number less than 30. What is the number of possible values of k?
+a) 4
+b) 5
+c) 6
+d) 7
+ANS: b
+EXP: Since p² is below 30, p can be 2, 3 or 5.
+p = 2: 4 + k is prime for k = 3, 7, 13 and 19 (giving 7, 11, 17 and 23).
+p = 3: 9 + k is prime only for k = 2 (giving 11), because an odd k makes the sum even.
+p = 5: 25 + k must be below 30, and k = 2 gives 27, k = 3 gives 28. Neither is prime.
+So k can be 2, 3, 7, 13 or 19: five values.
+a= Wrong: this misses k = 2, which comes from p = 3.
+b= Correct: the values are 2, 3, 7, 13 and 19.
+c= Wrong: no sixth prime works.
+d= Wrong: only five primes work.
+
+S: CSAT
+T: Number System
+Q: There are n sets of numbers each having only three positive integers with LCM equal to 1001 and HCF equal to 1. What is the value of n?
+a) 6
+b) 7
+c) 8
+d) More than 8
+ANS: d
+EXP: 1001 = 7 × 11 × 13, so every number in a set is a factor of 1001: 1, 7, 11, 13, 77, 91, 143 or 1001.
+Sets that contain 1 have HCF 1. Now count those with LCM 1001: (1, 1, 1001), (1, 7, 1001), (1, 11, 1001), (1, 13, 1001), (1, 77, 1001), (1, 91, 1001), (1, 143, 1001), (1, 7, 143) and (1, 11, 91). That is already 9.
+So n is more than 8. A full count gives 40 sets, or 32 if the three numbers must all be different.
+Tip: stop as soon as you cross the largest number in the options.
+a= Wrong: listing sets quickly crosses 6.
+b= Wrong: more than 7 sets exist.
+c= Wrong: a ninth set is easy to find.
+d= Correct: nine sets can be listed using 1 alone.
+
+S: CSAT
+T: Number System
+Q: Let PQR be a 3-digit number, PPT be a 3-digit number and PS be a 2-digit number, where P, Q, R, S, T are distinct non-zero digits. Further, PQR - PS = PPT. If Q = 3 and T < 6, then what is the number of possible values of (R, S)?
+a) 2
+b) 3
+c) 4
+d) More than 4
+ANS: b
+EXP: Write the numbers out: (100P + 30 + R) - (10P + S) = 110P + T. This gives 30 + R - S - T = 20P.
+P = 2 would need R = 10 + S + T, which is impossible. So P = 1 and S + T = R + 10.
+T can be 2, 4 or 5, because 1 and 3 are used.
+T = 5: (R, S) = (2, 7) or (4, 9). T = 4: (R, S) = (2, 8). T = 2 gives nothing.
+Check: 132 - 17 = 115, 134 - 19 = 115 and 132 - 18 = 114. There are 3 pairs.
+a= Wrong: this misses one of the three pairs.
+b= Correct: the pairs are (2, 7), (4, 9) and (2, 8).
+c= Wrong: a fourth pair would repeat a digit.
+d= Wrong: only three pairs satisfy all the conditions.
+
+S: CSAT
+T: Sequences and Series
+Q: Consider the sequence AB_CC_A_BCCC_BBC_C that follows a certain pattern. Which one of the following completes the sequence?
+a) B, C, B, C, A
+b) A, C, B, C, A
+c) B, C, B, A, C
+d) C, B, B, A, C
+ANS: c
+EXP: The sequence has 18 letters. Split it into three groups of six: AB_CC_ | A_BCCC | _BBC_C.
+The group that fits all three is ABBCCC. The missing letters are B, C, then B, then A, C.
+a= Wrong: the third group would start with C instead of A.
+b= Wrong: the first group would become ABACCC.
+c= Correct: it gives ABBCCC three times.
+d= Wrong: the first group would become ABCCCB.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"In our country, regrettably, teaching and learning for the examination have been our forte but the new demands of society and the future of work require critical and independent thinking, learning through doing, asking questions from multiple disciplinary perspectives on the same issue, using evidence for building arguments, and reflecting and articulation. Higher education should not 'either be a mere servant of the government policy or a passive respondent to public mood.' Higher learning is all about how to think rather than what to think. Teaching has to be re-invented."
+Which one of the following statements best reflects the central idea conveyed by the passage?
+a) India does not have enough resources for promoting quality education in its universities.
+b) The institutions of higher learning in the country should not be under the control of the Government.
+c) Classroom approach to higher education should be done away with.
+d) Classroom needs to be reimagined and teaching needs to be re-invented.
+ANS: d
+EXP: The author criticises exam-based learning, lists the skills now needed and ends with "Teaching has to be re-invented". Option (d) says the same.
+a= Wrong: resources are not mentioned.
+b= Wrong: the passage says education should not be a mere servant of policy; it does not discuss who controls institutions.
+c= Wrong: the author wants teaching to change, not classrooms to go.
+d= Correct: it matches the closing line and the call for new ways of learning.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"In our country, regrettably, teaching and learning for the examination have been our forte but the new demands of society and the future of work require critical and independent thinking, learning through doing, asking questions from multiple disciplinary perspectives on the same issue, using evidence for building arguments, and reflecting and articulation. Higher education should not 'either be a mere servant of the government policy or a passive respondent to public mood.' Higher learning is all about how to think rather than what to think. Teaching has to be re-invented."
+With reference to the above passage, the following assumptions have been made:
+I. Higher education is a constantly evolving subject that needs to align towards new developments in all spheres of society.
+II. In our country, sufficient funds are not allocated for promoting higher education.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: a
+EXP: Statement I is valid: the passage argues that the new demands of society and of work call for new ways of learning.
+Statement II is not valid: funds are never mentioned.
+a= Correct: only the first idea lies behind the author's argument.
+b= Wrong: money is outside the passage.
+c= Wrong: Statement II has no support.
+d= Wrong: Statement I is supported.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"If there is inequality in the pattern of population growth, there is greater inequality in food production and utilization. As societies become wealthier, their consumption of animal products increases. This means that a greater proportion of such basic foodstuff as grains and legumes that could feed humans directly is instead being converted into feed for poultry and large farm animals. Yet this conversion of plant-based food into animal food for humans is far from efficient. Only 16% of the calories fed to chickens are recovered by us when we eat them. This conversion rate goes down to five to seven per cent in large animals that are fed grain to add fat and some protein before slaughter."
+Which one of the following statements best reflects the crux of the passage?
+a) There is an urgent need for a public policy to promote the consumption of cereal-based foods in wealthier societies.
+b) Animal-based food is far less efficient than grain/plant-based food in terms of production and utilization.
+c) Plant-based protein should replace the animal-based protein in our daily diets.
+d) Inequality in food production and consumption is inevitable in any fast changing society.
+ANS: b
+EXP: The passage says turning plant food into animal food is "far from efficient" and backs it with figures: 16% of calories recovered from chickens and five to seven per cent from large animals. That is its crux.
+Tip: if the figures in a passage all support one point, that point is usually the crux.
+a= Wrong: the author reports a fact and proposes no policy.
+b= Correct: it states the inefficiency that the figures prove.
+c= Wrong: this is advice the author does not give.
+d= Wrong: the passage does not call inequality inevitable.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"If there is inequality in the pattern of population growth, there is greater inequality in food production and utilization. As societies become wealthier, their consumption of animal products increases. This means that a greater proportion of such basic foodstuff as grains and legumes that could feed humans directly is instead being converted into feed for poultry and large farm animals. Yet this conversion of plant-based food into animal food for humans is far from efficient. Only 16% of the calories fed to chickens are recovered by us when we eat them. This conversion rate goes down to five to seven per cent in large animals that are fed grain to add fat and some protein before slaughter."
+With reference to the above passage, the following assumptions have been made:
+I. The food manufacturing and processing industries in every country should align their objectives and processes in accordance with the changing needs of the societies.
+II. Wealthier societies tend to incur great loss of calories of food materials due to indirect utilization of their agricultural produce.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: b
+EXP: Statement I is not valid: food manufacturing and processing industries are not discussed.
+Statement II is valid: richer societies eat more animal products, so grain is used indirectly as feed and most of its calories are lost.
+a= Wrong: Statement I is outside the passage.
+b= Correct: Statement II follows from the calorie figures.
+c= Wrong: Statement I has no support.
+d= Wrong: Statement II is supported.
+
+S: CSAT
+T: Number System
+Q: What is the maximum value of n such that 7 × 343 × 385 × 1000 × 2401 × 77777 is divisible by 35ⁿ?
+a) 3
+b) 4
+c) 5
+d) 7
+ANS: b
+EXP: 35 = 5 × 7, so count the 5s and the 7s.
+5s: one in 385 and three in 1000. Total 4.
+7s: 7 has 1, 343 has 3, 385 has 1, 2401 has 4 and 77777 has 1. Total 10.
+Each 35 needs one 5 and one 7, so the smaller count decides: n = 4.
+a= Wrong: there is one more 5 available.
+b= Correct: four 5s allow 35 to the power 4.
+c= Wrong: this would need five 5s.
+d= Wrong: there are enough 7s for this, but not enough 5s.
+
+S: CSAT
+T: Sequences and Series
+Q: What is X in the sequence 24, X, 12, 18, 36, 90?
+a) 18
+b) 12
+c) 9
+d) 6
+ANS: b
+EXP: Work from the right: 90/36 = 2.5, 36/18 = 2 and 18/12 = 1.5. The multiplier falls by 0.5 each time.
+So 12/X = 1, which gives X = 12, and X/24 = 0.5, which also gives 12.
+a= Wrong: 12/18 is not 1.
+b= Correct: the multipliers become 0.5, 1, 1.5, 2 and 2.5.
+c= Wrong: 12/9 breaks the pattern.
+d= Wrong: 12/6 = 2, which breaks the pattern.
+
+S: CSAT
+T: Time, Work and Speed
+Q: P and Q walk along a circular track. They start at 5:00 a.m. from the same point in opposite directions. P walks at an average speed of 5 rounds per hour and Q walks at an average speed of 3 rounds per hour. How many times will they cross each other between 5:20 a.m. and 7:00 a.m.?
+a) 12
+b) 13
+c) 14
+d) 15
+ANS: b
+EXP: In opposite directions they cover 5 + 3 = 8 rounds per hour together, so they meet every 60/8 = 7.5 minutes.
+Up to 5:20 they meet twice (at 7.5 and 15 minutes). The third meeting is at 22.5 minutes.
+In 120 minutes there are 16 meetings, and the 16th falls exactly at 7:00 a.m.
+UPSC's answer is 13, so it counts the 3rd to the 15th and leaves out the meeting at 7:00 itself. If you count that one, you get 14.
+a= Wrong: this misses one meeting.
+b= Correct: the 3rd to the 15th meetings lie strictly between the two times.
+c= Wrong: this includes the meeting at exactly 7:00 a.m., which UPSC does not count.
+d= Wrong: only two of the 16 meetings come before 5:20, so 15 is too many.
+
+S: CSAT
+T: Coding and Decoding
+Q: If P = +, Q = -, R = ×, S = ÷, then insert the proper notations between the successive numbers in the equation 60_15_3_20_4 = 20:
+a) SPRQ
+b) QRPS
+c) QRSP
+d) SPQR
+ANS: b
+EXP: Put in the signs of each option and use the usual order of operations.
+QRPS gives 60 - 15 × 3 + 20 ÷ 4 = 60 - 45 + 5 = 20.
+a= Wrong: 60 ÷ 15 + 3 × 20 - 4 = 60.
+b= Correct: 60 - 15 × 3 + 20 ÷ 4 = 20.
+c= Wrong: 60 - 15 × 3 ÷ 20 + 4 = 61.75.
+d= Wrong: 60 ÷ 15 + 3 - 20 × 4 = -73.
+
+S: CSAT
+T: Time, Work and Speed
+Q: A tram overtakes 2 persons X and Y walking at an average speed of 3 km/hr and 4 km/hr in the same direction and completely passes them in 8 seconds and 9 seconds respectively. What is the length of the tram?
+a) 15 m
+b) 18 m
+c) 20 m
+d) 24 m
+ANS: c
+EXP: Let the tram's speed be v km/hr. It passes each person at the difference of speeds, and the length is the same both times.
+8(v - 3) = 9(v - 4), so v = 12 km/hr.
+Relative speed for X is 9 km/hr = 9 × 5/18 = 2.5 m/s. Length = 2.5 × 8 = 20 m.
+Check with Y: 8 km/hr for 9 seconds is also 20 m.
+a= Wrong: this does not fit both timings.
+b= Wrong: this does not fit both timings.
+c= Correct: both passing times give 20 m.
+d= Wrong: this does not fit both timings.
+
+S: CSAT
+T: Number System
+Q: If N² = 12345678987654321, then how many digits does the number N have?
+a) 8
+b) 9
+c) 10
+d) 11
+ANS: b
+EXP: Look at the pattern: 11² = 121, 111² = 12321, 1111² = 1234321. The middle digit tells how many 1s are in the number.
+Here the middle digit is 9, so N = 111111111, which has 9 digits.
+Another way: N² has 17 digits, and the square root of a 17-digit number has (17 + 1)/2 = 9 digits.
+a= Wrong: eight 1s would give a middle digit of 8.
+b= Correct: N is nine 1s in a row.
+c= Wrong: the square of a 10-digit number has at least 19 digits.
+d= Wrong: the square of an 11-digit number has at least 21 digits.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Over the next 30 years, many countries are promising to move to net-zero carbon, implying that household emissions will have to be cut to close to nothing. A leading climate scientist reckons that, at best, half the reduction might be achieved through demand-side measures, such as behavioural changes by individuals and households. And even that would require companies and governments to provide more incentives to change through supply-side investments to make low-carbon options cheaper and more widely available."
+Which one of the following statements best reflects the central idea conveyed by the passage?
+a) Moving to net-zero carbon is possible only by the reduction in household emissions.
+b) Low-carbon behaviour in people can be brought about by incentivising them.
+c) Cheaper goods and services can be made available to people by using low-carbon technologies.
+d) Manufacturing industries that use low-carbon technologies should be provided with subsidies.
+ANS: b
+EXP: The passage says people's behaviour can bring part of the cut, but even that needs companies and governments to offer incentives and cheaper low-carbon options. So the central idea is that incentives change behaviour.
+a= Wrong: "only" is wrong; behaviour changes can give half the reduction at best.
+b= Correct: it matches the author's stress on incentives to change.
+c= Wrong: the passage wants low-carbon options made cheaper, not goods made cheaper by low-carbon technology.
+d= Wrong: subsidies to manufacturers are not mentioned.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Over the next 30 years, many countries are promising to move to net-zero carbon, implying that household emissions will have to be cut to close to nothing. A leading climate scientist reckons that, at best, half the reduction might be achieved through demand-side measures, such as behavioural changes by individuals and households. And even that would require companies and governments to provide more incentives to change through supply-side investments to make low-carbon options cheaper and more widely available."
+With reference to the above passage, the following assumptions have been made:
+I. Supply-side investments in companies can result in low-carbon behaviour in people.
+II. People are not capable of adapting low-carbon behaviour without the involvement of Government and Companies.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: a
+EXP: Statement I is valid: the passage says supply-side investment can make low-carbon options cheaper and easier to get, which encourages change.
+Statement II is not valid: the passage says incentives are needed to reach that scale of change. "Not capable" is a much stronger claim about people.
+a= Correct: the link between investment and behaviour is taken for granted.
+b= Wrong: the statement turns a need for incentives into an inability.
+c= Wrong: Statement II is too extreme.
+d= Wrong: Statement I is supported.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"In only 50 years, the world's consumption of raw materials has nearly quadrupled, to more than 100 billion tons. Less than 9% of this is reused. Batteries of old vehicles contain materials such as lithium, cobalt, manganese and nickel that are pricey and can be hard to obtain. Supply chains are long and complicated. Buyers' risks are being aggravated by their suppliers' poor environmental and labour standards. Reusing materials makes sense. Once batteries reach the ends of their lives, they should go back to a factory where their ingredients can be recovered and put into new batteries."
+Which one of the following statements best reflects the most logical, rational and pragmatic message conveyed by the passage?
+a) Green economy is not possible without reusing critical minerals.
+b) Every sector of economy should adapt the reuse of material resources immediately.
+c) Circular economy can be beneficial for sustainable growth.
+d) Circular use of material resources is the only option for some industries for their survival.
+ANS: c
+EXP: Use of raw materials is rising fast, little is reused, and supplies are costly and risky. So the author says reuse "makes sense" and gives batteries as an example. That is the case for a circular economy.
+Tip: the mild option with "can be" beats options with "not possible", "every" and "only".
+a= Wrong: "not possible without" is stronger than anything in the passage.
+b= Wrong: "every sector" and "immediately" are not in the passage.
+c= Correct: it states the benefit of reuse in balanced words.
+d= Wrong: survival of industries is not discussed, and "only option" is extreme.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"In only 50 years, the world's consumption of raw materials has nearly quadrupled, to more than 100 billion tons. Less than 9% of this is reused. Batteries of old vehicles contain materials such as lithium, cobalt, manganese and nickel that are pricey and can be hard to obtain. Supply chains are long and complicated. Buyers' risks are being aggravated by their suppliers' poor environmental and labour standards. Reusing materials makes sense. Once batteries reach the ends of their lives, they should go back to a factory where their ingredients can be recovered and put into new batteries."
+With reference to the above passage, the following assumptions have been made:
+I. Automobile factories are examples of the circular economy.
+II. Economic growth is compatible with circular use of mineral resources.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: b
+EXP: Statement I is not valid: the passage says old batteries should go back to a factory. That is a suggestion, not a claim that car factories already work this way.
+Statement II is valid: advising reuse of materials in new batteries assumes that production can go on with recovered materials.
+a= Wrong: the passage does not hold up automobile factories as examples.
+b= Correct: the author's advice makes sense only if reuse and growth can go together.
+c= Wrong: Statement I is not supported.
+d= Wrong: Statement II is supported.
+
+S: CSAT
+T: Time, Work and Speed
+Q: A set (X) of 20 pipes can fill 70% of a tank in 14 minutes. Another set (Y) of 10 pipes fills 3/8th of the tank in 6 minutes. A third set (Z) of 16 pipes can empty half of the tank in 20 minutes. If half of the pipes of set X are closed and only half of the pipes of set Y are open, and all pipes of the set (Z) are open, then how long will it take to fill 50% of the tank?
+a) 8 minutes
+b) 10 minutes
+c) 12 minutes
+d) 16 minutes
+ANS: d
+EXP: Work in per cent of the tank per minute.
+X: 70/14 = 5, and with half the pipes 2.5.
+Y: 37.5/6 = 6.25, and with half the pipes 3.125.
+Z empties 50/20 = 2.5.
+Net rate = 2.5 + 3.125 - 2.5 = 3.125. Time for 50% = 50/3.125 = 16 minutes.
+a= Wrong: the net rate fills only 25% in 8 minutes.
+b= Wrong: the net rate fills only 31.25% in 10 minutes.
+c= Wrong: the net rate fills only 37.5% in 12 minutes.
+d= Correct: the half of X and the whole of Z cancel out, and half of Y needs 16 minutes.
+
+S: CSAT
+T: Number System
+Q: If n is a natural number, then what is the number of distinct remainders of (1ⁿ + 2ⁿ) when divided by 4?
+a) 0
+b) 1
+c) 2
+d) 3
+ANS: c
+EXP: For n = 1 the value is 1 + 2 = 3, so the remainder is 3.
+For n = 2 or more, 2ⁿ is divisible by 4, so the remainder is 1.
+There are two different remainders: 3 and 1.
+a= Wrong: every division leaves some remainder, so the count cannot be 0.
+b= Wrong: this forgets the case n = 1.
+c= Correct: the remainders are 3 and 1.
+d= Wrong: no third remainder appears.
+
+S: CSAT
+T: Number System
+Q: Let P = QQQ be a 3-digit number. What is the HCF of P and 481?
+a) 1
+b) 13
+c) 37
+d) 481
+ANS: c
+EXP: A number with three equal digits is Q × 111 = Q × 3 × 37.
+481 = 13 × 37.
+Both have 37. The other factor, 13, cannot divide 3 × Q when Q is a single digit. So the HCF is 37.
+a= Wrong: both numbers are divisible by 37.
+b= Wrong: 13 does not divide any number of the form QQQ.
+c= Correct: 37 is the only common prime factor.
+d= Wrong: P would have to be a multiple of 13 as well.
+
+S: CSAT
+T: Number System
+Q: What is the 489th digit in the number 123456789101112...?
+a) 0
+b) 3
+c) 6
+d) 9
+ANS: d
+EXP: The numbers 1 to 9 use 9 digits and 10 to 99 use 90 × 2 = 180. Total 189.
+Left: 489 - 189 = 300 digits, which is exactly 100 three-digit numbers: 100 to 199.
+So the 489th digit is the last digit of 199, which is 9.
+a= Wrong: 0 would be the last digit of 200, which comes three places later.
+b= Wrong: 3 does not end the 100th three-digit number.
+c= Wrong: 6 does not end the 100th three-digit number.
+d= Correct: the 100th three-digit number is 199.
+
+S: CSAT
+T: Logical Reasoning
+Q: A mobile phone has been stolen. There are 3 suspects P, Q and R. They were questioned knowing that only one of them is guilty. Their responses are as follows:
+P : I did not steal. Q stole it.
+Q : R did not steal. I did not steal.
+R : I did not steal. I do not know who did it.
+Who stole the mobile phone?
+a) P
+b) Q
+c) R
+d) Cannot be concluded
+ANS: d
+EXP: Such puzzles need a rule, for example "each person tells one truth and one lie" or "only the thief lies". No such rule is given here.
+P could be the thief and lying, Q could be the thief if P is honest, and R could be the thief if both Q and R are lying. All three remain possible.
+a= Wrong: P's guilt is possible but not proved.
+b= Wrong: Q's guilt is possible but not proved.
+c= Wrong: R's guilt is possible but not proved.
+d= Correct: nothing tells us who is speaking the truth.
+
+S: CSAT
+T: Logical Reasoning
+Q: Three teams P, Q, R participated in a tournament in which the teams play with one another exactly once. A win fetches a team 2 points and a draw 1 point. A team gets no point for a loss. Each team scored exactly one goal in the tournament. The team P got 3 points, Q got 2 points and R got 1 point. Which of the following statements is/are correct?
+I. The result of the match between P and Q is a draw with the score 0-0.
+II. The number of goals scored by R against Q is 1.
+Which of the statements given above is/are correct?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: c
+EXP: Each team plays two matches. P's 3 points mean one win and one draw. R's 1 point means one draw and one loss. So P beat R, and both P-Q and Q-R were draws.
+P scored only one goal and needed it to beat R, 1-0. So P-Q was 0-0. Statement I is correct.
+Q's one goal then came against R. That match was a draw, so it ended 1-1 and R scored 1. Statement II is correct.
+a= Wrong: Statement II is also correct.
+b= Wrong: Statement I is also correct.
+c= Correct: the points and goals fix every score.
+d= Wrong: both statements are correct.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"It is hard to predict how changes in the climate and the atmosphere's chemistry will affect the prevalence and virulence of agricultural diseases. But there is a risk that such changes will make some plant infections more common in all climatic zones, perhaps catastrophically so. Part of the problem is that centuries of selective breeding have refined the genomes of most high-value crops. They are spectacular at growing in today's conditions but genetic variations that are not immediately useful to them have been bred out. This is good for yields but bad for coping with changes. A minor disease or even an unknown one could suddenly rampage through a genetically honed crop."
+Which one of the following statements best reflects the central idea conveyed by the passage?
+a) Global climate change adversely affects the productivity of crops.
+b) Our total dependence on genetically honed crops entails possible food insecurity.
+c) Our food security should not depend on agricultural productivity alone.
+d) Genetically honed crops should be replaced with their wild varieties in our present cultivation practices.
+ANS: b
+EXP: The passage moves from climate change to its real worry: selective breeding has removed variety, so one disease could sweep through a crop. Relying fully on such crops puts food supply at risk.
+a= Wrong: the passage speaks of disease risk and lack of variety, not of climate lowering yields in general.
+b= Correct: it captures the danger of narrow, highly bred crops.
+c= Wrong: the passage does not discuss other bases of food security.
+d= Wrong: the author points to a risk and does not ask for a switch to wild varieties.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"It is hard to predict how changes in the climate and the atmosphere's chemistry will affect the prevalence and virulence of agricultural diseases. But there is a risk that such changes will make some plant infections more common in all climatic zones, perhaps catastrophically so. Part of the problem is that centuries of selective breeding have refined the genomes of most high-value crops. They are spectacular at growing in today's conditions but genetic variations that are not immediately useful to them have been bred out. This is good for yields but bad for coping with changes. A minor disease or even an unknown one could suddenly rampage through a genetically honed crop."
+With reference to the above passage, the following assumptions have been made:
+I. Global climate change can result in the migration of several plant diseases to new areas.
+II. Scientific understanding of the wild relatives of our present crops would enable us to strengthen food security.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: c
+EXP: Statement I is valid: the passage fears that changes will make some plant infections more common in all climatic zones, which means diseases reaching new areas.
+Statement II is valid: the problem is that useful variety has been bred out. Wild relatives still carry such variety, so knowing them would help.
+a= Wrong: Statement II also fits the argument about lost variation.
+b= Wrong: Statement I also fits the warning about infections spreading.
+c= Correct: both ideas lie behind the author's argument.
+d= Wrong: both statements are supported.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"A good statesman, like any other sensible human being, learns more from his opponents than from his fervent supporters. For his supporters will push him to disaster unless his opponents show him where the dangers are. So if he is wise he will often pray to be delivered from his friends, because they will ruin him. But, though it hurts, he ought also to pray never to be left without opponents; for they keep him on the path of reason and good sense. The national unity of free people depends upon a sufficiently even balance of political power to make it impracticable for the administration to be arbitrary and for opposition to be revolutionary and irreconcilable."
+Which one of the following statements best reflects the critical message conveyed by the author of the passage?
+a) Without opposition parties, the administration in a democracy gets to become more responsible.
+b) Democracy needs to have revolutionaries in opposition to keep the government alert.
+c) Rulers in a democracy need the support of opposition for their political survival.
+d) In a democracy, the opposition is indispensable for the balance of political power and good governance.
+ANS: d
+EXP: The author says opponents keep a leader on the path of reason, and that national unity needs an even balance of political power so that the government is not arbitrary. Option (d) puts both ideas together.
+a= Wrong: this is the opposite of what the author says.
+b= Wrong: the author wants a balance that stops the opposition from becoming revolutionary.
+c= Wrong: opponents give useful criticism, not support for survival.
+d= Correct: it covers both the balance of power and sound government.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"A good statesman, like any other sensible human being, learns more from his opponents than from his fervent supporters. For his supporters will push him to disaster unless his opponents show him where the dangers are. So if he is wise he will often pray to be delivered from his friends, because they will ruin him. But, though it hurts, he ought also to pray never to be left without opponents; for they keep him on the path of reason and good sense. The national unity of free people depends upon a sufficiently even balance of political power to make it impracticable for the administration to be arbitrary and for opposition to be revolutionary and irreconcilable."
+With reference to the above passage, the following assumptions have been made:
+I. In a democracy, a strong opposition is required only if the Head of Government is indifferent.
+II. The more aggressive the opposition, the better is the governance in a democracy.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: d
+EXP: Statement I is not valid: the author wants opponents always present, even for a good and wise statesman.
+Statement II is not valid: the author wants a balance and warns against an opposition that is "revolutionary and irreconcilable".
+a= Wrong: "only if" limits a need that the author treats as general.
+b= Wrong: the passage does not praise aggression.
+c= Wrong: both statements go against the passage.
+d= Correct: neither statement matches the author's view.
+
+S: CSAT
+T: Blood Relations
+Q: P is the brother of Q and R. S is R's mother. T is P's father. How many of the following statements are definitely true?
+I. S and T are a couple.
+II. Q is T's son.
+III. T is Q's father.
+IV. S is P's mother.
+V. R is T's daughter.
+VI. P is S's son.
+Select the correct answer using the code given below:
+a) Only two
+b) Only three
+c) Only four
+d) Only five
+ANS: c
+EXP: P, Q and R are brothers or sisters, so they share the mother S and the father T.
+Definitely true: I (S and T are the parents), III, IV and VI (P is a brother, so a male).
+Not certain: II and V, because we are not told whether Q and R are male or female.
+So four statements are definitely true.
+a= Wrong: four statements are certain, not two.
+b= Wrong: this misses one of the four certain statements.
+c= Correct: Statements I, III, IV and VI are certain.
+d= Wrong: the gender of Q and R is not given, so II and V both stay doubtful.
+
+S: CSAT
+T: Coding and Decoding
+Q: If NO is coded as 210, NOT is coded as 4200 and NOTE is coded as 21000, then how is NOTES coded?
+a) 399000
+b) 420000
+c) 440000
+d) 630000
+ANS: a
+EXP: Use the position of each letter in the alphabet and multiply. N = 14 and O = 15, so NO = 210.
+T = 20 gives 4200 and E = 5 gives 21000.
+S = 19, so NOTES = 21000 × 19 = 399000.
+a= Correct: S is the 19th letter, and 21000 × 19 = 399000.
+b= Wrong: this multiplies by 20, which is the position of T.
+c= Wrong: 440000 is not a multiple of 21000.
+d= Wrong: this multiplies by 30, and no letter has that position.
+
+S: CSAT
+T: Coding and Decoding
+Q: If FRANCE is coded as 654321 and GERMANY is coded as 9158437, then how is YEMEN coded?
+a) 54321
+b) 81913
+c) 71913
+d) 71813
+ANS: d
+EXP: Each letter has a fixed digit. From FRANCE: N = 3 and E = 1. From GERMANY: E = 1, M = 8, N = 3 and Y = 7.
+YEMEN = 7, 1, 8, 1, 3 = 71813.
+a= Wrong: Y is 7, so the code cannot start with 5.
+b= Wrong: this uses 8 for Y and 9 for M.
+c= Wrong: the third digit should be 8 for M; 9 is G.
+d= Correct: Y, E, M, E, N give 7, 1, 8, 1, 3.
+
+S: CSAT
+T: Number System
+Q: The 5-digit number PQRST (all distinct digits) is such that T ≠ 0. P is thrice T. S is greater than Q by 4, while Q is greater than R by 3. How many such 5-digit numbers are possible?
+a) 3
+b) 4
+c) 5
+d) 6
+ANS: b
+EXP: P = 3T, so (P, T) is (3, 1), (6, 2) or (9, 3).
+Q = R + 3 and S = R + 7, so (Q, R, S) is (3, 0, 7), (4, 1, 8) or (5, 2, 9).
+Combine them and drop any with a repeated digit.
+With (3, 1): only (5, 2, 9), giving 35291.
+With (6, 2): (3, 0, 7) and (4, 1, 8), giving 63072 and 64182.
+With (9, 3): only (4, 1, 8), giving 94183.
+Total 4.
+a= Wrong: this misses one of the four numbers.
+b= Correct: the numbers are 35291, 63072, 64182 and 94183.
+c= Wrong: of the nine combinations, five repeat a digit, so only four are left.
+d= Wrong: only four combinations have all digits different.
+
+S: CSAT
+T: Time, Work and Speed
+Q: X can complete one-third of a certain work in 6 days, Y can complete one-third of the same work in 8 days and Z can complete three-fourth of the same work in 12 days. All of them work together for n days and then X and Z quit and Y alone finishes the remaining work in 8⅔ days. What is n equal to?
+a) 3
+b) 4
+c) 5
+d) 6
+ANS: b
+EXP: Full work alone: X takes 18 days, Y 24 days and Z 16 days. Take the work as 144 units, the LCM.
+Daily work: X = 8, Y = 6 and Z = 9. Together 23.
+Y alone in 26/3 days does 6 × 26/3 = 52 units.
+Left for all three: 144 - 52 = 92 units, and 92/23 = 4 days.
+a= Wrong: three days together would do only 69 units.
+b= Correct: 23 × 4 = 92, and Y's 52 completes 144.
+c= Wrong: five days together would do 115 units, more than the 92 needed.
+d= Wrong: six days together would do 138 units.
+
+S: CSAT
+T: Sequences and Series
+Q: What is X in the sequence 1, 3, 6, 11, 18, X, 42?
+a) 26
+b) 27
+c) 29
+d) 30
+ANS: c
+EXP: The differences are 2, 3, 5 and 7, which are prime numbers in order. The next two primes are 11 and 13.
+18 + 11 = 29, and 29 + 13 = 42, which matches the last term.
+a= Wrong: this adds 8, and the gap to 42 would then be 16.
+b= Wrong: this adds 9, and 9 is not a prime number.
+c= Correct: the gaps become 2, 3, 5, 7, 11 and 13.
+d= Wrong: this adds 12, which is not a prime number.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"There has been no democracy that has grown economically without corporate capitalism. It helps in modernizing the economy and enabling the transition from rural to urban, and agriculture to industry and services, which are inevitable with growth. It generates jobs — and there is no other way to fix a country's unemployment challenge without a further impetus to private business. Big companies can operate on a large scale and become competitive both domestically and externally. A vibrant corporate capitalist base also leads to additional revenues for the State — which in turn, can be used for greater welfare for the marginalized and creating a more level playing field in terms of opportunities."
+Which one of the following statements best reflects the critical message conveyed by the author of the passage?
+a) Corporate capitalism is important for economic growth of a State and also for democracy.
+b) Corporate capitalism is imperative for a modern State to achieve its political objectives.
+c) No State can ensure its economic survival for long without the role of corporate capitalism.
+d) Corporate capitalism and democracy have mutual dependence for their continued existence.
+ANS: a
+EXP: The passage opens by linking corporate capitalism with the growth of democracies, then lists its gains: jobs, scale, State revenue and a more level playing field. Option (a) covers both growth and democracy without overstating.
+a= Correct: it matches the opening line and the benefits listed.
+b= Wrong: political objectives are not discussed.
+c= Wrong: the passage speaks of growth in democracies, not of the survival of every State.
+d= Wrong: the passage does not say that capitalism depends on democracy.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"There has been no democracy that has grown economically without corporate capitalism. It helps in modernizing the economy and enabling the transition from rural to urban, and agriculture to industry and services, which are inevitable with growth. It generates jobs — and there is no other way to fix a country's unemployment challenge without a further impetus to private business. Big companies can operate on a large scale and become competitive both domestically and externally. A vibrant corporate capitalist base also leads to additional revenues for the State — which in turn, can be used for greater welfare for the marginalized and creating a more level playing field in terms of opportunities."
+With reference to the above passage, the following assumptions have been made:
+I. Corporate capitalism promotes the growth of labour force and provides more employment opportunities.
+II. Poor and marginalized sections of population are benefited by corporate capitalism due to trickle-down effect.
+Which of the above assumptions is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: c
+EXP: Statement I is valid: the passage says it generates jobs and helps people move from agriculture to industry and services.
+Statement II is valid: the extra revenue can pay for more welfare for the marginalised, so the gains reach them indirectly. That is the trickle-down idea.
+a= Wrong: Statement II also follows from the last sentence.
+b= Wrong: Statement I also follows from the point on jobs.
+c= Correct: jobs and welfare from added revenue are both in the passage.
+d= Wrong: both statements are supported.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"A network of voluntary associations stands as a 'buffer' between the relatively powerless individual and the potentially powerful State."
+Which one of the following statements reflects the best explanation of the above passage?
+a) It emphasizes the inability of the State to enforce its will in practice against the opposition of certain groups within it.
+b) It is a cooperative organization for the promotion of the well-being and development of the personality of its members.
+c) It takes individuals out of a state of isolation and gives them a chance to participate in the common endeavour.
+d) It permits citizens to have a variety of loyalties and allegiance.
+ANS: c
+EXP: Alone, a person is "relatively powerless" before the State. Voluntary associations stand in between by bringing people together, so that they act jointly. Option (c) explains that role.
+a= Wrong: the passage calls the State potentially powerful, not unable to act.
+b= Wrong: this defines a cooperative body and leaves out the State.
+c= Correct: joining with others is what turns a powerless person into part of a buffer.
+d= Wrong: having many loyalties does not explain the word "buffer".
+
+S: CSAT
+T: Number System
+Q: Consider the following statements:
+I. There exists a natural number which when increased by 50% can have its number of factors unchanged.
+II. There exists a natural number which when increased by 150% can have its number of factors unchanged.
+Which of the statements given above is/are correct?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: c
+EXP: "There exists" needs only one example.
+Statement I is correct: 2 increased by 50% is 3, and both have two factors.
+Statement II is correct: 2 increased by 150% is 5, and both have two factors.
+Tip: for "there exists" statements, try the smallest numbers first.
+a= Wrong: 2 and 5 prove Statement II as well.
+b= Wrong: 2 and 3 prove Statement I as well.
+c= Correct: the number 2 works for both.
+d= Wrong: one example is enough to prove each statement.
+
+S: CSAT
+T: Direction Sense
+Q: There are 7 places A, B, C, D, E, F and G in a city connected by various roads AB, AC, CD, DE, BF, EG and FG. A is 6 km south of B. A is 10 km west of C. D is 5 km east of E. C is 6 km north of D. F is 9 km west of B. F is 12 km north of G. A person travels from D to F through these roads. What is the distance covered by the person?
+a) 20 km
+b) 25 km
+c) 31 km
+d) 37 km
+ANS: c
+EXP: Go by the roads D-C-A-B-F: 6 + 10 + 6 + 9 = 31 km.
+The other way is D-E-G-F. D is 10 km east of A and G is 9 km west of B, so D to G is 19 km. This makes DE = 5, EG = 14 and GF = 12, which is also 31 km.
+Both routes give 31 km.
+a= Wrong: this is less than even the straight east-west gap plus the north-south gap.
+b= Wrong: this leaves out part of the route, such as the 6 km from A to B.
+c= Correct: both possible routes add up to 31 km.
+d= Wrong: this is 6 km more than either route.
+
+S: CSAT
+T: Coding and Decoding
+Q: In a certain code if 64 is written as 343 and 216 is written as 729, then how is 512 written in that code?
+a) 1000
+b) 1331
+c) 1728
+d) 2197
+ANS: b
+EXP: These are cubes: 64 = 4³ becomes 343 = 7³, and 216 = 6³ becomes 729 = 9³. The base goes up by 3.
+512 = 8³, so the code is 11³ = 1331.
+a= Wrong: 1000 = 10³ adds only 2 to the base.
+b= Correct: 8 + 3 = 11 and 11³ = 1331.
+c= Wrong: 1728 = 12³ adds 4 to the base.
+d= Wrong: 2197 = 13³ adds 5 to the base.
+
+S: CSAT
+T: Number System
+Q: What is the remainder when 9³ + 9⁴ + 9⁵ + 9⁶ + ... + 9¹⁰⁰ is divided by 6?
+a) 0
+b) 1
+c) 2
+d) 3
+ANS: a
+EXP: Every power of 9 is an odd multiple of 3, so it leaves remainder 3 when divided by 6.
+The powers run from 3 to 100, which is 98 terms.
+98 × 3 = 294, and 294 is divisible by 6. The remainder is 0.
+Quick way: the terms pair up, and each pair leaves 3 + 3 = 6, which is 0.
+a= Correct: an even number of terms, each leaving 3, gives 0.
+b= Wrong: the sum is a multiple of 3, so the remainder can only be 0 or 3.
+c= Wrong: the sum is a multiple of 3, so 2 is not possible.
+d= Wrong: this would need an odd number of terms.
+
+S: CSAT
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the smallest 1-digit number having exactly 4 distinct factors?
+Statement I: 2 is one of the factors.
+Statement II: 3 is one of the factors.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: d
+EXP: Check the 1-digit numbers: only 6 (1, 2, 3, 6) and 8 (1, 2, 4, 8) have exactly four factors. The smallest is 6.
+The question itself is enough, so neither statement is needed.
+Tip: in data sufficiency, first try to answer without the statements.
+a= Wrong: the answer 6 is found before using any statement.
+b= Wrong: the statements agree with 6 but are not needed.
+c= Wrong: the statements are not needed, alone or together.
+d= Correct: the wording of the question already fixes the answer as 6.
+
+S: CSAT
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: Let P, Q, R, S be distinct non-zero digits. If PP × PQ = RRSS, where P ≤ 3 and Q ≤ 4, then what is Q equal to?
+Statement I: R = 1.
+Statement II: S = 2.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: d
+EXP: PP = 11 × P and RRSS = 11 × (100R + S). Cancel 11 to get P × PQ = 100R + S, a three-digit number whose middle digit is 0.
+P = 1 or 2 gives a product below 100, so P = 3.
+3 × (30 + Q) must reach 100, so Q must be 4: 3 × 34 = 102. Check: 33 × 34 = 1122.
+So Q = 4 without any statement.
+a= Wrong: the limits on P and Q already give the answer.
+b= Wrong: the statements agree with 1122 but are not needed.
+c= Wrong: the statements are not needed, even together.
+d= Correct: only 33 × 34 = 1122 fits the question.
+
+S: CSAT
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: How is Q related to P?
+Statement I: P has two sisters, R and S.
+Statement II: R's father is the brother of Q.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even using any of the Statements.
+ANS: d
+EXP: Statement I says R is P's sister, so they have the same father. Statement II says that father is Q's brother.
+So Q is a brother or sister of P's father. We do not know whether Q is male or female, so Q may be P's uncle or P's aunt.
+The exact relation cannot be fixed even with both statements.
+a= Wrong: neither statement alone links Q to P fully.
+b= Wrong: Statement I does not mention Q at all.
+c= Wrong: together they still leave two possibilities, uncle or aunt.
+d= Correct: the gender of Q is not known.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"A single number for inflation is an aggregate across different commodities and services — the price rise differs for different items of consumption. So, the single number is arrived at by assigning weights to different commodities and services. For WPI, the weights in production are used; for CPI, the consumption basket is used. But people are not homogeneous. The consumption basket is vastly different for the poor, the middle classes, and the rich. Hence, the CPI is different for each of these classes and a composite index requires averaging the baskets."
+Which one of the following statements best reflects the most logical, rational and crucial message conveyed by the passage?
+a) We must use WPI exclusively in measuring price rise and CPI should be done away with.
+b) The present calculation of inflation rate does not correctly measure price rise of individual item/commodity.
+c) Inflation data under-presents services in the consumption basket.
+d) Knowledge of inflation rate is not really of any use to anybody in the country.
+ANS: b
+EXP: The passage says the single inflation number is an average over many items and many kinds of consumers. Prices of different items rise at different rates, so the average hides the rise in any one item. Option (b) says this.
+a= Wrong: the passage explains both indices and prefers neither.
+b= Correct: an aggregate cannot show the price rise of each item.
+c= Wrong: nothing is said about services being under-counted.
+d= Wrong: the author points to a limit of the number, not to its uselessness.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Trust stands commonly defined as being vulnerable to others. Entrepreneurship implies trust in others and willingness to expose oneself to betrayal. Trust in expert systems is the essence of globalizing behaviour; trust itself emerges as a super-commodity in the social market and defines the characteristics of goods and services in a global market. Trusting conduct also means holding others in good esteem, and an optimism that they are, or will be, competent in certain respects."
+Which one of the following statements best reflects the crux of the passage?
+a) Trustworthiness cannot be expected in entrepreneurship.
+b) Trustworthy people are the most vulnerable people.
+c) No economic activity is possible without being exposed to betrayal.
+d) Trust is important though it entails risk.
+ANS: d
+EXP: The passage shows both sides. Trust makes a person vulnerable and open to betrayal, yet it is a "super-commodity" and the essence of global dealings. So trust matters even though it carries risk.
+a= Wrong: the passage says entrepreneurship needs trust in others.
+b= Wrong: it is the person who trusts, not the trustworthy person, who becomes vulnerable.
+c= Wrong: "no economic activity" is too sweeping.
+d= Correct: it joins the value of trust with its risk.
+
+S: CSAT
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: In a football match, team P playing against Q was behind by 3 goals with 10 minutes remaining. Does team P win the match?
+Statement I: Team P scored 4 goals in the last 10 minutes.
+Statement II: Team Q scored a total of 4 goals in the match.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even using any of the Statements.
+ANS: d
+EXP: Statement I alone does not tell how many goals Q scored in the last 10 minutes. Statement II alone does not tell P's goals.
+Take both. Q finished with 4 goals and led by 3 with 10 minutes left, so the score then was 3-0 or 4-1.
+If it was 4-1, P ended with 5 and won 5-4. If it was 3-0, P ended with 4 and the match was drawn 4-4.
+Two results are possible, so the question cannot be answered.
+a= Wrong: neither statement alone settles the result.
+b= Wrong: each statement leaves out one team's goals.
+c= Wrong: together they still allow a win or a draw.
+d= Correct: both 5-4 and 4-4 fit all the facts.
+
+S: CSAT
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: Is (p + q)² - 4pq, where p, q are natural numbers, positive?
+Statement I: p < q.
+Statement II: p > q.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: b
+EXP: (p + q)² - 4pq = (p - q)². A square is positive unless p = q, when it is 0.
+Statement I says p and q are different, so the answer is yes.
+Statement II also says p and q are different, so the answer is again yes.
+Each statement alone is enough.
+a= Wrong: the other statement is enough on its own too.
+b= Correct: each one rules out p = q.
+c= Wrong: one statement is enough; both are not needed.
+d= Wrong: without a statement p could equal q, and the value would be 0.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: In a T20 cricket match, three players X, Y and Z scored a total of 37 runs. The ratio of number of runs scored by X to the number of runs scored by Y is equal to ratio of number of runs scored by Y to number of runs scored by Z.
+Value-I = Runs scored by X
+Value-II = Runs scored by Y
+Value-III = Runs scored by Z
+Which one of the following is correct?
+a) Value-I < Value-II < Value-III
+b) Value-III < Value-II < Value-I
+c) Value-I < Value-III < Value-II
+d) Cannot be determined due to insufficient data
+ANS: d
+EXP: X/Y = Y/Z means Y² = X × Z, with X + Y + Z = 37.
+The runs 9, 12 and 16 fit: 12² = 9 × 16, and they add to 37.
+But the order can be 9, 12, 16 or 16, 12, 9. We cannot tell whether X or Z scored more.
+a= Wrong: this holds only if X = 9 and Z = 16.
+b= Wrong: this holds only if X = 16 and Z = 9.
+c= Wrong: Y is always between X and Z, so it cannot be the largest.
+d= Correct: both orders satisfy every condition.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: Let p + q = 10, where p, q are integers.
+Value-I = Maximum value of p × q when p, q are positive integers.
+Value-II = Maximum value of p × q when p ≥ -6, q ≥ -4.
+Which one of the following is correct?
+a) Value-I < Value-II
+b) Value-II < Value-I
+c) Value-I = Value-II
+d) Cannot be determined due to insufficient data
+ANS: c
+EXP: For a fixed sum, the product is largest when the two numbers are equal: 5 × 5 = 25. So Value-I is 25.
+In Value-II, negative values are allowed, but if one number is negative the other is positive (the sum is 10), and the product is negative. The maximum is still 25.
+a= Wrong: allowing negative numbers does not raise the maximum.
+b= Wrong: p = q = 5 is allowed in the second case too.
+c= Correct: both are 25.
+d= Wrong: the data give an exact value for both.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: Consider a set of 11 numbers:
+Value-I = Minimum value of the average of the numbers of the set when they are consecutive integers ≥ -5.
+Value-II = Minimum value of the product of the numbers of the set when they are consecutive non-negative integers.
+Which one of the following is correct?
+a) Value-I < Value-II
+b) Value-II < Value-I
+c) Value-I = Value-II
+d) Cannot be determined due to insufficient data
+ANS: c
+EXP: Value-I: the lowest set is -5 to 5, and its average is 0.
+Value-II: the lowest set is 0 to 10. It contains 0, so the product is 0.
+Both values are 0.
+a= Wrong: the average of -5 to 5 is 0, not negative.
+b= Wrong: a product of non-negative integers cannot be below 0.
+c= Correct: both are 0.
+d= Wrong: both values can be worked out exactly.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: The average of three numbers p, q and r is k. p is as much more than the average as q is less than the average. What is the value of r?
+a) k
+b) k - 1
+c) k + 1
+d) k/2
+ANS: a
+EXP: Let p = k + d and q = k - d. Then p + q = 2k.
+The total is p + q + r = 3k, so r = k.
+Example: for 12, 8 and 10 the average is 10, and the third number is also 10.
+a= Correct: the extra in p and the shortfall in q cancel, so r equals the average.
+b= Wrong: then the average would fall below k.
+c= Wrong: then the average would rise above k.
+d= Wrong: this works only when k is 0.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: Let x be a real number between 0 and 1. Which of the following statements is/are correct?
+I. x² > x³.
+II. x > √x.
+Select the correct answer using the code given below:
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: a
+EXP: Between 0 and 1, multiplying by x makes a number smaller, and taking a root makes it larger.
+Statement I is correct: for x = 0.25, x² = 0.0625 and x³ is about 0.0156.
+Statement II is not correct: √0.25 = 0.5, which is more than 0.25.
+a= Correct: x³ is always the smaller one here, and √x is always more than x.
+b= Wrong: the square root of a proper fraction is larger than the fraction.
+c= Wrong: Statement II is not correct.
+d= Wrong: Statement I is correct.
+
+S: CSAT
+T: Number System
+Q: The difference between any two natural numbers is 10. What can be said about the natural numbers which are divisible by 5 and lie between these two numbers?
+a) There is only one such number.
+b) There are only two such numbers.
+c) There can be more than one such number.
+d) No such number exists.
+ANS: c
+EXP: Try examples. Between 5 and 15 there is only 10. Between 1 and 11 there are two: 5 and 10.
+So the count is one when both numbers are multiples of 5, and two otherwise. The only safe statement is that there can be more than one.
+a= Wrong: between 1 and 11 there are two.
+b= Wrong: between 5 and 15 there is only one.
+c= Correct: it is true because pairs like 1 and 11 have two such numbers.
+d= Wrong: there is always at least one such number.
+
+# id: pyq-2025-csat
+# title: UPSC Prelims 2025: CSAT (Paper II)
+# subject: Previous papers
+# desc: The real paper of 25 May 2025, Set A, with answers from UPSC's final key. No question was dropped. This paper is qualifying: you need 33%, which is 66 out of 200.
+# minutes: 120
+# mark: 2.5
+# neg: 0.3333
+# qual: 66.67

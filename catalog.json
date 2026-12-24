@@ -1,6 +1,6 @@
 {
- "total": 4918,
- "hindi": 4918,
+ "total": 4998,
+ "hindi": 4998,
  "folders": [
   {
    "folder": "other-questions",
@@ -2473,6 +2473,71 @@
       ]
      ],
      "file": "pyq-papers/pyq-2024-gs1.html"
+    },
+    {
+     "id": "pyq-2025-csat",
+     "title": "UPSC Prelims 2025: CSAT (Paper II)",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2025: CSAT (प्रश्नपत्र II)",
+     "desc": "The real paper of 25 May 2025, Set A, with answers from UPSC's final key. No question was dropped. This paper is qualifying: you need 33%, which is 66 out of 200.",
+     "desc_hi": "25 मई 2025 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम कुंजी के उत्तरों के साथ। कोई प्रश्न नहीं हटाया गया। यह प्रश्नपत्र केवल अर्हक है: 33%, यानी 200 में से 66 अंक चाहिए।",
+     "n": 80,
+     "n_hi": 80,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Reading Comprehension",
+       29
+      ],
+      [
+       "Number System",
+       18
+      ],
+      [
+       "Time, Work and Speed",
+       5
+      ],
+      [
+       "Coding and Decoding",
+       5
+      ],
+      [
+       "Data Sufficiency",
+       5
+      ],
+      [
+       "Percentage, Ratio and Average",
+       4
+      ],
+      [
+       "Algebra and Inequalities",
+       4
+      ],
+      [
+       "Logical Reasoning",
+       3
+      ],
+      [
+       "Sequences and Series",
+       3
+      ],
+      [
+       "Clocks and Calendars",
+       1
+      ],
+      [
+       "Geometry and Mensuration",
+       1
+      ],
+      [
+       "Blood Relations",
+       1
+      ],
+      [
+       "Direction Sense",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2025-csat.html"
     },
     {
      "id": "pyq-2025-gs1",
