@@ -4608,7 +4608,178 @@
      123
     ]
    ],
-   "detail": null
+   "detail": {
+    "file": "detail/history-modern.html",
+    "title": "Modern History in detail: 16 chapters",
+    "title_hi": "आधुनिक इतिहास विस्तार से: 16 अध्याय",
+    "desc": "From the decline of the Mughals to the first years after independence, chapter by chapter, with every modern history question UPSC asked from 2017 to 2026 placed after the chapter it belongs to.",
+    "desc_hi": "मुग़लों के पतन से स्वतंत्रता के शुरुआती वर्षों तक, अध्याय-दर-अध्याय; 2017 से 2026 तक UPSC द्वारा पूछा गया आधुनिक इतिहास का हर प्रश्न अपने अध्याय के बाद दिया गया है।",
+    "short": "Modern Indian History",
+    "short_hi": "आधुनिक भारतीय इतिहास",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "India in the eighteenth century",
+      "title_hi": "अठारहवीं सदी का भारत",
+      "sec": 0,
+      "quiz": "detail/history-modern-ch01.html",
+      "qid": "history-modern-ch01",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 2,
+      "title": "Europeans in India",
+      "title_hi": "भारत में यूरोपीय",
+      "sec": 1,
+      "quiz": "detail/history-modern-ch02.html",
+      "qid": "history-modern-ch02",
+      "nq": 5,
+      "m": 10
+     },
+     {
+      "n": 3,
+      "title": "The British conquest, 1757 to 1856",
+      "title_hi": "ब्रिटिश विजय, 1757 से 1856",
+      "sec": 2,
+      "quiz": "detail/history-modern-ch03.html",
+      "qid": "history-modern-ch03",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 4,
+      "title": "Company administration and education",
+      "title_hi": "कंपनी का प्रशासन और शिक्षा",
+      "sec": 3,
+      "quiz": "detail/history-modern-ch04.html",
+      "qid": "history-modern-ch04",
+      "nq": 5,
+      "m": 15
+     },
+     {
+      "n": 5,
+      "title": "Land revenue and the economy under British rule",
+      "title_hi": "ब्रिटिश शासन में भू-राजस्व और अर्थव्यवस्था",
+      "sec": 4,
+      "quiz": "detail/history-modern-ch05.html",
+      "qid": "history-modern-ch05",
+      "nq": 8,
+      "m": 10
+     },
+     {
+      "n": 6,
+      "title": "The Revolt of 1857 and Crown rule",
+      "title_hi": "1857 का विद्रोह और ताज का शासन",
+      "sec": 5,
+      "quiz": "detail/history-modern-ch06.html",
+      "qid": "history-modern-ch06",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 7,
+      "title": "Tribal and peasant movements",
+      "title_hi": "जनजातीय और किसान आंदोलन",
+      "sec": 6,
+      "quiz": "detail/history-modern-ch07.html",
+      "qid": "history-modern-ch07",
+      "nq": 3,
+      "m": 10
+     },
+     {
+      "n": 8,
+      "title": "Social and religious reform",
+      "title_hi": "सामाजिक और धार्मिक सुधार",
+      "sec": 7,
+      "quiz": "detail/history-modern-ch08.html",
+      "qid": "history-modern-ch08",
+      "nq": 6,
+      "m": 10
+     },
+     {
+      "n": 9,
+      "title": "The rise of nationalism and the early Congress",
+      "title_hi": "राष्ट्रवाद का उदय और शुरुआती कांग्रेस",
+      "sec": 8,
+      "quiz": "detail/history-modern-ch09.html",
+      "qid": "history-modern-ch09",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 10,
+      "title": "Swadeshi, revolutionaries and Home Rule, 1905 to 1918",
+      "title_hi": "स्वदेशी, क्रांतिकारी और होम रूल, 1905 से 1918",
+      "sec": 9,
+      "quiz": "detail/history-modern-ch10.html",
+      "qid": "history-modern-ch10",
+      "nq": 5,
+      "m": 15
+     },
+     {
+      "n": 11,
+      "title": "Gandhi and the first mass movements, 1915 to 1922",
+      "title_hi": "गांधी और पहले जन आंदोलन, 1915 से 1922",
+      "sec": 10,
+      "quiz": "detail/history-modern-ch11.html",
+      "qid": "history-modern-ch11",
+      "nq": 5,
+      "m": 15
+     },
+     {
+      "n": 12,
+      "title": "From the Swaraj Party to Poona, 1922 to 1934",
+      "title_hi": "स्वराज पार्टी से पूना तक, 1922 से 1934",
+      "sec": 11,
+      "quiz": "detail/history-modern-ch12.html",
+      "qid": "history-modern-ch12",
+      "nq": 4,
+      "m": 15
+     },
+     {
+      "n": 13,
+      "title": "The last phase, 1935 to 1947",
+      "title_hi": "अंतिम चरण, 1935 से 1947",
+      "sec": 12,
+      "quiz": "detail/history-modern-ch13.html",
+      "qid": "history-modern-ch13",
+      "nq": 5,
+      "m": 15
+     },
+     {
+      "n": 14,
+      "title": "Constitutional reforms and the communal question",
+      "title_hi": "संवैधानिक सुधार और सांप्रदायिक प्रश्न",
+      "sec": 13,
+      "quiz": "detail/history-modern-ch14.html",
+      "qid": "history-modern-ch14",
+      "nq": 5,
+      "m": 10
+     },
+     {
+      "n": 15,
+      "title": "Workers, women, press and people",
+      "title_hi": "मज़दूर, महिलाएँ, प्रेस और व्यक्ति",
+      "sec": 14,
+      "quiz": "detail/history-modern-ch15.html",
+      "qid": "history-modern-ch15",
+      "nq": 8,
+      "m": 10
+     },
+     {
+      "n": 16,
+      "title": "India after 1947",
+      "title_hi": "1947 के बाद का भारत",
+      "sec": 15,
+      "quiz": "detail/history-modern-ch16.html",
+      "qid": "history-modern-ch16",
+      "nq": 2,
+      "m": 10
+     }
+    ],
+    "n_q": 65
+   }
   },
   {
    "id": "history-ancient-medieval",
