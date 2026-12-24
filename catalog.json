@@ -1,6 +1,6 @@
 {
- "total": 5318,
- "hindi": 5318,
+ "total": 5398,
+ "hindi": 5398,
  "folders": [
   {
    "folder": "other-questions",
@@ -1324,6 +1324,83 @@
       ]
      ],
      "file": "pyq-papers/pyq-2019-gs1.html"
+    },
+    {
+     "id": "pyq-2020-csat",
+     "title": "UPSC Prelims 2020: CSAT (Paper II)",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2020: CSAT (प्रश्नपत्र II)",
+     "desc": "The real paper of 4 October 2020, Set A, with answers from UPSC's final key. No question was dropped. This paper is qualifying: you need 33%, which is 66 out of 200.",
+     "desc_hi": "4 अक्टूबर 2020 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम कुंजी के उत्तरों के साथ। कोई प्रश्न नहीं हटाया गया। यह प्रश्नपत्र केवल अर्हक है: 33%, यानी 200 में से 66 अंक चाहिए।",
+     "n": 80,
+     "n_hi": 80,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Reading Comprehension",
+       25
+      ],
+      [
+       "Number System",
+       13
+      ],
+      [
+       "Percentage, Ratio and Average",
+       8
+      ],
+      [
+       "Coding and Decoding",
+       5
+      ],
+      [
+       "Data Sufficiency",
+       5
+      ],
+      [
+       "Time, Work and Speed",
+       4
+      ],
+      [
+       "Algebra and Inequalities",
+       3
+      ],
+      [
+       "Logical Reasoning",
+       3
+      ],
+      [
+       "Counting and Probability",
+       3
+      ],
+      [
+       "Geometry and Mensuration",
+       3
+      ],
+      [
+       "Sequences and Series",
+       2
+      ],
+      [
+       "Profit, Loss and Interest",
+       2
+      ],
+      [
+       "Blood Relations",
+       1
+      ],
+      [
+       "Clocks and Calendars",
+       1
+      ],
+      [
+       "Direction Sense",
+       1
+      ],
+      [
+       "Data Interpretation",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2020-csat.html"
     },
     {
      "id": "pyq-2020-gs1",
