@@ -1,0 +1,4127 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Physical and World Geography in detail: 11 chapters</title><meta name="description" content="Earth and time, the interior, plates and volcanoes, landforms, the atmosphere, winds, climate, oceans and the world map, with every question UPSC asked on these from 2017 to 2026 placed after its chapter."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div><h1><span class="l-en">Physical and World Geography in detail: 11 chapters</span><span class="l-hi sub">भौतिक और विश्व भूगोल विस्तार से: 11 अध्याय</span></h1><p class="lede"><span class="l-en">Earth and time, the interior, plates and volcanoes, landforms, the atmosphere, winds, climate, oceans and the world map, with every question UPSC asked on these from 2017 to 2026 placed after its chapter.</span><span class="l-hi sub">पृथ्वी और समय, आंतरिक भाग, प्लेटें और ज्वालामुखी, स्थलरूप, वायुमंडल, पवनें, जलवायु, महासागर और विश्व मानचित्र; 2017 से 2026 तक इन पर UPSC का हर प्रश्न अपने अध्याय के बाद।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn" href="../notes/geography-physical.html"><span class="l-en">Short notes</span><span class="l-hi sub">संक्षिप्त नोट्स</span></a><a class="btn" href="../other-questions/geography-india-01.html"><span class="l-en">Practise: Geography Test 02</span><span class="l-hi sub">अभ्यास: भूगोल टेस्ट 02</span></a><a class="btn" href="../other-questions/geography-physical-world-01.html"><span class="l-en">Practise: Geography Test 01</span><span class="l-hi sub">अभ्यास: भूगोल टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: The Earth, latitude and time</span><span class="l-hi">अध्याय 1: पृथ्वी, अक्षांश और समय</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: The Earth&#x27;s past and its interior</span><span class="l-hi">अध्याय 2: पृथ्वी का अतीत और उसका भीतरी भाग</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: Moving plates, mountains, earthquakes and volcanoes</span><span class="l-hi">अध्याय 3: चलती प्लेटें, पर्वत, भूकंप और ज्वालामुखी</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: Rocks and landforms</span><span class="l-hi">अध्याय 4: चट्टानें और स्थलरूप</span></a></li><li><a href="#s4"><span class="l-en">Chapter 5: The atmosphere and its heat</span><span class="l-hi">अध्याय 5: वायुमंडल और उसकी ऊष्मा</span></a></li><li><a href="#s5"><span class="l-en">Chapter 6: Pressure, winds and cyclones</span><span class="l-hi">अध्याय 6: दाब, पवनें और चक्रवात</span></a></li><li><a href="#s6"><span class="l-en">Chapter 7: Clouds, rain, climates and biomes</span><span class="l-hi">अध्याय 7: बादल, वर्षा, जलवायु और बायोम</span></a></li><li><a href="#s7"><span class="l-en">Chapter 8: The oceans</span><span class="l-hi">अध्याय 8: महासागर</span></a></li><li><a href="#s8"><span class="l-en">Chapter 9: World map I: seas, straits, Europe and Asia</span><span class="l-hi">अध्याय 9: विश्व मानचित्र I: समुद्र, जलडमरूमध्य, यूरोप और एशिया</span></a></li><li><a href="#s9"><span class="l-en">Chapter 10: World map II: Africa, the Americas, lakes and lines</span><span class="l-hi">अध्याय 10: विश्व मानचित्र II: अफ़्रीका, अमेरिका, झीलें और रेखाएँ</span></a></li><li><a href="#s10"><span class="l-en">Chapter 11: World resources, population and economy</span><span class="l-hi">अध्याय 11: विश्व संसाधन, जनसंख्या और अर्थव्यवस्था</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: The Earth, latitude and time</h2>
+<p>The Earth spins, travels round the Sun and leans to one side. Day and night, seasons and time zones all follow from these three facts. UPSC has asked about 21 June three times in ten years.</p>
+<p><strong>Shape and motions</strong></p>
+<ul>
+<li>The Earth is slightly flattened at the poles and bulges at the equator (a <strong>geoid</strong>). The equatorial diameter is about 12,756 km, the polar one about 12,714 km.</li>
+<li><strong>Rotation</strong>: one turn from west to east in about 23 hours 56 minutes. It causes day and night, tides twice a day, and the turning of winds and currents.</li>
+<li><strong>Revolution</strong>: one trip round the Sun in about 365¼ days. The extra quarter day gives us a leap year every four years.</li>
+<li>The axis leans <strong>23½°</strong> from the upright. This lean, with revolution, causes the seasons. Distance from the Sun does not.</li>
+<li><strong>Perihelion</strong> (nearest the Sun) is about <strong>3 January</strong>, and <strong>aphelion</strong> (farthest) about <strong>4 July</strong>.</li>
+</ul>
+<p><strong>Latitude and longitude</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Latitude</td>
+<td>Distance north or south of the equator, 0° to 90°. One degree is about 111 km everywhere</td>
+</tr>
+<tr>
+<td>Tropic of Cancer, Tropic of Capricorn</td>
+<td>23½° N and S: the farthest points where the Sun is ever overhead</td>
+</tr>
+<tr>
+<td>Arctic and Antarctic Circles</td>
+<td>66½° N and S: beyond them there is at least one day with no sunset</td>
+</tr>
+<tr>
+<td>Longitude</td>
+<td>Distance east or west of the Prime Meridian at Greenwich, 0° to 180°</td>
+</tr>
+<tr>
+<td>Great circle</td>
+<td>A circle that cuts the Earth into halves. The equator is the only parallel that is one; the shortest route between two places follows a great circle</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The four dates</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Date (about)</th>
+<th>Name in the northern hemisphere</th>
+<th>Sun overhead at</th>
+<th>Day length</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21 March</td>
+<td>Spring equinox</td>
+<td>Equator</td>
+<td>Equal day and night everywhere</td>
+</tr>
+<tr>
+<td><strong>21 June</strong></td>
+<td><strong>Summer solstice</strong></td>
+<td><strong>Tropic of Cancer</strong></td>
+<td><strong>Longest day in the north; the Sun does not set at the Arctic Circle</strong></td>
+</tr>
+<tr>
+<td>23 September</td>
+<td>Autumn equinox</td>
+<td>Equator</td>
+<td>Equal day and night everywhere</td>
+</tr>
+<tr>
+<td>22 December</td>
+<td>Winter solstice</td>
+<td>Tropic of Capricorn</td>
+<td>Shortest day in the north</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>On 21 June daylight is about 13½ hours at the Tropic of Cancer, 24 hours at the Arctic Circle, about 10½ hours at the Tropic of Capricorn and none at the Antarctic Circle.</li>
+<li><strong>The equator gets about 12 hours of daylight on every day of the year.</strong></li>
+</ul>
+<p><strong>Time</strong></p>
+<ul>
+<li>The Earth turns 360° in 24 hours, so <strong>15° is one hour and 1° is four minutes</strong>. Places to the east see the Sun first and are ahead in time.</li>
+<li>India uses <strong>82½° E</strong>, which passes near Mirzapur, so IST is <strong>5½ hours ahead</strong> of Greenwich.</li>
+<li><strong>International Date Line</strong>: roughly 180°, bent to avoid dividing countries. A traveller crossing it <strong>towards the west loses a day</strong>; crossing towards the east gains one.</li>
+<li>The line passes through the Bering Strait. <strong>Russia's Anadyr is about a day ahead of Alaska's Nome</strong>: when it is Monday in Anadyr, it is still Sunday in Nome.</li>
+</ul>
+<p><strong>Which countries have many time zones</strong></p>
+<ul>
+<li>France has the most (12) because of its overseas territories. Russia and the USA have 11 each.</li>
+<li>Counting territories, the United Kingdom, Denmark (Greenland, Faroe Islands), New Zealand and Australia each have more than four. <strong>Brazil has exactly four.</strong> India and China use a single time each.</li>
+</ul>
+<p><strong>Is the axis moving?</strong></p>
+<p>Yes, a little. When polar ice melts, water spreads towards the equator. Mass moves away from the axis, so the Earth spins very slightly slower and the axis drifts. Pumping out groundwater does the same. <strong>Solar flares and storms from the Sun disturb satellites, radio and power lines, but they do not move the axis.</strong></p>
+<p><strong>Eclipses</strong></p>
+<ul>
+<li><strong>Solar</strong>: the Moon comes between the Sun and the Earth, only at <strong>new moon</strong>. An <strong>annular</strong> eclipse (ring of fire) happens when the Moon is far from the Earth and looks too small to cover the Sun.</li>
+<li><strong>Lunar</strong>: the Earth comes between the Sun and the Moon, only at <strong>full moon</strong>.</li>
+<li>They do not happen every month because the Moon's path is tilted by about 5°.</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Day length on 21 June at different latitudes (2019, 2022, 2024), and time zones and the date line (2025). Remember that the equator always has about 12 hours, and that west of the date line the calendar is ahead.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 1: पृथ्वी, अक्षांश और समय</h2>
+<p>पृथ्वी घूमती है, सूर्य का चक्कर लगाती है और एक ओर झुकी है। दिन-रात, ऋतुएँ और समय क्षेत्र इन्हीं तीन बातों से बनते हैं। दस साल में UPSC ने 21 जून पर तीन बार पूछा है।</p>
+<p><strong>आकार और गतियाँ</strong></p>
+<ul>
+<li>पृथ्वी ध्रुवों पर थोड़ी चपटी और भूमध्य रेखा पर उभरी हुई है (<strong>जियॉइड, geoid</strong>)। भूमध्यरेखीय व्यास लगभग 12,756 किमी और ध्रुवीय लगभग 12,714 किमी है।</li>
+<li><strong>घूर्णन (rotation)</strong>: पश्चिम से पूर्व की ओर एक चक्कर, लगभग 23 घंटे 56 मिनट में। इससे दिन-रात, दिन में दो बार ज्वार, और पवनों व धाराओं का मुड़ना होता है।</li>
+<li><strong>परिक्रमण (revolution)</strong>: सूर्य का एक चक्कर, लगभग 365¼ दिन में। अतिरिक्त चौथाई दिन के कारण हर चार साल में लीप वर्ष आता है।</li>
+<li>पृथ्वी की धुरी सीधी रेखा से <strong>23½°</strong> झुकी है। यह झुकाव और परिक्रमण मिलकर ऋतुएँ बनाते हैं। सूर्य से दूरी नहीं।</li>
+<li><strong>उपसौर (perihelion)</strong> (सूर्य के सबसे पास) लगभग <strong>3 जनवरी</strong> को और <strong>अपसौर (aphelion)</strong> (सबसे दूर) लगभग <strong>4 जुलाई</strong> को होता है।</li>
+</ul>
+<p><strong>अक्षांश और देशांतर</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>शब्द</th>
+<th>अर्थ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>अक्षांश</td>
+<td>भूमध्य रेखा से उत्तर या दक्षिण की दूरी, 0° से 90°। एक डिग्री हर जगह लगभग 111 किमी</td>
+</tr>
+<tr>
+<td>कर्क रेखा, मकर रेखा</td>
+<td>23½° उत्तर और दक्षिण: सबसे दूर के स्थान जहाँ सूर्य कभी सिर के ठीक ऊपर होता है</td>
+</tr>
+<tr>
+<td>आर्कटिक और अंटार्कटिक वृत्त</td>
+<td>66½° उत्तर और दक्षिण: इनसे आगे साल में कम से कम एक दिन सूर्य अस्त नहीं होता</td>
+</tr>
+<tr>
+<td>देशांतर</td>
+<td>ग्रीनविच की प्रधान मध्याह्न रेखा से पूर्व या पश्चिम की दूरी, 0° से 180°</td>
+</tr>
+<tr>
+<td>वृहत् वृत्त</td>
+<td>ऐसा वृत्त जो पृथ्वी को दो बराबर भागों में काटे। अक्षांश रेखाओं में केवल भूमध्य रेखा ऐसी है; दो स्थानों के बीच सबसे छोटा रास्ता वृहत् वृत्त पर होता है</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>चार तिथियाँ</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>तिथि (लगभग)</th>
+<th>उत्तरी गोलार्ध में नाम</th>
+<th>सूर्य कहाँ सिर पर</th>
+<th>दिन की लंबाई</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>21 मार्च</td>
+<td>वसंत विषुव</td>
+<td>भूमध्य रेखा</td>
+<td>हर जगह दिन-रात बराबर</td>
+</tr>
+<tr>
+<td><strong>21 जून</strong></td>
+<td><strong>ग्रीष्म संक्रांति</strong></td>
+<td><strong>कर्क रेखा</strong></td>
+<td><strong>उत्तर में सबसे लंबा दिन; आर्कटिक वृत्त पर सूर्य अस्त नहीं होता</strong></td>
+</tr>
+<tr>
+<td>23 सितंबर</td>
+<td>शरद विषुव</td>
+<td>भूमध्य रेखा</td>
+<td>हर जगह दिन-रात बराबर</td>
+</tr>
+<tr>
+<td>22 दिसंबर</td>
+<td>शीत संक्रांति</td>
+<td>मकर रेखा</td>
+<td>उत्तर में सबसे छोटा दिन</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>21 जून को दिन की रोशनी कर्क रेखा पर लगभग 13½ घंटे, आर्कटिक वृत्त पर 24 घंटे, मकर रेखा पर लगभग 10½ घंटे और अंटार्कटिक वृत्त पर बिल्कुल नहीं रहती।</li>
+<li><strong>भूमध्य रेखा पर साल के हर दिन लगभग 12 घंटे रोशनी रहती है।</strong></li>
+</ul>
+<p><strong>समय</strong></p>
+<ul>
+<li>पृथ्वी 24 घंटे में 360° घूमती है, इसलिए <strong>15° यानी एक घंटा और 1° यानी चार मिनट</strong>। पूर्व के स्थान सूर्य पहले देखते हैं और समय में आगे होते हैं।</li>
+<li>भारत <strong>82½° पूर्व</strong> का उपयोग करता है, जो मिर्ज़ापुर के पास से गुज़रता है, इसलिए IST ग्रीनविच से <strong>5½ घंटे आगे</strong> है।</li>
+<li><strong>अंतरराष्ट्रीय तिथि रेखा</strong>: लगभग 180°, देशों को न बाँटने के लिए मुड़ी हुई। इसे <strong>पश्चिम की ओर पार करने पर एक दिन घटता है</strong>; पूर्व की ओर पार करने पर एक दिन मिलता है।</li>
+<li>यह रेखा बेरिंग जलडमरूमध्य से गुज़रती है। <strong>रूस का अनादिर (Anadyr) अलास्का के नोम (Nome) से लगभग एक दिन आगे है</strong>: अनादिर में सोमवार हो तो नोम में अभी रविवार होता है।</li>
+</ul>
+<p><strong>किन देशों में कई समय क्षेत्र हैं</strong></p>
+<ul>
+<li>सबसे अधिक फ़्रांस में (12), उसके समुद्र पार क्षेत्रों के कारण। रूस और अमेरिका में 11-11 हैं।</li>
+<li>बाहरी क्षेत्रों को गिनें तो यूनाइटेड किंगडम, डेनमार्क (ग्रीनलैंड, फ़ैरो द्वीप), न्यूज़ीलैंड और ऑस्ट्रेलिया, हर एक में चार से अधिक हैं। <strong>ब्राज़ील में ठीक चार हैं।</strong> भारत और चीन एक ही समय रखते हैं।</li>
+</ul>
+<p><strong>क्या धुरी खिसक रही है?</strong></p>
+<p>हाँ, थोड़ी। ध्रुवों की बर्फ़ पिघलने पर पानी भूमध्य रेखा की ओर फैलता है। द्रव्यमान धुरी से दूर जाता है, इसलिए पृथ्वी बहुत थोड़ी धीमी घूमती है और धुरी खिसकती है। भूजल निकालने से भी यही होता है। <strong>सौर ज्वालाएँ और सूर्य के तूफ़ान उपग्रहों, रेडियो और बिजली की लाइनों में बाधा डालते हैं, पर धुरी को नहीं खिसकाते।</strong></p>
+<p><strong>ग्रहण</strong></p>
+<ul>
+<li><strong>सूर्य ग्रहण</strong>: चंद्रमा सूर्य और पृथ्वी के बीच आता है, केवल <strong>अमावस्या</strong> को। <strong>वलयाकार (annular)</strong> ग्रहण (आग का छल्ला) तब होता है जब चंद्रमा पृथ्वी से दूर हो और सूर्य को पूरा न ढक सके।</li>
+<li><strong>चंद्र ग्रहण</strong>: पृथ्वी सूर्य और चंद्रमा के बीच आती है, केवल <strong>पूर्णिमा</strong> को।</li>
+<li>ये हर महीने नहीं होते क्योंकि चंद्रमा का रास्ता लगभग 5° झुका है।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>21 जून को अलग-अलग अक्षांशों पर दिन की लंबाई (2019, 2022, 2024), और समय क्षेत्र व तिथि रेखा (2025)। याद रखें कि भूमध्य रेखा पर हमेशा लगभग 12 घंटे रोशनी रहती है, और तिथि रेखा के पश्चिम में कैलेंडर आगे होता है।</p></div></div></section><div class="qz noprint" data-rk="detail-geography-physical#1"><a class="btn pri" href="geography-physical-ch01.html" data-tid="geography-physical-ch01"><span class="l-en">UPSC questions on this chapter (6)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (6)</span></a><a class="btn" href="geography-physical-ch01-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: The Earth's past and its interior</h2>
+<p>Nobody has gone deeper than about 12 km. What we know of the inside comes from earthquake waves, meteorites and magnetism.</p>
+<p><strong>How it began</strong></p>
+<ul>
+<li>The universe began about 13.8 billion years ago (<strong>Big Bang</strong>). The Sun and planets formed about <strong>4.6 billion years</strong> ago from a spinning cloud of gas and dust (nebula).</li>
+<li>The <strong>Moon</strong> probably formed soon after, when a Mars-sized body struck the young Earth.</li>
+<li>The inner planets are small and rocky (terrestrial). The outer ones are large and made of gas and ice.</li>
+</ul>
+<p><strong>How the air changed</strong></p>
+<div class="flow"><span class="st">First light gases (hydrogen, helium) blown away by the Sun</span><span class="ar" aria-hidden="true">›</span><span class="st">Gases from volcanoes: water vapour, carbon dioxide, nitrogen</span><span class="ar" aria-hidden="true">›</span><span class="st">Rain fills the oceans, which take in carbon dioxide</span><span class="ar" aria-hidden="true">›</span><span class="st">Cyanobacteria release oxygen by photosynthesis</span><span class="ar" aria-hidden="true">›</span><span class="st">Ozone layer forms, life moves onto land</span></div>
+<ul>
+<li>The early air had <strong>plenty of carbon dioxide and almost no free oxygen</strong>. <strong>Living organisms changed the atmosphere</strong>, not the other way round.</li>
+</ul>
+<p><strong>Geological time in short</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Era or period</th>
+<th>When (million years ago)</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Precambrian</td>
+<td>4,600 to 540</td>
+<td>First cells; the oldest rocks of peninsular India</td>
+</tr>
+<tr>
+<td>Palaeozoic</td>
+<td>540 to 252</td>
+<td>Fish, land plants, great coal forests; ended with the largest extinction</td>
+</tr>
+<tr>
+<td>Mesozoic</td>
+<td>252 to 66</td>
+<td>Dinosaurs; Pangaea breaks up; Deccan lava near the end</td>
+</tr>
+<tr>
+<td>Cenozoic</td>
+<td>66 to today</td>
+<td>Mammals; the Himalayas rise</td>
+</tr>
+<tr>
+<td>Pleistocene epoch</td>
+<td>2.6 to 0.0117</td>
+<td>Ice ages</td>
+</tr>
+<tr>
+<td>Holocene epoch</td>
+<td>The last 11,700 years</td>
+<td>Farming and cities. Its latest age is the <strong>Meghalayan</strong>, from 4,200 years ago, named after a cave in Meghalaya</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>"<strong>Anthropocene</strong>" (an age shaped by humans) is widely used, but the geologists' official body voted against making it a formal epoch in 2024.</li>
+</ul>
+<p><strong>Layers</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Depth</th>
+<th>Facts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Crust</td>
+<td>Up to about 5–10 km under oceans, 30–70 km under continents</td>
+<td>Continental crust is thicker but lighter (rich in silica and aluminium). Oceanic crust is thinner but heavier (basalt)</td>
+</tr>
+<tr>
+<td>Mantle</td>
+<td>To 2,900 km</td>
+<td>Most of the Earth's volume. Its soft upper part, the <strong>asthenosphere</strong>, lets plates move and feeds magma</td>
+</tr>
+<tr>
+<td>Outer core</td>
+<td>2,900 to 5,150 km</td>
+<td><strong>Liquid</strong> iron and nickel. Its movement makes the magnetic field</td>
+</tr>
+<tr>
+<td>Inner core</td>
+<td>5,150 to 6,371 km</td>
+<td><strong>Solid</strong>, because of huge pressure</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Lithosphere</strong> = the crust plus the rigid top of the mantle.</li>
+<li>Boundaries: <strong>Mohorovičić (Moho)</strong> between crust and mantle; <strong>Gutenberg</strong> between mantle and core.</li>
+<li>Most common elements: <strong>oxygen, silicon, aluminium, iron</strong> in the crust; <strong>iron</strong> in the whole Earth.</li>
+</ul>
+<p><strong>Earthquake waves</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Wave</th>
+<th>Motion</th>
+<th>Passes through</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P (primary)</strong></td>
+<td>Push and pull, along the direction of travel, like sound</td>
+<td>Solid, liquid and gas. <strong>Fastest, recorded first</strong></td>
+</tr>
+<tr>
+<td><strong>S (secondary)</strong></td>
+<td>Shake at right angles to the direction of travel</td>
+<td><strong>Solids only</strong></td>
+</tr>
+<tr>
+<td>Surface waves</td>
+<td>Roll along the ground</td>
+<td>Arrive last, do the most damage</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>S waves do not appear beyond about 105° from an earthquake. This <strong>shadow zone</strong> is the proof that the outer core is liquid.</li>
+</ul>
+<p><strong>Magnetic field</strong></p>
+<ul>
+<li>It shields us from the solar wind. It has <strong>reversed every few hundred thousand years</strong>; the last full reversal was about 780,000 years ago.</li>
+<li>The sea floor keeps a record of the reversals in matching stripes on both sides of a ridge. This helped to prove that the sea floor spreads.</li>
+<li><strong>Auroras</strong> appear when charged particles from the Sun follow the field to the poles and light up the upper air.</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Statements on the early atmosphere (2018), and P and S waves (2023). Know which wave comes first, which cannot cross liquid, and that life added the oxygen.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 2: पृथ्वी का अतीत और उसका भीतरी भाग</h2>
+<p>कोई भी लगभग 12 किमी से गहरा नहीं गया। भीतर के बारे में जानकारी भूकंपीय तरंगों, उल्कापिंडों और चुंबकत्व से मिलती है।</p>
+<p><strong>शुरुआत कैसे हुई</strong></p>
+<ul>
+<li>ब्रह्मांड लगभग 13.8 अरब वर्ष पहले शुरू हुआ (<strong>बिग बैंग</strong>)। सूर्य और ग्रह लगभग <strong>4.6 अरब वर्ष</strong> पहले गैस और धूल के घूमते बादल (नीहारिका) से बने।</li>
+<li><strong>चंद्रमा</strong> शायद जल्द ही बना, जब मंगल जितना बड़ा पिंड नई पृथ्वी से टकराया।</li>
+<li>भीतरी ग्रह छोटे और चट्टानी (पार्थिव) हैं। बाहरी ग्रह बड़े हैं और गैस व बर्फ़ से बने हैं।</li>
+</ul>
+<p><strong>हवा कैसे बदली</strong></p>
+<div class="flow"><span class="st">पहली हल्की गैसें (हाइड्रोजन, हीलियम) सूर्य ने उड़ा दीं</span><span class="ar" aria-hidden="true">›</span><span class="st">ज्वालामुखियों की गैसें: जलवाष्प, कार्बन डाइऑक्साइड, नाइट्रोजन</span><span class="ar" aria-hidden="true">›</span><span class="st">वर्षा से महासागर भरे, जिन्होंने कार्बन डाइऑक्साइड सोखी</span><span class="ar" aria-hidden="true">›</span><span class="st">सायनोबैक्टीरिया प्रकाश संश्लेषण से ऑक्सीजन छोड़ते हैं</span><span class="ar" aria-hidden="true">›</span><span class="st">ओज़ोन परत बनती है, जीवन ज़मीन पर आता है</span></div>
+<ul>
+<li>शुरुआती हवा में <strong>कार्बन डाइऑक्साइड बहुत थी और मुक्त ऑक्सीजन लगभग नहीं</strong>। <strong>जीवों ने वायुमंडल को बदला</strong>, इसका उल्टा नहीं।</li>
+</ul>
+<p><strong>भूवैज्ञानिक समय, संक्षेप में</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>महाकल्प या काल</th>
+<th>कब (दस लाख वर्ष पहले)</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>प्रीकैंब्रियन</td>
+<td>4,600 से 540</td>
+<td>पहली कोशिकाएँ; प्रायद्वीपीय भारत की सबसे पुरानी चट्टानें</td>
+</tr>
+<tr>
+<td>पुराजीवी (Palaeozoic)</td>
+<td>540 से 252</td>
+<td>मछलियाँ, ज़मीन के पौधे, कोयले वाले बड़े वन; सबसे बड़े विलोपन पर अंत</td>
+</tr>
+<tr>
+<td>मध्यजीवी (Mesozoic)</td>
+<td>252 से 66</td>
+<td>डायनासोर; पैंजिया का टूटना; अंत के पास दक्कन का लावा</td>
+</tr>
+<tr>
+<td>नवजीवी (Cenozoic)</td>
+<td>66 से आज तक</td>
+<td>स्तनधारी; हिमालय का उठना</td>
+</tr>
+<tr>
+<td>प्लीस्टोसीन युग</td>
+<td>2.6 से 0.0117</td>
+<td>हिम युग</td>
+</tr>
+<tr>
+<td>होलोसीन युग</td>
+<td>पिछले 11,700 वर्ष</td>
+<td>खेती और शहर। इसका सबसे नया भाग <strong>मेघालयन</strong> है, 4,200 वर्ष पहले से, मेघालय की एक गुफा के नाम पर</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>"<strong>एंथ्रोपोसीन (Anthropocene)</strong>" (मनुष्य द्वारा बनाया गया युग) शब्द बहुत चलता है, पर भूवैज्ञानिकों की आधिकारिक संस्था ने 2024 में इसे औपचारिक युग बनाने के विरुद्ध मत दिया।</li>
+</ul>
+<p><strong>परतें</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>परत</th>
+<th>गहराई</th>
+<th>तथ्य</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>भूपर्पटी</td>
+<td>महासागरों के नीचे लगभग 5–10 किमी, महाद्वीपों के नीचे 30–70 किमी</td>
+<td>महाद्वीपीय भूपर्पटी मोटी पर हल्की (सिलिका और एल्युमिनियम अधिक)। महासागरीय पतली पर भारी (बेसाल्ट)</td>
+</tr>
+<tr>
+<td>मेंटल</td>
+<td>2,900 किमी तक</td>
+<td>पृथ्वी का अधिकांश आयतन। इसका नरम ऊपरी भाग, <strong>दुर्बलमंडल (asthenosphere)</strong>, प्लेटों को चलने देता और मैग्मा देता है</td>
+</tr>
+<tr>
+<td>बाह्य क्रोड</td>
+<td>2,900 से 5,150 किमी</td>
+<td><strong>तरल</strong> लोहा और निकेल। इसकी गति से चुंबकीय क्षेत्र बनता है</td>
+</tr>
+<tr>
+<td>आंतरिक क्रोड</td>
+<td>5,150 से 6,371 किमी</td>
+<td><strong>ठोस</strong>, बहुत अधिक दाब के कारण</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>स्थलमंडल (lithosphere)</strong> = भूपर्पटी और मेंटल का कठोर ऊपरी भाग।</li>
+<li>सीमाएँ: भूपर्पटी और मेंटल के बीच <strong>मोहोरोविचिक (मोहो)</strong>; मेंटल और क्रोड के बीच <strong>गुटेनबर्ग</strong>।</li>
+<li>सबसे सामान्य तत्व: भूपर्पटी में <strong>ऑक्सीजन, सिलिकॉन, एल्युमिनियम, लोहा</strong>; पूरी पृथ्वी में <strong>लोहा</strong>।</li>
+</ul>
+<p><strong>भूकंपीय तरंगें</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>तरंग</th>
+<th>गति</th>
+<th>किससे गुज़रती है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>P (प्राथमिक)</strong></td>
+<td>चलने की दिशा में धक्का और खिंचाव, ध्वनि की तरह</td>
+<td>ठोस, तरल और गैस। <strong>सबसे तेज़, सबसे पहले दर्ज</strong></td>
+</tr>
+<tr>
+<td><strong>S (द्वितीयक)</strong></td>
+<td>चलने की दिशा से समकोण पर कंपन</td>
+<td><strong>केवल ठोस</strong></td>
+</tr>
+<tr>
+<td>सतही तरंगें</td>
+<td>ज़मीन के साथ लुढ़कती हैं</td>
+<td>सबसे बाद में आती हैं, सबसे अधिक नुक़सान करती हैं</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>S तरंगें भूकंप से लगभग 105° से आगे नहीं दिखतीं। यह <strong>छाया क्षेत्र</strong> प्रमाण है कि बाह्य क्रोड तरल है।</li>
+</ul>
+<p><strong>चुंबकीय क्षेत्र</strong></p>
+<ul>
+<li>यह हमें सौर पवन से बचाता है। यह <strong>हर कुछ लाख वर्षों में उलटता रहा है</strong>; अंतिम पूरा उलटाव लगभग 7,80,000 वर्ष पहले हुआ।</li>
+<li>समुद्र तल कटक के दोनों ओर एक जैसी पट्टियों में इन उलटावों का रिकॉर्ड रखता है। इससे समुद्र तल के फैलने को सिद्ध करने में मदद मिली।</li>
+<li><strong>ध्रुवीय ज्योति (aurora)</strong> तब दिखती है जब सूर्य के आवेशित कण चुंबकीय क्षेत्र के साथ ध्रुवों तक जाकर ऊपरी हवा को चमकाते हैं।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>शुरुआती वायुमंडल पर कथन (2018), और P व S तरंगें (2023)। जानें कि कौन-सी तरंग पहले आती है, कौन-सी तरल पार नहीं कर सकती, और ऑक्सीजन जीवन ने दी।</p></div></div></section><div class="qz noprint" data-rk="detail-geography-physical#2"><a class="btn pri" href="geography-physical-ch02.html" data-tid="geography-physical-ch02"><span class="l-en">UPSC questions on this chapter (2)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (2)</span></a><a class="btn" href="geography-physical-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: Moving plates, mountains, earthquakes and volcanoes</h2>
+<p>The outer shell of the Earth is broken into plates that move a few centimetres a year. Most mountains, earthquakes and volcanoes lie along their edges.</p>
+<p><strong>From drift to plates</strong></p>
+<div class="flow"><span class="st">Continental drift: Alfred Wegener, 1912</span><span class="ar" aria-hidden="true">›</span><span class="st">Convection currents in the mantle: Arthur Holmes, 1930s</span><span class="ar" aria-hidden="true">›</span><span class="st">Sea-floor spreading: Harry Hess, 1960s</span><span class="ar" aria-hidden="true">›</span><span class="st">Plate tectonics, 1967–68</span></div>
+<ul>
+<li>Wegener said that all land was once joined as <strong>Pangaea</strong>, surrounded by the ocean <strong>Panthalassa</strong>. It split into <strong>Laurasia</strong> (north) and <strong>Gondwana</strong> (south), with the <strong>Tethys Sea</strong> between them.</li>
+</ul>
+<p><strong>Wegener's evidence</strong></p>
+<ul>
+<li>The coasts of South America and Africa fit together.</li>
+<li><strong>Ancient rocks on the coast of Brazil match those of West Africa.</strong></li>
+<li><strong>Tillite</strong> (rock formed from glacial deposits) at the base of the <strong>Gondwana system</strong> of India has counterparts in other southern lands: Africa, Madagascar, the Falkland Islands, Antarctica and Australia.</li>
+<li><strong>Gold in the river gravels of Ghana</strong> has no source rock nearby. It came from the Brazil plateau when the two were joined.</li>
+<li>The same fossils, such as <em>Mesosaurus</em> and <em>Glossopteris</em>, on lands now far apart.</li>
+</ul>
+<p>His weak point was the cause. The pole-fleeing force and tides he suggested are far too weak. Convection in the mantle is the modern answer.</p>
+<p><strong>Plate edges</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Edge</th>
+<th>What happens</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Diverging (constructive)</td>
+<td>Plates move apart, new crust forms</td>
+<td>Mid-Atlantic Ridge, East African Rift, Red Sea</td>
+</tr>
+<tr>
+<td>Converging: ocean under continent</td>
+<td>The heavier ocean plate sinks; trench and volcanic mountains</td>
+<td>Andes, Peru–Chile Trench</td>
+</tr>
+<tr>
+<td>Converging: ocean under ocean</td>
+<td>Trench and island arc</td>
+<td>Japan, Philippines, <strong>Mariana Trench</strong></td>
+</tr>
+<tr>
+<td>Converging: continent with continent</td>
+<td>Both crumple; high fold mountains, few volcanoes</td>
+<td>Himalayas</td>
+</tr>
+<tr>
+<td>Transform</td>
+<td>Plates slide past; crust neither made nor lost</td>
+<td>San Andreas Fault</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Seven major plates: Pacific, North American, South American, Eurasian, African, Indo-Australian and Antarctic. Smaller ones include Nazca, Cocos, Arabian and Philippine.</li>
+<li>The <strong>Indian plate</strong> crossed the equator northwards and met Asia about 50 million years ago. It still moves about 5 cm a year, so the Himalayas are still rising.</li>
+<li><strong>Hot spots</strong> make volcanoes far from plate edges: <strong>Hawaii</strong> and Réunion. India's Deccan lava came when the Indian plate passed over the Réunion hot spot.</li>
+</ul>
+<p><strong>Types of mountains</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>How it forms</th>
+<th>Examples</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Young fold</td>
+<td>Layers squeezed and bent in recent geological time</td>
+<td>Himalayas, <strong>Alps, Andes</strong>, Rockies, Atlas</td>
+</tr>
+<tr>
+<td>Old fold</td>
+<td>The same, but very old and worn down</td>
+<td><strong>Appalachians</strong>, Urals, Aravallis</td>
+</tr>
+<tr>
+<td>Block</td>
+<td>Land rises or sinks between faults</td>
+<td><strong>Vosges (France)</strong>, Black Forest (Germany); Vindhya and Satpura are the usual Indian examples</td>
+</tr>
+<tr>
+<td>Volcanic</td>
+<td>Lava piles up</td>
+<td>Kilimanjaro, Fuji, Mauna Loa</td>
+</tr>
+<tr>
+<td>Residual</td>
+<td>Hard remains of older highlands</td>
+<td>Nallamala, Veliconda and Mahendragiri hills</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The sunken strip between two faults is a <strong>rift valley</strong> (graben): the Rhine, Narmada and East African valleys.</li>
+</ul>
+<p><strong>Earthquakes</strong></p>
+<ul>
+<li><strong>Focus</strong> is the point inside the Earth where rock breaks. The <strong>epicentre</strong> is the point on the surface above it. Shallow earthquakes do the most damage.</li>
+<li><strong>Magnitude</strong> measures energy (Richter, now the moment magnitude scale). One step up means about 32 times more energy. <strong>Intensity</strong> measures what people feel and what breaks (Mercalli, I to XII).</li>
+<li><strong>Tsunami</strong>: long sea waves from an undersea earthquake, landslide or eruption. In deep water they are low and fast; near the shore they slow down and grow tall.</li>
+<li>About 80% of large earthquakes happen around the Pacific, the "<strong>Ring of Fire</strong>".</li>
+<li><strong>India's zones</strong>: the code in force divides the country into zones <strong>II, III, IV and V</strong>. A new map with a Zone VI for the whole Himalayan belt came in November 2025, but the Bureau of Indian Standards withdrew it in early 2026.</li>
+</ul>
+<p><strong>Volcanoes</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Lava</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shield</td>
+<td>Thin, runs far, gentle slopes</td>
+<td>Mauna Loa, Hawaii</td>
+</tr>
+<tr>
+<td>Composite (stratovolcano)</td>
+<td>Thick and explosive, steep cone of lava and ash</td>
+<td>Fuji, Vesuvius, Pinatubo, <strong>Tungurahua (Ecuador)</strong></td>
+</tr>
+<tr>
+<td>Caldera</td>
+<td>The top collapses after a huge eruption</td>
+<td>Krakatau, Toba</td>
+</tr>
+<tr>
+<td>Flood basalt</td>
+<td>Floods from long cracks (fissures)</td>
+<td>Deccan Traps</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>What comes out</strong>: <strong>pyroclastic debris, ash and dust</strong>, lava, and gases: mostly water vapour, with carbon dioxide, <strong>sulphur compounds, nitrogen compounds</strong> and a little chlorine, hydrogen and argon.</li>
+<li>Sulphur dioxide from a large eruption can cool the Earth for a year or two, as Pinatubo did in 1991.</li>
+<li>Rock bodies that cool underground: <strong>batholith</strong> (huge dome), <strong>laccolith</strong> (mushroom shape), <strong>sill</strong> (flat sheet), <strong>dyke</strong> (upright wall).</li>
+<li><strong>Recent names</strong>: Hayli Gubbi in Ethiopia (November 2025), and Tungurahua, whose area joined UNESCO's Global Geoparks in 2025.</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Match mountain, place and type (the Vosges are in France, not Central Asia). Evidence for continental drift from the NCERT book. Products of volcanoes, and volcanoes in the news.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 3: चलती प्लेटें, पर्वत, भूकंप और ज्वालामुखी</h2>
+<p>पृथ्वी का बाहरी खोल प्लेटों में टूटा है, जो साल में कुछ सेंटीमीटर चलती हैं। अधिकांश पर्वत, भूकंप और ज्वालामुखी इनके किनारों पर हैं।</p>
+<p><strong>विस्थापन से प्लेटों तक</strong></p>
+<div class="flow"><span class="st">महाद्वीपीय विस्थापन: अल्फ़्रेड वेगनर, 1912</span><span class="ar" aria-hidden="true">›</span><span class="st">मेंटल में संवहन धाराएँ: आर्थर होम्स, 1930 का दशक</span><span class="ar" aria-hidden="true">›</span><span class="st">समुद्र तल का फैलाव: हैरी हेस, 1960 का दशक</span><span class="ar" aria-hidden="true">›</span><span class="st">प्लेट विवर्तनिकी, 1967–68</span></div>
+<ul>
+<li>वेगनर ने कहा कि सारी ज़मीन कभी <strong>पैंजिया</strong> के रूप में जुड़ी थी, जिसके चारों ओर <strong>पैंथालासा</strong> महासागर था। वह <strong>लॉरेशिया</strong> (उत्तर) और <strong>गोंडवाना</strong> (दक्षिण) में टूटा, और इनके बीच <strong>टेथिस सागर</strong> था।</li>
+</ul>
+<p><strong>वेगनर के प्रमाण</strong></p>
+<ul>
+<li>दक्षिण अमेरिका और अफ़्रीका के तट एक-दूसरे में ठीक बैठते हैं।</li>
+<li><strong>ब्राज़ील के तट की प्राचीन चट्टानें पश्चिम अफ़्रीका की चट्टानों से मिलती हैं।</strong></li>
+<li>भारत के <strong>गोंडवाना क्रम</strong> के आधार में मिलने वाली <strong>टिलाइट</strong> (हिमनद के निक्षेपों से बनी चट्टान) दक्षिण के दूसरे भूभागों में भी मिलती है: अफ़्रीका, मेडागास्कर, फ़ॉकलैंड द्वीप, अंटार्कटिका और ऑस्ट्रेलिया।</li>
+<li><strong>घाना की नदी की बजरी का सोना</strong>: पास में उसकी कोई मूल चट्टान नहीं। वह ब्राज़ील के पठार से आया, जब दोनों जुड़े थे।</li>
+<li><em>मेसोसॉरस</em> और <em>ग्लोसोप्टेरिस</em> जैसे एक ही जीवाश्म अब दूर-दूर के भूभागों में मिलते हैं।</li>
+</ul>
+<p>उनकी कमज़ोरी कारण बताने में थी। उन्होंने जो ध्रुवों से दूर ले जाने वाला बल और ज्वार बताए, वे बहुत कमज़ोर हैं। आधुनिक उत्तर मेंटल का संवहन है।</p>
+<p><strong>प्लेटों के किनारे</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>किनारा</th>
+<th>क्या होता है</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>अपसारी (रचनात्मक)</td>
+<td>प्लेटें दूर जाती हैं, नई भूपर्पटी बनती है</td>
+<td>मध्य-अटलांटिक कटक, पूर्वी अफ़्रीकी भ्रंश, लाल सागर</td>
+</tr>
+<tr>
+<td>अभिसारी: महासागर, महाद्वीप के नीचे</td>
+<td>भारी महासागरीय प्लेट नीचे जाती है; गर्त और ज्वालामुखी पर्वत</td>
+<td>एंडीज़, पेरू–चिली गर्त</td>
+</tr>
+<tr>
+<td>अभिसारी: महासागर, महासागर के नीचे</td>
+<td>गर्त और द्वीप चाप</td>
+<td>जापान, फ़िलिपींस, <strong>मारियाना गर्त</strong></td>
+</tr>
+<tr>
+<td>अभिसारी: महाद्वीप से महाद्वीप</td>
+<td>दोनों मुड़ते हैं; ऊँचे वलित पर्वत, ज्वालामुखी कम</td>
+<td>हिमालय</td>
+</tr>
+<tr>
+<td>रूपांतर</td>
+<td>प्लेटें रगड़ते हुए निकलती हैं; भूपर्पटी न बनती है न नष्ट होती है</td>
+<td>सैन एंड्रियास भ्रंश</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>सात बड़ी प्लेटें: प्रशांत, उत्तर अमेरिकी, दक्षिण अमेरिकी, यूरेशियाई, अफ़्रीकी, इंडो-ऑस्ट्रेलियाई और अंटार्कटिक। छोटी प्लेटों में नाज़का, कोकोस, अरब और फ़िलिपीन हैं।</li>
+<li><strong>भारतीय प्लेट</strong> उत्तर की ओर चलकर भूमध्य रेखा पार कर गई और लगभग 5 करोड़ वर्ष पहले एशिया से टकराई। वह अब भी साल में लगभग 5 सेमी चलती है, इसलिए हिमालय अब भी उठ रहा है।</li>
+<li><strong>हॉट स्पॉट</strong> प्लेट के किनारों से दूर ज्वालामुखी बनाते हैं: <strong>हवाई</strong> और रीयूनियन। भारत का दक्कन लावा तब निकला जब भारतीय प्लेट रीयूनियन हॉट स्पॉट के ऊपर से गुज़री।</li>
+</ul>
+<p><strong>पर्वतों के प्रकार</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>कैसे बनता है</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>नवीन वलित</td>
+<td>हाल के भूवैज्ञानिक समय में परतें दबीं और मुड़ीं</td>
+<td>हिमालय, <strong>आल्प्स, एंडीज़</strong>, रॉकी, एटलस</td>
+</tr>
+<tr>
+<td>प्राचीन वलित</td>
+<td>वही, पर बहुत पुराने और घिसे हुए</td>
+<td><strong>अपलेशियन</strong>, यूराल, अरावली</td>
+</tr>
+<tr>
+<td>ब्लॉक</td>
+<td>भ्रंशों के बीच ज़मीन उठती या धँसती है</td>
+<td><strong>वॉसजेस (फ़्रांस)</strong>, ब्लैक फ़ॉरेस्ट (जर्मनी); भारत में विंध्य और सतपुड़ा सामान्य उदाहरण हैं</td>
+</tr>
+<tr>
+<td>ज्वालामुखीय</td>
+<td>लावा जमता जाता है</td>
+<td>किलिमंजारो, फ़ूजी, मौना लोआ</td>
+</tr>
+<tr>
+<td>अवशिष्ट</td>
+<td>पुराने ऊँचे भागों के कठोर अवशेष</td>
+<td>नल्लामला, वेलिकोंडा और महेंद्रगिरि पहाड़ियाँ</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>दो भ्रंशों के बीच धँसी पट्टी <strong>भ्रंश घाटी (rift valley)</strong> है: राइन, नर्मदा और पूर्वी अफ़्रीका की घाटियाँ।</li>
+</ul>
+<p><strong>भूकंप</strong></p>
+<ul>
+<li><strong>उद्गम केंद्र (focus)</strong> पृथ्वी के भीतर वह बिंदु है जहाँ चट्टान टूटती है। <strong>अधिकेंद्र (epicentre)</strong> उसके ठीक ऊपर सतह का बिंदु है। कम गहरे भूकंप सबसे अधिक नुक़सान करते हैं।</li>
+<li><strong>परिमाण (magnitude)</strong> ऊर्जा मापता है (रिक्टर, अब मोमेंट मैग्नीट्यूड पैमाना)। एक अंक बढ़ने का अर्थ लगभग 32 गुना अधिक ऊर्जा है। <strong>तीव्रता (intensity)</strong> बताती है कि लोगों ने क्या महसूस किया और क्या टूटा (मरकैली, I से XII)।</li>
+<li><strong>सुनामी</strong>: समुद्र के नीचे भूकंप, भूस्खलन या विस्फोट से बनी लंबी लहरें। गहरे पानी में वे नीची और तेज़ होती हैं; तट के पास धीमी और ऊँची हो जाती हैं।</li>
+<li>लगभग 80% बड़े भूकंप प्रशांत के चारों ओर, "<strong>अग्नि वलय (Ring of Fire)</strong>" में आते हैं।</li>
+<li><strong>भारत के क्षेत्र</strong>: लागू संहिता देश को क्षेत्र <strong>II, III, IV और V</strong> में बाँटती है। नवंबर 2025 में पूरे हिमालयी पट्टे के लिए क्षेत्र VI वाला नया नक़्शा आया, पर भारतीय मानक ब्यूरो ने 2026 की शुरुआत में उसे वापस ले लिया।</li>
+</ul>
+<p><strong>ज्वालामुखी</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>लावा</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>शील्ड</td>
+<td>पतला, दूर तक बहता है, ढाल कम</td>
+<td>मौना लोआ, हवाई</td>
+</tr>
+<tr>
+<td>मिश्रित (stratovolcano)</td>
+<td>गाढ़ा और विस्फोटक, लावा और राख का खड़ा शंकु</td>
+<td>फ़ूजी, वेसुवियस, पिनातुबो, <strong>तुंगुराहुआ (इक्वाडोर)</strong></td>
+</tr>
+<tr>
+<td>काल्डेरा</td>
+<td>बहुत बड़े विस्फोट के बाद ऊपरी भाग धँस जाता है</td>
+<td>क्राकाटाऊ, टोबा</td>
+</tr>
+<tr>
+<td>बाढ़ बेसाल्ट</td>
+<td>लंबी दरारों से फैलता है</td>
+<td>दक्कन ट्रैप</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>क्या निकलता है</strong>: <strong>पायरोक्लास्टिक मलबा, राख और धूल</strong>, लावा और गैसें: अधिकतर जलवाष्प, साथ में कार्बन डाइऑक्साइड, <strong>सल्फ़र यौगिक, नाइट्रोजन यौगिक</strong> और थोड़ी क्लोरीन, हाइड्रोजन और आर्गन।</li>
+<li>बड़े विस्फोट की सल्फ़र डाइऑक्साइड पृथ्वी को एक-दो साल ठंडा कर सकती है, जैसा 1991 में पिनातुबो ने किया।</li>
+<li>ज़मीन के भीतर ठंडी हुई चट्टानें: <strong>बैथोलिथ</strong> (विशाल गुंबद), <strong>लैकोलिथ</strong> (कुकुरमुत्ते जैसा), <strong>सिल</strong> (सपाट चादर), <strong>डाइक</strong> (खड़ी दीवार)।</li>
+<li><strong>हाल के नाम</strong>: इथियोपिया का हायली गुब्बी (नवंबर 2025), और तुंगुराहुआ, जिसका क्षेत्र 2025 में UNESCO के ग्लोबल जियोपार्क में शामिल हुआ।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>पर्वत, स्थान और प्रकार मिलाएँ (वॉसजेस फ़्रांस में है, मध्य एशिया में नहीं)। NCERT पुस्तक से महाद्वीपीय विस्थापन के प्रमाण। ज्वालामुखी से निकलने वाले पदार्थ, और समाचार में आए ज्वालामुखी।</p></div></div></section><div class="qz noprint" data-rk="detail-geography-physical#3"><a class="btn pri" href="geography-physical-ch03.html" data-tid="geography-physical-ch03"><span class="l-en">UPSC questions on this chapter (4)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (4)</span></a><a class="btn" href="geography-physical-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: Rocks and landforms</h2>
+<p>Forces inside the Earth raise the land. Water, ice, wind and waves wear it down. The shapes left behind show which of them did the work.</p>
+<p><strong>Rocks</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>How it forms</th>
+<th>Examples</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Igneous</td>
+<td>Magma or lava cools</td>
+<td>Granite (slowly, inside), basalt (quickly, outside)</td>
+<td>No fossils; black soil comes from basalt</td>
+</tr>
+<tr>
+<td>Sedimentary</td>
+<td>Layers of sediment are pressed and cemented</td>
+<td>Sandstone, shale, limestone, chalk, coal, gypsum</td>
+<td>Fossils, coal and petroleum are found here</td>
+</tr>
+<tr>
+<td>Metamorphic</td>
+<td>Heat and pressure change older rock</td>
+<td>Limestone → <strong>marble</strong>; sandstone → <strong>quartzite</strong>; shale → <strong>slate</strong>; granite → <strong>gneiss</strong></td>
+<td>Hard; many ores</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Water in rocks: two different ideas</strong></p>
+<ul>
+<li><strong>Porosity</strong> is how much empty space a rock has. <strong>Permeability</strong> is how easily water passes through it.</li>
+<li><strong>Chalk</strong> is porous and permeable. <strong>Clay</strong> is also <strong>very porous</strong>, but its pores are tiny and badly connected, so it is nearly <strong>impermeable</strong>. That is why clay lines ponds and forms the base of aquifers.</li>
+<li>An <strong>aquifer</strong> is a layer that stores and gives water. In an <strong>artesian</strong> well, water trapped between two clay layers rises by its own pressure.</li>
+</ul>
+<p><strong>Weathering: rock breaks where it stands</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Process</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Physical</td>
+<td>Heating and cooling, freezing of water in cracks, peeling of layers (exfoliation)</td>
+</tr>
+<tr>
+<td>Chemical</td>
+<td><strong>Carbonation</strong>: rain with <strong>carbon dioxide</strong> is a weak acid that dissolves limestone. <strong>Oxidation</strong>: <strong>oxygen</strong> in rain rusts iron. Also hydration and solution</td>
+</tr>
+<tr>
+<td>Biological</td>
+<td>Roots, burrowing animals, lichens</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Rain contains both carbon dioxide and oxygen, so rain weathers rocks in both ways. Chemical weathering is strongest where it is hot and wet.</li>
+<li><strong>Mass movement</strong> (landslide, mudflow, soil creep) is rock and soil moving down a slope under gravity.</li>
+</ul>
+<p><strong>Landforms by agent</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Agent</th>
+<th>Made by wearing away</th>
+<th>Made by depositing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>River</td>
+<td>V-shaped valley, gorge, canyon, waterfall, potholes, meanders</td>
+<td>Alluvial fan, flood plain, levee, ox-bow lake, delta</td>
+</tr>
+<tr>
+<td>Glacier</td>
+<td><strong>U-shaped valley</strong>, cirque, horn, arête, hanging valley, fjord</td>
+<td>Moraine, drumlin, esker</td>
+</tr>
+<tr>
+<td>Wind</td>
+<td>Mushroom rock, yardang, zeugen, deflation hollow</td>
+<td><strong>Barchan</strong> (crescent dune), seif (long dune), <strong>loess</strong></td>
+</tr>
+<tr>
+<td>Waves</td>
+<td>Cliff, cave, arch, stack</td>
+<td>Beach, bar, spit, tombolo; a bar can cut off a <strong>lagoon</strong></td>
+</tr>
+<tr>
+<td>Underground water in limestone (<strong>karst</strong>)</td>
+<td>Sinkhole, cave, polje</td>
+<td><strong>Stalactite</strong> (hangs from the roof), <strong>stalagmite</strong> (rises from the floor), pillar</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Rivers in more detail</strong></p>
+<ul>
+<li><strong>Delta or estuary</strong>: a delta needs a heavy load of silt and weak tides (Nile, Ganga, Mississippi). An estuary is a deep mouth swept clear by tides (Narmada, Tapi, Thames, Congo).</li>
+<li><strong>Drainage patterns</strong>: tree-like (<strong>dendritic</strong>, Ganga plain), ring from a dome (<strong>radial</strong>, Amarkantak), at right angles along folds (<strong>trellis</strong>), rectangular along joints.</li>
+<li>An <strong>antecedent</strong> river is older than the hills it cuts. The land rose slowly and the river kept its path: Indus, Sutlej, Brahmaputra.</li>
+</ul>
+<p><strong>When the sea level changes</strong></p>
+<ul>
+<li>When the sea falls or the land rises, the coast is <strong>emergent</strong>: lagoons, raised beaches, marshes. The <strong>Rann of Kutch</strong> was once an arm of the sea; <strong>repeated falls in sea level</strong> and river silt turned it into a huge marsh.</li>
+<li>When the sea rises or the land sinks, the coast is <strong>submergent</strong>: drowned valleys (<strong>ria</strong>), fjords and natural harbours.</li>
+</ul>
+<p><strong>Lakes by origin</strong></p>
+<ul>
+<li>Tectonic: Baikal (deepest), Tanganyika, the Dead Sea (lowest shore on land).</li>
+<li>Crater: Lonar in Maharashtra, made by a meteorite.</li>
+<li>Glacial: the Great Lakes of North America.</li>
+<li>River: ox-bow lakes such as Kanwar in Bihar.</li>
+<li>Lagoon: Chilika, Pulicat, Patos (Brazil).</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Statement and reason: rain weathers rock because it holds both carbon dioxide and oxygen. Porosity is not permeability: the trap was "clay is not at all porous". The Rann of Kutch is the example of repeated falls in sea level.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 4: चट्टानें और स्थलरूप</h2>
+<p>पृथ्वी के भीतर के बल ज़मीन को उठाते हैं। पानी, बर्फ़, पवन और लहरें उसे घिसती हैं। पीछे बची आकृतियाँ बताती हैं कि काम किसने किया।</p>
+<p><strong>चट्टानें</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>कैसे बनती है</th>
+<th>उदाहरण</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>आग्नेय</td>
+<td>मैग्मा या लावा ठंडा होता है</td>
+<td>ग्रेनाइट (भीतर, धीरे), बेसाल्ट (बाहर, जल्दी)</td>
+<td>जीवाश्म नहीं; काली मिट्टी बेसाल्ट से बनती है</td>
+</tr>
+<tr>
+<td>अवसादी</td>
+<td>तलछट की परतें दबकर जुड़ती हैं</td>
+<td>बलुआ पत्थर, शेल, चूना पत्थर, चॉक, कोयला, जिप्सम</td>
+<td>जीवाश्म, कोयला और पेट्रोलियम यहीं मिलते हैं</td>
+</tr>
+<tr>
+<td>कायांतरित</td>
+<td>ताप और दाब पुरानी चट्टान को बदलते हैं</td>
+<td>चूना पत्थर → <strong>संगमरमर</strong>; बलुआ पत्थर → <strong>क्वार्टज़ाइट</strong>; शेल → <strong>स्लेट</strong>; ग्रेनाइट → <strong>नाइस</strong></td>
+<td>कठोर; कई अयस्क</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>चट्टानों में पानी: दो अलग बातें</strong></p>
+<ul>
+<li><strong>सरंध्रता (porosity)</strong> यानी चट्टान में कितनी ख़ाली जगह है। <strong>पारगम्यता (permeability)</strong> यानी पानी उसमें से कितनी आसानी से गुज़रता है।</li>
+<li><strong>चॉक</strong> सरंध्र भी है और पारगम्य भी। <strong>चिकनी मिट्टी (clay)</strong> भी <strong>बहुत सरंध्र</strong> है, पर उसके छिद्र बहुत छोटे और आपस में कम जुड़े हैं, इसलिए वह लगभग <strong>अपारगम्य</strong> है। इसीलिए तालाब की तली में चिकनी मिट्टी लगाते हैं और वह जलभृत का आधार बनती है।</li>
+<li><strong>जलभृत (aquifer)</strong> वह परत है जो पानी जमा रखती और देती है। <strong>उत्स्रुत (artesian)</strong> कुएँ में चिकनी मिट्टी की दो परतों के बीच दबा पानी अपने दाब से ऊपर आता है।</li>
+</ul>
+<p><strong>अपक्षय: चट्टान अपनी जगह पर टूटती है</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>प्रक्रिया</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>भौतिक</td>
+<td>गर्म और ठंडा होना, दरारों में पानी का जमना, परतों का उतरना (अपशल्कन)</td>
+</tr>
+<tr>
+<td>रासायनिक</td>
+<td><strong>कार्बोनेशन</strong>: <strong>कार्बन डाइऑक्साइड</strong> वाली वर्षा हल्का अम्ल है, जो चूना पत्थर को घोलती है। <strong>ऑक्सीकरण</strong>: वर्षा की <strong>ऑक्सीजन</strong> लोहे में ज़ंग लगाती है। जलयोजन और घुलना भी</td>
+</tr>
+<tr>
+<td>जैविक</td>
+<td>जड़ें, बिल खोदने वाले जीव, लाइकेन</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>वर्षा के पानी में कार्बन डाइऑक्साइड और ऑक्सीजन दोनों होती हैं, इसलिए वर्षा दोनों तरह से चट्टानों का अपक्षय करती है। गर्म और नम जगहों में रासायनिक अपक्षय सबसे तेज़ होता है।</li>
+<li><strong>बृहत् संचलन (mass movement)</strong> (भूस्खलन, पंक प्रवाह, मृदा सर्पण) में चट्टान और मिट्टी गुरुत्व से ढाल पर नीचे आती हैं।</li>
+</ul>
+<p><strong>किसने कौन-सा स्थलरूप बनाया</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>कारक</th>
+<th>घिसकर बने</th>
+<th>जमा होकर बने</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>नदी</td>
+<td>V-आकार की घाटी, गॉर्ज, कैनियन, जलप्रपात, जलगर्तिका, विसर्प</td>
+<td>जलोढ़ पंख, बाढ़ का मैदान, तटबंध, गोखुर झील, डेल्टा</td>
+</tr>
+<tr>
+<td>हिमनद</td>
+<td><strong>U-आकार की घाटी</strong>, सर्क, हॉर्न, अरेत, लटकती घाटी, फ़्योर्ड</td>
+<td>हिमोढ़, ड्रमलिन, एस्कर</td>
+</tr>
+<tr>
+<td>पवन</td>
+<td>छत्रक शिला, यारडांग, ज़्यूगेन, अपवाहन गर्त</td>
+<td><strong>बरखान</strong> (अर्धचंद्राकार टीला), सीफ़ (लंबा टीला), <strong>लोएस</strong></td>
+</tr>
+<tr>
+<td>लहरें</td>
+<td>भृगु, गुफा, मेहराब, स्टैक</td>
+<td>पुलिन, रोधिका, स्पिट, टोम्बोलो; रोधिका पीछे <strong>लैगून</strong> बना सकती है</td>
+</tr>
+<tr>
+<td>चूना पत्थर में भूजल (<strong>कार्स्ट</strong>)</td>
+<td>घोल रंध्र, गुफा, पोल्जे</td>
+<td><strong>स्टैलेक्टाइट</strong> (छत से लटकता), <strong>स्टैलेग्माइट</strong> (फ़र्श से उठता), स्तंभ</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>नदियाँ, थोड़ा विस्तार से</strong></p>
+<ul>
+<li><strong>डेल्टा या ज्वारनदमुख (estuary)</strong>: डेल्टा के लिए अधिक गाद और कमज़ोर ज्वार चाहिए (नील, गंगा, मिसिसिपी)। ज्वारनदमुख गहरा मुहाना है जिसे ज्वार साफ़ रखता है (नर्मदा, तापी, टेम्स, कांगो)।</li>
+<li><strong>अपवाह प्रतिरूप</strong>: पेड़ जैसा (<strong>वृक्षाकार</strong>, गंगा का मैदान), गुंबद से चारों ओर (<strong>अरीय</strong>, अमरकंटक), वलनों के साथ समकोण पर (<strong>जालीदार</strong>), संधियों के साथ आयताकार।</li>
+<li><strong>पूर्ववर्ती (antecedent)</strong> नदी उन पहाड़ियों से पुरानी होती है जिन्हें वह काटती है। ज़मीन धीरे-धीरे उठी और नदी ने अपना रास्ता बनाए रखा: सिंधु, सतलुज, ब्रह्मपुत्र।</li>
+</ul>
+<p><strong>जब समुद्र का स्तर बदलता है</strong></p>
+<ul>
+<li>समुद्र गिरे या ज़मीन उठे तो तट <strong>उन्मग्न (emergent)</strong> होता है: लैगून, उठे हुए पुलिन, दलदल। <strong>कच्छ का रण</strong> कभी समुद्र की एक भुजा था; <strong>समुद्र स्तर के बार-बार गिरने</strong> और नदियों की गाद ने उसे विशाल दलदल बना दिया।</li>
+<li>समुद्र उठे या ज़मीन धँसे तो तट <strong>निमग्न (submergent)</strong> होता है: डूबी घाटियाँ (<strong>रिया</strong>), फ़्योर्ड और प्राकृतिक बंदरगाह।</li>
+</ul>
+<p><strong>झीलें, बनने के आधार पर</strong></p>
+<ul>
+<li>विवर्तनिक: बैकाल (सबसे गहरी), तंगान्यिका, मृत सागर (ज़मीन पर सबसे नीचा तट)।</li>
+<li>क्रेटर: महाराष्ट्र की लोनार, उल्कापिंड से बनी।</li>
+<li>हिमनदीय: उत्तरी अमेरिका की महान झीलें।</li>
+<li>नदी: गोखुर झीलें, जैसे बिहार की कांवर।</li>
+<li>लैगून: चिल्का, पुलिकट, पातोस (ब्राज़ील)।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>कथन और कारण: वर्षा चट्टानों का अपक्षय इसलिए करती है कि उसमें कार्बन डाइऑक्साइड और ऑक्सीजन दोनों हैं। सरंध्रता पारगम्यता नहीं है: जाल था "चिकनी मिट्टी बिल्कुल सरंध्र नहीं"। समुद्र स्तर के बार-बार गिरने का उदाहरण कच्छ का रण है।</p></div></div></section><div class="qz noprint" data-rk="detail-geography-physical#4"><a class="btn pri" href="geography-physical-ch04.html" data-tid="geography-physical-ch04"><span class="l-en">UPSC questions on this chapter (3)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (3)</span></a><a class="btn" href="geography-physical-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Chapter 5: The atmosphere and its heat</h2>
+<p>This is the topic UPSC asks most in physical geography: eleven questions in ten years. Almost all rest on one idea. <strong>Sunlight heats the ground, and the ground heats the air.</strong></p>
+<p><strong>What air is made of</strong></p>
+<ul>
+<li>Dry air: nitrogen 78%, oxygen 21%, argon 0.93%, carbon dioxide a little over 0.04%.</li>
+<li><strong>Water vapour</strong> varies from nearly 0% to about 4%. It <strong>decreases with height</strong>: about half lies in the lowest 2 km. It is <strong>highest in the hot wet tropics and lowest over deserts and the poles</strong>, because cold air holds little moisture.</li>
+<li><strong>Dust</strong> gives water something to condense on, so it helps clouds to form. It is <strong>more plentiful in subtropical and temperate areas, because of their dry winds</strong>, than near the equator (washed out by rain) or the poles (covered with ice).</li>
+</ul>
+<p><strong>Layers</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Layer</th>
+<th>Height</th>
+<th>Facts</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Troposphere</td>
+<td>To about <strong>8 km at the poles, 18 km at the equator</strong></td>
+<td>Weather; cools about 6.5°C per km</td>
+</tr>
+<tr>
+<td>Stratosphere</td>
+<td>To 50 km</td>
+<td><strong>Ozone</strong> absorbs ultraviolet, so it gets warmer with height; calm air for aircraft</td>
+</tr>
+<tr>
+<td>Mesosphere</td>
+<td>To 80 km</td>
+<td>Coldest; most meteors burn here</td>
+</tr>
+<tr>
+<td>Thermosphere</td>
+<td>Above 80 km</td>
+<td>Hot; contains the <strong>ionosphere</strong>, which reflects radio waves; the space station flies here</td>
+</tr>
+<tr>
+<td>Exosphere</td>
+<td>Outermost</td>
+<td>Fades into space</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The troposphere is thicker at the equator <strong>because strong convection carries heat to great heights</strong> there.</li>
+</ul>
+<p><strong>The heat budget</strong></p>
+<ul>
+<li>The Sun sends <strong>short waves</strong>. Out of every 100 units, about 35 are reflected (this is the <strong>albedo</strong>), 14 are absorbed by the air and <strong>51 reach the ground</strong>. (Other books give the albedo as about 30.)</li>
+<li>The Earth sends back <strong>long waves (infrared)</strong>. Of these 51 units, 17 go straight to space and 34 are absorbed by the air.</li>
+<li>So <strong>the atmosphere is heated more by the Earth's radiation than by the Sun's</strong>. This is why air is warmest near the ground.</li>
+<li><strong>Greenhouse effect</strong>: water vapour, carbon dioxide and other gases let sunlight in and absorb the outgoing heat. Without them the average would be about <strong>−18°C instead of 15°C</strong>. <strong>Water vapour</strong>, concentrated in the lower atmosphere, absorbs most of the infrared.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Way of moving heat</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Radiation</td>
+<td>Waves, no contact needed</td>
+</tr>
+<tr>
+<td>Conduction</td>
+<td>Touch; only the lowest air</td>
+</tr>
+<tr>
+<td>Convection</td>
+<td>Hot air rises</td>
+</tr>
+<tr>
+<td>Advection</td>
+<td>Wind carries heat sideways; the <em>loo</em> is an example</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Clouds and heat</strong></p>
+<ul>
+<li><strong>High, thin clouds (cirrus)</strong> let sunlight in but trap heat going out: they <strong>warm</strong> the Earth.</li>
+<li><strong>Low, thick clouds (stratus)</strong> reflect sunlight: they <strong>cool</strong> it. In 2022 UPSC swapped the two statements.</li>
+<li>On a cloudy night, clouds send the ground's heat back down. The ground does not cool enough, so <strong>dew does not form</strong>.</li>
+</ul>
+<p><strong>What decides temperature</strong></p>
+<ul>
+<li>Latitude, height, distance from the sea, ocean currents, winds, cloud and the direction a slope faces.</li>
+<li><strong>Land and water</strong>: water has a higher <strong>specific heat</strong> than land, so it warms and cools slowly. Coasts have a mild climate; inland places are hot in summer and cold in winter (<strong>continentality</strong>).</li>
+<li>The <strong>temperature difference between continents and oceans is greater in winter than in summer</strong>, by UPSC's key. In January, eastern Siberia falls far below zero while the North Atlantic stays mild.</li>
+</ul>
+<p><strong>Isotherms (lines of equal temperature)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Month</th>
+<th>Over land in the north</th>
+<th>Over oceans in the north</th>
+<th>Reason</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>January</strong></td>
+<td>Bend towards the <strong>equator</strong></td>
+<td>Bend towards the <strong>pole</strong></td>
+<td>Land is colder than the sea</td>
+</tr>
+<tr>
+<td>July</td>
+<td>Bend towards the pole</td>
+<td>Bend towards the equator</td>
+<td>Land is hotter than the sea</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The bend in January is strongest over the North Atlantic because the <strong>Gulf Stream and the North Atlantic Drift are warm currents</strong>.</li>
+<li>In the southern hemisphere the lines are nearly straight, because there is little land.</li>
+</ul>
+<p><strong>Temperature inversion</strong></p>
+<p>Normally air cools with height. On long, clear, calm winter nights the ground cools fast and cold air lies below warm air. Fog, frost and trapped smoke follow; Delhi's winter smog is an example. In valleys cold air slides down, which is why apple trees and coffee are planted on slopes.</p>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Statement I and Statement II pairs: is each right, and does one explain the other? Ask yourself: is the air heated from below? Are high clouds warming or cooling? Which way do isotherms bend in January?</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 5: वायुमंडल और उसकी ऊष्मा</h2>
+<p>भौतिक भूगोल में UPSC सबसे अधिक यहीं से पूछता है: दस साल में ग्यारह प्रश्न। लगभग सभी एक ही बात पर टिके हैं। <strong>धूप ज़मीन को गर्म करती है, और ज़मीन हवा को।</strong></p>
+<p><strong>हवा किससे बनी है</strong></p>
+<ul>
+<li>शुष्क हवा: नाइट्रोजन 78%, ऑक्सीजन 21%, आर्गन 0.93%, कार्बन डाइऑक्साइड 0.04% से थोड़ी अधिक।</li>
+<li><strong>जलवाष्प</strong> लगभग 0% से लगभग 4% तक बदलती है। वह <strong>ऊँचाई के साथ घटती है</strong>: लगभग आधी सबसे नीचे के 2 किमी में रहती है। वह <strong>गर्म और नम उष्णकटिबंध में सबसे अधिक, और मरुस्थलों व ध्रुवों पर सबसे कम</strong> है, क्योंकि ठंडी हवा कम नमी रखती है।</li>
+<li><strong>धूल</strong> पर जलवाष्प जमती है, इसलिए वह बादल बनने में मदद करती है। वह भूमध्य रेखा के पास (वर्षा धो देती है) या ध्रुवों पर (बर्फ़ से ढके) की तुलना में <strong>उपोष्ण और शीतोष्ण क्षेत्रों में शुष्क पवनों के कारण अधिक</strong> होती है।</li>
+</ul>
+<p><strong>परतें</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>परत</th>
+<th>ऊँचाई</th>
+<th>तथ्य</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>क्षोभमंडल</td>
+<td>लगभग <strong>ध्रुवों पर 8 किमी, भूमध्य रेखा पर 18 किमी</strong> तक</td>
+<td>मौसम; प्रति किमी लगभग 6.5°C ठंडा</td>
+</tr>
+<tr>
+<td>समतापमंडल</td>
+<td>50 किमी तक</td>
+<td><strong>ओज़ोन</strong> पराबैंगनी सोखती है, इसलिए ऊँचाई के साथ गर्म; विमानों के लिए शांत हवा</td>
+</tr>
+<tr>
+<td>मध्यमंडल</td>
+<td>80 किमी तक</td>
+<td>सबसे ठंडा; अधिकांश उल्काएँ यहीं जलती हैं</td>
+</tr>
+<tr>
+<td>तापमंडल</td>
+<td>80 किमी से ऊपर</td>
+<td>गर्म; इसमें <strong>आयनमंडल</strong> है, जो रेडियो तरंगें लौटाता है; अंतरिक्ष स्टेशन यहीं उड़ता है</td>
+</tr>
+<tr>
+<td>बाह्यमंडल</td>
+<td>सबसे बाहर</td>
+<td>अंतरिक्ष में मिल जाता है</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>भूमध्य रेखा पर क्षोभमंडल इसलिए मोटा है कि वहाँ <strong>तेज़ संवहन ऊष्मा को बहुत ऊँचाई तक ले जाता है</strong>।</li>
+</ul>
+<p><strong>ऊष्मा बजट</strong></p>
+<ul>
+<li>सूर्य <strong>लघु तरंगें</strong> भेजता है। हर 100 इकाइयों में लगभग 35 लौट जाती हैं (यही <strong>एल्बिडो</strong> है), 14 हवा सोखती है और <strong>51 ज़मीन तक पहुँचती हैं</strong>। (दूसरी पुस्तकें एल्बिडो लगभग 30 बताती हैं।)</li>
+<li>पृथ्वी <strong>दीर्घ तरंगें (अवरक्त)</strong> लौटाती है। इन 51 इकाइयों में 17 सीधे अंतरिक्ष में जाती हैं और 34 हवा सोखती है।</li>
+<li>इसलिए <strong>वायुमंडल सूर्य की तुलना में पृथ्वी के विकिरण से अधिक गर्म होता है</strong>। इसी कारण ज़मीन के पास हवा सबसे गर्म होती है।</li>
+<li><strong>ग्रीनहाउस प्रभाव</strong>: जलवाष्प, कार्बन डाइऑक्साइड और दूसरी गैसें धूप को आने देती हैं और बाहर जाती ऊष्मा सोखती हैं। इनके बिना औसत तापमान लगभग <strong>15°C की जगह −18°C</strong> होता। निचले वायुमंडल में केंद्रित <strong>जलवाष्प</strong> सबसे अधिक अवरक्त सोखती है।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>ऊष्मा के चलने का तरीक़ा</th>
+<th>कैसे</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>विकिरण</td>
+<td>तरंगें, छूना ज़रूरी नहीं</td>
+</tr>
+<tr>
+<td>चालन</td>
+<td>छूने से; केवल सबसे नीचे की हवा</td>
+</tr>
+<tr>
+<td>संवहन</td>
+<td>गर्म हवा ऊपर उठती है</td>
+</tr>
+<tr>
+<td>अभिवहन</td>
+<td>पवन ऊष्मा को बग़ल में ले जाती है; <em>लू</em> इसका उदाहरण है</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>बादल और ऊष्मा</strong></p>
+<ul>
+<li><strong>ऊँचे, पतले बादल (पक्षाभ)</strong> धूप आने देते हैं पर बाहर जाती ऊष्मा रोकते हैं: वे पृथ्वी को <strong>गर्म</strong> करते हैं।</li>
+<li><strong>नीचे, मोटे बादल (स्तरी)</strong> धूप लौटाते हैं: वे उसे <strong>ठंडा</strong> करते हैं। 2022 में UPSC ने दोनों कथनों की अदला-बदली की थी।</li>
+<li>बादलों वाली रात में बादल ज़मीन की ऊष्मा नीचे लौटा देते हैं। ज़मीन इतनी ठंडी नहीं होती, इसलिए <strong>ओस नहीं बनती</strong>।</li>
+</ul>
+<p><strong>तापमान किससे तय होता है</strong></p>
+<ul>
+<li>अक्षांश, ऊँचाई, समुद्र से दूरी, महासागरीय धाराएँ, पवनें, बादल और ढाल की दिशा।</li>
+<li><strong>ज़मीन और पानी</strong>: पानी की <strong>विशिष्ट ऊष्मा</strong> ज़मीन से अधिक है, इसलिए वह धीरे गर्म और धीरे ठंडा होता है। तटों की जलवायु सम होती है; भीतरी स्थान गर्मी में गर्म और सर्दी में ठंडे होते हैं (<strong>महाद्वीपीयता</strong>)।</li>
+<li>UPSC की कुंजी के अनुसार <strong>महाद्वीपों और महासागरों के तापमान का अंतर गर्मी की तुलना में सर्दी में अधिक</strong> होता है। जनवरी में पूर्वी साइबेरिया शून्य से बहुत नीचे चला जाता है जबकि उत्तरी अटलांटिक नरम रहता है।</li>
+</ul>
+<p><strong>समताप रेखाएँ (बराबर तापमान की रेखाएँ)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>महीना</th>
+<th>उत्तर में ज़मीन पर</th>
+<th>उत्तर में महासागरों पर</th>
+<th>कारण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>जनवरी</strong></td>
+<td><strong>भूमध्य रेखा</strong> की ओर मुड़ती हैं</td>
+<td><strong>ध्रुव</strong> की ओर मुड़ती हैं</td>
+<td>ज़मीन समुद्र से ठंडी है</td>
+</tr>
+<tr>
+<td>जुलाई</td>
+<td>ध्रुव की ओर मुड़ती हैं</td>
+<td>भूमध्य रेखा की ओर मुड़ती हैं</td>
+<td>ज़मीन समुद्र से गर्म है</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>जनवरी में मोड़ उत्तरी अटलांटिक पर सबसे अधिक है, क्योंकि <strong>गल्फ़ स्ट्रीम और उत्तरी अटलांटिक ड्रिफ़्ट गर्म धाराएँ हैं</strong>।</li>
+<li>दक्षिणी गोलार्ध में ये रेखाएँ लगभग सीधी हैं, क्योंकि वहाँ ज़मीन कम है।</li>
+</ul>
+<p><strong>तापमान व्युत्क्रमण</strong></p>
+<p>सामान्य रूप से हवा ऊँचाई के साथ ठंडी होती है। लंबी, साफ़, शांत सर्द रातों में ज़मीन तेज़ी से ठंडी होती है और ठंडी हवा गर्म हवा के नीचे आ जाती है। इससे कोहरा, पाला और रुका हुआ धुआँ होता है; दिल्ली का सर्दियों का स्मॉग इसका उदाहरण है। घाटियों में ठंडी हवा नीचे उतरती है, इसलिए सेब के पेड़ और कॉफ़ी ढलानों पर लगाए जाते हैं।</p>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>कथन I और कथन II के जोड़े: क्या दोनों सही हैं, और क्या एक दूसरे को समझाता है? ख़ुद से पूछें: क्या हवा नीचे से गर्म होती है? ऊँचे बादल गर्म करते हैं या ठंडा? जनवरी में समताप रेखाएँ किधर मुड़ती हैं?</p></div></div></section><div class="qz noprint" data-rk="detail-geography-physical#5"><a class="btn pri" href="geography-physical-ch05.html" data-tid="geography-physical-ch05"><span class="l-en">UPSC questions on this chapter (11)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (11)</span></a><a class="btn" href="geography-physical-ch05-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s5"><div class="l-en"><h2>Chapter 6: Pressure, winds and cyclones</h2>
+<p>Air moves from high pressure to low. The Earth's rotation bends its path. Together they make the winds that carry rain and drive the oceans.</p>
+<p><strong>Pressure belts and planetary winds</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Belt</th>
+<th>Latitude</th>
+<th>Air</th>
+<th>Winds that start or meet here</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Equatorial low (doldrums)</td>
+<td>5°N to 5°S</td>
+<td>Rises</td>
+<td>Trade winds meet: the <strong>ITCZ</strong></td>
+</tr>
+<tr>
+<td>Subtropical high (horse latitudes)</td>
+<td>About 30°</td>
+<td>Sinks, dry</td>
+<td>Trades blow out to the equator, westerlies to the poles</td>
+</tr>
+<tr>
+<td>Subpolar low</td>
+<td>About 60°</td>
+<td>Rises</td>
+<td>Westerlies meet polar easterlies</td>
+</tr>
+<tr>
+<td>Polar high</td>
+<td>90°</td>
+<td>Sinks, cold</td>
+<td>Polar easterlies</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The belts shift north in our summer and south in winter. Mediterranean and savannah climates, and the monsoon, depend on this shift.</li>
+<li><strong>Cells</strong>: Hadley (0° to 30°), Ferrel (30° to 60°), Polar (60° to 90°).</li>
+<li>Westerlies are strongest in the south, where little land blocks them: the <strong>Roaring Forties</strong>, Furious Fifties, Screaming Sixties.</li>
+</ul>
+<p><strong>Coriolis force</strong></p>
+<ul>
+<li>It comes from the Earth's rotation. It turns wind to the <strong>right in the northern hemisphere</strong> and to the <strong>left in the southern</strong> (Ferrel's law).</li>
+<li>It <strong>grows with wind speed</strong> and with latitude: <strong>zero at the equator, greatest at the poles</strong>.</li>
+<li>It changes the direction of wind, not its speed.</li>
+<li>High up, where there is no friction, wind blows along the isobars (<strong>geostrophic wind</strong>).</li>
+</ul>
+<p><strong>Jet streams</strong></p>
+<ul>
+<li>Narrow, fast rivers of westerly wind near the top of the troposphere, in <strong>both hemispheres</strong>.</li>
+<li>The two main ones are the subtropical (about 30°) and the polar-front jet (about 60°). Their waves are called <strong>Rossby waves</strong>.</li>
+<li>Over India: the <strong>subtropical westerly jet</strong> steers western disturbances in winter and moves north of the Himalayas around June. The <strong>tropical easterly jet</strong> blows over the peninsula in summer.</li>
+<li>When the polar vortex weakens, the jet bends and very cold air spills into Europe and North America.</li>
+</ul>
+<p><strong>Local winds</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Wind</th>
+<th>Place</th>
+<th>Nature</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Loo</td>
+<td>North India</td>
+<td>Hot, dry</td>
+</tr>
+<tr>
+<td>Chinook</td>
+<td>Rockies, North America</td>
+<td>Warm, dry; melts snow</td>
+</tr>
+<tr>
+<td>Foehn</td>
+<td>Alps</td>
+<td>Warm, dry; helps grapes ripen</td>
+</tr>
+<tr>
+<td>Sirocco</td>
+<td>Sahara to Italy</td>
+<td>Hot, dusty; red rain</td>
+</tr>
+<tr>
+<td>Harmattan</td>
+<td>Sahara to West Africa</td>
+<td>Dry, dusty; "the doctor"</td>
+</tr>
+<tr>
+<td>Mistral</td>
+<td>Rhône valley, France</td>
+<td>Cold</td>
+</tr>
+<tr>
+<td>Bora</td>
+<td>Adriatic coast</td>
+<td>Cold</td>
+</tr>
+<tr>
+<td>Santa Ana</td>
+<td>California</td>
+<td>Hot, dry; spreads fires</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Sea breeze</strong> by day, <strong>land breeze</strong> by night. <strong>Valley breeze</strong> by day (up the slope), <strong>mountain breeze</strong> by night (down the slope).</li>
+</ul>
+<p><strong>Two kinds of cyclone</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Tropical</th>
+<th>Extra-tropical (temperate)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Where</td>
+<td>5° to 30°, over warm sea</td>
+<td>35° to 65°, over land and sea</td>
+</tr>
+<tr>
+<td>Energy from</td>
+<td>Heat released when water vapour condenses</td>
+<td>Meeting of warm and cold air masses</td>
+</tr>
+<tr>
+<td>Fronts</td>
+<td>None</td>
+<td>Warm, cold and occluded fronts</td>
+</tr>
+<tr>
+<td>Moves</td>
+<td>East to west (with the trades)</td>
+<td>West to east (with the westerlies)</td>
+</tr>
+<tr>
+<td>Size and speed</td>
+<td>Smaller, very strong winds</td>
+<td>Larger, weaker winds</td>
+</tr>
+<tr>
+<td>Dies</td>
+<td>On land, when its moisture supply is cut</td>
+<td>When the front closes</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What a tropical cyclone needs</strong></p>
+<ul>
+<li>A large sea surface warmer than <strong>27°C</strong>, Coriolis force (so none within about 5° of the equator), little change of wind with height, a weak low already present, and outflow at the top.</li>
+<li>They are rare in the South Atlantic and the south-east Pacific, where the sea is cool.</li>
+</ul>
+<p><strong>The eye</strong></p>
+<ul>
+<li><strong>Only strong cyclones develop a clear eye.</strong> Air sinks there, so it is calm and <strong>warmer than its surroundings</strong>, with the lowest pressure.</li>
+<li>The worst wind and rain are in the <strong>eyewall</strong> around it.</li>
+</ul>
+<p><strong>Names</strong>: hurricane (Atlantic and north-east Pacific), typhoon (north-west Pacific), cyclone (Indian Ocean). In the north Indian Ocean the IMD in New Delhi picks names from a list given by <strong>13 countries</strong>. The Bay of Bengal has about four times as many as the Arabian Sea.</p>
+<p><strong>Fujiwhara effect</strong>: two nearby cyclones circle each other. <strong>Tornado</strong>: a small, violent funnel over land, most common in the central USA. <strong>Anticyclone</strong>: a high-pressure system with clear, calm weather.</p>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>2020: jet streams exist in both hemispheres; only some cyclones develop an eye; the eye is warmer, not cooler. 2024: Coriolis force grows with wind speed and is absent at the equator.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 6: दाब, पवनें और चक्रवात</h2>
+<p>हवा उच्च दाब से निम्न दाब की ओर चलती है। पृथ्वी का घूमना उसका रास्ता मोड़ देता है। दोनों मिलकर वे पवनें बनाते हैं जो वर्षा लाती और महासागरों को चलाती हैं।</p>
+<p><strong>दाब पेटियाँ और ग्रहीय पवनें</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>पेटी</th>
+<th>अक्षांश</th>
+<th>हवा</th>
+<th>यहाँ शुरू होने या मिलने वाली पवनें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>विषुवतीय निम्न (डोलड्रम)</td>
+<td>5° उत्तर से 5° दक्षिण</td>
+<td>ऊपर उठती है</td>
+<td>व्यापारिक पवनें मिलती हैं: <strong>ITCZ</strong></td>
+</tr>
+<tr>
+<td>उपोष्ण उच्च (अश्व अक्षांश)</td>
+<td>लगभग 30°</td>
+<td>नीचे उतरती है, शुष्क</td>
+<td>व्यापारिक पवनें भूमध्य रेखा की ओर, पछुआ ध्रुवों की ओर</td>
+</tr>
+<tr>
+<td>उपध्रुवीय निम्न</td>
+<td>लगभग 60°</td>
+<td>ऊपर उठती है</td>
+<td>पछुआ और ध्रुवीय पूर्वी पवनें मिलती हैं</td>
+</tr>
+<tr>
+<td>ध्रुवीय उच्च</td>
+<td>90°</td>
+<td>नीचे उतरती है, ठंडी</td>
+<td>ध्रुवीय पूर्वी पवनें</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>पेटियाँ हमारी गर्मी में उत्तर और सर्दी में दक्षिण खिसकती हैं। भूमध्यसागरीय और सवाना जलवायु तथा मानसून इसी खिसकने पर निर्भर हैं।</li>
+<li><strong>कोशिकाएँ</strong>: हैडली (0° से 30°), फ़ेरेल (30° से 60°), ध्रुवीय (60° से 90°)।</li>
+<li>पछुआ पवनें दक्षिण में सबसे तेज़ हैं, जहाँ उन्हें रोकने के लिए ज़मीन कम है: <strong>गरजती चालीसा</strong>, प्रचंड पचासा, चीखती साठा।</li>
+</ul>
+<p><strong>कोरिऑलिस बल</strong></p>
+<ul>
+<li>यह पृथ्वी के घूमने से आता है। यह पवन को <strong>उत्तरी गोलार्ध में दाईं ओर</strong> और <strong>दक्षिणी गोलार्ध में बाईं ओर</strong> मोड़ता है (फ़ेरेल का नियम)।</li>
+<li>यह <strong>पवन की गति के साथ</strong> और अक्षांश के साथ <strong>बढ़ता है</strong>: <strong>भूमध्य रेखा पर शून्य, ध्रुवों पर सबसे अधिक</strong>।</li>
+<li>यह पवन की दिशा बदलता है, गति नहीं।</li>
+<li>ऊँचाई पर, जहाँ घर्षण नहीं है, पवन समदाब रेखाओं के साथ चलती है (<strong>भूविक्षेपी पवन, geostrophic wind</strong>)।</li>
+</ul>
+<p><strong>जेट धाराएँ</strong></p>
+<ul>
+<li>क्षोभमंडल के ऊपरी भाग के पास पछुआ पवन की संकरी, तेज़ धाराएँ, <strong>दोनों गोलार्धों</strong> में।</li>
+<li>दो मुख्य हैं: उपोष्ण (लगभग 30°) और ध्रुवीय वाताग्र जेट (लगभग 60°)। इनकी लहरों को <strong>रॉस्बी तरंगें</strong> कहते हैं।</li>
+<li>भारत के ऊपर: <strong>उपोष्ण पछुआ जेट</strong> सर्दी में पश्चिमी विक्षोभों को लाता है और जून के आसपास हिमालय के उत्तर चला जाता है। गर्मी में प्रायद्वीप के ऊपर <strong>उष्णकटिबंधीय पूर्वी जेट</strong> चलता है।</li>
+<li>जब ध्रुवीय भँवर (polar vortex) कमज़ोर होता है, तो जेट मुड़ता है और बहुत ठंडी हवा यूरोप और उत्तरी अमेरिका में आ जाती है।</li>
+</ul>
+<p><strong>स्थानीय पवनें</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>पवन</th>
+<th>स्थान</th>
+<th>स्वभाव</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>लू</td>
+<td>उत्तर भारत</td>
+<td>गर्म, शुष्क</td>
+</tr>
+<tr>
+<td>चिनूक</td>
+<td>रॉकी, उत्तरी अमेरिका</td>
+<td>गर्म, शुष्क; बर्फ़ पिघलाती है</td>
+</tr>
+<tr>
+<td>फ़ॉन</td>
+<td>आल्प्स</td>
+<td>गर्म, शुष्क; अंगूर पकने में मदद</td>
+</tr>
+<tr>
+<td>सिरोको</td>
+<td>सहारा से इटली</td>
+<td>गर्म, धूल भरी; लाल वर्षा</td>
+</tr>
+<tr>
+<td>हरमट्टन</td>
+<td>सहारा से पश्चिम अफ़्रीका</td>
+<td>शुष्क, धूल भरी; "डॉक्टर"</td>
+</tr>
+<tr>
+<td>मिस्ट्रल</td>
+<td>रोन घाटी, फ़्रांस</td>
+<td>ठंडी</td>
+</tr>
+<tr>
+<td>बोरा</td>
+<td>एड्रियाटिक तट</td>
+<td>ठंडी</td>
+</tr>
+<tr>
+<td>सांता एना</td>
+<td>कैलिफ़ोर्निया</td>
+<td>गर्म, शुष्क; आग फैलाती है</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>दिन में <strong>समुद्र समीर</strong>, रात में <strong>स्थल समीर</strong>। दिन में <strong>घाटी समीर</strong> (ढाल पर ऊपर), रात में <strong>पर्वत समीर</strong> (ढाल पर नीचे)।</li>
+</ul>
+<p><strong>दो तरह के चक्रवात</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बिंदु</th>
+<th>उष्णकटिबंधीय</th>
+<th>बहिरूष्ण (शीतोष्ण)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>कहाँ</td>
+<td>5° से 30°, गर्म समुद्र पर</td>
+<td>35° से 65°, ज़मीन और समुद्र पर</td>
+</tr>
+<tr>
+<td>ऊर्जा किससे</td>
+<td>जलवाष्प के संघनन से निकली ऊष्मा</td>
+<td>गर्म और ठंडी वायुराशियों का मिलना</td>
+</tr>
+<tr>
+<td>वाताग्र</td>
+<td>नहीं</td>
+<td>उष्ण, शीत और अधिविष्ट वाताग्र</td>
+</tr>
+<tr>
+<td>चलता है</td>
+<td>पूर्व से पश्चिम (व्यापारिक पवनों के साथ)</td>
+<td>पश्चिम से पूर्व (पछुआ के साथ)</td>
+</tr>
+<tr>
+<td>आकार और गति</td>
+<td>छोटा, बहुत तेज़ पवनें</td>
+<td>बड़ा, कम तेज़ पवनें</td>
+</tr>
+<tr>
+<td>समाप्त</td>
+<td>ज़मीन पर, जब नमी मिलना बंद हो</td>
+<td>जब वाताग्र बंद हो जाए</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>उष्णकटिबंधीय चक्रवात को क्या चाहिए</strong></p>
+<ul>
+<li><strong>27°C</strong> से गर्म बड़ी समुद्री सतह, कोरिऑलिस बल (इसलिए भूमध्य रेखा के लगभग 5° के भीतर नहीं), ऊँचाई के साथ पवन में कम बदलाव, पहले से मौजूद हल्का निम्न दाब, और ऊपर हवा का बाहर जाना।</li>
+<li>दक्षिण अटलांटिक और दक्षिण-पूर्वी प्रशांत में ये बहुत कम बनते हैं, क्योंकि वहाँ समुद्र ठंडा है।</li>
+</ul>
+<p><strong>आँख</strong></p>
+<ul>
+<li><strong>केवल शक्तिशाली चक्रवातों में साफ़ आँख बनती है।</strong> वहाँ हवा नीचे उतरती है, इसलिए वह शांत और <strong>आसपास से गर्म</strong> होती है, और दाब सबसे कम होता है।</li>
+<li>सबसे तेज़ पवन और वर्षा उसके चारों ओर की <strong>आँख की दीवार (eyewall)</strong> में होती है।</li>
+</ul>
+<p><strong>नाम</strong>: हरिकेन (अटलांटिक और उत्तर-पूर्वी प्रशांत), टाइफ़ून (उत्तर-पश्चिमी प्रशांत), साइक्लोन (हिंद महासागर)। उत्तरी हिंद महासागर में नई दिल्ली का IMD <strong>13 देशों</strong> की दी सूची से नाम चुनता है। बंगाल की खाड़ी में अरब सागर से लगभग चार गुना अधिक चक्रवात बनते हैं।</p>
+<p><strong>फ़ुजीवारा प्रभाव</strong>: पास के दो चक्रवात एक-दूसरे के चारों ओर घूमते हैं। <strong>टॉरनेडो</strong>: ज़मीन पर छोटा, उग्र कीप जैसा बवंडर, मध्य अमेरिका (USA) में सबसे आम। <strong>प्रतिचक्रवात</strong>: साफ़, शांत मौसम वाला उच्च दाब तंत्र।</p>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>2020: जेट धाराएँ दोनों गोलार्धों में हैं; केवल कुछ चक्रवातों में आँख बनती है; आँख गर्म होती है, ठंडी नहीं। 2024: कोरिऑलिस बल पवन की गति के साथ बढ़ता है और भूमध्य रेखा पर नहीं होता।</p></div></div></section><div class="qz noprint" data-rk="detail-geography-physical#6"><a class="btn pri" href="geography-physical-ch06.html" data-tid="geography-physical-ch06"><span class="l-en">UPSC questions on this chapter (2)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (2)</span></a><a class="btn" href="geography-physical-ch06-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s6"><div class="l-en"><h2>Chapter 7: Clouds, rain, climates and biomes</h2>
+<p>Climate is the average weather of a place over about 30 years. If you can link a climate with its winds, its plants and its place on the map, you can answer most questions here.</p>
+<p><strong>From vapour to rain</strong></p>
+<ul>
+<li><strong>Absolute humidity</strong> is the weight of vapour in the air. <strong>Relative humidity</strong> is that amount as a share of the most the air can hold. Warming the air lowers relative humidity.</li>
+<li><strong>Dew point</strong>: the temperature at which air becomes full (saturated). Dew forms above 0°C, frost below 0°C.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Cloud</th>
+<th>Look</th>
+<th>Weather</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cirrus</td>
+<td>High, thin, feathery</td>
+<td>Fair, change coming</td>
+</tr>
+<tr>
+<td>Cumulus</td>
+<td>Cotton-like with a flat base</td>
+<td>Fair; can grow tall</td>
+</tr>
+<tr>
+<td>Stratus</td>
+<td>Low grey sheet</td>
+<td>Dull, drizzle</td>
+</tr>
+<tr>
+<td><strong>Cumulonimbus</strong></td>
+<td>Very tall, dark</td>
+<td>Thunder, hail, heavy rain</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Rain</th>
+<th>Cause</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Convectional</td>
+<td>Hot ground makes air rise</td>
+<td>Equator, most afternoons</td>
+</tr>
+<tr>
+<td>Orographic (relief)</td>
+<td>Mountains force air up; the far side is a <strong>rain shadow</strong></td>
+<td>Western Ghats, Khasi Hills</td>
+</tr>
+<tr>
+<td>Cyclonic or frontal</td>
+<td>Warm air rises over cold</td>
+<td>North-west Europe; winter rain in Punjab</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The main climates (with Köppen's letters)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Climate</th>
+<th>Where</th>
+<th>Key features</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tropical rainforest (Af)</td>
+<td>Amazon, Congo, Indonesia</td>
+<td>27°C all year, rain every month</td>
+</tr>
+<tr>
+<td>Monsoon (Am)</td>
+<td>South and South-east Asia</td>
+<td>Heavy summer rain, dry winter</td>
+</tr>
+<tr>
+<td>Savannah (Aw)</td>
+<td>Africa on both sides of the rainforest, Brazil, north Australia</td>
+<td>Hot; wet summer, long dry season</td>
+</tr>
+<tr>
+<td>Hot desert (BWh)</td>
+<td>West coasts at 15° to 30°: Sahara, Atacama, Namib, Kalahari</td>
+<td>Sinking air and cold currents; under 25 cm of rain</td>
+</tr>
+<tr>
+<td>Mediterranean (Cs)</td>
+<td>Around the Mediterranean, California, central Chile, Cape Town, south-west Australia</td>
+<td><strong>Dry summer, wet winter</strong>; olives, grapes, citrus</td>
+</tr>
+<tr>
+<td><strong>Marine west coast (Cfb)</strong></td>
+<td>North-west Europe, west coast of Canada, south Chile, New Zealand, Tasmania</td>
+<td><strong>Small daily and yearly range; rain all year, 50 to 250 cm</strong></td>
+</tr>
+<tr>
+<td>Temperate grassland (BSk)</td>
+<td>Inside continents</td>
+<td>Hot summer, cold winter, little rain</td>
+</tr>
+<tr>
+<td>Taiga (Dfc)</td>
+<td>Siberia, Canada</td>
+<td>Long, very cold winter; conifers</td>
+</tr>
+<tr>
+<td>Tundra (ET)</td>
+<td>Arctic coasts</td>
+<td>Warmest month below 10°C; permafrost</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Tropical rainforest</strong></p>
+<ul>
+<li><strong>Three to five layers of trees</strong>, with <strong>climbers</strong> and <strong>epiphytes</strong> (plants such as orchids that sit on others) reaching for light.</li>
+<li>Heat and damp make fallen leaves <strong>rot faster than in any other biome</strong>, so the ground is almost bare.</li>
+<li><strong>The soil is poor.</strong> Nutrients are held in the plants, and heavy rain washes the rest away (<strong>leaching</strong>). Once cleared, land gives crops for only a few years. People therefore practise shifting cultivation.</li>
+<li>Hard woods such as mahogany, ebony and rosewood; many kinds of trees mixed together, which makes logging difficult.</li>
+</ul>
+<p><strong>Savannah</strong></p>
+<ul>
+<li>Tall grass with scattered trees such as acacia and baobab. Large grazing herds and their hunters.</li>
+<li>Trees are held back by <strong>fire, grazing animals and seasonal rainfall</strong>. UPSC did not accept burrowing animals and soil as main reasons.</li>
+<li>Names: <strong>Llanos</strong> (Venezuela, Colombia), <strong>Campos</strong> (Brazil).</li>
+</ul>
+<p><strong>Names of temperate grasslands</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Place</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prairie</td>
+<td>North America</td>
+</tr>
+<tr>
+<td>Pampas</td>
+<td>Argentina, Uruguay</td>
+</tr>
+<tr>
+<td>Steppe</td>
+<td>Ukraine to Central Asia</td>
+</tr>
+<tr>
+<td>Veld</td>
+<td>South Africa</td>
+</tr>
+<tr>
+<td>Downs</td>
+<td>Australia</td>
+</tr>
+<tr>
+<td>Canterbury Plains</td>
+<td>New Zealand</td>
+</tr>
+<tr>
+<td>Puszta</td>
+<td>Hungary</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Shifting cultivation has many names</strong></p>
+<p><em>Jhum</em> (north-east India), <em>Podu</em> (Andhra Pradesh, Odisha), <em>Bewar</em> or <em>Dahiya</em> (Madhya Pradesh), <em>Kumari</em> (Western Ghats), <em>Milpa</em> (Mexico, Central America), <em>Ladang</em> (Indonesia, Malaysia), <em>Roca</em> (Brazil), <em>Chena</em> (Sri Lanka), <em>Ray</em> (Vietnam).</p>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>A description without the name: "leaf litter decomposes faster than in any other biome" (rainforest), "low range of temperature, rain all year" (marine west coast). Know that rainforest soil is poor, and what keeps trees out of the savannah.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 7: बादल, वर्षा, जलवायु और बायोम</h2>
+<p>जलवायु किसी स्थान का लगभग 30 साल का औसत मौसम है। यदि आप जलवायु को उसकी पवनों, पौधों और नक़्शे पर जगह से जोड़ सकें, तो यहाँ के अधिकांश प्रश्न हल हो जाते हैं।</p>
+<p><strong>वाष्प से वर्षा तक</strong></p>
+<ul>
+<li><strong>निरपेक्ष आर्द्रता</strong> हवा में वाष्प का भार है। <strong>सापेक्ष आर्द्रता</strong> यह है कि हवा जितनी वाष्प रख सकती है उसका कितना भाग मौजूद है। हवा गर्म होने पर सापेक्ष आर्द्रता घटती है।</li>
+<li><strong>ओसांक (dew point)</strong>: वह तापमान जिस पर हवा भर जाती है (संतृप्त)। 0°C से ऊपर ओस और नीचे पाला बनता है।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बादल</th>
+<th>रूप</th>
+<th>मौसम</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>पक्षाभ</td>
+<td>ऊँचे, पतले, पंख जैसे</td>
+<td>साफ़, बदलाव आने वाला</td>
+</tr>
+<tr>
+<td>कपासी</td>
+<td>सपाट आधार वाले रुई जैसे</td>
+<td>साफ़; ऊँचे बढ़ सकते हैं</td>
+</tr>
+<tr>
+<td>स्तरी</td>
+<td>नीची धूसर चादर</td>
+<td>फीका, फुहार</td>
+</tr>
+<tr>
+<td><strong>कपासी-वर्षी</strong></td>
+<td>बहुत ऊँचे, काले</td>
+<td>गरज, ओले, भारी वर्षा</td>
+</tr>
+</tbody>
+</table></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>वर्षा</th>
+<th>कारण</th>
+<th>कहाँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>संवहनीय</td>
+<td>गर्म ज़मीन से हवा ऊपर उठती है</td>
+<td>भूमध्य रेखा, अधिकांश दोपहर</td>
+</tr>
+<tr>
+<td>पर्वतीय</td>
+<td>पर्वत हवा को ऊपर उठाते हैं; दूसरी ओर <strong>वृष्टि छाया</strong></td>
+<td>पश्चिमी घाट, खासी पहाड़ियाँ</td>
+</tr>
+<tr>
+<td>चक्रवाती या वाताग्री</td>
+<td>गर्म हवा ठंडी हवा पर चढ़ती है</td>
+<td>उत्तर-पश्चिम यूरोप; पंजाब की सर्दी की वर्षा</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>मुख्य जलवायु (कोपेन के अक्षरों के साथ)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>जलवायु</th>
+<th>कहाँ</th>
+<th>मुख्य बातें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>उष्णकटिबंधीय वर्षावन (Af)</td>
+<td>अमेज़न, कांगो, इंडोनेशिया</td>
+<td>साल भर 27°C, हर महीने वर्षा</td>
+</tr>
+<tr>
+<td>मानसूनी (Am)</td>
+<td>दक्षिण और दक्षिण-पूर्व एशिया</td>
+<td>गर्मी में भारी वर्षा, सूखी सर्दी</td>
+</tr>
+<tr>
+<td>सवाना (Aw)</td>
+<td>वर्षावन के दोनों ओर अफ़्रीका, ब्राज़ील, उत्तरी ऑस्ट्रेलिया</td>
+<td>गर्म; वर्षा वाली गर्मी, लंबा सूखा मौसम</td>
+</tr>
+<tr>
+<td>उष्ण मरुस्थल (BWh)</td>
+<td>15° से 30° पर पश्चिमी तट: सहारा, अटाकामा, नामिब, कालाहारी</td>
+<td>नीचे उतरती हवा और ठंडी धाराएँ; 25 सेमी से कम वर्षा</td>
+</tr>
+<tr>
+<td>भूमध्यसागरीय (Cs)</td>
+<td>भूमध्य सागर के चारों ओर, कैलिफ़ोर्निया, मध्य चिली, केप टाउन, दक्षिण-पश्चिम ऑस्ट्रेलिया</td>
+<td><strong>सूखी गर्मी, वर्षा वाली सर्दी</strong>; जैतून, अंगूर, खट्टे फल</td>
+</tr>
+<tr>
+<td><strong>पश्चिमी तट समुद्री (Cfb)</strong></td>
+<td>उत्तर-पश्चिम यूरोप, कनाडा का पश्चिमी तट, दक्षिण चिली, न्यूज़ीलैंड, तस्मानिया</td>
+<td><strong>दिन और साल का तापांतर कम; साल भर वर्षा, 50 से 250 सेमी</strong></td>
+</tr>
+<tr>
+<td>शीतोष्ण घास के मैदान (BSk)</td>
+<td>महाद्वीपों के भीतर</td>
+<td>गर्म गर्मी, ठंडी सर्दी, कम वर्षा</td>
+</tr>
+<tr>
+<td>टैगा (Dfc)</td>
+<td>साइबेरिया, कनाडा</td>
+<td>लंबी, बहुत ठंडी सर्दी; शंकुधारी</td>
+</tr>
+<tr>
+<td>टुंड्रा (ET)</td>
+<td>आर्कटिक तट</td>
+<td>सबसे गर्म महीना 10°C से कम; पर्माफ़्रॉस्ट</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>उष्णकटिबंधीय वर्षावन</strong></p>
+<ul>
+<li><strong>पेड़ों की तीन से पाँच परतें</strong>, साथ में <strong>आरोही लताएँ</strong> और <strong>अधिपादप (epiphytes)</strong> (ऑर्किड जैसे पौधे जो दूसरों पर बैठते हैं), जो रोशनी तक पहुँचते हैं।</li>
+<li>गर्मी और नमी से गिरे पत्ते <strong>किसी भी दूसरे बायोम से जल्दी सड़ते हैं</strong>, इसलिए ज़मीन लगभग ख़ाली रहती है।</li>
+<li><strong>मिट्टी अनुपजाऊ है।</strong> पोषक तत्व पौधों में रहते हैं, और बाकी को भारी वर्षा बहा ले जाती है (<strong>निक्षालन, leaching</strong>)। साफ़ करने के बाद ज़मीन कुछ ही साल फ़सल देती है। इसलिए लोग झूम खेती करते हैं।</li>
+<li>महोगनी, आबनूस और रोज़वुड जैसी कठोर लकड़ी; कई तरह के पेड़ मिले-जुले, जिससे लकड़ी काटना कठिन होता है।</li>
+</ul>
+<p><strong>सवाना</strong></p>
+<ul>
+<li>ऊँची घास, बीच-बीच में बबूल और बाओबाब जैसे पेड़। चरने वाले बड़े झुंड और उनके शिकारी।</li>
+<li>पेड़ों को <strong>आग, चरने वाले जीव और मौसमी वर्षा</strong> रोकते हैं। UPSC ने बिल खोदने वाले जीवों और मिट्टी को मुख्य कारण नहीं माना।</li>
+<li>नाम: <strong>लानोस</strong> (वेनेज़ुएला, कोलंबिया), <strong>कैंपोस</strong> (ब्राज़ील)।</li>
+</ul>
+<p><strong>शीतोष्ण घास के मैदानों के नाम</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>नाम</th>
+<th>स्थान</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>प्रेयरी</td>
+<td>उत्तरी अमेरिका</td>
+</tr>
+<tr>
+<td>पंपास</td>
+<td>अर्जेंटीना, उरुग्वे</td>
+</tr>
+<tr>
+<td>स्टेपी</td>
+<td>यूक्रेन से मध्य एशिया</td>
+</tr>
+<tr>
+<td>वेल्ड</td>
+<td>दक्षिण अफ़्रीका</td>
+</tr>
+<tr>
+<td>डाउंस</td>
+<td>ऑस्ट्रेलिया</td>
+</tr>
+<tr>
+<td>कैंटरबरी मैदान</td>
+<td>न्यूज़ीलैंड</td>
+</tr>
+<tr>
+<td>पुस्ज़ता</td>
+<td>हंगरी</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>झूम खेती के कई नाम</strong></p>
+<p><em>झूम</em> (पूर्वोत्तर भारत), <em>पोडू</em> (आंध्र प्रदेश, ओडिशा), <em>बेवर</em> या <em>दहिया</em> (मध्य प्रदेश), <em>कुमारी</em> (पश्चिमी घाट), <em>मिल्पा</em> (मेक्सिको, मध्य अमेरिका), <em>लदांग</em> (इंडोनेशिया, मलेशिया), <em>रोका</em> (ब्राज़ील), <em>चेना</em> (श्रीलंका), <em>रे</em> (वियतनाम)।</p>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>नाम के बिना वर्णन: "पत्तियाँ किसी भी दूसरे बायोम से जल्दी सड़ती हैं" (वर्षावन), "तापांतर कम, साल भर वर्षा" (पश्चिमी तट समुद्री)। जानें कि वर्षावन की मिट्टी अनुपजाऊ है, और सवाना में पेड़ों को क्या रोकता है।</p></div></div></section><div class="qz noprint" data-rk="detail-geography-physical#7"><a class="btn pri" href="geography-physical-ch07.html" data-tid="geography-physical-ch07"><span class="l-en">UPSC questions on this chapter (4)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (4)</span></a><a class="btn" href="geography-physical-ch07-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s7"><div class="l-en"><h2>Chapter 8: The oceans</h2>
+<p>Seas cover about 71% of the Earth and hold 97% of its water. They store heat, move it around and decide where rain falls, including on India.</p>
+<p><strong>Where the water is</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Store</th>
+<th>Share</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Oceans</td>
+<td>About 97% of all water</td>
+</tr>
+<tr>
+<td>Ice caps and glaciers</td>
+<td>About 69% of fresh water</td>
+</tr>
+<tr>
+<td>Groundwater</td>
+<td>About 30% of fresh water</td>
+</tr>
+<tr>
+<td>Rivers and lakes</td>
+<td>Well under 1% of fresh water</td>
+</tr>
+</tbody>
+</table></div>
+<p>So <strong>ice holds more than groundwater, and groundwater holds far more than rivers and lakes</strong>.</p>
+<p><strong>The sea floor</strong></p>
+<div class="flow"><span class="st">Continental shelf (shallow, up to about 200 m)</span><span class="ar" aria-hidden="true">›</span><span class="st">Slope</span><span class="ar" aria-hidden="true">›</span><span class="st">Rise</span><span class="ar" aria-hidden="true">›</span><span class="st">Abyssal plain</span><span class="ar" aria-hidden="true">›</span><span class="st">Trench</span></div>
+<ul>
+<li>The <strong>shelf</strong> has most of the fish and offshore oil. It is very narrow off Chile and very wide off Siberia.</li>
+<li><strong>Mid-ocean ridges</strong> form the longest mountain chain on Earth. A <strong>guyot</strong> is a flat-topped undersea mountain; a <strong>seamount</strong> has a pointed top.</li>
+<li>Deepest point: Challenger Deep in the <strong>Mariana Trench</strong>, about 11 km.</li>
+<li>By area: Pacific, Atlantic, Indian, Southern, Arctic.</li>
+</ul>
+<p><strong>Temperature and salt</strong></p>
+<ul>
+<li>Warm water lies on top. Below it the <strong>thermocline</strong> is a layer where temperature falls quickly. Deep water is just above freezing.</li>
+<li>Average <strong>salinity</strong> is about <strong>35 grams per kilogram</strong>. It rises with evaporation and falls with rain, rivers and melting ice.</li>
+<li>Highest among open seas: the Red Sea and the Persian Gulf. Lowest: the Baltic. The <strong>Bay of Bengal is less salty than the Arabian Sea</strong> because of its large rivers.</li>
+</ul>
+<p><strong>Currents</strong></p>
+<ul>
+<li>They are driven by winds, heat, differences in salt and the Coriolis force. Large circles (<strong>gyres</strong>) turn clockwise in the north and anticlockwise in the south.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Ocean</th>
+<th>Warm</th>
+<th>Cold</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>North Atlantic</td>
+<td>Gulf Stream, North Atlantic Drift</td>
+<td>Labrador, Canary</td>
+</tr>
+<tr>
+<td>South Atlantic</td>
+<td>Brazil</td>
+<td>Benguela, Falkland</td>
+</tr>
+<tr>
+<td>North Pacific</td>
+<td>Kuroshio, Alaska</td>
+<td>Oyashio, California</td>
+</tr>
+<tr>
+<td>South Pacific</td>
+<td>East Australian</td>
+<td>Humboldt (Peru)</td>
+</tr>
+<tr>
+<td>Indian</td>
+<td>Agulhas, Mozambique</td>
+<td>West Australian</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Tropics</strong>: trade winds push warm water west, so the <strong>western side of the ocean is warmer</strong> and cold water rises on the eastern side (<strong>upwelling</strong>, as off Peru).</li>
+<li><strong>Temperate zone</strong>: westerlies push warm water east, so the <strong>eastern side is warmer</strong>. This is why Norway's ports are free of ice while Labrador freezes.</li>
+<li><strong>Where warm and cold currents meet</strong>: fog and rich fishing, as off Newfoundland and Japan. <strong>Cold currents beside a coast</strong> help make deserts: Atacama, Namib.</li>
+<li>In the <strong>north Indian Ocean</strong> currents reverse with the monsoon. This happens nowhere else on this scale.</li>
+</ul>
+<p><strong>El Niño and its relatives</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Event</th>
+<th>What happens</th>
+<th>Effect on India</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>El Niño</strong></td>
+<td>Trade winds weaken; warm water moves to the central and eastern Pacific</td>
+<td>Often a weak monsoon</td>
+</tr>
+<tr>
+<td><strong>La Niña</strong></td>
+<td>Trades strengthen; the east becomes cooler</td>
+<td>Often a good monsoon</td>
+</tr>
+<tr>
+<td><strong>Southern Oscillation</strong></td>
+<td>Pressure see-saw between Tahiti and Darwin</td>
+<td>Measures the air part of ENSO</td>
+</tr>
+<tr>
+<td><strong>Indian Ocean Dipole, positive</strong></td>
+<td>West Indian Ocean warmer than the east</td>
+<td>Often helps the monsoon</td>
+</tr>
+<tr>
+<td><strong>Madden–Julian Oscillation</strong></td>
+<td>A band of cloud and rain moving east round the tropics in 30 to 60 days</td>
+<td>Active and break spells</td>
+</tr>
+</tbody>
+</table></div>
+<p>In 2026 an El Niño developed and India's June to September rain was 87% of the average. In December 2026 the United States weather service called the event very strong.</p>
+<p><strong>Tides</strong></p>
+<ul>
+<li>Caused by the pull of the Moon, and less by the Sun. Most coasts have two high tides a day, about 12 hours 25 minutes apart.</li>
+<li><strong>Spring tides</strong> (largest) at new and full moon, when Sun, Moon and Earth are in line. <strong>Neap tides</strong> (smallest) at the half moons.</li>
+<li>The highest range is in the <strong>Bay of Fundy</strong>, Canada. In India it is in the <strong>Gulf of Khambhat</strong>.</li>
+<li><strong>Tidal bore</strong>: a wall of water that runs up a river, as in the Hooghly.</li>
+</ul>
+<p><strong>Corals</strong></p>
+<ul>
+<li>Tiny animals that live with algae. They need warm (about 20°C or more), clear, shallow, salty water.</li>
+<li>Types: <strong>fringing</strong> (along the shore), <strong>barrier</strong> (Great Barrier Reef), <strong>atoll</strong> (ring around a lagoon, as in Lakshadweep).</li>
+<li>When the sea is too hot, corals throw out the algae and turn white (<strong>bleaching</strong>). A fourth worldwide bleaching event was confirmed in 2024.</li>
+</ul>
+<p><strong>Who owns the sea? (UNCLOS, 1982)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Zone</th>
+<th>Distance from the baseline</th>
+<th>Rights</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Territorial sea</td>
+<td>12 nautical miles</td>
+<td>Full control; foreign ships may pass innocently</td>
+</tr>
+<tr>
+<td>Contiguous zone</td>
+<td>24</td>
+<td>Customs, tax, immigration</td>
+</tr>
+<tr>
+<td><strong>Exclusive economic zone</strong></td>
+<td>200</td>
+<td>Fish, oil, energy</td>
+</tr>
+<tr>
+<td>Continental shelf</td>
+<td>Up to 350</td>
+<td>Minerals on and under the sea bed</td>
+</tr>
+<tr>
+<td>High seas and "the Area"</td>
+<td>Beyond</td>
+<td>Open to all; sea-bed minerals are the common heritage of mankind</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Licences to explore minerals on the international sea bed come from the International Seabed Authority</strong> in Kingston, Jamaica. The Global Ocean Commission was only an advisory group.</li>
+<li><strong>India has exploration contracts</strong>: polymetallic nodules in the Central Indian Ocean Basin, and sulphides on ridges, the latest (September 2025) for the Carlsberg Ridge.</li>
+<li>Minerals: <strong>manganese nodules</strong> (manganese, nickel, cobalt, copper), sulphides around hot vents, cobalt crusts and <strong>rare earths in deep-sea mud</strong>.</li>
+<li>The <strong>High Seas Treaty (BBNJ)</strong> has been in force since 17 January 2026.</li>
+<li>India's <strong>Deep Ocean Mission</strong> (2021) is building the crewed submersible <em>Matsya 6000</em>.</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Which side of an ocean is warmer and why (2021), where the Earth's water is stored (2021), and which body gives sea-bed licences (2021). The El Niño and IOD questions sit in the India chapter on the monsoon.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 8: महासागर</h2>
+<p>समुद्र पृथ्वी के लगभग 71% भाग को ढकते हैं और उसका 97% पानी रखते हैं। वे ऊष्मा जमा करते हैं, उसे इधर-उधर ले जाते हैं और तय करते हैं कि वर्षा कहाँ होगी, भारत में भी।</p>
+<p><strong>पानी कहाँ है</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>भंडार</th>
+<th>हिस्सा</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>महासागर</td>
+<td>कुल पानी का लगभग 97%</td>
+</tr>
+<tr>
+<td>हिम टोपियाँ और हिमनद</td>
+<td>मीठे पानी का लगभग 69%</td>
+</tr>
+<tr>
+<td>भूजल</td>
+<td>मीठे पानी का लगभग 30%</td>
+</tr>
+<tr>
+<td>नदियाँ और झीलें</td>
+<td>मीठे पानी के 1% से बहुत कम</td>
+</tr>
+</tbody>
+</table></div>
+<p>इसलिए <strong>बर्फ़ में भूजल से अधिक पानी है, और भूजल में नदियों व झीलों से कहीं अधिक</strong>।</p>
+<p><strong>समुद्र तल</strong></p>
+<div class="flow"><span class="st">महाद्वीपीय मग्नतट (उथला, लगभग 200 मी तक)</span><span class="ar" aria-hidden="true">›</span><span class="st">ढाल</span><span class="ar" aria-hidden="true">›</span><span class="st">उत्थान</span><span class="ar" aria-hidden="true">›</span><span class="st">नितल मैदान</span><span class="ar" aria-hidden="true">›</span><span class="st">गर्त</span></div>
+<ul>
+<li><strong>मग्नतट</strong> पर अधिकांश मछलियाँ और समुद्री तेल हैं। यह चिली के पास बहुत संकरा और साइबेरिया के पास बहुत चौड़ा है।</li>
+<li><strong>मध्य-महासागरीय कटक</strong> पृथ्वी की सबसे लंबी पर्वत शृंखला है। <strong>गायो (guyot)</strong> सपाट शिखर वाला समुद्री पर्वत है; <strong>समुद्री टीला (seamount)</strong> नुकीले शिखर वाला।</li>
+<li>सबसे गहरा बिंदु: <strong>मारियाना गर्त</strong> का चैलेंजर डीप, लगभग 11 किमी।</li>
+<li>क्षेत्रफल के क्रम से: प्रशांत, अटलांटिक, हिंद, दक्षिणी, आर्कटिक।</li>
+</ul>
+<p><strong>तापमान और नमक</strong></p>
+<ul>
+<li>गर्म पानी ऊपर रहता है। उसके नीचे <strong>ताप प्रवणता परत (thermocline)</strong> में तापमान तेज़ी से गिरता है। गहरा पानी जमाव बिंदु से थोड़ा ही ऊपर होता है।</li>
+<li>औसत <strong>लवणता</strong> लगभग <strong>35 ग्राम प्रति किलोग्राम</strong> है। यह वाष्पीकरण से बढ़ती है और वर्षा, नदियों व पिघलती बर्फ़ से घटती है।</li>
+<li>खुले समुद्रों में सबसे अधिक: लाल सागर और फ़ारस की खाड़ी। सबसे कम: बाल्टिक। बड़ी नदियों के कारण <strong>बंगाल की खाड़ी अरब सागर से कम खारी है</strong>।</li>
+</ul>
+<p><strong>धाराएँ</strong></p>
+<ul>
+<li>इन्हें पवनें, ऊष्मा, नमक का अंतर और कोरिऑलिस बल चलाते हैं। बड़े चक्र (<strong>gyres</strong>) उत्तर में घड़ी की दिशा में और दक्षिण में उल्टी दिशा में घूमते हैं।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>महासागर</th>
+<th>गर्म</th>
+<th>ठंडी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>उत्तरी अटलांटिक</td>
+<td>गल्फ़ स्ट्रीम, उत्तरी अटलांटिक ड्रिफ़्ट</td>
+<td>लैब्राडोर, कैनरी</td>
+</tr>
+<tr>
+<td>दक्षिणी अटलांटिक</td>
+<td>ब्राज़ील</td>
+<td>बेंगुएला, फ़ॉकलैंड</td>
+</tr>
+<tr>
+<td>उत्तरी प्रशांत</td>
+<td>कुरोशियो, अलास्का</td>
+<td>ओयाशियो, कैलिफ़ोर्निया</td>
+</tr>
+<tr>
+<td>दक्षिणी प्रशांत</td>
+<td>पूर्वी ऑस्ट्रेलियाई</td>
+<td>हम्बोल्ट (पेरू)</td>
+</tr>
+<tr>
+<td>हिंद</td>
+<td>अगुलहास, मोज़ाम्बिक</td>
+<td>पश्चिमी ऑस्ट्रेलियाई</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>उष्णकटिबंध</strong>: व्यापारिक पवनें गर्म पानी को पश्चिम की ओर धकेलती हैं, इसलिए <strong>महासागर का पश्चिमी भाग अधिक गर्म</strong> होता है और पूर्वी भाग में ठंडा पानी ऊपर आता है (<strong>उत्स्रवण, upwelling</strong>, जैसे पेरू के पास)।</li>
+<li><strong>शीतोष्ण क्षेत्र</strong>: पछुआ पवनें गर्म पानी को पूर्व की ओर धकेलती हैं, इसलिए <strong>पूर्वी भाग अधिक गर्म</strong> होता है। इसीलिए नॉर्वे के बंदरगाह बर्फ़ से मुक्त रहते हैं जबकि लैब्राडोर जम जाता है।</li>
+<li><strong>जहाँ गर्म और ठंडी धाराएँ मिलती हैं</strong>: कोहरा और भरपूर मछलियाँ, जैसे न्यूफ़ाउंडलैंड और जापान के पास। <strong>तट के साथ ठंडी धाराएँ</strong> मरुस्थल बनाने में मदद करती हैं: अटाकामा, नामिब।</li>
+<li><strong>उत्तरी हिंद महासागर</strong> में धाराएँ मानसून के साथ उलट जाती हैं। इस पैमाने पर ऐसा और कहीं नहीं होता।</li>
+</ul>
+<p><strong>एल नीनो और उसके साथी</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>घटना</th>
+<th>क्या होता है</th>
+<th>भारत पर असर</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>एल नीनो</strong></td>
+<td>व्यापारिक पवनें कमज़ोर; गर्म पानी मध्य और पूर्वी प्रशांत में</td>
+<td>अक्सर कमज़ोर मानसून</td>
+</tr>
+<tr>
+<td><strong>ला नीना</strong></td>
+<td>व्यापारिक पवनें तेज़; पूर्वी भाग ठंडा</td>
+<td>अक्सर अच्छा मानसून</td>
+</tr>
+<tr>
+<td><strong>दक्षिणी दोलन (Southern Oscillation)</strong></td>
+<td>ताहिती और डार्विन के बीच दाब का झूला</td>
+<td>ENSO का वायु वाला भाग मापता है</td>
+</tr>
+<tr>
+<td><strong>हिंद महासागर द्विध्रुव, धनात्मक</strong></td>
+<td>पश्चिमी हिंद महासागर पूर्वी से गर्म</td>
+<td>अक्सर मानसून में मदद</td>
+</tr>
+<tr>
+<td><strong>मैडेन–जूलियन दोलन</strong></td>
+<td>बादल और वर्षा की पट्टी 30 से 60 दिन में उष्णकटिबंध का चक्कर पूर्व की ओर लगाती है</td>
+<td>सक्रिय और विराम के दौर</td>
+</tr>
+</tbody>
+</table></div>
+<p>2026 में एल नीनो बना और भारत में जून से सितंबर की वर्षा औसत की 87% रही। दिसंबर 2026 में अमेरिका की मौसम सेवा ने इसे बहुत शक्तिशाली बताया।</p>
+<p><strong>ज्वार</strong></p>
+<ul>
+<li>चंद्रमा के, और कम मात्रा में सूर्य के, खिंचाव से बनते हैं। अधिकांश तटों पर दिन में दो उच्च ज्वार आते हैं, लगभग 12 घंटे 25 मिनट के अंतर पर।</li>
+<li><strong>दीर्घ ज्वार</strong> (सबसे बड़े) अमावस्या और पूर्णिमा को, जब सूर्य, चंद्रमा और पृथ्वी एक रेखा में हों। <strong>लघु ज्वार</strong> (सबसे छोटे) अर्धचंद्र पर।</li>
+<li>सबसे अधिक अंतर कनाडा की <strong>फ़ंडी की खाड़ी</strong> में है। भारत में <strong>खंभात की खाड़ी</strong> में।</li>
+<li><strong>ज्वारीय भित्ति (tidal bore)</strong>: नदी में ऊपर की ओर दौड़ती पानी की दीवार, जैसे हुगली में।</li>
+</ul>
+<p><strong>प्रवाल</strong></p>
+<ul>
+<li>शैवाल के साथ रहने वाले छोटे जीव। इन्हें गर्म (लगभग 20°C या अधिक), साफ़, उथला, खारा पानी चाहिए।</li>
+<li>प्रकार: <strong>तटीय</strong> (किनारे के साथ), <strong>अवरोधक</strong> (ग्रेट बैरियर रीफ़), <strong>एटॉल</strong> (लैगून के चारों ओर छल्ला, जैसे लक्षद्वीप)।</li>
+<li>समुद्र बहुत गर्म हो तो प्रवाल शैवाल को बाहर निकाल देते हैं और सफ़ेद हो जाते हैं (<strong>विरंजन</strong>)। चौथी विश्वव्यापी विरंजन घटना की पुष्टि 2024 में हुई।</li>
+</ul>
+<p><strong>समुद्र किसका है? (UNCLOS, 1982)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>क्षेत्र</th>
+<th>आधार रेखा से दूरी</th>
+<th>अधिकार</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>प्रादेशिक समुद्र</td>
+<td>12 समुद्री मील</td>
+<td>पूरा नियंत्रण; विदेशी जहाज़ शांतिपूर्ण ढंग से गुज़र सकते हैं</td>
+</tr>
+<tr>
+<td>संलग्न क्षेत्र</td>
+<td>24</td>
+<td>सीमा शुल्क, कर, आप्रवास</td>
+</tr>
+<tr>
+<td><strong>अनन्य आर्थिक क्षेत्र</strong></td>
+<td>200</td>
+<td>मछली, तेल, ऊर्जा</td>
+</tr>
+<tr>
+<td>महाद्वीपीय मग्नतट</td>
+<td>350 तक</td>
+<td>समुद्र तल पर और उसके नीचे के खनिज</td>
+</tr>
+<tr>
+<td>खुला समुद्र और "क्षेत्र (the Area)"</td>
+<td>इससे आगे</td>
+<td>सबके लिए खुला; समुद्र तल के खनिज मानव जाति की साझी विरासत हैं</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>अंतरराष्ट्रीय समुद्र तल पर खनिज खोजने के लाइसेंस</strong> किंग्स्टन, जमैका की <strong>अंतरराष्ट्रीय समुद्र तल प्राधिकरण (International Seabed Authority) देता है</strong>। ग्लोबल ओशन कमीशन केवल सलाह देने वाला समूह था।</li>
+<li><strong>भारत के पास खोज के अनुबंध हैं</strong>: मध्य हिंद महासागर बेसिन में बहुधात्विक पिंड, और कटकों पर सल्फ़ाइड, जिनमें सबसे नया (सितंबर 2025) कार्ल्सबर्ग कटक के लिए है।</li>
+<li>खनिज: <strong>मैंगनीज़ पिंड</strong> (मैंगनीज़, निकेल, कोबाल्ट, ताँबा), गर्म छिद्रों के आसपास सल्फ़ाइड, कोबाल्ट की परत और <strong>गहरे समुद्र के कीचड़ में दुर्लभ मृदा</strong>।</li>
+<li><strong>खुला समुद्र संधि (BBNJ)</strong> 17 जनवरी 2026 से लागू है।</li>
+<li>भारत का <strong>डीप ओशन मिशन</strong> (2021) मानव सहित पनडुब्बी <em>मत्स्य 6000</em> बना रहा है।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>महासागर का कौन-सा भाग गर्म है और क्यों (2021), पृथ्वी का पानी कहाँ जमा है (2021), और समुद्र तल के लाइसेंस कौन देता है (2021)। एल नीनो और IOD के प्रश्न भारत के मानसून वाले अध्याय में हैं।</p></div></div></section><div class="qz noprint" data-rk="detail-geography-physical#8"><a class="btn pri" href="geography-physical-ch08.html" data-tid="geography-physical-ch08"><span class="l-en">UPSC questions on this chapter (3)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (3)</span></a><a class="btn" href="geography-physical-ch08-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s8"><div class="l-en"><h2>Chapter 9: World map I: seas, straits, Europe and Asia</h2>
+<p>UPSC asks two to four map questions a year, most about places in the news. Learn which countries touch each sea, which strait joins what, and which region is in which country.</p>
+<p><strong>Seas and the countries on them</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Sea</th>
+<th>Countries on its shore</th>
+<th>Often wrongly added</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mediterranean</strong></td>
+<td>Spain, France, Italy, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro, Albania, Greece, Türkiye, <strong>Syria, Lebanon</strong>, Israel, Palestine (Gaza), Egypt, Libya, Tunisia, Algeria, <strong>Morocco</strong>; also Monaco, Malta, Cyprus</td>
+<td>Portugal, <strong>Jordan, Iraq</strong>, Serbia</td>
+</tr>
+<tr>
+<td><strong>Black Sea</strong></td>
+<td>Türkiye, Bulgaria, Romania, Ukraine, Russia, Georgia</td>
+<td><strong>Croatia</strong>, Moldova, Armenia</td>
+</tr>
+<tr>
+<td><strong>Caspian Sea</strong></td>
+<td>Russia, <strong>Kazakhstan</strong>, Turkmenistan, Iran, Azerbaijan</td>
+<td>Uzbekistan, Georgia</td>
+</tr>
+<tr>
+<td><strong>Red Sea</strong></td>
+<td>Egypt, Sudan, Eritrea, Djibouti (at the mouth), Yemen, Saudi Arabia; Israel and Jordan on the Gulf of Aqaba</td>
+<td><strong>Syria</strong>, Ethiopia, Oman</td>
+</tr>
+<tr>
+<td><strong>North Sea</strong></td>
+<td>United Kingdom, <strong>Norway</strong>, Denmark, <strong>Germany</strong>, Netherlands, Belgium, France</td>
+<td><strong>Finland, Russia</strong>, Ireland</td>
+</tr>
+<tr>
+<td>Baltic Sea</td>
+<td>Denmark, Germany, Poland, Russia, Lithuania, Latvia, Estonia, Finland, Sweden</td>
+<td>Norway, Belarus</td>
+</tr>
+<tr>
+<td>Adriatic Sea</td>
+<td>Italy, Slovenia, Croatia, Bosnia and Herzegovina, Montenegro, <strong>Albania</strong></td>
+<td>Greece, Serbia</td>
+</tr>
+<tr>
+<td>Persian Gulf</td>
+<td>Iran, Iraq, Kuwait, Saudi Arabia, <strong>Bahrain, Qatar</strong>, UAE</td>
+<td>Yemen, Jordan</td>
+</tr>
+<tr>
+<td>South China Sea</td>
+<td>China, Taiwan, Philippines, Malaysia, Brunei, Indonesia, Vietnam</td>
+<td>Japan, Myanmar</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>The Red Sea gets very little rain and no permanent river flows into it.</strong> Water comes in through the Bab el-Mandeb. It is widening as Africa and Arabia move apart.</li>
+</ul>
+<p><strong>Straits and canals</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Passage</th>
+<th>Joins</th>
+<th>Between</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Hormuz</strong></td>
+<td>Persian Gulf and Gulf of Oman</td>
+<td>Iran and Oman (Musandam)</td>
+</tr>
+<tr>
+<td><strong>Bab el-Mandeb</strong></td>
+<td>Red Sea and Gulf of Aden</td>
+<td>Yemen and Djibouti, Eritrea</td>
+</tr>
+<tr>
+<td>Malacca</td>
+<td>Andaman Sea and South China Sea</td>
+<td>Malaysia and Indonesia</td>
+</tr>
+<tr>
+<td>Sunda</td>
+<td>Java Sea and Indian Ocean</td>
+<td>Java and Sumatra</td>
+</tr>
+<tr>
+<td>Lombok</td>
+<td>Bali Sea and Indian Ocean</td>
+<td>Bali and Lombok</td>
+</tr>
+<tr>
+<td>Bosporus</td>
+<td>Black Sea and Sea of Marmara</td>
+<td>European and Asian Türkiye</td>
+</tr>
+<tr>
+<td>Dardanelles</td>
+<td>Sea of Marmara and Aegean Sea</td>
+<td>European and Asian Türkiye</td>
+</tr>
+<tr>
+<td>Kerch</td>
+<td>Black Sea and Sea of Azov</td>
+<td>Crimea and Russia</td>
+</tr>
+<tr>
+<td>Gibraltar</td>
+<td>Mediterranean and Atlantic</td>
+<td>Spain and Morocco</td>
+</tr>
+<tr>
+<td>Dover</td>
+<td>North Sea and English Channel</td>
+<td>England and France</td>
+</tr>
+<tr>
+<td>Bering</td>
+<td>Arctic and Pacific</td>
+<td>Russia and Alaska</td>
+</tr>
+<tr>
+<td>Suez Canal (1869)</td>
+<td>Mediterranean and Red Sea</td>
+<td>Egypt; no locks</td>
+</tr>
+<tr>
+<td>Panama Canal (1914)</td>
+<td>Atlantic and Pacific</td>
+<td>Panama; locks; passes through Gatún Lake</td>
+</tr>
+<tr>
+<td>Kiel Canal</td>
+<td>North Sea and Baltic</td>
+<td>Germany</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Ships from Bahrain, Qatar, Kuwait and Iraq must cross the Strait of Hormuz.</strong> Saudi Arabia, the UAE, Oman and Iran also have coasts outside the Persian Gulf.</li>
+<li><strong>Sumed pipeline</strong>: from Ain Sukhna on the Gulf of Suez to Sidi Kerir near Alexandria. It joins the Red Sea to the Mediterranean, so Gulf oil can reach Europe even in tankers too large for the canal.</li>
+</ul>
+<p><strong>Who borders whom</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Country</th>
+<th>Land neighbours</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Afghanistan</strong></td>
+<td>Pakistan, Iran, <strong>Turkmenistan, Uzbekistan, Tajikistan</strong>, China; India too, by its own maps</td>
+</tr>
+<tr>
+<td><strong>Ukraine</strong></td>
+<td>Russia, Belarus, Poland, Slovakia, <strong>Hungary, Romania</strong>, Moldova</td>
+</tr>
+<tr>
+<td>Israel</td>
+<td>Lebanon, Syria, Jordan, Egypt; the West Bank and Gaza</td>
+</tr>
+<tr>
+<td>Iran</td>
+<td>Iraq, Türkiye, Armenia, Azerbaijan, Turkmenistan, Afghanistan, Pakistan</td>
+</tr>
+<tr>
+<td>Myanmar</td>
+<td>India, Bangladesh, China, Laos, Thailand</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Kyrgyzstan and Kazakhstan do not touch Afghanistan.</strong></li>
+<li><strong>Longest border in the world: Canada and the USA</strong>, about 8,890 km. Next, Kazakhstan and Russia. India's longest is with Bangladesh.</li>
+<li>Landlocked in Asia: the five Central Asian states, Afghanistan, Nepal, Bhutan, Laos, Mongolia, Armenia, Azerbaijan. <strong>Double landlocked</strong>: Uzbekistan and Liechtenstein.</li>
+</ul>
+<p><strong>Names for regions</strong></p>
+<ul>
+<li><strong>Levant</strong>: the eastern shore of the Mediterranean (Syria, Lebanon, Israel, Palestine, Jordan).</li>
+<li><strong>Maghreb</strong>: north-west Africa. <strong>Horn of Africa</strong>: Somalia, Ethiopia, Eritrea, Djibouti. <strong>Sahel</strong>: the dry belt south of the Sahara.</li>
+<li><strong>Scandinavia</strong>: Norway, Sweden, Denmark. <strong>Baltic States</strong>: Estonia, Latvia, Lithuania. <strong>Balkans</strong>: south-east Europe. <strong>Benelux</strong>: Belgium, Netherlands, Luxembourg.</li>
+<li><strong>Caucasus</strong>: Georgia, Armenia, Azerbaijan, and the south of Russia.</li>
+</ul>
+<p><strong>Places in the news and where they are</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Country</th>
+<th>Place</th>
+<th>Country</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Aleppo</strong>, Idlib</td>
+<td>Syria</td>
+<td><strong>Kirkuk, Mosul</strong></td>
+<td>Iraq</td>
+</tr>
+<tr>
+<td><strong>Mazar-i-Sharif</strong></td>
+<td>Afghanistan</td>
+<td>Rafah, Khan Younis</td>
+<td>Gaza</td>
+</tr>
+<tr>
+<td>Crimea, Donbas</td>
+<td>Ukraine (held by Russia in whole or part)</td>
+<td>Kaliningrad</td>
+<td>Russia, cut off from the rest</td>
+</tr>
+<tr>
+<td><strong>Catalonia, Mallorca</strong></td>
+<td>Spain</td>
+<td><strong>Normandy, Corsica</strong></td>
+<td>France</td>
+</tr>
+<tr>
+<td><strong>Sardinia, Sicily</strong></td>
+<td>Italy</td>
+<td><strong>Anatolia</strong></td>
+<td>Türkiye</td>
+</tr>
+<tr>
+<td><strong>Mindanao</strong></td>
+<td>Philippines</td>
+<td>Rakhine</td>
+<td>Myanmar</td>
+</tr>
+<tr>
+<td>Nagorno-Karabakh</td>
+<td>Azerbaijan</td>
+<td>Transnistria</td>
+<td>Moldova</td>
+</tr>
+<tr>
+<td><strong>Oromia, Amhara, Tigray</strong></td>
+<td>Ethiopia</td>
+<td><strong>Cabo Delgado</strong></td>
+<td>Mozambique</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Rivers and where they end</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>River</th>
+<th>Flows into</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Mekong</strong></td>
+<td>South China Sea</td>
+<td>China, Myanmar, Laos, Thailand, Cambodia, Vietnam</td>
+</tr>
+<tr>
+<td>Irrawaddy, Salween</td>
+<td>Andaman Sea</td>
+<td>Myanmar</td>
+</tr>
+<tr>
+<td>Yangtze</td>
+<td>East China Sea</td>
+<td>Asia's longest; Three Gorges Dam</td>
+</tr>
+<tr>
+<td>Tigris and Euphrates</td>
+<td>Persian Gulf</td>
+<td>Türkiye, Syria, Iraq</td>
+</tr>
+<tr>
+<td>Amu Darya, Syr Darya</td>
+<td>Aral Sea</td>
+<td>Mostly used up by cotton fields</td>
+</tr>
+<tr>
+<td><strong>Volga</strong></td>
+<td>Caspian Sea</td>
+<td>Europe's longest</td>
+</tr>
+<tr>
+<td>Danube</td>
+<td>Black Sea</td>
+<td>Ten countries, four capitals</td>
+</tr>
+<tr>
+<td><strong>Thames</strong>, Rhine</td>
+<td>North Sea</td>
+<td>London; Rotterdam</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Great Nicobar is closest to Sumatra</strong>, about 150 km away, closer than the Indian mainland. The Six Degree Channel (Great Channel) lies between them.</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Pairs of place and country with one or two swapped, "which of these countries border the sea", and "ships from which countries must cross the strait". Follow the news with a map open: Kirkuk, Cabo Delgado and Oromia all came from headlines.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 9: विश्व मानचित्र I: समुद्र, जलडमरूमध्य, यूरोप और एशिया</h2>
+<p>UPSC हर साल दो से चार मानचित्र प्रश्न पूछता है, अधिकतर समाचार में आए स्थानों पर। सीखें कि किस समुद्र पर कौन-से देश हैं, कौन-सा जलडमरूमध्य किसे जोड़ता है, और कौन-सा क्षेत्र किस देश में है।</p>
+<p><strong>समुद्र और उनके किनारे के देश</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>समुद्र</th>
+<th>किनारे के देश</th>
+<th>अक्सर ग़लत जोड़े जाते हैं</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>भूमध्य सागर</strong></td>
+<td>स्पेन, फ़्रांस, इटली, स्लोवेनिया, क्रोएशिया, बोस्निया और हर्ज़ेगोविना, मोंटेनेग्रो, अल्बानिया, ग्रीस, तुर्किये, <strong>सीरिया, लेबनान</strong>, इज़राइल, फ़िलिस्तीन (गाज़ा), मिस्र, लीबिया, ट्यूनीशिया, अल्जीरिया, <strong>मोरक्को</strong>; साथ में मोनाको, माल्टा, साइप्रस</td>
+<td>पुर्तगाल, <strong>जॉर्डन, इराक</strong>, सर्बिया</td>
+</tr>
+<tr>
+<td><strong>काला सागर</strong></td>
+<td>तुर्किये, बुल्गारिया, रोमानिया, यूक्रेन, रूस, जॉर्जिया</td>
+<td><strong>क्रोएशिया</strong>, मोल्दोवा, आर्मेनिया</td>
+</tr>
+<tr>
+<td><strong>कैस्पियन सागर</strong></td>
+<td>रूस, <strong>कज़ाख़स्तान</strong>, तुर्कमेनिस्तान, ईरान, अज़रबैजान</td>
+<td>उज़्बेकिस्तान, जॉर्जिया</td>
+</tr>
+<tr>
+<td><strong>लाल सागर</strong></td>
+<td>मिस्र, सूडान, इरिट्रिया, जिबूती (मुहाने पर), यमन, सऊदी अरब; अक़ाबा की खाड़ी पर इज़राइल और जॉर्डन</td>
+<td><strong>सीरिया</strong>, इथियोपिया, ओमान</td>
+</tr>
+<tr>
+<td><strong>उत्तरी सागर</strong></td>
+<td>यूनाइटेड किंगडम, <strong>नॉर्वे</strong>, डेनमार्क, <strong>जर्मनी</strong>, नीदरलैंड, बेल्जियम, फ़्रांस</td>
+<td><strong>फ़िनलैंड, रूस</strong>, आयरलैंड</td>
+</tr>
+<tr>
+<td>बाल्टिक सागर</td>
+<td>डेनमार्क, जर्मनी, पोलैंड, रूस, लिथुआनिया, लातविया, एस्टोनिया, फ़िनलैंड, स्वीडन</td>
+<td>नॉर्वे, बेलारूस</td>
+</tr>
+<tr>
+<td>एड्रियाटिक सागर</td>
+<td>इटली, स्लोवेनिया, क्रोएशिया, बोस्निया और हर्ज़ेगोविना, मोंटेनेग्रो, <strong>अल्बानिया</strong></td>
+<td>ग्रीस, सर्बिया</td>
+</tr>
+<tr>
+<td>फ़ारस की खाड़ी</td>
+<td>ईरान, इराक, कुवैत, सऊदी अरब, <strong>बहरीन, क़तर</strong>, UAE</td>
+<td>यमन, जॉर्डन</td>
+</tr>
+<tr>
+<td>दक्षिण चीन सागर</td>
+<td>चीन, ताइवान, फ़िलिपींस, मलेशिया, ब्रुनेई, इंडोनेशिया, वियतनाम</td>
+<td>जापान, म्यांमार</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>लाल सागर में बहुत कम वर्षा होती है और कोई स्थायी नदी नहीं गिरती।</strong> पानी बाब-अल-मंदेब से आता है। अफ़्रीका और अरब के दूर होने से यह चौड़ा हो रहा है।</li>
+</ul>
+<p><strong>जलडमरूमध्य और नहरें</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>मार्ग</th>
+<th>जोड़ता है</th>
+<th>किनके बीच</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>होर्मुज़</strong></td>
+<td>फ़ारस की खाड़ी और ओमान की खाड़ी</td>
+<td>ईरान और ओमान (मुसंदम)</td>
+</tr>
+<tr>
+<td><strong>बाब-अल-मंदेब</strong></td>
+<td>लाल सागर और अदन की खाड़ी</td>
+<td>यमन और जिबूती, इरिट्रिया</td>
+</tr>
+<tr>
+<td>मलक्का</td>
+<td>अंडमान सागर और दक्षिण चीन सागर</td>
+<td>मलेशिया और इंडोनेशिया</td>
+</tr>
+<tr>
+<td>सुंडा</td>
+<td>जावा सागर और हिंद महासागर</td>
+<td>जावा और सुमात्रा</td>
+</tr>
+<tr>
+<td>लोम्बोक</td>
+<td>बाली सागर और हिंद महासागर</td>
+<td>बाली और लोम्बोक</td>
+</tr>
+<tr>
+<td>बोस्पोरस</td>
+<td>काला सागर और मरमरा सागर</td>
+<td>यूरोपीय और एशियाई तुर्किये</td>
+</tr>
+<tr>
+<td>डार्डनेल्स</td>
+<td>मरमरा सागर और एजियन सागर</td>
+<td>यूरोपीय और एशियाई तुर्किये</td>
+</tr>
+<tr>
+<td>कर्च</td>
+<td>काला सागर और अज़ोव सागर</td>
+<td>क्रीमिया और रूस</td>
+</tr>
+<tr>
+<td>जिब्राल्टर</td>
+<td>भूमध्य सागर और अटलांटिक</td>
+<td>स्पेन और मोरक्को</td>
+</tr>
+<tr>
+<td>डोवर</td>
+<td>उत्तरी सागर और इंग्लिश चैनल</td>
+<td>इंग्लैंड और फ़्रांस</td>
+</tr>
+<tr>
+<td>बेरिंग</td>
+<td>आर्कटिक और प्रशांत</td>
+<td>रूस और अलास्का</td>
+</tr>
+<tr>
+<td>स्वेज़ नहर (1869)</td>
+<td>भूमध्य सागर और लाल सागर</td>
+<td>मिस्र; लॉक नहीं</td>
+</tr>
+<tr>
+<td>पनामा नहर (1914)</td>
+<td>अटलांटिक और प्रशांत</td>
+<td>पनामा; लॉक हैं; गातुन झील से गुज़रती है</td>
+</tr>
+<tr>
+<td>कील नहर</td>
+<td>उत्तरी सागर और बाल्टिक</td>
+<td>जर्मनी</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>बहरीन, क़तर, कुवैत और इराक के जहाज़ों को होर्मुज़ जलडमरूमध्य पार करना ही पड़ता है।</strong> सऊदी अरब, UAE, ओमान और ईरान के तट फ़ारस की खाड़ी के बाहर भी हैं।</li>
+<li><strong>सुमेद (Sumed) पाइपलाइन</strong>: स्वेज़ की खाड़ी के ऐन सुख़ना से अलेक्ज़ेंड्रिया के पास सिदी करीर तक। यह लाल सागर को भूमध्य सागर से जोड़ती है, इसलिए खाड़ी का तेल नहर के लिए बहुत बड़े टैंकरों से भी यूरोप पहुँच सकता है।</li>
+</ul>
+<p><strong>किसकी सीमा किससे</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>देश</th>
+<th>स्थल पड़ोसी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>अफ़ग़ानिस्तान</strong></td>
+<td>पाकिस्तान, ईरान, <strong>तुर्कमेनिस्तान, उज़्बेकिस्तान, ताजिकिस्तान</strong>, चीन; भारत के नक़्शे के अनुसार भारत भी</td>
+</tr>
+<tr>
+<td><strong>यूक्रेन</strong></td>
+<td>रूस, बेलारूस, पोलैंड, स्लोवाकिया, <strong>हंगरी, रोमानिया</strong>, मोल्दोवा</td>
+</tr>
+<tr>
+<td>इज़राइल</td>
+<td>लेबनान, सीरिया, जॉर्डन, मिस्र; वेस्ट बैंक और गाज़ा</td>
+</tr>
+<tr>
+<td>ईरान</td>
+<td>इराक, तुर्किये, आर्मेनिया, अज़रबैजान, तुर्कमेनिस्तान, अफ़ग़ानिस्तान, पाकिस्तान</td>
+</tr>
+<tr>
+<td>म्यांमार</td>
+<td>भारत, बांग्लादेश, चीन, लाओस, थाईलैंड</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>किर्गिज़स्तान और कज़ाख़स्तान की सीमा अफ़ग़ानिस्तान से नहीं लगती।</strong></li>
+<li><strong>विश्व की सबसे लंबी सीमा: कनाडा और अमेरिका</strong>, लगभग 8,890 किमी। फिर कज़ाख़स्तान और रूस। भारत की सबसे लंबी सीमा बांग्लादेश के साथ है।</li>
+<li>एशिया के स्थलरुद्ध देश: मध्य एशिया के पाँचों देश, अफ़ग़ानिस्तान, नेपाल, भूटान, लाओस, मंगोलिया, आर्मेनिया, अज़रबैजान। <strong>दोहरे स्थलरुद्ध</strong>: उज़्बेकिस्तान और लिकटेंस्टाइन।</li>
+</ul>
+<p><strong>क्षेत्रों के नाम</strong></p>
+<ul>
+<li><strong>लेवांत (Levant)</strong>: भूमध्य सागर का पूर्वी तट (सीरिया, लेबनान, इज़राइल, फ़िलिस्तीन, जॉर्डन)।</li>
+<li><strong>मग़रिब (Maghreb)</strong>: उत्तर-पश्चिम अफ़्रीका। <strong>हॉर्न ऑफ़ अफ़्रीका</strong>: सोमालिया, इथियोपिया, इरिट्रिया, जिबूती। <strong>साहेल</strong>: सहारा के दक्षिण की शुष्क पट्टी।</li>
+<li><strong>स्कैंडिनेविया</strong>: नॉर्वे, स्वीडन, डेनमार्क। <strong>बाल्टिक देश</strong>: एस्टोनिया, लातविया, लिथुआनिया। <strong>बाल्कन</strong>: दक्षिण-पूर्व यूरोप। <strong>बेनेलक्स</strong>: बेल्जियम, नीदरलैंड, लक्ज़मबर्ग।</li>
+<li><strong>कॉकेशस</strong>: जॉर्जिया, आर्मेनिया, अज़रबैजान, और रूस का दक्षिणी भाग।</li>
+</ul>
+<p><strong>समाचार में आए स्थान और उनके देश</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>स्थान</th>
+<th>देश</th>
+<th>स्थान</th>
+<th>देश</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>अलेप्पो</strong>, इदलिब</td>
+<td>सीरिया</td>
+<td><strong>किरकुक, मोसुल</strong></td>
+<td>इराक</td>
+</tr>
+<tr>
+<td><strong>मज़ार-ए-शरीफ़</strong></td>
+<td>अफ़ग़ानिस्तान</td>
+<td>रफ़ा, ख़ान यूनिस</td>
+<td>गाज़ा</td>
+</tr>
+<tr>
+<td>क्रीमिया, डोनबास</td>
+<td>यूक्रेन (पूरा या कुछ भाग रूस के क़ब्ज़े में)</td>
+<td>कैलिनिनग्राद</td>
+<td>रूस, बाकी देश से कटा हुआ</td>
+</tr>
+<tr>
+<td><strong>कैटेलोनिया, मायोर्का</strong></td>
+<td>स्पेन</td>
+<td><strong>नॉरमंडी, कोर्सिका</strong></td>
+<td>फ़्रांस</td>
+</tr>
+<tr>
+<td><strong>सार्डिनिया, सिसिली</strong></td>
+<td>इटली</td>
+<td><strong>अनातोलिया</strong></td>
+<td>तुर्किये</td>
+</tr>
+<tr>
+<td><strong>मिंडानाओ</strong></td>
+<td>फ़िलिपींस</td>
+<td>रखाइन</td>
+<td>म्यांमार</td>
+</tr>
+<tr>
+<td>नागोर्नो-काराबाख़</td>
+<td>अज़रबैजान</td>
+<td>ट्रांसनिस्ट्रिया</td>
+<td>मोल्दोवा</td>
+</tr>
+<tr>
+<td><strong>ओरोमिया, अमहारा, टिग्रे</strong></td>
+<td>इथियोपिया</td>
+<td><strong>काबो डेलगाडो</strong></td>
+<td>मोज़ाम्बिक</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>नदियाँ और वे कहाँ गिरती हैं</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>नदी</th>
+<th>किसमें गिरती है</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>मेकांग</strong></td>
+<td>दक्षिण चीन सागर</td>
+<td>चीन, म्यांमार, लाओस, थाईलैंड, कंबोडिया, वियतनाम</td>
+</tr>
+<tr>
+<td>इरावदी, सालवीन</td>
+<td>अंडमान सागर</td>
+<td>म्यांमार</td>
+</tr>
+<tr>
+<td>यांग्त्ज़ी</td>
+<td>पूर्वी चीन सागर</td>
+<td>एशिया की सबसे लंबी; थ्री गॉर्जेस बाँध</td>
+</tr>
+<tr>
+<td>दजला और फ़रात</td>
+<td>फ़ारस की खाड़ी</td>
+<td>तुर्किये, सीरिया, इराक</td>
+</tr>
+<tr>
+<td>आमू दरिया, सिर दरिया</td>
+<td>अरल सागर</td>
+<td>अधिकतर पानी कपास के खेतों में ख़त्म</td>
+</tr>
+<tr>
+<td><strong>वोल्गा</strong></td>
+<td>कैस्पियन सागर</td>
+<td>यूरोप की सबसे लंबी</td>
+</tr>
+<tr>
+<td>डेन्यूब</td>
+<td>काला सागर</td>
+<td>दस देश, चार राजधानियाँ</td>
+</tr>
+<tr>
+<td><strong>टेम्स</strong>, राइन</td>
+<td>उत्तरी सागर</td>
+<td>लंदन; रॉटरडैम</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>ग्रेट निकोबार सुमात्रा के सबसे पास है</strong>, लगभग 150 किमी दूर, भारत की मुख्य भूमि से भी पास। दोनों के बीच छह डिग्री चैनल (ग्रेट चैनल) है।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>स्थान और देश के जोड़े जिनमें एक-दो बदले हों, "इनमें से किन देशों का तट इस समुद्र पर है", और "किन देशों के जहाज़ों को जलडमरूमध्य पार करना होगा"। समाचार नक़्शा खोलकर पढ़ें: किरकुक, काबो डेलगाडो और ओरोमिया सब सुर्ख़ियों से आए।</p></div></div></section><div class="qz noprint" data-rk="detail-geography-physical#9"><a class="btn pri" href="geography-physical-ch09.html" data-tid="geography-physical-ch09"><span class="l-en">UPSC questions on this chapter (16)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (16)</span></a><a class="btn" href="geography-physical-ch09-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s9"><div class="l-en"><h2>Chapter 10: World map II: Africa, the Americas, lakes and lines</h2>
+<p>Lakes that are shrinking, basins that cross borders and the countries on the equator are all regular questions. This chapter puts them in tables.</p>
+<p><strong>Africa</strong></p>
+<ul>
+<li><strong>The Congo Basin</strong> rainforest spreads over <strong>Cameroon</strong>, the Central African Republic, the DR Congo, the Republic of the Congo, Equatorial Guinea and Gabon.</li>
+<li>The <strong>Congo River</strong> crosses the equator twice and is the world's deepest river.</li>
+<li>The <strong>Nile</strong>: the White Nile from Lake Victoria and the Blue Nile from Lake Tana (Ethiopia) meet at <strong>Khartoum</strong>. Ethiopia's Grand Renaissance Dam is on the Blue Nile.</li>
+<li>The <strong>Niger</strong> ends in the Gulf of Guinea, the <strong>Zambezi</strong> (Victoria Falls) in the Indian Ocean, and the <strong>Limpopo</strong> crosses the Tropic of Capricorn twice.</li>
+<li><strong>Great Rift Valley</strong>: from the Red Sea through Ethiopia, Kenya and Tanzania to Mozambique, with a line of deep lakes.</li>
+<li>Kilimanjaro (Tanzania) is Africa's highest peak. Atlas Mountains: Morocco, Algeria, Tunisia. Drakensberg: South Africa.</li>
+<li><strong>Countries that lie wholly inside another</strong>: Lesotho in South Africa, and in Europe, San Marino and Vatican City in Italy.</li>
+</ul>
+<p><strong>The Americas</strong></p>
+<ul>
+<li><strong>The Andes pass through seven countries</strong>: Venezuela, Colombia, Ecuador, Peru, Bolivia, Chile and Argentina. <strong>Not Brazil or Paraguay.</strong></li>
+<li>South America's landlocked countries: <strong>Bolivia and Paraguay</strong>.</li>
+<li><strong>Volcanoes of Ecuador</strong>: Tungurahua, Cotopaxi, Chimborazo.</li>
+<li><strong>Great Lakes</strong>: Superior, Michigan, Huron, Erie, Ontario. Only Michigan lies wholly in the USA. Niagara Falls is between Erie and Ontario.</li>
+<li>The Amazon carries more water than any other river. Angel Falls (Venezuela) is the highest waterfall.</li>
+<li><strong>Atacama</strong> (Chile) is the driest desert outside the polar regions. The cold Humboldt Current runs beside it.</li>
+</ul>
+<p><strong>Lakes UPSC likes</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Lake</th>
+<th>Where</th>
+<th>Why it matters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Aral Sea</strong></td>
+<td>Kazakhstan, Uzbekistan</td>
+<td><strong>Shrank after the 1960s</strong> when its rivers were turned to cotton</td>
+</tr>
+<tr>
+<td>Lake Chad</td>
+<td>Chad, Niger, Nigeria, Cameroon</td>
+<td>Shrank sharply since the 1960s</td>
+</tr>
+<tr>
+<td><strong>Lake Faguibine</strong></td>
+<td>Mali, West Africa</td>
+<td><strong>Dried up and turned to desert</strong> since the 1970s</td>
+</tr>
+<tr>
+<td><strong>Lake Turkana</strong></td>
+<td>Kenya, tip in Ethiopia</td>
+<td><strong>Largest desert lake; "Jade Sea"</strong>; World Heritage Site, in danger because of dams on the Omo</td>
+</tr>
+<tr>
+<td>Lake Victoria</td>
+<td>Uganda, Kenya, Tanzania</td>
+<td>Largest in Africa; <strong>the equator crosses it</strong></td>
+</tr>
+<tr>
+<td><strong>Lake Tanganyika</strong></td>
+<td>DR Congo, Tanzania, Burundi, Zambia</td>
+<td>Second deepest; <strong>south of the equator</strong></td>
+</tr>
+<tr>
+<td>Lake Baikal</td>
+<td>Russia</td>
+<td>Deepest; a fifth of the world's liquid fresh water on the surface</td>
+</tr>
+<tr>
+<td><strong>Tonlé Sap</strong></td>
+<td>Cambodia</td>
+<td>About 13°N; its river changes direction with the Mekong's floods</td>
+</tr>
+<tr>
+<td><strong>Patos Lagoon</strong></td>
+<td>Brazil</td>
+<td>About 31°S</td>
+</tr>
+<tr>
+<td>Lake Titicaca</td>
+<td>Peru, Bolivia</td>
+<td>High in the Andes</td>
+</tr>
+<tr>
+<td>Caspian Sea</td>
+<td>Five countries</td>
+<td>Largest enclosed water body</td>
+</tr>
+<tr>
+<td>Dead Sea</td>
+<td>Israel, Jordan, West Bank</td>
+<td>Lowest shore on land, very salty</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Lines on the map</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Countries it crosses</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Equator</strong></td>
+<td>Africa: Gabon, Republic of the Congo, DR Congo, Uganda, Kenya, Somalia, São Tomé and Príncipe. South America: Ecuador, Colombia, <strong>Brazil</strong>. Asia and Pacific: Indonesia, and the seas of Maldives and Kiribati</td>
+</tr>
+<tr>
+<td>Tropic of Cancer</td>
+<td>Mexico, Bahamas, Western Sahara, Mauritania, Mali, Algeria, Niger, Libya, Egypt, Saudi Arabia, UAE, Oman, <strong>India</strong>, Bangladesh, Myanmar, China, Taiwan</td>
+</tr>
+<tr>
+<td>Tropic of Capricorn</td>
+<td>Namibia, Botswana, South Africa, Mozambique, Madagascar, Australia, Chile, Argentina, Paraguay, <strong>Brazil</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Brazil</strong> is the only country crossed by both the equator and a tropic.</li>
+</ul>
+<p><strong>Deserts</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Desert</th>
+<th>Place</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sahara</td>
+<td>North Africa; the largest hot desert</td>
+</tr>
+<tr>
+<td>Kalahari</td>
+<td>Botswana, Namibia, South Africa</td>
+</tr>
+<tr>
+<td>Namib</td>
+<td>Coast of Namibia</td>
+</tr>
+<tr>
+<td>Gobi</td>
+<td>Mongolia, China (cold desert)</td>
+</tr>
+<tr>
+<td>Taklamakan</td>
+<td>Xinjiang, China</td>
+</tr>
+<tr>
+<td>Karakum</td>
+<td>Turkmenistan</td>
+</tr>
+<tr>
+<td>Kyzylkum</td>
+<td>Uzbekistan, Kazakhstan</td>
+</tr>
+<tr>
+<td>Rub' al-Khali</td>
+<td>Arabia; "the Empty Quarter"</td>
+</tr>
+<tr>
+<td>Patagonia</td>
+<td>Argentina (cold desert)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Peoples and places</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>People</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Inuit</td>
+<td>Arctic Canada, Greenland, Alaska</td>
+</tr>
+<tr>
+<td>Sami</td>
+<td>North Scandinavia, north-west Russia</td>
+</tr>
+<tr>
+<td>San (Bushmen)</td>
+<td>Kalahari</td>
+</tr>
+<tr>
+<td>Maasai</td>
+<td>Kenya, Tanzania</td>
+</tr>
+<tr>
+<td>Tuareg</td>
+<td>Sahara</td>
+</tr>
+<tr>
+<td>Pygmies</td>
+<td>Congo Basin</td>
+</tr>
+<tr>
+<td>Kurds</td>
+<td>Türkiye, Iraq, Iran, Syria</td>
+</tr>
+<tr>
+<td>Māori</td>
+<td>New Zealand</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>"Through how many of these does the equator pass?" (2025: none of Tanganyika, Tonlé Sap, Patos). "The Andes pass through how many?" (four of six). A lake described by its trouble: Aral, Faguibine, Turkana.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 10: विश्व मानचित्र II: अफ़्रीका, अमेरिका, झीलें और रेखाएँ</h2>
+<p>सिकुड़ती झीलें, कई देशों में फैले बेसिन और भूमध्य रेखा पर पड़ने वाले देश नियमित प्रश्न हैं। यह अध्याय उन्हें तालिकाओं में रखता है।</p>
+<p><strong>अफ़्रीका</strong></p>
+<ul>
+<li><strong>कांगो बेसिन</strong> का वर्षावन इन देशों में फैला है: <strong>कैमरून</strong>, मध्य अफ़्रीकी गणराज्य, कांगो लोकतांत्रिक गणराज्य (DR Congo), कांगो गणराज्य, इक्वेटोरियल गिनी और गैबॉन।</li>
+<li><strong>कांगो नदी</strong> भूमध्य रेखा को दो बार पार करती है और विश्व की सबसे गहरी नदी है।</li>
+<li><strong>नील</strong>: विक्टोरिया झील से श्वेत नील और ताना झील (इथियोपिया) से नीली नील <strong>ख़ार्तूम</strong> में मिलती हैं। इथियोपिया का ग्रैंड रेनेसां बाँध नीली नील पर है।</li>
+<li><strong>नाइजर</strong> गिनी की खाड़ी में, <strong>ज़ाम्बेज़ी</strong> (विक्टोरिया जलप्रपात) हिंद महासागर में गिरती है, और <strong>लिम्पोपो</strong> मकर रेखा को दो बार पार करती है।</li>
+<li><strong>महान भ्रंश घाटी</strong>: लाल सागर से इथियोपिया, केन्या और तंज़ानिया होते हुए मोज़ाम्बिक तक, गहरी झीलों की क़तार के साथ।</li>
+<li>किलिमंजारो (तंज़ानिया) अफ़्रीका की सबसे ऊँची चोटी है। एटलस पर्वत: मोरक्को, अल्जीरिया, ट्यूनीशिया। ड्रेकेन्सबर्ग: दक्षिण अफ़्रीका।</li>
+<li><strong>जो देश पूरी तरह दूसरे देश के भीतर हैं</strong>: दक्षिण अफ़्रीका में लेसोथो, और यूरोप में इटली के भीतर सैन मारिनो और वेटिकन सिटी।</li>
+</ul>
+<p><strong>उत्तर और दक्षिण अमेरिका</strong></p>
+<ul>
+<li><strong>एंडीज़ सात देशों से गुज़रता है</strong>: वेनेज़ुएला, कोलंबिया, इक्वाडोर, पेरू, बोलीविया, चिली और अर्जेंटीना। <strong>ब्राज़ील या पैराग्वे से नहीं।</strong></li>
+<li>दक्षिण अमेरिका के स्थलरुद्ध देश: <strong>बोलीविया और पैराग्वे</strong>।</li>
+<li><strong>इक्वाडोर के ज्वालामुखी</strong>: तुंगुराहुआ, कोटोपैक्सी, चिम्बोराज़ो।</li>
+<li><strong>महान झीलें</strong>: सुपीरियर, मिशिगन, ह्यूरन, ईरी, ओंटारियो। केवल मिशिगन पूरी तरह अमेरिका में है। नियाग्रा जलप्रपात ईरी और ओंटारियो के बीच है।</li>
+<li>अमेज़न किसी भी दूसरी नदी से अधिक पानी ले जाती है। एंजेल जलप्रपात (वेनेज़ुएला) सबसे ऊँचा है।</li>
+<li><strong>अटाकामा</strong> (चिली) ध्रुवीय क्षेत्रों के बाहर सबसे शुष्क मरुस्थल है। इसके साथ ठंडी हम्बोल्ट धारा बहती है।</li>
+</ul>
+<p><strong>UPSC की पसंदीदा झीलें</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>झील</th>
+<th>कहाँ</th>
+<th>क्यों महत्त्वपूर्ण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>अरल सागर</strong></td>
+<td>कज़ाख़स्तान, उज़्बेकिस्तान</td>
+<td>नदियाँ कपास की ओर मोड़ने से <strong>1960 के दशक के बाद सिकुड़ा</strong></td>
+</tr>
+<tr>
+<td>चाड झील</td>
+<td>चाड, नाइजर, नाइजीरिया, कैमरून</td>
+<td>1960 के दशक से तेज़ी से सिकुड़ी</td>
+</tr>
+<tr>
+<td><strong>फ़ागुइबीन झील</strong></td>
+<td>माली, पश्चिम अफ़्रीका</td>
+<td>1970 के दशक से <strong>सूखकर मरुस्थल बनी</strong></td>
+</tr>
+<tr>
+<td><strong>तुर्काना झील</strong></td>
+<td>केन्या, सिरा इथियोपिया में</td>
+<td><strong>सबसे बड़ी मरुस्थलीय झील; "जेड सी"</strong>; विश्व धरोहर स्थल, ओमो नदी के बाँधों से ख़तरे में</td>
+</tr>
+<tr>
+<td>विक्टोरिया झील</td>
+<td>युगांडा, केन्या, तंज़ानिया</td>
+<td>अफ़्रीका की सबसे बड़ी; <strong>भूमध्य रेखा इससे गुज़रती है</strong></td>
+</tr>
+<tr>
+<td><strong>तंगान्यिका झील</strong></td>
+<td>कांगो (DR), तंज़ानिया, बुरुंडी, ज़ाम्बिया</td>
+<td>दूसरी सबसे गहरी; <strong>भूमध्य रेखा के दक्षिण में</strong></td>
+</tr>
+<tr>
+<td>बैकाल झील</td>
+<td>रूस</td>
+<td>सबसे गहरी; सतह के तरल मीठे पानी का पाँचवाँ भाग</td>
+</tr>
+<tr>
+<td><strong>टोनले सैप</strong></td>
+<td>कंबोडिया</td>
+<td>लगभग 13° उत्तर; मेकांग की बाढ़ के साथ इसकी नदी की दिशा बदलती है</td>
+</tr>
+<tr>
+<td><strong>पातोस लैगून</strong></td>
+<td>ब्राज़ील</td>
+<td>लगभग 31° दक्षिण</td>
+</tr>
+<tr>
+<td>टिटिकाका झील</td>
+<td>पेरू, बोलीविया</td>
+<td>एंडीज़ में बहुत ऊँचाई पर</td>
+</tr>
+<tr>
+<td>कैस्पियन सागर</td>
+<td>पाँच देश</td>
+<td>सबसे बड़ा घिरा हुआ जलाशय</td>
+</tr>
+<tr>
+<td>मृत सागर</td>
+<td>इज़राइल, जॉर्डन, वेस्ट बैंक</td>
+<td>ज़मीन पर सबसे नीचा तट, बहुत खारा</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>नक़्शे की रेखाएँ</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>रेखा</th>
+<th>किन देशों से गुज़रती है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>भूमध्य रेखा</strong></td>
+<td>अफ़्रीका: गैबॉन, कांगो गणराज्य, DR कांगो, युगांडा, केन्या, सोमालिया, साओ टोमे और प्रिंसिपे। दक्षिण अमेरिका: इक्वाडोर, कोलंबिया, <strong>ब्राज़ील</strong>। एशिया और प्रशांत: इंडोनेशिया, तथा मालदीव और किरिबाती के समुद्र</td>
+</tr>
+<tr>
+<td>कर्क रेखा</td>
+<td>मेक्सिको, बहामास, पश्चिमी सहारा, मॉरिटानिया, माली, अल्जीरिया, नाइजर, लीबिया, मिस्र, सऊदी अरब, UAE, ओमान, <strong>भारत</strong>, बांग्लादेश, म्यांमार, चीन, ताइवान</td>
+</tr>
+<tr>
+<td>मकर रेखा</td>
+<td>नामीबिया, बोत्सवाना, दक्षिण अफ़्रीका, मोज़ाम्बिक, मेडागास्कर, ऑस्ट्रेलिया, चिली, अर्जेंटीना, पैराग्वे, <strong>ब्राज़ील</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>ब्राज़ील</strong> अकेला देश है जिससे भूमध्य रेखा और एक उष्णकटिबंधीय रेखा (मकर) दोनों गुज़रती हैं।</li>
+</ul>
+<p><strong>मरुस्थल</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>मरुस्थल</th>
+<th>स्थान</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सहारा</td>
+<td>उत्तरी अफ़्रीका; सबसे बड़ा उष्ण मरुस्थल</td>
+</tr>
+<tr>
+<td>कालाहारी</td>
+<td>बोत्सवाना, नामीबिया, दक्षिण अफ़्रीका</td>
+</tr>
+<tr>
+<td>नामिब</td>
+<td>नामीबिया का तट</td>
+</tr>
+<tr>
+<td>गोबी</td>
+<td>मंगोलिया, चीन (ठंडा मरुस्थल)</td>
+</tr>
+<tr>
+<td>तकलामकान</td>
+<td>शिनजियांग, चीन</td>
+</tr>
+<tr>
+<td>काराकुम</td>
+<td>तुर्कमेनिस्तान</td>
+</tr>
+<tr>
+<td>क़िज़िलकुम</td>
+<td>उज़्बेकिस्तान, कज़ाख़स्तान</td>
+</tr>
+<tr>
+<td>रुब-अल-ख़ाली</td>
+<td>अरब; "ख़ाली चौथाई"</td>
+</tr>
+<tr>
+<td>पैटागोनिया</td>
+<td>अर्जेंटीना (ठंडा मरुस्थल)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>लोग और स्थान</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>लोग</th>
+<th>कहाँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>इनुइट</td>
+<td>आर्कटिक कनाडा, ग्रीनलैंड, अलास्का</td>
+</tr>
+<tr>
+<td>सामी</td>
+<td>उत्तरी स्कैंडिनेविया, उत्तर-पश्चिम रूस</td>
+</tr>
+<tr>
+<td>सान (बुशमैन)</td>
+<td>कालाहारी</td>
+</tr>
+<tr>
+<td>मसाई</td>
+<td>केन्या, तंज़ानिया</td>
+</tr>
+<tr>
+<td>तुआरेग</td>
+<td>सहारा</td>
+</tr>
+<tr>
+<td>पिग्मी</td>
+<td>कांगो बेसिन</td>
+</tr>
+<tr>
+<td>कुर्द</td>
+<td>तुर्किये, इराक, ईरान, सीरिया</td>
+</tr>
+<tr>
+<td>माओरी</td>
+<td>न्यूज़ीलैंड</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>"भूमध्य रेखा इनमें से कितनों से गुज़रती है?" (2025: तंगान्यिका, टोनले सैप, पातोस में से कोई नहीं)। "एंडीज़ कितनों से गुज़रता है?" (छह में से चार)। झील का वर्णन उसकी समस्या से: अरल, फ़ागुइबीन, तुर्काना।</p></div></div></section><div class="qz noprint" data-rk="detail-geography-physical#10"><a class="btn pri" href="geography-physical-ch10.html" data-tid="geography-physical-ch10"><span class="l-en">UPSC questions on this chapter (6)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (6)</span></a><a class="btn" href="geography-physical-ch10-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s10"><div class="l-en"><h2>Chapter 11: World resources, population and economy</h2>
+<p>Learn who produces the most of what. Producer lists for battery metals, cocoa and ethanol have all been asked since 2023.</p>
+<p><strong>Minerals: the leading producer</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mineral</th>
+<th>Leader</th>
+<th>Notes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cobalt</strong></td>
+<td><strong>DR Congo</strong>, about three-fourths</td>
+<td>China refines most of it; used in batteries</td>
+</tr>
+<tr>
+<td><strong>Lithium</strong></td>
+<td>Australia (mined); <strong>Chile has the largest reserves</strong></td>
+<td>"Lithium Triangle": Chile, Argentina, Bolivia</td>
+</tr>
+<tr>
+<td><strong>Nickel</strong></td>
+<td><strong>Indonesia</strong></td>
+<td>Batteries, stainless steel</td>
+</tr>
+<tr>
+<td>Copper</td>
+<td>Chile</td>
+<td>Then DR Congo and Peru</td>
+</tr>
+<tr>
+<td>Rare earths</td>
+<td>China</td>
+<td>Also most of the refining; Myanmar and the USA also mine them</td>
+</tr>
+<tr>
+<td>Graphite, tungsten</td>
+<td>China</td>
+<td></td>
+</tr>
+<tr>
+<td>Platinum, chromium, manganese</td>
+<td>South Africa</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>Diamond</strong></td>
+<td>Russia by weight, <strong>Botswana</strong> among the top by value</td>
+<td></td>
+</tr>
+<tr>
+<td>Bauxite</td>
+<td>Guinea and Australia</td>
+<td></td>
+</tr>
+<tr>
+<td>Iron ore</td>
+<td>Australia</td>
+<td>Then Brazil</td>
+</tr>
+<tr>
+<td>Uranium</td>
+<td>Kazakhstan</td>
+<td></td>
+</tr>
+<tr>
+<td>Coal, gold</td>
+<td>China</td>
+<td></td>
+</tr>
+<tr>
+<td>Crude oil, natural gas</td>
+<td>USA</td>
+<td>Largest oil reserves: Venezuela</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Crops: the leading producers</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Crop</th>
+<th>Leaders</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cocoa</strong></td>
+<td><strong>Côte d'Ivoire and Ghana</strong></td>
+</tr>
+<tr>
+<td>Coffee</td>
+<td>Brazil, Vietnam</td>
+</tr>
+<tr>
+<td>Tea</td>
+<td>China, India</td>
+</tr>
+<tr>
+<td>Rice</td>
+<td>India, China</td>
+</tr>
+<tr>
+<td>Wheat</td>
+<td>China, India, Russia</td>
+</tr>
+<tr>
+<td>Maize</td>
+<td>USA, China</td>
+</tr>
+<tr>
+<td>Soya bean</td>
+<td>Brazil, USA</td>
+</tr>
+<tr>
+<td>Sugar cane</td>
+<td>Brazil, India</td>
+</tr>
+<tr>
+<td>Palm oil</td>
+<td>Indonesia, Malaysia</td>
+</tr>
+<tr>
+<td>Natural rubber</td>
+<td>Thailand, Indonesia</td>
+</tr>
+<tr>
+<td>Jute</td>
+<td>India, Bangladesh</td>
+</tr>
+<tr>
+<td>Olive oil</td>
+<td>Spain</td>
+</tr>
+<tr>
+<td><strong>Ethanol</strong></td>
+<td><strong>USA (from maize)</strong>, then <strong>Brazil (from sugar cane)</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The <strong>USA makes about half of the world's ethanol and Brazil about a quarter</strong>. India uses sugar cane products, maize and rice. The Global Biofuels Alliance was launched at the G20 summit in New Delhi in 2023.</li>
+</ul>
+<p><strong>Types of farming</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Subsistence</td>
+<td>For the family's own use</td>
+</tr>
+<tr>
+<td>Plantation</td>
+<td>One crop on a large estate for sale: tea, coffee, rubber</td>
+</tr>
+<tr>
+<td>Extensive grain farming</td>
+<td>Huge mechanised farms: prairies, steppes; low yield per hectare, high per person</td>
+</tr>
+<tr>
+<td>Mixed</td>
+<td>Crops with animals; north-west Europe</td>
+</tr>
+<tr>
+<td>Mediterranean</td>
+<td>Grapes (<strong>viticulture</strong>), olives, citrus</td>
+</tr>
+<tr>
+<td>Transhumance</td>
+<td>Moving herds up in summer and down in winter; Gujjars and Bakarwals in the Himalayas</td>
+</tr>
+<tr>
+<td>Truck farming</td>
+<td>Vegetables near cities, as far as a truck goes in a night</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Population words</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Term</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Birth rate, death rate</td>
+<td>Per 1,000 people in a year</td>
+</tr>
+<tr>
+<td><strong>Total fertility rate (TFR)</strong></td>
+<td><strong>Average number of live births a woman would have by the end of her child-bearing years</strong> (15 to 49) at present rates</td>
+</tr>
+<tr>
+<td>Replacement level</td>
+<td>TFR of about <strong>2.1</strong></td>
+</tr>
+<tr>
+<td>Dependency ratio</td>
+<td>People under 15 and over 64 (or 60) for every 100 of working age</td>
+</tr>
+<tr>
+<td>Demographic dividend</td>
+<td>Growth that becomes possible when the working-age share is large</td>
+</tr>
+<tr>
+<td>Infant mortality rate</td>
+<td>Deaths under one year per 1,000 live births</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>India's TFR was <strong>2.0</strong> in NFHS-5 (2019–21) and <strong>1.9</strong> in the Sample Registration System report for 2024.</li>
+</ul>
+<p><strong>Demographic transition</strong></p>
+<div class="flow"><span class="st">Stage 1: births and deaths both high, slow growth</span><span class="ar" aria-hidden="true">›</span><span class="st">Stage 2: deaths fall, population grows fast</span><span class="ar" aria-hidden="true">›</span><span class="st">Stage 3: births fall too</span><span class="ar" aria-hidden="true">›</span><span class="st">Stage 4: both low, stable</span><span class="ar" aria-hidden="true">›</span><span class="st">Some countries: deaths above births, population shrinks</span></div>
+<ul>
+<li><strong>Low birth rates, ageing or shrinking</strong>: <strong>Italy, Japan, South Korea</strong>, China, Germany. South Korea's TFR is well below one.</li>
+<li><strong>Young and growing</strong>: Nigeria, DR Congo, Niger, Angola. South Africa too has a young, growing population.</li>
+<li>The world passed 8 billion people in November 2022. India overtook China in 2023 and is likely to peak at about 1.7 billion in the early 2060s (UN projections of 2024).</li>
+</ul>
+<p><strong>Pull and push</strong>: people leave because of war, drought or no work (<strong>push</strong>), and go where there are jobs and safety (<strong>pull</strong>). A <strong>refugee</strong> crosses a border to escape danger; an <strong>internally displaced person</strong> stays inside the country.</p>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Pairs of country and resource (2025: all three correct), the definition of TFR (2024), and "who produces more, Brazil or the USA?" for ethanol (2025: the USA).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 11: विश्व संसाधन, जनसंख्या और अर्थव्यवस्था</h2>
+<p>सीखें कि कौन क्या सबसे अधिक पैदा करता है। 2023 से बैटरी की धातुओं, कोको और एथेनॉल के उत्पादकों पर प्रश्न आ चुके हैं।</p>
+<p><strong>खनिज: सबसे बड़ा उत्पादक</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>खनिज</th>
+<th>सबसे आगे</th>
+<th>टिप्पणी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>कोबाल्ट</strong></td>
+<td><strong>कांगो (DR)</strong>, लगभग तीन-चौथाई</td>
+<td>अधिकतर शोधन चीन में; बैटरी में उपयोग</td>
+</tr>
+<tr>
+<td><strong>लिथियम</strong></td>
+<td>ऑस्ट्रेलिया (खनन); <strong>सबसे बड़े भंडार चिली में</strong></td>
+<td>"लिथियम त्रिकोण": चिली, अर्जेंटीना, बोलीविया</td>
+</tr>
+<tr>
+<td><strong>निकेल</strong></td>
+<td><strong>इंडोनेशिया</strong></td>
+<td>बैटरी, स्टेनलेस स्टील</td>
+</tr>
+<tr>
+<td>ताँबा</td>
+<td>चिली</td>
+<td>फिर कांगो (DR) और पेरू</td>
+</tr>
+<tr>
+<td>दुर्लभ मृदा</td>
+<td>चीन</td>
+<td>अधिकतर शोधन भी; म्यांमार और अमेरिका भी निकालते हैं</td>
+</tr>
+<tr>
+<td>ग्रेफ़ाइट, टंगस्टन</td>
+<td>चीन</td>
+<td></td>
+</tr>
+<tr>
+<td>प्लैटिनम, क्रोमियम, मैंगनीज़</td>
+<td>दक्षिण अफ़्रीका</td>
+<td></td>
+</tr>
+<tr>
+<td><strong>हीरा</strong></td>
+<td>भार में रूस, मूल्य में <strong>बोत्सवाना</strong> सबसे आगे वालों में</td>
+<td></td>
+</tr>
+<tr>
+<td>बॉक्साइट</td>
+<td>गिनी और ऑस्ट्रेलिया</td>
+<td></td>
+</tr>
+<tr>
+<td>लौह अयस्क</td>
+<td>ऑस्ट्रेलिया</td>
+<td>फिर ब्राज़ील</td>
+</tr>
+<tr>
+<td>यूरेनियम</td>
+<td>कज़ाख़स्तान</td>
+<td></td>
+</tr>
+<tr>
+<td>कोयला, सोना</td>
+<td>चीन</td>
+<td></td>
+</tr>
+<tr>
+<td>कच्चा तेल, प्राकृतिक गैस</td>
+<td>अमेरिका</td>
+<td>सबसे बड़े तेल भंडार: वेनेज़ुएला</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>फ़सलें: सबसे बड़े उत्पादक</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>फ़सल</th>
+<th>सबसे आगे</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>कोको</strong></td>
+<td><strong>कोट डी'आइवर और घाना</strong></td>
+</tr>
+<tr>
+<td>कॉफ़ी</td>
+<td>ब्राज़ील, वियतनाम</td>
+</tr>
+<tr>
+<td>चाय</td>
+<td>चीन, भारत</td>
+</tr>
+<tr>
+<td>चावल</td>
+<td>भारत, चीन</td>
+</tr>
+<tr>
+<td>गेहूँ</td>
+<td>चीन, भारत, रूस</td>
+</tr>
+<tr>
+<td>मक्का</td>
+<td>अमेरिका, चीन</td>
+</tr>
+<tr>
+<td>सोयाबीन</td>
+<td>ब्राज़ील, अमेरिका</td>
+</tr>
+<tr>
+<td>गन्ना</td>
+<td>ब्राज़ील, भारत</td>
+</tr>
+<tr>
+<td>पाम तेल</td>
+<td>इंडोनेशिया, मलेशिया</td>
+</tr>
+<tr>
+<td>प्राकृतिक रबर</td>
+<td>थाईलैंड, इंडोनेशिया</td>
+</tr>
+<tr>
+<td>जूट</td>
+<td>भारत, बांग्लादेश</td>
+</tr>
+<tr>
+<td>जैतून तेल</td>
+<td>स्पेन</td>
+</tr>
+<tr>
+<td><strong>एथेनॉल</strong></td>
+<td><strong>अमेरिका (मक्का से)</strong>, फिर <strong>ब्राज़ील (गन्ने से)</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>अमेरिका विश्व का लगभग आधा और ब्राज़ील लगभग एक-चौथाई एथेनॉल बनाता है</strong>। भारत गन्ने के उत्पाद, मक्का और चावल का उपयोग करता है। वैश्विक जैव ईंधन गठबंधन (Global Biofuels Alliance) 2023 में नई दिल्ली के G20 शिखर सम्मेलन में शुरू हुआ।</li>
+</ul>
+<p><strong>खेती के प्रकार</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>अर्थ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>निर्वाह</td>
+<td>परिवार के अपने उपयोग के लिए</td>
+</tr>
+<tr>
+<td>बाग़ानी</td>
+<td>बड़ी जागीर पर बिक्री के लिए एक फ़सल: चाय, कॉफ़ी, रबर</td>
+</tr>
+<tr>
+<td>विस्तृत अनाज खेती</td>
+<td>मशीनों वाले विशाल खेत: प्रेयरी, स्टेपी; प्रति हेक्टेयर उपज कम, प्रति व्यक्ति अधिक</td>
+</tr>
+<tr>
+<td>मिश्रित</td>
+<td>फ़सल के साथ पशु; उत्तर-पश्चिम यूरोप</td>
+</tr>
+<tr>
+<td>भूमध्यसागरीय</td>
+<td>अंगूर (<strong>viticulture</strong>), जैतून, खट्टे फल</td>
+</tr>
+<tr>
+<td>ऋतु प्रवास (transhumance)</td>
+<td>गर्मी में झुंड ऊपर और सर्दी में नीचे; हिमालय के गुज्जर और बकरवाल</td>
+</tr>
+<tr>
+<td>ट्रक फ़ार्मिंग</td>
+<td>शहरों के पास सब्ज़ियाँ, इतनी दूर तक जहाँ ट्रक रात भर में पहुँचे</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>जनसंख्या के शब्द</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>शब्द</th>
+<th>अर्थ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>जन्म दर, मृत्यु दर</td>
+<td>एक वर्ष में प्रति 1,000 लोग</td>
+</tr>
+<tr>
+<td><strong>कुल प्रजनन दर (TFR)</strong></td>
+<td>मौजूदा दरों पर <strong>एक स्त्री के प्रजनन वर्षों (15 से 49) के अंत तक जीवित जन्मों की औसत संख्या</strong></td>
+</tr>
+<tr>
+<td>प्रतिस्थापन स्तर</td>
+<td>लगभग <strong>2.1</strong> का TFR</td>
+</tr>
+<tr>
+<td>निर्भरता अनुपात</td>
+<td>काम करने की आयु के हर 100 लोगों पर 15 से कम और 64 (या 60) से अधिक आयु के लोग</td>
+</tr>
+<tr>
+<td>जनसांख्यिकीय लाभांश</td>
+<td>वह वृद्धि जो काम करने की आयु वालों का हिस्सा बड़ा होने पर संभव होती है</td>
+</tr>
+<tr>
+<td>शिशु मृत्यु दर</td>
+<td>प्रति 1,000 जीवित जन्मों पर एक वर्ष से कम आयु की मृत्यु</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>भारत का TFR NFHS-5 (2019–21) में <strong>2.0</strong> और नमूना पंजीकरण प्रणाली (SRS) की 2024 की रिपोर्ट में <strong>1.9</strong> था।</li>
+</ul>
+<p><strong>जनसांख्यिकीय संक्रमण</strong></p>
+<div class="flow"><span class="st">चरण 1: जन्म और मृत्यु दोनों अधिक, वृद्धि धीमी</span><span class="ar" aria-hidden="true">›</span><span class="st">चरण 2: मृत्यु घटती है, जनसंख्या तेज़ी से बढ़ती है</span><span class="ar" aria-hidden="true">›</span><span class="st">चरण 3: जन्म भी घटते हैं</span><span class="ar" aria-hidden="true">›</span><span class="st">चरण 4: दोनों कम, स्थिर</span><span class="ar" aria-hidden="true">›</span><span class="st">कुछ देश: मृत्यु जन्म से अधिक, जनसंख्या घटती है</span></div>
+<ul>
+<li><strong>कम जन्म दर, बूढ़ी होती या घटती जनसंख्या</strong>: <strong>इटली, जापान, दक्षिण कोरिया</strong>, चीन, जर्मनी। दक्षिण कोरिया का TFR एक से बहुत कम है।</li>
+<li><strong>युवा और बढ़ती जनसंख्या</strong>: नाइजीरिया, कांगो (DR), नाइजर, अंगोला। दक्षिण अफ़्रीका की जनसंख्या भी युवा और बढ़ती हुई है।</li>
+<li>विश्व की जनसंख्या नवंबर 2022 में 8 अरब पार हुई। भारत 2023 में चीन से आगे निकला और 2060 के दशक की शुरुआत में लगभग 1.7 अरब पर शिखर छू सकता है (UN के 2024 के अनुमान)।</li>
+</ul>
+<p><strong>खिंचाव और धक्का</strong>: लोग युद्ध, सूखे या काम न होने से जाते हैं (<strong>push</strong>), और वहाँ जाते हैं जहाँ काम और सुरक्षा हो (<strong>pull</strong>)। <strong>शरणार्थी</strong> ख़तरे से बचने के लिए सीमा पार करता है; <strong>आंतरिक रूप से विस्थापित व्यक्ति</strong> देश के भीतर ही रहता है।</p>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>देश और संसाधन के जोड़े (2025: तीनों सही), TFR की परिभाषा (2024), और एथेनॉल के लिए "ब्राज़ील या अमेरिका, कौन अधिक बनाता है?" (2025: अमेरिका)।</p></div></div></section><div class="qz noprint" data-rk="detail-geography-physical#11"><a class="btn pri" href="geography-physical-ch11.html" data-tid="geography-physical-ch11"><span class="l-en">UPSC questions on this chapter (6)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (6)</span></a><a class="btn" href="geography-physical-ch11-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>

@@ -4830,7 +4830,128 @@
      1212
     ]
    ],
-   "detail": null
+   "detail": {
+    "file": "detail/geography-physical.html",
+    "title": "Physical and World Geography in detail: 11 chapters",
+    "title_hi": "भौतिक और विश्व भूगोल विस्तार से: 11 अध्याय",
+    "desc": "Earth and time, the interior, plates and volcanoes, landforms, the atmosphere, winds, climate, oceans and the world map, with every question UPSC asked on these from 2017 to 2026 placed after its chapter.",
+    "desc_hi": "पृथ्वी और समय, आंतरिक भाग, प्लेटें और ज्वालामुखी, स्थलरूप, वायुमंडल, पवनें, जलवायु, महासागर और विश्व मानचित्र; 2017 से 2026 तक इन पर UPSC का हर प्रश्न अपने अध्याय के बाद।",
+    "short": "Physical and World Geography",
+    "short_hi": "भौतिक और विश्व भूगोल",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "The Earth, latitude and time",
+      "title_hi": "पृथ्वी, अक्षांश और समय",
+      "sec": 0,
+      "quiz": "detail/geography-physical-ch01.html",
+      "qid": "geography-physical-ch01",
+      "nq": 6,
+      "m": 15
+     },
+     {
+      "n": 2,
+      "title": "The Earth's past and its interior",
+      "title_hi": "पृथ्वी का अतीत और उसका भीतरी भाग",
+      "sec": 1,
+      "quiz": "detail/geography-physical-ch02.html",
+      "qid": "geography-physical-ch02",
+      "nq": 2,
+      "m": 10
+     },
+     {
+      "n": 3,
+      "title": "Moving plates, mountains, earthquakes and volcanoes",
+      "title_hi": "चलती प्लेटें, पर्वत, भूकंप और ज्वालामुखी",
+      "sec": 2,
+      "quiz": "detail/geography-physical-ch03.html",
+      "qid": "geography-physical-ch03",
+      "nq": 4,
+      "m": 15
+     },
+     {
+      "n": 4,
+      "title": "Rocks and landforms",
+      "title_hi": "चट्टानें और स्थलरूप",
+      "sec": 3,
+      "quiz": "detail/geography-physical-ch04.html",
+      "qid": "geography-physical-ch04",
+      "nq": 3,
+      "m": 10
+     },
+     {
+      "n": 5,
+      "title": "The atmosphere and its heat",
+      "title_hi": "वायुमंडल और उसकी ऊष्मा",
+      "sec": 4,
+      "quiz": "detail/geography-physical-ch05.html",
+      "qid": "geography-physical-ch05",
+      "nq": 11,
+      "m": 15
+     },
+     {
+      "n": 6,
+      "title": "Pressure, winds and cyclones",
+      "title_hi": "दाब, पवनें और चक्रवात",
+      "sec": 5,
+      "quiz": "detail/geography-physical-ch06.html",
+      "qid": "geography-physical-ch06",
+      "nq": 2,
+      "m": 15
+     },
+     {
+      "n": 7,
+      "title": "Clouds, rain, climates and biomes",
+      "title_hi": "बादल, वर्षा, जलवायु और बायोम",
+      "sec": 6,
+      "quiz": "detail/geography-physical-ch07.html",
+      "qid": "geography-physical-ch07",
+      "nq": 4,
+      "m": 10
+     },
+     {
+      "n": 8,
+      "title": "The oceans",
+      "title_hi": "महासागर",
+      "sec": 7,
+      "quiz": "detail/geography-physical-ch08.html",
+      "qid": "geography-physical-ch08",
+      "nq": 3,
+      "m": 20
+     },
+     {
+      "n": 9,
+      "title": "World map I: seas, straits, Europe and Asia",
+      "title_hi": "विश्व मानचित्र I: समुद्र, जलडमरूमध्य, यूरोप और एशिया",
+      "sec": 8,
+      "quiz": "detail/geography-physical-ch09.html",
+      "qid": "geography-physical-ch09",
+      "nq": 16,
+      "m": 20
+     },
+     {
+      "n": 10,
+      "title": "World map II: Africa, the Americas, lakes and lines",
+      "title_hi": "विश्व मानचित्र II: अफ़्रीका, अमेरिका, झीलें और रेखाएँ",
+      "sec": 9,
+      "quiz": "detail/geography-physical-ch10.html",
+      "qid": "geography-physical-ch10",
+      "nq": 6,
+      "m": 15
+     },
+     {
+      "n": 11,
+      "title": "World resources, population and economy",
+      "title_hi": "विश्व संसाधन, जनसंख्या और अर्थव्यवस्था",
+      "sec": 10,
+      "quiz": "detail/geography-physical-ch11.html",
+      "qid": "geography-physical-ch11",
+      "nq": 6,
+      "m": 15
+     }
+    ],
+    "n_q": 63
+   }
   },
   {
    "id": "geography-india",

@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (Physical and World Geography in detail)
+- Added [Physical and World Geography in detail](detail/geography-physical.html): 11 chapters on the Earth, plates, landforms, the atmosphere, climate, oceans and the world map, in English and Hindi, with 63 UPSC questions of 2017 to 2026 placed after their chapters. / [भौतिक और विश्व भूगोल विस्तार से](detail/geography-physical.html) जोड़ा गया: पृथ्वी, प्लेटों, स्थलरूपों, वायुमंडल, जलवायु, महासागरों और विश्व मानचित्र पर 11 अध्याय, अंग्रेज़ी और हिन्दी में; 2017 से 2026 तक के 63 UPSC प्रश्न अपने अध्यायों के बाद।
+
 ### 2026-12-25 (Modern History in detail)
 - Added [Modern History in detail](detail/history-modern.html): 16 chapters from the decline of the Mughals to the first decades after 1947, in English and Hindi. All 65 modern history questions of 2017 to 2026 are placed after the chapter they belong to. The task board includes the new chapters. / [आधुनिक इतिहास विस्तार से](detail/history-modern.html) जोड़ा गया: मुग़लों के पतन से 1947 के बाद के पहले दशकों तक 16 अध्याय, अंग्रेज़ी और हिन्दी में। 2017 से 2026 तक के आधुनिक इतिहास के सभी 65 प्रश्न अपने-अपने अध्याय के बाद रखे गए हैं। टास्क बोर्ड में नए अध्याय शामिल हैं।
 
