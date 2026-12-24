@@ -4,6 +4,8 @@ Two scheduled tasks keep this site current until UPSC Prelims on **Sunday 23 May
 
 Flashcards and the study plan are generated from `data/notes`, so keep each English note and its Hindi twin in step line by line (same bullets, table rows and mind-map lines); the build stops with an error if they do not match.
 
+The detailed chapters in `data/detail/` are a second place where the same facts appear. When a fact changes, search `data/` for it and correct the notes, the detailed chapter, the NCERT notes and the questions together, in both languages. Do not change the chapter headings or the `.pyq` files.
+
 ## 0. Setup for every run
 
 1. Work in `/home/claude/upsc`. If that folder is not a git checkout of `abhishek-p-git/upsc`, attach the repository with push access (owner `abhishek-p-git`, repo `upsc`), clone it as the tool instructs, and `cd` into it.
@@ -68,7 +70,7 @@ Flashcards and the study plan are generated from `data/notes`, so keep each Engl
 
 **Goal:** dated facts in the bank and the notes stay correct up to exam day.
 
-1. Collect candidate facts from `data/current-affairs/`, `data/ca-live/`, `data/other/`, `data/csat/` and `data/notes/`: office-holders (President, Vice-President, Prime Minister, Chief Justice, Chief Election Commissioner, RBI Governor, CAG, chairs of commissions, heads of UN and international bodies), policy rates and current figures (repo rate, inflation, GDP estimates, forex reserves), counts that grow (Ramsar sites, tiger reserves, UNESCO World Heritage Sites, biosphere reserves, GI tags, states with something), rankings and index positions, "current/latest/recently/at present/as of" statements, and scheme targets with deadlines.
+1. Collect candidate facts from `data/current-affairs/`, `data/ca-live/`, `data/other/`, `data/csat/`, `data/notes/` and `data/detail/` (the detailed chapters): office-holders (President, Vice-President, Prime Minister, Chief Justice, Chief Election Commissioner, RBI Governor, CAG, chairs of commissions, heads of UN and international bodies), policy rates and current figures (repo rate, inflation, GDP estimates, forex reserves), counts that grow (Ramsar sites, tiger reserves, UNESCO World Heritage Sites, biosphere reserves, GI tags, states with something), rankings and index positions, "current/latest/recently/at present/as of" statements, and scheme targets with deadlines.
    Useful search: `grep -rniE "current|at present|latest|recently|as of|governor|chief justice|election commissioner|repo rate|ramsar|tiger reserve|world heritage|ranked|index" data/`
 2. Every week, check all office-holders and policy rates, plus about a quarter of the other candidates (rotate so the whole set is covered every four weeks; note in the log which slice you checked).
 3. Verify against official sources first. If a fact has changed:

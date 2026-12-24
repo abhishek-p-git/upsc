@@ -38,8 +38,8 @@ h3{font-size:1.05rem;margin:.8em 0 .4em}
 .btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
 .btn:disabled{opacity:.5;cursor:not-allowed}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
-@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
 
 /* site header (all pages) */
 .site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
@@ -86,7 +86,7 @@ body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
 .pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
 .pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
 .pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
-.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
@@ -113,7 +113,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
 .modal .card{max-width:440px;width:100%}
 label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
-select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
 .kbd{font-size:.8rem;color:var(--muted)}
 .hist td{font-size:.86rem}
 .crumb{font-size:.92rem;margin-bottom:8px}
@@ -138,8 +138,8 @@ select,input[type=number],input[type=search],input[type=text]{font:inherit;paddi
 .sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
 
 /* hero: the countdown sheet */
-.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
-@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
 .cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
 .cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
 .cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
@@ -152,7 +152,7 @@ select,input[type=number],input[type=search],input[type=text]{font:inherit;paddi
 .omr td{padding:0;border:none}
 .omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
 .omr .b.past{background:var(--brand);border-color:var(--brand)}
-.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
 .omr .b.ms{background:var(--hl);border-color:var(--hl)}
 .omr .b.exam{background:var(--ink);border-color:var(--ink)}
 .omr .b.none{visibility:hidden}
@@ -172,7 +172,7 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 /* test lists */
 .tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
 .tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
-.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
 .tr:last-child{border-bottom:none}
 .tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
 .tr .bub.done{background:var(--brand);border-color:var(--brand)}
@@ -182,9 +182,9 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .tr .ds{color:var(--muted);font-size:.88rem}
 .tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .tr .acts a{font-size:.88rem;padding:5px 11px}
-@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
-.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
 
 /* notes index */
 .nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
@@ -194,7 +194,7 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .nl span.d{color:var(--muted);font-size:.88rem}
 
 /* progress */
-.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
 .pg .bar{height:10px}
 .pg .bar span{background:var(--brand)}
 .empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
@@ -208,8 +208,8 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .plan .w{color:var(--muted);font-size:.86rem}
 
 /* notes page */
-.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
-@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
 .toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 @media (max-width:980px){.toc{position:static;max-height:none}}
 .toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
@@ -227,10 +227,10 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
 .note blockquote p{margin:.3em 0}
 .pair{display:block}
-body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
 body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
-@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
 .pair:first-child h2{border-top:none}
 .callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
 .callout .ct{font-weight:700;margin-bottom:2px}
@@ -306,9 +306,9 @@ body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px
 .wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
 body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
 body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
-.dy{display:grid;grid-template-columns:170px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
 .dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
-@media (max-width:640px){.dy{grid-template-columns:1fr;gap:6px}}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
 /* flashcards */
 .fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
 .fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
@@ -320,7 +320,7 @@ body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{colo
 .fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
 .fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
 body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
-</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"geo-11-india-physical-environment-ch05","title":"Chapter 5 quiz: Natural Vegetation","title_hi":"अध्याय 5 प्रश्नोत्तरी: प्राकृतिक वनस्पति","desc":"Class 11, India: Physical Environment: 10 questions on this chapter.","desc_hi":"कक्षा 11, भारत: भौतिक पर्यावरण: इस अध्याय पर 10 प्रश्न।","subject":"Geography","back":"../ncert/geo-11-india-physical-environment.html","home":"../index.html","minutes":12,"questions":[{"t":"Chapter 5: Natural Vegetation","q":"The most widespread forests of India are the:","o":["tropical evergreen forests","tropical deciduous forests","montane forests","mangrove forests"],"a":1,"ex":"They grow where rainfall is 70–200 cm.","w":["Wrong: not the most widespread.","Correct.","Wrong: not this.","Wrong: not this."],"id":"geo-11-india-physical-environment-041","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"भारत के सबसे विस्तृत वन कौन-से हैं?","o":["उष्णकटिबंधीय सदाबहार वन","उष्णकटिबंधीय पर्णपाती वन","पर्वतीय वन","मैंग्रोव वन"],"ex":"ये 70–200 सेमी वर्षा वाले क्षेत्रों में उगते हैं।","w":["गलत: सबसे विस्तृत नहीं।","सही।","गलत: ऐसा नहीं।","गलत: ऐसा नहीं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"Teak and sal are typical trees of which forest type?","o":["Tropical evergreen","Tropical thorn","Moist tropical deciduous","Alpine"],"a":2,"ex":"Moist deciduous forests grow where rainfall is 100–200 cm.","w":["Wrong: not this.","Wrong: not this.","Correct.","Wrong: not this."],"id":"geo-11-india-physical-environment-042","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"सागौन और साल किस प्रकार के वनों के विशिष्ट वृक्ष हैं?","o":["उष्णकटिबंधीय सदाबहार","उष्णकटिबंधीय काँटेदार","आर्द्र उष्णकटिबंधीय पर्णपाती","अल्पाइन"],"ex":"आर्द्र पर्णपाती वन 100–200 सेमी वर्षा वाले क्षेत्रों में उगते हैं।","w":["गलत: ऐसा नहीं।","गलत: ऐसा नहीं।","सही।","गलत: ऐसा नहीं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"Tropical evergreen forests grow where annual rainfall is:","o":["over 200 cm","70–100 cm","under 50 cm","50–70 cm"],"a":0,"ex":"They are found in the Western Ghats, the north-east and the Andaman and Nicobar Islands.","w":["Correct.","Wrong: dry deciduous forests grow here.","Wrong: thorn forests grow here.","Wrong: not this."],"id":"geo-11-india-physical-environment-043","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"उष्णकटिबंधीय सदाबहार वन कितनी वार्षिक वर्षा वाले क्षेत्रों में उगते हैं?","o":["200 सेमी से अधिक","70–100 सेमी","50 सेमी से कम","50–70 सेमी"],"ex":"ये पश्चिमी घाट, उत्तर-पूर्व और अंडमान और निकोबार द्वीप समूह में पाए जाते हैं।","w":["सही।","गलत: यहाँ शुष्क पर्णपाती वन उगते हैं।","गलत: यहाँ काँटेदार वन उगते हैं।","गलत: ऐसा नहीं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"Alpine grasslands in Uttarakhand are called:","o":["margs","shola","bugyals","duars"],"a":2,"ex":"In Kashmir they are called margs, as in Gulmarg.","w":["Wrong: that is the Kashmiri term.","Wrong: sholas are montane forests of the south.","Correct.","Wrong: duars are foothill plains."],"id":"geo-11-india-physical-environment-044","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"उत्तराखंड में अल्पाइन घास के मैदान क्या कहलाते हैं?","o":["मर्ग","शोला","बुग्याल","दुआर"],"ex":"कश्मीर में इन्हें मर्ग कहते हैं, जैसे गुलमर्ग।","w":["गलत: वह कश्मीरी शब्द है।","गलत: शोला दक्षिण के पर्वतीय वन हैं।","सही।","गलत: दुआर तलहटी के मैदान हैं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"The sundari tree is typical of:","o":["mangrove forests","alpine forests","thorn forests","dry deciduous forests"],"a":0,"ex":"The Sundarbans take their name from it.","w":["Correct.","Wrong: not this.","Wrong: not this.","Wrong: not this."],"id":"geo-11-india-physical-environment-045","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"सुंदरी वृक्ष किसकी विशेषता है?","o":["मैंग्रोव वन","अल्पाइन वन","काँटेदार वन","शुष्क पर्णपाती वन"],"ex":"सुंदरबन का नाम इसी पर पड़ा।","w":["सही।","गलत: ऐसा नहीं।","गलत: ऐसा नहीं।","गलत: ऐसा नहीं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"The National Forest Policy of 1988 aims to bring what share of India's area under forest or tree cover?","o":["20%","25%","50%","33%"],"a":3,"ex":"India's forest and tree cover was 25.17% in ISFR 2023.","w":["Wrong: not this.","Wrong: not this.","Wrong: not this.","Correct."],"id":"geo-11-india-physical-environment-046","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"1988 की राष्ट्रीय वन नीति का लक्ष्य भारत के कितने क्षेत्र को वन या वृक्ष आवरण के अंतर्गत लाना है?","o":["20%","25%","50%","33%"],"ex":"ISFR 2023 में भारत का वन और वृक्ष आवरण 25.17% था।","w":["गलत: ऐसा नहीं।","गलत: ऐसा नहीं।","गलत: ऐसा नहीं।","सही।"]}},{"t":"Chapter 5: Natural Vegetation","q":"According to the India State of Forest Report 2023, India's forest and tree cover together make up about:","o":["21.76% of its area","25.17% of its area","33% of its area","3.41% of its area"],"a":1,"ex":"Forest cover is 21.76% and tree cover 3.41%.","w":["Wrong: that is forest cover alone.","Correct.","Wrong: that is the policy goal.","Wrong: that is tree cover alone."],"id":"geo-11-india-physical-environment-047","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"भारत वन स्थिति रिपोर्ट 2023 के अनुसार भारत का वन और वृक्ष आवरण मिलकर लगभग कितना है?","o":["क्षेत्रफल का 21.76%","क्षेत्रफल का 25.17%","क्षेत्रफल का 33%","क्षेत्रफल का 3.41%"],"ex":"वन आवरण 21.76% और वृक्ष आवरण 3.41% है।","w":["गलत: वह केवल वन आवरण है।","सही।","गलत: वह नीति का लक्ष्य है।","गलत: वह केवल वृक्ष आवरण है।"]}},{"t":"Chapter 5: Natural Vegetation","q":"Which state has the largest forest area, according to ISFR 2023?","o":["Arunachal Pradesh","Mizoram","Chhattisgarh","Madhya Pradesh"],"a":3,"ex":"Mizoram has the highest share of its area under forest.","w":["Wrong: it is second.","Wrong: it leads by percentage, not area.","Wrong: it is third.","Correct."],"id":"geo-11-india-physical-environment-048","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"ISFR 2023 के अनुसार किस राज्य में क्षेत्रफल के हिसाब से सबसे अधिक वन है?","o":["अरुणाचल प्रदेश","मिज़ोरम","छत्तीसगढ़","मध्य प्रदेश"],"ex":"मिज़ोरम में उसके क्षेत्रफल का सबसे बड़ा भाग वन है।","w":["गलत: यह दूसरे स्थान पर है।","गलत: यह प्रतिशत में आगे है, क्षेत्रफल में नहीं।","गलत: यह तीसरे स्थान पर है।","सही।"]}},{"t":"Chapter 5: Natural Vegetation","q":"India's first biosphere reserve, set up in 1986, was:","o":["Nanda Devi","Nilgiri","Sundarbans","Gulf of Mannar"],"a":1,"ex":"India now has 18 biosphere reserves.","w":["Wrong: not the first.","Correct.","Wrong: not the first.","Wrong: not the first."],"id":"geo-11-india-physical-environment-049","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"1986 में स्थापित भारत का पहला जैवमंडल आरक्षित क्षेत्र कौन-सा था?","o":["नंदा देवी","नीलगिरि","सुंदरबन","मन्नार की खाड़ी"],"ex":"भारत में अब 18 जैवमंडल आरक्षित क्षेत्र हैं।","w":["गलत: पहला नहीं।","सही।","गलत: पहला नहीं।","गलत: पहला नहीं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"In 2025, which biosphere reserve became India's 13th site in UNESCO's World Network of Biosphere Reserves?","o":["Cold Desert (Himachal Pradesh)","Panna (Madhya Pradesh)","Great Nicobar","Kachchh (Gujarat)"],"a":0,"ex":"It covers parts of Lahaul and Spiti, including Pin Valley National Park.","w":["Correct.","Wrong: Panna was added earlier.","Wrong: it was added earlier.","Wrong: not this."],"id":"geo-11-india-physical-environment-050","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"2025 में कौन-सा जैवमंडल आरक्षित क्षेत्र यूनेस्को के विश्व जैवमंडल आरक्षित क्षेत्र नेटवर्क में भारत का 13वाँ स्थल बना?","o":["शीत मरुस्थल (हिमाचल प्रदेश)","पन्ना (मध्य प्रदेश)","ग्रेट निकोबार","कच्छ (गुजरात)"],"ex":"इसमें लाहौल और स्पीति के भाग, पिन घाटी राष्ट्रीय उद्यान सहित, शामिल हैं।","w":["सही।","गलत: पन्ना पहले जोड़ा गया।","गलत: यह पहले जोड़ा गया।","गलत: ऐसा नहीं।"]}}]};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"geo-11-india-physical-environment-ch05","title":"Chapter 5 quiz: Natural Vegetation","title_hi":"अध्याय 5 प्रश्नोत्तरी: प्राकृतिक वनस्पति","desc":"Class 11, India: Physical Environment: 10 questions on this chapter.","desc_hi":"कक्षा 11, भारत: भौतिक पर्यावरण: इस अध्याय पर 10 प्रश्न।","subject":"Geography","back":"../ncert/geo-11-india-physical-environment.html","chapter":1,"home":"../index.html","minutes":12,"questions":[{"t":"Chapter 5: Natural Vegetation","q":"The most widespread forests of India are the:","o":["tropical evergreen forests","tropical deciduous forests","montane forests","mangrove forests"],"a":1,"ex":"They grow where rainfall is 70–200 cm.","w":["Wrong: not the most widespread.","Correct.","Wrong: not this.","Wrong: not this."],"id":"geo-11-india-physical-environment-041","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"भारत के सबसे विस्तृत वन कौन-से हैं?","o":["उष्णकटिबंधीय सदाबहार वन","उष्णकटिबंधीय पर्णपाती वन","पर्वतीय वन","मैंग्रोव वन"],"ex":"ये 70–200 सेमी वर्षा वाले क्षेत्रों में उगते हैं।","w":["गलत: सबसे विस्तृत नहीं।","सही।","गलत: ऐसा नहीं।","गलत: ऐसा नहीं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"Teak and sal are typical trees of which forest type?","o":["Tropical evergreen","Tropical thorn","Moist tropical deciduous","Alpine"],"a":2,"ex":"Moist deciduous forests grow where rainfall is 100–200 cm.","w":["Wrong: not this.","Wrong: not this.","Correct.","Wrong: not this."],"id":"geo-11-india-physical-environment-042","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"सागौन और साल किस प्रकार के वनों के विशिष्ट वृक्ष हैं?","o":["उष्णकटिबंधीय सदाबहार","उष्णकटिबंधीय काँटेदार","आर्द्र उष्णकटिबंधीय पर्णपाती","अल्पाइन"],"ex":"आर्द्र पर्णपाती वन 100–200 सेमी वर्षा वाले क्षेत्रों में उगते हैं।","w":["गलत: ऐसा नहीं।","गलत: ऐसा नहीं।","सही।","गलत: ऐसा नहीं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"Tropical evergreen forests grow where annual rainfall is:","o":["over 200 cm","70–100 cm","under 50 cm","50–70 cm"],"a":0,"ex":"They are found in the Western Ghats, the north-east and the Andaman and Nicobar Islands.","w":["Correct.","Wrong: dry deciduous forests grow here.","Wrong: thorn forests grow here.","Wrong: not this."],"id":"geo-11-india-physical-environment-043","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"उष्णकटिबंधीय सदाबहार वन कितनी वार्षिक वर्षा वाले क्षेत्रों में उगते हैं?","o":["200 सेमी से अधिक","70–100 सेमी","50 सेमी से कम","50–70 सेमी"],"ex":"ये पश्चिमी घाट, उत्तर-पूर्व और अंडमान और निकोबार द्वीप समूह में पाए जाते हैं।","w":["सही।","गलत: यहाँ शुष्क पर्णपाती वन उगते हैं।","गलत: यहाँ काँटेदार वन उगते हैं।","गलत: ऐसा नहीं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"Alpine grasslands in Uttarakhand are called:","o":["margs","shola","bugyals","duars"],"a":2,"ex":"In Kashmir they are called margs, as in Gulmarg.","w":["Wrong: that is the Kashmiri term.","Wrong: sholas are montane forests of the south.","Correct.","Wrong: duars are foothill plains."],"id":"geo-11-india-physical-environment-044","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"उत्तराखंड में अल्पाइन घास के मैदान क्या कहलाते हैं?","o":["मर्ग","शोला","बुग्याल","दुआर"],"ex":"कश्मीर में इन्हें मर्ग कहते हैं, जैसे गुलमर्ग।","w":["गलत: वह कश्मीरी शब्द है।","गलत: शोला दक्षिण के पर्वतीय वन हैं।","सही।","गलत: दुआर तलहटी के मैदान हैं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"The sundari tree is typical of:","o":["mangrove forests","alpine forests","thorn forests","dry deciduous forests"],"a":0,"ex":"The Sundarbans take their name from it.","w":["Correct.","Wrong: not this.","Wrong: not this.","Wrong: not this."],"id":"geo-11-india-physical-environment-045","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"सुंदरी वृक्ष किसकी विशेषता है?","o":["मैंग्रोव वन","अल्पाइन वन","काँटेदार वन","शुष्क पर्णपाती वन"],"ex":"सुंदरबन का नाम इसी पर पड़ा।","w":["सही।","गलत: ऐसा नहीं।","गलत: ऐसा नहीं।","गलत: ऐसा नहीं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"The National Forest Policy of 1988 aims to bring what share of India's area under forest or tree cover?","o":["20%","25%","50%","33%"],"a":3,"ex":"India's forest and tree cover was 25.17% in ISFR 2023.","w":["Wrong: not this.","Wrong: not this.","Wrong: not this.","Correct."],"id":"geo-11-india-physical-environment-046","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"1988 की राष्ट्रीय वन नीति का लक्ष्य भारत के कितने क्षेत्र को वन या वृक्ष आवरण के अंतर्गत लाना है?","o":["20%","25%","50%","33%"],"ex":"ISFR 2023 में भारत का वन और वृक्ष आवरण 25.17% था।","w":["गलत: ऐसा नहीं।","गलत: ऐसा नहीं।","गलत: ऐसा नहीं।","सही।"]}},{"t":"Chapter 5: Natural Vegetation","q":"According to the India State of Forest Report 2023, India's forest and tree cover together make up about:","o":["21.76% of its area","25.17% of its area","33% of its area","3.41% of its area"],"a":1,"ex":"Forest cover is 21.76% and tree cover 3.41%.","w":["Wrong: that is forest cover alone.","Correct.","Wrong: that is the policy goal.","Wrong: that is tree cover alone."],"id":"geo-11-india-physical-environment-047","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"भारत वन स्थिति रिपोर्ट 2023 के अनुसार भारत का वन और वृक्ष आवरण मिलकर लगभग कितना है?","o":["क्षेत्रफल का 21.76%","क्षेत्रफल का 25.17%","क्षेत्रफल का 33%","क्षेत्रफल का 3.41%"],"ex":"वन आवरण 21.76% और वृक्ष आवरण 3.41% है।","w":["गलत: वह केवल वन आवरण है।","सही।","गलत: वह नीति का लक्ष्य है।","गलत: वह केवल वृक्ष आवरण है।"]}},{"t":"Chapter 5: Natural Vegetation","q":"Which state has the largest forest area, according to ISFR 2023?","o":["Arunachal Pradesh","Mizoram","Chhattisgarh","Madhya Pradesh"],"a":3,"ex":"Mizoram has the highest share of its area under forest.","w":["Wrong: it is second.","Wrong: it leads by percentage, not area.","Wrong: it is third.","Correct."],"id":"geo-11-india-physical-environment-048","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"ISFR 2023 के अनुसार किस राज्य में क्षेत्रफल के हिसाब से सबसे अधिक वन है?","o":["अरुणाचल प्रदेश","मिज़ोरम","छत्तीसगढ़","मध्य प्रदेश"],"ex":"मिज़ोरम में उसके क्षेत्रफल का सबसे बड़ा भाग वन है।","w":["गलत: यह दूसरे स्थान पर है।","गलत: यह प्रतिशत में आगे है, क्षेत्रफल में नहीं।","गलत: यह तीसरे स्थान पर है।","सही।"]}},{"t":"Chapter 5: Natural Vegetation","q":"India's first biosphere reserve, set up in 1986, was:","o":["Nanda Devi","Nilgiri","Sundarbans","Gulf of Mannar"],"a":1,"ex":"India now has 18 biosphere reserves.","w":["Wrong: not the first.","Correct.","Wrong: not the first.","Wrong: not the first."],"id":"geo-11-india-physical-environment-049","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"1986 में स्थापित भारत का पहला जैवमंडल आरक्षित क्षेत्र कौन-सा था?","o":["नंदा देवी","नीलगिरि","सुंदरबन","मन्नार की खाड़ी"],"ex":"भारत में अब 18 जैवमंडल आरक्षित क्षेत्र हैं।","w":["गलत: पहला नहीं।","सही।","गलत: पहला नहीं।","गलत: पहला नहीं।"]}},{"t":"Chapter 5: Natural Vegetation","q":"In 2025, which biosphere reserve became India's 13th site in UNESCO's World Network of Biosphere Reserves?","o":["Cold Desert (Himachal Pradesh)","Panna (Madhya Pradesh)","Great Nicobar","Kachchh (Gujarat)"],"a":0,"ex":"It covers parts of Lahaul and Spiti, including Pin Valley National Park.","w":["Correct.","Wrong: Panna was added earlier.","Wrong: it was added earlier.","Wrong: not this."],"id":"geo-11-india-physical-environment-050","h":{"t":"अध्याय 5: प्राकृतिक वनस्पति","q":"2025 में कौन-सा जैवमंडल आरक्षित क्षेत्र यूनेस्को के विश्व जैवमंडल आरक्षित क्षेत्र नेटवर्क में भारत का 13वाँ स्थल बना?","o":["शीत मरुस्थल (हिमाचल प्रदेश)","पन्ना (मध्य प्रदेश)","ग्रेट निकोबार","कच्छ (गुजरात)"],"ex":"इसमें लाहौल और स्पीति के भाग, पिन घाटी राष्ट्रीय उद्यान सहित, शामिल हैं।","w":["सही।","गलत: पन्ना पहले जोड़ा गया।","गलत: यह पहले जोड़ा गया।","गलत: ऐसा नहीं।"]}}]};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
    it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
 window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -378,7 +378,7 @@ var SRS = window.SRS = (function () {
 
   /* ---------- i18n ---------- */
   var UI = {
-    all: ['← All tests', '← सभी टेस्ट'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    all: ['← All tests', '← सभी टेस्ट'], chap: ['← The chapter', '← अध्याय'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
     topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
     exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
     mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
@@ -423,7 +423,7 @@ var SRS = window.SRS = (function () {
   }
   function crumb() {
     var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
-    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb('all') + '</a>';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb(T.chapter ? 'chap' : 'all') + '</a>';
     return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
   }
   function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
@@ -507,7 +507,7 @@ var SRS = window.SRS = (function () {
     var i = st.cur, q = Q(i), id = st.order[i];
     st.vis[id] = 1;
     var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
-    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + '</span></div>' +
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></div>' +
       '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
     q.o.forEach(function (o, k) {
       var cls = 'opt';
@@ -599,6 +599,7 @@ var SRS = window.SRS = (function () {
   }
   // Papers that mix subjects (previous papers, mocks) are reported by subject; single-subject tests by topic.
   var SUB_HI = { 'Polity': 'राजव्यवस्था', 'History': 'इतिहास', 'Art & Culture': 'कला एवं संस्कृति', 'Geography': 'भूगोल', 'Economy': 'अर्थव्यवस्था', 'Environment': 'पर्यावरण', 'Science & Technology': 'विज्ञान एवं प्रौद्योगिकी', 'Current Affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT' };
+  function YR(q) { return q.y ? ' · UPSC ' + q.y : ''; }   // year of a real question shown outside its paper
   function grp(q) { return q.s || q.t; }
   function grpHi(q) { return q.s ? SUB_HI[q.s] : q.h && q.h.t; }
   function score() {
@@ -668,7 +669,7 @@ var SRS = window.SRS = (function () {
       var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
       if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
       var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
-      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
       q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
       out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
     });

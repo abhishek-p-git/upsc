@@ -38,8 +38,8 @@ h3{font-size:1.05rem;margin:.8em 0 .4em}
 .btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
 .btn:disabled{opacity:.5;cursor:not-allowed}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
-@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
 
 /* site header (all pages) */
 .site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
@@ -86,7 +86,7 @@ body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
 .pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
 .pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
 .pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
-.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
@@ -113,7 +113,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
 .modal .card{max-width:440px;width:100%}
 label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
-select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
 .kbd{font-size:.8rem;color:var(--muted)}
 .hist td{font-size:.86rem}
 .crumb{font-size:.92rem;margin-bottom:8px}
@@ -138,8 +138,8 @@ select,input[type=number],input[type=search],input[type=text]{font:inherit;paddi
 .sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
 
 /* hero: the countdown sheet */
-.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
-@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
 .cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
 .cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
 .cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
@@ -152,7 +152,7 @@ select,input[type=number],input[type=search],input[type=text]{font:inherit;paddi
 .omr td{padding:0;border:none}
 .omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
 .omr .b.past{background:var(--brand);border-color:var(--brand)}
-.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
 .omr .b.ms{background:var(--hl);border-color:var(--hl)}
 .omr .b.exam{background:var(--ink);border-color:var(--ink)}
 .omr .b.none{visibility:hidden}
@@ -172,7 +172,7 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 /* test lists */
 .tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
 .tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
-.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
 .tr:last-child{border-bottom:none}
 .tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
 .tr .bub.done{background:var(--brand);border-color:var(--brand)}
@@ -182,9 +182,9 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .tr .ds{color:var(--muted);font-size:.88rem}
 .tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .tr .acts a{font-size:.88rem;padding:5px 11px}
-@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
-.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
 
 /* notes index */
 .nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
@@ -194,7 +194,7 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .nl span.d{color:var(--muted);font-size:.88rem}
 
 /* progress */
-.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
 .pg .bar{height:10px}
 .pg .bar span{background:var(--brand)}
 .empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
@@ -208,8 +208,8 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .plan .w{color:var(--muted);font-size:.86rem}
 
 /* notes page */
-.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
-@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
 .toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 @media (max-width:980px){.toc{position:static;max-height:none}}
 .toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
@@ -227,10 +227,10 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
 .note blockquote p{margin:.3em 0}
 .pair{display:block}
-body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
 body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
-@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
 .pair:first-child h2{border-top:none}
 .callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
 .callout .ct{font-weight:700;margin-bottom:2px}
@@ -306,9 +306,9 @@ body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px
 .wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
 body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
 body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
-.dy{display:grid;grid-template-columns:170px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
 .dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
-@media (max-width:640px){.dy{grid-template-columns:1fr;gap:6px}}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
 /* flashcards */
 .fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
 .fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
@@ -320,7 +320,7 @@ body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{colo
 .fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
 .fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
 body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
-</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"sci-10-science-ch05","title":"Chapter 5 quiz: Life Processes","title_hi":"अध्याय 5 प्रश्नोत्तरी: जैव प्रक्रम","desc":"Class 10, Science: 8 questions on this chapter.","desc_hi":"कक्षा 10, विज्ञान: इस अध्याय पर 8 प्रश्न।","subject":"Science & Technology","back":"../ncert/sci-10-science.html","home":"../index.html","minutes":10,"questions":[{"t":"Chapter 5: Life Processes","q":"The opening and closing of stomata is controlled by:","o":["guard cells","xylem","phloem","root hairs"],"a":0,"ex":"Guard cells swell with water to open the pore.","w":["Correct.","Wrong: it carries water.","Wrong: it carries food.","Wrong: they absorb water."],"id":"sci-10-science-033","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"रंध्रों का खुलना और बंद होना किससे नियंत्रित होता है?","o":["द्वार कोशिकाएँ","जाइलम","फ़्लोएम","मूलरोम"],"ex":"द्वार कोशिकाएँ जल से फूलकर छिद्र खोलती हैं।","w":["सही।","गलत: यह जल ले जाता है।","गलत: यह भोजन ले जाता है।","गलत: ये जल अवशोषित करते हैं।"]}},{"t":"Chapter 5: Life Processes","q":"Which enzyme in saliva breaks down starch?","o":["Pepsin","Lipase","Trypsin","Salivary amylase"],"a":3,"ex":"Starch is broken into simple sugar.","w":["Wrong: digests proteins in the stomach.","Wrong: digests fats.","Wrong: digests proteins in the small intestine.","Correct."],"id":"sci-10-science-034","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"लार का कौन-सा एंज़ाइम मंड को तोड़ता है?","o":["पेप्सिन","लाइपेज़","ट्रिप्सिन","लार एमिलेस"],"ex":"मंड सरल शर्करा में टूटता है।","w":["गलत: आमाशय में प्रोटीन पचाता है।","गलत: वसा पचाता है।","गलत: क्षुद्रांत्र में प्रोटीन पचाता है।","सही।"]}},{"t":"Chapter 5: Life Processes","q":"Bile, which breaks fats into small globules, is made by the:","o":["liver","pancreas","stomach","gall bladder"],"a":0,"ex":"It is stored in the gall bladder.","w":["Correct.","Wrong: it makes pancreatic juice.","Wrong: it makes gastric juice.","Wrong: it only stores bile."],"id":"sci-10-science-035","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"वसा को छोटी गोलिकाओं में तोड़ने वाला पित्त किससे बनता है?","o":["यकृत","अग्न्याशय","आमाशय","पित्ताशय"],"ex":"यह पित्ताशय में संचित होता है।","w":["सही।","गलत: यह अग्न्याशयिक रस बनाता है।","गलत: यह जठर रस बनाता है।","गलत: यह केवल पित्त संचित करता है।"]}},{"t":"Chapter 5: Life Processes","q":"Muscle cramps after hard exercise are caused by the build-up of:","o":["ethanol","carbon dioxide","lactic acid","glucose"],"a":2,"ex":"Without enough oxygen, muscles break glucose into lactic acid.","w":["Wrong: yeast makes ethanol.","Wrong: not the cause of cramps.","Correct.","Wrong: not the cause."],"id":"sci-10-science-036","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"कठिन व्यायाम के बाद पेशियों में क्रैम्प किसके जमा होने से होते हैं?","o":["एथेनॉल","कार्बन डाइऑक्साइड","लैक्टिक अम्ल","ग्लूकोज़"],"ex":"पर्याप्त ऑक्सीजन न होने पर पेशियाँ ग्लूकोज़ को लैक्टिक अम्ल में तोड़ती हैं।","w":["गलत: यीस्ट एथेनॉल बनाता है।","गलत: क्रैम्प का कारण नहीं।","सही।","गलत: कारण नहीं।"]}},{"t":"Chapter 5: Life Processes","q":"In yeast, anaerobic respiration produces:","o":["lactic acid","ethanol and carbon dioxide","water and oxygen","only water"],"a":1,"ex":"This is why yeast is used in baking and brewing.","w":["Wrong: this happens in muscles.","Correct.","Wrong: not this.","Wrong: not this."],"id":"sci-10-science-037","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"यीस्ट में अवायवीय श्वसन से बनते हैं:","o":["लैक्टिक अम्ल","एथेनॉल और कार्बन डाइऑक्साइड","जल और ऑक्सीजन","केवल जल"],"ex":"इसी कारण यीस्ट बेकिंग और मद्य निर्माण में प्रयुक्त होता है।","w":["गलत: यह पेशियों में होता है।","सही।","गलत: यह नहीं।","गलत: यह नहीं।"]}},{"t":"Chapter 5: Life Processes","q":"How many chambers does the heart of a frog have?","o":["Two","One","Four","Three"],"a":3,"ex":"Mammals and birds have four, fish two.","w":["Wrong: this is fish.","Wrong: not true.","Wrong: this is mammals and birds.","Correct."],"id":"sci-10-science-038","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"मेंढक के हृदय में कितने कोष्ठ होते हैं?","o":["दो","एक","चार","तीन"],"ex":"स्तनधारियों और पक्षियों में चार, मछलियों में दो होते हैं।","w":["गलत: यह मछली है।","गलत: सही नहीं।","गलत: यह स्तनधारी और पक्षी हैं।","सही।"]}},{"t":"Chapter 5: Life Processes","q":"Normal blood pressure in an adult is about:","o":["80/40 mm Hg","120/80 mm Hg","160/120 mm Hg","200/100 mm Hg"],"a":1,"ex":"It is measured with a sphygmomanometer.","w":["Wrong: too low.","Correct.","Wrong: hypertension.","Wrong: severe hypertension."],"id":"sci-10-science-039","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"एक वयस्क का सामान्य रक्तदाब लगभग कितना होता है?","o":["80/40 mm Hg","120/80 mm Hg","160/120 mm Hg","200/100 mm Hg"],"ex":"इसे स्फ़ाइग्मोमैनोमीटर से मापा जाता है।","w":["गलत: बहुत कम।","सही।","गलत: अति तनाव।","गलत: गंभीर अति तनाव।"]}},{"t":"Chapter 5: Life Processes","q":"The basic filtration unit of the kidney is the:","o":["nephron","neuron","alveolus","villus"],"a":0,"ex":"Each kidney has a very large number of nephrons.","w":["Correct.","Wrong: a nerve cell.","Wrong: an air sac in the lungs.","Wrong: absorbs food in the intestine."],"id":"sci-10-science-040","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"वृक्क की मूल निस्यंदन इकाई है:","o":["वृक्काणु (नेफ़्रॉन)","न्यूरॉन","कूपिका","दीर्घरोम"],"ex":"हर वृक्क में बहुत बड़ी संख्या में वृक्काणु होते हैं।","w":["सही।","गलत: तंत्रिका कोशिका।","गलत: फेफड़ों की वायु कोष्ठिका।","गलत: आँत में भोजन अवशोषित करता है।"]}}]};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"sci-10-science-ch05","title":"Chapter 5 quiz: Life Processes","title_hi":"अध्याय 5 प्रश्नोत्तरी: जैव प्रक्रम","desc":"Class 10, Science: 8 questions on this chapter.","desc_hi":"कक्षा 10, विज्ञान: इस अध्याय पर 8 प्रश्न।","subject":"Science & Technology","back":"../ncert/sci-10-science.html","chapter":1,"home":"../index.html","minutes":10,"questions":[{"t":"Chapter 5: Life Processes","q":"The opening and closing of stomata is controlled by:","o":["guard cells","xylem","phloem","root hairs"],"a":0,"ex":"Guard cells swell with water to open the pore.","w":["Correct.","Wrong: it carries water.","Wrong: it carries food.","Wrong: they absorb water."],"id":"sci-10-science-033","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"रंध्रों का खुलना और बंद होना किससे नियंत्रित होता है?","o":["द्वार कोशिकाएँ","जाइलम","फ़्लोएम","मूलरोम"],"ex":"द्वार कोशिकाएँ जल से फूलकर छिद्र खोलती हैं।","w":["सही।","गलत: यह जल ले जाता है।","गलत: यह भोजन ले जाता है।","गलत: ये जल अवशोषित करते हैं।"]}},{"t":"Chapter 5: Life Processes","q":"Which enzyme in saliva breaks down starch?","o":["Pepsin","Lipase","Trypsin","Salivary amylase"],"a":3,"ex":"Starch is broken into simple sugar.","w":["Wrong: digests proteins in the stomach.","Wrong: digests fats.","Wrong: digests proteins in the small intestine.","Correct."],"id":"sci-10-science-034","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"लार का कौन-सा एंज़ाइम मंड को तोड़ता है?","o":["पेप्सिन","लाइपेज़","ट्रिप्सिन","लार एमिलेस"],"ex":"मंड सरल शर्करा में टूटता है।","w":["गलत: आमाशय में प्रोटीन पचाता है।","गलत: वसा पचाता है।","गलत: क्षुद्रांत्र में प्रोटीन पचाता है।","सही।"]}},{"t":"Chapter 5: Life Processes","q":"Bile, which breaks fats into small globules, is made by the:","o":["liver","pancreas","stomach","gall bladder"],"a":0,"ex":"It is stored in the gall bladder.","w":["Correct.","Wrong: it makes pancreatic juice.","Wrong: it makes gastric juice.","Wrong: it only stores bile."],"id":"sci-10-science-035","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"वसा को छोटी गोलिकाओं में तोड़ने वाला पित्त किससे बनता है?","o":["यकृत","अग्न्याशय","आमाशय","पित्ताशय"],"ex":"यह पित्ताशय में संचित होता है।","w":["सही।","गलत: यह अग्न्याशयिक रस बनाता है।","गलत: यह जठर रस बनाता है।","गलत: यह केवल पित्त संचित करता है।"]}},{"t":"Chapter 5: Life Processes","q":"Muscle cramps after hard exercise are caused by the build-up of:","o":["ethanol","carbon dioxide","lactic acid","glucose"],"a":2,"ex":"Without enough oxygen, muscles break glucose into lactic acid.","w":["Wrong: yeast makes ethanol.","Wrong: not the cause of cramps.","Correct.","Wrong: not the cause."],"id":"sci-10-science-036","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"कठिन व्यायाम के बाद पेशियों में क्रैम्प किसके जमा होने से होते हैं?","o":["एथेनॉल","कार्बन डाइऑक्साइड","लैक्टिक अम्ल","ग्लूकोज़"],"ex":"पर्याप्त ऑक्सीजन न होने पर पेशियाँ ग्लूकोज़ को लैक्टिक अम्ल में तोड़ती हैं।","w":["गलत: यीस्ट एथेनॉल बनाता है।","गलत: क्रैम्प का कारण नहीं।","सही।","गलत: कारण नहीं।"]}},{"t":"Chapter 5: Life Processes","q":"In yeast, anaerobic respiration produces:","o":["lactic acid","ethanol and carbon dioxide","water and oxygen","only water"],"a":1,"ex":"This is why yeast is used in baking and brewing.","w":["Wrong: this happens in muscles.","Correct.","Wrong: not this.","Wrong: not this."],"id":"sci-10-science-037","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"यीस्ट में अवायवीय श्वसन से बनते हैं:","o":["लैक्टिक अम्ल","एथेनॉल और कार्बन डाइऑक्साइड","जल और ऑक्सीजन","केवल जल"],"ex":"इसी कारण यीस्ट बेकिंग और मद्य निर्माण में प्रयुक्त होता है।","w":["गलत: यह पेशियों में होता है।","सही।","गलत: यह नहीं।","गलत: यह नहीं।"]}},{"t":"Chapter 5: Life Processes","q":"How many chambers does the heart of a frog have?","o":["Two","One","Four","Three"],"a":3,"ex":"Mammals and birds have four, fish two.","w":["Wrong: this is fish.","Wrong: not true.","Wrong: this is mammals and birds.","Correct."],"id":"sci-10-science-038","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"मेंढक के हृदय में कितने कोष्ठ होते हैं?","o":["दो","एक","चार","तीन"],"ex":"स्तनधारियों और पक्षियों में चार, मछलियों में दो होते हैं।","w":["गलत: यह मछली है।","गलत: सही नहीं।","गलत: यह स्तनधारी और पक्षी हैं।","सही।"]}},{"t":"Chapter 5: Life Processes","q":"Normal blood pressure in an adult is about:","o":["80/40 mm Hg","120/80 mm Hg","160/120 mm Hg","200/100 mm Hg"],"a":1,"ex":"It is measured with a sphygmomanometer.","w":["Wrong: too low.","Correct.","Wrong: hypertension.","Wrong: severe hypertension."],"id":"sci-10-science-039","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"एक वयस्क का सामान्य रक्तदाब लगभग कितना होता है?","o":["80/40 mm Hg","120/80 mm Hg","160/120 mm Hg","200/100 mm Hg"],"ex":"इसे स्फ़ाइग्मोमैनोमीटर से मापा जाता है।","w":["गलत: बहुत कम।","सही।","गलत: अति तनाव।","गलत: गंभीर अति तनाव।"]}},{"t":"Chapter 5: Life Processes","q":"The basic filtration unit of the kidney is the:","o":["nephron","neuron","alveolus","villus"],"a":0,"ex":"Each kidney has a very large number of nephrons.","w":["Correct.","Wrong: a nerve cell.","Wrong: an air sac in the lungs.","Wrong: absorbs food in the intestine."],"id":"sci-10-science-040","h":{"t":"अध्याय 5: जैव प्रक्रम","q":"वृक्क की मूल निस्यंदन इकाई है:","o":["वृक्काणु (नेफ़्रॉन)","न्यूरॉन","कूपिका","दीर्घरोम"],"ex":"हर वृक्क में बहुत बड़ी संख्या में वृक्काणु होते हैं।","w":["सही।","गलत: तंत्रिका कोशिका।","गलत: फेफड़ों की वायु कोष्ठिका।","गलत: आँत में भोजन अवशोषित करता है।"]}}]};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
    it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
 window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -378,7 +378,7 @@ var SRS = window.SRS = (function () {
 
   /* ---------- i18n ---------- */
   var UI = {
-    all: ['← All tests', '← सभी टेस्ट'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    all: ['← All tests', '← सभी टेस्ट'], chap: ['← The chapter', '← अध्याय'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
     topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
     exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
     mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
@@ -423,7 +423,7 @@ var SRS = window.SRS = (function () {
   }
   function crumb() {
     var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
-    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb('all') + '</a>';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb(T.chapter ? 'chap' : 'all') + '</a>';
     return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
   }
   function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
@@ -507,7 +507,7 @@ var SRS = window.SRS = (function () {
     var i = st.cur, q = Q(i), id = st.order[i];
     st.vis[id] = 1;
     var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
-    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + '</span></div>' +
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></div>' +
       '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
     q.o.forEach(function (o, k) {
       var cls = 'opt';
@@ -599,6 +599,7 @@ var SRS = window.SRS = (function () {
   }
   // Papers that mix subjects (previous papers, mocks) are reported by subject; single-subject tests by topic.
   var SUB_HI = { 'Polity': 'राजव्यवस्था', 'History': 'इतिहास', 'Art & Culture': 'कला एवं संस्कृति', 'Geography': 'भूगोल', 'Economy': 'अर्थव्यवस्था', 'Environment': 'पर्यावरण', 'Science & Technology': 'विज्ञान एवं प्रौद्योगिकी', 'Current Affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT' };
+  function YR(q) { return q.y ? ' · UPSC ' + q.y : ''; }   // year of a real question shown outside its paper
   function grp(q) { return q.s || q.t; }
   function grpHi(q) { return q.s ? SUB_HI[q.s] : q.h && q.h.t; }
   function score() {
@@ -668,7 +669,7 @@ var SRS = window.SRS = (function () {
       var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
       if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
       var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
-      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
       q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
       out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
     });

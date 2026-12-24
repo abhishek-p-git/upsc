@@ -31,6 +31,8 @@ Question tests
 
 Notes      : data/notes/<name>.md + <name>.hi.md   (front matter + markdown; see tools/notes_md.py)
 CA digests : data/ca-live/<set-id>.digest.md + .digest.hi.md
+Detailed   : data/detail/<notes-id>.md + .hi.md (one '## Chapter N: title' section per chapter) + <notes-id>.pyq
+             ('N: 23-050 24-062' = the real UPSC questions, year-number, tested after chapter N)
 NCERT notes: data/ncert/plan.json (book list) + data/ncert/<book-id>.md + .hi.md (one '## ' section per chapter)
 Pages      : data/pages/pyq-ncert.md, data/pages/updates.md (+ .hi.md)
 
@@ -332,9 +334,10 @@ def answer_page(test, depth=1, active=''):
                      f'<span class="l-en">{E(q["o"][j])}</span>' + (f'<span class="l-hi sub">{E(hi_o)}</span>' if hi_o else '') +
                      f'<div class="nt"><span class="l-en">{E(q["w"][j])}</span>' + (f'<span class="l-hi sub">{E(hi_w)}</span>' if hi_w else '') + '</div></div></li>')
         tp = q.get('t', '')
+        yr = f' · UPSC {q["y"]}' if q.get('y') else ''
         parts.append(
             f'<article class="aq" data-q="{E(q["id"])}" data-a="{q["a"]}"{b_attr(q)}><div class="aq-h"><b>{i}.</b> '
-            f'<span class="tp">{bi(tp, h.get("t", "") if h else "")}</span><span class="ya"></span></div>'
+            f'<span class="tp">{bi(tp, h.get("t", "") if h else "")}{yr}</span><span class="ya"></span></div>'
             f'<div class="qtext l-en">{qtext(q["q"], q.get("g", ""))}</div>' + (f'<div class="qtext l-hi sub">{qtext(h["q"], h.get("g") or q.get("g", ""), True)}</div>' if h.get('q') else '') +
             f'<ol class="aopts">{opts}</ol>'
             f'<div class="aex"><b>' + ('<span class="l-en">Dropped by UPSC. Explanation</span><span class="l-hi inl">UPSC द्वारा हटाया गया। व्याख्या</span>' if q.get('x') else
@@ -556,15 +559,18 @@ def build():
     for c in catalog:
         for t in c['tests']:
             sub_test.setdefault(t['subject'], []).append(t)
+    detail = build_detail(notes, sub_test, bank)
     for meta, en, hi in notes:
         practice = ''
+        if meta['id'] in detail:
+            practice += f'<a class="btn pri" href="../{detail[meta["id"]]["file"]}">{bih("Read it in detail", "विस्तार से पढ़ें")}</a>'
         for t in sub_test.get(meta.get('subject', ''), [])[:3]:
             practice += f'<a class="btn pri" href="../{t["file"]}">{bih("Practise: " + t["title"].split(":")[0], ("अभ्यास: " + t["title_hi"].split(":")[0]) if t["title_hi"] else "")}</a>'
         (nout / f'{meta["id"]}.html').write_text(note_page(meta, en, hi, 1, 'notes', [('index.html', 'Home', 'मुख पृष्ठ'), ('notes/index.html', 'Notes', 'नोट्स')], practice), encoding='utf-8')
         note_list.append({'id': meta['id'], 'title': meta.get('title', ''), 'title_hi': meta.get('title_hi', ''),
                           'desc': meta.get('desc', ''), 'desc_hi': meta.get('desc_hi', ''), 'group': meta.get('group', 'GS Paper I'),
                           'file': f'notes/{meta["id"]}.html', 'subject': meta.get('subject', ''),
-                          'parts': note_parts(meta['id'], en)})
+                          'parts': note_parts(meta['id'], en), 'detail': detail.get(meta['id'])})
     (nout / 'index.html').write_text(notes_index(note_list), encoding='utf-8')
 
     # NCERT chapter-wise notes
@@ -608,6 +614,84 @@ def parse_updates(md):
     return out
 
 
+def build_detail(notes, sub_test, bank):
+    """Detailed chapters, data/detail/<notes-id>.md: one page per subject. After each chapter comes a test made of the
+    real UPSC questions on it, listed in <notes-id>.pyq. The questions are the ones in data/pyq, so they are not added
+    to the bank or to the totals a second time."""
+    src, out = ROOT / 'data' / 'detail', ROOT / 'detail'
+    real = {q['id']: q for q in bank if q['k'] == 'pyq'}
+    res, used = {}, {}
+    for meta0, _, _ in notes:
+        nid, subject = meta0['id'], meta0.get('subject', '')
+        p = src / f'{nid}.md'
+        if not p.exists():
+            continue
+        out.mkdir(exist_ok=True)
+        meta, en, hi = read_md_pair(p)
+        heads, hheads = notes_md.sections(en), notes_md.sections(hi)
+        pick = {}
+        for ln in (src / f'{nid}.pyq').read_text(encoding='utf-8').splitlines():
+            if ln.strip() and not ln.startswith('#'):
+                n, ids = ln.split(':')
+                pick[int(n)] = [f'pyq-20{x[:2]}-gs1-{x[3:]}' for x in ids.split()]
+        chs, after, total = [], [], 0
+        for i, (t, md) in enumerate(heads):
+            m, mh = re.match(r'Chapter (\d+): (.+)', t), re.match(r'अध्याय (\d+): (.+)', hheads[i][0])
+            if not (m and mh and int(m.group(1)) == int(mh.group(1)) == i + 1):
+                raise SystemExit(f'{p}: section {i + 1} must be "## Chapter {i + 1}: ..." and "## अध्याय {i + 1}: ..."')
+            n, qs = i + 1, []
+            for qid in pick.pop(n, []):
+                if qid not in real or qid in used or real[qid]['s'] != subject:
+                    raise SystemExit(f'data/detail/{nid}.pyq: {qid} is ' + (f'already under {used[qid]}' if qid in used else f'not a {subject} question'))
+                used[qid] = f'{nid} chapter {n}'
+                q = dict(real[qid], y=qid[4:8])
+                for k in 'skf':
+                    q.pop(k, None)
+                qs.append(q)
+            tid, btn = f'{nid}-ch{n:02d}', ''
+            if qs:
+                test = {'id': tid, 'title': f'UPSC questions on chapter {n}: {m.group(2)}', 'title_hi': f'अध्याय {n} पर UPSC के प्रश्न: {mh.group(2)}',
+                        'desc': f'{len(qs)} real questions from the Prelims papers of 2017 to 2026. They are also in the year-wise papers.',
+                        'desc_hi': f'2017 से 2026 के प्रारंभिक परीक्षा प्रश्नपत्रों के {len(qs)} असली प्रश्न। ये वर्षवार प्रश्नपत्रों में भी हैं।',
+                        'subject': subject, 'back': f'{nid}.html#s{i}', 'chapter': 1, 'home': '../index.html', 'minutes': max(3, round(len(qs) * 1.2)), 'questions': qs}
+                (out / f'{tid}.html').write_text(test_page(test, active='notes'), encoding='utf-8')
+                (out / f'{tid}-pdf.html').write_text(answer_page(test, active='notes'), encoding='utf-8')
+                total += len(qs)
+                btn = (f'<a class="btn pri" href="{tid}.html" data-tid="{tid}">{bi(f"UPSC questions on this chapter ({len(qs)})", f"इस अध्याय पर UPSC के प्रश्न ({len(qs)})")}</a>'
+                       f'<a class="btn" href="{tid}-pdf.html">{bi("Answers PDF", "उत्तर PDF")}</a>')
+            after.append(f'<div class="qz noprint" data-rk="detail-{nid}#{n}">{btn}<button class="btn rd" type="button">{bi("Mark chapter as read", "अध्याय पढ़ा हुआ चिह्नित करें")}</button><span class="best"></span></div>')
+            chs.append({'n': n, 'title': m.group(2), 'title_hi': mh.group(2), 'sec': i, 'quiz': f'detail/{tid}.html' if qs else '', 'qid': tid if qs else '',
+                        'nq': len(qs), 'm': max(10, round(len(md.split()) / 55 / 5) * 5)})
+        if pick:
+            raise SystemExit(f'data/detail/{nid}.pyq: no such chapter {sorted(pick)}')
+        practice = f'<a class="btn" href="../notes/{nid}.html">{bih("Short notes", "संक्षिप्त नोट्स")}</a>'
+        for t in sub_test.get(subject, [])[:2]:
+            practice += f'<a class="btn" href="../{t["file"]}">{bih("Practise: " + t["title"].split(":")[0], ("अभ्यास: " + t["title_hi"].split(":")[0]) if t["title_hi"] else "")}</a>'
+        crumbs = [('index.html', 'Home', 'मुख पृष्ठ'), ('notes/index.html', 'Notes', 'नोट्स')]
+        (out / f'{nid}.html').write_text(note_page(meta, en, hi, 1, 'notes', crumbs, practice, after=after) + READ_JS, encoding='utf-8')
+        res[nid] = {'file': f'detail/{nid}.html', 'title': meta['title'], 'title_hi': meta['title_hi'], 'desc': meta['desc'], 'desc_hi': meta['desc_hi'],
+                    'short': meta0.get('title', '').split(':')[0], 'short_hi': meta0.get('title_hi', '').split(':')[0], 'chapters': chs, 'n_q': total}
+        print(f'detail/{nid}.html  {len(chs)} chapters, {total} UPSC questions')
+    # a subject is checked for forgotten questions once all of its notes pages have detailed chapters
+    for subject in {m.get('subject') for m, _, _ in notes}:
+        if all(m['id'] in res for m, _, _ in notes if m.get('subject') == subject):
+            left = [i for i, q in real.items() if q['s'] == subject and i not in used]
+            if left:
+                raise SystemExit(f'data/detail: {subject} questions not placed in any chapter: {left}')
+    if res:
+        (out / 'index.html').write_text('<!doctype html><meta http-equiv="refresh" content="0;url=../notes/index.html">', encoding='utf-8')
+    return res
+
+
+def detail_cards(note_list, pre=''):
+    ds = [n['detail'] for n in note_list if n.get('detail')]
+    if not ds:
+        return ''
+    return '<div class="nl">' + ''.join(
+        f'<a href="{pre}{d["file"]}"><b>{bih(d["title"], d["title_hi"])}</b><span class="d l-en">{E(d["desc"])}</span>'
+        f'<span class="d l-hi sub">{E(d["desc_hi"])}</span></a>' for d in ds) + '</div>'
+
+
 def ncert_quizzes(book, subject, seen):
     """data/ncert-quiz/<book-id>.txt (+ .hi.txt): one 'T: Chapter N: title' topic per chapter -> one test per chapter."""
     p = ROOT / 'data' / 'ncert-quiz' / f"{book['id']}.txt"
@@ -636,7 +720,7 @@ def ncert_quizzes(book, subject, seen):
         out[n] = {'id': tid, 'title': f"Chapter {n} quiz: {name}", 'title_hi': f"अध्याय {n} प्रश्नोत्तरी: {hname}" if hname else '',
                   'desc': f"Class {book['class']}, {book['title']}: {len(cq)} questions on this chapter.",
                   'desc_hi': f"कक्षा {book['class']}, {book['title_hi']}: इस अध्याय पर {len(cq)} प्रश्न।",
-                  'subject': subject, 'back': f"../ncert/{book['id']}.html", 'home': '../index.html',
+                  'subject': subject, 'back': f"../ncert/{book['id']}.html", 'chapter': 1, 'home': '../index.html',
                   'minutes': max(5, round(len(cq) * 1.2)), 'questions': cq}
     return out
 
@@ -740,6 +824,12 @@ def ncert_index(subjects, books):
     return shell('NCERT chapter-wise notes', html_, depth=1, active='ncert')
 
 
+def detail_line(note_list):
+    ds = [n['detail'] for n in note_list if n.get('detail')]
+    return ''.join(f'<p class="sub" style="margin-top:12px"><a href="{d["file"]}"><b>{bi(d["title"], d["title_hi"])}</b></a> · '
+                   + bi(f'with {d["n_q"]} real UPSC questions placed chapter by chapter', f'{d["n_q"]} असली UPSC प्रश्न अध्यायवार') + '</p>' for d in ds)
+
+
 def ncert_line(ncert):
     if not ncert:
         return ''
@@ -759,10 +849,15 @@ def notes_index(note_list):
         body += f'<section class="sec"><h2>{bih(g, GROUP_HI.get(g, ""))}</h2><div class="nl">' + ''.join(
             f'<a href="{n["id"]}.html"><b>{bih(n["title"], n["title_hi"])}</b><span class="d l-en">{E(n["desc"])}</span>'
             f'<span class="d l-hi sub">{E(n["desc_hi"])}</span></a>' for n in ns) + '</div></section>'
+    cards = detail_cards(note_list, '../')
+    if cards:
+        body = (f'<section class="sec"><h2>{bih("Detailed chapters", "विस्तृत अध्याय")}</h2><p class="sub">'
+                + bi('Learn the subject here first. After each chapter, answer the real UPSC questions on it. More subjects are being added one by one.',
+                     'विषय पहले यहाँ सीखें। हर अध्याय के बाद उस पर UPSC के असली प्रश्न हल करें। बाकी विषय एक-एक करके जोड़े जा रहे हैं।') + f'</p>{cards}</section>') + body
     html_ = ('<main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
-             '<h1><span class="l-en">Short notes and mind maps</span><span class="l-hi sub">संक्षिप्त नोट्स और माइंड मैप</span></h1>'
-             '<p class="lede"><span class="l-en">One page per subject, written for Prelims: the facts UPSC keeps returning to, tables to compare, and mind maps to recall a topic at a glance. Each page links to its practice test.</span>'
-             '<span class="l-hi sub">हर विषय का एक पृष्ठ, प्रारंभिक परीक्षा के लिए: वे तथ्य जिन पर UPSC बार-बार लौटता है, तुलना के लिए तालिकाएँ, और एक नज़र में विषय याद करने के लिए माइंड मैप। हर पृष्ठ अपने अभ्यास टेस्ट से जुड़ा है।</span></p>'
+             '<h1><span class="l-en">Notes and mind maps</span><span class="l-hi sub">नोट्स और माइंड मैप</span></h1>'
+             '<p class="lede"><span class="l-en">Detailed chapters to learn a subject, and one short page per subject to revise it: the facts UPSC keeps returning to, tables to compare, and mind maps to recall a topic at a glance. Each page links to its practice test.</span>'
+             '<span class="l-hi sub">विषय सीखने के लिए विस्तृत अध्याय, और दोहराने के लिए हर विषय का एक संक्षिप्त पृष्ठ: वे तथ्य जिन पर UPSC बार-बार लौटता है, तुलना के लिए तालिकाएँ, और एक नज़र में विषय याद करने के लिए माइंड मैप। हर पृष्ठ अपने अभ्यास टेस्ट से जुड़ा है।</span></p>'
              + body + '</main>')
     return shell('Notes and mind maps', html_, depth=1, active='notes')
 
@@ -974,6 +1069,7 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
   <h2>{bih('Short notes and mind maps', 'संक्षिप्त नोट्स और माइंड मैप')}</h2>
   <p class="sub">{bi('Read a subject, then test it. Every page has tables, mind maps and the facts UPSC keeps asking about.', 'विषय पढ़ें, फिर उसका टेस्ट दें। हर पृष्ठ में तालिकाएँ, माइंड मैप और वे तथ्य हैं जो UPSC बार-बार पूछता है।')}</p>
   <div class="nl">{nl}</div>
+  {detail_line(note_list)}
   {ncert_line(ncert)}
 </section>
 
@@ -1040,6 +1136,14 @@ def plan_page(catalog, note_list, ncert):
             chapters[key] = {'b': f"Class {b['class']}: {b['title']}", 'bh': f"कक्षा {b['class']}: {b['title_hi']}",
                              'n': ch['n'], 't': re.sub(r'^Chapter \d+\s*:\s*', '', ch['title']), 'th': ch.get('title_hi', ''),
                              'u': f"ncert/{b['id']}.html#s{ch['sec']}", 'q': ch['quiz'], 'qid': ch['qid']}
+    detail = {}
+    for n in note_list:
+        d = n.get('detail')
+        for ch in d['chapters'] if d else []:
+            key = f"detail-{n['id']}#{ch['n']}"
+            detail.setdefault(n['id'], []).append(key)
+            chapters[key] = {'b': d['short'], 'bh': d['short_hi'], 'n': ch['n'], 't': ch['title'], 'th': ch['title_hi'], 'u': f"{d['file']}#s{ch['sec']}",
+                             'q': ch['quiz'], 'qid': ch['qid'], 'y': ch['nq'], 'm': ch['m']}
     notes, known = {n['id']: n for n in note_list}, {t['id'] for t in tests}
     missing = [x for n, books, ts in STUDY_BLOCKS for x in [n] * (n not in notes) + [i for i in books if i not in by_book] + [t for t in ts if t not in known]]
     unplanned = [n for n in notes if n not in {b[0] for b in STUDY_BLOCKS}]
@@ -1050,7 +1154,7 @@ def plan_page(catalog, note_list, ncert):
         n, ps = notes[nid], notes[nid]['parts']
         parts = [{'k': f'{nid}:{i}', 't': n['title'].split(':')[0], 'th': n['title_hi'].split(':')[0], 'i': i, 'of': len(ps),
                   'u': n['file'] + (f'#s{sec}' if i > 1 else ''), 'm': max(10, round(words / 90 / 5) * 5)} for i, (sec, words) in enumerate(ps, 1)]
-        blocks.append({'parts': parts, 'ch': [k for b in books for k in by_book[b]], 'tests': ts})
+        blocks.append({'parts': parts, 'ch': detail.get(nid, []) + [k for b in books for k in by_book[b]], 'tests': ts})
         used.update(books)
     data = {'v': 1, 'exam': EXAM, 'ms': MILESTONES, 'tests': tests, 'ch': chapters, 'blocks': blocks,
             'parts': [p for b in blocks for p in b['parts']], 'more': [k for b, ks in by_book.items() if b not in used for k in ks]}
@@ -1067,8 +1171,8 @@ def plan_page(catalog, note_list, ncert):
                                                           'यह पेज खोलते ही योजना आपकी असली प्रगति से दोबारा बनती है, इसलिए छूटा हुआ दिन बाकी काम को बस आगे खिसकाता है।') + '</p>'
             '<div id="ahead"></div></section>'
             '<section class="sec"><h2><span class="l-en">How the plan works</span><span class="l-hi sub">योजना कैसे काम करती है</span></h2><ul class="howto">'
-            '<li>' + bi('Until 28 February: one subject at a time. Read its notes, then its first-priority NCERT chapters with a quiz after each, then take its 100-question test. Current-affairs test on Tuesday, maps on Thursday, CSAT on Saturday, a full GS paper on Sunday.',
-                         '28 फ़रवरी तक: एक समय में एक विषय। पहले उसके नोट्स पढ़ें, फिर पहली प्राथमिकता वाले NCERT अध्याय और हर अध्याय के बाद प्रश्नोत्तरी, फिर उसका 100 प्रश्नों का टेस्ट। मंगलवार को करेंट अफेयर्स टेस्ट, गुरुवार को मानचित्र, शनिवार को CSAT, रविवार को पूरा GS प्रश्नपत्र।') + '</li>'
+            '<li>' + bi('Until 28 February: one subject at a time. Read its detailed chapters (where they are ready), answering the real UPSC questions after each, then its short notes and first-priority NCERT chapters, then take its 100-question test. Current-affairs test on Tuesday, maps on Thursday, CSAT on Saturday, a full GS paper on Sunday.',
+                         '28 फ़रवरी तक: एक समय में एक विषय। पहले उसके विस्तृत अध्याय पढ़ें (जहाँ तैयार हों) और हर अध्याय के बाद UPSC के असली प्रश्न हल करें, फिर संक्षिप्त नोट्स और पहली प्राथमिकता वाले NCERT अध्याय, फिर उसका 100 प्रश्नों का टेस्ट। मंगलवार को करेंट अफेयर्स टेस्ट, गुरुवार को मानचित्र, शनिवार को CSAT, रविवार को पूरा GS प्रश्नपत्र।') + '</li>'
             '<li>' + bi('March and April: second and third reading of all notes, the remaining NCERT books, a full GS paper on Wednesday and Sunday, CSAT on Saturday, and your weakest subject and current-affairs tests on the other days.',
                          'मार्च और अप्रैल: सभी नोट्स का दूसरा और तीसरा पाठ, बाकी NCERT पुस्तकें, बुधवार और रविवार को पूरा GS प्रश्नपत्र, शनिवार को CSAT, और बाकी दिन आपके सबसे कमज़ोर विषय और करेंट अफेयर्स के टेस्ट।') + '</li>'
             '<li>' + bi('May: a full GS paper every other day, CSAT every fourth day, and one more reading of the notes. No full test on the last two days.',

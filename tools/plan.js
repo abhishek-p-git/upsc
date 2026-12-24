@@ -33,12 +33,14 @@
   function phase(d) { return d < REVISE ? 'build' : d < FINAL ? 'revise' : d < exam ? 'final' : 'exam'; }
 
   /* ---------- pieces of a day ---------- */
-  // reading queue: subject by subject, notes first, then the NCERT chapters
+  // reading queue, subject by subject: detailed chapters, the short notes, then the NCERT chapters
   function units(S) {
     var q = [];
     D.blocks.forEach(function (b, i) {
+      function add(detailed) { b.ch.forEach(function (k) { if (!S.read[k] && (D.ch[k].y != null) === detailed) q.push({ ch: D.ch[k], k: k, b: i }); }); }
+      add(true);
       b.parts.forEach(function (p) { if (!S.read['n1:' + p.k]) q.push({ note: p, b: i }); });
-      b.ch.forEach(function (k) { if (!S.read[k]) q.push({ ch: D.ch[k], k: k, b: i }); });
+      add(false);
     });
     return q;
   }
@@ -52,10 +54,10 @@
     var of = p.of > 1 ? ' (part ' + p.i + ' of ' + p.of + ')' : '', ofh = p.of > 1 ? ' (भाग ' + p.i + '/' + p.of + ')' : '';
     return { id: 'note:' + pass + ':' + p.k, read: 'n' + pass + ':' + p.k, u: p.u, t: verb + p.t + of, th: verbHi + p.th + ofh, tag: tag, m: p.m };
   }
-  function chTasks(k, L) {
-    var c = D.ch[k];
-    L.push({ id: 'read:' + k, read: k, u: c.u, t: 'Read ' + c.b + ', chapter ' + c.n + ': ' + c.t, th: 'पढ़ें: ' + c.bh + ', अध्याय ' + c.n + ': ' + (c.th || c.t), tag: 'Read', m: 10 });
-    if (c.q) L.push({ id: 'quiz:' + c.qid, test: c.qid, u: c.q, t: 'Take the chapter ' + c.n + ' quiz', th: 'अध्याय ' + c.n + ' की प्रश्नोत्तरी दें', tag: 'Quiz', m: 10 });
+  function chTasks(k, L) {                 // c.y: a detailed chapter of these notes, with c.y real UPSC questions; otherwise an NCERT chapter
+    var c = D.ch[k], det = c.y != null;
+    L.push({ id: 'read:' + k, read: k, u: c.u, t: 'Read ' + c.b + (det ? ' in detail' : '') + ', chapter ' + c.n + ': ' + c.t, th: 'पढ़ें: ' + c.bh + (det ? ' विस्तार से' : '') + ', अध्याय ' + c.n + ': ' + (c.th || c.t), tag: 'Read', m: c.m || 10 });
+    if (c.q) L.push({ id: 'quiz:' + c.qid, test: c.qid, u: c.q, t: det ? 'Answer the UPSC questions on chapter ' + c.n + ' (' + c.y + ')' : 'Take the chapter ' + c.n + ' quiz', th: det ? 'अध्याय ' + c.n + ' पर UPSC के प्रश्न हल करें (' + c.y + ')' : 'अध्याय ' + c.n + ' की प्रश्नोत्तरी दें', tag: 'Quiz', m: det ? Math.max(5, Math.round(c.y * 1.5)) : 10 });
   }
   // least taken first, then the lowest best score; ties keep the list order
   function pick(S, f) {
@@ -161,7 +163,7 @@
       };
     });
     sv('upsc-tbsum:' + TK, { d: done, n: L.length });
-    var all = Object.keys(D.ch), rd = all.filter(function (k) { return R[k]; }).length;
+    var all = Object.keys(D.ch).filter(function (k) { return D.ch[k].y == null; }), rd = all.filter(function (k) { return R[k]; }).length;
     $('ncp').innerHTML = bi('NCERT chapters read: ' + rd + ' of ' + all.length, 'पढ़े गए NCERT अध्याय: ' + all.length + ' में से ' + rd);
     week();
   }

@@ -38,8 +38,8 @@ h3{font-size:1.05rem;margin:.8em 0 .4em}
 .btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
 .btn:disabled{opacity:.5;cursor:not-allowed}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
-@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
 
 /* site header (all pages) */
 .site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
@@ -86,7 +86,7 @@ body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
 .pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
 .pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
 .pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
-.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
@@ -113,7 +113,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
 .modal .card{max-width:440px;width:100%}
 label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
-select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
 .kbd{font-size:.8rem;color:var(--muted)}
 .hist td{font-size:.86rem}
 .crumb{font-size:.92rem;margin-bottom:8px}
@@ -138,8 +138,8 @@ select,input[type=number],input[type=search],input[type=text]{font:inherit;paddi
 .sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
 
 /* hero: the countdown sheet */
-.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) 1fr;gap:26px;align-items:start}
-@media (max-width:860px){.sheet{grid-template-columns:1fr}}
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
 .cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
 .cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
 .cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
@@ -152,7 +152,7 @@ select,input[type=number],input[type=search],input[type=text]{font:inherit;paddi
 .omr td{padding:0;border:none}
 .omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
 .omr .b.past{background:var(--brand);border-color:var(--brand)}
-.omr .b.today{border:2.5px solid var(--ink)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
 .omr .b.ms{background:var(--hl);border-color:var(--hl)}
 .omr .b.exam{background:var(--ink);border-color:var(--ink)}
 .omr .b.none{visibility:hidden}
@@ -172,7 +172,7 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 /* test lists */
 .tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
 .tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
-.tr{display:grid;grid-template-columns:22px 1fr auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
 .tr:last-child{border-bottom:none}
 .tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
 .tr .bub.done{background:var(--brand);border-color:var(--brand)}
@@ -182,9 +182,9 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .tr .ds{color:var(--muted);font-size:.88rem}
 .tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .tr .acts a{font-size:.88rem;padding:5px 11px}
-@media (max-width:620px){.tr{grid-template-columns:22px 1fr}.tr .acts{grid-column:2;justify-content:flex-start}}
-.cols2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-@media (max-width:860px){.cols2{grid-template-columns:1fr}}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
 
 /* notes index */
 .nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
@@ -194,7 +194,7 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .nl span.d{color:var(--muted);font-size:.88rem}
 
 /* progress */
-.pg{display:grid;grid-template-columns:150px 1fr 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
 .pg .bar{height:10px}
 .pg .bar span{background:var(--brand)}
 .empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
@@ -208,8 +208,8 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .plan .w{color:var(--muted);font-size:.86rem}
 
 /* notes page */
-.notes-wrap{display:grid;grid-template-columns:250px 1fr;gap:28px;align-items:start}
-@media (max-width:980px){.notes-wrap{grid-template-columns:1fr}}
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
 .toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
 @media (max-width:980px){.toc{position:static;max-height:none}}
 .toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
@@ -227,10 +227,10 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
 .note blockquote p{margin:.3em 0}
 .pair{display:block}
-body.lang-both .pair:not(.one){display:grid;grid-template-columns:1fr 1fr;gap:28px}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
 body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
-@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:1fr}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
 .pair:first-child h2{border-top:none}
 .callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
 .callout .ct{font-weight:700;margin-bottom:2px}
@@ -306,9 +306,9 @@ body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px
 .wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
 body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
 body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
-.dy{display:grid;grid-template-columns:170px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
 .dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
-@media (max-width:640px){.dy{grid-template-columns:1fr;gap:6px}}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
 /* flashcards */
 .fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
 .fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
@@ -320,7 +320,7 @@ body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{colo
 .fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
 .fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
 body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
-</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"geo-6-earth-our-habitat-ch03","title":"Chapter 3 quiz: Motions of the Earth","title_hi":"अध्याय 3 प्रश्नोत्तरी: पृथ्वी की गतियाँ","desc":"Class 6, The Earth: Our Habitat: 8 questions on this chapter.","desc_hi":"कक्षा 6, पृथ्वी: हमारा आवास: इस अध्याय पर 8 प्रश्न।","subject":"Geography","back":"../ncert/geo-6-earth-our-habitat.html","home":"../index.html","minutes":10,"questions":[{"t":"Chapter 3: Motions of the Earth","q":"The earth's axis makes an angle with its orbital plane of:","o":["23½°","45°","66½°","90°"],"a":2,"ex":"It is tilted 23½° from the perpendicular.","w":["Wrong: this is the tilt from the perpendicular.","Wrong: not the angle.","Correct.","Wrong: the axis is not upright."],"id":"geo-6-earth-our-habitat-017","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"पृथ्वी का अक्ष उसके कक्षीय तल से कितने अंश का कोण बनाता है?","o":["23½°","45°","66½°","90°"],"ex":"यह लंब से 23½° झुका है।","w":["ग़लत: यह लंब से झुकाव है।","ग़लत: यह कोण नहीं।","सही।","ग़लत: अक्ष सीधा नहीं है।"]}},{"t":"Chapter 3: Motions of the Earth","q":"The line that divides the day side of the earth from the night side is called the:","o":["Equator","Tropic of Cancer","Prime Meridian","circle of illumination"],"a":3,"ex":"It moves as the earth rotates.","w":["Wrong: a fixed latitude.","Wrong: a fixed latitude.","Wrong: a fixed longitude.","Correct."],"id":"geo-6-earth-our-habitat-018","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"पृथ्वी के दिन वाले भाग को रात वाले भाग से अलग करने वाली रेखा कहलाती है:","o":["विषुवत वृत्त","कर्क रेखा","प्रमुख याम्योत्तर","प्रदीप्ति वृत्त"],"ex":"पृथ्वी के घूमने के साथ यह खिसकता है।","w":["ग़लत: एक स्थिर अक्षांश।","ग़लत: एक स्थिर अक्षांश।","ग़लत: एक स्थिर देशांतर।","सही।"]}},{"t":"Chapter 3: Motions of the Earth","q":"The earth takes about how long to complete one revolution around the sun?","o":["24 hours","27 days","365¼ days","366 days"],"a":2,"ex":"The extra quarter day adds up to a leap day every four years.","w":["Wrong: the time for one rotation.","Wrong: the moon's orbit.","Correct.","Wrong: the length of a leap year."],"id":"geo-6-earth-our-habitat-019","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"पृथ्वी को सूर्य का एक परिक्रमण पूरा करने में लगभग कितना समय लगता है?","o":["24 घंटे","27 दिन","365¼ दिन","366 दिन"],"ex":"अतिरिक्त चौथाई दिन हर चार वर्ष में एक लीप दिन बन जाता है।","w":["ग़लत: एक घूर्णन का समय।","ग़लत: चंद्रमा की परिक्रमा।","सही।","ग़लत: लीप वर्ष की लंबाई।"]}},{"t":"Chapter 3: Motions of the Earth","q":"The shape of the earth's orbit around the sun is:","o":["elliptical","circular","square","straight"],"a":0,"ex":"It is a slightly stretched circle.","w":["Correct.","Wrong: not a perfect circle.","Wrong: not its shape.","Wrong: not its shape."],"id":"geo-6-earth-our-habitat-020","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"सूर्य के चारों ओर पृथ्वी की कक्षा की आकृति है:","o":["दीर्घवृत्ताकार","वृत्ताकार","वर्गाकार","सीधी"],"ex":"यह थोड़ा खिंचा हुआ वृत्त है।","w":["सही।","ग़लत: पूर्ण वृत्त नहीं।","ग़लत: इसकी आकृति नहीं।","ग़लत: इसकी आकृति नहीं।"]}},{"t":"Chapter 3: Motions of the Earth","q":"On 21 June, the sun's rays fall directly on the:","o":["Equator","Arctic Circle","Tropic of Capricorn","Tropic of Cancer"],"a":3,"ex":"This is the summer solstice, the longest day in the Northern Hemisphere.","w":["Wrong: this happens at the equinoxes.","Wrong: the rays are never direct here.","Wrong: this happens on 22 December.","Correct."],"id":"geo-6-earth-our-habitat-021","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"21 जून को सूर्य की किरणें सीधे कहाँ पड़ती हैं?","o":["विषुवत वृत्त","उत्तर ध्रुव वृत्त","मकर रेखा","कर्क रेखा"],"ex":"यह ग्रीष्म अयनांत है, उत्तरी गोलार्ध का सबसे लंबा दिन।","w":["ग़लत: यह विषुवों पर होता है।","ग़लत: यहाँ किरणें कभी सीधी नहीं पड़तीं।","ग़लत: यह 22 दिसंबर को होता है।","सही।"]}},{"t":"Chapter 3: Motions of the Earth","q":"On which dates does the whole earth have equal days and nights?","o":["21 June and 22 December","21 March and 23 September","1 January and 1 July","15 August and 26 January"],"a":1,"ex":"These are the equinoxes, when the sun's rays fall directly on the equator.","w":["Wrong: the solstices.","Correct.","Wrong: not special dates.","Wrong: national days of India."],"id":"geo-6-earth-our-habitat-022","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"किन तिथियों पर पूरी पृथ्वी पर दिन और रात बराबर होते हैं?","o":["21 जून और 22 दिसंबर","21 मार्च और 23 सितंबर","1 जनवरी और 1 जुलाई","15 अगस्त और 26 जनवरी"],"ex":"ये विषुव हैं, जब सूर्य की किरणें सीधे विषुवत वृत्त पर पड़ती हैं।","w":["ग़लत: अयनांत।","सही।","ग़लत: विशेष तिथियाँ नहीं।","ग़लत: भारत के राष्ट्रीय दिवस।"]}},{"t":"Chapter 3: Motions of the Earth","q":"Why does Australia celebrate Christmas in summer?","o":["It is in the Southern Hemisphere, which has summer when the north has winter","Australia is close to the equator","Australia has no winter","Christmas is celebrated in June there"],"a":0,"ex":"Seasons in the two hemispheres are opposite.","w":["Correct.","Wrong: not the reason.","Wrong: it does have winter.","Wrong: it is celebrated on 25 December."],"id":"geo-6-earth-our-habitat-023","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"ऑस्ट्रेलिया में क्रिसमस गर्मियों में क्यों मनाया जाता है?","o":["यह दक्षिणी गोलार्ध में है, जहाँ उत्तर में सर्दी होने पर गर्मी होती है","ऑस्ट्रेलिया विषुवत वृत्त के पास है","ऑस्ट्रेलिया में सर्दी नहीं होती","वहाँ क्रिसमस जून में मनाया जाता है"],"ex":"दोनों गोलार्धों में ऋतुएँ उलटी होती हैं।","w":["सही।","ग़लत: यह कारण नहीं।","ग़लत: वहाँ सर्दी होती है।","ग़लत: यह 25 दिसंबर को मनाया जाता है।"]}},{"t":"Chapter 3: Motions of the Earth","q":"Every fourth year has 366 days because:","o":["the earth slows down","the government decides so","the moon adds a day","the extra six hours in each year add up to one day in four years"],"a":3,"ex":"That year is called a leap year, with 29 February.","w":["Wrong: not the reason.","Wrong: it follows the earth's revolution.","Wrong: not the reason.","Correct."],"id":"geo-6-earth-our-habitat-024","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"हर चौथे वर्ष में 366 दिन क्यों होते हैं?","o":["पृथ्वी धीमी हो जाती है","सरकार ऐसा तय करती है","चंद्रमा एक दिन जोड़ता है","हर वर्ष के अतिरिक्त छह घंटे चार वर्षों में एक दिन बन जाते हैं"],"ex":"उस वर्ष को लीप वर्ष कहते हैं, जिसमें 29 फ़रवरी होती है।","w":["ग़लत: यह कारण नहीं।","ग़लत: यह पृथ्वी के परिक्रमण से जुड़ा है।","ग़लत: यह कारण नहीं।","सही।"]}}]};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"geo-6-earth-our-habitat-ch03","title":"Chapter 3 quiz: Motions of the Earth","title_hi":"अध्याय 3 प्रश्नोत्तरी: पृथ्वी की गतियाँ","desc":"Class 6, The Earth: Our Habitat: 8 questions on this chapter.","desc_hi":"कक्षा 6, पृथ्वी: हमारा आवास: इस अध्याय पर 8 प्रश्न।","subject":"Geography","back":"../ncert/geo-6-earth-our-habitat.html","chapter":1,"home":"../index.html","minutes":10,"questions":[{"t":"Chapter 3: Motions of the Earth","q":"The earth's axis makes an angle with its orbital plane of:","o":["23½°","45°","66½°","90°"],"a":2,"ex":"It is tilted 23½° from the perpendicular.","w":["Wrong: this is the tilt from the perpendicular.","Wrong: not the angle.","Correct.","Wrong: the axis is not upright."],"id":"geo-6-earth-our-habitat-017","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"पृथ्वी का अक्ष उसके कक्षीय तल से कितने अंश का कोण बनाता है?","o":["23½°","45°","66½°","90°"],"ex":"यह लंब से 23½° झुका है।","w":["ग़लत: यह लंब से झुकाव है।","ग़लत: यह कोण नहीं।","सही।","ग़लत: अक्ष सीधा नहीं है।"]}},{"t":"Chapter 3: Motions of the Earth","q":"The line that divides the day side of the earth from the night side is called the:","o":["Equator","Tropic of Cancer","Prime Meridian","circle of illumination"],"a":3,"ex":"It moves as the earth rotates.","w":["Wrong: a fixed latitude.","Wrong: a fixed latitude.","Wrong: a fixed longitude.","Correct."],"id":"geo-6-earth-our-habitat-018","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"पृथ्वी के दिन वाले भाग को रात वाले भाग से अलग करने वाली रेखा कहलाती है:","o":["विषुवत वृत्त","कर्क रेखा","प्रमुख याम्योत्तर","प्रदीप्ति वृत्त"],"ex":"पृथ्वी के घूमने के साथ यह खिसकता है।","w":["ग़लत: एक स्थिर अक्षांश।","ग़लत: एक स्थिर अक्षांश।","ग़लत: एक स्थिर देशांतर।","सही।"]}},{"t":"Chapter 3: Motions of the Earth","q":"The earth takes about how long to complete one revolution around the sun?","o":["24 hours","27 days","365¼ days","366 days"],"a":2,"ex":"The extra quarter day adds up to a leap day every four years.","w":["Wrong: the time for one rotation.","Wrong: the moon's orbit.","Correct.","Wrong: the length of a leap year."],"id":"geo-6-earth-our-habitat-019","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"पृथ्वी को सूर्य का एक परिक्रमण पूरा करने में लगभग कितना समय लगता है?","o":["24 घंटे","27 दिन","365¼ दिन","366 दिन"],"ex":"अतिरिक्त चौथाई दिन हर चार वर्ष में एक लीप दिन बन जाता है।","w":["ग़लत: एक घूर्णन का समय।","ग़लत: चंद्रमा की परिक्रमा।","सही।","ग़लत: लीप वर्ष की लंबाई।"]}},{"t":"Chapter 3: Motions of the Earth","q":"The shape of the earth's orbit around the sun is:","o":["elliptical","circular","square","straight"],"a":0,"ex":"It is a slightly stretched circle.","w":["Correct.","Wrong: not a perfect circle.","Wrong: not its shape.","Wrong: not its shape."],"id":"geo-6-earth-our-habitat-020","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"सूर्य के चारों ओर पृथ्वी की कक्षा की आकृति है:","o":["दीर्घवृत्ताकार","वृत्ताकार","वर्गाकार","सीधी"],"ex":"यह थोड़ा खिंचा हुआ वृत्त है।","w":["सही।","ग़लत: पूर्ण वृत्त नहीं।","ग़लत: इसकी आकृति नहीं।","ग़लत: इसकी आकृति नहीं।"]}},{"t":"Chapter 3: Motions of the Earth","q":"On 21 June, the sun's rays fall directly on the:","o":["Equator","Arctic Circle","Tropic of Capricorn","Tropic of Cancer"],"a":3,"ex":"This is the summer solstice, the longest day in the Northern Hemisphere.","w":["Wrong: this happens at the equinoxes.","Wrong: the rays are never direct here.","Wrong: this happens on 22 December.","Correct."],"id":"geo-6-earth-our-habitat-021","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"21 जून को सूर्य की किरणें सीधे कहाँ पड़ती हैं?","o":["विषुवत वृत्त","उत्तर ध्रुव वृत्त","मकर रेखा","कर्क रेखा"],"ex":"यह ग्रीष्म अयनांत है, उत्तरी गोलार्ध का सबसे लंबा दिन।","w":["ग़लत: यह विषुवों पर होता है।","ग़लत: यहाँ किरणें कभी सीधी नहीं पड़तीं।","ग़लत: यह 22 दिसंबर को होता है।","सही।"]}},{"t":"Chapter 3: Motions of the Earth","q":"On which dates does the whole earth have equal days and nights?","o":["21 June and 22 December","21 March and 23 September","1 January and 1 July","15 August and 26 January"],"a":1,"ex":"These are the equinoxes, when the sun's rays fall directly on the equator.","w":["Wrong: the solstices.","Correct.","Wrong: not special dates.","Wrong: national days of India."],"id":"geo-6-earth-our-habitat-022","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"किन तिथियों पर पूरी पृथ्वी पर दिन और रात बराबर होते हैं?","o":["21 जून और 22 दिसंबर","21 मार्च और 23 सितंबर","1 जनवरी और 1 जुलाई","15 अगस्त और 26 जनवरी"],"ex":"ये विषुव हैं, जब सूर्य की किरणें सीधे विषुवत वृत्त पर पड़ती हैं।","w":["ग़लत: अयनांत।","सही।","ग़लत: विशेष तिथियाँ नहीं।","ग़लत: भारत के राष्ट्रीय दिवस।"]}},{"t":"Chapter 3: Motions of the Earth","q":"Why does Australia celebrate Christmas in summer?","o":["It is in the Southern Hemisphere, which has summer when the north has winter","Australia is close to the equator","Australia has no winter","Christmas is celebrated in June there"],"a":0,"ex":"Seasons in the two hemispheres are opposite.","w":["Correct.","Wrong: not the reason.","Wrong: it does have winter.","Wrong: it is celebrated on 25 December."],"id":"geo-6-earth-our-habitat-023","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"ऑस्ट्रेलिया में क्रिसमस गर्मियों में क्यों मनाया जाता है?","o":["यह दक्षिणी गोलार्ध में है, जहाँ उत्तर में सर्दी होने पर गर्मी होती है","ऑस्ट्रेलिया विषुवत वृत्त के पास है","ऑस्ट्रेलिया में सर्दी नहीं होती","वहाँ क्रिसमस जून में मनाया जाता है"],"ex":"दोनों गोलार्धों में ऋतुएँ उलटी होती हैं।","w":["सही।","ग़लत: यह कारण नहीं।","ग़लत: वहाँ सर्दी होती है।","ग़लत: यह 25 दिसंबर को मनाया जाता है।"]}},{"t":"Chapter 3: Motions of the Earth","q":"Every fourth year has 366 days because:","o":["the earth slows down","the government decides so","the moon adds a day","the extra six hours in each year add up to one day in four years"],"a":3,"ex":"That year is called a leap year, with 29 February.","w":["Wrong: not the reason.","Wrong: it follows the earth's revolution.","Wrong: not the reason.","Correct."],"id":"geo-6-earth-our-habitat-024","h":{"t":"अध्याय 3: पृथ्वी की गतियाँ","q":"हर चौथे वर्ष में 366 दिन क्यों होते हैं?","o":["पृथ्वी धीमी हो जाती है","सरकार ऐसा तय करती है","चंद्रमा एक दिन जोड़ता है","हर वर्ष के अतिरिक्त छह घंटे चार वर्षों में एक दिन बन जाते हैं"],"ex":"उस वर्ष को लीप वर्ष कहते हैं, जिसमें 29 फ़रवरी होती है।","w":["ग़लत: यह कारण नहीं।","ग़लत: यह पृथ्वी के परिक्रमण से जुड़ा है।","ग़लत: यह कारण नहीं।","सही।"]}}]};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
    it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
 window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -378,7 +378,7 @@ var SRS = window.SRS = (function () {
 
   /* ---------- i18n ---------- */
   var UI = {
-    all: ['← All tests', '← सभी टेस्ट'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    all: ['← All tests', '← सभी टेस्ट'], chap: ['← The chapter', '← अध्याय'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
     topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
     exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
     mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
@@ -423,7 +423,7 @@ var SRS = window.SRS = (function () {
   }
   function crumb() {
     var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
-    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb('all') + '</a>';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb(T.chapter ? 'chap' : 'all') + '</a>';
     return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
   }
   function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
@@ -507,7 +507,7 @@ var SRS = window.SRS = (function () {
     var i = st.cur, q = Q(i), id = st.order[i];
     st.vis[id] = 1;
     var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
-    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + '</span></div>' +
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></div>' +
       '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
     q.o.forEach(function (o, k) {
       var cls = 'opt';
@@ -599,6 +599,7 @@ var SRS = window.SRS = (function () {
   }
   // Papers that mix subjects (previous papers, mocks) are reported by subject; single-subject tests by topic.
   var SUB_HI = { 'Polity': 'राजव्यवस्था', 'History': 'इतिहास', 'Art & Culture': 'कला एवं संस्कृति', 'Geography': 'भूगोल', 'Economy': 'अर्थव्यवस्था', 'Environment': 'पर्यावरण', 'Science & Technology': 'विज्ञान एवं प्रौद्योगिकी', 'Current Affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT' };
+  function YR(q) { return q.y ? ' · UPSC ' + q.y : ''; }   // year of a real question shown outside its paper
   function grp(q) { return q.s || q.t; }
   function grpHi(q) { return q.s ? SUB_HI[q.s] : q.h && q.h.t; }
   function score() {
@@ -668,7 +669,7 @@ var SRS = window.SRS = (function () {
       var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
       if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
       var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
-      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
       q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
       out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
     });

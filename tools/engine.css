@@ -37,8 +37,8 @@ h3{font-size:1.05rem;margin:.8em 0 .4em}
 .btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
 .btn:disabled{opacity:.5;cursor:not-allowed}
 .row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.grid2{display:grid;grid-template-columns:1fr 300px;gap:16px;align-items:start}
-@media (max-width:900px){.grid2{grid-template-columns:1fr}}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
 
 /* site header (all pages) */
 .site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
@@ -85,7 +85,7 @@ body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
 .pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
 .pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
 .pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
-.legend{display:grid;grid-template-columns:1fr 1fr;gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
 .legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
 .stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
 .stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
@@ -112,7 +112,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
 .modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
 .modal .card{max-width:440px;width:100%}
 label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
-select,input[type=number],input[type=search],input[type=text]{font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
 .kbd{font-size:.8rem;color:var(--muted)}
 .hist td{font-size:.86rem}
 .crumb{font-size:.92rem;margin-bottom:8px}

@@ -4415,7 +4415,179 @@
      6,
      902
     ]
-   ]
+   ],
+   "detail": {
+    "file": "detail/polity.html",
+    "title": "Polity in detail: 16 chapters",
+    "title_hi": "राजव्यवस्था विस्तार से: 16 अध्याय",
+    "desc": "The full subject for Prelims, chapter by chapter, with every Polity question UPSC asked from 2017 to 2026 placed after the chapter it belongs to.",
+    "desc_hi": "प्रारंभिक परीक्षा के लिए पूरा विषय, अध्याय-दर-अध्याय; 2017 से 2026 तक UPSC द्वारा पूछा गया राजव्यवस्था का हर प्रश्न अपने अध्याय के बाद दिया गया है।",
+    "short": "Polity",
+    "short_hi": "राजव्यवस्था",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "Constitutional history up to 1947",
+      "title_hi": "1947 तक का संवैधानिक इतिहास",
+      "sec": 0,
+      "quiz": "detail/polity-ch01.html",
+      "qid": "polity-ch01",
+      "nq": 2,
+      "m": 15
+     },
+     {
+      "n": 2,
+      "title": "Making of the Constitution, Preamble, Parts and Schedules",
+      "title_hi": "संविधान निर्माण, उद्देशिका, भाग और अनुसूचियाँ",
+      "sec": 1,
+      "quiz": "detail/polity-ch02.html",
+      "qid": "polity-ch02",
+      "nq": 12,
+      "m": 15
+     },
+     {
+      "n": 3,
+      "title": "Union, territory, citizenship and special areas",
+      "title_hi": "संघ, राज्यक्षेत्र, नागरिकता और विशेष क्षेत्र",
+      "sec": 2,
+      "quiz": "detail/polity-ch03.html",
+      "qid": "polity-ch03",
+      "nq": 10,
+      "m": 15
+     },
+     {
+      "n": 4,
+      "title": "Fundamental Rights I: the State, law, equality and freedom",
+      "title_hi": "मूल अधिकार I: राज्य, विधि, समता और स्वतंत्रता",
+      "sec": 3,
+      "quiz": "detail/polity-ch04.html",
+      "qid": "polity-ch04",
+      "nq": 4,
+      "m": 15
+     },
+     {
+      "n": 5,
+      "title": "Fundamental Rights II: liberty, religion, minorities and writs",
+      "title_hi": "मूल अधिकार II: दैहिक स्वतंत्रता, धर्म, अल्पसंख्यक और रिट",
+      "sec": 4,
+      "quiz": "detail/polity-ch05.html",
+      "qid": "polity-ch05",
+      "nq": 12,
+      "m": 15
+     },
+     {
+      "n": 6,
+      "title": "Directive Principles, Duties, amendment and the basic structure",
+      "title_hi": "नीति निदेशक तत्त्व, कर्तव्य, संशोधन और मूल ढाँचा",
+      "sec": 5,
+      "quiz": "detail/polity-ch06.html",
+      "qid": "polity-ch06",
+      "nq": 17,
+      "m": 15
+     },
+     {
+      "n": 7,
+      "title": "President, Vice-President and Governor",
+      "title_hi": "राष्ट्रपति, उपराष्ट्रपति और राज्यपाल",
+      "sec": 6,
+      "quiz": "detail/polity-ch07.html",
+      "qid": "polity-ch07",
+      "nq": 10,
+      "m": 20
+     },
+     {
+      "n": 8,
+      "title": "Prime Minister, ministers, law officers and civil services",
+      "title_hi": "प्रधानमंत्री, मंत्री, विधि अधिकारी और सिविल सेवाएँ",
+      "sec": 7,
+      "quiz": "detail/polity-ch08.html",
+      "qid": "polity-ch08",
+      "nq": 8,
+      "m": 15
+     },
+     {
+      "n": 9,
+      "title": "Parliament I: composition, sessions, officers and control of the executive",
+      "title_hi": "संसद I: गठन, सत्र, अधिकारी और कार्यपालिका पर नियंत्रण",
+      "sec": 8,
+      "quiz": "detail/polity-ch09.html",
+      "qid": "polity-ch09",
+      "nq": 12,
+      "m": 20
+     },
+     {
+      "n": 10,
+      "title": "Parliament II: law-making, money and committees",
+      "title_hi": "संसद II: क़ानून निर्माण, धन और समितियाँ",
+      "sec": 9,
+      "quiz": "detail/polity-ch10.html",
+      "qid": "polity-ch10",
+      "nq": 9,
+      "m": 15
+     },
+     {
+      "n": 11,
+      "title": "The judiciary",
+      "title_hi": "न्यायपालिका",
+      "sec": 10,
+      "quiz": "detail/polity-ch11.html",
+      "qid": "polity-ch11",
+      "nq": 8,
+      "m": 15
+     },
+     {
+      "n": 12,
+      "title": "Federalism and emergency provisions",
+      "title_hi": "संघवाद और आपात उपबंध",
+      "sec": 11,
+      "quiz": "detail/polity-ch12.html",
+      "qid": "polity-ch12",
+      "nq": 8,
+      "m": 15
+     },
+     {
+      "n": 13,
+      "title": "Local government and tribal self-rule",
+      "title_hi": "स्थानीय शासन और जनजातीय स्वशासन",
+      "sec": 12,
+      "quiz": "detail/polity-ch13.html",
+      "qid": "polity-ch13",
+      "nq": 5,
+      "m": 10
+     },
+     {
+      "n": 14,
+      "title": "Elections, parties, delimitation and defection",
+      "title_hi": "निर्वाचन, दल, परिसीमन और दल-बदल",
+      "sec": 13,
+      "quiz": "detail/polity-ch14.html",
+      "qid": "polity-ch14",
+      "nq": 10,
+      "m": 15
+     },
+     {
+      "n": 15,
+      "title": "Constitutional, statutory and other bodies",
+      "title_hi": "संवैधानिक, वैधानिक और अन्य निकाय",
+      "sec": 14,
+      "quiz": "detail/polity-ch15.html",
+      "qid": "polity-ch15",
+      "nq": 6,
+      "m": 15
+     },
+     {
+      "n": 16,
+      "title": "Political ideas, governance and rights laws",
+      "title_hi": "राजनीतिक विचार, शासन और अधिकारों के क़ानून",
+      "sec": 15,
+      "quiz": "detail/polity-ch16.html",
+      "qid": "polity-ch16",
+      "nq": 25,
+      "m": 20
+     }
+    ],
+    "n_q": 158
+   }
   },
   {
    "id": "history-modern",
@@ -4435,7 +4607,8 @@
      9,
      123
     ]
-   ]
+   ],
+   "detail": null
   },
   {
    "id": "history-ancient-medieval",
@@ -4451,7 +4624,8 @@
      0,
      1202
     ]
-   ]
+   ],
+   "detail": null
   },
   {
    "id": "art-culture",
@@ -4467,7 +4641,8 @@
      0,
      1150
     ]
-   ]
+   ],
+   "detail": null
   },
   {
    "id": "geography-physical",
@@ -4483,7 +4658,8 @@
      0,
      1212
     ]
-   ]
+   ],
+   "detail": null
   },
   {
    "id": "geography-india",
@@ -4499,7 +4675,8 @@
      0,
      1203
     ]
-   ]
+   ],
+   "detail": null
   },
   {
    "id": "economy",
@@ -4519,7 +4696,8 @@
      8,
      203
     ]
-   ]
+   ],
+   "detail": null
   },
   {
    "id": "environment",
@@ -4535,7 +4713,8 @@
      0,
      1179
     ]
-   ]
+   ],
+   "detail": null
   },
   {
    "id": "science-tech",
@@ -4555,7 +4734,8 @@
      6,
      370
     ]
-   ]
+   ],
+   "detail": null
   },
   {
    "id": "ca-revision",
@@ -4575,7 +4755,8 @@
      6,
      312
     ]
-   ]
+   ],
+   "detail": null
   },
   {
    "id": "csat",
@@ -4595,7 +4776,8 @@
      7,
      209
     ]
-   ]
+   ],
+   "detail": null
   }
  ]
 }
