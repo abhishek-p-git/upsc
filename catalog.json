@@ -1,6 +1,6 @@
 {
- "total": 5158,
- "hindi": 5158,
+ "total": 5238,
+ "hindi": 5238,
  "folders": [
   {
    "folder": "other-questions",
@@ -1774,6 +1774,79 @@
       ]
      ],
      "file": "pyq-papers/pyq-2021-gs1.html"
+    },
+    {
+     "id": "pyq-2022-csat",
+     "title": "UPSC Prelims 2022: CSAT (Paper II)",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2022: CSAT (प्रश्नपत्र II)",
+     "desc": "The real paper of 5 June 2022, Set A, with answers from UPSC's final key. UPSC dropped one question (Q36). This paper is qualifying: you need 33%, which is 66 out of 200.",
+     "desc_hi": "5 जून 2022 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम कुंजी के उत्तरों के साथ। UPSC ने एक प्रश्न (प्रश्न 36) हटा दिया था। यह प्रश्नपत्र केवल अर्हक है: 33%, यानी 200 में से 66 अंक चाहिए।",
+     "n": 80,
+     "n_hi": 80,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Reading Comprehension",
+       27
+      ],
+      [
+       "Number System",
+       11
+      ],
+      [
+       "Counting and Probability",
+       7
+      ],
+      [
+       "Logical Reasoning",
+       6
+      ],
+      [
+       "Data Sufficiency",
+       6
+      ],
+      [
+       "Percentage, Ratio and Average",
+       5
+      ],
+      [
+       "Algebra and Inequalities",
+       4
+      ],
+      [
+       "Sequences and Series",
+       3
+      ],
+      [
+       "Time, Work and Speed",
+       3
+      ],
+      [
+       "Clocks and Calendars",
+       2
+      ],
+      [
+       "Geometry and Mensuration",
+       2
+      ],
+      [
+       "Direction Sense",
+       1
+      ],
+      [
+       "Coding and Decoding",
+       1
+      ],
+      [
+       "Blood Relations",
+       1
+      ],
+      [
+       "Data Interpretation",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2022-csat.html"
     },
     {
      "id": "pyq-2022-gs1",

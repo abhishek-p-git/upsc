@@ -1,0 +1,1395 @@
+# id: pyq-2022-csat
+# title: UPSC Prelims 2022: CSAT (Paper II)
+# subject: Previous papers
+# desc: The real paper of 5 June 2022, Set A, with answers from UPSC's final key. UPSC dropped one question (Q36). This paper is qualifying: you need 33%, which is 66 out of 200.
+# minutes: 120
+# mark: 2.5
+# neg: 0.3333
+# qual: 66.67
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The main threat to maintaining progress in human development comes from the increasingly evident unsustainability of production and consumption patterns. Current production models rely heavily on fossil fuels. We now know that this is unsustainable because the resources are finite. The close link between economic growth and greenhouse gas emissions needs to be severed for human development to become truly sustainable. Some developed countries have begun to alleviate the worst effects by expanding recycling and investing in public transport and infrastructure. But most developing countries are hampered by the high costs and low availability of clean energy sources. Developed countries need to support developing countries' transition to sustainable human development."
+Unsustainability in production pattern is due to which of the following?
+1. Heavy dependence on fossil fuels
+2. Limited availability of resources
+3. Expansion of recycling
+Select the correct answer using the code given below.
+a) 1 and 2 only
+b) 2 and 3 only
+c) 1 and 3 only
+d) 1, 2 and 3
+ANS: a
+EXP: Statement 1 is correct: the passage says production models "rely heavily on fossil fuels".
+Statement 2 is correct: it calls this unsustainable "because the resources are finite".
+Statement 3 is not correct: recycling is given as a way to reduce the damage, not as a cause.
+a= Correct: heavy use of fossil fuels and finite resources are the two reasons given.
+b= Wrong: this leaves out the dependence on fossil fuels.
+c= Wrong: recycling eases the problem.
+d= Wrong: recycling eases the problem, so statement 3 does not fit.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The main threat to maintaining progress in human development comes from the increasingly evident unsustainability of production and consumption patterns. Current production models rely heavily on fossil fuels. We now know that this is unsustainable because the resources are finite. The close link between economic growth and greenhouse gas emissions needs to be severed for human development to become truly sustainable. Some developed countries have begun to alleviate the worst effects by expanding recycling and investing in public transport and infrastructure. But most developing countries are hampered by the high costs and low availability of clean energy sources. Developed countries need to support developing countries' transition to sustainable human development."
+Consider the following statements:
+Developed countries can support developing countries' transition to sustainable human development by
+1. making clean energy sources available at low cost
+2. providing loans for improving their public transport at nominal interest rates
+3. encouraging them to change their production and consumption patterns
+Which of the statements given above is/are correct?
+a) 1 only
+b) 1 and 2 only
+c) 2 and 3 only
+d) 1, 2 and 3
+ANS: b
+EXP: The passage says developing countries are held back by the high cost and low availability of clean energy, and that public transport reduces the worst effects.
+Statement 1 is correct: cheap clean energy removes the first barrier.
+Statement 2 is correct: low-interest loans help them make the investment in public transport that developed countries have made.
+Statement 3 is not correct: the barrier named is cost and supply, not a lack of encouragement.
+a= Wrong: cheap loans for public transport also fit the passage.
+b= Correct: both deal with cost and investment, which the passage raises.
+c= Wrong: statement 1 is left out, and statement 3 does not deal with the barrier named.
+d= Wrong: statement 3 does not deal with the barrier named.
+Tip: Statement 3 looks reasonable in real life. UPSC's key shows how closely such answers must stick to the passage.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Unless the forces and tendencies which are responsible for destroying the country's environment are checked in the near future and afforestation of denuded areas is taken up on a massive scale, the harshness of the climatic conditions and soil erosion by wind and water will increase to such an extent that agriculture, which is the mainstay of our people, will gradually become impossible. The desert countries of the world and our own desert areas in Rajasthan are a grim reminder of the consequences of large-scale deforestation. Pockets of desert-like landscape are now appearing in other parts of the country including the Sutlej-Ganga Plains and the Deccan Plateau. Where only a few decades back there used to be lush green forests with perennial streams and springs, there is only brown earth, bare of vegetation, without any water in the streams and springs except in the rainy season."
+According to the passage given above, deforestation and denudation will ultimately lead to which of the following?
+1. Depletion of soil resource
+2. Shortage of land for the common man
+3. Lack of water for cultivation
+Select the correct answer using the code given below.
+a) 1 and 2 only
+b) 2 and 3 only
+c) 1 and 3 only
+d) 1, 2 and 3
+ANS: c
+EXP: Statement 1 is correct: "soil erosion by wind and water will increase".
+Statement 2 is not correct: the passage says land will turn barren, but says nothing about how much land people will have.
+Statement 3 is correct: streams and springs have no water "except in the rainy season", and farming becomes impossible.
+a= Wrong: shortage of land for the common man is not mentioned.
+b= Wrong: shortage of land for the common man is not mentioned.
+c= Correct: loss of soil and lack of water are both described.
+d= Wrong: statement 2 is not in the passage.
+
+S: CSAT
+T: Sequences and Series
+Q: What is the value of X in the sequence
+20, 10, 10, 15, 30, 75, X?
+a) 105
+b) 120
+c) 150
+d) 225
+ANS: d
+EXP: Divide each term by the one before it: 0.5, 1, 1.5, 2, 2.5. The multiplier rises by 0.5 each time.
+The next multiplier is 3, so X = 75 × 3 = 225.
+a= Wrong: 105 would need a multiplier of 1.4.
+b= Wrong: 120 would need a multiplier of 1.6.
+c= Wrong: 150 uses a multiplier of 2, which was used earlier.
+d= Correct: 75 × 3 = 225.
+
+S: CSAT
+T: Number System
+Q: An Identity Card has the number ABCDEFG, not necessarily in that order, where each letter represents a distinct digit (1, 2, 4, 5, 7, 8, 9 only). The number is divisible by 9. After deleting the first digit from the right, the resulting number is divisible by 6. After deleting two digits from the right of original number, the resulting number is divisible by 5. After deleting three digits from the right of original number, the resulting number is divisible by 4. After deleting four digits from the right of original number, the resulting number is divisible by 3. After deleting five digits from the right of original number, the resulting number is divisible by 2. Which of the following is a possible value for the sum of the middle three digits of the number?
+a) 8
+b) 9
+c) 11
+d) 12
+ANS: a
+EXP: Number the places 1 to 7 from the left.
+Place 5 must be 5, since the first five digits form a multiple of 5 and there is no 0.
+Places 2, 4 and 6 must be even, so they hold 2, 4 and 8. The first four digits form a multiple of 4 and place 3 is odd, so place 4 must be 2.
+The first three digits and the first six digits both form multiples of 3, so places 4, 5 and 6 must add to a multiple of 3: 2 + 5 + 8 = 15. So place 6 is 8 and place 2 is 4.
+Places 1 and 3 must then be 1 and 7, and place 7 is 9. The number is 7412589 or 1472589.
+The middle three digits are 1, 2, 5 (sum 8) or 7, 2, 5 (sum 14). Only 8 is among the options.
+a= Correct: the number 7412589 meets every condition, and 1 + 2 + 5 = 8.
+b= Wrong: the only possible sums are 8 and 14.
+c= Wrong: the only possible sums are 8 and 14.
+d= Wrong: the only possible sums are 8 and 14.
+
+S: CSAT
+T: Direction Sense
+Q: Two friends X and Y start running and they run together for 50 m in the same direction and reach a point. X turns right and runs 60 m, while Y turns left and runs 40 m. Then X turns left and runs 50 m and stops, while Y turns right and runs 50 m and then stops. How far are the two friends from each other now?
+a) 100 m
+b) 90 m
+c) 60 m
+d) 50 m
+ANS: a
+EXP: Say they first run north. X goes 60 m east and then 50 m north. Y goes 40 m west and then 50 m north.
+Both end the same distance north, so the gap is only east to west: 60 + 40 = 100 m.
+a= Correct: 60 m east plus 40 m west gives 100 m.
+b= Wrong: the gap is 60 + 40 = 100 m.
+c= Wrong: 60 m is only X's share of the gap.
+d= Wrong: 50 m is how far each ran north, which does not separate them.
+
+S: CSAT
+T: Clocks and Calendars
+Q: Which date of June 2099 among the following is Sunday?
+a) 4
+b) 5
+c) 6
+d) 7
+ANS: d
+EXP: 1 January 2001 was a Monday. From 2001 to 2098 there are 98 years, 24 of them leap years, so the day moves by 98 + 24 = 122 = 17 weeks + 3 days. So 1 January 2099 is a Thursday.
+7 June is 157 days later (30 + 28 + 31 + 30 + 31 + 7), which is 22 weeks + 3 days. Thursday + 3 = Sunday.
+a= Wrong: 4 June 2099 is a Thursday.
+b= Wrong: 5 June 2099 is a Friday.
+c= Wrong: 6 June 2099 is a Saturday.
+d= Correct: 7 June 2099 is a Sunday.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: A bill for ₹1,840 is paid in the denominations of ₹50, ₹20 and ₹10 notes. 50 notes in all are used. Consider the following statements:
+1. 25 notes of ₹50 are used and the remaining are in the denominations of ₹20 and ₹10.
+2. 35 notes of ₹20 are used and the remaining are in the denominations of ₹50 and ₹10.
+3. 20 notes of ₹10 are used and the remaining are in the denominations of ₹50 and ₹20.
+Which of the above statements are not correct?
+a) 1 and 2 only
+b) 2 and 3 only
+c) 1 and 3 only
+d) 1, 2 and 3
+ANS: d
+EXP: Let there be a notes of ₹50, b of ₹20 and c of ₹10. Then a + b + c = 50 and 5a + 2b + c = 184. Subtracting, 4a + b = 134.
+Statement 1 is not correct: a = 25 gives b = 34, which is already 59 notes.
+Statement 2 is not correct: b = 35 gives 4a = 99, which is not possible.
+Statement 3 is not correct: c = 20 gives a + b = 30, so 3a = 104, which is not possible.
+The question asks which are not correct, so the answer is all three.
+a= Wrong: statement 3 is also not possible.
+b= Wrong: statement 1 is also not possible.
+c= Wrong: statement 2 is also not possible.
+d= Correct: none of the three can happen.
+
+S: CSAT
+T: Number System
+Q: Which number amongst 2⁴⁰, 3²¹, 4¹⁸ and 8¹² is the smallest?
+a) 2⁴⁰
+b) 3²¹
+c) 4¹⁸
+d) 8¹²
+ANS: b
+EXP: 4¹⁸ = 2³⁶ and 8¹² = 2³⁶, both smaller than 2⁴⁰. Now compare 3²¹ with 2³⁶ by taking out a cube.
+3²¹ = (3⁷)³ = 2187³ and 2³⁶ = (2¹²)³ = 4096³. So 3²¹ is the smallest.
+a= Wrong: 2⁴⁰ is the largest of the four.
+b= Correct: 2187³ is less than 4096³.
+c= Wrong: 4¹⁸ = 2³⁶, which is more than 3²¹.
+d= Wrong: 8¹² = 2³⁶, which is more than 3²¹.
+
+S: CSAT
+T: Number System
+Q: The digits 1 to 9 are arranged in three rows in such a way that each row contains three digits, and the number formed in the second row is twice the number formed in the first row; and the number formed in the third row is thrice the number formed in the first row. Repetition of digits is not allowed. If only three of the four digits 2, 3, 7 and 9 are allowed to use in the first row, how many such combinations are possible to be arranged in the three rows?
+a) 4
+b) 3
+c) 2
+d) 1
+ANS: c
+EXP: Three times the first number must have three digits, so the first number is at most 333. It starts with 2 or 3.
+The possible first rows are 237, 239, 273, 279, 293, 297, 327 and 329. Check each one's double and triple for repeated digits.
+273, 546, 819 works. 327, 654, 981 works. In all the others some digit repeats.
+So there are 2 combinations.
+a= Wrong: only two first rows work.
+b= Wrong: only two first rows work.
+c= Correct: 273 and 327 are the two first rows.
+d= Wrong: both 273 and 327 work.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"In simple matters like shoe-making, we think only a specially trained person will serve our purpose, but in politics, we presume that everyone who knows how to get votes knows how to administer a State. When we are ill, we call for a trained physician, whose degree is a guarantee of specific preparation and technical competence—we do not ask for the handsomest physician, or the most eloquent one: well then, when the whole State is ill should we not look for the service and guidance of the wisest and the best?"
+Which one of the following statements best reflects the message of the author of the passage?
+a) We assume that in a democracy, any politician is qualified to administer a State.
+b) Politicians should be selected from those trained in administration.
+c) We need to devise a method of barring incompetence from public office.
+d) As voters select their administrators, the eligibility of politicians to administer a State cannot be questioned.
+ANS: c
+EXP: The author compares shoe-making and medicine, where we insist on ability, with politics, where we do not. The closing question asks us to look for "the wisest and the best". So the message is that unfit people should be kept out of public office.
+a= Wrong: this is the assumption the author criticises, not the message.
+b= Wrong: the author asks for the wisest and the best, not only for trained administrators.
+c= Correct: it states the need that the closing question points to.
+d= Wrong: the author questions exactly this eligibility.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The poverty line is quite unsatisfactory when it comes to grasping the extent of poverty in India. It is not only because of its extremely narrow definition of 'who is poor' and the debatable methodology used to count the poor, but also because of a more fundamental assumption underlying it. It exclusively relies on the notion of poverty as insufficient income or insufficient purchasing power. One can better categorize it by calling it income poverty. If poverty is ultimately about deprivations affecting human well-being, then income poverty is only one aspect of it. Poverty of a life, in our view, lies not merely in the impoverished state in which the person actually lives, but also in the lack of real opportunity—given by social constraints as well as personal circumstances—to choose other types of living. Even the relevance of low incomes, meagre possessions, and other aspects of what are standardly seen as economic poverty relate ultimately to their role in curtailing capabilities, i.e., their role in severely restricting the choices people have to lead variable and valued lives."
+Why is the methodology adopted in India to count the 'poor' debatable?
+a) There is some confusion regarding what should constitute the 'poverty line'.
+b) There are wide diversities in the condition of the rural and urban poor.
+c) There is no uniform global standard for measuring income poverty.
+d) It is based on the proposition of poverty as meagre income or buying capacity.
+ANS: d
+EXP: The passage says the poverty line "exclusively relies on the notion of poverty as insufficient income or insufficient purchasing power". Option (d) says the same in other words.
+a= Wrong: the passage does not speak of confusion about the line.
+b= Wrong: rural and urban differences are not mentioned.
+c= Wrong: a global standard is not mentioned.
+d= Correct: it restates the assumption the passage criticises.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The poverty line is quite unsatisfactory when it comes to grasping the extent of poverty in India. It is not only because of its extremely narrow definition of 'who is poor' and the debatable methodology used to count the poor, but also because of a more fundamental assumption underlying it. It exclusively relies on the notion of poverty as insufficient income or insufficient purchasing power. One can better categorize it by calling it income poverty. If poverty is ultimately about deprivations affecting human well-being, then income poverty is only one aspect of it. Poverty of a life, in our view, lies not merely in the impoverished state in which the person actually lives, but also in the lack of real opportunity—given by social constraints as well as personal circumstances—to choose other types of living. Even the relevance of low incomes, meagre possessions, and other aspects of what are standardly seen as economic poverty relate ultimately to their role in curtailing capabilities, i.e., their role in severely restricting the choices people have to lead variable and valued lives."
+Why is income poverty only one measure of counting the 'poor'?
+a) It talks of only one kind of deprivation ignoring all others.
+b) Other deprivations in a human life have nothing to do with lack of purchasing power.
+c) Income poverty is not a permanent condition, it changes from time to time.
+d) Income poverty restricts human choices only at a point of time.
+ANS: a
+EXP: The passage says poverty is about "deprivations affecting human well-being" and that income poverty "is only one aspect of it". Option (a) says this.
+a= Correct: income is one kind of deprivation among several.
+b= Wrong: the passage links low income with other limits on people's choices, so "nothing to do with" is wrong.
+c= Wrong: the passage does not discuss whether income poverty is permanent.
+d= Wrong: the passage does not discuss a point of time.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The poverty line is quite unsatisfactory when it comes to grasping the extent of poverty in India. It is not only because of its extremely narrow definition of 'who is poor' and the debatable methodology used to count the poor, but also because of a more fundamental assumption underlying it. It exclusively relies on the notion of poverty as insufficient income or insufficient purchasing power. One can better categorize it by calling it income poverty. If poverty is ultimately about deprivations affecting human well-being, then income poverty is only one aspect of it. Poverty of a life, in our view, lies not merely in the impoverished state in which the person actually lives, but also in the lack of real opportunity—given by social constraints as well as personal circumstances—to choose other types of living. Even the relevance of low incomes, meagre possessions, and other aspects of what are standardly seen as economic poverty relate ultimately to their role in curtailing capabilities, i.e., their role in severely restricting the choices people have to lead variable and valued lives."
+What does the author mean by 'poverty of a life'?
+a) All deprivations in a human life which stem not only from lack of income but lack of real opportunities
+b) Impoverished state of poor people in rural and urban areas
+c) Missed opportunities in diverse personal circumstances
+d) Material as well as non-material deprivations in a human life which restrict human choices permanently
+ANS: a
+EXP: The passage says poverty of a life lies "not merely in the impoverished state" but "also in the lack of real opportunity" to choose other ways of living. Option (a) covers both parts.
+a= Correct: it covers both the poor living state and the lack of real opportunity.
+b= Wrong: the passage says it is "not merely" the impoverished state.
+c= Wrong: this leaves out the material side and the social constraints.
+d= Wrong: "permanently" is not in the passage.
+
+S: CSAT
+T: Time, Work and Speed
+Q: X and Y run a 3 km race along a circular course of length 300 m. Their speeds are in the ratio 3:2. If they start together in the same direction, how many times would the first one pass the other (the start-off is not counted as passing)?
+a) 2
+b) 3
+c) 4
+d) 5
+ANS: b
+EXP: X passes Y each time X gains one full lap. When X runs 3 laps, Y runs 2, so X gains one lap for every 3 laps he runs.
+The race is 3000 ÷ 300 = 10 laps for X. He passes Y at the end of his 3rd, 6th and 9th laps: 3 times.
+a= Wrong: there is a third pass at X's 9th lap.
+b= Correct: X passes at 900 m, 1800 m and 2700 m.
+c= Wrong: a fourth pass would need 12 laps.
+d= Wrong: a fifth pass would need 15 laps.
+
+S: CSAT
+T: Coding and Decoding
+Q: If the order of the letters in the English alphabet is reversed and each letter represents the letter whose position it occupies, then which one of the following represents 'LUCKNOW'?
+a) OGXPMLD
+b) OGXQMLE
+c) OFXPMLE
+d) OFXPMLD
+ANS: d
+EXP: In the reversed alphabet A pairs with Z, B with Y and so on. The two positions always add up to 27.
+L (12) → O (15), U (21) → F (6), C (3) → X (24), K (11) → P (16), N (14) → M (13), O (15) → L (12), W (23) → D (4). The code is OFXPMLD.
+a= Wrong: U becomes F, not G.
+b= Wrong: U becomes F, K becomes P and W becomes D.
+c= Wrong: W becomes D, not E.
+d= Correct: every pair of positions adds up to 27.
+
+S: CSAT
+T: Logical Reasoning
+Q: In a tournament of Chess having 150 entrants, a player is eliminated whenever he loses a match. It is given that no match results in a tie/draw. How many matches are played in the entire tournament?
+a) 151
+b) 150
+c) 149
+d) 148
+ANS: c
+EXP: Each match removes exactly one player. To leave one winner out of 150, 149 players must be removed, so 149 matches are played.
+a= Wrong: only 149 players have to lose.
+b= Wrong: the winner never loses, so one fewer match is needed.
+c= Correct: 150 − 1 = 149.
+d= Wrong: this would leave two players still in.
+
+S: CSAT
+T: Counting and Probability
+Q: How many 3-digit natural numbers (without repetition of digits) are there such that each digit is odd and the number is divisible by 5?
+a) 8
+b) 12
+c) 16
+d) 24
+ANS: b
+EXP: The odd digits are 1, 3, 5, 7 and 9. For divisibility by 5 with odd digits, the last digit must be 5.
+The other two places are filled from 1, 3, 7 and 9: 4 × 3 = 12.
+a= Wrong: the first two places can be filled in 12 ways.
+b= Correct: 4 × 3 = 12.
+c= Wrong: 4 × 4 = 16 would allow a digit to repeat.
+d= Wrong: the last digit is fixed, so there are only 4 × 3 ways.
+
+S: CSAT
+T: Data Sufficiency
+Q: Consider the Question and two Statements given below:
+Question: Is x an integer?
+Statement-1: x/3 is not an integer.
+Statement-2: 3x is an integer.
+Which one of the following is correct in respect of the Question and the Statements?
+a) Statement-1 alone is sufficient to answer the Question
+b) Statement-2 alone is sufficient to answer the Question
+c) Both Statement-1 and Statement-2 are sufficient to answer the Question
+d) Both Statement-1 and Statement-2 are not sufficient to answer the Question
+ANS: d
+EXP: Test two values. x = 1: x/3 is not an integer and 3x = 3 is, so both statements hold and x is an integer.
+x = 1/3: x/3 = 1/9 is not an integer and 3x = 1 is, so both statements hold and x is not an integer.
+The answer can be yes or no even with both statements.
+a= Wrong: x can be 1 or 1/3.
+b= Wrong: x can be 1 or 1/3.
+c= Wrong: x = 1 and x = 1/3 both fit the two statements together.
+d= Correct: the two statements together still allow both answers.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: The increase in the price of a certain item was 25%. Then the price was decreased by 20% and then again increased by 10%. What is the resultant increase in the price?
+a) 5%
+b) 10%
+c) 12.5%
+d) 15%
+ANS: b
+EXP: Start with 100. After a 25% rise it is 125. After a 20% fall it is 100 again. After a 10% rise it is 110.
+So the net increase is 10%.
+a= Wrong: the final price is 110, not 105.
+b= Correct: 100 → 125 → 100 → 110.
+c= Wrong: the final price is 110, not 112.5.
+d= Wrong: 25 − 20 + 10 = 15 is wrong, because each change is on a different price.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"In some places in the world, the productivity of staples such as rice and wheat has reached a plateau. Neither new strains nor fancy agrochemicals are raising the yields. Nor is there much unfarmed land left that is suitable to be brought under the plough. If global temperature continues to rise, some places will become unsuitable for farming. Application of technology can help overcome these problems. Agricultural technology is changing fast. Much of this change is brought about by affluent farmers in the West/Americas. Techniques developed in the West are being adapted in some places to make tropical crops more productive. Technology is of little use if it is not adapted. In the developing world, that applies as much to existing farming techniques as it does to the latest advances in genetic modification. Extending to the smallholders and subsistence farmers of Africa and Asia the best of today's agricultural practices, in such simple matters as how much fertilizers to apply and when, would lead to a greatly increased availability of food for humanity. So would things like better roads and storage facilities, to allow for the carriage of surpluses to markets and reduce wastage."
+Based on the above passage, the following assumptions have been made:
+1. Development of agricultural technology is confined to developed countries.
+2. Agricultural technology is not adapted in developing countries.
+Which of the above assumptions is/are valid?
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: d
+EXP: Assumption 1 is not valid: "much of this change" comes from farmers in the West, but much is not all.
+Assumption 2 is not valid: Western techniques "are being adapted in some places to make tropical crops more productive".
+a= Wrong: "confined to" is too strong.
+b= Wrong: the passage says some techniques are being adapted.
+c= Wrong: both go further than the passage.
+d= Correct: both statements are too absolute.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"In some places in the world, the productivity of staples such as rice and wheat has reached a plateau. Neither new strains nor fancy agrochemicals are raising the yields. Nor is there much unfarmed land left that is suitable to be brought under the plough. If global temperature continues to rise, some places will become unsuitable for farming. Application of technology can help overcome these problems. Agricultural technology is changing fast. Much of this change is brought about by affluent farmers in the West/Americas. Techniques developed in the West are being adapted in some places to make tropical crops more productive. Technology is of little use if it is not adapted. In the developing world, that applies as much to existing farming techniques as it does to the latest advances in genetic modification. Extending to the smallholders and subsistence farmers of Africa and Asia the best of today's agricultural practices, in such simple matters as how much fertilizers to apply and when, would lead to a greatly increased availability of food for humanity. So would things like better roads and storage facilities, to allow for the carriage of surpluses to markets and reduce wastage."
+Based on the above passage, the following assumptions have been made:
+1. Poor countries need to bring about change in their existing farming techniques.
+2. Developed countries have better infrastructure and they waste less food.
+Which of the above assumptions is/are valid?
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: a
+EXP: Assumption 1 is valid: the passage wants today's best practices taken to small farmers in Africa and Asia, which means changing what they do now.
+Assumption 2 is not valid: the passage says better roads and storage would reduce waste, but does not compare rich and poor countries.
+a= Correct: the call to extend the best practices rests on this.
+b= Wrong: no comparison with developed countries is made.
+c= Wrong: the second is not in the passage.
+d= Wrong: the first is valid.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"In some places in the world, the productivity of staples such as rice and wheat has reached a plateau. Neither new strains nor fancy agrochemicals are raising the yields. Nor is there much unfarmed land left that is suitable to be brought under the plough. If global temperature continues to rise, some places will become unsuitable for farming. Application of technology can help overcome these problems. Agricultural technology is changing fast. Much of this change is brought about by affluent farmers in the West/Americas. Techniques developed in the West are being adapted in some places to make tropical crops more productive. Technology is of little use if it is not adapted. In the developing world, that applies as much to existing farming techniques as it does to the latest advances in genetic modification. Extending to the smallholders and subsistence farmers of Africa and Asia the best of today's agricultural practices, in such simple matters as how much fertilizers to apply and when, would lead to a greatly increased availability of food for humanity. So would things like better roads and storage facilities, to allow for the carriage of surpluses to markets and reduce wastage."
+Based on the above passage, the following assumptions have been made:
+1. Growing enough food for future generations will be a challenge.
+2. Corporate farming is a viable option for food security in poor countries.
+Which of the above assumptions is/are valid?
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: a
+EXP: Assumption 1 is valid: yields have stopped rising in places, little new land is left, and warming will make some land unfit.
+Assumption 2 is not valid: corporate farming is not mentioned; the passage speaks of small and subsistence farmers.
+a= Correct: the opening lines set out this challenge.
+b= Wrong: corporate farming is not in the passage.
+c= Wrong: the second is not in the passage.
+d= Wrong: the first is valid.
+
+S: CSAT
+T: Counting and Probability
+Q: The letters A, B, C, D and E are arranged in such a way that there are exactly two letters between A and E. How many such arrangements are possible?
+a) 12
+b) 18
+c) 24
+d) 36
+ANS: c
+EXP: With two letters between them, A and E stand at places 1 and 4 or places 2 and 5: 2 ways.
+They can swap: × 2. The other three letters fill the remaining places in 3! = 6 ways.
+Total = 2 × 2 × 6 = 24.
+a= Wrong: this misses either the swap of A and E or one pair of places.
+b= Wrong: the count is 2 × 2 × 6 = 24.
+c= Correct: 2 × 2 × 6 = 24.
+d= Wrong: only two pairs of places are possible, not three.
+
+S: CSAT
+T: Data Sufficiency
+Q: Consider the Question and two Statements given below:
+Question: Is Z brother of X?
+Statement-1: X is a brother of Y and Y is a brother of Z.
+Statement-2: X, Y and Z are siblings.
+Which one of the following is correct in respect of the Question and the Statements?
+a) Statement-1 alone is sufficient to answer the Question
+b) Statement-2 alone is sufficient to answer the Question
+c) Both Statement-1 and Statement-2 are sufficient to answer the Question
+d) Both Statement-1 and Statement-2 are not sufficient to answer the Question
+ANS: d
+EXP: Statement-1 tells us X and Y are male, but not whether Z is male or female. Statement-2 only says they are siblings.
+Together, Z may be a brother or a sister of X.
+a= Wrong: it does not give Z's sex.
+b= Wrong: it does not give anyone's sex.
+c= Wrong: even together, Z's sex is not known.
+d= Correct: Z could be X's brother or sister.
+
+S: CSAT
+T: Logical Reasoning
+Q: On one side of a 1.01 km long road, 101 plants are planted at equal distance from each other. What is the total distance between 5 consecutive plants?
+a) 40 m
+b) 40.4 m
+c) 50 m
+d) 50.5 m
+ANS: b
+EXP: 101 plants along the road leave 100 gaps. The road is 1010 m, so each gap is 10.1 m.
+Five plants in a row have 4 gaps: 4 × 10.1 = 40.4 m.
+a= Wrong: this takes each gap as 10 m.
+b= Correct: 4 × 10.1 = 40.4 m.
+c= Wrong: this counts 5 gaps of 10 m.
+d= Wrong: this counts 5 gaps instead of 4.
+
+S: CSAT
+T: Counting and Probability
+Q: A, B and C are three places such that there are three different roads from A to B, four different roads from B to C and three different roads from A to C. In how many different ways can one travel from A to C using these roads?
+a) 10
+b) 13
+c) 15
+d) 36
+ANS: c
+EXP: Through B there are 3 × 4 = 12 ways. Directly there are 3 ways. Total = 12 + 3 = 15.
+a= Wrong: this adds all the roads (3 + 4 + 3) instead of multiplying the two stages through B.
+b= Wrong: 12 + 3 = 15, not 13.
+c= Correct: 3 × 4 + 3 = 15.
+d= Wrong: this multiplies the direct roads too, though they are a separate choice.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: A has some coins. He gives half of the coins and 2 more to B. B gives half of the coins and 2 more to C. C gives half of the coins and 2 more to D. The number of coins D has now, is the smallest two-digit number. How many coins does A have in the beginning?
+a) 76
+b) 68
+c) 60
+d) 52
+ANS: d
+EXP: Work backwards. D has 10, which is half of C's coins plus 2, so C had (10 − 2) × 2 = 16.
+B had (16 − 2) × 2 = 28. A had (28 − 2) × 2 = 52.
+a= Wrong: A gives 40, B gives 22, C gives 13, so D would have 13.
+b= Wrong: A gives 36, B gives 20, C gives 12, so D would have 12.
+c= Wrong: A gives 32, B gives 18, C gives 11, so D would have 11.
+d= Correct: A gives 28, B gives 16, C gives 10.
+
+S: CSAT
+T: Sequences and Series
+Q: In the series AABABCABCDABCDE…, which letter appears at the 100th place?
+a) G
+b) H
+c) I
+d) J
+ANS: c
+EXP: Split the series into groups: A, AB, ABC, ABCD, … The groups have 1, 2, 3, 4, … letters.
+The first 13 groups use 13 × 14 ÷ 2 = 91 letters. The 100th letter is the 9th letter of the next group, which is I.
+a= Wrong: G is the 98th letter.
+b= Wrong: H is the 99th letter.
+c= Correct: 100 − 91 = 9, and the 9th letter is I.
+d= Wrong: J is the 101st letter.
+
+S: CSAT
+T: Logical Reasoning
+Q: Three persons A, B and C are standing in a queue not necessarily in the same order. There are 4 persons between A and B, and 7 persons between B and C. If there are 11 persons ahead of C and 13 behind A, what could be the minimum number of persons in the queue?
+a) 22
+b) 28
+c) 32
+d) 38
+ANS: a
+EXP: C is 12th from the front. B is 8 places away, so B is 4th or 20th. A is 5 places from B.
+If B is 4th, A is 9th (there is no place 5 ahead of 4th). If B is 20th, A is 15th or 25th.
+The queue ends 13 places after A, so its length is 9 + 13 = 22, 15 + 13 = 28 or 25 + 13 = 38. The least is 22.
+a= Correct: the order B (4th), A (9th), C (12th) gives 22.
+b= Wrong: 28 is possible, but it is not the least.
+c= Wrong: no arrangement gives 32.
+d= Wrong: 38 is the largest possible, not the least.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Natural selection cannot anticipate future environments on the earth. Therefore, the set of existing organisms can never be fully prepared for environmental catastrophes that await life. An outcome of this is the extinction of those species which cannot overcome environmental adversity. This failure to survive, in modern terms, can be attributed to the genomes which are unable to withstand geological vagaries or biological mishaps (infections, diseases and so on). In biological evolution on the earth, extinction of species has been a major feature. The earth may presently have up to ten million species, yet more than 90% of species that have ever lived on the earth are now extinct. Once again, the creationist doctrines fail to satisfactorily address why a divine creator will firstly bother to create millions of species and then allow them to perish. The Darwinian explanation for extinct life is once again simple, elegant and at once convincing—organisms go extinct as a function of environmental or biological assaults for which their inheritance deems them ill-equipped. Therefore, the so-called Darwinian theory of evolution is not a theory at all. Evolution happens—this is a fact. The mechanism of evolution (Darwin proposed natural selection) is amply supported by scientific data. Indeed, to date no single zoological, botanical, geological, paleontological, genetic or physical evidence has refuted either of the central two main Darwinian ideas. If religion is not taken into consideration, Darwinian laws are acceptable just like the laws proposed by Copernicus, Galileo, Newton and Einstein—sets of natural laws that explain natural phenomena in the universe."
+According to the passage, natural selection cannot anticipate future environments on the earth as
+1. species not fully prepared to face the environmental changes that await them will face extinction
+2. all the existing species would get extinct as their genomes will not withstand biological mishaps
+3. inability of the genome to withstand environmental changes would result in extinction
+4. extinction of species is a common feature
+Select the correct answer using the code given below.
+a) 1, 2 and 3
+b) 2, 3 and 4
+c) 1, 3 and 4
+d) 1, 2 and 4
+ANS: c
+EXP: Statement 1 is correct: species that "cannot overcome environmental adversity" go extinct.
+Statement 2 is not correct: the passage never says that all existing species will go extinct.
+Statement 3 is correct: the failure to survive is put down to genomes that cannot withstand the changes.
+Statement 4 is correct: extinction "has been a major feature" of evolution.
+a= Wrong: statement 2 is too sweeping.
+b= Wrong: statement 2 is too sweeping.
+c= Correct: these three follow the passage.
+d= Wrong: statement 2 is too sweeping.
+Tip: Statement 2 is in three of the four options. Once "all" is ruled out, only (c) is left.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Natural selection cannot anticipate future environments on the earth. Therefore, the set of existing organisms can never be fully prepared for environmental catastrophes that await life. An outcome of this is the extinction of those species which cannot overcome environmental adversity. This failure to survive, in modern terms, can be attributed to the genomes which are unable to withstand geological vagaries or biological mishaps (infections, diseases and so on). In biological evolution on the earth, extinction of species has been a major feature. The earth may presently have up to ten million species, yet more than 90% of species that have ever lived on the earth are now extinct. Once again, the creationist doctrines fail to satisfactorily address why a divine creator will firstly bother to create millions of species and then allow them to perish. The Darwinian explanation for extinct life is once again simple, elegant and at once convincing—organisms go extinct as a function of environmental or biological assaults for which their inheritance deems them ill-equipped. Therefore, the so-called Darwinian theory of evolution is not a theory at all. Evolution happens—this is a fact. The mechanism of evolution (Darwin proposed natural selection) is amply supported by scientific data. Indeed, to date no single zoological, botanical, geological, paleontological, genetic or physical evidence has refuted either of the central two main Darwinian ideas. If religion is not taken into consideration, Darwinian laws are acceptable just like the laws proposed by Copernicus, Galileo, Newton and Einstein—sets of natural laws that explain natural phenomena in the universe."
+The passage suggests that Darwinian theory of evolution is not a theory at all because
+a) it does not satisfy the creationist doctrine
+b) extinction is a function of environment and biological assaults
+c) there are no evidences to refute it
+d) existence of organisms is attributed to a creator
+ANS: b
+EXP: The author calls evolution "a fact" and says that no evidence of any kind "has refuted either of the central two main Darwinian ideas". So it is treated as more than a theory because nothing refutes it.
+a= Wrong: the passage says creationist doctrines fail to explain extinction; that is not the reason asked for.
+b= Correct: this explains why species die out, not why evolution is a fact.
+c= Wrong: it matches the line that no evidence has refuted Darwin's main ideas.
+d= Wrong: the author argues against this view.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Natural selection cannot anticipate future environments on the earth. Therefore, the set of existing organisms can never be fully prepared for environmental catastrophes that await life. An outcome of this is the extinction of those species which cannot overcome environmental adversity. This failure to survive, in modern terms, can be attributed to the genomes which are unable to withstand geological vagaries or biological mishaps (infections, diseases and so on). In biological evolution on the earth, extinction of species has been a major feature. The earth may presently have up to ten million species, yet more than 90% of species that have ever lived on the earth are now extinct. Once again, the creationist doctrines fail to satisfactorily address why a divine creator will firstly bother to create millions of species and then allow them to perish. The Darwinian explanation for extinct life is once again simple, elegant and at once convincing—organisms go extinct as a function of environmental or biological assaults for which their inheritance deems them ill-equipped. Therefore, the so-called Darwinian theory of evolution is not a theory at all. Evolution happens—this is a fact. The mechanism of evolution (Darwin proposed natural selection) is amply supported by scientific data. Indeed, to date no single zoological, botanical, geological, paleontological, genetic or physical evidence has refuted either of the central two main Darwinian ideas. If religion is not taken into consideration, Darwinian laws are acceptable just like the laws proposed by Copernicus, Galileo, Newton and Einstein—sets of natural laws that explain natural phenomena in the universe."
+With reference to the passage, the following assumptions have been made:
+1. Only species that have the ability to overcome environmental catastrophes will survive and perpetuate.
+2. More than 90% of the species on the earth are in the danger of getting extinct due to drastic changes in the environment.
+3. Darwin's theory explains all the natural phenomena.
+Which of the above assumptions is/are valid?
+a) 1 only
+b) 1 and 2 only
+c) 3 only
+d) 1, 2 and 3
+ANS: a
+EXP: Assumption 1 is valid: species that cannot overcome adversity go extinct, so those that survive must be able to.
+Assumption 2 is not valid: the passage says that over 90% of species that ever lived are already extinct. It does not say 90% of today's species are in danger.
+Assumption 3 is not valid: the passage compares Darwin's laws with other natural laws, but does not say they explain everything.
+a= Correct: only the first follows from the passage.
+b= Wrong: the 90% figure is about the past.
+c= Wrong: "all the natural phenomena" is too wide.
+d= Wrong: the second and third do not follow.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"With steady economic growth, higher literacy and increasing skill levels, the number of Indian middle-class families has gone up exponentially. Direct results of the affluence have been changes in dietary patterns and energy consumption levels. People have moved to a higher protein-based diet like milk products, fish and meat, all of which need significantly more water to produce than cereal-based diets. Increasing use of electronic and electric machines/gadgets and motor vehicles needs more and more energy and generation of energy needs water."
+Which one of the following statements best reflects the crux of the passage?
+a) People should be persuaded to continue with the mainly Indian traditional cereal-based diets.
+b) India needs to focus on developing agricultural productivity and capacity for more energy generation in the coming years.
+c) Modern technological developments result in the change of cultural and social behaviour of the people.
+d) Water management practices in India need to change dramatically in the coming years.
+ANS: d
+EXP: Both changes in the passage, richer diets and higher energy use, end at the same point: they need more water. So the crux is that water has to be managed very differently.
+a= Wrong: the passage does not ask people to change what they eat.
+b= Wrong: this speaks of food and energy but misses water, the common thread.
+c= Wrong: the cause given is rising income, not technology, and the point is water.
+d= Correct: higher demand for water is where both lines of the passage lead.
+
+S: CSAT
+T: Number System
+Q: How many seconds in total are there in x weeks, x days, x hours, x minutes and x seconds?
+a) 11580x
+b) 11581x
+c) 694860x
+d) 694861x
+ANS: d
+EXP: One week = 604800 seconds, one day = 86400, one hour = 3600, one minute = 60 and one second = 1.
+Sum = 604800 + 86400 + 3600 + 60 + 1 = 694861. For x of each, the total is 694861x.
+a= Wrong: this is far too small; one week alone is 604800 seconds.
+b= Wrong: this is far too small; one week alone is 604800 seconds.
+c= Wrong: this leaves out the x seconds at the end.
+d= Correct: the five values add up to 694861.
+Tip: The x seconds make the last digit 1, so only (b) and (d) are possible.
+
+S: CSAT
+T: Blood Relations
+Q: P, Q, R, S, T and U are six members of a family. R is the spouse of Q. U is the mother of T and S is the daughter of U. P's daughter is T and R's son is P. There are two couples in the family. Which one of the following is correct?
+a) Q is the grandfather of T
+b) Q is the grandmother of T
+c) R is the mother of P
+d) T is the granddaughter of Q
+ANS: x
+EXP: UPSC dropped this question, so it is not scored. It gave no reason.
+P and U are the parents of T and S. R and Q are a couple and P is their son. So Q and R are T's grandparents, but we are not told which of them is the man.
+By the English text, (d) is right: T is a daughter of Q's son. The Hindi text of (d) uses words that mean a great-granddaughter or a daughter's daughter, and neither fits. That mismatch may be why it was dropped.
+a= Q may be the grandfather or the grandmother.
+b= Q may be the grandfather or the grandmother.
+c= R may be the father or the mother of P.
+d= this is right by the English text, but the Hindi wording does not fit.
+
+S: CSAT
+T: Data Sufficiency
+Q: Consider the Question and two Statements given below in respect of three cities P, Q and R in a State:
+Question: How far is city P from city Q?
+Statement-1: City Q is 18 km from city R.
+Statement-2: City P is 43 km from city R.
+Which one of the following is correct in respect of the Question and the Statements?
+a) Statement-1 alone is sufficient to answer the Question
+b) Statement-2 alone is sufficient to answer the Question
+c) Both Statement-1 and Statement-2 are sufficient to answer the Question
+d) Both Statement-1 and Statement-2 are not sufficient to answer the Question
+ANS: d
+EXP: We know QR = 18 km and PR = 43 km, but not the directions. If the three cities are in a line, PQ is 43 − 18 = 25 km or 43 + 18 = 61 km. Otherwise it is somewhere in between.
+a= Wrong: it says nothing about P.
+b= Wrong: it says nothing about Q.
+c= Wrong: without directions, PQ can be anything from 25 km to 61 km.
+d= Correct: the distance is not fixed even with both.
+
+S: CSAT
+T: Logical Reasoning
+Q: Two Statements followed by four Conclusions are given below. You have to take the Statements to be true even if they seem to be at variance from the commonly known facts. Read all the Conclusions and then decide which of the given Conclusions logically follows/follow from the Statements, disregarding the commonly known facts:
+Statement-1: All pens are books.
+Statement-2: No chair is a pen.
+Conclusion-I: All chairs are books.
+Conclusion-II: Some chairs are pens.
+Conclusion-III: All books are chairs.
+Conclusion-IV: No chair is a book.
+Which one of the following is correct?
+a) Only Conclusion-I
+b) Only Conclusion-II
+c) Both Conclusion-III and Conclusion-IV
+d) None of the Conclusions follows
+ANS: d
+EXP: Pens lie inside books, and chairs lie outside pens. Chairs may be fully inside books, partly inside or fully outside.
+Conclusion-I and Conclusion-IV are possible but not certain. Conclusion-II goes against Statement-2. Conclusion-III fails because books that are pens cannot be chairs.
+a= Wrong: chairs may lie outside books.
+b= Wrong: Statement-2 says no chair is a pen.
+c= Wrong: pens are books but not chairs, and chairs may still be books.
+d= Correct: no conclusion is certain.
+
+S: CSAT
+T: Logical Reasoning
+Q: Three Statements followed by three Conclusions are given below. You have to take the Statements to be true even if they seem to be at variance from the commonly known facts. Read all the Conclusions and then decide which of the given Conclusions logically follows/follow from the Statements, disregarding the commonly known facts:
+Statement-1: Some doctors are teachers.
+Statement-2: All teachers are engineers.
+Statement-3: All engineers are scientists.
+Conclusion-I: Some scientists are doctors.
+Conclusion-II: All engineers are doctors.
+Conclusion-III: Some engineers are doctors.
+Which one of the following is correct?
+a) Only Conclusion-I
+b) Only Conclusion-II
+c) Both Conclusion-I and Conclusion-III
+d) Both Conclusion-I and Conclusion-II
+ANS: c
+EXP: Take the doctors who are teachers. All teachers are engineers, so these doctors are engineers: Conclusion-III follows.
+All engineers are scientists, so they are scientists too: Conclusion-I follows.
+Nothing says that every engineer is a doctor, so Conclusion-II does not follow.
+a= Wrong: Conclusion-III also follows.
+b= Wrong: Conclusion-II does not follow.
+c= Correct: the doctors who teach are both engineers and scientists.
+d= Wrong: Conclusion-II does not follow.
+
+S: CSAT
+T: Logical Reasoning
+Q: Eight students A, B, C, D, E, F, G and H sit around a circular table, equidistant from each other, facing the centre of the table, not necessarily in the same order. B and D sit neither adjacent to C nor opposite to C. A sits in between E and D, and F sits in between B and H. Which one of the following is definitely correct?
+a) B sits in between A and G
+b) C sits opposite to G
+c) E sits opposite to F
+d) None of the above
+ANS: d
+EXP: To show that a statement is not definite, one valid seating that breaks it is enough. Going round the table, take A, E, B, F, H, C, G, D.
+C's neighbours are H and G and E sits opposite C, so B and D are fine. A is between D and E, and F is between B and H. All conditions hold.
+Here B sits between E and F, E is opposite C, and G is opposite B. So (a), (b) and (c) all fail.
+a= Wrong: in the seating shown, B sits between E and F.
+b= Wrong: in the seating shown, C is opposite E.
+c= Wrong: in the seating shown, E is opposite C.
+d= Correct: one valid seating breaks all three.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"For two or three generations past, ever-increasing numbers of individuals have been living as workers merely, not as human beings. An excessive amount of labour is rule today in every circle of society, with the result that man's spiritual element cannot thrive. He finds it very difficult to spend his little leisure in serious activities. He does not want to think; or he cannot even if he wants to. He seeks not self-improvement, but entertainment which would enable him to be mentally idle and to forget his usual activities. Therefore, the so-called culture of our age is dependant more on cinema than on theatre, more on newspapers, magazines and crime stories than on serious literature."
+The passage is based on the idea that
+a) man should not work hard
+b) the great evil of our age is overstrain
+c) man cannot think well
+d) man cannot care for his spiritual welfare
+ANS: b
+EXP: The passage starts from "an excessive amount of labour" in every part of society. Everything else, the weak spiritual life, the wish not to think and the light entertainment, is a result of it. So overstrain is the base idea.
+a= Wrong: the passage is against excessive work, not hard work.
+b= Correct: overwork is the cause of all that follows.
+c= Wrong: this is one result of overwork.
+d= Wrong: this is one result of overwork.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"For two or three generations past, ever-increasing numbers of individuals have been living as workers merely, not as human beings. An excessive amount of labour is rule today in every circle of society, with the result that man's spiritual element cannot thrive. He finds it very difficult to spend his little leisure in serious activities. He does not want to think; or he cannot even if he wants to. He seeks not self-improvement, but entertainment which would enable him to be mentally idle and to forget his usual activities. Therefore, the so-called culture of our age is dependant more on cinema than on theatre, more on newspapers, magazines and crime stories than on serious literature."
+Man does not seek self-improvement because he
+a) is not intellectually capable
+b) has no time to do so
+c) is distracted by materialism
+d) loves amusement and is mentally idle
+ANS: d
+EXP: The passage says he seeks "not self-improvement, but entertainment which would enable him to be mentally idle". Option (d) repeats this.
+a= Wrong: the passage puts it down to overwork, not to a lack of ability.
+b= Wrong: he has a little leisure, but finds it hard to use it seriously.
+c= Wrong: materialism is not mentioned.
+d= Correct: it matches the line on entertainment and mental idleness.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The demographic dividend, which has begun in India and is expected to last another few decades, is a great window of opportunity. The demographic dividend is basically a swelling in the working age population, which conversely means that the relative ratio of very young and very old will, for a while, be on the decline. From the experience of Ireland and China, we know that this can be a source of energy and an engine of economic growth. The demographic dividend tends to raise a nation's savings rate since in any nation, it is the working age population that is the main saver. And since the savings rate is an important driver of growth, this should help elevate our growth rate. However, the benefits of demographic dividend depend on the quality of the working age population. And this implies bringing back the importance of education, acquisition of skills and human capital."
+Which of the following would invariably happen in a country, when the demographic dividend has begun to operate?
+1. The number of illiterate people will decrease.
+2. The ratio of very old and very young will decrease for a while.
+3. Population growth rate will quickly stabilize.
+Select the correct answer using the code given below.
+a) 1 and 2 only
+b) 2 only
+c) 1 and 3 only
+d) 1, 2 and 3
+ANS: b
+EXP: Statement 1 is not correct: education is something the country must work on, not something the dividend brings by itself.
+Statement 2 is correct: "the relative ratio of very young and very old will, for a while, be on the decline".
+Statement 3 is not correct: the passage says nothing about the population growth rate settling.
+a= Wrong: a fall in illiteracy is not automatic.
+b= Correct: only this is part of what the dividend means.
+c= Wrong: neither statement is in the passage.
+d= Wrong: statements 1 and 3 do not follow.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The demographic dividend, which has begun in India and is expected to last another few decades, is a great window of opportunity. The demographic dividend is basically a swelling in the working age population, which conversely means that the relative ratio of very young and very old will, for a while, be on the decline. From the experience of Ireland and China, we know that this can be a source of energy and an engine of economic growth. The demographic dividend tends to raise a nation's savings rate since in any nation, it is the working age population that is the main saver. And since the savings rate is an important driver of growth, this should help elevate our growth rate. However, the benefits of demographic dividend depend on the quality of the working age population. And this implies bringing back the importance of education, acquisition of skills and human capital."
+With reference to the passage, which of the following inferences can be drawn?
+1. Demographic dividend is an essential condition for a country to rapidly increase its economic growth rate.
+2. Promotion of higher education is an essential condition for a country for its rapid economic growth.
+Select the correct answer using the code given below.
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: d
+EXP: Statement 1 is not correct: the dividend "can be" an engine of growth and "should help". That makes it useful, not essential.
+Statement 2 is not correct: the passage stresses education, skills and human capital in general. It does not single out higher education or call it essential.
+a= Wrong: "can be" is not the same as "essential".
+b= Wrong: higher education is not mentioned.
+c= Wrong: both turn a help into a must.
+d= Correct: neither goes only as far as the passage does.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: Five friends P, Q, X, Y and Z purchased some notebooks. The relevant information is given below:
+1. Z purchased 8 notebooks more than X did.
+2. P and Q together purchased 21 notebooks.
+3. Q purchased 5 notebooks less than P did.
+4. X and Y together purchased 28 notebooks.
+5. P purchased 5 notebooks more than X did.
+If each notebook is priced ₹40, then what is the total cost of all the notebooks?
+a) ₹2,600
+b) ₹2,400
+c) ₹2,360
+d) ₹2,320
+ANS: a
+EXP: P + Q = 21 and Q = P − 5, so P = 13 and Q = 8. X = 13 − 5 = 8. Y = 28 − 8 = 20. Z = 8 + 8 = 16.
+Total = 21 + 28 + 16 = 65 notebooks. Cost = 65 × 40 = ₹2,600.
+a= Correct: 65 × 40 = 2600.
+b= Wrong: this would be 60 notebooks.
+c= Wrong: this would be 59 notebooks.
+d= Wrong: this would be 58 notebooks.
+
+S: CSAT
+T: Time, Work and Speed
+Q: A man started from home at 14:30 hours and drove to village, arriving there when the village clock indicated 15:15 hours. After staying for 25 minutes, he drove back by a different route of length 1.25 times the first route at a rate twice as fast reaching home at 16:00 hours. As compared to the clock at home, the village clock is
+a) 10 minutes slow
+b) 5 minutes slow
+c) 10 minutes fast
+d) 5 minutes fast
+ANS: d
+EXP: He was away 90 minutes and stayed 25, so he drove for 65 minutes.
+If the first trip took t minutes, the return took 1.25 ÷ 2 = 0.625 of t. So 1.625t = 65 and t = 40.
+By the home clock he reached the village at 15:10. The village clock showed 15:15, so it is 5 minutes fast.
+a= Wrong: the village clock is ahead, not behind.
+b= Wrong: the village clock is ahead, not behind.
+c= Wrong: the difference is 15:15 − 15:10 = 5 minutes.
+d= Correct: it showed 15:15 when the home clock was at 15:10.
+
+S: CSAT
+T: Number System
+Q: A person X wants to distribute some pens among six children A, B, C, D, E and F. Suppose A gets twice the number of pens received by B, three times that of C, four times that of D, five times that of E and six times that of F. What is the minimum number of pens X should buy so that the number of pens each one gets is an even number?
+a) 147
+b) 150
+c) 294
+d) 300
+ANS: c
+EXP: A's share must divide by 2, 3, 4, 5 and 6, so take A = 60k. Then B = 30k, C = 20k, D = 15k, E = 12k and F = 10k.
+The total is 147k. D's share 15k is even only if k is even, so the least k is 2 and the total is 294.
+a= Wrong: with 147 pens D gets 15, which is odd.
+b= Wrong: the total must be a multiple of 147.
+c= Correct: the shares are 120, 60, 40, 30, 24 and 20, all even.
+d= Wrong: the total must be a multiple of 147.
+
+S: CSAT
+T: Data Sufficiency
+Q: Six persons A, B, C, D, E and F are sitting equidistant from each other around a circular table (facing the centre of the table).
+Consider the Question and two Statements given below:
+Question: Who is sitting on the immediate left of A?
+Statement-1: B is sitting opposite to C and D is sitting opposite to E.
+Statement-2: F is sitting on the immediate left of B.
+Which one of the following is correct in respect of the Question and the Statements?
+a) Statement-1 alone is sufficient to answer the Question
+b) Statement-2 alone is sufficient to answer the Question
+c) Both Statement-1 and Statement-2 are sufficient to answer the Question
+d) Both Statement-1 and Statement-2 are not sufficient to answer the Question
+ANS: d
+EXP: Statement-1 leaves A opposite F. With Statement-2, F is on B's immediate left, so the seats from B towards the left are B, F, ?, C, A, ?.
+The two empty seats go to D and E, which are opposite each other, in either order. So the person on A's left is D or E.
+a= Wrong: it only tells us the opposite pairs.
+b= Wrong: it only fixes F and B.
+c= Wrong: D and E can still change places.
+d= Correct: the person on A's left can be D or E.
+
+S: CSAT
+T: Data Sufficiency
+Q: Consider the Question and two Statements given below:
+Question: What is the age of Manisha?
+Statement-1: Manisha is 24 years younger than her mother.
+Statement-2: 5 years later, the ages of Manisha and her mother will be in the ratio 3:5.
+Which one of the following is correct in respect of the Question and the Statements?
+a) Statement-1 alone is sufficient to answer the Question
+b) Statement-2 alone is sufficient to answer the Question
+c) Both Statement-1 and Statement-2 are sufficient to answer the Question
+d) Both Statement-1 and Statement-2 are not sufficient to answer the Question
+ANS: c
+EXP: The gap of 24 years never changes. After 5 years the ages are 3 parts and 5 parts, so 2 parts = 24 and one part = 12.
+Manisha will then be 36, so she is 31 now. Both statements are needed together.
+a= Wrong: a difference alone does not give an age.
+b= Wrong: a ratio alone does not give an age.
+c= Correct: the two together give 31 years.
+d= Wrong: the two together are enough.
+
+S: CSAT
+T: Data Sufficiency
+Q: Six lectures A, B, C, D, E and F, each of one hour duration, are scheduled between 8:00 a.m. and 2:00 p.m.
+Consider the Question and two Statements given below:
+Question: Which lecture is in the third period?
+Statement-1: Lecture F is preceded by A and followed by C.
+Statement-2: There is no lecture after lecture B.
+Which one of the following is correct in respect of the Question and the Statements?
+a) Statement-1 alone is sufficient to answer the Question
+b) Statement-2 alone is sufficient to answer the Question
+c) Both Statement-1 and Statement-2 are sufficient to answer the Question
+d) Both Statement-1 and Statement-2 are not sufficient to answer the Question
+ANS: d
+EXP: Together we get the block A, F, C in a row, and B in the sixth period.
+The block can fill periods 1 to 3, 2 to 4 or 3 to 5. The third period is then C, F or A.
+a= Wrong: the block can start in several places.
+b= Wrong: it only fixes B in the last period.
+c= Wrong: the third period can still be C, F or A.
+d= Correct: the third lecture is not fixed even with both.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"In an economic organization, allowing mankind to benefit by the productivity of machines should lead to a very good life of leisure, and much leisure is apt to be tedious except to those who have intelligent activities and interests. If a leisured population is to be happy, it must be an educated population, and must be educated with a view to enjoyment as well as to the direct usefulness of technical knowledge."
+Which of the following statements best reflects the underlying tone of the passage?
+a) Only an educated population can best make use of the benefits of economic progress.
+b) All economic development should be aimed at the creation of leisure.
+c) An increase in the educated population of a country leads to an increase in the happiness of its people.
+d) Use of machines should be encouraged in order to create a large leisured population.
+ANS: a
+EXP: Machines bring leisure, and leisure bores people who have no "intelligent activities and interests". So people must be educated to enjoy it. Option (a) puts this in general words: education lets people use what progress brings.
+a= Correct: it joins the benefit of machines with the need for education.
+b= Wrong: leisure is a result of progress here, not the aim of all of it.
+c= Wrong: the passage says a leisured population must be educated to be happy, not that education by itself brings happiness.
+d= Wrong: the passage does not ask for more machines.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"If presents bring less thrill now that we are grown up, perhaps it is because we have too much already; or perhaps it is because we have lost the fullness of the joy of giving, and with it the fullness of the joy of receiving. Children's fears are poignant, their miseries are acute, but they do not look too forward nor too far backward. Their joys are clear and complete, because they have not yet learnt always to add 'but' to every proposition. Perhaps we are too cautious, too anxious, too sceptical. Perhaps some of our cares would shrink if we thought less about them and entered with more single-minded enjoyment into the happiness that come our way."
+With reference to the passage, which one of the following statements is correct?
+a) It is not possible for adults to feel thrilled by presents.
+b) There can be more than one reason why adults feel less thrilled by presents.
+c) The author does not know why adults feel less thrilled by presents.
+d) Adults have less capacity to feel the joy of loving or being loved.
+ANS: b
+EXP: The author offers more than one possible reason: "perhaps it is because we have too much already; or perhaps it is because we have lost the fullness of the joy of giving". So option (b) is correct.
+a= Wrong: the passage says "less thrill", not none.
+b= Correct: two possible reasons are given with "perhaps … or perhaps".
+c= Wrong: "perhaps" shows care, but the author does give reasons.
+d= Wrong: the passage is about giving and receiving presents, not about love.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"If presents bring less thrill now that we are grown up, perhaps it is because we have too much already; or perhaps it is because we have lost the fullness of the joy of giving, and with it the fullness of the joy of receiving. Children's fears are poignant, their miseries are acute, but they do not look too forward nor too far backward. Their joys are clear and complete, because they have not yet learnt always to add 'but' to every proposition. Perhaps we are too cautious, too anxious, too sceptical. Perhaps some of our cares would shrink if we thought less about them and entered with more single-minded enjoyment into the happiness that come our way."
+The author of the passage is against
+a) worrying too much about the past and future
+b) being in the habit of thinking about presents
+c) not being thrilled by new things
+d) giving and receiving joy only partially
+ANS: a
+EXP: Children are happy because they do not look too far forward or back. Adults are "too cautious, too anxious", and the author says our cares would shrink "if we thought less about them". So the author is against too much worry.
+a= Correct: it matches the contrast between children and anxious adults.
+b= Wrong: presents are only the example the passage starts with.
+c= Wrong: new things are not discussed.
+d= Wrong: the loss of full joy is mentioned as a result; the advice at the end is about worrying less.
+
+S: CSAT
+T: Number System
+Q: Let A, B and C represent distinct non-zero digits. Suppose x is the sum of all possible 3-digit numbers formed by A, B and C without repetition.
+Consider the following statements:
+1. The 4-digit least value of x is 1332.
+2. The 3-digit greatest value of x is 888.
+Which of the above statements is/are correct?
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: a
+EXP: Six numbers can be formed. Each digit comes twice in each place, so x = 222 × (A + B + C).
+Statement 1 is correct: the least sum of three distinct non-zero digits is 1 + 2 + 3 = 6, so the least x is 222 × 6 = 1332.
+Statement 2 is not correct: x is never below 1332, so it has no 3-digit value.
+a= Correct: the least value is 222 × 6 = 1332.
+b= Wrong: 888 would need A + B + C = 4, which is not possible.
+c= Wrong: statement 2 is not possible.
+d= Wrong: statement 1 is correct.
+
+S: CSAT
+T: Counting and Probability
+Q: There is a numeric lock which has a 3-digit PIN. The PIN contains digits 1 to 7. There is no repetition of digits. The digits in the PIN from left to right are in decreasing order. Any two digits in the PIN differ by at least 2. How many maximum attempts does one need to find out the PIN with certainty?
+a) 6
+b) 8
+c) 10
+d) 12
+ANS: c
+EXP: The order is fixed, so we only choose three digits from 1 to 7 with no two next to each other.
+Starting with 7: 753, 752, 751, 742, 741, 731 (6). Starting with 6: 642, 641, 631 (3). Starting with 5: 531 (1).
+Total = 10.
+a= Wrong: this counts only the PINs that start with 7.
+b= Wrong: the full list has 10 PINs.
+c= Correct: 6 + 3 + 1 = 10.
+d= Wrong: the full list has 10 PINs.
+
+S: CSAT
+T: Geometry and Mensuration
+Q: There are eight equidistant points on a circle. How many right-angled triangles can be drawn using these points as vertices and taking the diameter as one side of the triangle?
+a) 24
+b) 16
+c) 12
+d) 8
+ANS: a
+EXP: The angle in a semicircle is a right angle, so a diameter and any third point on the circle give a right-angled triangle.
+Eight equally spaced points give 4 diameters. Each can be joined to any of the other 6 points: 4 × 6 = 24.
+a= Correct: 4 diameters × 6 points = 24.
+b= Wrong: each diameter has 6 other points, not 4.
+c= Wrong: this counts the third point on one side of each diameter only.
+d= Wrong: this is just the number of points.
+
+S: CSAT
+T: Time, Work and Speed
+Q: 24 men and 12 women can do a piece of work in 30 days. In how many days can 12 men and 24 women do the same piece of work?
+a) 30 days
+b) More than 30 days
+c) Less than 30 days or more than 30 days
+d) Data is inadequate to draw any conclusion
+ANS: d
+EXP: We are not told how a man's work compares with a woman's. If they work at the same rate, it takes 30 days. If a man is faster, it takes more than 30 days. If a woman is faster, it takes less.
+So no conclusion can be drawn.
+a= Wrong: true only if both work at the same rate.
+b= Wrong: true only if a man works faster.
+c= Wrong: this leaves out the case of exactly 30 days.
+d= Correct: the ratio of a man's work to a woman's is needed.
+
+S: CSAT
+T: Number System
+Q: What is the remainder when
+91 × 92 × 93 × 94 × 95 × 96 × 97 × 98 × 99
+is divided by 1261?
+a) 3
+b) 2
+c) 1
+d) 0
+ANS: d
+EXP: 1261 = 13 × 97. The product contains 97, and 91 = 13 × 7. So it is divisible by 1261 and the remainder is 0.
+a= Wrong: the product is an exact multiple of 1261.
+b= Wrong: the product is an exact multiple of 1261.
+c= Wrong: the product is an exact multiple of 1261.
+d= Correct: both 13 and 97 are factors of the product.
+
+S: CSAT
+T: Geometry and Mensuration
+Q: Consider the following statements in respect of a rectangular sheet of length 20 cm and breadth 8 cm:
+1. It is possible to cut the sheet exactly into 4 square sheets.
+2. It is possible to cut the sheet into 10 triangular sheets of equal area.
+Which of the above statements is/are correct?
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: c
+EXP: Statement 1 is correct: cut two squares of 8 cm × 8 cm. The strip left is 4 cm × 8 cm, which gives two squares of 4 cm × 4 cm.
+Statement 2 is correct: cut five rectangles of 4 cm × 8 cm, then cut each along a diagonal. This gives 10 triangles of 16 sq cm each.
+a= Wrong: statement 2 is also correct.
+b= Wrong: statement 1 is also correct; the squares need not be the same size.
+c= Correct: both cuts are possible.
+d= Wrong: both cuts are possible.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: When 70% of a number x is added to another number y, the sum becomes 165% of the value of y. When 60% of the number x is added to another number z, then the sum becomes 165% of the value of z. Which one of the following is correct?
+a) z < x < y
+b) x < y < z
+c) y < x < z
+d) z < y < x
+ANS: a
+EXP: 0.70x + y = 1.65y, so 0.70x = 0.65y and y = (70/65)x, which is more than x.
+0.60x + z = 1.65z, so 0.60x = 0.65z and z = (60/65)x, which is less than x.
+So z < x < y.
+a= Correct: y is a little more than x and z is a little less.
+b= Wrong: z is less than x.
+c= Wrong: y is more than x.
+d= Wrong: y is more than x.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The majority of people who fail to accumulate money sufficient for their needs, are generally, easily influenced by the opinions of others. They permit the newspapers and the gossiping neighbours to do their thinking for them. Opinions are the cheapest commodities on the earth. Everyone has a flock of opinions ready to be wished upon by anyone who will accept them. If you are influenced by opinions when you reach decisions, you will not succeed in any undertaking."
+Which one of the following is implied by the passage?
+a) Most of the people do not accumulate money for their needs.
+b) Most of the people never fail to accumulate money for their needs.
+c) There are people who fail to accumulate money for their needs.
+d) There is no need to accumulate money.
+ANS: c
+EXP: The passage speaks of "the majority of people who fail to accumulate money". So such people exist, which is option (c). It does not say how many of all people they are.
+a= Wrong: "the majority" is of those who fail, not of all people.
+b= Wrong: the passage does not say this about most people.
+c= Correct: the passage takes it for granted that such people exist.
+d= Wrong: the passage does not say this.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The majority of people who fail to accumulate money sufficient for their needs, are generally, easily influenced by the opinions of others. They permit the newspapers and the gossiping neighbours to do their thinking for them. Opinions are the cheapest commodities on the earth. Everyone has a flock of opinions ready to be wished upon by anyone who will accept them. If you are influenced by opinions when you reach decisions, you will not succeed in any undertaking."
+What is the main idea of the passage?
+a) People should not be influenced by the opinions of others.
+b) People should accumulate as much money as they can.
+c) People should neither give nor accept the opinions.
+d) People will succeed in any undertaking if they do not accept any opinion at all.
+ANS: a
+EXP: The passage links failure with letting others think for you, and ends: "If you are influenced by opinions when you reach decisions, you will not succeed in any undertaking." So the main idea is option (a).
+a= Correct: it is the advice behind the last line.
+b= Wrong: money is only the example used.
+c= Wrong: the passage is about being influenced, not about giving opinions.
+d= Wrong: the passage says that following opinions leads to failure, not that ignoring them ensures success.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The social order is a sacred right which is the basis of all other rights. Nevertheless, this right does not come from nature, and must therefore be founded on conventions."
+With reference to the above passage, which of the following statements is/are correct?
+1. Conventions are the sources of rights of man.
+2. Rights of man can be exercised only when there is a social order.
+Select the correct answer using the code given below.
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: c
+EXP: Statement 1 is correct: all rights rest on the social order, and the social order is "founded on conventions". So the rights come from conventions.
+Statement 2 is correct: the social order "is the basis of all other rights", so without it they cannot be exercised.
+a= Wrong: statement 2 also follows.
+b= Wrong: statement 1 also follows.
+c= Correct: both follow from the two sentences.
+d= Wrong: both follow from the two sentences.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: Two candidates X and Y contested an election. 80% of voters cast their vote and there were no invalid votes. There was no NOTA (None of the above) option. X got 56% of the votes cast and won by 1440 votes. What is the total number of voters in the voters list?
+a) 15000
+b) 12000
+c) 9600
+d) 5000
+ANS: a
+EXP: Y got 44%, so the margin is 56 − 44 = 12% of the votes cast. 12% = 1440, so 12000 votes were cast.
+This is 80% of the list, so the list has 12000 ÷ 0.8 = 15000 voters.
+a= Correct: 80% of 15000 is 12000, and 12% of 12000 is 1440.
+b= Wrong: 12000 is the number of votes cast.
+c= Wrong: this takes 80% of 12000 instead of dividing by 80%.
+d= Wrong: 80% of 5000 is 4000, and 12% of that is only 480.
+
+S: CSAT
+T: Number System
+Q: What is the smallest number greater than 1000 that when divided by any one of the numbers 6, 9, 12, 15, 18 leaves a remainder of 3?
+a) 1063
+b) 1073
+c) 1083
+d) 1183
+ANS: c
+EXP: The LCM of 6, 9, 12, 15 and 18 is 180. The number is 3 more than a multiple of 180.
+The first such number above 1000 is 180 × 6 + 3 = 1083.
+a= Wrong: 1063 − 3 = 1060 is not a multiple of 180.
+b= Wrong: 1073 − 3 = 1070 is not a multiple of 180.
+c= Correct: 1083 = 180 × 6 + 3.
+d= Wrong: 1183 − 3 = 1180 is not a multiple of 180.
+
+S: CSAT
+T: Number System
+Q: Let p be a two-digit number and q be the number consisting of same digits written in reverse order. If p × q = 2430, then what is the difference between p and q?
+a) 45
+b) 27
+c) 18
+d) 9
+ANS: d
+EXP: 2430 = 45 × 54, and 54 is 45 reversed. The difference is 54 − 45 = 9.
+To find this quickly: the product ends in 0, so one number ends in 5 and the other in an even digit. The square root of 2430 is about 49, so try 45 and 54.
+a= Wrong: the digits would differ by 5, but they are 4 and 5.
+b= Wrong: the digits would differ by 3, but they are 4 and 5.
+c= Wrong: the digits would differ by 2, but they are 4 and 5.
+d= Correct: 54 − 45 = 9.
+
+S: CSAT
+T: Number System
+Q: Consider the following statements in respect of two natural numbers p and q such that p is a prime number and q is a composite number:
+1. p × q can be an odd number.
+2. q / p can be a prime number.
+3. p + q can be a prime number.
+Which of the above statements are correct?
+a) 1 and 2 only
+b) 2 and 3 only
+c) 1 and 3 only
+d) 1, 2 and 3
+ANS: d
+EXP: The statements say "can be", so one example is enough for each.
+Statement 1 is correct: 3 × 9 = 27 is odd.
+Statement 2 is correct: 4 / 2 = 2 is prime.
+Statement 3 is correct: 2 + 9 = 11 is prime.
+a= Wrong: statement 3 is also correct.
+b= Wrong: statement 1 is also correct.
+c= Wrong: statement 2 is also correct.
+d= Correct: an example works for each.
+
+S: CSAT
+T: Clocks and Calendars
+Q: Consider the following statements:
+1. Between 3:16 p.m. and 3:17 p.m., both hour hand and minute hand coincide.
+2. Between 4:58 p.m. and 4:59 p.m., both minute hand and second hand coincide.
+Which of the above statements is/are correct?
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: c
+EXP: Statement 1 is correct: at 3:00 the hour hand is 15 minute marks ahead. The minute hand gains 11/12 of a mark each minute, so they meet after 15 × 12/11 = 16.36 minutes, just after 3:16.
+Statement 2 is correct: at 4:58 the second hand is at 0 and the minute hand is at mark 58. The second hand reaches it about 59 seconds later, before 4:59.
+a= Wrong: statement 2 is also correct.
+b= Wrong: statement 1 is also correct.
+c= Correct: both meetings fall inside the times given.
+d= Wrong: both meetings fall inside the times given.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: There are two containers X and Y. X contains 100 ml of milk and Y contains 100 ml of water. 20 ml of milk from X is transferred to Y. After mixing well, 20 ml of the mixture in Y is transferred back to X. If m denotes the proportion of milk in X and n denotes the proportion of water in Y, then which one of the following is correct?
+a) m = n
+b) m > n
+c) m < n
+d) Cannot be determined due to insufficient data
+ANS: a
+EXP: In the end both containers hold 100 ml again. Whatever milk is missing from X has been replaced by the same amount of water, and that milk is now in Y.
+So the water in X equals the milk in Y, and m = n.
+Check: Y becomes 100 water + 20 milk. The 20 ml sent back has 16⅔ water and 3⅓ milk. X then has 83⅓ milk and Y has 83⅓ water.
+a= Correct: both are 83⅓%.
+b= Wrong: the two are equal.
+c= Wrong: the two are equal.
+d= Wrong: the data are enough.
+
+S: CSAT
+T: Data Interpretation
+Q: A pie chart gives the expenditure on five different items A, B, C, D and E in a household. If B, C, D and E correspond to 90°, 50°, 45° and 75° respectively, then what is the percentage of expenditure on item A?
+a) 112/9
+b) 125/6
+c) 155/9
+d) 250/9
+ANS: d
+EXP: A's angle = 360 − (90 + 50 + 45 + 75) = 360 − 260 = 100°.
+Percentage = (100/360) × 100 = 250/9, about 27.8%.
+a= Wrong: this is about 12.4%, which is an angle of about 45°.
+b= Wrong: this is about 20.8%, which is an angle of 75°.
+c= Wrong: this is about 17.2%, which is an angle of 62°.
+d= Correct: 100° out of 360° is 250/9%.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"To encourage research is one of the functions of a university. Contemporary universities have encouraged research, not only in those cases where research is necessary, but on all sorts of entirely unprofitable subjects as well. Scientific research is probably never completely valueless. However silly and insignificant it may seem, however mechanical and unintelligent the labours of the researchers, there is always a chance that the results may be of value to the investigator of talent, who can use the facts collected for him by uninspired but industrious researchers as the basis of some fruitful generalization. But where research is not original, but consists in the mere rearrangement of existing materials, where its object is not scientific but literary or historical, then there is a risk of the whole business becoming merely futile."
+The author's assumption about scientific research is that
+a) it is never very valuable
+b) it is sometimes very valuable
+c) it is never without some value
+d) it is always very valuable
+ANS: c
+EXP: "Scientific research is probably never completely valueless." Option (c) says the same.
+a= Wrong: the author says it may lead to a "fruitful generalization".
+b= Wrong: this may be true, but it is not the assumption the author states.
+c= Correct: it restates the author's sentence.
+d= Wrong: the author says some of it may seem "silly and insignificant".
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"To encourage research is one of the functions of a university. Contemporary universities have encouraged research, not only in those cases where research is necessary, but on all sorts of entirely unprofitable subjects as well. Scientific research is probably never completely valueless. However silly and insignificant it may seem, however mechanical and unintelligent the labours of the researchers, there is always a chance that the results may be of value to the investigator of talent, who can use the facts collected for him by uninspired but industrious researchers as the basis of some fruitful generalization. But where research is not original, but consists in the mere rearrangement of existing materials, where its object is not scientific but literary or historical, then there is a risk of the whole business becoming merely futile."
+According to the author
+a) not many research results can be of value to an intelligent investigator
+b) a research result is always valuable to an intelligent investigator
+c) any research result can be of value to an intelligent investigator
+d) a research result must always be of some value to an intelligent investigator
+ANS: c
+EXP: The author says that however silly the work seems, "there is always a chance that the results may be of value to the investigator of talent". A chance means "can be", as in option (c).
+a= Wrong: the author says the chance is always there.
+b= Wrong: "always valuable" is stronger than "a chance".
+c= Correct: "any … can be" matches "always a chance".
+d= Wrong: "must always be" is stronger than "a chance".
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"How best can the problems of floods and droughts be addressed so that the losses are minimal and the system becomes resilient? In this context, one important point that needs to be noted is that India gets 'too much' water (about 75% of annual precipitation) during 120 days (June to September) and 'too little' for the remaining 245 days. This skewed water availability has to be managed and regulated for its consumption throughout the year."
+Which one of the following best reflects the practical, rational and lasting solution?
+a) Constructing huge concrete storage tanks and canals across the country
+b) Changing the cropping patterns and farming practices
+c) Interlinking of rivers across the country
+d) Buffer stocking of water through dams and recharging aquifers
+ANS: d
+EXP: The problem is one of time: too much water in 120 days and too little in the other 245. The answer is to store the extra water, above and below the ground, and use it through the year.
+a= Wrong: huge concrete tanks across the country are not a practical way to store this much water.
+b= Wrong: this lowers demand but does not store flood water.
+c= Wrong: this moves water between places, but the problem described is between seasons.
+d= Correct: dams and aquifers hold the monsoon water for the dry months.
+
+S: CSAT
+T: Number System
+Q: If 15 × 14 × 13 × … × 3 × 2 × 1 = 3ᵐ × n
+where m and n are positive integers, then what is the maximum value of m?
+a) 7
+b) 6
+c) 5
+d) 4
+ANS: b
+EXP: Count the 3s in the product. The multiples of 3 up to 15 are 3, 6, 9, 12 and 15, which gives 5. The number 9 has one more 3.
+So the highest power is 5 + 1 = 6.
+a= Wrong: there are only six 3s in the product.
+b= Correct: 5 + 1 = 6.
+c= Wrong: this misses the second 3 in 9.
+d= Wrong: there are six 3s in the product.
+
+S: CSAT
+T: Sequences and Series
+Q: What is the value of X in the sequence
+2, 12, 36, 80, 150, X?
+a) 248
+b) 252
+c) 258
+d) 262
+ANS: b
+EXP: The terms are 1² × 2, 2² × 3, 3² × 4, 4² × 5 and 5² × 6. The next is 6² × 7 = 252.
+Another way: the terms are n³ + n², so 216 + 36 = 252.
+a= Wrong: 6² × 7 = 252.
+b= Correct: 6² × 7 = 252.
+c= Wrong: 6² × 7 = 252.
+d= Wrong: 6² × 7 = 252.
+
+S: CSAT
+T: Counting and Probability
+Q: One non-zero digit, one vowel and one consonant from English alphabet (in capital) are to be used in forming passwords, such that each password has to start with a vowel and end with a consonant. How many such passwords can be generated?
+a) 105
+b) 525
+c) 945
+d) 1050
+ANS: c
+EXP: The order is fixed: vowel, digit, consonant. There are 5 vowels, 9 non-zero digits and 21 consonants.
+Total = 5 × 9 × 21 = 945.
+a= Wrong: this is only 5 × 21, without the digit.
+b= Wrong: this would be 5 × 5 × 21; there are 9 digits.
+c= Correct: 5 × 9 × 21 = 945.
+d= Wrong: this uses 10 digits; zero is not allowed.
+
+S: CSAT
+T: Counting and Probability
+Q: There are 9 cups placed on a table arranged in equal number of rows and columns out of which 6 cups contain coffee and 3 cups contain tea. In how many ways can they be arranged so that each row should contain at least one cup of coffee?
+a) 18
+b) 27
+c) 54
+d) 81
+ANS: d
+EXP: The cups form 3 rows and 3 columns. The 3 cups of tea can take 9 places in 9 × 8 × 7 ÷ 6 = 84 ways.
+A row has no coffee only if all 3 cups in it are tea. This can happen in 3 ways, one for each row.
+So the answer is 84 − 3 = 81.
+a= Wrong: the count is 84 − 3 = 81.
+b= Wrong: this counts only the ways with one cup of tea in each row (3 × 3 × 3).
+c= Wrong: this counts only the ways with two cups of tea in one row and one in another.
+d= Correct: 84 − 3 = 81.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: The sum of three consecutive integers is equal to their product. How many such possibilities are there?
+a) Only one
+b) Only two
+c) Only three
+d) No such possibility is there
+ANS: c
+EXP: Let the integers be n − 1, n and n + 1. Their sum is 3n and their product is n(n² − 1).
+So 3n = n(n² − 1), which gives n = 0 or n² = 4. Then n = 0, 2 or −2.
+The sets are (−1, 0, 1), (1, 2, 3) and (−3, −2, −1).
+a= Wrong: there are three sets.
+b= Wrong: there are three sets.
+c= Correct: n can be 0, 2 or −2.
+d= Wrong: 1 + 2 + 3 = 1 × 2 × 3 is one example.
+
+S: CSAT
+T: Counting and Probability
+Q: What is the number of numbers of the form 0.XY, where X and Y are distinct non-zero digits?
+a) 72
+b) 81
+c) 90
+d) 100
+ANS: a
+EXP: X can be any of 9 non-zero digits. Y can be any of the remaining 8. Total = 9 × 8 = 72.
+a= Correct: 9 × 8 = 72.
+b= Wrong: 9 × 9 = 81 would allow X and Y to be equal.
+c= Wrong: 9 × 10 = 90 would allow zero and equal digits.
+d= Wrong: 10 × 10 = 100 would allow zeros and equal digits.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: The average weight of A, B, C is 40 kg, the average weight of B, D, E is 42 kg and the weight of F is equal to that of B. What is the average weight of A, B, C, D, E and F?
+a) 40.5 kg
+b) 40.8 kg
+c) 41 kg
+d) Cannot be determined as data is inadequate
+ANS: c
+EXP: A + B + C = 120 and B + D + E = 126. Adding, B is counted twice: A + 2B + C + D + E = 246.
+F weighs the same as B, so the second B stands for F. The six weigh 246 kg together, and the average is 246 ÷ 6 = 41 kg.
+a= Wrong: 246 ÷ 6 = 41.
+b= Wrong: 246 ÷ 6 = 41.
+c= Correct: (120 + 126) ÷ 6 = 41.
+d= Wrong: F being equal to B makes the data enough.
+
+# id: pyq-2022-csat
+# title: UPSC Prelims 2022: CSAT (Paper II)
+# subject: Previous papers
+# desc: The real paper of 5 June 2022, Set A, with answers from UPSC's final key. UPSC dropped one question (Q36). This paper is qualifying: you need 33%, which is 66 out of 200.
+# minutes: 120
+# mark: 2.5
+# neg: 0.3333
+# qual: 66.67
