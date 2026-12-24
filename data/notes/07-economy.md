@@ -97,13 +97,13 @@ Balance of payments
 - India's current account deficit is driven by the goods trade deficit, partly offset by **services exports** and **remittances** (India is the world's largest recipient of remittances).
 - Exchange rate: market-determined with RBI intervention (managed float). **Rupee depreciation** helps exports, makes imports costlier. **Current account convertibility** since 1994; partial capital account convertibility.
 - Institutions: **IMF** (Bretton Woods 1944; quota-based votes; Special Drawing Rights), **World Bank** group (IBRD, IDA, IFC, MIGA, ICSID), **WTO** (1995; replaced GATT; most-favoured-nation principle), **New Development Bank** (BRICS, Shanghai), **AIIB** (Beijing; India the second-largest shareholder).
-- Trade deals: India–UAE CEPA (2022), India–Australia ECTA (2022), **India–EFTA TEPA** (in force 1 October 2025), **India–UK CETA** (signed July 2025, in force 15 July 2026), India–Oman CEPA (in force 1 June 2026).
+- Trade deals: India–UAE CEPA (2022), India–Australia ECTA (2022), **India–EFTA TEPA** (in force 1 October 2025), **India–UK CETA** (signed July 2025, in force 15 July 2026), India–Oman CEPA (in force 1 June 2026), **India–New Zealand FTA** (in force 20 October 2026), **India–EU FTA** (signed 16 December 2026, not yet in force).
 
 ## Agriculture, industry and labour
 
 - **Minimum Support Price** announced for 22 mandated crops on the recommendation of the **CACP**, plus a fair and remunerative price for sugarcane; formula since 2018-19: at least 1.5 times the A2+FL cost.
 - **PM-KISAN** (2019): ₹6,000 a year in three instalments to landholding farmer families. **PMFBY** (2016): crop insurance with farmer premiums of 2% (kharif), 1.5% (rabi), 5% (commercial and horticultural crops).
-- Industry: **Index of Industrial Production** (NSO; eight core industries make up about 40% of its weight: coal, crude oil, natural gas, refinery products, fertilisers, steel, cement, electricity); **PLI schemes** for manufacturing; MSME definition by investment and turnover.
+- Industry: **Index of Industrial Production** (NSO; base 2022-23). The **nine core industries** (coal, crude oil, natural gas, refinery products, fertilisers, steel, cement, electricity and, since July 2026, iron ore) make up about 33% of its weight; electricity has the largest share; **PLI schemes** for manufacturing; MSME definition by investment and turnover.
 - **Four labour codes** (wages, industrial relations, social security, occupational safety) came into force in **November 2025**, replacing 29 central labour laws.
 
 ## Poverty, employment and schemes

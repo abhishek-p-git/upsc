@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UPSC questions on chapter 3: Money, the RBI and monetary policy (answers)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page sheet-a" data-test="economy-ch03"><div class="crumb noprint"><a href="economy.html#s2"><span class="l-en">Back</span><span class="l-hi">वापस</span></a></div><h1><span class="l-en">UPSC questions on chapter 3: Money, the RBI and monetary policy</span><span class="l-hi sub">अध्याय 3 पर UPSC के प्रश्न: मुद्रा, RBI और मौद्रिक नीति</span></h1><p class="lede"><span class="l-en">Answer sheet with explanations: 14 questions, +2 for a correct answer, −0.67 for a wrong one. ✓ marks the right option; every option has a note on why it is right or wrong.</span><span class="l-hi sub">व्याख्या सहित उत्तर पत्रक: 14 प्रश्न, सही उत्तर पर +2, ग़लत पर −0.67। ✓ सही विकल्प दिखाता है; हर विकल्प के साथ नोट है कि वह सही या ग़लत क्यों है।</span></p><p id="yours" class="yours" hidden></p><div class="row noprint" style="margin-bottom:16px"><button class="btn pri" onclick="window.print()"><span class="l-en">Download PDF (Print → Save as PDF)</span><span class="l-hi">PDF डाउनलोड (प्रिंट → PDF के रूप में सहेजें)</span></button><a class="btn" href="economy-ch03.html"><span class="l-en">Take the test</span><span class="l-hi">टेस्ट दें</span></a></div><p class="sub noprint"><span class="l-en">Tip: choose EN, हिन्दी or EN + हिं at the top before saving; the PDF follows the language you see.</span><span class="l-hi sub">सुझाव: सहेजने से पहले ऊपर EN, हिन्दी या EN + हिं चुनें; PDF उसी भाषा में बनेगा जो आप देख रहे हैं।</span></p><article class="aq" data-q="pyq-2017-gs1-011" data-a="0"><div class="aq-h"><b>1.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2017</span><span class="ya"></span></div><div class="qtext l-en">Which of the following statements is/are correct regarding the Monetary Policy Committee (MPC)?
+1. It decides the RBI&#x27;s benchmark interest rates.
+2. It is a 12-member body including the Governor of RBI and is reconstituted every year.
+3. It functions under the chairmanship of the Union Finance Minister.
+Select the correct answer using the code given below:</div><div class="qtext l-hi sub">मौद्रिक नीति समिति (मोनेटरी पॉलिसी कमिटी/MPC) के संबंध में निम्नलिखित कथनों में से कौन-सा/से सही है/हैं?
+1. यह RBI की मानक (बेंचमार्क) ब्याज दरों का निर्धारण करती है।
+2. यह एक 12-सदस्यीय निकाय है जिसमें RBI का गवर्नर शामिल है तथा प्रत्येक वर्ष इसका पुनर्गठन किया जाता है।
+3. यह केन्द्रीय वित्त मंत्री की अध्यक्षता में कार्य करती है।
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Correct: the committee sets the policy rate.</span><span class="l-hi sub">सही: समिति नीतिगत दर तय करती है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: it has 6 members, not 12.</span><span class="l-hi sub">गलत: इसमें 6 सदस्य हैं, 12 नहीं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: the RBI Governor heads it.</span><span class="l-hi sub">गलत: इसके अध्यक्ष RBI गवर्नर हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: both statements are wrong.</span><span class="l-hi sub">गलत: दोनों कथन गलत हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">1 is right: it sets the repo rate.
+2 is wrong: it has 6 members, three from the RBI and three named by the Central Government for four years.
+3 is wrong: the RBI Governor is the chairperson and has a casting vote if votes are tied.
+It was set up in 2016 under the RBI Act. Its target is 4% consumer inflation, within a band of 2% to 6%. It must meet at least four times a year.</div><div class="l-hi sub">1 सही है: यह रेपो दर तय करती है।
+2 गलत है: इसमें 6 सदस्य हैं, तीन RBI के और तीन केंद्र सरकार द्वारा चार साल के लिए नामित।
+3 गलत है: RBI गवर्नर इसके अध्यक्ष हैं और मत बराबर होने पर उनका निर्णायक मत होता है।
+इसे 2016 में RBI अधिनियम के तहत बनाया गया। इसका लक्ष्य उपभोक्ता महँगाई को 4% पर, 2% से 6% के दायरे में रखना है। इसकी साल में कम से कम चार बैठकें ज़रूरी हैं।</div></div></article><article class="aq" data-q="pyq-2018-gs1-046" data-a="1"><div class="aq-h"><b>2.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2018</span><span class="ya"></span></div><div class="qtext l-en">Which one of the following statements correctly describes the meaning of legal tender money?</div><div class="qtext l-hi sub">निम्नलिखित में से कौन-सा एक कथन वैध मुद्रा (लीगल टेंडर मनी) के अर्थ को सही वर्णित करता है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">The money which is tendered in courts of law to defray the fee of legal cases</span><span class="l-hi sub">न्यायालय में विधिक मामलों के लिए फीस के चुकाने में जो मुद्रा दी जाती है</span><div class="nt"><span class="l-en">Wrong: it has nothing to do with court fees.</span><span class="l-hi sub">गलत: इसका न्यायालय की फ़ीस से कोई संबंध नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">The money which a creditor is under compulsion to accept in settlement of his claims</span><span class="l-hi sub">वह मुद्रा जो कोई ऋणदाता अपने दावों के निपटाने में स्वीकार करने के लिए बाध्य होता है</span><div class="nt"><span class="l-en">Correct: the law makes its acceptance compulsory.</span><span class="l-hi sub">सही: क़ानून इसे स्वीकार करना अनिवार्य बनाता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">The bank money in the form of cheques, drafts, bills of exchange, etc.</span><span class="l-hi sub">चैक, ड्राफ्ट, विनिमय बिलों, आदि के रूप में बैंक मुद्रा</span><div class="nt"><span class="l-en">Wrong: a creditor can refuse these.</span><span class="l-hi sub">गलत: ऋणदाता इन्हें लेने से मना कर सकता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">The metallic money in circulation in a country</span><span class="l-hi sub">किसी देश में चलन में धातु मुद्रा</span><div class="nt"><span class="l-en">Wrong: notes are legal tender too, not only coins.</span><span class="l-hi sub">गलत: केवल सिक्के नहीं, नोट भी वैध मुद्रा हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">Legal tender is money that the law says must be accepted to settle a debt. In India these are RBI notes, the one-rupee note and coins, and the digital rupee.
+Cheques are not legal tender, because a person can refuse them.
+Notes are unlimited legal tender. Coins are legal tender only up to a limit: ₹1,000 for coins of one rupee and above.</div><div class="l-hi sub">वैध मुद्रा वह है जिसे क़ानून के अनुसार ऋण चुकाने में स्वीकार करना ही पड़ता है। भारत में ये RBI के नोट, एक रुपये का नोट और सिक्के, तथा डिजिटल रुपया हैं।
+चैक वैध मुद्रा नहीं है, क्योंकि कोई उसे लेने से मना कर सकता है।
+नोट असीमित वैध मुद्रा हैं। सिक्के एक सीमा तक ही वैध मुद्रा हैं: एक रुपये और उससे ऊपर के सिक्कों के लिए ₹1,000।</div></div></article><article class="aq" data-q="pyq-2019-gs1-090" data-a="1"><div class="aq-h"><b>3.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2019</span><span class="ya"></span></div><div class="qtext l-en">The money multiplier in an economy increases with which one of the following?</div><div class="qtext l-hi sub">किसी अर्थव्यवस्था में मुद्रा गुणक (मनी मल्टिप्लायर) निम्नलिखित में से किस एक के साथ-साथ बढ़ता है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Increase in the cash reserve ratio</span><span class="l-hi sub">आरक्षित नकदी (कैश रिज़र्व) अनुपात में वृद्धि</span><div class="nt"><span class="l-en">Wrong: more reserves mean less lending.</span><span class="l-hi sub">गलत: ज़्यादा आरक्षित नकदी का अर्थ है कम उधार।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">Increase in the banking habit of the population</span><span class="l-hi sub">जनता की बैंकिंग आदतों में वृद्धि</span><div class="nt"><span class="l-en">Correct: more deposits let banks create more credit.</span><span class="l-hi sub">सही: ज़्यादा जमा से बैंक ज़्यादा साख बनाते हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Increase in the statutory liquidity ratio</span><span class="l-hi sub">सांविधिक नकदी अनुपात में वृद्धि</span><div class="nt"><span class="l-en">Wrong: more money locked in securities means less lending.</span><span class="l-hi sub">गलत: प्रतिभूतियों में ज़्यादा पैसा फँसने से उधार घटता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Increase in the population of the country</span><span class="l-hi sub">देश की जनसंख्या में वृद्धि</span><div class="nt"><span class="l-en">Wrong: population alone does not change it.</span><span class="l-hi sub">गलत: केवल जनसंख्या से यह नहीं बदलता।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">The multiplier is (1 + c) ÷ (c + r), where c is the currency–deposit ratio and r the reserve ratio. When people keep more money in banks and less in cash, c falls, banks can lend more and the multiplier rises. A higher CRR or SLR cuts what banks can lend.
+UPSC repeated this question in 2021.</div><div class="l-hi sub">गुणक का सूत्र है (1 + c) ÷ (c + r), जहाँ c नकद–जमा अनुपात है और r आरक्षित अनुपात। लोग जब नकद कम और बैंक में ज़्यादा रखते हैं, तो c घटता है, बैंक ज़्यादा उधार दे पाते हैं और गुणक बढ़ता है। CRR या SLR बढ़ने से बैंकों का उधार घटता है।
+UPSC ने यह प्रश्न 2021 में दोहराया।</div></div></article><article class="aq" data-q="pyq-2020-gs1-050" data-a="3"><div class="aq-h"><b>4.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">If you withdraw ₹1,00,000 in cash from your Demand Deposit Account at your bank, the immediate effect on aggregate money supply in the economy will be</div><div class="qtext l-hi sub">यदि आप अपने बैंक के माँग जमा खाते (Demand Deposit Account) से ₹1,00,000 की नकद राशि निकालते हैं, तो अर्थव्यवस्था में तात्कालिक रूप से मुद्रा की समग्र पूर्ति पर इसका क्या प्रभाव पड़ेगा?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">to reduce it by ₹1,00,000</span><span class="l-hi sub">मुद्रा की समग्र पूर्ति में ₹1,00,000 की कमी आएगी</span><div class="nt"><span class="l-en">Wrong: the cash in your hand is also counted.</span><span class="l-hi sub">गलत: आपके हाथ की नकदी भी गिनी जाती है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">to increase it by ₹1,00,000</span><span class="l-hi sub">मुद्रा की समग्र पूर्ति में ₹1,00,000 की वृद्धि होगी</span><div class="nt"><span class="l-en">Wrong: your deposit falls by the same amount.</span><span class="l-hi sub">गलत: आपकी जमा उतनी ही घटती है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">to increase it by more than ₹1,00,000</span><span class="l-hi sub">मुद्रा की समग्र पूर्ति में ₹1,00,000 से अधिक की वृद्धि होगी</span><div class="nt"><span class="l-en">Wrong: no new loan is made here.</span><span class="l-hi sub">गलत: यहाँ कोई नया ऋण नहीं बना।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">to leave it unchanged</span><span class="l-hi sub">मुद्रा की समग्र पूर्ति अपरिवर्तित रहेगी</span><div class="nt"><span class="l-en">Correct: one part falls and the other rises equally.</span><span class="l-hi sub">सही: एक भाग घटता है और दूसरा उतना ही बढ़ता है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">Money supply (M1) counts both the cash with people and their demand deposits. Your deposit falls by ₹1 lakh and your cash rises by ₹1 lakh, so the total stays the same.
+Later the bank may have less to lend, but the question asks about the immediate effect.
+M3 (broad money) also adds time deposits with banks.</div><div class="l-hi sub">मुद्रा पूर्ति (M1) में लोगों के पास की नकदी और उनकी माँग जमाएँ, दोनों गिनी जाती हैं। आपकी जमा ₹1 लाख घटती है और नकदी ₹1 लाख बढ़ती है, इसलिए कुल वही रहता है।
+बाद में बैंक के पास उधार देने को कम पैसा हो सकता है, पर प्रश्न तात्कालिक प्रभाव पूछता है।
+M3 (व्यापक मुद्रा) में बैंकों की सावधि जमाएँ भी जुड़ती हैं।</div></div></article><article class="aq" data-q="pyq-2020-gs1-057" data-a="1"><div class="aq-h"><b>5.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">If the RBI decides to adopt an expansionist monetary policy, which of the following would it not do?
+1. Cut and optimize the Statutory Liquidity Ratio
+2. Increase the Marginal Standing Facility Rate
+3. Cut the Bank Rate and Repo Rate
+Select the correct answer using the code given below:</div><div class="qtext l-hi sub">यदि आर.बी.आई. प्रसारवादी मौद्रिक नीति का अनुसरण करने का निर्णय लेता है, तो वह निम्नलिखित में से क्या नहीं करेगा?
+1. वैधानिक तरलता अनुपात को घटाकर उसे अनुकूलित करना
+2. सीमान्त स्थायी सुविधा दर को बढ़ाना
+3. बैंक दर को घटाना तथा रेपो दर को भी घटाना
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: it would cut the SLR.</span><span class="l-hi sub">गलत: वह SLR घटाएगा।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Correct: only this would tighten money.</span><span class="l-hi sub">सही: केवल यही पैसे को सख़्त करेगा।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: it would do both of these.</span><span class="l-hi sub">गलत: वह ये दोनों करेगा।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: it would do 1 and 3.</span><span class="l-hi sub">गलत: वह 1 और 3 करेगा।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">Note the word &quot;not&quot;. An expansionist policy puts more money in the economy, so the RBI would cut the SLR and the rates.
+Raising the MSF rate makes overnight loans to banks dearer, which is a tight policy.
+The six-member Monetary Policy Committee sets the repo rate. Three members are from the RBI and three are chosen by the government.</div><div class="l-hi sub">&quot;नहीं&quot; शब्द पर ध्यान दें। प्रसारवादी नीति अर्थव्यवस्था में ज़्यादा पैसा डालती है, इसलिए RBI SLR और दरें घटाएगा।
+MSF दर बढ़ाने से बैंकों का एक रात का ऋण महँगा होता है, जो सख़्त नीति है।
+रेपो दर छह सदस्यों की मौद्रिक नीति समिति तय करती है। तीन सदस्य RBI के होते हैं और तीन सरकार चुनती है।</div></div></article><article class="aq" data-q="pyq-2021-gs1-001" data-a="2"><div class="aq-h"><b>6.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2021</span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements:
+1. The Governor of the Reserve Bank of India (RBI) is appointed by the Central Government.
+2. Certain provisions in the Constitution of India give the Central Government the right to issue directions to the RBI in public interest.
+3. The Governor of the RBI draws his power from the RBI Act.
+Which of the above statements are correct?</div><div class="qtext l-hi sub">निम्नलिखित कथनों पर विचार कीजिए:
+1. केन्द्र सरकार द्वारा भारतीय रिज़र्व बैंक (RBI) के गवर्नर की नियुक्ति की जाती है।
+2. भारतीय संविधान के कतिपय प्रावधान केन्द्र सरकार को जनहित में RBI को निदेश देने का अधिकार देते हैं।
+3. RBI का गवर्नर अपना अधिकार (पावर) RBI अधिनियम से प्राप्त करता है।
+उपर्युक्त कथनों में से कौन-से सही हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: the power is in the RBI Act, not the Constitution.</span><span class="l-hi sub">गलत: यह शक्ति RBI अधिनियम में है, संविधान में नहीं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: the power is in the RBI Act, not the Constitution.</span><span class="l-hi sub">गलत: यह शक्ति RBI अधिनियम में है, संविधान में नहीं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: statements 1 and 3.</span><span class="l-hi sub">सही: कथन 1 और 3।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 2 is wrong.</span><span class="l-hi sub">गलत: कथन 2 गलत है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">1 and 3 are right: both the appointment and the powers come from the RBI Act, 1934.
+2 is wrong: the power to give directions is in Section 7 of that Act, not in the Constitution. The government must consult the Governor before using it.
+The Governor&#x27;s term is up to five years, and reappointment is possible. The RBI was set up in 1935 on the advice of the Hilton Young Commission and nationalised in 1949.</div><div class="l-hi sub">1 और 3 सही हैं: नियुक्ति और शक्तियाँ, दोनों RBI अधिनियम, 1934 से आती हैं।
+2 गलत है: निदेश देने की शक्ति उसी अधिनियम की धारा 7 में है, संविधान में नहीं। सरकार को पहले गवर्नर से परामर्श करना होता है।
+गवर्नर का कार्यकाल अधिकतम पाँच साल का होता है और दोबारा नियुक्ति हो सकती है। RBI हिल्टन यंग आयोग की सलाह पर 1935 में बना और 1949 में उसका राष्ट्रीयकरण हुआ।</div></div></article><article class="aq" data-q="pyq-2021-gs1-003" data-a="1"><div class="aq-h"><b>7.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2021</span><span class="ya"></span></div><div class="qtext l-en">Which among the following steps is most likely to be taken at the time of an economic recession?</div><div class="qtext l-hi sub">आर्थिक मंदी के समय, निम्नलिखित में से कौन-सा कदम उठाए जाने की सर्वाधिक संभावना होती है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Cut in tax rates accompanied by increase in interest rate</span><span class="l-hi sub">कर की दरों में कटौती के साथ-साथ ब्याज दर में वृद्धि करना</span><div class="nt"><span class="l-en">Wrong: a higher interest rate would hold back borrowing and spending.</span><span class="l-hi sub">गलत: ऊँची ब्याज दर उधार और खर्च को रोकती है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">Increase in expenditure on public projects</span><span class="l-hi sub">सार्वजनिक परियोजनाओं पर व्यय में वृद्धि करना</span><div class="nt"><span class="l-en">Correct: public spending creates jobs and demand.</span><span class="l-hi sub">सही: सरकारी खर्च से रोज़गार और माँग बनती है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Increase in tax rates accompanied by reduction of interest rate</span><span class="l-hi sub">कर की दरों में वृद्धि के साथ-साथ ब्याज दर में कमी करना</span><div class="nt"><span class="l-en">Wrong: higher taxes would leave people less to spend.</span><span class="l-hi sub">गलत: ऊँचे कर से लोगों के पास खर्च के लिए कम पैसा बचता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Reduction of expenditure on public projects</span><span class="l-hi sub">सार्वजनिक परियोजनाओं पर व्यय में कमी करना</span><div class="nt"><span class="l-en">Wrong: this would make the recession worse.</span><span class="l-hi sub">गलत: इससे मंदी और बढ़ेगी।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">In a recession people and firms spend too little. The government fills the gap by spending on roads and other works, which creates jobs and demand.
+The full set of recession steps is: spend more, tax less and cut interest rates. Options (a) and (c) each pair one helpful step with a harmful one.
+A recession is commonly taken as two quarters in a row of falling GDP.</div><div class="l-hi sub">मंदी में लोग और कंपनियाँ बहुत कम खर्च करती हैं। सरकार सड़क जैसे कामों पर खर्च करके यह कमी भरती है, जिससे रोज़गार और माँग बढ़ती है।
+मंदी के पूरे उपाय हैं: ज़्यादा खर्च, कम कर और कम ब्याज दर। विकल्प (a) और (c) में एक सही कदम के साथ एक नुकसानदेह कदम जोड़ा गया है।
+आमतौर पर लगातार दो तिमाहियों तक GDP घटने को मंदी कहते हैं।</div></div></article><article class="aq" data-q="pyq-2021-gs1-011" data-a="2"><div class="aq-h"><b>8.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2021</span><span class="ya"></span></div><div class="qtext l-en">The money multiplier in an economy increases with which one of the following?</div><div class="qtext l-hi sub">निम्नलिखित में से किससे किसी अर्थव्यवस्था में मुद्रा गुणक में वृद्धि होती है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Increase in the Cash Reserve Ratio in the banks</span><span class="l-hi sub">बैंकों में आरक्षित नकदी निधि अनुपात में वृद्धि</span><div class="nt"><span class="l-en">Wrong: banks can lend less.</span><span class="l-hi sub">गलत: बैंक कम उधार दे पाते हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Increase in the Statutory Liquidity Ratio in the banks</span><span class="l-hi sub">बैंकों के सांविधिक चलनिधि अनुपात में वृद्धि</span><div class="nt"><span class="l-en">Wrong: banks can lend less.</span><span class="l-hi sub">गलत: बैंक कम उधार दे पाते हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">Increase in the banking habit of the people</span><span class="l-hi sub">लोगों की बैंकिंग आदतों में वृद्धि</span><div class="nt"><span class="l-en">Correct: more deposits mean more loans.</span><span class="l-hi sub">सही: ज़्यादा जमा से ज़्यादा ऋण।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Increase in the population of the country</span><span class="l-hi sub">देश की जनसंख्या में वृद्धि</span><div class="nt"><span class="l-en">Wrong: population alone does not change it.</span><span class="l-hi sub">गलत: केवल जनसंख्या से गुणक नहीं बदलता।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">When people keep more money in banks and less in cash, banks can lend more. Each loan becomes a new deposit, and money supply grows.
+The multiplier is broad money divided by reserve money. A higher CRR or SLR locks up bank money and lowers it.
+UPSC had asked the same question in 2019.</div><div class="l-hi sub">लोग नकद कम और बैंक में पैसा ज़्यादा रखें तो बैंक ज़्यादा उधार दे सकते हैं। हर ऋण फिर नई जमा बनता है और मुद्रा आपूर्ति बढ़ती है।
+मुद्रा गुणक = व्यापक मुद्रा ÷ आरक्षित मुद्रा। CRR या SLR बढ़ने से बैंकों का पैसा बँध जाता है और गुणक घटता है।
+UPSC यही प्रश्न 2019 में भी पूछ चुका था।</div></div></article><article class="aq" data-q="pyq-2021-gs1-015" data-a="1"><div class="aq-h"><b>9.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2021</span><span class="ya"></span></div><div class="qtext l-en">In India, the central bank&#x27;s function as the &#x27;lender of last resort&#x27; usually refers to which of the following?
+1. Lending to trade and industry bodies when they fail to borrow from other sources
+2. Providing liquidity to the banks having a temporary crisis
+3. Lending to governments to finance budgetary deficits
+Select the correct answer using the code given below:</div><div class="qtext l-hi sub">भारत में, &#x27;अंतिम उधारदाता (लेंडर ऑफ लास्ट रिज़ॉर्ट)&#x27; के रूप में केन्द्रीय बैंक के कार्य में सामान्यतः निम्नलिखित में से क्या सम्मिलित है/हैं?
+1. अन्य स्रोतों से ऋण प्राप्ति में विफल होने पर व्यापार एवं उद्योग निकायों को ऋण प्रदान करना
+2. अस्थायी संकट के समय बैंकों के लिए चलनिधि उपलब्ध कराना
+3. बजटीय घाटे के वित्तीयन के लिए सरकारों को ऋण देना
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2</span><span class="l-hi sub">1 और 2</span><div class="nt"><span class="l-en">Wrong: the RBI does not lend to trade bodies.</span><span class="l-hi sub">गलत: RBI व्यापार निकायों को ऋण नहीं देता।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Correct: it is about banks in temporary trouble.</span><span class="l-hi sub">सही: बात अस्थायी संकट वाले बैंकों की है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">2 and 3</span><span class="l-hi sub">2 और 3</span><div class="nt"><span class="l-en">Wrong: lending to governments is a separate role.</span><span class="l-hi sub">गलत: सरकारों को ऋण देना अलग भूमिका है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: lending to governments is a separate role.</span><span class="l-hi sub">गलत: सरकारों को ऋण देना अलग भूमिका है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">It means the RBI lends to a sound bank that has run short of cash for a while, so that panic does not spread.
+The RBI does not lend to companies, and lending to governments is a different role (banker to the government).
+Regular short-term windows for banks are the repo and the Marginal Standing Facility.</div><div class="l-hi sub">इसका अर्थ है कि RBI उस ठीक-ठाक बैंक को उधार देता है जिसके पास कुछ समय के लिए नकदी कम पड़ गई हो, ताकि घबराहट न फैले।
+RBI कंपनियों को ऋण नहीं देता, और सरकारों को उधार देना एक अलग भूमिका है (सरकार का बैंकर)।
+बैंकों के लिए अल्पावधि के नियमित रास्ते रेपो और सीमांत स्थायी सुविधा (MSF) हैं।</div></div></article><article class="aq" data-q="pyq-2022-gs1-003" data-a="1"><div class="aq-h"><b>10.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2022</span><span class="ya"></span></div><div class="qtext l-en">With reference to the Indian economy, consider the following statements:
+1. If the inflation is too high, Reserve Bank of India (RBI) is likely to buy government securities.
+2. If the rupee is rapidly depreciating, RBI is likely to sell dollars in the market.
+3. If interest rates in the USA or European Union were to fall, that is likely to induce RBI to buy dollars.
+Which of the statements given above are correct?</div><div class="qtext l-hi sub">भारतीय अर्थव्यवस्था के सन्दर्भ में, निम्नलिखित कथनों पर विचार कीजिए:
+1. यदि मुद्रास्फीति अत्यधिक है, तो भारतीय रिज़र्व बैंक (RBI) सम्भावित रूप से सरकारी प्रतिभूतियाँ खरीद सकता है।
+2. यदि रुपए का तेज़ी से मूल्यह्रास हो रहा है, तो RBI बाज़ार में डॉलरों का सम्भावित रूप से विक्रय कर सकता है।
+3. यदि USA या यूरोपीय संघ में ब्याज दरें गिरती होतीं, तो इससे सम्भावित रूप से RBI की डॉलरों की खरीद प्रेरित हो सकती है।
+उपर्युक्त कथनों में कौन-से सही हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: with high inflation the RBI sells securities.</span><span class="l-hi sub">गलत: महँगाई ज़्यादा हो तो RBI प्रतिभूतियाँ बेचता है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Correct: statements 2 and 3.</span><span class="l-hi sub">सही: कथन 2 और 3।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: with high inflation the RBI sells securities.</span><span class="l-hi sub">गलत: महँगाई ज़्यादा हो तो RBI प्रतिभूतियाँ बेचता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 1 is wrong.</span><span class="l-hi sub">गलत: कथन 1 गलत है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">1 is wrong: buying securities puts money into the market. To fight inflation the RBI sells them and takes money out.
+2 is right: selling dollars raises their supply and supports the rupee.
+3 is right: when rates abroad fall, investors bring dollars to India and the rupee rises. The RBI buys dollars to slow that rise and adds to its reserves.</div><div class="l-hi sub">1 गलत है: प्रतिभूतियाँ खरीदने से बाज़ार में पैसा आता है। महँगाई रोकने के लिए RBI उन्हें बेचकर पैसा वापस खींचता है।
+2 सही है: डॉलर बेचने से उनकी आपूर्ति बढ़ती है और रुपए को सहारा मिलता है।
+3 सही है: विदेश में दरें गिरें तो निवेशक भारत में डॉलर लाते हैं और रुपया चढ़ता है। RBI डॉलर खरीदकर यह चढ़ाव धीमा करता है और अपना भंडार बढ़ाता है।</div></div></article><article class="aq" data-q="pyq-2022-gs1-068" data-a="3"><div class="aq-h"><b>11.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2022</span><span class="ya"></span></div><div class="qtext l-en">In India, which one of the following is responsible for maintaining price stability by controlling inflation?</div><div class="qtext l-hi sub">भारत में, निम्नलिखित में कौन मुद्रास्फीति को नियंत्रित कर कीमत स्थिरता बनाए रखने के लिए उत्तरदायी है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Department of Consumer Affairs</span><span class="l-hi sub">उपभोक्ता मामले विभाग</span><div class="nt"><span class="l-en">Wrong: it watches retail prices of essential goods, but monetary control is not its job.</span><span class="l-hi sub">गलत: यह ज़रूरी वस्तुओं की खुदरा कीमतों पर नज़र रखता है, पर मुद्रा नियंत्रण इसका काम नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Expenditure Management Commission</span><span class="l-hi sub">व्यय प्रबंधन आयोग</span><div class="nt"><span class="l-en">Wrong: it suggested ways to improve government spending.</span><span class="l-hi sub">गलत: इसने सरकारी खर्च सुधारने के सुझाव दिए।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Financial Stability and Development Council</span><span class="l-hi sub">वित्तीय स्थिरता और विकास परिषद्</span><div class="nt"><span class="l-en">Wrong: it is chaired by the Finance Minister and looks at financial stability.</span><span class="l-hi sub">गलत: इसके अध्यक्ष वित्त मंत्री हैं और यह वित्तीय स्थिरता देखती है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">Reserve Bank of India</span><span class="l-hi sub">भारतीय रिज़र्व बैंक</span><div class="nt"><span class="l-en">Correct: inflation control is the RBI&#x27;s task by law.</span><span class="l-hi sub">सही: क़ानूनन महँगाई पर नियंत्रण RBI का काम है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">The RBI Act, as amended in 2016, makes price stability the main aim of monetary policy, while keeping growth in mind. The target is 4% consumer inflation, within a band of 2% to 6%.
+The six-member Monetary Policy Committee sets the repo rate: three from the RBI, with the Governor in the chair, and three named by the government.</div><div class="l-hi sub">2016 में बदले गए RBI अधिनियम के अनुसार मौद्रिक नीति का मुख्य उद्देश्य कीमतों की स्थिरता है, विकास का ध्यान रखते हुए। लक्ष्य 4% उपभोक्ता महँगाई है, 2% से 6% के दायरे में।
+छह सदस्यों की मौद्रिक नीति समिति रेपो दर तय करती है: तीन RBI से, जिनमें गवर्नर अध्यक्ष हैं, और तीन सरकार के नामित।</div></div></article><article class="aq" data-q="pyq-2023-gs1-022" data-a="0"><div class="aq-h"><b>12.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2023</span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements:
+Statement I: In the post-pandemic recent past, many Central Banks worldwide had carried out interest rate hikes.
+Statement II: Central Banks generally assume that they have the ability to counteract the rising consumer prices via monetary policy means.
+Which one of the following is correct in respect of the above statements?</div><div class="qtext l-hi sub">निम्नलिखित कथनों पर विचार कीजिए:
+कथन I: कोविड विश्वमारी के बाद के हाल के विगत काल में, पूरे विश्व में अनेक केन्द्रीय बैंकों ने ब्याज दरें बढ़ा दी थीं।
+कथन II: आमतौर पर केन्द्रीय बैंक मानते हैं कि उनके पास बढ़ती हुई उपभोक्ता कीमतों का, मौद्रिक नीति के उपायों से, प्रतिकार करने की सामर्थ्य है।
+उपर्युक्त कथनों के बारे में, निम्नलिखित में से कौन-सा एक सही है?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">Both Statement I and Statement II are correct and Statement II is the correct explanation for Statement I</span><span class="l-hi sub">कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की सही व्याख्या है</span><div class="nt"><span class="l-en">Correct: the belief in II is the reason for the action in I.</span><span class="l-hi sub">सही: II में बताई मान्यता ही I के कदम का कारण है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Both Statement I and Statement II are correct and Statement II is not the correct explanation for Statement I</span><span class="l-hi sub">कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की सही व्याख्या नहीं है</span><div class="nt"><span class="l-en">Wrong: II is the reason for I.</span><span class="l-hi sub">गलत: II, I का कारण है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Statement I is correct but Statement II is incorrect</span><span class="l-hi sub">कथन I सही है किन्तु कथन II गलत है</span><div class="nt"><span class="l-en">Wrong: Statement II is right.</span><span class="l-hi sub">गलत: कथन II सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Statement I is incorrect but Statement II is correct</span><span class="l-hi sub">कथन I गलत है किन्तु कथन II सही है</span><div class="nt"><span class="l-en">Wrong: Statement I is right.</span><span class="l-hi sub">गलत: कथन I सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">Prices rose quickly in 2021–22 after the pandemic and the start of the Ukraine war. Central banks raised rates to make borrowing costlier and cool demand, because they believe this brings inflation down. So II explains I.
+The RBI raised the repo rate from 4% to 6.5% between May 2022 and February 2023. Its inflation target is 4%, within a band of 2% to 6%.</div><div class="l-hi sub">महामारी और यूक्रेन युद्ध शुरू होने के बाद 2021–22 में कीमतें तेज़ी से बढ़ीं। केन्द्रीय बैंकों ने कर्ज़ महँगा करके माँग घटाने के लिए दरें बढ़ाईं, क्योंकि वे मानते हैं कि इससे महँगाई घटती है। इसलिए II, I की व्याख्या करता है।
+RBI ने मई 2022 से फ़रवरी 2023 के बीच रेपो दर 4% से बढ़ाकर 6.5% की। उसका महँगाई लक्ष्य 4% है, जिसका दायरा 2% से 6% है।</div></div></article><article class="aq" data-q="pyq-2023-gs1-024" data-a="0"><div class="aq-h"><b>13.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2023</span><span class="ya"></span></div><div class="qtext l-en">Which one of the following activities of the Reserve Bank of India is considered to be part of &#x27;sterilization&#x27;?</div><div class="qtext l-hi sub">भारतीय रिज़र्व बैंक की निम्नलिखित में से किस एक गतिविधि को &#x27;बंध्यकरण (स्टेरिलाइजेशन)&#x27; के एक भाग के रूप में माना जाता है?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">Conducting &#x27;Open Market Operations&#x27;</span><span class="l-hi sub">&#x27;खुला बाज़ार कार्रवाई&#x27; का संचालन</span><div class="nt"><span class="l-en">Correct: selling securities soaks up the extra rupees.</span><span class="l-hi sub">सही: प्रतिभूतियाँ बेचने से अतिरिक्त रुपये वापस आ जाते हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Oversight of settlement and payment systems</span><span class="l-hi sub">निपटारा और भुगतान प्रणालियों की निगरानी</span><div class="nt"><span class="l-en">Wrong: this is its role as payments regulator.</span><span class="l-hi sub">गलत: यह भुगतान प्रणाली के नियामक की भूमिका है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Debt and cash management for the Central and State Governments</span><span class="l-hi sub">केन्द्र सरकार और राज्य सरकारों के लिए ऋण एवं रोकड़ प्रबंधन</span><div class="nt"><span class="l-en">Wrong: this is its role as banker to governments.</span><span class="l-hi sub">गलत: यह सरकारों के बैंकर की भूमिका है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Regulating the functions of Non-banking Financial Institutions</span><span class="l-hi sub">गैर-बैंक वित्तीय संस्थानों के कार्यों का विनियमन</span><div class="nt"><span class="l-en">Wrong: this is its role as regulator.</span><span class="l-hi sub">गलत: यह नियामक की भूमिका है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">When the RBI buys dollars, it puts extra rupees into the economy, which can push up prices. It &quot;sterilizes&quot; the effect by selling government securities in open market operations, which pulls those rupees back.
+The Market Stabilisation Scheme (2004) was made for the same purpose.</div><div class="l-hi sub">RBI जब डॉलर खरीदता है तो अर्थव्यवस्था में अतिरिक्त रुपये आ जाते हैं, जिससे कीमतें बढ़ सकती हैं। इस असर को ख़त्म करने के लिए वह खुले बाज़ार में सरकारी प्रतिभूतियाँ बेचकर वे रुपये वापस खींच लेता है। यही स्टेरिलाइजेशन है।
+बाज़ार स्थिरीकरण योजना (2004) भी इसी काम के लिए बनी थी।</div></div></article><article class="aq" data-q="pyq-2025-gs1-002" data-a="0"><div class="aq-h"><b>14.</b> <span class="tp"><span class="l-en">Money and monetary policy</span><span class="l-hi sub">मुद्रा और मौद्रिक नीति</span> · UPSC 2025</span><span class="ya"></span></div><div class="qtext l-en">Which of the following are the sources of income for the Reserve Bank of India?
+I. Buying and selling Government bonds
+II. Buying and selling foreign currency
+III. Pension fund management
+IV. Lending to private companies
+V. Printing and distributing currency notes
+Select the correct answer using the code given below.</div><div class="qtext l-hi sub">निम्नलिखित में से कौन-कौन से, भारतीय रिज़र्व बैंक की आय के स्रोत हैं?
+I. सरकारी बॉन्डों का क्रय और विक्रय
+II. विदेशी मुद्रा का क्रय और विक्रय
+III. पेंशन निधि प्रबंधन
+IV. निजी कंपनियों को ऋण देना
+V. करेंसी नोटों का मुद्रण और वितरण
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">I and II only</span><span class="l-hi sub">केवल I और II</span><div class="nt"><span class="l-en">Correct: bonds and foreign currency bring income.</span><span class="l-hi sub">सही: बॉन्ड और विदेशी मुद्रा से आय होती है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">II, III and IV</span><span class="l-hi sub">II, III और IV</span><div class="nt"><span class="l-en">Wrong: III and IV are not RBI activities.</span><span class="l-hi sub">गलत: III और IV RBI के काम नहीं हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">I, III, IV and V</span><span class="l-hi sub">I, III, IV और V</span><div class="nt"><span class="l-en">Wrong: III, IV and V are all incorrect.</span><span class="l-hi sub">गलत: III, IV और V तीनों असत्य हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">I, II and V</span><span class="l-hi sub">I, II और V</span><div class="nt"><span class="l-en">Wrong: printing notes is an expense.</span><span class="l-hi sub">गलत: नोट छापना ख़र्च है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">The RBI earns mainly from interest and trading gains on government bonds and foreign assets, and from selling foreign currency at a profit.
+Pension funds are regulated by the PFRDA, not run by the RBI. The RBI does not lend to private companies. Printing notes is a cost, not an income.
+The RBI passes its surplus to the Central Government under Section 47 of the RBI Act, 1934.</div><div class="l-hi sub">RBI की मुख्य कमाई सरकारी बॉन्डों और विदेशी परिसंपत्तियों के ब्याज व कारोबारी लाभ से, और लाभ पर विदेशी मुद्रा बेचने से होती है।
+पेंशन कोषों का विनियमन PFRDA करता है; उन्हें RBI नहीं चलाता। RBI निजी कंपनियों को ऋण नहीं देता। नोट छापना ख़र्च है, आय नहीं।
+RBI अपना अधिशेष RBI अधिनियम, 1934 की धारा 47 के अंतर्गत केंद्र सरकार को देता है।</div></div></article></main><script>(function(){var p=document.querySelector('[data-test]');if(!p)return;var id=p.getAttribute('data-test'),L='abcd',r=null;
+try{r=JSON.parse(localStorage.getItem('upsc-lastans:'+id))}catch(e){}
+if(r&&r.a){var c=0,w=0,k=0;document.querySelectorAll('.aq').forEach(function(q){if(q.getAttribute('data-a')==='-1')return;var a=+q.getAttribute('data-a'),a2=q.getAttribute('data-b'),y=r.a[q.getAttribute('data-q')],o=q.querySelectorAll('.aopts li'),b=q.querySelector('.ya');
+if(y==null){k++;b.innerHTML='<span class="l-en">Your answer: skipped</span><span class="l-hi inl">आपका उत्तर: छोड़ा</span>';b.className='ya sk';return;}
+o[y].classList.add('you');if(y===a||String(y)===a2){c++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): right</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): सही</span>';b.className='ya ok';}
+else{w++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): wrong</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): ग़लत</span>';b.className='ya no';}});
+var d=new Date(r.d),el=document.getElementById('yours');el.innerHTML='<span class="l-en">Your last attempt on this device ('+d.toLocaleDateString()+'): '+c+' right, '+w+' wrong, '+k+' skipped.</span><span class="l-hi sub">इस डिवाइस पर आपका पिछला प्रयास ('+d.toLocaleDateString()+'): '+c+' सही, '+w+' ग़लत, '+k+' छोड़े।</span>';el.hidden=false;}
+if(/[?&]print=1/.test(location.search))setTimeout(function(){window.print()},600);})();</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>

@@ -28,7 +28,8 @@ def _md(text):
 
 
 def _inline(text):
-    out = _md(text).strip()
+    # a node or step that begins with "+ ", "- ", "# " or "1. " is text, not a list or heading
+    out = _md(re.sub(r'^(\d*)([-+*#.)])(?=\s)', r'\1\\\2', text)).strip()
     if out.startswith('<p>') and out.endswith('</p>') and out.count('<p>') == 1:
         out = out[3:-4]
     return out

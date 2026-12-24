@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UPSC questions on chapter 6: The money market and the bond market (answers)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page sheet-a" data-test="economy-ch06"><div class="crumb noprint"><a href="economy.html#s5"><span class="l-en">Back</span><span class="l-hi">वापस</span></a></div><h1><span class="l-en">UPSC questions on chapter 6: The money market and the bond market</span><span class="l-hi sub">अध्याय 6 पर UPSC के प्रश्न: मुद्रा बाज़ार और बॉन्ड बाज़ार</span></h1><p class="lede"><span class="l-en">Answer sheet with explanations: 11 questions, +2 for a correct answer, −0.67 for a wrong one. ✓ marks the right option; every option has a note on why it is right or wrong.</span><span class="l-hi sub">व्याख्या सहित उत्तर पत्रक: 11 प्रश्न, सही उत्तर पर +2, ग़लत पर −0.67। ✓ सही विकल्प दिखाता है; हर विकल्प के साथ नोट है कि वह सही या ग़लत क्यों है।</span></p><p id="yours" class="yours" hidden></p><div class="row noprint" style="margin-bottom:16px"><button class="btn pri" onclick="window.print()"><span class="l-en">Download PDF (Print → Save as PDF)</span><span class="l-hi">PDF डाउनलोड (प्रिंट → PDF के रूप में सहेजें)</span></button><a class="btn" href="economy-ch06.html"><span class="l-en">Take the test</span><span class="l-hi">टेस्ट दें</span></a></div><p class="sub noprint"><span class="l-en">Tip: choose EN, हिन्दी or EN + हिं at the top before saving; the PDF follows the language you see.</span><span class="l-hi sub">सुझाव: सहेजने से पहले ऊपर EN, हिन्दी या EN + हिं चुनें; PDF उसी भाषा में बनेगा जो आप देख रहे हैं।</span></p><article class="aq" data-q="pyq-2018-gs1-056" data-a="2"><div class="aq-h"><b>1.</b> <span class="tp"><span class="l-en">Financial markets</span><span class="l-hi sub">वित्तीय बाज़ार</span> · UPSC 2018</span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements:
+1. The Reserve Bank of India manages and services Government of India Securities but not any State Government Securities.
+2. Treasury bills are issued by the Government of India and there are no treasury bills issued by the State Governments.
+3. Treasury bills offer are issued at a discount from the par value.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">निम्नलिखित कथनों पर विचार कीजिए:
+1. भारतीय रिज़र्व बैंक, भारत सरकार की प्रतिभूतियों का प्रबंधन और प्रयोजन करता है किन्तु किसी राज्य सरकार की प्रतिभूतियों का नहीं।
+2. भारत सरकार कोष-पत्र (ट्रेज़री बिल) जारी करती है और राज्य सरकारें कोई कोष-पत्र जारी नहीं करतीं।
+3. कोष-पत्र ऑफर अपने सममूल्य से बट्टे पर जारी किए जाते हैं।
+उपर्युक्त कथनों में से कौन-सा/से सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: statement 1 is wrong.</span><span class="l-hi sub">गलत: कथन 1 गलत है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: statement 2 is also right.</span><span class="l-hi sub">गलत: कथन 2 भी सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Correct: both statements are right.</span><span class="l-hi sub">सही: दोनों कथन सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 1 is wrong.</span><span class="l-hi sub">गलत: कथन 1 गलत है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">1 is wrong: the RBI manages the borrowing of State governments too, by agreement with them.
+2 is right: only the Centre issues treasury bills. States borrow through longer-term State Government Securities.
+3 is right: a bill pays no interest. It is sold below its face value and repaid in full.
+Treasury bills run for 91, 182 or 364 days.</div><div class="l-hi sub">1 गलत है: RBI राज्य सरकारों के साथ समझौते से उनकी उधारी भी संभालता है।
+2 सही है: कोष-पत्र केवल केंद्र जारी करता है। राज्य लंबी अवधि की राज्य सरकार प्रतिभूतियों से उधार लेते हैं।
+3 सही है: कोष-पत्र पर ब्याज नहीं मिलता। वह अंकित मूल्य से कम पर बिकता है और पूरा लौटाया जाता है।
+कोष-पत्र 91, 182 या 364 दिन के होते हैं।</div></div></article><article class="aq" data-q="pyq-2020-gs1-070" data-a="2"><div class="aq-h"><b>2.</b> <span class="tp"><span class="l-en">Financial markets</span><span class="l-hi sub">वित्तीय बाज़ार</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">With reference to the Indian economy, consider the following statements:
+1. &#x27;Commercial Paper&#x27; is a short-term unsecured promissory note.
+2. &#x27;Certificate of Deposit&#x27; is a long-term instrument issued by the Reserve Bank of India to a corporation.
+3. &#x27;Call Money&#x27; is a short-term finance used for interbank transactions.
+4. &#x27;Zero-Coupon Bonds&#x27; are the interest bearing short-term bonds issued by the Scheduled Commercial Banks to corporations.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">भारतीय अर्थव्यवस्था के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:
+1. &#x27;वाणिज्यिक पत्र (Commercial Paper)&#x27; अल्पकालीन प्रतिभूति-रहित वचन-पत्र है।
+2. &#x27;जमा प्रमाण-पत्र (Certificate of Deposit)&#x27; भारतीय रिज़र्व बैंक द्वारा किसी निगम को निर्गत किया जाने वाला दीर्घकालीन प्रपत्र है।
+3. &#x27;शीघ्रावधि द्रव्य (Call Money)&#x27; अंतर-बैंक लेन-देनों के लिए प्रयुक्त अल्प अवधि का वित्त है।
+4. &#x27;शून्य-कूपन बॉण्ड (Zero-Coupon Bonds)&#x27; अनुसूचित व्यापारिक बैंकों द्वारा निगमों को निर्गत किए जाने वाले ब्याज सहित अल्पकालीन बॉण्ड हैं।
+उपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: certificates of deposit are short-term and come from banks.</span><span class="l-hi sub">गलत: जमा प्रमाण-पत्र अल्पकालीन होते हैं और बैंक जारी करते हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">4 only</span><span class="l-hi sub">केवल 4</span><div class="nt"><span class="l-en">Wrong: zero-coupon bonds pay no interest.</span><span class="l-hi sub">गलत: शून्य-कूपन बॉण्ड पर ब्याज नहीं मिलता।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: statements 1 and 3.</span><span class="l-hi sub">सही: कथन 1 और 3।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2, 3 and 4 only</span><span class="l-hi sub">केवल 2, 3 और 4</span><div class="nt"><span class="l-en">Wrong: 2 and 4 are both wrong.</span><span class="l-hi sub">गलत: 2 और 4 दोनों गलत हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">1 is right: strong companies raise money this way for up to a year.
+2 is wrong: a certificate of deposit is short-term and is issued by banks.
+3 is right: call money is lent for one day.
+4 is wrong: a zero-coupon bond pays no interest. It is sold below its face value, and the difference is the gain.
+Treasury bills work in the same way as zero-coupon bonds. They run for 91, 182 or 364 days.</div><div class="l-hi sub">1 सही है: मज़बूत कंपनियाँ इससे एक साल तक के लिए पैसा जुटाती हैं।
+2 गलत है: जमा प्रमाण-पत्र अल्पकालीन होता है और उसे बैंक जारी करते हैं।
+3 सही है: शीघ्रावधि द्रव्य एक दिन के लिए उधार दिया जाता है।
+4 गलत है: शून्य-कूपन बॉण्ड पर ब्याज नहीं मिलता। वह अंकित मूल्य से कम पर बिकता है, और यही अंतर लाभ है।
+राजकोष बिल भी शून्य-कूपन बॉण्ड की तरह काम करते हैं। वे 91, 182 या 364 दिन के होते हैं।</div></div></article><article class="aq" data-q="pyq-2021-gs1-006" data-a="3"><div class="aq-h"><b>3.</b> <span class="tp"><span class="l-en">Financial markets</span><span class="l-hi sub">वित्तीय बाज़ार</span> · UPSC 2021</span><span class="ya"></span></div><div class="qtext l-en">Indian Government Bond Yields are influenced by which of the following?
+1. Actions of the United States Federal Reserve
+2. Actions of the Reserve Bank of India
+3. Inflation and short-term interest rates
+Select the correct answer using the code given below:</div><div class="qtext l-hi sub">भारतीय सरकारी बॉन्ड प्रतिफल निम्नलिखित में से किससे/किनसे प्रभावित होता है/होते हैं?
+1. यूनाइटेड स्टेट्स फेडरल रिज़र्व की कार्रवाई
+2. भारतीय रिज़र्व बैंक की कार्रवाई
+3. मुद्रास्फीति एवं अल्पावधि ब्याज दर
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: inflation and short-term rates also matter.</span><span class="l-hi sub">गलत: महँगाई और अल्पावधि दरें भी मायने रखती हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: the other two also matter.</span><span class="l-hi sub">गलत: बाकी दोनों भी मायने रखते हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: the other two also matter.</span><span class="l-hi sub">गलत: बाकी दोनों भी मायने रखते हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Correct: all three influence yields.</span><span class="l-hi sub">सही: तीनों प्रतिफल पर असर डालते हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">All three matter. When US rates rise, foreign investors sell Indian bonds, so prices fall and yields rise. The RBI moves yields by changing the repo rate and by buying or selling bonds. Higher inflation makes investors ask for higher yields.
+Remember: bond price and yield move in opposite directions.</div><div class="l-hi sub">तीनों का असर पड़ता है। अमेरिका में दरें बढ़ें तो विदेशी निवेशक भारतीय बॉन्ड बेचते हैं, इसलिए कीमत गिरती है और प्रतिफल बढ़ता है। RBI रेपो दर बदलकर और बॉन्ड खरीद-बेचकर प्रतिफल बदलता है। महँगाई ज़्यादा हो तो निवेशक ज़्यादा प्रतिफल माँगते हैं।
+याद रखिए: बॉन्ड की कीमत और प्रतिफल उलटी दिशा में चलते हैं।</div></div></article><article class="aq" data-q="pyq-2021-gs1-013" data-a="1"><div class="aq-h"><b>4.</b> <span class="tp"><span class="l-en">Financial markets</span><span class="l-hi sub">वित्तीय बाज़ार</span> · UPSC 2021</span><span class="ya"></span></div><div class="qtext l-en">With reference to India, consider the following statements:
+1. Retail investors through demat account can invest in &#x27;Treasury Bills&#x27; and &#x27;Government of India Debt Bonds&#x27; in primary market.
+2. The &#x27;Negotiated Dealing System-Order Matching&#x27; is a government securities trading platform of the Reserve Bank of India.
+3. The &#x27;Central Depository Services Ltd.&#x27; is jointly promoted by the Reserve Bank of India and the Bombay Stock Exchange.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">भारत के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:
+1. खुदरा निवेशक डीमैट खातों के माध्यम से प्राथमिक बाजार में &#x27;राजकोष बिल (ट्रेज़री बिल)&#x27; और &#x27;भारत सरकार के ऋण बॉन्ड&#x27; में निवेश कर सकते हैं।
+2. &#x27;बातचीत से तय लेनदेन प्रणाली-ऑर्डर मिलान (निगोशिएटेड डीलिंग सिस्टम-ऑर्डर मैचिंग)&#x27; भारतीय रिज़र्व बैंक का सरकारी प्रतिभूति व्यापारिक मंच है।
+3. &#x27;सेंट्रल डिपोज़िटरी सर्विसेज लिमिटेड&#x27; का भारतीय रिज़र्व बैंक एवं बम्बई स्टॉक एक्सचेंज द्वारा संयुक्त रूप से प्रवर्तन किया जाता है।
+उपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: statement 2 is also right.</span><span class="l-hi sub">गलत: कथन 2 भी सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">1 and 2</span><span class="l-hi sub">1 और 2</span><div class="nt"><span class="l-en">Correct: statements 1 and 2.</span><span class="l-hi sub">सही: कथन 1 और 2।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: the RBI did not promote CDSL.</span><span class="l-hi sub">गलत: RBI ने CDSL नहीं शुरू किया।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3</span><span class="l-hi sub">2 और 3</span><div class="nt"><span class="l-en">Wrong: the RBI did not promote CDSL.</span><span class="l-hi sub">गलत: RBI ने CDSL नहीं शुरू किया।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">1 and 2 are right.
+3 is wrong: CDSL was promoted by the Bombay Stock Exchange with some banks. The RBI is not a promoter. The other depository, NSDL, is older.
+A month after this exam, in November 2021, the RBI started Retail Direct, which lets people buy government securities straight from it, free of charge. From August 2025 they can also invest in Treasury Bills in instalments.</div><div class="l-hi sub">1 और 2 सही हैं।
+3 गलत है: CDSL को बम्बई स्टॉक एक्सचेंज ने कुछ बैंकों के साथ शुरू किया। RBI इसका प्रवर्तक नहीं है। दूसरी डिपॉजिटरी NSDL इससे पुरानी है।
+इस परीक्षा के एक महीने बाद, नवंबर 2021 में, RBI ने रिटेल डायरेक्ट शुरू किया, जिससे लोग सरकारी प्रतिभूतियाँ सीधे उसी से, बिना शुल्क, खरीद सकते हैं। अगस्त 2025 से वे ट्रेज़री बिल में किस्तों में भी निवेश कर सकते हैं।</div></div></article><article class="aq" data-q="pyq-2022-gs1-065" data-a="2"><div class="aq-h"><b>5.</b> <span class="tp"><span class="l-en">Financial markets</span><span class="l-hi sub">वित्तीय बाज़ार</span> · UPSC 2022</span><span class="ya"></span></div><div class="qtext l-en">With reference to Convertible Bonds, consider the following statements:
+1. As there is an option to exchange the bond for equity, Convertible Bonds pay a lower rate of interest.
+2. The option to convert to equity affords the bondholder a degree of indexation to rising consumer prices.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">परिवर्तनीय बॉन्ड के सन्दर्भ में, निम्नलिखित कथनों पर विचार कीजिए:
+1. चूँकि बॉन्ड को ईक्विटी के लिए बदलने का विकल्प है, परिवर्तनीय बॉन्ड अपेक्षाकृत कम ब्याज दर का भुगतान करते हैं।
+2. ईक्विटी के लिए बदलने का विकल्प बॉन्ड-धारक को बढ़ती हुई उपभोक्ता कीमतों से सहलग्नता (इंडेक्सेशन) की मात्रा प्रदान करता है।
+उपर्युक्त कथनों में कौन-सा/से सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: statement 2 is also right.</span><span class="l-hi sub">गलत: कथन 2 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: statement 1 is also right.</span><span class="l-hi sub">गलत: कथन 1 भी सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">Both 1 and 2</span><span class="l-hi sub">1 और 2 दोनों</span><div class="nt"><span class="l-en">Correct: lower interest, with some cover against inflation.</span><span class="l-hi sub">सही: कम ब्याज, और महँगाई से कुछ बचाव।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Neither 1 nor 2</span><span class="l-hi sub">न तो 1, न ही 2</span><div class="nt"><span class="l-en">Wrong: both are right.</span><span class="l-hi sub">गलत: दोनों सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">Both are right. The holder can swap the bond for the company&#x27;s shares later. For this extra chance to gain, he or she accepts lower interest.
+Share prices tend to rise with prices in general over time, so the option gives some protection against inflation.
+A foreign currency convertible bond (FCCB) is the same thing issued abroad in foreign money.</div><div class="l-hi sub">दोनों सही हैं। बॉन्ड रखने वाला आगे चलकर उसे कंपनी के शेयरों में बदल सकता है। कमाई के इस अतिरिक्त मौके के बदले वह कम ब्याज पर मान जाता है।
+लंबे समय में शेयरों के दाम आम कीमतों के साथ बढ़ते हैं, इसलिए यह विकल्प महँगाई से कुछ बचाव देता है।
+विदेश में विदेशी मुद्रा में जारी ऐसा ही बॉन्ड FCCB (विदेशी मुद्रा परिवर्तनीय बॉन्ड) कहलाता है।</div></div></article><article class="aq" data-q="pyq-2023-gs1-025" data-a="1"><div class="aq-h"><b>6.</b> <span class="tp"><span class="l-en">Financial markets</span><span class="l-hi sub">वित्तीय बाज़ार</span> · UPSC 2023</span><span class="ya"></span></div><div class="qtext l-en">Consider the following markets:
+1. Government Bond Market
+2. Call Money Market
+3. Treasury Bill Market
+4. Stock Market
+How many of the above are included in capital markets?</div><div class="qtext l-hi sub">निम्नलिखित बाज़ारों पर विचार कीजिए:
+1. सरकारी बॉन्ड बाज़ार
+2. शीघ्रावधि द्रव्य बाज़ार (कॉल मनी मार्केट)
+3. कोषपत्र बाज़ार (ट्रेज़री बिल मार्केट)
+4. स्टॉक बाज़ार
+पूँजी बाज़ार में, उपर्युक्त में से कितने शामिल हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Only one</span><span class="l-hi sub">केवल एक</span><div class="nt"><span class="l-en">Wrong: both 1 and 4 belong here.</span><span class="l-hi sub">गलत: 1 और 4 दोनों इसमें आते हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">Only two</span><span class="l-hi sub">केवल दो</span><div class="nt"><span class="l-en">Correct: government bonds and stocks.</span><span class="l-hi sub">सही: सरकारी बॉन्ड और स्टॉक।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Only three</span><span class="l-hi sub">केवल तीन</span><div class="nt"><span class="l-en">Wrong: call money and treasury bills are money market items.</span><span class="l-hi sub">गलत: कॉल मनी और ट्रेज़री बिल मुद्रा बाज़ार के साधन हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">All four</span><span class="l-hi sub">सभी चार</span><div class="nt"><span class="l-en">Wrong: call money and treasury bills are money market items.</span><span class="l-hi sub">गलत: कॉल मनी और ट्रेज़री बिल मुद्रा बाज़ार के साधन हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">The capital market deals in long-term funds, of more than one year: government bonds and shares.
+Call money (overnight loans between banks) and treasury bills (91, 182 and 364 days) are short-term, so they belong to the money market.
+SEBI is the main regulator of the capital market and the RBI of the money market.</div><div class="l-hi sub">पूँजी बाज़ार में एक साल से ज़्यादा की लंबी अवधि के धन का लेन-देन होता है: सरकारी बॉन्ड और शेयर।
+कॉल मनी (बैंकों के बीच एक रात का कर्ज़) और ट्रेज़री बिल (91, 182 और 364 दिन) छोटी अवधि के हैं, इसलिए मुद्रा बाज़ार में आते हैं।
+पूँजी बाज़ार का मुख्य नियामक SEBI है और मुद्रा बाज़ार का RBI।</div></div></article><article class="aq" data-q="pyq-2024-gs1-040" data-a="2"><div class="aq-h"><b>7.</b> <span class="tp"><span class="l-en">Financial markets</span><span class="l-hi sub">वित्तीय बाज़ार</span> · UPSC 2024</span><span class="ya"></span></div><div class="qtext l-en">With reference to the Indian economy, &quot;Collateral Borrowing and Lending Obligations&quot; are the instruments of:</div><div class="qtext l-hi sub">भारतीय अर्थव्यवस्था के संदर्भ में, “संपार्श्विकीकृत उधार लेन-देन संबंधी दायित्व” निम्नलिखित में से किसके लिखत (इंस्ट्रमेंट) हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Bond market</span><span class="l-hi sub">बॉण्ड बाज़ार</span><div class="nt"><span class="l-en">Wrong: bonds are long-term, part of the capital market.</span><span class="l-hi sub">गलत: बॉण्ड दीर्घकालीन होते हैं और पूँजी बाज़ार का हिस्सा हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Forex market</span><span class="l-hi sub">विदेशी मुद्रा बाज़ार</span><div class="nt"><span class="l-en">Wrong: it does not deal in foreign currency.</span><span class="l-hi sub">गलत: इसमें विदेशी मुद्रा का लेन-देन नहीं होता।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">Money market</span><span class="l-hi sub">मुद्रा बाज़ार</span><div class="nt"><span class="l-en">Correct: short-term borrowing against government securities.</span><span class="l-hi sub">सही: सरकारी प्रतिभूतियों के बदले अल्पकालीन उधार।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Stock market</span><span class="l-hi sub">शेयर (स्टॉक) बाज़ार</span><div class="nt"><span class="l-en">Wrong: shares belong to the capital market.</span><span class="l-hi sub">गलत: शेयर पूँजी बाज़ार में आते हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">The money market deals in funds for up to one year. The CBLO let banks, mutual funds and others borrow and lend for short periods against government securities. The Clearing Corporation of India started it in 2003.
+Update: tri-party repo replaced it in November 2018.
+Other money market instruments: call money, treasury bills, commercial paper and certificates of deposit.</div><div class="l-hi sub">मुद्रा बाज़ार में एक वर्ष तक के लिए धन का लेन-देन होता है। CBLO से बैंक, म्यूचुअल फंड और अन्य संस्थाएँ सरकारी प्रतिभूतियों के बदले थोड़े समय के लिए उधार लेती और देती थीं। भारतीय समाशोधन निगम (CCIL) ने इसे 2003 में शुरू किया।
+अद्यतन: नवंबर 2018 में त्रिपक्षीय रेपो ने इसकी जगह ले ली।
+मुद्रा बाज़ार के अन्य लिखत: कॉल मनी, ट्रेज़री बिल, वाणिज्यिक पत्र और जमा प्रमाणपत्र।</div></div></article><article class="aq" data-q="pyq-2024-gs1-042" data-a="2"><div class="aq-h"><b>8.</b> <span class="tp"><span class="l-en">Financial markets</span><span class="l-hi sub">वित्तीय बाज़ार</span> · UPSC 2024</span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements:
+1. In India, Non-Banking Financial Companies can access the Liquidity Adjustment Facility window of the Reserve Bank of India.
+2. In India, Foreign Institutional Investors can hold the Government Securities (G-Secs).
+3. In India, Stock Exchanges can offer separate trading platforms for debts.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">निम्नलिखित कथनों पर विचार कीजिए:
+1. भारत में, गैर-बैंकिंग वित्तीय कंपनियाँ भारतीय रिज़र्व बैंक की चल-निधि समायोजन सुविधा विंडो का लाभ उठा सकती हैं।
+2. भारत में, विदेशी संस्थागत निवेशक सरकारी प्रतिभूतियों (G-Secs) के धारक बन सकते हैं।
+3. भारत में, शेयर बाज़ार (स्टॉक एक्सचेंज) ऋणों के लिए पृथक् व्यापारिक मंच (ट्रेडिंग प्लेटफॉर्म) प्रदान कर सकते हैं।
+उपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: 3 is also right.</span><span class="l-hi sub">गलत: 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 1 and 2 are also accepted.</span><span class="l-hi sub">गलत: 1 और 2 भी माने गए हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Correct: this is UPSC&#x27;s final answer.</span><span class="l-hi sub">सही: यही UPSC का अंतिम उत्तर है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: UPSC counts 1 as right because of primary dealers.</span><span class="l-hi sub">गलत: UPSC प्राथमिक डीलरों के कारण 1 को सही मानता है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">UPSC accepts all three.
+1: the window is mainly for banks, but standalone primary dealers can use it too, and they are registered as NBFCs. Ordinary NBFCs cannot, so many coaching keys marked this statement wrong.
+2: foreign investors can buy government securities, within limits for some and without limits under the Fully Accessible Route (2020).
+3: BSE and NSE both run separate debt segments.</div><div class="l-hi sub">UPSC तीनों को सही मानता है।
+1: यह विंडो मुख्यतः बैंकों के लिए है, पर स्वतंत्र प्राथमिक डीलर भी इसका उपयोग कर सकते हैं, और वे NBFC के रूप में पंजीकृत हैं। सामान्य NBFC ऐसा नहीं कर सकतीं, इसलिए कई कोचिंग कुंजियों ने इसे गलत माना था।
+2: विदेशी निवेशक सरकारी प्रतिभूतियाँ ख़रीद सकते हैं; कुछ में सीमा है, और पूर्णतः सुलभ मार्ग (2020) में कोई सीमा नहीं।
+3: BSE और NSE दोनों अलग ऋण खंड चलाते हैं।</div></div></article><article class="aq" data-q="pyq-2024-gs1-043" data-a="3"><div class="aq-h"><b>9.</b> <span class="tp"><span class="l-en">Financial markets</span><span class="l-hi sub">वित्तीय बाज़ार</span> · UPSC 2024</span><span class="ya"></span></div><div class="qtext l-en">In India, which of the following can trade in Corporate Bonds and Government Securities?
+1. Insurance Companies
+2. Pension Funds
+3. Retail Investors
+Select the correct answer using the code given below:</div><div class="qtext l-hi sub">भारत में, निम्नलिखित में से कौन कॉर्पोरेट बॉण्डों और सरकारी प्रतिभूतियों में व्यापार कर सकते हैं?
+1. बीमा कंपनियाँ
+2. पेंशन निधि
+3. खुदरा निवेशक
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: retail investors can trade too.</span><span class="l-hi sub">गलत: खुदरा निवेशक भी व्यापार कर सकते हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: insurance companies can trade too.</span><span class="l-hi sub">गलत: बीमा कंपनियाँ भी व्यापार कर सकती हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: pension funds can trade too.</span><span class="l-hi sub">गलत: पेंशन निधियाँ भी व्यापार कर सकती हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Correct: all three can trade.</span><span class="l-hi sub">सही: तीनों व्यापार कर सकते हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">All three can. Insurance companies and pension funds are large, regular buyers because they need safe, long-term income.
+Since November 2021, individuals can open a free account with the RBI under the RBI Retail Direct scheme and buy government securities directly. They can buy corporate bonds through exchanges and online platforms.</div><div class="l-hi sub">तीनों कर सकते हैं। बीमा कंपनियाँ और पेंशन निधियाँ बड़े और नियमित ख़रीदार हैं, क्योंकि उन्हें सुरक्षित और लंबी अवधि की आय चाहिए।
+नवंबर 2021 से कोई भी व्यक्ति RBI रिटेल डायरेक्ट योजना में RBI के पास मुफ़्त खाता खोलकर सीधे सरकारी प्रतिभूतियाँ ख़रीद सकता है। कॉर्पोरेट बॉण्ड एक्सचेंज और ऑनलाइन मंचों से ख़रीदे जा सकते हैं।</div></div></article><article class="aq" data-q="pyq-2025-gs1-007" data-a="0"><div class="aq-h"><b>10.</b> <span class="tp"><span class="l-en">Financial markets</span><span class="l-hi sub">वित्तीय बाज़ार</span> · UPSC 2025</span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements:
+Statement I: As regards returns from an investment in a company, generally, bondholders are considered to be relatively at lower risk than stockholders.
+Statement II: Bondholders are lenders to a company whereas stockholders are its owners.
+Statement III: For repayment purpose, bondholders are prioritized over stockholders by a company.
+Which one of the following is correct in respect of the above statements?</div><div class="qtext l-hi sub">निम्नलिखित कथनों पर विचार कीजिए:
+कथन I: जहाँ तक किसी कंपनी में निवेश से प्राप्त प्रतिफलों का संबंध है, आमतौर पर यह माना जाता है कि स्टॉक-धारकों की तुलना में बॉन्ड-धारकों को अपेक्षाकृत कम जोखिम रहता है।
+कथन II: बॉन्ड-धारक किसी कंपनी के ऋणदाता होते हैं, जबकि स्टॉक-धारक उसके स्वामी होते हैं।
+कथन III: पुनर्भुगतान के प्रयोजन के लिए, किसी कंपनी द्वारा बॉन्ड-धारकों को स्टॉक-धारकों की अपेक्षा प्राथमिकता दी जाती है।
+उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">Both Statement II and Statement III are correct and both of them explain Statement I</span><span class="l-hi sub">कथन II और कथन III दोनों सही हैं तथा वे दोनों कथन I की व्याख्या करते हैं</span><div class="nt"><span class="l-en">Correct: II and III are true and both explain I.</span><span class="l-hi sub">सही: II और III सत्य हैं और दोनों I की व्याख्या करते हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Both Statement I and Statement II are correct and Statement I explains Statement II</span><span class="l-hi sub">कथन I और कथन II दोनों सही हैं और कथन I, कथन II की व्याख्या करता है</span><div class="nt"><span class="l-en">Wrong: the explanation runs from II to I, not the reverse.</span><span class="l-hi sub">गलत: व्याख्या II से I की ओर है, उलटी नहीं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Only one of the Statements II and III is correct and that explains Statement I</span><span class="l-hi sub">कथन II और कथन III में से केवल एक सही है तथा वह कथन I की व्याख्या करता है</span><div class="nt"><span class="l-en">Wrong: both II and III are correct.</span><span class="l-hi sub">गलत: II और III दोनों सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Neither Statement II nor Statement III is correct</span><span class="l-hi sub">न तो कथन II और न ही कथन III सही है</span><div class="nt"><span class="l-en">Wrong: both II and III are correct.</span><span class="l-hi sub">गलत: II और III दोनों सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">Bondholders have lent money, so the company must pay them fixed interest and return the principal. Shareholders are owners and get a dividend only if the company declares one.
+If the company is wound up, lenders are paid before shareholders. Both facts make bonds less risky than shares, so both explain Statement I.</div><div class="l-hi sub">बॉन्ड-धारकों ने ऋण दिया है, इसलिए कंपनी को उन्हें निश्चित ब्याज देना और मूलधन लौटाना ही होता है। शेयरधारक स्वामी हैं और उन्हें लाभांश तभी मिलता है जब कंपनी घोषित करे।
+कंपनी बंद हो तो शेयरधारकों से पहले ऋणदाताओं को भुगतान होता है। दोनों तथ्यों से बॉन्ड शेयरों से कम जोखिम वाले हैं, इसलिए दोनों कथन I की व्याख्या करते हैं।</div></div></article><article class="aq" data-q="pyq-2026-gs1-092" data-a="2"><div class="aq-h"><b>11.</b> <span class="tp"><span class="l-en">Financial markets</span><span class="l-hi sub">वित्तीय बाज़ार</span> · UPSC 2026</span><span class="ya"></span></div><div class="qtext l-en">A bond whose proceeds are used only to finance or refinance a combination of both environmental and social projects is called:</div><div class="qtext l-hi sub">एक बॉन्ड जिसके आगम (proceeds) का उपयोग केवल पर्यावरणीय और सामाजिक परियोजनाओं दोनों के एक संयोजन के वित्तपोषण अथवा पुनर्वित्तपोषण के लिए किया जाता है, उसे क्या कहते हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Green Bond</span><span class="l-hi sub">हरित (ग्रीन) बॉन्ड</span><div class="nt"><span class="l-en">Wrong: only environmental projects.</span><span class="l-hi sub">गलत: केवल पर्यावरणीय परियोजनाएँ।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Social Bond</span><span class="l-hi sub">सामाजिक (सोशल) बॉन्ड</span><div class="nt"><span class="l-en">Wrong: only social projects.</span><span class="l-hi sub">गलत: केवल सामाजिक परियोजनाएँ।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">Sustainability Bond</span><span class="l-hi sub">संधारणीयता (सस्टेनेबिलिटी) बॉन्ड</span><div class="nt"><span class="l-en">Correct: both together.</span><span class="l-hi sub">सही: दोनों साथ।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Sovereign Bond</span><span class="l-hi sub">राष्ट्रिक (सॉवरेन) बॉन्ड</span><div class="nt"><span class="l-en">Wrong: this only says that a government is the issuer.</span><span class="l-hi sub">गलत: यह केवल बताता है कि जारीकर्ता सरकार है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">The name depends on what the money is used for: green bonds for environmental projects, social bonds for social ones such as housing or health, and sustainability bonds for a mix of both.
+A sustainability-linked bond is different: the money can be used for anything, but the interest rate changes if the issuer misses its targets.
+India issued its first sovereign green bonds in January 2023.</div><div class="l-hi sub">नाम इस पर निर्भर है कि पैसा कहाँ लगेगा: पर्यावरणीय परियोजनाओं के लिए ग्रीन बॉन्ड, आवास या स्वास्थ्य जैसी सामाजिक परियोजनाओं के लिए सोशल बॉन्ड, और दोनों के मिश्रण के लिए सस्टेनेबिलिटी बॉन्ड।
+सस्टेनेबिलिटी-लिंक्ड बॉन्ड अलग है: पैसा कहीं भी लग सकता है, पर जारीकर्ता लक्ष्य चूके तो ब्याज दर बदल जाती है।
+भारत ने अपने पहले सॉवरेन ग्रीन बॉन्ड जनवरी 2023 में जारी किए।</div></div></article></main><script>(function(){var p=document.querySelector('[data-test]');if(!p)return;var id=p.getAttribute('data-test'),L='abcd',r=null;
+try{r=JSON.parse(localStorage.getItem('upsc-lastans:'+id))}catch(e){}
+if(r&&r.a){var c=0,w=0,k=0;document.querySelectorAll('.aq').forEach(function(q){if(q.getAttribute('data-a')==='-1')return;var a=+q.getAttribute('data-a'),a2=q.getAttribute('data-b'),y=r.a[q.getAttribute('data-q')],o=q.querySelectorAll('.aopts li'),b=q.querySelector('.ya');
+if(y==null){k++;b.innerHTML='<span class="l-en">Your answer: skipped</span><span class="l-hi inl">आपका उत्तर: छोड़ा</span>';b.className='ya sk';return;}
+o[y].classList.add('you');if(y===a||String(y)===a2){c++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): right</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): सही</span>';b.className='ya ok';}
+else{w++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): wrong</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): ग़लत</span>';b.className='ya no';}});
+var d=new Date(r.d),el=document.getElementById('yours');el.innerHTML='<span class="l-en">Your last attempt on this device ('+d.toLocaleDateString()+'): '+c+' right, '+w+' wrong, '+k+' skipped.</span><span class="l-hi sub">इस डिवाइस पर आपका पिछला प्रयास ('+d.toLocaleDateString()+'): '+c+' सही, '+w+' ग़लत, '+k+' छोड़े।</span>';el.hidden=false;}
+if(/[?&]print=1/.test(location.search))setTimeout(function(){window.print()},600);})();</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>

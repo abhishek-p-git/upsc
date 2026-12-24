@@ -5103,14 +5103,185 @@
    "parts": [
     [
      0,
-     1227
+     1259
     ],
     [
      8,
      203
     ]
    ],
-   "detail": null
+   "detail": {
+    "file": "detail/economy.html",
+    "title": "Indian Economy in detail: 16 chapters",
+    "title_hi": "भारतीय अर्थव्यवस्था विस्तार से: 16 अध्याय",
+    "desc": "National income, prices, money and banks, digital payments, markets, the Budget and taxes, trade, farming, industry, energy, poverty and human development, with every UPSC question on them from 2017 to 2026 after its chapter.",
+    "desc_hi": "राष्ट्रीय आय, क़ीमतें, मुद्रा और बैंक, डिजिटल भुगतान, बाज़ार, बजट और कर, व्यापार, खेती, उद्योग, ऊर्जा, निर्धनता और मानव विकास; 2017 से 2026 तक इन पर UPSC का हर प्रश्न अपने अध्याय के बाद।",
+    "short": "Indian Economy",
+    "short_hi": "भारतीय अर्थव्यवस्था",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "National income, growth and the sectors",
+      "title_hi": "राष्ट्रीय आय, संवृद्धि और क्षेत्र",
+      "sec": 0,
+      "quiz": "detail/economy-ch01.html",
+      "qid": "economy-ch01",
+      "nq": 7,
+      "m": 15
+     },
+     {
+      "n": 2,
+      "title": "Demand, supply and prices",
+      "title_hi": "माँग, पूर्ति और कीमतें",
+      "sec": 1,
+      "quiz": "detail/economy-ch02.html",
+      "qid": "economy-ch02",
+      "nq": 5,
+      "m": 15
+     },
+     {
+      "n": 3,
+      "title": "Money, the RBI and monetary policy",
+      "title_hi": "मुद्रा, RBI और मौद्रिक नीति",
+      "sec": 2,
+      "quiz": "detail/economy-ch03.html",
+      "qid": "economy-ch03",
+      "nq": 14,
+      "m": 15
+     },
+     {
+      "n": 4,
+      "title": "Banks, loans and bad debts",
+      "title_hi": "बैंक, ऋण और डूबते क़र्ज़",
+      "sec": 3,
+      "quiz": "detail/economy-ch04.html",
+      "qid": "economy-ch04",
+      "nq": 15,
+      "m": 15
+     },
+     {
+      "n": 5,
+      "title": "Digital payments, online trade and small loans",
+      "title_hi": "डिजिटल भुगतान, ऑनलाइन व्यापार और छोटे ऋण",
+      "sec": 4,
+      "quiz": "detail/economy-ch05.html",
+      "qid": "economy-ch05",
+      "nq": 20,
+      "m": 15
+     },
+     {
+      "n": 6,
+      "title": "The money market and the bond market",
+      "title_hi": "मुद्रा बाज़ार और बॉन्ड बाज़ार",
+      "sec": 5,
+      "quiz": "detail/economy-ch06.html",
+      "qid": "economy-ch06",
+      "nq": 11,
+      "m": 10
+     },
+     {
+      "n": 7,
+      "title": "Shares, funds, insurance and pensions",
+      "title_hi": "शेयर, फ़ंड, बीमा और पेंशन",
+      "sec": 6,
+      "quiz": "detail/economy-ch07.html",
+      "qid": "economy-ch07",
+      "nq": 15,
+      "m": 15
+     },
+     {
+      "n": 8,
+      "title": "The Budget, deficits and government debt",
+      "title_hi": "बजट, घाटे और सरकारी ऋण",
+      "sec": 7,
+      "quiz": "detail/economy-ch08.html",
+      "qid": "economy-ch08",
+      "nq": 13,
+      "m": 15
+     },
+     {
+      "n": 9,
+      "title": "Taxes and sharing money with the States",
+      "title_hi": "कर और राज्यों के साथ धन का बँटवारा",
+      "sec": 8,
+      "quiz": "detail/economy-ch09.html",
+      "qid": "economy-ch09",
+      "nq": 10,
+      "m": 15
+     },
+     {
+      "n": 10,
+      "title": "India's money and trade with the world",
+      "title_hi": "विश्व के साथ भारत का धन और व्यापार",
+      "sec": 9,
+      "quiz": "detail/economy-ch10.html",
+      "qid": "economy-ch10",
+      "nq": 11,
+      "m": 15
+     },
+     {
+      "n": 11,
+      "title": "World trade and money bodies",
+      "title_hi": "विश्व व्यापार और मुद्रा की संस्थाएँ",
+      "sec": 10,
+      "quiz": "detail/economy-ch11.html",
+      "qid": "economy-ch11",
+      "nq": 16,
+      "m": 15
+     },
+     {
+      "n": 12,
+      "title": "Farm prices, food and credit",
+      "title_hi": "कृषि कीमतें, खाद्य और ऋण",
+      "sec": 11,
+      "quiz": "detail/economy-ch12.html",
+      "qid": "economy-ch12",
+      "nq": 14,
+      "m": 15
+     },
+     {
+      "n": 13,
+      "title": "Farm inputs, methods and livestock",
+      "title_hi": "खेती के साधन, तरीक़े और पशुधन",
+      "sec": 12,
+      "quiz": "detail/economy-ch13.html",
+      "qid": "economy-ch13",
+      "nq": 12,
+      "m": 10
+     },
+     {
+      "n": 14,
+      "title": "Industry, labour, skills and quality marks",
+      "title_hi": "उद्योग, श्रम, कौशल और गुणवत्ता चिह्न",
+      "sec": 13,
+      "quiz": "detail/economy-ch14.html",
+      "qid": "economy-ch14",
+      "nq": 15,
+      "m": 15
+     },
+     {
+      "n": 15,
+      "title": "Energy, minerals, ports and transport",
+      "title_hi": "ऊर्जा, खनिज, बंदरगाह और परिवहन",
+      "sec": 14,
+      "quiz": "detail/economy-ch15.html",
+      "qid": "economy-ch15",
+      "nq": 14,
+      "m": 15
+     },
+     {
+      "n": 16,
+      "title": "Poverty, human development and schemes",
+      "title_hi": "ग़रीबी, मानव विकास और योजनाएँ",
+      "sec": 15,
+      "quiz": "detail/economy-ch16.html",
+      "qid": "economy-ch16",
+      "nq": 10,
+      "m": 15
+     }
+    ],
+    "n_q": 202
+   }
   },
   {
    "id": "environment",
