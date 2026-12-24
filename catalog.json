@@ -1,6 +1,6 @@
 {
- "total": 4998,
- "hindi": 4998,
+ "total": 5078,
+ "hindi": 5078,
  "folders": [
   {
    "folder": "other-questions",
@@ -2244,6 +2244,75 @@
       ]
      ],
      "file": "pyq-papers/pyq-2023-gs1.html"
+    },
+    {
+     "id": "pyq-2024-csat",
+     "title": "UPSC Prelims 2024: CSAT (Paper II)",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2024: CSAT (प्रश्नपत्र II)",
+     "desc": "The real paper of 16 June 2024, Set A, with answers from UPSC's final key. No question was dropped. This paper is qualifying: you need 33%, which is 66 out of 200.",
+     "desc_hi": "16 जून 2024 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम कुंजी के उत्तरों के साथ। कोई प्रश्न नहीं हटाया गया। यह प्रश्नपत्र केवल अर्हक है: 33%, यानी 200 में से 66 अंक चाहिए।",
+     "n": 80,
+     "n_hi": 80,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Reading Comprehension",
+       27
+      ],
+      [
+       "Number System",
+       11
+      ],
+      [
+       "Data Sufficiency",
+       10
+      ],
+      [
+       "Percentage, Ratio and Average",
+       6
+      ],
+      [
+       "Sequences and Series",
+       4
+      ],
+      [
+       "Algebra and Inequalities",
+       4
+      ],
+      [
+       "Coding and Decoding",
+       4
+      ],
+      [
+       "Clocks and Calendars",
+       3
+      ],
+      [
+       "Geometry and Mensuration",
+       2
+      ],
+      [
+       "Time, Work and Speed",
+       2
+      ],
+      [
+       "Counting and Probability",
+       2
+      ],
+      [
+       "Direction Sense",
+       2
+      ],
+      [
+       "Logical Reasoning",
+       2
+      ],
+      [
+       "Profit, Loss and Interest",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2024-csat.html"
     },
     {
      "id": "pyq-2024-gs1",
