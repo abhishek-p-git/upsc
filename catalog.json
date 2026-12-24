@@ -1,6 +1,6 @@
 {
- "total": 5398,
- "hindi": 5398,
+ "total": 5478,
+ "hindi": 5478,
  "folders": [
   {
    "folder": "other-questions",
@@ -1083,6 +1083,79 @@
       ]
      ],
      "file": "pyq-papers/pyq-2018-gs1.html"
+    },
+    {
+     "id": "pyq-2019-csat",
+     "title": "UPSC Prelims 2019: CSAT (Paper II)",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2019: CSAT (प्रश्नपत्र II)",
+     "desc": "The real paper of 2 June 2019, Series A, with answers from UPSC's final key. No question was dropped. This paper is qualifying: you need 33%, which is 66 out of 200.",
+     "desc_hi": "2 जून 2019 का असली प्रश्नपत्र, Series A, UPSC की अंतिम कुंजी के उत्तरों के साथ। कोई प्रश्न नहीं हटाया गया। यह प्रश्नपत्र केवल अर्हक है: 33%, यानी 200 में से 66 अंक चाहिए।",
+     "n": 80,
+     "n_hi": 80,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Reading Comprehension",
+       30
+      ],
+      [
+       "Logical Reasoning",
+       11
+      ],
+      [
+       "Number System",
+       7
+      ],
+      [
+       "Percentage, Ratio and Average",
+       6
+      ],
+      [
+       "Algebra and Inequalities",
+       5
+      ],
+      [
+       "Clocks and Calendars",
+       4
+      ],
+      [
+       "Counting and Probability",
+       4
+      ],
+      [
+       "Sequences and Series",
+       3
+      ],
+      [
+       "Coding and Decoding",
+       3
+      ],
+      [
+       "Direction Sense",
+       2
+      ],
+      [
+       "Geometry and Mensuration",
+       1
+      ],
+      [
+       "Time, Work and Speed",
+       1
+      ],
+      [
+       "Profit, Loss and Interest",
+       1
+      ],
+      [
+       "Data Sufficiency",
+       1
+      ],
+      [
+       "Blood Relations",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2019-csat.html"
     },
     {
      "id": "pyq-2019-gs1",
