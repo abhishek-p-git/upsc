@@ -4968,7 +4968,128 @@
      1203
     ]
    ],
-   "detail": null
+   "detail": {
+    "file": "detail/geography-india.html",
+    "title": "Geography of India in detail: 11 chapters",
+    "title_hi": "भारत का भूगोल विस्तार से: 11 अध्याय",
+    "desc": "Location and borders, the Himalaya and plains, the Peninsula and coasts, rivers, lakes and dams, the monsoon, soils and forests, farming, minerals, energy, industry, transport and people, with every question UPSC asked on these from 2017 to 2026 placed after its chapter.",
+    "desc_hi": "स्थिति और सीमाएँ, हिमालय और मैदान, प्रायद्वीप और तट, नदियाँ, झीलें और बाँध, मानसून, मिट्टी और वन, खेती, खनिज, ऊर्जा, उद्योग, परिवहन और लोग; 2017 से 2026 तक इन पर UPSC का हर प्रश्न अपने अध्याय के बाद।",
+    "short": "Geography of India",
+    "short_hi": "भारत का भूगोल",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "Location, States and borders",
+      "title_hi": "स्थिति, राज्य और सीमाएँ",
+      "sec": 0,
+      "quiz": "detail/geography-india-ch01.html",
+      "qid": "geography-india-ch01",
+      "nq": 3,
+      "m": 15
+     },
+     {
+      "n": 2,
+      "title": "The Himalaya and the northern plains",
+      "title_hi": "हिमालय और उत्तरी मैदान",
+      "sec": 1,
+      "quiz": "detail/geography-india-ch02.html",
+      "qid": "geography-india-ch02",
+      "nq": 3,
+      "m": 15
+     },
+     {
+      "n": 3,
+      "title": "The Peninsula, the coasts and the islands",
+      "title_hi": "प्रायद्वीप, तट और द्वीप",
+      "sec": 2,
+      "quiz": "detail/geography-india-ch03.html",
+      "qid": "geography-india-ch03",
+      "nq": 4,
+      "m": 15
+     },
+     {
+      "n": 4,
+      "title": "The Himalayan rivers",
+      "title_hi": "हिमालय की नदियाँ",
+      "sec": 3,
+      "quiz": "detail/geography-india-ch04.html",
+      "qid": "geography-india-ch04",
+      "nq": 6,
+      "m": 15
+     },
+     {
+      "n": 5,
+      "title": "The rivers of the Peninsula",
+      "title_hi": "प्रायद्वीप की नदियाँ",
+      "sec": 4,
+      "quiz": "detail/geography-india-ch05.html",
+      "qid": "geography-india-ch05",
+      "nq": 4,
+      "m": 15
+     },
+     {
+      "n": 6,
+      "title": "Lakes, dams and groundwater",
+      "title_hi": "झीलें, बाँध और भूजल",
+      "sec": 5,
+      "quiz": "detail/geography-india-ch06.html",
+      "qid": "geography-india-ch06",
+      "nq": 7,
+      "m": 15
+     },
+     {
+      "n": 7,
+      "title": "The monsoon and climate",
+      "title_hi": "मानसून और जलवायु",
+      "sec": 6,
+      "quiz": "detail/geography-india-ch07.html",
+      "qid": "geography-india-ch07",
+      "nq": 4,
+      "m": 15
+     },
+     {
+      "n": 8,
+      "title": "Soils, forests and saving water",
+      "title_hi": "मिट्टी, वन और पानी की बचत",
+      "sec": 7,
+      "quiz": "detail/geography-india-ch08.html",
+      "qid": "geography-india-ch08",
+      "nq": 3,
+      "m": 15
+     },
+     {
+      "n": 9,
+      "title": "Farming",
+      "title_hi": "खेती",
+      "sec": 8,
+      "quiz": "detail/geography-india-ch09.html",
+      "qid": "geography-india-ch09",
+      "nq": 7,
+      "m": 15
+     },
+     {
+      "n": 10,
+      "title": "Minerals",
+      "title_hi": "खनिज",
+      "sec": 9,
+      "quiz": "detail/geography-india-ch10.html",
+      "qid": "geography-india-ch10",
+      "nq": 5,
+      "m": 15
+     },
+     {
+      "n": 11,
+      "title": "Energy, industry, transport and people",
+      "title_hi": "ऊर्जा, उद्योग, परिवहन और लोग",
+      "sec": 10,
+      "quiz": "detail/geography-india-ch11.html",
+      "qid": "geography-india-ch11",
+      "nq": 1,
+      "m": 15
+     }
+    ],
+    "n_q": 47
+   }
   },
   {
    "id": "economy",
