@@ -5735,14 +5735,175 @@
    "parts": [
     [
      0,
-     1363
+     1393
     ],
     [
      6,
      370
     ]
    ],
-   "detail": null
+   "detail": {
+    "file": "detail/science-tech.html",
+    "title": "Science and Technology in detail: 15 chapters",
+    "title_hi": "विज्ञान और प्रौद्योगिकी विस्तार से: 15 अध्याय",
+    "desc": "Space, the universe, everyday physics and chemistry, nuclear and clean energy, cells, plants and animals, genes, diseases and vaccines, computers and AI, blockchain and data, new technologies, defence technology and India's science missions, with every UPSC question on them from 2017 to 2026 after its chapter.",
+    "desc_hi": "अंतरिक्ष, ब्रह्मांड, रोज़मर्रा की भौतिकी और रसायन, परमाणु और स्वच्छ ऊर्जा, कोशिका, पौधे और जीव, जीन, रोग और टीके, कंप्यूटर और AI, ब्लॉकचेन और डेटा, नई तकनीकें, रक्षा प्रौद्योगिकी और भारत के विज्ञान मिशन; 2017 से 2026 तक इन पर UPSC का हर प्रश्न अपने अध्याय के बाद।",
+    "short": "Science and Technology",
+    "short_hi": "विज्ञान और प्रौद्योगिकी",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "Space: orbits, rockets, satellites and India's missions",
+      "title_hi": "अंतरिक्ष: कक्षाएँ, रॉकेट, उपग्रह और भारत के मिशन",
+      "sec": 0,
+      "quiz": "detail/science-tech-ch01.html",
+      "qid": "science-tech-ch01",
+      "nq": 9,
+      "m": 15
+     },
+     {
+      "n": 2,
+      "title": "The universe",
+      "title_hi": "ब्रह्मांड",
+      "sec": 1,
+      "quiz": "detail/science-tech-ch02.html",
+      "qid": "science-tech-ch02",
+      "nq": 9,
+      "m": 10
+     },
+     {
+      "n": 3,
+      "title": "Everyday physics and the devices around us",
+      "title_hi": "रोज़मर्रा की भौतिकी और आसपास के यंत्र",
+      "sec": 2,
+      "quiz": "detail/science-tech-ch03.html",
+      "qid": "science-tech-ch03",
+      "nq": 8,
+      "m": 10
+     },
+     {
+      "n": 4,
+      "title": "Chemistry in daily life",
+      "title_hi": "रोज़मर्रा का रसायन",
+      "sec": 3,
+      "quiz": "detail/science-tech-ch04.html",
+      "qid": "science-tech-ch04",
+      "nq": 8,
+      "m": 10
+     },
+     {
+      "n": 5,
+      "title": "Nuclear energy",
+      "title_hi": "परमाणु ऊर्जा",
+      "sec": 4,
+      "quiz": "detail/science-tech-ch05.html",
+      "qid": "science-tech-ch05",
+      "nq": 2,
+      "m": 10
+     },
+     {
+      "n": 6,
+      "title": "Clean energy, hydrogen, batteries and vehicles",
+      "title_hi": "स्वच्छ ऊर्जा, हाइड्रोजन, बैटरी और वाहन",
+      "sec": 5,
+      "quiz": "detail/science-tech-ch06.html",
+      "qid": "science-tech-ch06",
+      "nq": 13,
+      "m": 10
+     },
+     {
+      "n": 7,
+      "title": "Cells, microbes and the human body",
+      "title_hi": "कोशिका, सूक्ष्मजीव और मानव शरीर",
+      "sec": 6,
+      "quiz": "detail/science-tech-ch07.html",
+      "qid": "science-tech-ch07",
+      "nq": 10,
+      "m": 10
+     },
+     {
+      "n": 8,
+      "title": "Plants and animals",
+      "title_hi": "पौधे और जीव-जंतु",
+      "sec": 7,
+      "quiz": "detail/science-tech-ch08.html",
+      "qid": "science-tech-ch08",
+      "nq": 12,
+      "m": 10
+     },
+     {
+      "n": 9,
+      "title": "Genes and gene technology",
+      "title_hi": "जीन और जीन प्रौद्योगिकी",
+      "sec": 8,
+      "quiz": "detail/science-tech-ch09.html",
+      "qid": "science-tech-ch09",
+      "nq": 15,
+      "m": 10
+     },
+     {
+      "n": 10,
+      "title": "Diseases, vaccines and medicines",
+      "title_hi": "रोग, टीके और दवाएँ",
+      "sec": 9,
+      "quiz": "detail/science-tech-ch10.html",
+      "qid": "science-tech-ch10",
+      "nq": 9,
+      "m": 10
+     },
+     {
+      "n": 11,
+      "title": "Computers, artificial intelligence, chips and quantum",
+      "title_hi": "कंप्यूटर, कृत्रिम बुद्धिमत्ता, चिप और क्वांटम",
+      "sec": 10,
+      "quiz": "detail/science-tech-ch11.html",
+      "qid": "science-tech-ch11",
+      "nq": 9,
+      "m": 10
+     },
+     {
+      "n": 12,
+      "title": "Blockchain, digital identity and data laws",
+      "title_hi": "ब्लॉकचेन, डिजिटल पहचान और डेटा क़ानून",
+      "sec": 11,
+      "quiz": "detail/science-tech-ch12.html",
+      "qid": "science-tech-ch12",
+      "nq": 10,
+      "m": 10
+     },
+     {
+      "n": 13,
+      "title": "New technologies in daily use",
+      "title_hi": "रोज़मर्रा में नई तकनीकें",
+      "sec": 12,
+      "quiz": "detail/science-tech-ch13.html",
+      "qid": "science-tech-ch13",
+      "nq": 12,
+      "m": 10
+     },
+     {
+      "n": 14,
+      "title": "Defence technology",
+      "title_hi": "रक्षा प्रौद्योगिकी",
+      "sec": 13,
+      "quiz": "detail/science-tech-ch14.html",
+      "qid": "science-tech-ch14",
+      "nq": 10,
+      "m": 10
+     },
+     {
+      "n": 15,
+      "title": "India's science missions, bodies and prizes",
+      "title_hi": "भारत के विज्ञान मिशन, संस्थाएँ और पुरस्कार",
+      "sec": 14,
+      "quiz": "detail/science-tech-ch15.html",
+      "qid": "science-tech-ch15",
+      "nq": 2,
+      "m": 10
+     }
+    ],
+    "n_q": 138
+   }
   },
   {
    "id": "ca-revision",

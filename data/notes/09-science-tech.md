@@ -64,14 +64,14 @@ Stage 1: PHWRs burn natural uranium and produce plutonium > Stage 2: Fast breede
 
 - Milestones: **polio-free** certification 2014 (last case January 2011); maternal and neonatal tetanus eliminated 2015; **trachoma** eliminated as a public health problem (WHO, 2024).
 - Programmes: **Mission Indradhanush** (2014, full immunisation), **U-WIN** (digital vaccine registry), **Ayushman Bharat PM-JAY** (₹5 lakh per family a year; extended to everyone aged 70 and above in 2024), **Ayushman Arogya Mandir** (renamed health and wellness centres), **ABDM** (ABHA health ID), National TB Elimination Programme.
-- Indigenous vaccines: **Covaxin** (Bharat Biotech), **Rotavac** (rotavirus), **Cervavac** (Serum Institute's HPV vaccine, 2022).
+- Indigenous vaccines: **Covaxin** (Bharat Biotech), **Rotavac** (rotavirus), **Cervavac** (Serum Institute's HPV vaccine, 2022). A national **HPV vaccination drive** for girls aged 14 began on 28 February 2026.
 - **Antimicrobial resistance**: bacteria survive the drugs meant to kill them; driven by overuse and misuse of antibiotics; the "Red Line" campaign asks people to avoid antibiotics marked with a red line unless prescribed.
 
 ## Defence technology
 
 - **IGMDP** (1983, led by A.P.J. Abdul Kalam): Prithvi, Agni, Trishul, Akash and Nag.
 - **Agni-V**: range above 5,000 km; first MIRV test (several warheads, separate targets) in March 2024 under Mission Divyastra. **BrahMos**: India–Russia supersonic cruise missile (named after the Brahmaputra and Moskva), exported to the Philippines.
-- Nuclear doctrine (2003): **no first use** and credible minimum deterrence. The sea leg of the triad: **INS Arihant** and **INS Arighaat** (SSBNs).
+- Nuclear doctrine (2003): **no first use** and credible minimum deterrence. The sea leg of the triad: **INS Arihant** (2016), **INS Arighaat** (2024) and **INS Aridhaman** (April 2026), all SSBNs.
 - **INS Vikrant**: first indigenous aircraft carrier, commissioned September 2022. Aircraft: Tejas light combat aircraft, Prachand light combat helicopter; AMCA is the planned fifth-generation fighter.
 - **Operation Sindoor** (7 May 2025): strikes on terror sites in Pakistan and PoK after the Pahalgam attack. **Mission Sudarshan Chakra** (announced 15 August 2025): an indigenous, multi-layered air and missile defence shield by 2035. The IAF already calls its S-400 system "Sudarshan Chakra".
 
@@ -81,7 +81,7 @@ Stage 1: PHWRs burn natural uranium and produce plutonium > Stage 2: Fast breede
 |---|---|---|
 | National Quantum Mission | 2023; about ₹6,004 crore to 2030-31 | Quantum computers with 50–1,000 physical qubits; secure quantum communication; four thematic hubs |
 | IndiaAI Mission | 2024; about ₹10,372 crore | Shared GPU compute, Indian foundation models, datasets platform (AIKosh), safe and trusted AI |
-| India Semiconductor Mission | 2021; ₹76,000 crore | Fabs and assembly plants (Micron at Sanand, Tata at Dholera); ISRO's Vikram 3201 space-grade processor (2025) |
+| India Semiconductor Mission | 2021; ₹76,000 crore | Assembly and test plants at Sanand (Micron, working since February 2026); first large fab being built at Dholera (Tata); ISRO's Vikram 3201 space-grade processor (2025) |
 | National Supercomputing Mission | 2015 | PARAM series built by C-DAC; PARAM Rudra (2024) |
 
 - Laws: **IT Act, 2000** (CERT-In handles cyber incidents; NCIIPC protects critical information infrastructure); **Telecommunications Act, 2023** (replaced the 1885 Telegraph Act); **DPDP Act, 2023**, with rules notified in November 2025 and phased in over 18 months, setting up the Data Protection Board.

@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UPSC questions on chapter 6: Clean energy, hydrogen, batteries and vehicles</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"science-tech-ch06","title":"UPSC questions on chapter 6: Clean energy, hydrogen, batteries and vehicles","title_hi":"अध्याय 6 पर UPSC के प्रश्न: स्वच्छ ऊर्जा, हाइड्रोजन, बैटरी और वाहन","desc":"13 real questions from the Prelims papers of 2017 to 2026. They are also in the year-wise papers.","desc_hi":"2017 से 2026 के प्रारंभिक परीक्षा प्रश्नपत्रों के 13 असली प्रश्न। ये वर्षवार प्रश्नपत्रों में भी हैं।","subject":"Science & Technology","back":"science-tech.html#s5","chapter":1,"home":"../index.html","minutes":16,"questions":[{"t":"Energy","q":"It is possible to produce algae based biofuels, but what is/are the likely limitation(s) of developing countries in promoting this industry?\n1. Production of algae based biofuels is possible in seas only and not on continents.\n2. Setting up and engineering the algae based biofuel production requires high level of expertise/technology until the construction is completed.\n3. Economically viable production necessitates the setting up of large scale facilities which may raise ecological and social concerns.\nSelect the correct answer using the code given below:","o":["1 and 2 only","2 and 3 only","3 only","1, 2 and 3"],"a":1,"ex":"1 is wrong: algae grow in ponds and tanks on land, even in waste water.\n2 is right: building the system needs special skill.\n3 is right: only very big plants bring the cost down, and they need a lot of land and water.\nBiofuel from algae is called third generation. The first generation uses food crops, and the second uses crop waste.","w":["Wrong: statement 1 is wrong.","Correct: both are real limits.","Wrong: statement 2 is also right.","Wrong: algae can be grown on land."],"id":"pyq-2017-gs1-022","h":{"t":"ऊर्जा","q":"शैवाल आधारित जैव-ईंधनों का उत्पादन संभव है लेकिन इस उद्योग के संवर्धन में विकासशील देशों की क्या संभावित सीमा/सीमाएँ है/हैं?\n1. शैवाल आधारित जैव-ईंधनों का उत्पादन केवल समुद्रों में ही संभव है, महाद्वीपों पर नहीं।\n2. शैवाल आधारित जैव-ईंधन उत्पादन को स्थापित करने और इंजीनियरी करने हेतु निर्माण पूरा होने तक उच्च स्तरीय विशेषज्ञता/प्रौद्योगिकी की ज़रूरत होती है।\n3. आर्थिक रूप से व्यवहार्य उत्पादन के लिए बड़े पैमाने पर सुविधाओं की स्थापना की आवश्यकता होती है जिससे पारिस्थितिक एवं सामाजिक सरोकार उत्पन्न हो सकते हैं।\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:","o":["केवल 1 और 2","केवल 2 और 3","केवल 3","1, 2 और 3"],"ex":"1 गलत है: शैवाल ज़मीन पर तालाबों और टैंकों में, यहाँ तक कि गंदे पानी में भी उगते हैं।\n2 सही है: ऐसी व्यवस्था बनाने में विशेष कौशल चाहिए।\n3 सही है: बहुत बड़े संयंत्र ही लागत घटाते हैं, और उन्हें बहुत ज़मीन और पानी चाहिए।\nशैवाल से बने जैव-ईंधन को तीसरी पीढ़ी का कहते हैं। पहली पीढ़ी खाद्य फ़सलों से और दूसरी फ़सल के कचरे से बनती है।","w":["गलत: कथन 1 गलत है।","सही: दोनों असली सीमाएँ हैं।","गलत: कथन 2 भी सही है।","गलत: शैवाल ज़मीन पर भी उगाए जा सकते हैं।"]},"y":"2017"},{"t":"Energy","q":"In the context of proposals to the use of hydrogen-enriched CNG (H-CNG) as fuel for buses in public transport, consider the following statements:\n1. The main advantage of the use of H-CNG is the elimination of carbon monoxide emissions.\n2. H-CNG as fuel reduces carbon dioxide and hydrocarbon emissions.\n3. Hydrogen up to one-fifth by volume can be blended with CNG as fuel for buses.\n4. H-CNG makes the fuel less expensive than CNG.\nWhich of the statements given above is/are correct?","o":["1 only","2 and 3 only","4 only","1, 2, 3 and 4"],"a":1,"ex":"Statements 2 and 3 are correct: about 18–20% hydrogen by volume is blended, and carbon dioxide and hydrocarbon emissions fall. Statement 1 is wrong because carbon monoxide is cut, not eliminated. Statement 4 is wrong because hydrogen makes the fuel costlier.","w":["Wrong: carbon monoxide is reduced, not eliminated.","Correct: emissions fall and up to one-fifth hydrogen can be mixed.","Wrong: H-CNG costs more than CNG.","Wrong: statements 1 and 4 are wrong."],"id":"pyq-2019-gs1-043","h":{"t":"ऊर्जा","q":"सार्वजनिक परिवहन में बसों के लिए ईंधन के रूप में हाइड्रोजन संवर्धित CNG (H-CNG) का इस्तेमाल करने के प्रस्तावों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. H-CNG के इस्तेमाल का मुख्य लाभ कार्बन मोनोक्साइड के उत्सर्जनों का विलोपन है।\n2. ईंधन के रूप में H-CNG कार्बन डाइऑक्साइड और हाइड्रोकार्बन उत्सर्जनों को कम करती है।\n3. बसों के लिए ईंधन के रूप में CNG के साथ हाइड्रोजन को आयतन के आधार पर पाँचवें हिस्से तक मिलाया जा सकता है।\n4. CNG की अपेक्षा H-CNG ईंधन को कम ख़र्चीला बनाती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 2 और 3","केवल 4","1, 2, 3 और 4"],"ex":"कथन 2 और 3 सही हैं: आयतन में लगभग 18–20% हाइड्रोजन मिलाई जाती है, और कार्बन डाइऑक्साइड व हाइड्रोकार्बन का उत्सर्जन घटता है। कथन 1 गलत है, क्योंकि कार्बन मोनोक्साइड घटती है, ख़त्म नहीं होती। कथन 4 गलत है, क्योंकि हाइड्रोजन से ईंधन महँगा होता है।","w":["गलत: कार्बन मोनोक्साइड घटती है, ख़त्म नहीं होती।","सही: उत्सर्जन घटता है और पाँचवें हिस्से तक हाइड्रोजन मिल सकती है।","गलत: H-CNG, CNG से महँगी है।","गलत: कथन 1 और 4 गलत हैं।"]},"y":"2019"},{"t":"Energy","q":"With reference to solar water pumps, consider the following statements:\n1. Solar power can be used for running surface pumps and not for submersible pumps.\n2. Solar power can be used for running centrifugal pumps and not the ones with piston.\nWhich of the statements given above is/are correct?","o":["1 only","2 only","Both 1 and 2","Neither 1 nor 2"],"a":3,"ex":"Both are wrong. Solar panels only give electricity, and it can run any kind of pump. Surface pumps suit shallow water, and submersible pumps suit deep wells.\nPM-KUSUM (2019) helps farmers to get solar pumps, to run grid pumps on solar power and to sell power from small solar plants.\nTip: \"can be used for A and not for B\" is often a false limit.","w":["Wrong: submersible pumps can also run on it.","Wrong: piston pumps can also run on it.","Wrong: both are wrong.","Correct: neither is right."],"id":"pyq-2020-gs1-088","h":{"t":"ऊर्जा","q":"सौर जल पंपों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. सौर ऊर्जा का प्रयोग पृष्ठीय पंपों को चलाने के लिए हो सकता है और निमज्जनी (submersible) पंपों के लिए नहीं।\n2. सौर ऊर्जा का प्रयोग अपकेन्द्री पंपों को चलाने के लिए हो सकता है और पिस्टन वालों के लिए नहीं।\nउपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?","o":["केवल 1","केवल 2","1 और 2 दोनों","न तो 1, न ही 2"],"ex":"दोनों गलत हैं। सौर पैनल केवल बिजली देते हैं, और उससे किसी भी तरह का पंप चल सकता है। पृष्ठीय पंप कम गहरे पानी के लिए ठीक हैं और निमज्जनी पंप गहरे कुओं के लिए।\nPM-कुसुम (2019) किसानों को सौर पंप लेने, ग्रिड के पंप सौर ऊर्जा से चलाने और छोटे सौर संयंत्रों की बिजली बेचने में मदद करती है।\nसुझाव: \"A के लिए हो सकता है और B के लिए नहीं\" प्रायः झूठी सीमा होती है।","w":["गलत: निमज्जनी पंप भी इससे चल सकते हैं।","गलत: पिस्टन पंप भी इससे चल सकते हैं।","गलत: दोनों गलत हैं।","सही: दोनों में से कोई सही नहीं है।"]},"y":"2020"},{"t":"Energy","q":"Consider the following statements:\n1. Gujarat has the largest solar park in India.\n2. Kerala has a fully solar powered International Airport.\n3. Goa has the largest floating solar photovoltaic project in India.\nWhich of the statements given above is/are correct?","o":["1 and 2","2 only","1 and 3","3 only"],"a":1,"ex":"2 is right: Cochin airport became the world's first fully solar-powered airport in 2015.\n1 was wrong in 2022: Bhadla in Rajasthan (2,245 MW) was the largest.\n3 is wrong: the large floating plants are elsewhere, such as Ramagundam (Telangana) and Omkareshwar (Madhya Pradesh).\nUpdate: the Khavda park in Gujarat, planned for 30 GW of solar and wind power, had 9.4 GW running by March 2026, so statement 1 would need a fresh look today.","w":["Wrong: Bhadla in Rajasthan was the largest in 2022.","Correct: only statement 2 was right.","Wrong: both 1 and 3 were wrong.","Wrong: Goa has no such project."],"id":"pyq-2022-gs1-084","h":{"t":"ऊर्जा","q":"निम्नलिखित कथनों पर विचार कीजिए:\n1. गुजरात में भारत का विशालतम सौर पार्क है।\n2. केरल में पूर्णतः सौर शक्तिकृत अंतर्राष्ट्रीय हवाई अड्डा है।\n3. गोआ में भारत की विशालतम तैरती हुई सौर प्रकाश-वोल्टीय परियोजना है।\nउपर्युक्त कथनों में कौन-सा/से सही है/हैं?","o":["1 और 2","केवल 2","1 और 3","केवल 3"],"ex":"2 सही है: कोचीन हवाई अड्डा 2015 में पूरी तरह सौर ऊर्जा से चलने वाला दुनिया का पहला हवाई अड्डा बना।\n1 2022 में गलत था: तब सबसे बड़ा राजस्थान का भादला (2,245 MW) था।\n3 गलत है: बड़े तैरते संयंत्र दूसरी जगहों पर हैं, जैसे रामागुंडम (तेलंगाना) और ओंकारेश्वर (मध्य प्रदेश)।\nअपडेट: गुजरात के खावड़ा पार्क में 30 GW सौर और पवन ऊर्जा की योजना है और मार्च 2026 तक 9.4 GW चालू थी, इसलिए आज कथन 1 को नए सिरे से देखना होगा।","w":["गलत: 2022 में राजस्थान का भादला सबसे बड़ा था।","सही: केवल कथन 2 सही था।","गलत: 1 और 3 दोनों गलत थे।","गलत: गोआ में ऐसी परियोजना नहीं है।"]},"y":"2022"},{"t":"Energy","q":"With reference to green hydrogen, consider the following statements:\n1. It can be used directly as a fuel for internal combustion.\n2. It can be blended with natural gas and used as fuel for heat or power generation.\n3. It can be used in the hydrogen fuel cell to run vehicles.\nHow many of the above statements are correct?","o":["Only one","Only two","All three","None"],"a":2,"ex":"All three are right. Hydrogen can be burnt in an engine, mixed with natural gas, or used in a fuel cell, which makes electricity and gives out only water.\nIt is \"green\" when made by splitting water with renewable power. Grey hydrogen comes from natural gas, and blue is grey with its carbon dioxide captured.\nThe National Green Hydrogen Mission (2023) aims at 5 million tonnes a year by 2030.","w":["Wrong: all three are right.","Wrong: all three are right.","Correct: engine, gas blend and fuel cell.","Wrong: all three are right."],"id":"pyq-2023-gs1-060","h":{"t":"ऊर्जा","q":"हरित हाइड्रोजन के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे आंतरिक दहन के लिए ईंधन के रूप में सीधे इस्तेमाल किया जा सकता है।\n2. इसे प्राकृतिक गैस के साथ मिलाकर ताप या शक्ति जनन के लिए ईंधन के रूप में इस्तेमाल किया जा सकता है।\n3. इसे वाहन चालन के लिए हाइड्रोजन ईंधन प्रकोष्ठ में इस्तेमाल किया जा सकता है।\nउपर्युक्त में से कितने कथन सही हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"तीनों सही हैं। हाइड्रोजन को इंजन में जलाया जा सकता है, प्राकृतिक गैस में मिलाया जा सकता है, या ईंधन सेल में लगाया जा सकता है, जो बिजली बनाता है और केवल पानी छोड़ता है।\nनवीकरणीय बिजली से पानी को तोड़कर बने हाइड्रोजन को \"हरित\" कहते हैं। ग्रे हाइड्रोजन प्राकृतिक गैस से बनता है, और ब्लू वही है पर उसकी कार्बन डाइऑक्साइड पकड़ ली जाती है।\nराष्ट्रीय हरित हाइड्रोजन मिशन (2023) का लक्ष्य 2030 तक सालाना 5 मिलियन (50 लाख) टन है।","w":["गलत: तीनों सही हैं।","गलत: तीनों सही हैं।","सही: इंजन, गैस मिश्रण और ईंधन सेल।","गलत: तीनों सही हैं।"]},"y":"2023"},{"t":"Energy","q":"Consider the following heavy industries:\n1. Fertilizer plants\n2. Oil refineries\n3. Steel plants\nGreen hydrogen is expected to play a significant role in decarbonizing how many of the above industries?","o":["Only one","Only two","All three","None"],"a":2,"ex":"All three. Fertilizer plants need hydrogen to make ammonia, refineries use it to take sulphur out of fuel, and steel plants can use it in place of coal to turn iron ore into iron.\nToday almost all of this hydrogen is made from natural gas or coal. These sectors are called \"hard to abate\" because electricity alone cannot clean them.","w":["Wrong: all three can use it.","Wrong: all three can use it.","Correct: ammonia, fuel cleaning and iron making.","Wrong: all three can use it."],"id":"pyq-2023-gs1-099","h":{"t":"ऊर्जा","q":"निम्नलिखित भारी उद्योगों पर विचार कीजिए:\n1. उर्वरक संयंत्र\n2. तेलशोधक कारखाने\n3. इस्पात संयंत्र\nउपर्युक्त में से कितने उद्योगों के विकार्बनन में हरित हाइड्रोजन की महत्त्वपूर्ण भूमिका होने की अपेक्षा है?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"तीनों में। उर्वरक संयंत्रों को अमोनिया बनाने के लिए हाइड्रोजन चाहिए, तेलशोधक कारखाने इससे ईंधन का सल्फर निकालते हैं, और इस्पात संयंत्र लौह अयस्क से लोहा बनाने में कोयले की जगह इसका उपयोग कर सकते हैं।\nआज लगभग सारा हाइड्रोजन प्राकृतिक गैस या कोयले से बनता है। इन क्षेत्रों को \"हार्ड टू अबेट\" कहते हैं, क्योंकि केवल बिजली से इन्हें स्वच्छ नहीं किया जा सकता।","w":["गलत: तीनों इसका उपयोग कर सकते हैं।","गलत: तीनों इसका उपयोग कर सकते हैं।","सही: अमोनिया, ईंधन की सफ़ाई और लोहा बनाना।","गलत: तीनों इसका उपयोग कर सकते हैं।"]},"y":"2023"},{"t":"Energy","q":"Consider the following:\n1. Battery storage\n2. Biomass generators\n3. Fuel cells\n4. Rooftop solar photovoltaic units\nHow many of the above are considered \"Distributed Energy Resources\"?","o":["Only one","Only two","Only three","All four"],"a":3,"ex":"Distributed energy resources are small units that make or store electricity close to where it is used, instead of at one large, distant power station. All four fit.\nThey cut losses on long power lines and keep some supply going when the main grid fails. PM Surya Ghar, the rooftop solar scheme, is an example of this approach.","w":["Wrong: all four qualify.","Wrong: all four qualify.","Wrong: all four qualify.","Correct: storage counts as well as generation."],"id":"pyq-2024-gs1-027","h":{"t":"ऊर्जा","q":"निम्नलिखित पर विचार कीजिए:\n1. बैटरी भंडारण\n2. बायोमास जेनरेटर\n3. ईंधन सेल\n4. रूफटॉप सौर प्रकाश-वोल्टीय यूनिट\nउपर्युक्त में से कितने “वितरित ऊर्जा संसाधन” माने जाते हैं?","o":["केवल एक","केवल दो","केवल तीन","सभी चार"],"ex":"वितरित ऊर्जा संसाधन छोटी इकाइयाँ हैं, जो बिजली वहीं बनाती या जमा करती हैं जहाँ उसकी ज़रूरत है, न कि दूर के किसी एक बड़े बिजलीघर में। चारों इसमें आते हैं।\nइनसे लंबी लाइनों में होने वाली हानि घटती है और मुख्य ग्रिड बंद होने पर भी कुछ आपूर्ति चलती रहती है। छत पर सौर ऊर्जा की योजना PM सूर्य घर इसी सोच का उदाहरण है।","w":["गलत: चारों इसमें आते हैं।","गलत: चारों इसमें आते हैं।","गलत: चारों इसमें आते हैं।","सही: उत्पादन के साथ भंडारण भी गिना जाता है।"]},"y":"2024"},{"t":"Electric vehicles and batteries","q":"Which one of the following is the exhaust pipe emission from Fuel Cell Electric Vehicles, powered by hydrogen?","o":["Hydrogen peroxide","Hydronium","Oxygen","Water vapour"],"a":3,"ex":"A fuel cell joins hydrogen with oxygen from the air to make electricity. The only by-products are water, which leaves as vapour, and heat.\nThe vehicle is clean only if the hydrogen is. Green hydrogen is made by splitting water with renewable power; grey hydrogen is made from natural gas and releases carbon dioxide.","w":["Wrong: hydrogen peroxide is not released.","Wrong: hydronium is an ion found in water, not an exhaust gas.","Wrong: oxygen is used up, not produced.","Correct: hydrogen plus oxygen gives water."],"id":"pyq-2024-gs1-037","h":{"t":"विद्युत वाहन और बैटरी","q":"निम्नलिखित में से कौन-सा हाइड्रोजन द्वारा चालित फ्यूल सेल इलेक्ट्रिक वाहनों से निकलने वाला निर्वातक नली उत्सर्जन है?","o":["हाइड्रोजन परऑक्साइड (परॉक्साइड)","हाइड्रोनियम","ऑक्सीजन","जल-वाष्प"],"ex":"ईंधन सेल हाइड्रोजन को हवा की ऑक्सीजन से मिलाकर बिजली बनाता है। इसके उपोत्पाद केवल पानी, जो वाष्प बनकर निकलता है, और ऊष्मा हैं।\nवाहन तभी स्वच्छ है जब हाइड्रोजन स्वच्छ हो। हरित हाइड्रोजन अक्षय बिजली से पानी को तोड़कर बनती है; ग्रे हाइड्रोजन प्राकृतिक गैस से बनती है और उसमें कार्बन डाइऑक्साइड निकलती है।","w":["गलत: हाइड्रोजन परऑक्साइड नहीं निकलता।","गलत: हाइड्रोनियम पानी में मिलने वाला आयन है, निकास गैस नहीं।","गलत: ऑक्सीजन खर्च होती है, बनती नहीं।","सही: हाइड्रोजन और ऑक्सीजन मिलकर पानी बनाते हैं।"]},"y":"2024"},{"t":"Energy","q":"Recently, the term \"pumped-storage hydropower\" is actually and appropriately discussed in the context of which one of the following?","o":["Irrigation of terraced crop fields","Lift irrigation of cereal crops","Long duration energy storage","Rainwater harvesting system"],"a":2,"ex":"The plant has two reservoirs at different heights. When power is plentiful, it pumps water up. When demand is high, the water runs down through turbines and makes electricity. It works like a giant water battery.\nIt helps balance solar and wind power, which rise and fall through the day.","w":["Wrong: it is not an irrigation method.","Wrong: it is not an irrigation method.","Correct: it stores energy as water held at a height.","Wrong: it does not collect rainwater for use."],"id":"pyq-2024-gs1-038","h":{"t":"ऊर्जा","q":"हाल ही में, “पंप्ड-स्टोरेज हाइड्रोपावर” शब्द की वास्तव में और समुचित रूप से निम्नलिखित में से किसके संदर्भ में चर्चा की गई है?","o":["सीढ़ीदार खेतों की सिंचाई","धान्य (अनाज) फ़सलों की उत्थान सिंचाई","दीर्घावधि ऊर्जा भंडारण","वर्षा-जल संचयन प्रणाली"],"ex":"इस संयंत्र में अलग-अलग ऊँचाई पर दो जलाशय होते हैं। बिजली ज़्यादा हो तो पानी ऊपर चढ़ाया जाता है। माँग बढ़ने पर वही पानी टरबाइनों से नीचे आता है और बिजली बनाता है। यह पानी की एक विशाल बैटरी जैसा है।\nयह सौर और पवन ऊर्जा को संतुलित करता है, जो दिन भर घटती-बढ़ती रहती हैं।","w":["गलत: यह सिंचाई का तरीका नहीं है।","गलत: यह सिंचाई का तरीका नहीं है।","सही: यह ऊर्जा को ऊँचाई पर रखे पानी के रूप में जमा करता है।","गलत: यह उपयोग के लिए वर्षा जल इकट्ठा नहीं करता।"]},"y":"2024"},{"t":"Energy","q":"Consider the following materials:\n1. Agricultural residues\n2. Corn grain\n3. Wastewater treatment sludge\n4. Wood mill waste\nWhich of the above can be used as feedstock for producing Sustainable Aviation Fuel?","o":["1 and 2 only","3 and 4 only","1, 2, 3 and 4","1, 3 and 4 only"],"a":2,"ex":"All four can. Corn is turned into ethanol and then into jet fuel. Crop waste, wood waste and sludge can be turned into gas or oil and refined. Used cooking oil is another common source.\nThis fuel can be mixed with normal jet fuel in existing aircraft and can cut lifetime emissions by up to about 80%.\nIndia aims to blend 1% in international flights from 2027 and 2% from 2028.","w":["Wrong: 3 and 4 also work.","Wrong: 1 and 2 also work.","Correct: all four are usable.","Wrong: corn grain also works, through ethanol."],"id":"pyq-2024-gs1-046","h":{"t":"ऊर्जा","q":"निम्नलिखित सामग्रियों पर विचार कीजिए:\n1. कृषि अवशिष्ट\n2. मक्का के दाने\n3. अपशिष्ट-जल शोधन अवपंक\n4. काष्ठ मिल अपशिष्ट\nउपर्युक्त में से किसका उपयोग संधारणीय विमानन ईंधन के उत्पादन के लिए फीडस्टॉक के रूप में किया जा सकता है?","o":["केवल 1 और 2","केवल 3 और 4","1, 2, 3 और 4","केवल 1, 3 और 4"],"ex":"चारों का उपयोग हो सकता है। मक्का से इथेनॉल और फिर विमान ईंधन बनता है। फ़सल के अवशेष, लकड़ी का कचरा और अवपंक (स्लज) गैस या तेल में बदलकर परिष्कृत किए जा सकते हैं। इस्तेमाल किया हुआ खाद्य तेल भी एक आम स्रोत है।\nयह ईंधन मौजूदा विमानों में सामान्य ईंधन के साथ मिलाया जा सकता है और पूरे जीवन-चक्र का उत्सर्जन लगभग 80% तक घटा सकता है।\nभारत का लक्ष्य अंतरराष्ट्रीय उड़ानों में 2027 से 1% और 2028 से 2% मिश्रण का है।","w":["गलत: 3 और 4 भी काम आते हैं।","गलत: 1 और 2 भी काम आते हैं।","सही: चारों उपयोगी हैं।","गलत: मक्का के दाने भी इथेनॉल के रास्ते काम आते हैं।"]},"y":"2024"},{"t":"Electric vehicles and batteries","q":"Consider the following types of vehicles:\nI. Full battery electric vehicles\nII. Hydrogen fuel cell vehicles\nIII. Fuel cell-electric hybrid vehicles\nHow many of the above are considered as alternative powertrain vehicles?","o":["Only one","Only two","All the three","None"],"a":2,"ex":"A powertrain is the set of parts that produces power and carries it to the wheels. Anything other than a plain petrol or diesel engine counts as an alternative powertrain, so all three qualify.\nA fuel cell makes electricity by combining hydrogen with oxygen and gives out only water.","w":["Wrong: all three qualify.","Wrong: all three qualify.","Correct: none depends on a petrol or diesel engine.","Wrong: all three qualify."],"id":"pyq-2025-gs1-041","h":{"t":"विद्युत वाहन और बैटरी","q":"निम्नलिखित प्रकार के वाहनों पर विचार कीजिए:\nI. पूर्ण बैटरी विद्युत वाहन\nII. हाइड्रोजन ईंधन सेल वाहन\nIII. ईंधन सेल-विद्युत हाइब्रिड वाहन\nउपर्युक्त में से कितने वैकल्पिक पॉवरट्रेन वाहन माने जाते हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"पॉवरट्रेन उन पुर्ज़ों का समूह है, जो शक्ति बनाते और पहियों तक पहुँचाते हैं। सामान्य पेट्रोल या डीज़ल इंजन के अलावा कोई भी व्यवस्था वैकल्पिक पॉवरट्रेन है, इसलिए तीनों इसमें आते हैं।\nईंधन सेल हाइड्रोजन को ऑक्सीजन से मिलाकर बिजली बनाता है और केवल पानी निकालता है।","w":["गलत: तीनों इसमें आते हैं।","गलत: तीनों इसमें आते हैं।","सही: कोई भी पेट्रोल या डीज़ल इंजन पर निर्भर नहीं है।","गलत: तीनों इसमें आते हैं।"]},"y":"2025"},{"t":"Electric vehicles and batteries","q":"In the context of electric vehicle batteries, consider the following elements:\nI. Cobalt\nII. Graphite\nIII. Lithium\nIV. Nickel\nHow many of the above usually make up battery cathodes?","o":["Only one","Only two","Only three","All the four"],"a":2,"ex":"Lithium, nickel and cobalt (with manganese) form the cathode of common lithium-ion batteries, such as NMC cells. Graphite is used for the anode.\nLithium iron phosphate (LFP) batteries avoid cobalt and nickel, which makes them cheaper and safer, though they store less energy for their weight.","w":["Wrong: three of these are cathode materials.","Wrong: three of these are cathode materials.","Correct: cobalt, lithium and nickel.","Wrong: graphite is the anode material."],"id":"pyq-2025-gs1-043","h":{"t":"विद्युत वाहन और बैटरी","q":"विद्युत वाहन बैटरियों के संदर्भ में, निम्नलिखित तत्त्वों पर विचार कीजिए:\nI. कोबाल्ट\nII. ग्रेफाइट\nIII. लिथियम\nIV. निकेल\nउपर्युक्त में से कितनों से सामान्यतया बैटरी के कैथोड बनते हैं?","o":["केवल एक","केवल दो","केवल तीन","सभी चार"],"ex":"लिथियम, निकेल और कोबाल्ट (मैंगनीज़ के साथ) NMC जैसी सामान्य लिथियम-आयन बैटरियों का कैथोड बनाते हैं। ग्रेफाइट एनोड में लगता है।\nलिथियम आयरन फॉस्फेट (LFP) बैटरियों में कोबाल्ट और निकेल नहीं होते, इसलिए वे सस्ती और अधिक सुरक्षित हैं, हालाँकि अपने भार के अनुपात में कम ऊर्जा रखती हैं।","w":["गलत: इनमें से तीन कैथोड सामग्री हैं।","गलत: इनमें से तीन कैथोड सामग्री हैं।","सही: कोबाल्ट, लिथियम और निकेल।","गलत: ग्रेफाइट एनोड की सामग्री है।"]},"y":"2025"},{"t":"Energy","q":"Which of the following statements with regard to Green Hydrogen is/are correct?\n1. It is decarbonized hydrogen obtained from natural gas reforming combined with carbon capture and storage (CCS).\n2. It is produced using electrolysis of water with electricity generated by renewable energy.\n3. National Green Hydrogen Mission of India aims for abatement of nearly 50 MMT of annual greenhouse gas emissions by 2030.\nSelect the answer using the code given below:","o":["1 only","2 and 3 only","2 only","1, 2 and 3"],"a":1,"ex":"1 incorrect: this describes blue hydrogen. Grey hydrogen is the same process without carbon capture.\n2 correct: green hydrogen comes from splitting water with renewable electricity. India's 2023 standard also accepts hydrogen made from biomass within an emission limit of 2 kg of CO2 equivalent per kg of hydrogen.\n3 correct: the Mission, approved in January 2023, targets at least 5 million tonnes of green hydrogen a year by 2030, about 125 GW of new renewable capacity and nearly 50 million tonnes of emissions avoided each year.","w":["Wrong: statement 1 describes blue hydrogen.","Correct: statements 2 and 3.","Wrong: statement 3 is also correct.","Wrong: statement 1 is false."],"id":"pyq-2026-gs1-045","h":{"t":"ऊर्जा","q":"हरित (ग्रीन) हाइड्रोजन के संबंध में, निम्नलिखित में से कौन-सा/कौन-से कथन सही है/हैं?\n1. यह विकार्बनीकृत (decarbonized) हाइड्रोजन है जो प्राकृतिक गैस के पुनरुत्पादन द्वारा प्राप्त होती है जिसमें कार्बन अभिग्रहण और संचयन (CCS) भी सम्मिलित है।\n2. नवीकरणीय ऊर्जा से जनित विद्युत का उपयोग करके जल के विद्युत-अपघटन द्वारा इसका उत्पादन किया जाता है।\n3. भारत के राष्ट्रीय हरित हाइड्रोजन मिशन का लक्ष्य, वर्ष 2030 तक वार्षिक ग्रीनहाउस गैस उत्सर्जन में लगभग 50 MMT की कमी लाना है।\nनीचे दिए गए कूट का प्रयोग कर उत्तर चुनिए:","o":["केवल 1","केवल 2 और 3","केवल 2","1, 2 और 3"],"ex":"1 गलत: यह ब्लू हाइड्रोजन का वर्णन है। कार्बन अभिग्रहण के बिना यही प्रक्रिया ग्रे हाइड्रोजन देती है।\n2 सही: हरित हाइड्रोजन नवीकरणीय बिजली से पानी को तोड़कर बनती है। भारत का 2023 का मानक जैवमात्रा (बायोमास) से बनी हाइड्रोजन को भी मानता है, यदि उत्सर्जन प्रति किग्रा हाइड्रोजन 2 किग्रा CO2 समतुल्य से अधिक न हो।\n3 सही: जनवरी 2023 में स्वीकृत मिशन का लक्ष्य 2030 तक प्रति वर्ष कम से कम 50 लाख टन हरित हाइड्रोजन, लगभग 125 GW नई नवीकरणीय क्षमता और प्रति वर्ष लगभग 5 करोड़ टन उत्सर्जन से बचना है।","w":["गलत: कथन 1 ब्लू हाइड्रोजन का वर्णन है।","सही: कथन 2 और 3।","गलत: कथन 3 भी सही है।","गलत: कथन 1 असत्य है।"]},"y":"2026"}]};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
+   it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
+window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function put(s, svg) { return esc(s).replace(/\s*\[fig\]\s*/, function () { return svg ? '<span class="fig">' + svg + '</span>' : '\n(चित्र ऊपर दिया गया है)\n'; }); }
+  var h = q.h || {};
+  if (lang === 'hi' && h.q) return put(h.q, h.g || q.g);
+  var en = put(q.q, q.g);
+  return lang === 'en' || !h.q ? en : en + '<div class="' + hiClass + '">' + put(h.q, '') + '</div>';
+};
+/* Spaced repetition, shared by the tests, Revision, Flashcards, the home page and the task board.
+   A wrong answer comes back after 1 day. Each time it is answered right when due, the gap grows to
+   3, 7 and then 21 days; one more right answer and it leaves the list.
+   List entry: {n: times wrong, d: last wrong (ms), t: test id, b: step 0-3, due: day it returns (ms, local midnight)}. */
+var SRS = window.SRS = (function () {
+  'use strict';
+  var GAPS = [1, 3, 7, 21], CARD_GAPS = [1, 3, 7, 21, 45];
+  function day(add, from) { var d = from == null ? new Date() : new Date(from); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + (add || 0)).getTime(); }
+  function due(w) { return w.due != null ? w.due : day(GAPS[0], w.d); }   // entries saved before this feature have no date
+  function isDue(w) { return due(w) <= Date.now(); }
+  function wrong(w, test) { return { n: ((w && w.n) || 0) + 1, d: Date.now(), t: test, b: 0, due: day(GAPS[0]) }; }
+  /* returns the updated entry, or null when the question has been learnt; answering early changes nothing */
+  function right(w) {
+    if (!isDue(w)) return w;
+    var b = (w.b || 0) + 1;
+    return b >= GAPS.length ? null : { n: w.n, d: w.d, t: w.t, b: b, due: day(GAPS[b]) };
+  }
+  function card(c, knew) { var b = knew ? Math.min((c ? c.b : 0) + 1, CARD_GAPS.length - 1) : 0; return { b: b, due: day(CARD_GAPS[b]) }; }
+  function dueIds(o) { return Object.keys(o || {}).filter(function (id) { return isDue(o[id]); }).sort(function (a, b) { return due(o[a]) - due(o[b]) || (o[b].n || 0) - (o[a].n || 0); }); }
+  function daysTo(w) { return Math.round((due(w) - day(0)) / 864e5); }
+  return { GAPS: GAPS, day: day, due: due, isDue: isDue, wrong: wrong, right: right, card: card, dueIds: dueIds, daysTo: daysTo };
+})();
+/* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
+   Usage: window.UPSC.start(TEST)
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mark,neg,qual,subject,questions:[{id,t,q,g,o:[4],a,ex,w:[4],h:{t,q,g,o,ex,w},s}]}   (g = figure as SVG, drawn at [fig] in q; see qtext.js)
+   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT). */
+(function () {
+  'use strict';
+  var L = 'abcd';
+  var app, T, st, tick, view = 'home', lastR = null, lastF = 'all';
+  var LANG = 'both';
+  function sv(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function ld(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function rm(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function fmt(sec) { sec = Math.max(0, Math.round(sec)); var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return (h ? h + ':' : '') + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function MK() { return T.mark || 2; }
+  function PEN() { return MK() * (T.neg != null ? T.neg : 1 / 3); }
+  function KEY() { return 'upsc:' + T.id; }
+  function HKEY() { return 'upsc-hist:' + T.id; }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function Q(i) { return T.questions[st.order[i]]; }
+  function save() { if (st && !st.done) { st.elapsed = elapsed(); sv(KEY(), st); } }
+  function elapsed() { return st.elapsed0 + (Date.now() - st.t0) / 1000; }
+
+  /* ---------- i18n ---------- */
+  var UI = {
+    all: ['← All tests', '← सभी टेस्ट'], chap: ['← The chapter', '← अध्याय'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
+    exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
+    mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
+    time: ['Time limit (minutes)', 'समय सीमा (मिनट)'], notimer: ['0 = no timer', '0 = कोई टाइमर नहीं'], order: ['Question order', 'प्रश्न क्रम'],
+    asset: ['As set', 'निर्धारित क्रम'], shuf: ['Shuffled', 'मिश्रित क्रम'], lang: ['Language', 'भाषा'], start: ['Start test', 'टेस्ट शुरू करें'],
+    resume: ['Resume saved attempt', 'सहेजा गया प्रयास जारी रखें'], answered: ['answered', 'उत्तरित'],
+    keys: ['Keys while testing: 1–4 or A–D to choose · → / N next · ← / P previous · M mark for review', 'कुंजियाँ: 1–4 या A–D उत्तर चुनें · → / N अगला · ← / P पिछला · M समीक्षा हेतु चिह्नित'],
+    prev: ['Your previous attempts', 'आपके पिछले प्रयास'], date: ['Date', 'तिथि'], score: ['Score', 'अंक'], correct: ['Correct', 'सही'], wrong: ['Wrong', 'गलत'],
+    skipped: ['Skipped', 'छोड़े'], timeT: ['Time', 'समय'], submit: ['Submit', 'जमा करें'], question: ['Question', 'प्रश्न'], of: ['of', '/'],
+    back: ['← Previous', '← पिछला'], clear: ['Clear', 'हटाएँ'], mfr: ['Mark for review', 'समीक्षा हेतु चिह्नित करें'], unmark: ['Unmark', 'चिह्न हटाएँ'],
+    next: ['Save & next →', 'सहेजें और आगे →'], saveL: ['Save', 'सहेजें'], pal: ['Question palette', 'प्रश्न पैलेट'], ans: ['Answered', 'उत्तरित'],
+    notans: ['Not answered', 'अनुत्तरित'], marked: ['Marked', 'चिह्नित'], notvis: ['Not visited', 'नहीं देखा'], subtest: ['Submit test', 'टेस्ट जमा करें'],
+    confirm: ['Submit the test?', 'क्या टेस्ट जमा करना है?'], after: ['After submission you will see your score and a full explanation for every option.', 'जमा करने के बाद आपको अंक और हर विकल्प की पूरी व्याख्या दिखेगी।'],
+    keep: ['Keep going', 'जारी रखें'], result: ['Result', 'परिणाम'], net: ['net score', 'शुद्ध अंक'], acc: ['accuracy', 'सटीकता'], taken: ['time taken', 'लिया गया समय'],
+    na: ['not attempted', 'अनुत्तरित'],
+    cut: ['For reference, the UPSC Prelims GS Paper I general-category cut-off has usually fallen between roughly 75 and 100 out of 200 in recent years. Aim for a net score of 110+ in practice to be safe.', 'संदर्भ के लिए: हाल के वर्षों में UPSC प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I का सामान्य वर्ग कट-ऑफ लगभग 75 से 100 (200 में से) के बीच रहा है। सुरक्षित रहने के लिए अभ्यास में 110+ शुद्ध अंक का लक्ष्य रखें।'],
+    tperf: ['Topic-wise performance', 'विषयवार प्रदर्शन'], topic: ['Topic', 'विषय'], qn: ['Qs', 'प्रश्न'], retake: ['Retake test', 'टेस्ट दोबारा दें'],
+    redo: ['Retake only wrong + skipped', 'केवल गलत + छोड़े गए दोबारा'], ae: ['Answers and explanations', 'उत्तर और व्याख्या'], allf: ['All', 'सभी'],
+    answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
+    yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
+    corr2: ['Correct', 'सही'], drop: ['Dropped by UPSC: not scored', 'UPSC द्वारा हटाया गया: अंक नहीं'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या'], home: ['Home', 'मुख पृष्ठ'],
+    qualT: ['Qualifying', 'अर्हक'], bm: ['Bookmark', 'बुकमार्क'], bmd: ['Bookmarked', 'बुकमार्क किया'],
+    qualcut: ['CSAT is qualifying: you need at least 66.67 out of 200 (33%). Aim for 100+ in practice so a tough paper cannot catch you out.', 'CSAT अर्हक है: 200 में से कम से कम 66.67 (33%) अंक चाहिए। अभ्यास में 100+ का लक्ष्य रखें ताकि कठिन प्रश्नपत्र में भी जोखिम न रहे।']
+  };
+  function lb(k) { var v = UI[k]; if (!v) return k; return LANG === 'en' ? v[0] : LANG === 'hi' ? v[1] : v[0] + ' / ' + v[1]; }
+  function hasHi(q) { return !!(q && q.h); }
+  /* bilingual text: en string, hi string; block=true puts Hindi on its own line */
+  function bi(en, hi, block) {
+    if (LANG === 'hi') return esc(hi || en);
+    if (LANG === 'en' || !hi) return esc(en);
+    return esc(en) + (block ? '<div class="hi">' + esc(hi) + '</div>' : ' <span class="hi-in">/ ' + esc(hi) + '</span>');
+  }
+  function H(q, f, i) { if (!q.h) return ''; return i == null ? q.h[f] : (q.h[f] || [])[i]; }
+  function langBar() {
+    return '<div class="langbar" role="group" aria-label="Language">' + [['en', 'EN'], ['hi', 'हिन्दी'], ['both', 'EN + हिं']].map(function (p) {
+      return '<button data-lang="' + p[0] + '"' + (LANG === p[0] ? ' class="on"' : '') + '>' + p[1] + '</button>'; }).join('') + '</div>';
+  }
+  function wireLang(root) {
+    (root || document).querySelectorAll('.langbar button').forEach(function (b) {
+      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); refresh(); };
+    });
+  }
+  function crumb() {
+    var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb(T.chapter ? 'chap' : 'all') + '</a>';
+    return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
+  }
+  function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
+  function bmGet() { return ld('upsc-bm') || {}; }
+  function bmBtn(q) { var on = !!bmGet()[q.id]; return '<button class="btn bmk' + (on ? ' on' : '') + '" data-bm="' + esc(q.id) + '" aria-pressed="' + on + '">' + (on ? '★ ' + lb('bmd') : '☆ ' + lb('bm')) + '</button>'; }
+  function wireBm(root) {
+    (root || document).querySelectorAll('[data-bm]').forEach(function (b) {
+      b.onclick = function () { var B = bmGet(), id = b.getAttribute('data-bm'); if (B[id]) delete B[id]; else B[id] = Date.now(); sv('upsc-bm', B); var on = !!B[id]; b.className = 'btn bmk' + (on ? ' on' : ''); b.setAttribute('aria-pressed', on); b.innerHTML = on ? '★ ' + lb('bmd') : '☆ ' + lb('bm'); };
+    });
+  }
+  function refresh() {
+    if (view === 'home') home();
+    else if (view === 'test') { renderTop(); renderQ(); renderPal(); }
+    else if (view === 'results') results(lastR, lastF);
+  }
+
+  /* ---------- home ---------- */
+  function home() {
+    setView('home'); clearInterval(tick); document.onkeydown = null;
+    var saved = ld(KEY()), hist = ld(HKEY()) || [];
+    // a saved attempt stores question positions, so it only fits the same list of questions
+    if (saved && saved.qids && saved.qids.join() !== T.questions.map(function (q) { return q.id; }).join()) saved = null;
+    var n = T.questions.length, topics = {}, topicsHi = {};
+    T.questions.forEach(function (q) { var g = grp(q); topics[g] = (topics[g] || 0) + 1; topicsHi[g] = grpHi(q) || topicsHi[g]; });
+    var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
+    var mins = T.minutes || Math.round(n * 1.2);
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + bi(T.title, T.title_hi, true) + '</h1>' + (T.desc ? '<p class="muted">' + bi(T.desc, T.desc_hi, true) + '</p>' : '') +
+      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + r2((n - T.questions.filter(function (q) { return q.x; }).length) * MK()) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div>' + (T.qual ? '<div class="stat"><b>' + T.qual + '</b>' + lb('qualT') + '</div>' : '') + '</div>' +
+      '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
+      '<h2>' + lb('settings') + '</h2>' +
+      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice">' + lb('prac') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + ': +' + MK() + ' / −' + r2(PEN()) + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
+      '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
+      '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">' + lb('start') + '</button>' + (saved && !saved.done ? '<button class="btn" id="resume">' + lb('resume') + ' (' + Object.keys(saved.ans).length + ' ' + lb('answered') + ')</button>' : '') + '</div>' +
+      '<p class="kbd" style="margin-top:14px">' + lb('keys') + '</p></div>';
+    if (hist.length) {
+      h += '<div class="card" style="margin-top:16px"><h2>' + lb('prev') + '</h2><table class="hist"><tr><th>' + lb('date') + '</th><th class="n">' + lb('score') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th class="n">' + lb('timeT') + '</th></tr>' +
+        hist.slice(-10).reverse().map(function (x) { return '<tr><td>' + esc(x.d) + '</td><td class="n"><b>' + x.s + '</b>/' + x.m + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td class="n">' + fmt(x.t) + '</td></tr>'; }).join('') + '</table></div>';
+    }
+    app.innerHTML = h + '</div>';
+    wireLang(app);
+    document.getElementById('go').onclick = function () {
+      var order = T.questions.map(function (_, i) { return i; });
+      if (document.getElementById('shuf').value === '1') shuffle(order);
+      st = { u: location.href, ti: T.title, th: T.title_hi, qids: T.questions.map(function (q) { return q.id; }), order: order, ans: {}, mk: {}, vis: {}, cur: 0, mode: document.getElementById('mode').value, neg: document.getElementById('neg').value === '1', limit: (+document.getElementById('mins').value || 0) * 60, elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var r = document.getElementById('resume');
+    if (r) r.onclick = function () { st = saved; st.elapsed0 = saved.elapsed || 0; st.t0 = Date.now(); test(); };
+    window.scrollTo(0, 0);
+  }
+
+  function counts() {
+    var a = 0, m = 0;
+    for (var i = 0; i < st.order.length; i++) { var id = st.order[i]; if (st.ans[id] != null) a++; if (st.mk[id]) m++; }
+    return { a: a, m: m, u: st.order.length - a };
+  }
+
+  /* ---------- test ---------- */
+  function test() {
+    setView('test'); clearInterval(tick);
+    app.innerHTML = '<div class="topbar" id="tb"></div><div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
+    renderTop(); renderQ(); renderPal(); upTimer();
+    tick = setInterval(function () { upTimer(); if (Math.round(elapsed()) % 5 === 0) save(); }, 1000);
+    document.onkeydown = onKey;
+  }
+  function renderTop() {
+    var tb = document.getElementById('tb'); if (!tb) return;
+    tb.innerHTML = '<div class="wrap"><div class="ttl">' + bi(T.title, T.title_hi) + '</div>' + langBar() + '<div class="timer" id="tm"></div><button class="btn danger" id="sub">' + lb('submit') + '</button></div>';
+    wireLang(tb); document.getElementById('sub').onclick = confirmSubmit; upTimer();
+  }
+  function upTimer() {
+    var el = document.getElementById('tm'); if (!el || !st) return;
+    var e = elapsed();
+    if (st.limit) { var left = st.limit - e; el.textContent = '⏱ ' + fmt(left); el.className = 'timer' + (left < 300 ? ' low' : ''); if (left <= 0) { submit(); } }
+    else el.textContent = '⏱ ' + fmt(e);
+  }
+  function renderQ() {
+    var i = st.cur, q = Q(i), id = st.order[i];
+    st.vis[id] = 1;
+    var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></div>' +
+      '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+    q.o.forEach(function (o, k) {
+      var cls = 'opt';
+      if (locked) { if (isR(q, k)) cls += ' right'; else if (k === chosen) cls += q.x ? ' sel' : ' wrong'; }
+      else if (k === chosen) cls += ' sel';
+      h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></button>';
+    });
+    if (locked) h += explain(q, chosen);
+    h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>' + lb('back') + '</button>' +
+      '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>' + lb('clear') + '</button></div>' +
+      '<div class="row">' + bmBtn(q) + '<button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
+      '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? lb('saveL') : lb('next')) + '</button></div></div>';
+    var qp = document.getElementById('qp'); qp.innerHTML = h;
+    qp.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { choose(+b.getAttribute('data-k')); }; });
+    wireBm(qp);
+    document.getElementById('pv').onclick = function () { go(st.cur - 1); };
+    document.getElementById('nx').onclick = function () { if (st.cur < st.order.length - 1) go(st.cur + 1); else { save(); renderPal(); } };
+    document.getElementById('cl').onclick = function () { delete st.ans[id]; save(); renderQ(); renderPal(); };
+    document.getElementById('mkb').onclick = function () { if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); };
+  }
+  function choose(k) {
+    var id = st.order[st.cur];
+    if (st.mode === 'practice' && st.locked[id]) return;
+    st.ans[id] = k;
+    if (st.mode === 'practice') st.locked[id] = 1;
+    save(); renderQ(); renderPal();
+  }
+  function go(i) { if (i < 0 || i >= st.order.length) return; st.cur = i; save(); renderQ(); renderPal(); window.scrollTo(0, 0); }
+  function renderPal() {
+    var c = counts(), h = '<h2>' + lb('pal') + '</h2><div class="small muted">' + lb('ans') + ' ' + c.a + ' · ' + lb('notans') + ' ' + c.u + ' · ' + lb('marked') + ' ' + c.m + '</div><div class="pal">';
+    st.order.forEach(function (id, i) {
+      var cls = st.ans[id] != null ? (st.mk[id] ? 'am' : 'an') : (st.mk[id] ? 'mk' : (st.vis[id] ? 'nv' : ''));
+      if (i === st.cur) cls += ' cur';
+      h += '<button class="' + cls + '" data-i="' + i + '">' + (i + 1) + '</button>';
+    });
+    h += '</div><div class="legend"><span><i style="background:var(--okbg);border-color:var(--ok)"></i>' + lb('ans') + '</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>' + lb('notans') + '</span><span><i style="background:var(--mkbg);border-color:var(--mk)"></i>' + lb('marked') + '</span><span><i></i>' + lb('notvis') + '</span></div>' +
+      '<button class="btn danger" style="width:100%;margin-top:14px" id="sub2">' + lb('subtest') + '</button>';
+    var pp = document.getElementById('pp'); pp.innerHTML = h;
+    pp.querySelectorAll('.pal button').forEach(function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
+    document.getElementById('sub2').onclick = confirmSubmit;
+  }
+  function onKey(e) {
+    if (!st || st.done || document.querySelector('.modal')) return;
+    if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    var k = (e.key || '').toLowerCase();
+    if (k.length === 1 && '1234'.indexOf(k) >= 0) choose(+k - 1);
+    else if (k.length === 1 && 'abcd'.indexOf(k) >= 0) choose(L.indexOf(k));
+    else if (k === 'arrowright' || k === 'n') go(st.cur + 1);
+    else if (k === 'arrowleft' || k === 'p') go(st.cur - 1);
+    else if (k === 'm') { var id = st.order[st.cur]; if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); }
+  }
+  function confirmSubmit() {
+    var c = counts(), d = document.createElement('div'); d.className = 'modal';
+    d.innerHTML = '<div class="card"><h2>' + lb('confirm') + '</h2><p>' + lb('ans') + ' <b>' + c.a + '</b> · ' + lb('notans') + ' <b>' + c.u + '</b> · ' + lb('marked') + ' <b>' + c.m + '</b></p><p class="small muted">' + lb('after') + '</p><div class="row" style="justify-content:flex-end"><button class="btn" id="no">' + lb('keep') + '</button><button class="btn danger" id="yes">' + lb('submit') + '</button></div></div>';
+    document.body.appendChild(d);
+    d.querySelector('#no').onclick = function () { d.remove(); };
+    d.querySelector('#yes').onclick = function () { d.remove(); submit(); };
+  }
+  function submit() {
+    if (st.done) return;
+    clearInterval(tick); document.onkeydown = null;
+    st.elapsed = elapsed(); st.done = true;
+    var r = score();
+    var hist = ld(HKEY()) || [];
+    hist.push({ d: new Date().toLocaleString(), s: r.net, m: r.max, c: r.c, w: r.w, k: r.k, t: Math.round(st.elapsed) });
+    sv(HKEY(), hist.slice(-30)); rm(KEY());
+    try {
+      var la = {}; st.order.forEach(function (id) { if (st.ans[id] != null) la[T.questions[id].id] = st.ans[id]; });
+      sv('upsc-lastans:' + T.id, { d: Date.now(), a: la });
+      var dt = new Date(), dk = 'upsc-day:' + dt.getFullYear() + '-' + String(dt.getMonth() + 1).padStart(2, '0') + '-' + String(dt.getDate()).padStart(2, '0');
+      var dl = ld(dk) || []; if (dl.indexOf(T.id) < 0) dl.push(T.id); sv(dk, dl);
+    } catch (e) {}
+    track(r);
+    results(r, 'all');
+  }
+  function track(r) {
+    try {
+      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, now = Date.now();
+      st.order.forEach(function (id) {
+        var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
+        if (q.x) return;
+        if (a == null) { x.k++; return; }
+        if (isR(q, a)) { x.c++; if (W[q.id]) { var nw = SRS.right(W[q.id]); if (nw) W[q.id] = nw; else delete W[q.id]; } }
+        else { x.w++; W[q.id] = SRS.wrong(W[q.id], T.id); }
+      });
+      sv('upsc-wrong', W); sv('upsc-stats', S);
+      sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });
+    } catch (e) {}
+  }
+  // Papers that mix subjects (previous papers, mocks) are reported by subject; single-subject tests by topic.
+  var SUB_HI = { 'Polity': 'राजव्यवस्था', 'History': 'इतिहास', 'Art & Culture': 'कला एवं संस्कृति', 'Geography': 'भूगोल', 'Economy': 'अर्थव्यवस्था', 'Environment': 'पर्यावरण', 'Science & Technology': 'विज्ञान एवं प्रौद्योगिकी', 'Current Affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT' };
+  function YR(q) { return q.y ? ' · UPSC ' + q.y : ''; }   // year of a real question shown outside its paper
+  function grp(q) { return q.s || q.t; }
+  function grpHi(q) { return q.s ? SUB_HI[q.s] : q.h && q.h.t; }
+  function score() {
+    var c = 0, w = 0, k = 0, dr = 0, by = {}, byHi = {};
+    st.order.forEach(function (id) {
+      if (T.questions[id].x) { dr++; return; }
+      var q = T.questions[id], a = st.ans[id], g = grp(q), t = by[g] || (by[g] = { n: 0, c: 0, w: 0, k: 0 });
+      byHi[g] = grpHi(q) || byHi[g];
+      t.n++;
+      if (a == null) { k++; t.k++; } else if (isR(q, a)) { c++; t.c++; } else { w++; t.w++; }
+    });
+    var pen = st.neg ? PEN() : 0;
+    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * MK() - w * pen), max: r2((st.order.length - dr) * MK()), neg: r2(w * pen), dr: dr };
+  }
+
+  /* ---------- results ---------- */
+  function results(r, f) {
+    setView('results'); lastR = r; lastF = f || 'all';
+    var n = st.order.length, att = r.c + r.w;
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + lb('result') + ': ' + bi(T.title, T.title_hi) + '</h1>' +
+      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + r2(r.c * MK()) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
+      (r.dr ? '<p class="small muted">' + r.dr + ' × ' + lb('drop') + '</p>' : '') + '<p class="small muted">' + lb(T.qual ? 'qualcut' : 'cut') + '</p>' +
+      '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
+      Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
+      '</table><div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
+      '<div class="card" style="margin-top:16px"><h2>' + lb('ae') + '</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
+    app.innerHTML = h;
+    wireLang(app);
+    document.getElementById('again').onclick = home;
+    var rd = document.getElementById('redo');
+    if (rd) rd.onclick = function () {
+      var ids = st.order.filter(function (id) { return !T.questions[id].x && !isR(T.questions[id], st.ans[id]); });
+      st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * ((T.minutes || 120) * 60 / Math.max(1, T.questions.length))), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var F = [['all', lb('allf') + ' (' + n + ')'], ['wrong', lb('wrong') + ' (' + r.w + ')'], ['skip', lb('na') + ' (' + r.k + ')'], ['right', lb('correct') + ' (' + r.c + ')'], ['mk', lb('marked') + ' (' + Object.keys(st.mk).length + ')']];
+    var fl = document.getElementById('flt');
+    fl.innerHTML = F.map(function (x) { return '<button data-f="' + x[0] + '"' + (x[0] === lastF ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('');
+    fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
+    review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
+  }
+  // q.b is a second option that UPSC also accepted as correct (rare; written "ANS: c/d")
+  function isR(q, k) { return k != null && (k === q.a || k === q.b); }
+  function ansL(q) { return '(' + L[q.a] + ')' + (q.b != null ? ' / (' + L[q.b] + ')' : ''); }
+  function explain(q, chosen) {
+    var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
+    var h = '<div class="expl">';
+    if (q.x) h += '<b>' + lb('drop') + '</b>\n' + bi(q.ex, hiEx, true);
+    else if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(q.o[q.a])) + '</b>\n' + esc(q.ex);
+    if (!q.x && LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(hiOpt)) + '</b>\n' + esc(hiEx) + '</div>';
+    h += '</div>';
+    if (q.w && q.w.length) {
+      h += '<div class="why"><div class="whyh">' + lb('why') + '</div>';
+      q.w.forEach(function (w, k) {
+        if (!w) return;
+        var tag = (q.x ? '' : isR(q, k) ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
+        h += '<div class="' + (isR(q, k) ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
+      });
+      h += '</div>';
+    }
+    return h;
+  }
+  function review(f) {
+    var out = '';
+    st.order.forEach(function (id, i) {
+      var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
+      if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
+      var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+      q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
+    });
+    var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
+  }
+
+  window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('upsc-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };
+})();
+</script><script>UPSC.start(window.TEST);</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
