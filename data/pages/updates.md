@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (Art and Culture in detail)
+- New: **Art and Culture in detail**, 11 chapters on Buddhist and Jain ideas, stupas and sculpture, caves, temples, mosques and colonial buildings, painting, music, dance and theatre, festivals and crafts, UNESCO lists, languages and thought, with all 39 UPSC questions of 2017–2026 on them after their chapters. UNESCO lists, creative cities, classical languages and the Jnanpith are given as of December 2026. / नया: **कला एवं संस्कृति विस्तार से**, 11 अध्याय: बौद्ध और जैन विचार, स्तूप और मूर्तिकला, गुफाएँ, मंदिर, मस्जिदें और औपनिवेशिक भवन, चित्रकला, संगीत, नृत्य और रंगमंच, त्योहार और शिल्प, यूनेस्को सूचियाँ, भाषाएँ और दर्शन; इन पर 2017–2026 के UPSC के सभी 39 प्रश्न अपने-अपने अध्याय के बाद। यूनेस्को सूचियाँ, क्रिएटिव सिटीज़, शास्त्रीय भाषाएँ और ज्ञानपीठ दिसंबर 2026 तक के हैं।
+
 ### 2026-12-25 (Ancient and Medieval History in detail)
 - New: **Ancient and Medieval India in detail**, 15 chapters from the Stone Age and Harappa to the Mughals, Marathas and Sikhs, with all 61 UPSC questions of 2017–2026 on them after their chapters. With Modern History, every UPSC history question of these ten papers now has a chapter. / नया: **प्राचीन और मध्यकालीन भारत विस्तार से**, पाषाण युग और हड़प्पा से मुग़ल, मराठा और सिखों तक 15 अध्याय; इन पर 2017–2026 के UPSC के सभी 61 प्रश्न अपने अध्याय के बाद। आधुनिक इतिहास के साथ, इन दस प्रश्नपत्रों के हर इतिहास प्रश्न का अब एक अध्याय है।
 

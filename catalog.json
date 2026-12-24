@@ -4974,7 +4974,128 @@
      1150
     ]
    ],
-   "detail": null
+   "detail": {
+    "file": "detail/art-culture.html",
+    "title": "Art and Culture in detail: 11 chapters",
+    "title_hi": "कला एवं संस्कृति विस्तार से: 11 अध्याय",
+    "desc": "Buddhist and Jain ideas, stupas and sculpture, caves, temples, mosques and colonial buildings, painting, music, dance and theatre, festivals and crafts, UNESCO lists, languages and thought, with every UPSC question on them from 2017 to 2026 after its chapter.",
+    "desc_hi": "बौद्ध और जैन विचार, स्तूप और मूर्तिकला, गुफाएँ, मंदिर, मस्जिदें और औपनिवेशिक भवन, चित्रकला, संगीत, नृत्य और रंगमंच, त्योहार और शिल्प, यूनेस्को सूचियाँ, भाषाएँ और दर्शन; 2017 से 2026 तक इन पर UPSC का हर प्रश्न अपने अध्याय के बाद।",
+    "short": "Art and Culture",
+    "short_hi": "कला एवं संस्कृति",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "Buddhist and Jain ideas behind the art",
+      "title_hi": "कला के पीछे के बौद्ध और जैन विचार",
+      "sec": 0,
+      "quiz": "detail/art-culture-ch01.html",
+      "qid": "art-culture-ch01",
+      "nq": 7,
+      "m": 10
+     },
+     {
+      "n": 2,
+      "title": "Pillars, stupas and sculpture",
+      "title_hi": "स्तंभ, स्तूप और मूर्तिकला",
+      "sec": 1,
+      "quiz": "detail/art-culture-ch02.html",
+      "qid": "art-culture-ch02",
+      "nq": 4,
+      "m": 10
+     },
+     {
+      "n": 3,
+      "title": "Caves and old place names",
+      "title_hi": "गुफाएँ और पुराने स्थान-नाम",
+      "sec": 2,
+      "quiz": "detail/art-culture-ch03.html",
+      "qid": "art-culture-ch03",
+      "nq": 3,
+      "m": 10
+     },
+     {
+      "n": 4,
+      "title": "Temples",
+      "title_hi": "मंदिर",
+      "sec": 3,
+      "quiz": "detail/art-culture-ch04.html",
+      "qid": "art-culture-ch04",
+      "nq": 5,
+      "m": 10
+     },
+     {
+      "n": 5,
+      "title": "Mosques, tombs, forts and colonial buildings",
+      "title_hi": "मस्जिदें, मक़बरे, क़िले और औपनिवेशिक भवन",
+      "sec": 4,
+      "quiz": "detail/art-culture-ch05.html",
+      "qid": "art-culture-ch05",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 6,
+      "title": "Painting",
+      "title_hi": "चित्रकला",
+      "sec": 5,
+      "quiz": "detail/art-culture-ch06.html",
+      "qid": "art-culture-ch06",
+      "nq": 4,
+      "m": 10
+     },
+     {
+      "n": 7,
+      "title": "Music",
+      "title_hi": "संगीत",
+      "sec": 6,
+      "quiz": "detail/art-culture-ch07.html",
+      "qid": "art-culture-ch07",
+      "nq": 5,
+      "m": 10
+     },
+     {
+      "n": 8,
+      "title": "Dance, theatre, puppets and fighting arts",
+      "title_hi": "नृत्य, रंगमंच, कठपुतली और युद्ध कलाएँ",
+      "sec": 7,
+      "quiz": "detail/art-culture-ch08.html",
+      "qid": "art-culture-ch08",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 9,
+      "title": "Festivals, cloth, crafts and GI tags",
+      "title_hi": "त्योहार, कपड़ा, शिल्प और GI टैग",
+      "sec": 8,
+      "quiz": "detail/art-culture-ch09.html",
+      "qid": "art-culture-ch09",
+      "nq": 3,
+      "m": 10
+     },
+     {
+      "n": 10,
+      "title": "UNESCO lists and those who care for heritage",
+      "title_hi": "यूनेस्को सूचियाँ और विरासत की देखभाल करने वाले",
+      "sec": 9,
+      "quiz": "detail/art-culture-ch10.html",
+      "qid": "art-culture-ch10",
+      "nq": 3,
+      "m": 10
+     },
+     {
+      "n": 11,
+      "title": "Languages, literature and schools of thought",
+      "title_hi": "भाषाएँ, साहित्य और दर्शन",
+      "sec": 10,
+      "quiz": "detail/art-culture-ch11.html",
+      "qid": "art-culture-ch11",
+      "nq": 3,
+      "m": 10
+     }
+    ],
+    "n_q": 39
+   }
   },
   {
    "id": "geography-physical",
