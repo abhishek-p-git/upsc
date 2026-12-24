@@ -20,7 +20,7 @@ Question tests
       T: Topic name                     (optional; carries over to following questions)
       Q: Question text (may continue on following lines)
       a) option A   b) ...   c) ...   d) ...   (one per line)
-      ANS: c                            (ANS: x = dropped by UPSC: shown, explained, never scored)
+      ANS: c                            (ANS: x = dropped by UPSC: shown, explained, never scored; ANS: c/d = UPSC accepted both)
       EXP: Why the answer is right (may continue on following lines)
       a= why option a is right/wrong
       b= ...   c= ...   d= ...
@@ -128,8 +128,10 @@ def parse(path):
             mode = 'o'
             continue
         if s.upper().startswith('ANS:'):
-            letter = s[4:].strip().lower()[0]
+            letter, *second = s[4:].strip().lower().split('/')
             cur['a'] = -1 if letter == 'x' else 'abcd'.index(letter)
+            if second:
+                cur['b'] = 'abcd'.index(second[0])
             if letter == 'x':
                 cur['x'] = 1
             mode = 'ans'
@@ -180,7 +182,7 @@ def attach_hindi(en_path, qs):
     meta, hq = parse(hp)
     n = min(len(hq), len(qs))
     for i in range(n):
-        if hq[i]['a'] != qs[i]['a']:
+        if (hq[i]['a'], hq[i].get('b')) != (qs[i]['a'], qs[i].get('b')):
             raise SystemExit(f'{hp.name} Q{i+1}: ANS {"abcdx"[hq[i]["a"]]} does not match English {"abcdx"[qs[i]["a"]]}')
         qs[i]['h'] = {'t': hq[i]['t'], 'q': hq[i]['q'], 'o': hq[i]['o'], 'ex': hq[i]['ex'], 'w': hq[i]['w']}
     if len(hq) > len(qs):
@@ -267,12 +269,20 @@ def test_page(test, depth=1, active=''):
 
 ANS_JS = """<script>(function(){var p=document.querySelector('[data-test]');if(!p)return;var id=p.getAttribute('data-test'),L='abcd',r=null;
 try{r=JSON.parse(localStorage.getItem('upsc-lastans:'+id))}catch(e){}
-if(r&&r.a){var c=0,w=0,k=0;document.querySelectorAll('.aq').forEach(function(q){if(q.getAttribute('data-a')==='-1')return;var a=+q.getAttribute('data-a'),y=r.a[q.getAttribute('data-q')],o=q.querySelectorAll('.aopts li'),b=q.querySelector('.ya');
+if(r&&r.a){var c=0,w=0,k=0;document.querySelectorAll('.aq').forEach(function(q){if(q.getAttribute('data-a')==='-1')return;var a=+q.getAttribute('data-a'),a2=q.getAttribute('data-b'),y=r.a[q.getAttribute('data-q')],o=q.querySelectorAll('.aopts li'),b=q.querySelector('.ya');
 if(y==null){k++;b.innerHTML='<span class="l-en">Your answer: skipped</span><span class="l-hi inl">आपका उत्तर: छोड़ा</span>';b.className='ya sk';return;}
-o[y].classList.add('you');if(y===a){c++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): right</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): सही</span>';b.className='ya ok';}
+o[y].classList.add('you');if(y===a||String(y)===a2){c++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): right</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): सही</span>';b.className='ya ok';}
 else{w++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): wrong</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): ग़लत</span>';b.className='ya no';}});
 var d=new Date(r.d),el=document.getElementById('yours');el.innerHTML='<span class="l-en">Your last attempt on this device ('+d.toLocaleDateString()+'): '+c+' right, '+w+' wrong, '+k+' skipped.</span><span class="l-hi sub">इस डिवाइस पर आपका पिछला प्रयास ('+d.toLocaleDateString()+'): '+c+' सही, '+w+' ग़लत, '+k+' छोड़े।</span>';el.hidden=false;}
 if(/[?&]print=1/.test(location.search))setTimeout(function(){window.print()},600);})();</script>"""
+
+
+def b_attr(q):
+    return f' data-b="{q["b"]}"' if 'b' in q else ''
+
+
+def ans_letters(q):
+    return f'({"abcd"[q["a"]]})' + (f' / ({"abcd"[q["b"]]})' if 'b' in q else '')
 
 
 def answer_page(test, depth=1, active=''):
@@ -283,7 +293,7 @@ def answer_page(test, depth=1, active=''):
         h = q.get('h') or {}
         opts = ''
         for j in range(4):
-            ok = j == q['a']
+            ok = j in (q['a'], q.get('b'))
             hi_o = (h.get('o') or [''] * 4)[j] if h else ''
             hi_w = (h.get('w') or [''] * 4)[j] if h else ''
             opts += (f'<li class="{"ok" if ok else ""}"><span class="mk" aria-hidden="true">{"✓" if ok else "–" if q.get("x") else "✗"}</span><div><b>({"abcd"[j]})</b> '
@@ -291,12 +301,12 @@ def answer_page(test, depth=1, active=''):
                      f'<div class="nt"><span class="l-en">{E(q["w"][j])}</span>' + (f'<span class="l-hi sub">{E(hi_w)}</span>' if hi_w else '') + '</div></div></li>')
         tp = q.get('t', '')
         parts.append(
-            f'<article class="aq" data-q="{E(q["id"])}" data-a="{q["a"]}"><div class="aq-h"><b>{i}.</b> '
+            f'<article class="aq" data-q="{E(q["id"])}" data-a="{q["a"]}"{b_attr(q)}><div class="aq-h"><b>{i}.</b> '
             f'<span class="tp">{bi(tp, h.get("t", "") if h else "")}</span><span class="ya"></span></div>'
             f'<div class="qtext l-en">{E(q["q"])}</div>' + (f'<div class="qtext l-hi sub">{E(h["q"])}</div>' if h.get('q') else '') +
             f'<ol class="aopts">{opts}</ol>'
             f'<div class="aex"><b>' + ('<span class="l-en">Dropped by UPSC. Explanation</span><span class="l-hi inl">UPSC द्वारा हटाया गया। व्याख्या</span>' if q.get('x') else
-                                       f'<span class="l-en">Answer ({"abcd"[q["a"]]}). Explanation</span><span class="l-hi inl">उत्तर ({"abcd"[q["a"]]})। व्याख्या</span>') + '</b>'
+                                       f'<span class="l-en">Answer {ans_letters(q)}. Explanation</span><span class="l-hi inl">उत्तर {ans_letters(q)}। व्याख्या</span>') + '</b>'
             f'<div class="l-en">{E(q["ex"])}</div>' + (f'<div class="l-hi sub">{E(h["ex"])}</div>' if h.get('ex') else '') + '</div></article>')
     mark = test.get('mark', 2)
     neg = round(mark * test.get('neg', 1 / 3), 2)

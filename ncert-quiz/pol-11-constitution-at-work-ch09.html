@@ -497,7 +497,7 @@ var SRS = window.SRS = (function () {
       '<div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
     q.o.forEach(function (o, k) {
       var cls = 'opt';
-      if (locked) { if (k === q.a) cls += ' right'; else if (k === chosen) cls += q.x ? ' sel' : ' wrong'; }
+      if (locked) { if (isR(q, k)) cls += ' right'; else if (k === chosen) cls += q.x ? ' sel' : ' wrong'; }
       else if (k === chosen) cls += ' sel';
       h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></button>';
     });
@@ -576,7 +576,7 @@ var SRS = window.SRS = (function () {
         var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
         if (q.x) return;
         if (a == null) { x.k++; return; }
-        if (a === q.a) { x.c++; if (W[q.id]) { var nw = SRS.right(W[q.id]); if (nw) W[q.id] = nw; else delete W[q.id]; } }
+        if (isR(q, a)) { x.c++; if (W[q.id]) { var nw = SRS.right(W[q.id]); if (nw) W[q.id] = nw; else delete W[q.id]; } }
         else { x.w++; W[q.id] = SRS.wrong(W[q.id], T.id); }
       });
       sv('upsc-wrong', W); sv('upsc-stats', S);
@@ -594,7 +594,7 @@ var SRS = window.SRS = (function () {
       var q = T.questions[id], a = st.ans[id], g = grp(q), t = by[g] || (by[g] = { n: 0, c: 0, w: 0, k: 0 });
       byHi[g] = grpHi(q) || byHi[g];
       t.n++;
-      if (a == null) { k++; t.k++; } else if (a === q.a) { c++; t.c++; } else { w++; t.w++; }
+      if (a == null) { k++; t.k++; } else if (isR(q, a)) { c++; t.c++; } else { w++; t.w++; }
     });
     var pen = st.neg ? PEN() : 0;
     return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * MK() - w * pen), max: r2((st.order.length - dr) * MK()), neg: r2(w * pen), dr: dr };
@@ -617,7 +617,7 @@ var SRS = window.SRS = (function () {
     document.getElementById('again').onclick = home;
     var rd = document.getElementById('redo');
     if (rd) rd.onclick = function () {
-      var ids = st.order.filter(function (id) { return !T.questions[id].x && st.ans[id] !== T.questions[id].a; });
+      var ids = st.order.filter(function (id) { return !T.questions[id].x && !isR(T.questions[id], st.ans[id]); });
       st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * ((T.minutes || 120) * 60 / Math.max(1, T.questions.length))), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
       test();
     };
@@ -627,19 +627,22 @@ var SRS = window.SRS = (function () {
     fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
     review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
   }
+  // q.b is a second option that UPSC also accepted as correct (rare; written "ANS: c/d")
+  function isR(q, k) { return k != null && (k === q.a || k === q.b); }
+  function ansL(q) { return '(' + L[q.a] + ')' + (q.b != null ? ' / (' + L[q.b] + ')' : ''); }
   function explain(q, chosen) {
     var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
     var h = '<div class="expl">';
     if (q.x) h += '<b>' + lb('drop') + '</b>\n' + bi(q.ex, hiEx, true);
-    else if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': (' + L[q.a] + ') ' + esc(q.o[q.a]) + '</b>\n' + esc(q.ex);
-    if (!q.x && LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': (' + L[q.a] + ') ' + esc(hiOpt) + '</b>\n' + esc(hiEx) + '</div>';
+    else if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(q.o[q.a])) + '</b>\n' + esc(q.ex);
+    if (!q.x && LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(hiOpt)) + '</b>\n' + esc(hiEx) + '</div>';
     h += '</div>';
     if (q.w && q.w.length) {
       h += '<div class="why"><div class="whyh">' + lb('why') + '</div>';
       q.w.forEach(function (w, k) {
         if (!w) return;
-        var tag = (q.x ? '' : k === q.a ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
-        h += '<div class="' + (k === q.a ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
+        var tag = (q.x ? '' : isR(q, k) ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
+        h += '<div class="' + (isR(q, k) ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
       });
       h += '</div>';
     }
@@ -648,12 +651,12 @@ var SRS = window.SRS = (function () {
   function review(f) {
     var out = '';
     st.order.forEach(function (id, i) {
-      var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (a === q.a ? 'right' : 'wrong');
+      var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
       if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
       var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
       out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
-      q.o.forEach(function (o, k) { var cls = 'opt' + (k === q.a ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
-      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': (' + L[q.a] + ')') + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
+      q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
     });
     var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
   }

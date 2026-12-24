@@ -1,6 +1,6 @@
 {
- "total": 5238,
- "hindi": 5238,
+ "total": 5318,
+ "hindi": 5318,
  "folders": [
   {
    "folder": "other-questions",
@@ -1549,6 +1549,75 @@
       ]
      ],
      "file": "pyq-papers/pyq-2020-gs1.html"
+    },
+    {
+     "id": "pyq-2021-csat",
+     "title": "UPSC Prelims 2021: CSAT (Paper II)",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2021: CSAT (प्रश्नपत्र II)",
+     "desc": "The real paper of 10 October 2021, Set A, with answers from UPSC's final key. No question was dropped; for Q39 UPSC accepted two answers. This paper is qualifying: you need 33%, which is 66 out of 200.",
+     "desc_hi": "10 अक्टूबर 2021 का असली प्रश्नपत्र, सेट A, UPSC की अंतिम कुंजी के उत्तरों के साथ। कोई प्रश्न नहीं हटाया गया; प्रश्न 39 के लिए UPSC ने दो उत्तर स्वीकार किए। यह प्रश्नपत्र केवल अर्हक है: 33%, यानी 200 में से 66 अंक चाहिए।",
+     "n": 80,
+     "n_hi": 80,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Reading Comprehension",
+       27
+      ],
+      [
+       "Number System",
+       9
+      ],
+      [
+       "Sequences and Series",
+       7
+      ],
+      [
+       "Percentage, Ratio and Average",
+       7
+      ],
+      [
+       "Logical Reasoning",
+       7
+      ],
+      [
+       "Algebra and Inequalities",
+       5
+      ],
+      [
+       "Data Sufficiency",
+       3
+      ],
+      [
+       "Clocks and Calendars",
+       3
+      ],
+      [
+       "Counting and Probability",
+       3
+      ],
+      [
+       "Direction Sense",
+       2
+      ],
+      [
+       "Time, Work and Speed",
+       2
+      ],
+      [
+       "Coding and Decoding",
+       2
+      ],
+      [
+       "Data Interpretation",
+       2
+      ],
+      [
+       "Geometry and Mensuration",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2021-csat.html"
     },
     {
      "id": "pyq-2021-gs1",

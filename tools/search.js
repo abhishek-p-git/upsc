@@ -19,10 +19,10 @@
   });
   function card(x) {
     var h = x.h || {}, open = ans.checked ? ' open' : '';
-    var opts = x.o.map(function (o, k) { return '<li' + (ans.checked && k === x.a ? ' class="ok"' : '') + '><b>(' + L[k] + ')</b> ' + tx(o, (h.o || [])[k], true) + '</li>'; }).join('');
+    var opts = x.o.map(function (o, k) { return '<li' + (ans.checked && (k === x.a || k === x.b) ? ' class="ok"' : '') + '><b>(' + L[k] + ')</b> ' + tx(o, (h.o || [])[k], true) + '</li>'; }).join('');
     return '<div class="qcard"><div class="meta"><span>' + esc(x.s) + ' / ' + tx(x.t, h.t) + '</span><a href="' + esc(x.f) + '">' + esc(x.id) + '</a></div>' +
       '<div class="q">' + tx(x.q, h.q, true) + '</div><ol>' + opts + '</ol>' +
-      '<details' + open + '><summary>' + tx('Answer and explanation', 'उत्तर और व्याख्या') + '</summary><div class="ex"><b>(' + (x.x ? 'x' : L[x.a]) + ')</b> ' + tx(x.ex, h.ex, true) + '</div></details></div>';
+      '<details' + open + '><summary>' + tx('Answer and explanation', 'उत्तर और व्याख्या') + '</summary><div class="ex"><b>(' + (x.x ? 'x' : L[x.a] + (x.b != null ? ' / ' + L[x.b] : '')) + ')</b> ' + tx(x.ex, h.ex, true) + '</div></details></div>';
   }
   function render() {
     var l = lang();
