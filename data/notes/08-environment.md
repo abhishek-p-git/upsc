@@ -48,21 +48,22 @@ order: 8
 |---|---|---|
 | Ramsar (1971) | Wetlands | Outside the UN system; Chilika and Keoladeo first Indian sites (1981); Montreux Record for threatened sites |
 | CITES (1973) | Trade in endangered species | Appendix I no commercial trade; Secretariat Geneva (UNEP) |
-| CMS (Bonn, 1979) | Migratory species | COP13 Gandhinagar 2020 |
+| CMS (Bonn, 1979) | Migratory species | COP13 Gandhinagar 2020; COP15 Campo Grande, Brazil, 2026 |
 | Vienna (1985) and Montreal Protocol (1987) | Ozone-depleting substances | Kigali Amendment (2016) phases down HFCs; India freezes in 2028, 85% cut by 2047 |
 | Basel (1989) | Hazardous waste movement | With Rotterdam (prior informed consent) and Stockholm (POPs): joint secretariat |
 | UNFCCC (1992) | Climate change | Kyoto Protocol (1997); Paris Agreement (2015) |
-| CBD (1992) | Biodiversity | Cartagena (biosafety), Nagoya (access and benefit-sharing), Kunming-Montreal framework (30 by 30) |
-| UNCCD (1994) | Desertification | India hosted COP14 (2019); secretariat Bonn |
+| CBD (1992) | Biodiversity | Cartagena (biosafety), Nagoya (access and benefit-sharing), Kunming-Montreal framework (30 by 30); COP17 Yerevan 2026 |
+| UNCCD (1994) | Desertification | India hosted COP14 (2019); COP17 Ulaanbaatar 2026; secretariat Bonn |
 | Minamata (2013) | Mercury | Named after Japanese mercury poisoning |
 
 ## Climate change and India's commitments
 
 - Greenhouse gases: CO2 (largest contributor), methane (paddy, livestock; short-lived but potent), nitrous oxide (fertilisers), HFCs, SF6 (highest GWP). **Black carbon** is a short-lived particulate pollutant that darkens ice.
 - **India's updated NDC (2022)**: cut emissions intensity of GDP by 45% by 2030 from 2005 levels; 50% of installed power capacity from non-fossil sources by 2030 (reached in 2025); additional carbon sink of 2.5–3 billion tonnes CO2-equivalent. **Net zero by 2070** (announced at COP26, Glasgow).
+- **India's pledge for 2031–35** (sent in April 2026): emissions intensity **47%** below 2005 by 2035; **60%** of power capacity from non-fossil sources; carbon sink of **3.5–4 billion tonnes** CO2-equivalent.
 - **NAPCC (2008)**, eight missions: Solar, Enhanced Energy Efficiency, Sustainable Habitat, Water, Himalayan Ecosystem, Green India, Sustainable Agriculture, Strategic Knowledge.
-- Other initiatives: **Mission LiFE** (2021), **Green Credit Programme** (2023, voluntary, ICFRE administrator), **Carbon Credit Trading Scheme** (2023), **International Solar Alliance** (launched 2015 with France; HQ Gurugram), **National Green Hydrogen Mission** (2023), **MISHTI** (mangroves), **Amrit Dharohar** (Ramsar sites), **Nagar Van Yojana** (urban forests).
-- COP milestones: COP26 Glasgow (2021), COP27 Sharm el-Sheikh (Loss and Damage fund agreed), COP28 Dubai (first global stocktake; fund operationalised), COP29 Baku (new finance goal), COP30 Belém, Brazil (2025).
+- Other initiatives: **Mission LiFE** (idea at COP26, 2021; launched 2022), **Green Credit Programme** (2023, voluntary, ICFRE administrator), **Carbon Credit Trading Scheme** (2023), **International Solar Alliance** (launched 2015 with France; HQ Gurugram), **National Green Hydrogen Mission** (2023), **MISHTI** (mangroves), **Amrit Dharohar** (Ramsar sites), **Nagar Van Yojana** (urban forests).
+- COP milestones: COP26 Glasgow (2021), COP27 Sharm el-Sheikh (Loss and Damage fund agreed), COP28 Dubai (first global stocktake; fund operationalised), COP29 Baku (new finance goal), COP30 Belém, Brazil (2025), **COP31 Antalya, Türkiye (2026)**; COP32 will be in Addis Ababa, Ethiopia (2027).
 
 ## Pollution and standards
 
@@ -76,10 +77,12 @@ order: 8
 
 | Rule | Key points |
 |---|---|
+| **Solid Waste Management Rules, 2026** | In force 1 April 2026, in place of the 2016 rules; four streams: wet, dry, sanitary, special care; big generators handle their own waste |
 | Plastic Waste Management (amended) | Identified single-use items banned from 1 July 2022; carry bags at least 120 microns; EPR for producers, importers and brand owners |
 | E-Waste (Management) Rules, 2022 | In force April 2023; tradable EPR certificates; cover solar PV panels |
 | Bio-Medical Waste Rules, 2016 | Colour codes: yellow (anatomical, soiled), red (contaminated recyclable plastic), white translucent (sharps), blue (glass, metallic implants) |
 | Battery Waste Management Rules, 2022 | EPR for all battery types, including EV batteries |
+| End-of-Life Vehicles Rules, 2025; Construction and Demolition Waste Rules, 2025 | EPR for vehicle makers; recycling targets for builders from April 2026 |
 | Hong Kong Convention | Ship recycling (IMO); India's Recycling of Ships Act, 2019; Alang in Gujarat |
 
 ## Species and places: patterns UPSC uses

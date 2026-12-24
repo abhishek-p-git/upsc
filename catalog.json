@@ -5295,10 +5295,151 @@
    "parts": [
     [
      0,
-     1179
+     1293
     ]
    ],
-   "detail": null
+   "detail": {
+    "file": "detail/environment.html",
+    "title": "Environment and Ecology in detail: 13 chapters",
+    "title_hi": "पर्यावरण और पारिस्थितिकी विस्तार से: 13 अध्याय",
+    "desc": "Ecology, biodiversity, species, protected areas, laws, wetlands, pollution, waste, climate change and world conventions, with every UPSC question on them from 2017 to 2026 after its chapter.",
+    "desc_hi": "पारिस्थितिकी, जैव विविधता, प्रजातियाँ, संरक्षित क्षेत्र, क़ानून, आर्द्रभूमि, प्रदूषण, कचरा, जलवायु परिवर्तन और विश्व के अभिसमय; 2017 से 2026 तक इन पर UPSC का हर प्रश्न अपने अध्याय के बाद।",
+    "short": "Environment and Ecology",
+    "short_hi": "पर्यावरण और पारिस्थितिकी",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "How nature works",
+      "title_hi": "प्रकृति कैसे काम करती है",
+      "sec": 0,
+      "quiz": "detail/environment-ch01.html",
+      "qid": "environment-ch01",
+      "nq": 11,
+      "m": 20
+     },
+     {
+      "n": 2,
+      "title": "Biodiversity, forests and what threatens them",
+      "title_hi": "जैव विविधता, वन और उन पर ख़तरे",
+      "sec": 1,
+      "quiz": "detail/environment-ch02.html",
+      "qid": "environment-ch02",
+      "nq": 7,
+      "m": 15
+     },
+     {
+      "n": 3,
+      "title": "Animals and plants UPSC asks about",
+      "title_hi": "वे जानवर और पौधे जिन पर UPSC पूछता है",
+      "sec": 2,
+      "quiz": "detail/environment-ch03.html",
+      "qid": "environment-ch03",
+      "nq": 20,
+      "m": 15
+     },
+     {
+      "n": 4,
+      "title": "Protected areas and rescue projects",
+      "title_hi": "संरक्षित क्षेत्र और बचाव परियोजनाएँ",
+      "sec": 3,
+      "quiz": "detail/environment-ch04.html",
+      "qid": "environment-ch04",
+      "nq": 12,
+      "m": 15
+     },
+     {
+      "n": 5,
+      "title": "Laws on wildlife, forests and biodiversity",
+      "title_hi": "वन्यजीव, वन और जैव विविधता के क़ानून",
+      "sec": 4,
+      "quiz": "detail/environment-ch05.html",
+      "qid": "environment-ch05",
+      "nq": 9,
+      "m": 15
+     },
+     {
+      "n": 6,
+      "title": "Environment laws and who enforces them",
+      "title_hi": "पर्यावरण क़ानून और उन्हें लागू करने वाले",
+      "sec": 5,
+      "quiz": "detail/environment-ch06.html",
+      "qid": "environment-ch06",
+      "nq": 4,
+      "m": 15
+     },
+     {
+      "n": 7,
+      "title": "Wetlands, mangroves, corals and the sea",
+      "title_hi": "आर्द्रभूमि, मैंग्रोव, प्रवाल और समुद्र",
+      "sec": 6,
+      "quiz": "detail/environment-ch07.html",
+      "qid": "environment-ch07",
+      "nq": 8,
+      "m": 15
+     },
+     {
+      "n": 8,
+      "title": "Air pollution",
+      "title_hi": "वायु प्रदूषण",
+      "sec": 7,
+      "quiz": "detail/environment-ch08.html",
+      "qid": "environment-ch08",
+      "nq": 12,
+      "m": 15
+     },
+     {
+      "n": 9,
+      "title": "Water, waste, plastics and chemicals",
+      "title_hi": "पानी, कचरा, प्लास्टिक और रसायन",
+      "sec": 8,
+      "quiz": "detail/environment-ch09.html",
+      "qid": "environment-ch09",
+      "nq": 16,
+      "m": 15
+     },
+     {
+      "n": 10,
+      "title": "Climate change: the science",
+      "title_hi": "जलवायु परिवर्तन: विज्ञान",
+      "sec": 9,
+      "quiz": "detail/environment-ch10.html",
+      "qid": "environment-ch10",
+      "nq": 12,
+      "m": 15
+     },
+     {
+      "n": 11,
+      "title": "Climate agreements and climate groups",
+      "title_hi": "जलवायु समझौते और जलवायु समूह",
+      "sec": 10,
+      "quiz": "detail/environment-ch11.html",
+      "qid": "environment-ch11",
+      "nq": 14,
+      "m": 20
+     },
+     {
+      "n": 12,
+      "title": "Green farming, biofuels and carbon in forests",
+      "title_hi": "हरित खेती, जैव ईंधन और वनों का कार्बन",
+      "sec": 11,
+      "quiz": "detail/environment-ch12.html",
+      "qid": "environment-ch12",
+      "nq": 6,
+      "m": 10
+     },
+     {
+      "n": 13,
+      "title": "World conventions on nature and chemicals",
+      "title_hi": "प्रकृति और रसायनों पर विश्व अभिसमय",
+      "sec": 12,
+      "quiz": "detail/environment-ch13.html",
+      "qid": "environment-ch13",
+      "nq": 2,
+      "m": 15
+     }
+    ],
+    "n_q": 133
+   }
   },
   {
    "id": "science-tech",
