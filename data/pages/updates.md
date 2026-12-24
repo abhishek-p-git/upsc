@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (Ancient and Medieval History in detail)
+- New: **Ancient and Medieval India in detail**, 15 chapters from the Stone Age and Harappa to the Mughals, Marathas and Sikhs, with all 61 UPSC questions of 2017–2026 on them after their chapters. With Modern History, every UPSC history question of these ten papers now has a chapter. / नया: **प्राचीन और मध्यकालीन भारत विस्तार से**, पाषाण युग और हड़प्पा से मुग़ल, मराठा और सिखों तक 15 अध्याय; इन पर 2017–2026 के UPSC के सभी 61 प्रश्न अपने अध्याय के बाद। आधुनिक इतिहास के साथ, इन दस प्रश्नपत्रों के हर इतिहास प्रश्न का अब एक अध्याय है।
+
 ### 2026-12-25 (Environment in detail)
 - **Environment and Ecology in detail** is ready: 13 chapters on ecology, biodiversity, species, protected areas, laws, wetlands, pollution, waste, climate science, climate agreements, green farming and world conventions, each followed by every real UPSC question on it from 2017 to 2026 (133 in all). The short note now also has India's pledge for 2031–35, COP31 and the waste rules of 2026. / **पर्यावरण और पारिस्थितिकी विस्तार से** तैयार है: पारिस्थितिकी, जैव विविधता, प्रजातियाँ, संरक्षित क्षेत्र, क़ानून, आर्द्रभूमि, प्रदूषण, कचरा, जलवायु विज्ञान, जलवायु समझौते, हरित खेती और विश्व अभिसमय पर 13 अध्याय, हर एक के बाद 2017 से 2026 तक का हर असली UPSC प्रश्न (कुल 133)। छोटे नोट में अब 2031–35 के लिए भारत का वादा, COP31 और 2026 के कचरा नियम भी हैं।
 

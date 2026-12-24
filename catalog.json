@@ -4796,7 +4796,168 @@
      1202
     ]
    ],
-   "detail": null
+   "detail": {
+    "file": "detail/history-ancient-medieval.html",
+    "title": "Ancient and Medieval India in detail: 15 chapters",
+    "title_hi": "प्राचीन और मध्यकालीन भारत विस्तार से: 15 अध्याय",
+    "desc": "From the Stone Age and Harappa to the Mauryas, Guptas, Cholas, Delhi Sultanate, Vijayanagara, Bhakti and Sufi saints, Mughals and Marathas, with every UPSC question on them from 2017 to 2026 after its chapter.",
+    "desc_hi": "पाषाण युग और हड़प्पा से मौर्य, गुप्त, चोल, दिल्ली सल्तनत, विजयनगर, भक्ति और सूफ़ी संत, मुग़ल और मराठा तक; 2017 से 2026 तक इन पर UPSC का हर प्रश्न अपने अध्याय के बाद।",
+    "short": "Ancient and Medieval India",
+    "short_hi": "प्राचीन और मध्यकालीन भारत",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "Stone Age, first farmers and the people who dug them up",
+      "title_hi": "पाषाण युग, पहले किसान और उन्हें खोदने वाले लोग",
+      "sec": 0,
+      "quiz": "detail/history-ancient-medieval-ch01.html",
+      "qid": "history-ancient-medieval-ch01",
+      "nq": 4,
+      "m": 15
+     },
+     {
+      "n": 2,
+      "title": "The Harappan cities",
+      "title_hi": "हड़प्पा के नगर",
+      "sec": 1,
+      "quiz": "detail/history-ancient-medieval-ch02.html",
+      "qid": "history-ancient-medieval-ch02",
+      "nq": 3,
+      "m": 10
+     },
+     {
+      "n": 3,
+      "title": "The Vedic age",
+      "title_hi": "वैदिक काल",
+      "sec": 2,
+      "quiz": "detail/history-ancient-medieval-ch03.html",
+      "qid": "history-ancient-medieval-ch03",
+      "nq": 4,
+      "m": 10
+     },
+     {
+      "n": 4,
+      "title": "Sixteen great states and the first towns",
+      "title_hi": "सोलह महाजनपद और पहले नगर",
+      "sec": 3,
+      "quiz": "detail/history-ancient-medieval-ch04.html",
+      "qid": "history-ancient-medieval-ch04",
+      "nq": 2,
+      "m": 10
+     },
+     {
+      "n": 5,
+      "title": "Buddhism, Jainism and other thinkers",
+      "title_hi": "बौद्ध धर्म, जैन धर्म और दूसरे विचारक",
+      "sec": 4,
+      "quiz": "detail/history-ancient-medieval-ch05.html",
+      "qid": "history-ancient-medieval-ch05",
+      "nq": 5,
+      "m": 15
+     },
+     {
+      "n": 6,
+      "title": "The Mauryan empire and Ashoka",
+      "title_hi": "मौर्य साम्राज्य और अशोक",
+      "sec": 5,
+      "quiz": "detail/history-ancient-medieval-ch06.html",
+      "qid": "history-ancient-medieval-ch06",
+      "nq": 5,
+      "m": 10
+     },
+     {
+      "n": 7,
+      "title": "After the Mauryas, and the Sangam south",
+      "title_hi": "मौर्यों के बाद, और संगम का दक्षिण",
+      "sec": 6,
+      "quiz": "detail/history-ancient-medieval-ch07.html",
+      "qid": "history-ancient-medieval-ch07",
+      "nq": 4,
+      "m": 10
+     },
+     {
+      "n": 8,
+      "title": "The Guptas and Harsha",
+      "title_hi": "गुप्त और हर्ष",
+      "sec": 7,
+      "quiz": "detail/history-ancient-medieval-ch08.html",
+      "qid": "history-ancient-medieval-ch08",
+      "nq": 5,
+      "m": 10
+     },
+     {
+      "n": 9,
+      "title": "Books, authors, law and early science",
+      "title_hi": "पुस्तकें, लेखक, क़ानून और शुरुआती विज्ञान",
+      "sec": 8,
+      "quiz": "detail/history-ancient-medieval-ch09.html",
+      "qid": "history-ancient-medieval-ch09",
+      "nq": 7,
+      "m": 10
+     },
+     {
+      "n": 10,
+      "title": "Kingdoms from 600 to 1200",
+      "title_hi": "600 से 1200 तक के राज्य",
+      "sec": 9,
+      "quiz": "detail/history-ancient-medieval-ch10.html",
+      "qid": "history-ancient-medieval-ch10",
+      "nq": 5,
+      "m": 10
+     },
+     {
+      "n": 11,
+      "title": "Money, farming and trade before the Mughals",
+      "title_hi": "मुग़लों से पहले मुद्रा, खेती और व्यापार",
+      "sec": 10,
+      "quiz": "detail/history-ancient-medieval-ch11.html",
+      "qid": "history-ancient-medieval-ch11",
+      "nq": 4,
+      "m": 10
+     },
+     {
+      "n": 12,
+      "title": "The Delhi Sultanate",
+      "title_hi": "दिल्ली सल्तनत",
+      "sec": 11,
+      "quiz": "detail/history-ancient-medieval-ch12.html",
+      "qid": "history-ancient-medieval-ch12",
+      "nq": 4,
+      "m": 10
+     },
+     {
+      "n": 13,
+      "title": "Vijayanagara, the Deccan and foreign travellers",
+      "title_hi": "विजयनगर, दक्कन और विदेशी यात्री",
+      "sec": 12,
+      "quiz": "detail/history-ancient-medieval-ch13.html",
+      "qid": "history-ancient-medieval-ch13",
+      "nq": 4,
+      "m": 10
+     },
+     {
+      "n": 14,
+      "title": "Bhakti and Sufi saints",
+      "title_hi": "भक्ति और सूफ़ी संत",
+      "sec": 13,
+      "quiz": "detail/history-ancient-medieval-ch14.html",
+      "qid": "history-ancient-medieval-ch14",
+      "nq": 2,
+      "m": 10
+     },
+     {
+      "n": 15,
+      "title": "The Mughals, Marathas and Sikhs",
+      "title_hi": "मुग़ल, मराठा और सिख",
+      "sec": 14,
+      "quiz": "detail/history-ancient-medieval-ch15.html",
+      "qid": "history-ancient-medieval-ch15",
+      "nq": 3,
+      "m": 10
+     }
+    ],
+    "n_q": 61
+   }
   },
   {
    "id": "art-culture",
