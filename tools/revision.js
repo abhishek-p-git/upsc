@@ -72,7 +72,7 @@
       var why = q.w.map(function (t, k) { return '<div><b>(' + L[k] + ')</b> ' + tx(t, (h.w || [])[k], true) + '</div>'; }).join('');
       return '<div class="qcard"><div class="meta"><span>' + esc(q.s) + ' / ' + tx(q.t, h.t) + (w ? ' / ' + tx('wrong ' + w.n + '×', w.n + ' बार गलत') + ' / ' + when(w) : '') + '</span>' +
         '<button class="btn" data-rm="' + esc(id) + '" style="padding:3px 10px;font-size:.85rem">' + tx('Remove', 'हटाएँ') + '</button></div>' +
-        '<div class="q">' + tx(q.q, h.q, true) + '</div><ol>' + opts + '</ol>' +
+        '<div class="q">' + QTEXT(q, lang(), 'hiq') + '</div><ol>' + opts + '</ol>' +
         '<details><summary>' + tx('Answer and explanation', 'उत्तर और व्याख्या') + '</summary><div class="ex"><b>(' + (q.x ? 'x' : L[q.a] + (q.b != null ? ' / ' + L[q.b] : '')) + ')</b> ' + tx(q.ex, h.ex, true) + '</div><div class="why">' + why + '</div></details></div>';
     }).join('');
     list.querySelectorAll('[data-rm]').forEach(function (b) {

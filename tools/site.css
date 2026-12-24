@@ -184,3 +184,7 @@ body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
 .fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
 body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
 @media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}

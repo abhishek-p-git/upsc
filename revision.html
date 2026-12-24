@@ -316,13 +316,27 @@ body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
 .fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
 body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
 @media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
 </style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="revision.html" class=on aria-current=page><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page" id="rv-top"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div><h1><span class="l-en">Revision: your mistakes and bookmarks</span><span class="l-hi sub">दोहराव: आपकी गलतियाँ और बुकमार्क</span></h1><p class="lede"><span class="l-en">Every question you answer wrongly in any test lands here and returns the next day. Each time you get it right on the day it is due, it returns after a longer gap: 3 days, then 7, then 21. One more right answer and it leaves the list.</span><span class="l-hi sub">किसी भी टेस्ट में गलत हुआ हर प्रश्न यहाँ आता है और अगले दिन लौटता है। नियत दिन पर सही करने पर वह हर बार लंबे अंतर के बाद लौटता है: 3 दिन, फिर 7, फिर 21। उसके बाद एक बार और सही करने पर वह सूची से हट जाता है।</span></p><p><a class="btn" href="flashcards.html"><span class="l-en">Flashcards from the notes</span><span class="l-hi sub">नोट्स से बने फ़्लैशकार्ड</span></a></p><div class="filters" id="tabs"></div><div class="row" id="acts" style="margin:8px 0 4px"></div><div id="list"></div></main><div id="app"></div><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
 if(['en','hi','both'].indexOf(L)<0)L='both';
 function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
 document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
 ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
 try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
-window.SITE_LANG=function(){return L};})();</script><script src="assets/bank.js"></script><script>/* Spaced repetition, shared by the tests, Revision, Flashcards, the home page and the task board.
+window.SITE_LANG=function(){return L};})();</script><script src="assets/bank.js"></script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
+   it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
+window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function put(s, svg) { return esc(s).replace(/\s*\[fig\]\s*/, function () { return svg ? '<span class="fig">' + svg + '</span>' : '\n(चित्र ऊपर दिया गया है)\n'; }); }
+  var h = q.h || {};
+  if (lang === 'hi' && h.q) return put(h.q, h.g || q.g);
+  var en = put(q.q, q.g);
+  return lang === 'en' || !h.q ? en : en + '<div class="' + hiClass + '">' + put(h.q, '') + '</div>';
+};
+/* Spaced repetition, shared by the tests, Revision, Flashcards, the home page and the task board.
    A wrong answer comes back after 1 day. Each time it is answered right when due, the gap grows to
    3, 7 and then 21 days; one more right answer and it leaves the list.
    List entry: {n: times wrong, d: last wrong (ms), t: test id, b: step 0-3, due: day it returns (ms, local midnight)}. */
@@ -346,7 +360,7 @@ var SRS = window.SRS = (function () {
 })();
 /* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
    Usage: window.UPSC.start(TEST)
-   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mark,neg,qual,subject,questions:[{id,t,q,o:[4],a,ex,w:[4],h:{t,q,o,ex,w},s}]}
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mark,neg,qual,subject,questions:[{id,t,q,g,o:[4],a,ex,w:[4],h:{t,q,g,o,ex,w},s}]}   (g = figure as SVG, drawn at [fig] in q; see qtext.js)
    mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT). */
 (function () {
   'use strict';
@@ -500,7 +514,7 @@ var SRS = window.SRS = (function () {
     st.vis[id] = 1;
     var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
     var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + '</span></div>' +
-      '<div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
+      '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
     q.o.forEach(function (o, k) {
       var cls = 'opt';
       if (locked) { if (isR(q, k)) cls += ' right'; else if (k === chosen) cls += q.x ? ' sel' : ' wrong'; }
@@ -660,7 +674,7 @@ var SRS = window.SRS = (function () {
       var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
       if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
       var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
-      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
       q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
       out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
     });
@@ -743,7 +757,7 @@ var SRS = window.SRS = (function () {
       var why = q.w.map(function (t, k) { return '<div><b>(' + L[k] + ')</b> ' + tx(t, (h.w || [])[k], true) + '</div>'; }).join('');
       return '<div class="qcard"><div class="meta"><span>' + esc(q.s) + ' / ' + tx(q.t, h.t) + (w ? ' / ' + tx('wrong ' + w.n + '×', w.n + ' बार गलत') + ' / ' + when(w) : '') + '</span>' +
         '<button class="btn" data-rm="' + esc(id) + '" style="padding:3px 10px;font-size:.85rem">' + tx('Remove', 'हटाएँ') + '</button></div>' +
-        '<div class="q">' + tx(q.q, h.q, true) + '</div><ol>' + opts + '</ol>' +
+        '<div class="q">' + QTEXT(q, lang(), 'hiq') + '</div><ol>' + opts + '</ol>' +
         '<details><summary>' + tx('Answer and explanation', 'उत्तर और व्याख्या') + '</summary><div class="ex"><b>(' + (q.x ? 'x' : L[q.a] + (q.b != null ? ' / ' + L[q.b] : '')) + ')</b> ' + tx(q.ex, h.ex, true) + '</div><div class="why">' + why + '</div></details></div>';
     }).join('');
     list.querySelectorAll('[data-rm]').forEach(function (b) {

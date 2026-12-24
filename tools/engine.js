@@ -1,6 +1,6 @@
 /* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
    Usage: window.UPSC.start(TEST)
-   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mark,neg,qual,subject,questions:[{id,t,q,o:[4],a,ex,w:[4],h:{t,q,o,ex,w},s}]}
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mark,neg,qual,subject,questions:[{id,t,q,g,o:[4],a,ex,w:[4],h:{t,q,g,o,ex,w},s}]}   (g = figure as SVG, drawn at [fig] in q; see qtext.js)
    mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT). */
 (function () {
   'use strict';
@@ -154,7 +154,7 @@
     st.vis[id] = 1;
     var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
     var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + '</span></div>' +
-      '<div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
+      '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
     q.o.forEach(function (o, k) {
       var cls = 'opt';
       if (locked) { if (isR(q, k)) cls += ' right'; else if (k === chosen) cls += q.x ? ' sel' : ' wrong'; }
@@ -314,7 +314,7 @@
       var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
       if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
       var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
-      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + bi(q.q, H(q, 'q'), true) + '</div>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
       q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
       out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
     });

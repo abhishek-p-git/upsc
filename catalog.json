@@ -1,6 +1,6 @@
 {
- "total": 5478,
- "hindi": 5478,
+ "total": 5558,
+ "hindi": 5558,
  "folders": [
   {
    "folder": "other-questions",
@@ -822,6 +822,71 @@
       ]
      ],
      "file": "pyq-papers/pyq-2017-gs1.html"
+    },
+    {
+     "id": "pyq-2018-csat",
+     "title": "UPSC Prelims 2018: CSAT (Paper II)",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2018: CSAT (प्रश्नपत्र II)",
+     "desc": "The real paper of 3 June 2018, Series A, with answers from UPSC's final key. No question was dropped. The graphs and figures are redrawn from the booklet. This paper is qualifying: you need 33%, which is 66 out of 200.",
+     "desc_hi": "3 जून 2018 का असली प्रश्नपत्र, Series A, UPSC की अंतिम कुंजी के उत्तरों के साथ। कोई प्रश्न नहीं हटाया गया। आलेख और चित्र पुस्तिका से दोबारा बनाए गए हैं। यह प्रश्नपत्र केवल अर्हक है: 33%, यानी 200 में से 66 अंक चाहिए।",
+     "n": 80,
+     "n_hi": 80,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Reading Comprehension",
+       26
+      ],
+      [
+       "Logical Reasoning",
+       14
+      ],
+      [
+       "Data Interpretation",
+       13
+      ],
+      [
+       "Algebra and Inequalities",
+       5
+      ],
+      [
+       "Counting and Probability",
+       5
+      ],
+      [
+       "Geometry and Mensuration",
+       4
+      ],
+      [
+       "Time, Work and Speed",
+       3
+      ],
+      [
+       "Number System",
+       2
+      ],
+      [
+       "Coding and Decoding",
+       2
+      ],
+      [
+       "Percentage, Ratio and Average",
+       2
+      ],
+      [
+       "Profit, Loss and Interest",
+       2
+      ],
+      [
+       "Sequences and Series",
+       1
+      ],
+      [
+       "Clocks and Calendars",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2018-csat.html"
     },
     {
      "id": "pyq-2018-gs1",

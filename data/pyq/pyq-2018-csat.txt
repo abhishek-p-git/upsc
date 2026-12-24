@@ -1,0 +1,1572 @@
+# id: pyq-2018-csat
+# title: UPSC Prelims 2018: CSAT (Paper II)
+# subject: Previous papers
+# desc: The real paper of 3 June 2018, Series A, with answers from UPSC's final key. No question was dropped. The graphs and figures are redrawn from the booklet. This paper is qualifying: you need 33%, which is 66 out of 200.
+# minutes: 120
+# mark: 2.5
+# neg: 0.3333
+# qual: 66.67
+
+S: CSAT
+T: Geometry and Mensuration
+Q: Consider the following three-dimensional figure:
+[fig]
+How many triangles does the above figure have?
+F: csat-2018-q01
+a) 18
+b) 20
+c) 22
+d) 24
+ANS: b
+EXP: Count the faces of the solid; each one is a triangle.
+5 triangles meet at the top point and 5 at the bottom point. A belt of 10 triangles runs between them.
+Total = 5 + 10 + 5 = 20.
+Tip: a solid with 20 equal triangular faces is called an icosahedron. Dashed lines are the edges at the back.
+a= Wrong: this leaves out 2 faces of the belt.
+b= Correct: 5 at the top, 10 in the belt and 5 at the bottom.
+c= Wrong: the solid has only 20 faces.
+d= Wrong: the solid has only 20 faces.
+
+S: CSAT
+T: Number System
+Q: Consider the following sum:
+• + 1• + 2• + •3 + •1 = 21•
+In the above sum, • stands for
+a) 4
+b) 5
+c) 6
+d) 8
+ANS: d
+EXP: Let the digit be x. Then 1• = 10 + x, 2• = 20 + x, •3 = 10x + 3, •1 = 10x + 1 and 21• = 210 + x.
+Left side = x + (10 + x) + (20 + x) + (10x + 3) + (10x + 1) = 23x + 34.
+23x + 34 = 210 + x, so 22x = 176 and x = 8.
+Check: 8 + 18 + 28 + 83 + 81 = 218.
+a= Wrong: the left side is 126, not 214.
+b= Wrong: the left side is 149, not 215.
+c= Wrong: the left side is 172, not 216.
+d= Correct: both sides are 218.
+
+S: CSAT
+T: Sequences and Series
+Q: Consider the following pattern of numbers. In each column, the number below the line is made from the three numbers above it:
+Column 1: 8, 6, 4 → 6
+Column 2: 10, 5, 6 → 11
+Column 3: 15, 7, 8 → 16
+Column 4: 13, 4, 8 → ?
+What is the number at ? in the above pattern?
+a) 17
+b) 19
+c) 21
+d) 23
+ANS: a
+EXP: In each column, take the first number, subtract the second and add the third.
+8 − 6 + 4 = 6; 10 − 5 + 6 = 11; 15 − 7 + 8 = 16.
+So the last column gives 13 − 4 + 8 = 17.
+Note: the booklet prints the numbers one below the other; here each column is written as a line.
+a= Correct: 13 − 4 + 8 = 17.
+b= Wrong: the rule gives 17.
+c= Wrong: the rule gives 17.
+d= Wrong: the rule gives 17.
+
+S: CSAT
+T: Geometry and Mensuration
+Q: How many diagonals can be drawn by joining the vertices of an octagon?
+a) 20
+b) 24
+c) 28
+d) 64
+ANS: a
+EXP: A diagonal joins two vertices that are not next to each other.
+From each of the 8 vertices, 8 − 3 = 5 diagonals can be drawn. Each diagonal is counted twice, once from each end.
+Number = 8 × 5 / 2 = 20.
+Tip: a polygon of n sides has n(n − 3)/2 diagonals.
+a= Correct: 8 × 5 / 2 = 20.
+b= Wrong: the formula gives 20.
+c= Wrong: 28 is the number of all lines joining two vertices, including the 8 sides.
+d= Wrong: 64 is only 8 × 8.
+
+S: CSAT
+T: Time, Work and Speed
+Q: The figure drawn below gives the velocity graphs of two vehicles A and B. The straight line OKP represents the velocity of vehicle A at any instant, whereas the horizontal straight line CKD represents the velocity of vehicle B at any instant. In the figure, D is the point where perpendicular from P meets the horizontal line CKD such that PD = ½ LD:
+[fig]
+What is the ratio between the distances covered by vehicles A and B in the time interval OL?
+F: csat-2018-q05
+a) 1 : 2
+b) 2 : 3
+c) 3 : 4
+d) 1 : 1
+ANS: c
+EXP: In a velocity-time graph, the distance covered is the area under the line.
+Let LD = 2 units. Then PD = 1 and LP = 3. Let OL = t.
+Distance of A = area of triangle OLP = ½ × t × 3 = 1.5t.
+Distance of B = area of rectangle OLDC = t × 2 = 2t.
+Ratio = 1.5 : 2 = 3 : 4.
+a= Wrong: A covers more than half of what B covers.
+b= Wrong: the areas are 1.5t and 2t, which is 3 : 4.
+c= Correct: the triangle is 1.5t and the rectangle is 2t.
+d= Wrong: the two would be equal only if LP were twice LD.
+
+S: CSAT
+T: Time, Work and Speed
+Q: A train 200 metres long is moving at the rate of 40 kmph. In how many seconds will it cross a man standing near the railway line?
+a) 12
+b) 15
+c) 16
+d) 18
+ANS: d
+EXP: To pass a standing man, the train covers its own length, 200 m.
+Speed = 40 × 5/18 = 100/9 metres per second.
+Time = 200 ÷ (100/9) = 18 seconds.
+a= Wrong: in 12 seconds the train moves only about 133 m.
+b= Wrong: in 15 seconds the train moves only about 167 m.
+c= Wrong: in 16 seconds the train moves only about 178 m.
+d= Correct: in 18 seconds the train moves exactly 200 m.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Global population was around 1.6 billion in 1990—today it is around 7.2 billion and growing. Recent estimates on population growth predict a global population of 9.6 billion in 2050 and 10.9 billion in 2100. Unlike Europe and North America, where only three to four per cent of population is engaged in agriculture, around 47 per cent of India's population is dependent upon agriculture. Even if India continues to do well in the service sector and the manufacturing sector picks up, it is expected that around 2030 when India overtakes China as the world's most populous country, nearly 42 per cent of India's population will still be predominantly dependent on agriculture."
+Which of the following is the most logical and rational inference that can be made from the above passage?
+a) Prosperity of agriculture sector is of critical importance to India.
+b) Indian economy greatly depends on its agriculture.
+c) India should take strict measures to control its rapid population growth.
+d) India's farming communities should switch over to other occupations to improve their economic conditions.
+ANS: a
+EXP: The passage says that about 47% of India's people depend on agriculture, and that about 42% will still do so around 2030, even if services and manufacturing do well. So the health of agriculture matters greatly to India.
+Option (b) is close. But the passage speaks of how many people depend on agriculture, not of how much the economy earns from it.
+Note: the booklet prints "1990" in the first line. The world had about 1.6 billion people in 1900; by 1990 it had over 5 billion.
+Update: India overtook China as the most populous country in 2023, according to UN estimates.
+a= Correct: nearly half the people live by it, so its prosperity is critical.
+b= Wrong: the passage gives the share of people, not the share of the economy.
+c= Wrong: the passage reports the growth but does not call for strict measures.
+d= Wrong: the passage does not ask farmers to leave farming.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Many pathogens that cause foodborne illnesses are unknown. Food contamination can occur at any stage from farm to plate. Since most cases of food poisoning go unreported, the true extent of global foodborne illnesses is unknown. Improvements in international monitoring have led to greater public awareness, yet the rapid globalization of food production increases consumers' vulnerability by making food harder to regulate and trace. 'We have the world on our plates', says an official of WHO."
+Which of the following is the most logical corollary to the above passage?
+a) With more options for food come more risks.
+b) Food processing is the source of all foodborne illnesses.
+c) We should depend on locally produced food only.
+d) Globalization of food production should be curtailed.
+ANS: a
+EXP: A corollary is something that follows naturally from what is said.
+The passage says that globalised food production widens what reaches our plates and also makes food harder to regulate and trace. So more choice brings more risk.
+a= Correct: wider choice through globalised food goes with greater vulnerability.
+b= Wrong: the passage says contamination can occur at any stage from farm to plate.
+c= Wrong: the passage does not advise giving up food from elsewhere.
+d= Wrong: the passage points to a risk but does not ask for a cut in globalisation.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"I am a scientist, privileged to be somebody who tries to understand nature using the tools of science. But it is also clear that there are some really important questions that science cannot really answer, such as: Why is there something instead of nothing? Why are we here? In those domains, I have found that faith provides a better path to answers. I find it oddly anachronistic that in today's culture there seems to be a widespread presumption that scientific and spiritual views are incompatible."
+Which of the following is the most logical and rational inference that can be made from the above passage?
+a) It is the faith and not science that can finally solve all the problems of mankind.
+b) Science and faith can be mutually complementary if their proper domains are understood.
+c) There are some very fundamental questions which cannot be answered by either science or faith.
+d) In today's culture, scientific views are given more importance than spiritual views.
+ANS: b
+EXP: The author uses science to understand nature, and faith for questions that science cannot answer. The author also rejects the idea that the two are incompatible.
+So each has its own domain, and the two can support each other.
+a= Wrong: the author does not say that faith solves all problems.
+b= Correct: this is the author's view: different domains, no conflict.
+c= Wrong: the author says faith gives a better path to those answers.
+d= Wrong: the passage speaks of a belief that the two clash, not of which is given more importance.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Though I have discarded much of past tradition and custom, and am anxious that India should rid herself of all shackles that bind and contain her and divide her people, and suppress vast numbers of them, and prevent the free development of the body and the spirit; though I seek all this, yet I do not wish to cut myself off from that past completely. I am proud of that great inheritance that has been and is, ours and I am conscious that I too, like all of us, am a link in that unbroken chain which goes back to the dawn of history in the immemorial past of India."
+The author wants India to rid herself of certain past bonds because
+a) he is not able to see the relevance of the past
+b) there is not much to be proud of
+c) he is not interested in the history of India
+d) they obstruct her physical and spiritual growth
+ANS: d
+EXP: The author wants India to shake off the shackles that "bind and contain her" and that "prevent the free development of the body and the spirit". So the reason is that these bonds hold back physical and spiritual growth.
+The author is proud of India's past and does not want to be cut off from it, which rules out the other options.
+Note: the passage is from Jawaharlal Nehru's will.
+a= Wrong: the author feels like a link in a chain that goes back to that past.
+b= Wrong: the author is proud of the great inheritance.
+c= Wrong: the author speaks with feeling about India's history.
+d= Correct: the shackles prevent free development of the body and the spirit.
+
+S: CSAT
+T: Data Interpretation
+Q: The graph given below shows imports of three different types of steel over a period of six months of a year. Study the graph and answer the question that follows.
+[fig]
+The figures in the brackets indicate the average cost per ton over six months period.
+By how much (measured in thousands of tons) did the import of sheet steel exceed the import of coil steel in the first three months of the year?
+F: csat-2018-q11
+a) 11
+b) 15
+c) 19
+d) 23
+ANS: c
+EXP: Read the bars for January, February and March.
+Sheet = 40 + 37 + 36 = 113. Coil = 30 + 31 + 33 = 94.
+Difference = 113 − 94 = 19 thousand tons.
+a= Wrong: the totals are 113 and 94, so the gap is 19.
+b= Wrong: the totals are 113 and 94, so the gap is 19.
+c= Correct: 113 − 94 = 19.
+d= Wrong: the totals are 113 and 94, so the gap is 19.
+
+S: CSAT
+T: Data Interpretation
+Q: The graph given below shows imports of three different types of steel over a period of six months of a year. Study the graph and answer the question that follows.
+[fig]
+The figures in the brackets indicate the average cost per ton over six months period.
+What was the approximate total value (in $) of sheet steel imported over the six months period?
+F: csat-2018-q11
+a) 45,555
+b) 50,555
+c) 55,550
+d) 65,750
+ANS: c
+EXP: Sheet steel in six months = 40 + 37 + 36 + 36 + 34 + 34 = 217 thousand tons.
+Average cost = $256 per ton.
+Value = 217 × 256 = 55,552 thousand dollars, so the nearest option is 55,550.
+Note: the graph is in thousands of tons, so the value is really in thousands of dollars. The booklet does not say this in the options.
+a= Wrong: this would need only about 178 thousand tons.
+b= Wrong: this would need only about 197 thousand tons.
+c= Correct: 217 × 256 = 55,552.
+d= Wrong: this would need about 257 thousand tons.
+
+S: CSAT
+T: Data Interpretation
+Q: The graph given below shows imports of three different types of steel over a period of six months of a year. Study the graph and answer the question that follows.
+[fig]
+The figures in the brackets indicate the average cost per ton over six months period.
+What was the approximate ratio of sheet steel and scrap steel imports in the first three months of the year?
+F: csat-2018-q11
+a) 1 : 1
+b) 1.2 : 1
+c) 1.4 : 1
+d) 1.6 : 1
+ANS: b
+EXP: First three months: sheet = 40 + 37 + 36 = 113; scrap = 32 + 34 + 32 = 98.
+113 ÷ 98 = 1.15, and the nearest option is 1.2 : 1.
+a= Wrong: 1.15 is nearer to 1.2 than to 1.
+b= Correct: 113 ÷ 98 = 1.15, about 1.2.
+c= Wrong: this would need about 137 thousand tons of sheet steel.
+d= Wrong: this would need about 157 thousand tons of sheet steel.
+
+S: CSAT
+T: Logical Reasoning
+Q: Rotated positions of a single solid are shown below. The various faces of the solid are marked with different symbols like dots, cross and line. Answer the question that follows the given figures.
+[fig]
+What is the symbol on the face opposite to that containing a single dot?
+F: csat-2018-q14
+a) Four dots
+b) Three dots
+c) Two dots
+d) Cross
+ANS: b
+EXP: Faces seen together in one picture touch each other, so they cannot be opposite.
+Two dots are seen with the line and one dot (I), with three dots (II) and with the cross (IV). The only face left to be opposite two dots is four dots.
+One dot is seen with the line, two dots and the cross. Four dots is already taken, so three dots is opposite one dot.
+That leaves the cross opposite the line.
+a= Wrong: four dots is opposite two dots.
+b= Correct: it is the only face left for one dot.
+c= Wrong: one dot and two dots are seen together in figures I and IV.
+d= Wrong: one dot and the cross are seen together in figure IV.
+
+S: CSAT
+T: Logical Reasoning
+Q: Rotated positions of a single solid are shown below. The various faces of the solid are marked with different symbols like dots, cross and line. Answer the question that follows the given figures.
+[fig]
+What is the symbol on the face opposite to that containing two dots?
+F: csat-2018-q14
+a) Single dot
+b) Three dots
+c) Four dots
+d) Line
+ANS: c
+EXP: Faces seen together in one picture touch each other, so they cannot be opposite.
+Two dots are seen with the line and one dot (I), with the line and three dots (II) and with the cross and one dot (IV).
+The only face never seen with two dots is four dots, so it is on the opposite face.
+a= Wrong: the two are seen together in figures I and IV.
+b= Wrong: the two are seen together in figure II.
+c= Correct: it is the only face never seen with two dots.
+d= Wrong: the two are seen together in figures I and II.
+
+S: CSAT
+T: Logical Reasoning
+Q: Rotated positions of a single solid are shown below. The various faces of the solid are marked with different symbols like dots, cross and line. Answer the question that follows the given figures.
+[fig]
+What is the symbol on the face opposite to that containing the cross?
+F: csat-2018-q14
+a) Single dot
+b) Two dots
+c) Line
+d) Four dots
+ANS: c
+EXP: Two dots are seen with the line, one dot, three dots and the cross, so two dots are opposite four dots.
+One dot is seen with the line, two dots and the cross, so one dot is opposite three dots.
+The two faces left, the cross and the line, are opposite each other.
+a= Wrong: the two are seen together in figure IV.
+b= Wrong: the two are seen together in figure IV.
+c= Correct: the other four faces pair up, which leaves these two.
+d= Wrong: four dots is opposite two dots.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"It is no longer enough for us to talk about providing for universal access to education. Making available schooling facilities is an essential prerequisite, but is insufficient to ensure that all children attend school and participate in the learning process. The school may be there, but children may not attend or they may drop out after a few months. Through school and social mapping, we must address the entire gamut of social, economic, cultural and indeed linguistic and pedagogic issues, factors that prevent children from weaker sections and disadvantaged groups, as also girls, from regularly attending and complementing elementary education. The focus must be on the poorest and most vulnerable since these groups are the most disempowered and at the greatest risk of violation or denial of their right to education. The right to education goes beyond free and compulsory education to include quality education for all. Quality is an integral part of the right to education. If the education process lacks quality, children are being denied their right. The Right of Children to Free and Compulsory Education Act lays down that the curriculum should provide for learning through activities, exploration and discovery. This places an obligation on us to change our perception of children as passive receivers of knowledge, and to move beyond the convention of using textbooks as the basis of examinations. The teaching-learning process must become stress-free; and a massive programme for curricular reform should be initiated to provide for a child-friendly learning system, that is more relevant and empowering. Teacher accountability systems and processes must ensure that children are learning, and that their right to learn in a child-friendly environment is not violated. Testing and assessment systems must be reexamined and redesigned to ensure that these do not force children to struggle between school and tuition centres, and bypass childhood."
+According to the passage, which of the following is/are of paramount importance under the Right to Education?
+1. Sending of children to school by all parents
+2. Provision of adequate physical infrastructure in schools
+3. Curricular reforms for developing child-friendly learning system
+Select the correct answer using the code given below.
+a) 1 only
+b) 1 and 2 only
+c) 3 only
+d) None of the above
+ANS: c
+EXP: Item 3 is of paramount importance: the passage wants the teaching-learning process to be free of stress and calls for a "massive programme for curricular reform" for a child-friendly learning system.
+Item 1 is not: the passage wants all children to attend, but it does not make this a duty of parents.
+Item 2 is not: the passage calls school facilities an essential prerequisite, but says they are insufficient.
+a= Wrong: the passage does not speak of parents sending their children.
+b= Wrong: neither item is given the first place in the passage.
+c= Correct: the passage calls for a massive programme of curricular reform.
+d= Wrong: item 3 does match the passage.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"It is no longer enough for us to talk about providing for universal access to education. Making available schooling facilities is an essential prerequisite, but is insufficient to ensure that all children attend school and participate in the learning process. The school may be there, but children may not attend or they may drop out after a few months. Through school and social mapping, we must address the entire gamut of social, economic, cultural and indeed linguistic and pedagogic issues, factors that prevent children from weaker sections and disadvantaged groups, as also girls, from regularly attending and complementing elementary education. The focus must be on the poorest and most vulnerable since these groups are the most disempowered and at the greatest risk of violation or denial of their right to education. The right to education goes beyond free and compulsory education to include quality education for all. Quality is an integral part of the right to education. If the education process lacks quality, children are being denied their right. The Right of Children to Free and Compulsory Education Act lays down that the curriculum should provide for learning through activities, exploration and discovery. This places an obligation on us to change our perception of children as passive receivers of knowledge, and to move beyond the convention of using textbooks as the basis of examinations. The teaching-learning process must become stress-free; and a massive programme for curricular reform should be initiated to provide for a child-friendly learning system, that is more relevant and empowering. Teacher accountability systems and processes must ensure that children are learning, and that their right to learn in a child-friendly environment is not violated. Testing and assessment systems must be reexamined and redesigned to ensure that these do not force children to struggle between school and tuition centres, and bypass childhood."
+With reference to the above passage, the following assumptions have been made:
+1. The Right to Education guarantees teachers' accountability for the learning process of children.
+2. The Right to Education guarantees 100% enrolment of children in the schools.
+3. The Right to Education intends to take full advantage of demographic dividend.
+Which of the above assumptions is/are valid?
+a) 1 only
+b) 2 and 3 only
+c) 3 only
+d) 1, 2 and 3
+ANS: a
+EXP: Assumption 1 is valid: the passage says that teacher accountability systems must ensure that children are learning.
+Assumption 2 is not valid: the passage says that schools may be there and children may still not attend. It speaks of no guarantee of 100% enrolment.
+Assumption 3 is not valid: the passage does not mention the demographic dividend.
+Note: "guarantees" in assumption 1 is stronger than the passage's words. It is still the only one with support in the passage, and UPSC's answer is (a).
+a= Correct: only teachers' accountability is supported by the passage.
+b= Wrong: neither 2 nor 3 is in the passage.
+c= Wrong: the demographic dividend is not mentioned.
+d= Wrong: 2 and 3 are not valid.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"It is no longer enough for us to talk about providing for universal access to education. Making available schooling facilities is an essential prerequisite, but is insufficient to ensure that all children attend school and participate in the learning process. The school may be there, but children may not attend or they may drop out after a few months. Through school and social mapping, we must address the entire gamut of social, economic, cultural and indeed linguistic and pedagogic issues, factors that prevent children from weaker sections and disadvantaged groups, as also girls, from regularly attending and complementing elementary education. The focus must be on the poorest and most vulnerable since these groups are the most disempowered and at the greatest risk of violation or denial of their right to education. The right to education goes beyond free and compulsory education to include quality education for all. Quality is an integral part of the right to education. If the education process lacks quality, children are being denied their right. The Right of Children to Free and Compulsory Education Act lays down that the curriculum should provide for learning through activities, exploration and discovery. This places an obligation on us to change our perception of children as passive receivers of knowledge, and to move beyond the convention of using textbooks as the basis of examinations. The teaching-learning process must become stress-free; and a massive programme for curricular reform should be initiated to provide for a child-friendly learning system, that is more relevant and empowering. Teacher accountability systems and processes must ensure that children are learning, and that their right to learn in a child-friendly environment is not violated. Testing and assessment systems must be reexamined and redesigned to ensure that these do not force children to struggle between school and tuition centres, and bypass childhood."
+According to the passage, which one of the following is critical in bringing quality in education?
+a) Ensuring regular attendance of children as well as teachers in school
+b) Giving pecuniary benefits to teachers to motivate them
+c) Understanding the socio-cultural background of children
+d) Inculcating learning through activities and discovery
+ANS: d
+EXP: Right after calling quality an integral part of the right to education, the passage says that the curriculum should provide for learning through "activities, exploration and discovery". So this is the critical step for quality.
+a= Wrong: attendance is about access to school, not about quality.
+b= Wrong: the passage does not speak of money for teachers.
+c= Wrong: the passage links social and cultural factors with attendance, not with quality.
+d= Correct: the passage names activities, exploration and discovery.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"It is no longer enough for us to talk about providing for universal access to education. Making available schooling facilities is an essential prerequisite, but is insufficient to ensure that all children attend school and participate in the learning process. The school may be there, but children may not attend or they may drop out after a few months. Through school and social mapping, we must address the entire gamut of social, economic, cultural and indeed linguistic and pedagogic issues, factors that prevent children from weaker sections and disadvantaged groups, as also girls, from regularly attending and complementing elementary education. The focus must be on the poorest and most vulnerable since these groups are the most disempowered and at the greatest risk of violation or denial of their right to education. The right to education goes beyond free and compulsory education to include quality education for all. Quality is an integral part of the right to education. If the education process lacks quality, children are being denied their right. The Right of Children to Free and Compulsory Education Act lays down that the curriculum should provide for learning through activities, exploration and discovery. This places an obligation on us to change our perception of children as passive receivers of knowledge, and to move beyond the convention of using textbooks as the basis of examinations. The teaching-learning process must become stress-free; and a massive programme for curricular reform should be initiated to provide for a child-friendly learning system, that is more relevant and empowering. Teacher accountability systems and processes must ensure that children are learning, and that their right to learn in a child-friendly environment is not violated. Testing and assessment systems must be reexamined and redesigned to ensure that these do not force children to struggle between school and tuition centres, and bypass childhood."
+What is the essential message in this passage?
+a) The Right to Education now is a Fundamental Right.
+b) The Right to Education enables the children of poor and weaker sections of the society to attend schools.
+c) The Right to Free and Compulsory Education should include quality education for all.
+d) The Government as well as parents should ensure that all children attend schools.
+ANS: c
+EXP: The passage begins by saying that access to school is not enough. It then says that the right to education "goes beyond free and compulsory education to include quality education for all". This is its main message.
+a= Wrong: this is a fact about the law, not the message of the passage.
+b= Wrong: the passage says that these children often still cannot attend.
+c= Correct: this is the central sentence of the passage.
+d= Wrong: attendance is only one part, and the passage does not mention parents.
+
+S: CSAT
+T: Coding and Decoding
+Q: If LSJXVC is the code for MUMBAI, the code for DELHI is
+a) CCIDD
+b) CDKGH
+c) CCJFG
+d) CCIFE
+ANS: a
+EXP: Each letter moves back by its own place number in the word.
+M − 1 = L, U − 2 = S, M − 3 = J, B − 4 = X, A − 5 = V, I − 6 = C.
+DELHI: D − 1 = C, E − 2 = C, L − 3 = I, H − 4 = D, I − 5 = D.
+The code is CCIDD.
+a= Correct: the letters move back by 1, 2, 3, 4 and 5.
+b= Wrong: here every letter moves back by 1 only.
+c= Wrong: the third letter must be I, not J.
+d= Wrong: the last two letters must be D and D.
+
+S: CSAT
+T: Coding and Decoding
+Q: If RAMON is written as 12345 and DINESH as 675849, then HAMAM will be written as
+a) 92233
+b) 92323
+c) 93322
+d) 93232
+ANS: b
+EXP: Each letter has a fixed digit.
+From RAMON: R = 1, A = 2, M = 3, O = 4, N = 5. From DINESH: H = 9.
+HAMAM = 9, 2, 3, 2, 3 = 92323.
+a= Wrong: this is the code of HAAMM.
+b= Correct: H, A, M, A, M = 9, 2, 3, 2, 3.
+c= Wrong: this is the code of HMMAA.
+d= Wrong: this is the code of HMAMA.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: If X is between −3 and −1, and Y is between −1 and 1, then X² − Y² is in between which of the following?
+a) −9 and 1
+b) −9 and −1
+c) 0 and 8
+d) 0 and 9
+ANS: d
+EXP: X² is between 1 and 9. Y² is at least 0 and less than 1.
+Largest: X² near 9 and Y² = 0 gives a value just under 9.
+Smallest: X² near 1 and Y² near 1 gives a value just above 0.
+So X² − Y² is between 0 and 9.
+Tip: Y can be 0, so do not take only the end values −1 and 1.
+a= Wrong: X² is always more than Y², so the value cannot be negative.
+b= Wrong: X² is always more than Y², so the value cannot be negative.
+c= Wrong: with X = −2.99 and Y = 0 the value is about 8.94, which is more than 8.
+d= Correct: the value stays above 0 and below 9.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: X and Y are natural numbers other than 1, and Y is greater than X. Which of the following represents the largest number?
+a) XY
+b) X/Y
+c) Y/X
+d) (X + Y)/XY
+ANS: a
+EXP: Take X = 2 and Y = 3.
+XY = 6, X/Y = 0.67, Y/X = 1.5, (X + Y)/XY = 5/6 = 0.83.
+In general, X is at least 2. So Y/X is less than Y, while XY is at least 2Y. X/Y and (X + Y)/XY are both less than 1.
+a= Correct: the product of two numbers above 1 is larger than either of them.
+b= Wrong: X is less than Y, so this is less than 1.
+c= Wrong: dividing by X makes Y smaller.
+d= Wrong: this equals 1/X + 1/Y, which is less than 1.
+
+S: CSAT
+T: Logical Reasoning
+Q: Read the following information and answer the question that follows.
+The plan of an office block for six officers A, B, C, D, E and F is as follows: Both B and C occupy offices to the right of the corridor (as one enters the office block) and A occupies on the left of the corridor. E and F occupy offices on opposite sides of the corridor but their offices do not face each other. The offices of C and D face each other. E does not have a corner office. F's office is further down the corridor than A's, but on the same side.
+If E sits in his office and faces the corridor, whose office is to his left?
+a) A
+b) B
+c) C
+d) D
+ANS: c
+EXP: Three offices are on each side.
+B and C are on the right and A is on the left. D faces C, so D is on the left. F is on A's side, so F is on the left, and E is on the right.
+E is not at a corner, so E is in the middle on the right. C is then at an end, and D, who faces C, is also at an end.
+F is further down than A and does not face E, so F is at the far end. D is then nearest the entrance, with C facing D.
+Left side from the entrance: D, A, F. Right side from the entrance: C, E, B.
+E is on the right side and faces the corridor, so his left hand is towards the entrance. That is C's office.
+a= Wrong: A is directly across the corridor from E.
+b= Wrong: B is on E's right.
+c= Correct: C is next to E on the side of the entrance, which is E's left.
+d= Wrong: D is on the other side of the corridor.
+
+S: CSAT
+T: Logical Reasoning
+Q: Read the following information and answer the question that follows.
+The plan of an office block for six officers A, B, C, D, E and F is as follows: Both B and C occupy offices to the right of the corridor (as one enters the office block) and A occupies on the left of the corridor. E and F occupy offices on opposite sides of the corridor but their offices do not face each other. The offices of C and D face each other. E does not have a corner office. F's office is further down the corridor than A's, but on the same side.
+Who is/are F's immediate neighbour/neighbours?
+a) A only
+b) A and D
+c) C only
+d) B and C
+ANS: a
+EXP: E is not at a corner, so E is in the middle on the right side. C and D face each other, so both are at an end.
+F is on the same side as A, further down, and does not face E. So F is at the far end on the left.
+Left side from the entrance: D, A, F. Right side from the entrance: C, E, B.
+F is at the end of the row, so only A is next to F.
+a= Correct: A is in the middle and F is at the end next to A.
+b= Wrong: D is at the other end of the same side.
+c= Wrong: C is on the other side of the corridor.
+d= Wrong: B and C are both on the other side of the corridor.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"'Desertification' is a term used to explain a process of decline in the biological productivity of an ecosystem, leading to total loss of productivity. While this phenomenon is often linked to the arid, semi-arid and sub-humid ecosystems, even in the humid tropics, the impact could be most dramatic. Impoverishment of human-impacted terrestrial ecosystems may exhibit itself in a variety of ways: accelerated erosion as in the mountain regions of the country, salinization of land as in the semi-arid and arid 'green revolution' areas of the country, e.g., Haryana and western Uttar Pradesh, and site quality decline—a common phenomenon due to general decline in tree cover and monotonous monoculture of rice/wheat across the Indian plains. A major consequence of deforestation is that it relates to adverse alterations in the hydrology and related soil and nutrient losses. The consequences of deforestation invariably arise out of site degradation through erosive losses. Tropical Asia, Africa and South America have the highest levels of erosion. The already high rates for the tropics are increasing at an alarming rate (e.g., through the major river systems—Ganga and Brahmaputra, in the Indian context), due to deforestation and ill-suited land management practices subsequent to forest clearing. In the mountain context, the declining moisture retention of the mountain soils, drying up of the underground springs and smaller rivers in the Himalayan region could be attributed to drastic changes in the forest cover. An indirect consequence is drastic alteration in the upland-lowland interaction, mediated through water. The current concern the tea planter of Assam has is about the damage to tea plantations due to frequent inundation along the flood-plains of Brahmaputra, and the damage to tea plantation and the consequent loss in tea productivity is due to rising level of the river bottom because of siltation and the changing course of the river system. The ultimate consequences of site desertification are soil degradation, alteration in available water and its quality, and the consequent decline in food, fodder and fuel-wood yields essential for the economic well-being of rural communities."
+According to the passage, which of the following are the consequences of decline in forest cover?
+1. Loss of topsoil
+2. Loss of smaller rivers
+3. Adverse effect on agricultural production
+4. Declining of groundwater
+Select the correct answer using the code given below.
+a) 1, 2 and 3 only
+b) 2, 3 and 4 only
+c) 1 and 4 only
+d) 1, 2, 3 and 4
+ANS: d
+EXP: All four are in the passage.
+1: deforestation brings soil and nutrient losses and erosion.
+2: smaller rivers in the Himalayan region are drying up because of changes in forest cover.
+3: the final result is a decline in food, fodder and fuel-wood yields.
+4: underground springs are drying up and available water is altered.
+a= Wrong: the drying up of underground springs shows the loss of groundwater.
+b= Wrong: loss of soil through erosion is stated clearly.
+c= Wrong: 2 and 3 are also in the passage.
+d= Correct: all four are stated or clearly implied.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"'Desertification' is a term used to explain a process of decline in the biological productivity of an ecosystem, leading to total loss of productivity. While this phenomenon is often linked to the arid, semi-arid and sub-humid ecosystems, even in the humid tropics, the impact could be most dramatic. Impoverishment of human-impacted terrestrial ecosystems may exhibit itself in a variety of ways: accelerated erosion as in the mountain regions of the country, salinization of land as in the semi-arid and arid 'green revolution' areas of the country, e.g., Haryana and western Uttar Pradesh, and site quality decline—a common phenomenon due to general decline in tree cover and monotonous monoculture of rice/wheat across the Indian plains. A major consequence of deforestation is that it relates to adverse alterations in the hydrology and related soil and nutrient losses. The consequences of deforestation invariably arise out of site degradation through erosive losses. Tropical Asia, Africa and South America have the highest levels of erosion. The already high rates for the tropics are increasing at an alarming rate (e.g., through the major river systems—Ganga and Brahmaputra, in the Indian context), due to deforestation and ill-suited land management practices subsequent to forest clearing. In the mountain context, the declining moisture retention of the mountain soils, drying up of the underground springs and smaller rivers in the Himalayan region could be attributed to drastic changes in the forest cover. An indirect consequence is drastic alteration in the upland-lowland interaction, mediated through water. The current concern the tea planter of Assam has is about the damage to tea plantations due to frequent inundation along the flood-plains of Brahmaputra, and the damage to tea plantation and the consequent loss in tea productivity is due to rising level of the river bottom because of siltation and the changing course of the river system. The ultimate consequences of site desertification are soil degradation, alteration in available water and its quality, and the consequent decline in food, fodder and fuel-wood yields essential for the economic well-being of rural communities."
+Which of the following is/are the correct inference/inferences that can be made from the passage?
+1. Deforestation can cause changes in the course of rivers.
+2. Salinization of land takes place due to human activities only.
+3. Intense monoculture practice in plains is a major reason for desertification in Tropical Asia, Africa and South America.
+Select the correct answer using the code given below.
+a) 1 only
+b) 1 and 2 only
+c) 2 and 3 only
+d) None of the above is a correct inference
+ANS: a
+EXP: Statement 1 is correct: the passage links loss of forest cover with siltation and "the changing course of the river system".
+Statement 2 is not correct: the passage gives salinization in the 'green revolution' areas as an example of human impact, but does not say that this is the only cause.
+Statement 3 is not correct: the passage links monoculture of rice and wheat with the Indian plains. For Tropical Asia, Africa and South America it speaks of high erosion.
+a= Correct: only statement 1 can be inferred.
+b= Wrong: "only" in statement 2 goes beyond the passage.
+c= Wrong: neither statement can be inferred.
+d= Wrong: statement 1 is a correct inference.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"'Desertification' is a term used to explain a process of decline in the biological productivity of an ecosystem, leading to total loss of productivity. While this phenomenon is often linked to the arid, semi-arid and sub-humid ecosystems, even in the humid tropics, the impact could be most dramatic. Impoverishment of human-impacted terrestrial ecosystems may exhibit itself in a variety of ways: accelerated erosion as in the mountain regions of the country, salinization of land as in the semi-arid and arid 'green revolution' areas of the country, e.g., Haryana and western Uttar Pradesh, and site quality decline—a common phenomenon due to general decline in tree cover and monotonous monoculture of rice/wheat across the Indian plains. A major consequence of deforestation is that it relates to adverse alterations in the hydrology and related soil and nutrient losses. The consequences of deforestation invariably arise out of site degradation through erosive losses. Tropical Asia, Africa and South America have the highest levels of erosion. The already high rates for the tropics are increasing at an alarming rate (e.g., through the major river systems—Ganga and Brahmaputra, in the Indian context), due to deforestation and ill-suited land management practices subsequent to forest clearing. In the mountain context, the declining moisture retention of the mountain soils, drying up of the underground springs and smaller rivers in the Himalayan region could be attributed to drastic changes in the forest cover. An indirect consequence is drastic alteration in the upland-lowland interaction, mediated through water. The current concern the tea planter of Assam has is about the damage to tea plantations due to frequent inundation along the flood-plains of Brahmaputra, and the damage to tea plantation and the consequent loss in tea productivity is due to rising level of the river bottom because of siltation and the changing course of the river system. The ultimate consequences of site desertification are soil degradation, alteration in available water and its quality, and the consequent decline in food, fodder and fuel-wood yields essential for the economic well-being of rural communities."
+With reference to 'desertification', as described in the passage, the following assumptions have been made:
+1. Desertification is a phenomenon in tropical areas only.
+2. Deforestation invariably leads to floods and desertification.
+Which of the above assumptions is/are valid?
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: d
+EXP: Assumption 1 is not valid: the passage says that desertification is often linked to arid, semi-arid and sub-humid ecosystems, and adds the humid tropics.
+Assumption 2 is not valid: the passage says that the consequences of deforestation invariably arise through site degradation. It does not say that floods and desertification must always follow.
+a= Wrong: the passage does not limit desertification to tropical areas.
+b= Wrong: "invariably leads to floods" is not what the passage says.
+c= Wrong: neither is valid.
+d= Correct: both go beyond the passage.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"A diversity of natural assets will be needed to cope with climate change and ensure productive agriculture, forestry, and fisheries. For example, crop varieties are needed that perform well under drought, heat, and enhanced CO₂. But the private-sector and farmer-led process of choosing crops favours homogeneity adapted to past or current conditions, not varieties capable of producing consistently high yields in warmer, wetter, or drier conditions. Accelerated breeding programmes are needed to conserve a wider pool of genetic resources of existing crops, breeds, and their wild relatives. Relatively intact ecosystems, such as forested catchments, mangroves, wetlands, can buffer the impacts of climate change. Under a changing climate, these ecosystems are themselves at risk, and management approaches will need to be more proactive and adaptive. Connections between natural areas, such as migration corridors, may be needed to facilitate species movements to keep up with the change in climate."
+With reference to the above passage, which of the following would assist us in coping with the climate change?
+1. Conservation of natural water sources
+2. Conservation of wider gene pool
+3. Existing crop management practices
+4. Migration corridors
+Select the correct answer using the code given below.
+a) 1, 2 and 3 only
+b) 1, 2 and 4 only
+c) 3 and 4 only
+d) 1, 2, 3 and 4
+ANS: b
+EXP: Item 1 helps: intact ecosystems such as forested catchments and wetlands can buffer the impacts of climate change.
+Item 2 helps: the passage asks for conserving a wider pool of genetic resources.
+Item 3 does not help: the present way of choosing crops favours homogeneity suited to past or current conditions.
+Item 4 helps: migration corridors would let species move as the climate changes.
+a= Wrong: existing crop practices are criticised in the passage.
+b= Correct: 1, 2 and 4 are all recommended.
+c= Wrong: 3 does not help, and 1 and 2 are missing.
+d= Wrong: 3 does not help.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"A diversity of natural assets will be needed to cope with climate change and ensure productive agriculture, forestry, and fisheries. For example, crop varieties are needed that perform well under drought, heat, and enhanced CO₂. But the private-sector and farmer-led process of choosing crops favours homogeneity adapted to past or current conditions, not varieties capable of producing consistently high yields in warmer, wetter, or drier conditions. Accelerated breeding programmes are needed to conserve a wider pool of genetic resources of existing crops, breeds, and their wild relatives. Relatively intact ecosystems, such as forested catchments, mangroves, wetlands, can buffer the impacts of climate change. Under a changing climate, these ecosystems are themselves at risk, and management approaches will need to be more proactive and adaptive. Connections between natural areas, such as migration corridors, may be needed to facilitate species movements to keep up with the change in climate."
+With reference to the above passage, the following assumptions have been made:
+1. Diversification of livelihoods acts as a coping strategy for climate change.
+2. Adoption of monocropping practice leads to the extinction of plant varieties and their wild relatives.
+Which of the above assumptions is/are valid?
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: c
+EXP: Assumption 1 is not valid: the passage speaks of a diversity of natural assets, crops and ecosystems. It says nothing about people's livelihoods.
+Assumption 2 is valid: farmers and companies choose uniform crops, and the passage wants the genetic resources of existing crops and their wild relatives to be conserved. This assumes that they are being lost.
+Note: assumption 1 is a sensible idea in general, but the answer must rest on the passage. "Extinction" in assumption 2 is stronger than the passage's words; UPSC's answer is (b).
+a= Wrong: livelihoods are not mentioned in the passage.
+b= Wrong: the call to conserve crops and wild relatives assumes that uniformity threatens them.
+c= Correct: assumption 1 is not in the passage.
+d= Wrong: assumption 2 is valid.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Today, the top environmental challenge is a combination of people and their aspirations. If the aspirations are more like the frugal ones we had after the Second World War, a lot more is possible than if we view the planet as a giant shopping mall. We need to get beyond the fascination with glitter and understand that the planet works as a biological system."
+Which of the following is the most crucial and logical inference that can be made from the above passage?
+a) The Earth can meet only the basic needs of humans for food, clothing and shelter.
+b) The only way to meet environmental challenge is to limit human population.
+c) Reducing our consumerism is very much in our own interest.
+d) Knowledge of biological systems can only help us save this planet.
+ANS: c
+EXP: The passage contrasts frugal aspirations with a view of the planet as "a giant shopping mall", and asks us to get beyond "the fascination with glitter". So it is in our interest to consume less.
+a= Wrong: the passage does not limit what the Earth can meet to food, clothing and shelter.
+b= Wrong: the passage speaks of people and their aspirations, not of population alone.
+c= Correct: fewer wants make "a lot more" possible.
+d= Wrong: understanding the planet is one part; the passage does not say that knowledge alone will save it.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Some people believe that leadership is a quality which you have at birth or not at all. This theory is false, for the art of leadership can be acquired and can indeed be taught. This discovery is made in time of war and the results achieved can surprise even the instructors. Faced with the alternatives of going left or right, every soldier soon grasps that a prompt decision either way is better than an endless discussion. A firm choice of direction has an even chance of being right while to do nothing will be almost certainly wrong."
+The author of the passage holds the view that
+a) leadership can be taught through war experience only
+b) leadership can be acquired as well as taught
+c) the results of training show that more people acquire leadership than are expected
+d) despite rigorous instruction, very few leaders are produced
+ANS: b
+EXP: The passage says that "the art of leadership can be acquired and can indeed be taught", and calls the belief that it comes only at birth false.
+a= Wrong: war is where this was discovered, not the only way to learn it.
+b= Correct: these are the author's own words.
+c= Wrong: the results surprise the instructors, but no such number is given.
+d= Wrong: the passage says the opposite: training gives good results.
+
+S: CSAT
+T: Number System
+Q: A number consists of three digits of which the middle one is zero and their sum is 4. If the number formed by interchanging the first and last digits is greater than the number itself by 198, then the difference between the first and last digits is
+a) 1
+b) 2
+c) 3
+d) 4
+ANS: b
+EXP: Let the number be 100a + c, as the middle digit is 0. After interchanging, it is 100c + a.
+Difference = 99(c − a) = 198, so c − a = 2.
+Check: a + c = 4 gives a = 1 and c = 3; 301 − 103 = 198.
+a= Wrong: a difference of 1 gives 99.
+b= Correct: 99 × 2 = 198.
+c= Wrong: a difference of 3 gives 297.
+d= Wrong: a difference of 4 gives 396.
+
+S: CSAT
+T: Geometry and Mensuration
+Q: A solid cube of 3 cm side, painted on all its faces, is cut up into small cubes of 1 cm side. How many of the small cubes will have exactly two painted faces?
+a) 12
+b) 8
+c) 6
+d) 4
+ANS: a
+EXP: Small cubes with exactly two painted faces lie on the edges of the large cube, but not at its corners.
+Each edge has 3 small cubes, of which 1 is not at a corner. A cube has 12 edges, so the number is 12 × 1 = 12.
+Tip: of the 27 small cubes, 8 have three painted faces, 12 have two, 6 have one and 1 has none.
+a= Correct: there is one such cube on each of the 12 edges.
+b= Wrong: 8 corner cubes have three painted faces.
+c= Wrong: 6 cubes at the centres of the faces have one painted face.
+d= Wrong: there are 12 such cubes.
+
+S: CSAT
+T: Counting and Probability
+Q: While writing all the numbers from 700 to 1000, how many numbers occur in which the digit at hundred's place is greater than the digit at ten's place, and the digit at ten's place is greater than the digit at unit's place?
+a) 61
+b) 64
+c) 85
+d) 91
+ANS: c
+EXP: Fix the hundred's digit and choose two different smaller digits. They can be placed in falling order in only one way.
+Hundred's digit 7: choose 2 from 0 to 6 = 21.
+Hundred's digit 8: choose 2 from 0 to 7 = 28.
+Hundred's digit 9: choose 2 from 0 to 8 = 36.
+The number 1000 does not fit. Total = 21 + 28 + 36 = 85.
+a= Wrong: the total is 85.
+b= Wrong: 64 is only 28 + 36, without the numbers from 700 to 799.
+c= Correct: 21 + 28 + 36 = 85.
+d= Wrong: the total is 85.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: If Pen < Pencil, Pencil < Book and Book > Cap, then which one of the following is always true?
+a) Pen > Cap
+b) Pen < Book
+c) Pencil = Cap
+d) Pencil > Cap
+ANS: b
+EXP: Pen < Pencil and Pencil < Book, so Pen < Book is always true.
+Cap is only known to be less than Book. It can be less than, equal to or more than Pen and Pencil.
+a= Wrong: Cap cannot be compared with Pen.
+b= Correct: it follows through Pencil.
+c= Wrong: Cap cannot be compared with Pencil.
+d= Wrong: Cap cannot be compared with Pencil.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: A bookseller sold 'a' number of Geography textbooks at the rate of ₹x per book, 'a + 2' number of History textbooks at the rate of ₹(x + 2) per book and 'a − 2' number of Mathematics textbooks at the rate of ₹(x − 2) per book. What is his total sale in ₹?
+a) 3x + 3a
+b) 3ax + 8
+c) 9ax
+d) x³a³
+ANS: b
+EXP: Geography = ax.
+History = (a + 2)(x + 2) = ax + 2a + 2x + 4.
+Mathematics = (a − 2)(x − 2) = ax − 2a − 2x + 4.
+Total = 3ax + 8.
+Tip: put a = 3 and x = 5. The sale is 15 + 35 + 3 = 53, and 3 × 15 + 8 = 53.
+a= Wrong: this adds x and a instead of multiplying them.
+b= Correct: the terms 2a and 2x cancel out, and 4 + 4 = 8 remains.
+c= Wrong: the three sales are added, which gives 3ax and not 9ax.
+d= Wrong: the sales are added, not multiplied.
+
+S: CSAT
+T: Counting and Probability
+Q: A bag contains 15 red balls and 20 black balls. Each ball is numbered either 1 or 2 or 3. 20% of the red balls are numbered 1 and 40% of them are numbered 3. Similarly, among the black balls, 45% are numbered 2 and 30% are numbered 3. A boy picks a ball at random. He wins if the ball is red and numbered 3 or if it is black and numbered 1 or 2. What are the chances of his winning?
+a) 1/2
+b) 4/7
+c) 5/9
+d) 12/13
+ANS: b
+EXP: Red balls numbered 3 = 40% of 15 = 6.
+Black balls numbered 1 or 2 = 70% of 20 = 14.
+Winning balls = 6 + 14 = 20 out of 35.
+Chance = 20/35 = 4/7.
+a= Wrong: this would need 17.5 winning balls.
+b= Correct: 20 of the 35 balls win.
+c= Wrong: 20/35 is 4/7, not 5/9.
+d= Wrong: 15 balls lose, so the chance is far lower than this.
+
+S: CSAT
+T: Time, Work and Speed
+Q: Two persons, A and B are running on a circular track. At the start, B is ahead of A and their positions make an angle of 30° at the centre of the circle. When A reaches the point diametrically opposite to his starting point, he meets B. What is the ratio of speeds of A and B, if they are running with uniform speeds?
+a) 6 : 5
+b) 4 : 3
+c) 6 : 1
+d) 4 : 2
+ANS: a
+EXP: A runs half the circle, which is 180°.
+B started 30° ahead, so B runs 180° − 30° = 150° in the same time.
+Ratio of speeds = 180 : 150 = 6 : 5.
+a= Correct: 180° : 150° = 6 : 5.
+b= Wrong: this would need a start of 45°.
+c= Wrong: 6 : 1 compares A's run with the 30° gap.
+d= Wrong: this would need a start of 90°.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: A student has to get 40% marks to pass in an examination. Suppose he gets 30 marks and fails by 30 marks, then what are the maximum marks in the examination?
+a) 100
+b) 120
+c) 150
+d) 300
+ANS: c
+EXP: Pass marks = 30 + 30 = 60.
+60 is 40% of the maximum, so the maximum = 60 ÷ 0.4 = 150.
+a= Wrong: 40% of 100 is 40, not 60.
+b= Wrong: 40% of 120 is 48, not 60.
+c= Correct: 40% of 150 is 60.
+d= Wrong: 40% of 300 is 120, not 60.
+
+S: CSAT
+T: Counting and Probability
+Q: 19 boys turn out for playing hockey. Of these, 11 are wearing hockey shirts and 14 are wearing hockey pants. There are no boys without shirts and/or pants. What is the number of boys wearing full uniform?
+a) 3
+b) 5
+c) 6
+d) 8
+ANS: c
+EXP: Every boy wears a shirt, pants or both.
+Shirts + pants = 11 + 14 = 25, which is 6 more than the 19 boys. So 6 boys were counted twice, as they wear both.
+a= Wrong: 11 + 14 − 3 = 22, not 19.
+b= Wrong: 5 is the number wearing only a shirt.
+c= Correct: 11 + 14 − 6 = 19.
+d= Wrong: 8 is the number wearing only pants.
+
+S: CSAT
+T: Logical Reasoning
+Q: Read the information given below and answer the question that follows.
+A, B, C and D are students. They are studying in four different cities, viz., P, Q, R and S (not necessarily in that order). They are studying in Science college, Arts college, Commerce college and Engineering college (not necessarily in that order), which are situated in four different States, viz., Gujarat, Rajasthan, Assam and Kerala (not necessarily in that order). Further, it is given that:
+(i) D is studying in Assam
+(ii) Arts college is located in city S which is in Rajasthan
+(iii) A is studying in Commerce college
+(iv) B is studying in city Q
+(v) Science college is located in Kerala
+A is studying in
+a) Rajasthan
+b) Gujarat
+c) city Q
+d) Kerala
+ANS: b
+EXP: A is in the Commerce college. D is in Assam, so D is not in the Arts college (Rajasthan) or the Science college (Kerala); D is in the Engineering college. B is in city Q, so B is not in the Arts college (city S); B is in the Science college. C is left with the Arts college. So: A – Commerce, Gujarat; B – Science, Kerala, city Q; C – Arts, Rajasthan, city S; D – Engineering, Assam.
+A studies in the Commerce college, which is in Gujarat.
+a= Wrong: C studies in Rajasthan.
+b= Correct: the Commerce college is in Gujarat.
+c= Wrong: B studies in city Q.
+d= Wrong: B studies in Kerala.
+
+S: CSAT
+T: Logical Reasoning
+Q: Read the information given below and answer the question that follows.
+A, B, C and D are students. They are studying in four different cities, viz., P, Q, R and S (not necessarily in that order). They are studying in Science college, Arts college, Commerce college and Engineering college (not necessarily in that order), which are situated in four different States, viz., Gujarat, Rajasthan, Assam and Kerala (not necessarily in that order). Further, it is given that:
+(i) D is studying in Assam
+(ii) Arts college is located in city S which is in Rajasthan
+(iii) A is studying in Commerce college
+(iv) B is studying in city Q
+(v) Science college is located in Kerala
+Science college is located in
+a) city Q
+b) city S
+c) city R
+d) city P
+ANS: a
+EXP: A is in the Commerce college. D is in Assam, so D is not in the Arts college (Rajasthan) or the Science college (Kerala); D is in the Engineering college. B is in city Q, so B is not in the Arts college (city S); B is in the Science college. C is left with the Arts college. So: A – Commerce, Gujarat; B – Science, Kerala, city Q; C – Arts, Rajasthan, city S; D – Engineering, Assam.
+The Science college is where B studies, and B is in city Q.
+a= Correct: B studies there, in city Q.
+b= Wrong: city S has the Arts college.
+c= Wrong: city R has the Commerce or the Engineering college.
+d= Wrong: city P has the Commerce or the Engineering college.
+
+S: CSAT
+T: Logical Reasoning
+Q: Read the information given below and answer the question that follows.
+A, B, C and D are students. They are studying in four different cities, viz., P, Q, R and S (not necessarily in that order). They are studying in Science college, Arts college, Commerce college and Engineering college (not necessarily in that order), which are situated in four different States, viz., Gujarat, Rajasthan, Assam and Kerala (not necessarily in that order). Further, it is given that:
+(i) D is studying in Assam
+(ii) Arts college is located in city S which is in Rajasthan
+(iii) A is studying in Commerce college
+(iv) B is studying in city Q
+(v) Science college is located in Kerala
+C is studying in
+a) Science college
+b) Rajasthan
+c) Gujarat
+d) city Q
+ANS: b
+EXP: A is in the Commerce college. D is in Assam, so D is not in the Arts college (Rajasthan) or the Science college (Kerala); D is in the Engineering college. B is in city Q, so B is not in the Arts college (city S); B is in the Science college. C is left with the Arts college. So: A – Commerce, Gujarat; B – Science, Kerala, city Q; C – Arts, Rajasthan, city S; D – Engineering, Assam.
+C studies in the Arts college in city S, Rajasthan.
+a= Wrong: B studies in the Science college.
+b= Correct: the Arts college is in Rajasthan.
+c= Wrong: A studies in Gujarat.
+d= Wrong: B studies in city Q.
+
+S: CSAT
+T: Logical Reasoning
+Q: Read the information given below and answer the question that follows.
+A, B, C and D are students. They are studying in four different cities, viz., P, Q, R and S (not necessarily in that order). They are studying in Science college, Arts college, Commerce college and Engineering college (not necessarily in that order), which are situated in four different States, viz., Gujarat, Rajasthan, Assam and Kerala (not necessarily in that order). Further, it is given that:
+(i) D is studying in Assam
+(ii) Arts college is located in city S which is in Rajasthan
+(iii) A is studying in Commerce college
+(iv) B is studying in city Q
+(v) Science college is located in Kerala
+Which one of the following statements is correct?
+a) D is not studying in city S.
+b) A is studying in Science college.
+c) A is studying in Kerala.
+d) Engineering college is located in Gujarat.
+ANS: a
+EXP: A is in the Commerce college. D is in Assam, so D is not in the Arts college (Rajasthan) or the Science college (Kerala); D is in the Engineering college. B is in city Q, so B is not in the Arts college (city S); B is in the Science college. C is left with the Arts college. So: A – Commerce, Gujarat; B – Science, Kerala, city Q; C – Arts, Rajasthan, city S; D – Engineering, Assam.
+City S is in Rajasthan, while D studies in Assam. So D is not in city S.
+a= Correct: D is in Assam and city S is in Rajasthan.
+b= Wrong: A studies in the Commerce college.
+c= Wrong: A studies in Gujarat.
+d= Wrong: the Engineering college is in Assam.
+
+S: CSAT
+T: Logical Reasoning
+Q: Read the information given below and answer the question that follows.
+A, B, C and D are students. They are studying in four different cities, viz., P, Q, R and S (not necessarily in that order). They are studying in Science college, Arts college, Commerce college and Engineering college (not necessarily in that order), which are situated in four different States, viz., Gujarat, Rajasthan, Assam and Kerala (not necessarily in that order). Further, it is given that:
+(i) D is studying in Assam
+(ii) Arts college is located in city S which is in Rajasthan
+(iii) A is studying in Commerce college
+(iv) B is studying in city Q
+(v) Science college is located in Kerala
+Which one of the following statements is correct regarding Engineering college?
+a) C is studying there.
+b) B is studying there.
+c) It is located in Gujarat.
+d) D is studying there.
+ANS: d
+EXP: A is in the Commerce college. D is in Assam, so D is not in the Arts college (Rajasthan) or the Science college (Kerala); D is in the Engineering college. B is in city Q, so B is not in the Arts college (city S); B is in the Science college. C is left with the Arts college. So: A – Commerce, Gujarat; B – Science, Kerala, city Q; C – Arts, Rajasthan, city S; D – Engineering, Assam.
+The Engineering college is in Assam, and D studies there.
+a= Wrong: C studies in the Arts college.
+b= Wrong: B studies in the Science college.
+c= Wrong: the Commerce college is in Gujarat.
+d= Correct: D studies in Assam, where the Engineering college is.
+
+S: CSAT
+T: Logical Reasoning
+Q: Read the information given below and answer the question that follows.
+A, B, C and D are students. They are studying in four different cities, viz., P, Q, R and S (not necessarily in that order). They are studying in Science college, Arts college, Commerce college and Engineering college (not necessarily in that order), which are situated in four different States, viz., Gujarat, Rajasthan, Assam and Kerala (not necessarily in that order). Further, it is given that:
+(i) D is studying in Assam
+(ii) Arts college is located in city S which is in Rajasthan
+(iii) A is studying in Commerce college
+(iv) B is studying in city Q
+(v) Science college is located in Kerala
+Which one of the following statements is correct?
+a) Engineering college is located in Assam.
+b) City Q is situated in Assam.
+c) C is studying in Kerala.
+d) B is studying in Gujarat.
+ANS: a
+EXP: A is in the Commerce college. D is in Assam, so D is not in the Arts college (Rajasthan) or the Science college (Kerala); D is in the Engineering college. B is in city Q, so B is not in the Arts college (city S); B is in the Science college. C is left with the Arts college. So: A – Commerce, Gujarat; B – Science, Kerala, city Q; C – Arts, Rajasthan, city S; D – Engineering, Assam.
+The Engineering college, where D studies, is in Assam.
+a= Correct: D studies in Assam, in the Engineering college.
+b= Wrong: city Q is in Kerala.
+c= Wrong: C studies in Rajasthan.
+d= Wrong: B studies in Kerala.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"All actions to address climate change ultimately involve costs. Funding is vital in order for countries like India to design and implement adaptation and mitigation plans and projects. The problem is more severe for developing countries like India, which would be one of the hardest hit by climate change, given its need to finance development. Most countries do indeed treat climate change as real threat and are striving to address it in a more comprehensive and integrated manner with the limited resources at their disposal."
+With reference to the above passage, the following assumptions have been made:
+1. Climate change is not a challenge for developed countries.
+2. Climate change is a complex policy issue and also a development issue for many countries.
+3. Ways and means of finance must be found to enable developing countries to enhance their adaptive capacity.
+Which of the above assumptions is/are valid?
+a) 1 and 2 only
+b) 3 only
+c) 2 and 3 only
+d) 1, 2 and 3
+ANS: c
+EXP: Assumption 1 is not valid: the passage says that the problem is more severe for developing countries, not that developed countries have none.
+Assumption 2 is valid: countries have to deal with climate change along with their need to finance development.
+Assumption 3 is valid: funding is called vital for adaptation and mitigation in countries like India.
+a= Wrong: assumption 1 is not valid.
+b= Wrong: assumption 2 is also valid.
+c= Correct: both follow from the passage.
+d= Wrong: assumption 1 is not valid.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Cooking with biomass and coal in India is now recognized to cause major health problems, with women and children in poor populations facing the greatest risk. There are more than 10 lakh premature deaths each year from household air pollution due to polluting cooking fuels with another 1.5 lakh due to their contribution to general outdoor air pollution in the country. Although the fraction of the Indian population using clean cooking fuels, such as LPG, natural gas and electricity, is slowly rising, the number using polluting solid fuels as their primary cooking fuel has remained static for nearly 30 years at about 70 crore."
+Which of the following is the most crucial and logical inference that can be made from the above passage?
+a) Rural people are giving up the use of polluting solid fuels due to their increasing awareness of health hazards.
+b) Subsidizing the use of clean cooking fuels will solve the problem of India's indoor air pollution.
+c) India should increase its import of natural gas and produce more electricity.
+d) Access to cooking gas can reduce premature deaths in poor households.
+ANS: d
+EXP: The passage links over 10 lakh premature deaths a year with polluting cooking fuels, and says that poor women and children face the greatest risk. LPG is named as a clean fuel. So access to cooking gas in poor households can reduce such deaths.
+a= Wrong: the number of people using polluting fuels has stayed at about 70 crore.
+b= Wrong: the passage does not mention subsidies, and "will solve" is too strong.
+c= Wrong: the passage does not discuss imports or power generation.
+d= Correct: clean fuel removes the cause of these deaths.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Scientific knowledge has its dangers, but so has every great thing. Over and beyond the dangers with which it threatens the present, it opens up as nothing else can, the vision of a possible happy world; a world without poverty, without war, with little illness. Science, whatever unpleasant consequences it may have by the way, is in its very nature a liberator."
+Which one of the following is the most important implication of the passage?
+a) A happy world is a dream of science.
+b) Science only can build a happy world, but it is also the only major threat.
+c) A happy world is not possible without science.
+d) A happy world is not at all possible with or without science.
+ANS: a
+EXP: The passage says that science "opens up as nothing else can" the vision of a happy world without poverty and war. If nothing else can do it, a happy world is not possible without science.
+Option (a) is close, but it turns the passage's claim into a mere dream. The words "as nothing else can" point to (c).
+a= Correct: the passage calls it a possible world that science opens up, not just a dream.
+b= Wrong: the passage says that science has dangers, not that it is the only major threat.
+c= Wrong: "as nothing else can" makes science necessary.
+d= Wrong: the passage calls a happy world possible.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The Arctic's vast reserves of fossil fuel, fish and minerals are now accessible for a longer period in a year. But unlike Antarctica, which is protected from exploitation by the Antarctic Treaty framed during the Cold War and is not subject to territorial claims by any country, there is no legal regime protecting the Arctic from industrialization, especially at a time when the world craves for more and more resources. The distinct possibility of ice-free summer has prompted countries with Arctic coastline to scramble for great chunks of the melting ocean."
+Which one of the following is the most important implication of the passage?
+a) India can have territorial claims in the Arctic territory and free access to its resources.
+b) Melting of summer ice in the Arctic leads to changes in the geopolitics.
+c) The Arctic region will solve the world's future problem of resource crunch.
+d) The Arctic region has more resources than Antarctica.
+ANS: b
+EXP: The passage says that the prospect of ice-free summers has made Arctic coastal countries "scramble for great chunks of the melting ocean". Melting ice is thus changing relations among countries, which is geopolitics.
+Note: seven countries had made claims in Antarctica. The Antarctic Treaty of 1959 did not cancel them; it froze them and allows no new ones.
+a= Wrong: the passage speaks only of countries with an Arctic coastline.
+b= Correct: melting ice has set off a scramble among countries.
+c= Wrong: the passage does not say that the world's shortage will be solved.
+d= Wrong: the passage does not compare the resources of the two regions.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Being a member of the WTO, India is bound by the agreements that have been signed and ratified by its members, including itself. According to Article 6 of the Agriculture Agreement, providing minimum support prices for agricultural products is considered distorting and is subject to limits. The subsidy arising from 'minimal supports' cannot exceed 10 per cent of the value of agricultural production for developing countries. PDS in India entails minimum support prices and public stockholding of food grains. It is possible that, in some years, the subsidy to producers will exceed 10 per cent of the value of agricultural production."
+What is the crucial message conveyed by the above passage?
+a) India should revise its PDS.
+b) India should not be a member of WTO.
+c) For India, food security collides with trade.
+d) India provides food security to its poor.
+ANS: c
+EXP: India's food security rests on minimum support prices and public stocks of food grains. WTO rules limit the subsidy that comes from such support to 10 per cent of the value of production, and India may cross this limit in some years. So food security comes into conflict with trade rules.
+a= Wrong: the passage does not advise changing the PDS.
+b= Wrong: the passage does not advise leaving the WTO.
+c= Correct: support prices for food security can break the trade limit.
+d= Wrong: this is true, but it is not the main message.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"India's educational system is modelled on the mass education system that developed in the 19th century in Europe and later spread around the world. The goal of the system is to condition children as 'good' citizens and productive workers. This suited the industrial age that needed the constant supply of a compliant workforce with a narrow set of capabilities. Our educational institutes resemble factories with bells, uniforms and batch-processing of learners, designed to get learners to conform. But, from an economic point of view, the environment today is very different. It is a complex, volatile and globally interconnected world."
+With reference to the above passage, the following assumptions have been made:
+1. India continues to be a developing country essentially due to its faulty education system.
+2. Today's learners need to acquire new-age skill-sets.
+3. A good number of Indians go to some developed countries for education because the educational systems there are a perfect reflection of the societies in which they function.
+Which of the above assumptions is/are valid?
+a) 1 and 3 only
+b) 2 only
+c) 2 and 3 only
+d) 1, 2 and 3
+ANS: b
+EXP: Assumption 1 is not valid: the passage criticises the education system but does not make it the reason for India being a developing country.
+Assumption 2 is valid: the system suited the industrial age, but today's world is complex, volatile and interconnected. So learners need new skills.
+Assumption 3 is not valid: the passage does not speak of Indians going abroad to study.
+a= Wrong: neither 1 nor 3 is valid.
+b= Correct: a changed world needs new skills.
+c= Wrong: assumption 3 is not in the passage.
+d= Wrong: assumptions 1 and 3 are not valid.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The practice of dieting has become an epidemic; everyone is looking out for a way to attain that perfect body. We are all different with respect to our ethnicity, genetics, family history, gender, age, physical and mental and spiritual health status, lifestyles and preferences. Thereby we also differ in what foods we tolerate or are sensitive to. So we really cannot reduce so many complexities into one diet or diet book. This explains the failure of diets across the world in curbing obesity. Unless the reasons for weight gain are well understood and addressed and unless habits are changed permanently, no diet is likely to succeed."
+What is the most logical and rational inference that can be made from the above passage?
+a) Obesity has become an epidemic all over the world.
+b) A lot of people are obsessed with attaining a perfect body.
+c) Obesity is essentially an incurable disease.
+d) There is no perfect diet or one solution for obesity.
+ANS: d
+EXP: The passage says that people differ in many ways and that so many complexities cannot be reduced "into one diet or diet book". It adds that diets fail unless causes are addressed and habits are changed.
+So no single diet or solution works for everyone.
+a= Wrong: the passage calls dieting an epidemic, not obesity.
+b= Wrong: this is stated, but it is only the starting point of the passage.
+c= Wrong: the passage says weight gain can be dealt with if its causes are addressed.
+d= Correct: people differ, so one diet cannot suit all.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Monoculture carries great risks. A single disease or pest can wipe out swathes of the world's food production, an alarming prospect given that its growing and wealthier population will eat 70% more by 2050. The risks are magnified by the changing climate. As the planet warms and monsoon rains intensify, farmlands in Asia will flood. North America will suffer more intense droughts, and crop diseases will spread to new latitudes."
+Which of the following is the most logical, rational and crucial message given by the passage?
+a) Preserving crop genetic diversity is an insurance against the effects of climate change.
+b) Despite great risks, monoculture is the only way to ensure food security in the world.
+c) More and more genetically modified crops only can save the world from impending shortages of food.
+d) Asia and North America will be worst sufferers from climate change and the consequent shortage of food.
+ANS: a
+EXP: The passage says that monoculture carries great risks, as a single disease or pest can wipe out food crops, and that climate change magnifies these risks. The lesson is to keep crops genetically diverse, so that some survive.
+a= Correct: diversity protects against the risks the passage describes.
+b= Wrong: the passage warns against monoculture.
+c= Wrong: the passage does not mention genetically modified crops.
+d= Wrong: these are examples of effects, not the message.
+
+S: CSAT
+T: Profit, Loss and Interest
+Q: A shopkeeper sells an article at ₹40 and gets X% profit. However, when he sells it at ₹20, he faces same percentage of loss. What is the original cost of the article?
+a) ₹10
+b) ₹20
+c) ₹30
+d) ₹40
+ANS: c
+EXP: The profit and the loss are the same percentage of the same cost, so they are equal in rupees.
+40 − cost = cost − 20, so 2 × cost = 60 and cost = ₹30.
+The percentage is 10/30 = 33⅓%.
+a= Wrong: at ₹20 there would be a profit, not a loss.
+b= Wrong: at ₹20 there would be no loss.
+c= Correct: the profit and the loss are both ₹10.
+d= Wrong: at ₹40 there would be no profit.
+
+S: CSAT
+T: Counting and Probability
+Q: There are 24 equally spaced points lying on the circumference of a circle. What is the maximum number of equilateral triangles that can be drawn by taking sets of three points as the vertices?
+a) 4
+b) 6
+c) 8
+d) 12
+ANS: c
+EXP: For an equilateral triangle, the three points must be equally spaced, which means 24 ÷ 3 = 8 steps apart.
+Starting from points 1 to 8 gives 8 different triangles. Starting from point 9 gives the first triangle again.
+Number = 24 ÷ 3 = 8.
+a= Wrong: each point belongs to one triangle, so there are 24 ÷ 3 = 8.
+b= Wrong: each point belongs to one triangle, so there are 24 ÷ 3 = 8.
+c= Correct: 24 points shared by triangles of 3 points each.
+d= Wrong: 12 triangles would need 36 points.
+
+S: CSAT
+T: Clocks and Calendars
+Q: Consider the sequence given below:
+4/12/95, 1/1/96, 29/1/96, 26/2/96, ....
+What is the next term of the series?
+a) 24/3/96
+b) 25/3/96
+c) 26/3/96
+d) 27/3/96
+ANS: b
+EXP: The terms are dates written as day/month/year, and each is 28 days after the one before.
+1996 is a leap year, so February has 29 days. From 26 February, 3 days take us to 29 February, and 25 more days take us to 25 March.
+The next term is 25/3/96.
+a= Wrong: this is only 27 days later.
+b= Correct: 26 February + 28 days = 25 March in a leap year.
+c= Wrong: this would be right if February had 28 days.
+d= Wrong: this is 30 days later.
+
+S: CSAT
+T: Geometry and Mensuration
+Q: Twelve equal squares are placed to fit in a rectangle of diagonal 5 cm. There are three rows containing four squares each. No gaps are left between adjacent squares. What is the area of each square?
+a) 5/7 sq cm
+b) 7/5 sq cm
+c) 1 sq cm
+d) 25/12 sq cm
+ANS: c
+EXP: Let the side of each square be s. The rectangle is 4s long and 3s wide.
+Its diagonal = √(16s² + 9s²) = 5s = 5 cm, so s = 1 cm.
+Area of each square = 1 sq cm.
+a= Wrong: the side comes to exactly 1 cm.
+b= Wrong: the side comes to exactly 1 cm.
+c= Correct: 5s = 5 gives s = 1.
+d= Wrong: the rectangle's area is 12 sq cm, not 25.
+
+S: CSAT
+T: Data Interpretation
+Q: Consider the following graph:
+[fig]
+Which one of the following statements is not correct with reference to the graph given above?
+F: csat-2018-q61
+a) On 1st June, the actual progress of work was less than expected.
+b) The actual rate of progress of work was the greatest during the month of August.
+c) The work was actually completed before the expected time.
+d) During the period from 1st April to 1st September, at no time was the actual progress more than the expected progress.
+ANS: d
+EXP: The question asks for the statement that is not correct.
+On 1st June the actual progress was about 20%, against 50% expected, so (a) is correct.
+The solid line is steepest in August, so (b) is correct.
+The solid line reaches 100% in the middle of August, while the dashed line reaches it on 1st September, so (c) is correct.
+The solid line rises above the dashed line in August, so (d) is not correct.
+a= Wrong: this statement is correct: about 20% against 50%.
+b= Wrong: this statement is correct: the solid line is steepest in August.
+c= Wrong: this statement is correct: the work ended about mid-August.
+d= Correct: in August the actual progress moved above the expected line.
+
+S: CSAT
+T: Counting and Probability
+Q: For a sports meet, a winners' stand comprising three wooden blocks is in the following form:
+[fig]
+There are six different colours available to choose from and each of the three wooden blocks is to be painted such that no two of them has the same colour. In how many different ways can the winners' stand be painted?
+F: csat-2018-q62
+a) 120
+b) 81
+c) 66
+d) 36
+ANS: a
+EXP: The three blocks are of different heights, so the order of colours matters.
+First block: 6 colours. Second block: 5 colours. Third block: 4 colours.
+Number of ways = 6 × 5 × 4 = 120.
+a= Correct: 6 × 5 × 4 = 120.
+b= Wrong: the number of ways is 120.
+c= Wrong: the number of ways is 120.
+d= Wrong: 36 is 6 × 6, for two blocks that may share a colour.
+
+S: CSAT
+T: Data Interpretation
+Q: Consider the following graph in which the birthrate and death rate of a country are given, and answer the question that follows.
+[fig]
+Looking at the graph, it can be inferred that from 1990 to 2010
+F: csat-2018-q63
+a) population growth rate has increased
+b) population growth rate has decreased
+c) growth rate of population has remained stable
+d) population growth rate shows no trend
+ANS: d
+EXP: The growth rate is the gap between the birthrate and the death rate.
+Read roughly from the graph, the gap was about 9 in 1990, 11.5 in 1995, 12 in 2000 and 11 in 2010, per thousand.
+It first rose and then fell slightly, so there is no single trend through the period.
+Note: the gap in 2010 is a little wider than in 1990, so (a) looks possible. But the rise did not continue after 2000, and UPSC's answer is (d).
+a= Wrong: it rose only up to about 2000.
+b= Wrong: the gap in 2010 is not smaller than in 1990.
+c= Wrong: the gap changed from about 9 to about 12.
+d= Correct: it rose first and then dipped slightly.
+
+S: CSAT
+T: Data Interpretation
+Q: Consider the following graph in which the birthrate and death rate of a country are given, and answer the question that follows.
+[fig]
+With reference to the above graph, consider the following statements considering 1970 as base year:
+1. Population has stabilized after 35 years.
+2. Population growth rate has stabilized after 35 years.
+3. Death rate has fallen by 10% in the first 10 years.
+4. Birthrate has stabilized after 35 years.
+Which of the above are the most logical and rational statements that can be made from the above graph?
+F: csat-2018-q63
+a) 1 and 2 only
+b) 1, 2 and 3
+c) 3 and 4
+d) 2 and 4
+ANS: d
+EXP: 35 years after 1970 is 2005.
+Statement 1 is not correct: after 2005 the birthrate is still about 18 and the death rate about 7, so the population keeps growing.
+Statement 2 is correct: both lines are nearly flat after 2005, so the gap between them is steady.
+Statement 3 is not correct: the death rate fell from 25 to about 21, which is about 16%.
+Statement 4 is correct: the birthrate line is flat from 2005.
+a= Wrong: statement 1 is not correct.
+b= Wrong: statements 1 and 3 are not correct.
+c= Wrong: statement 3 is not correct.
+d= Correct: both lines are flat after 2005.
+
+S: CSAT
+T: Data Interpretation
+Q: Average hourly earnings per year (E) of the workers in a firm are represented in figures A and B as follows:
+[fig]
+From the figures, it is observed that the
+F: csat-2018-q65
+a) values of E are different
+b) ranges (i.e., the difference between the maximum and the minimum) of E are different
+c) slopes of the graphs are same
+d) rates of increase of E are different
+ANS: c
+EXP: Read the points. In both figures E is 20, 25, 30, 35 and 40 from 2013 to 2017.
+So the values, the range (40 − 20 = 20) and the yearly increase (5) are the same in both. The slope, which is the increase per year, is therefore the same.
+Tip: Fig. A starts its axis at 20 and Fig. B at 0. This changes how steep the line looks, but not the data.
+a= Wrong: the values are the same in both figures.
+b= Wrong: the range is 20 in both.
+c= Correct: E rises by 5 a year in both.
+d= Wrong: the increase is 5 a year in both.
+
+S: CSAT
+T: Logical Reasoning
+Q: Consider the following figures:
+[fig]
+The correct answer figure that will replace the question mark is
+F: csat-2018-q66
+a) Figure (a)
+b) Figure (b)
+c) Figure (c)
+d) Figure (d)
+ANS: a
+EXP: Each figure has a head with a body, and a set of legs. Every row has each kind once.
+Heads and bodies: dot with a cup, square with a straight line, triangle with an arch.
+Legs: 2 bent legs, 3 plain legs, 4 forked legs.
+The third row already has the triangle with an arch and the dot with a cup, so the square with a straight line is missing. It already has 3 plain legs and 4 forked legs, so 2 bent legs are missing.
+The missing figure is a square head on a straight line with 2 bent legs.
+a= Correct: square head, straight line and 2 bent legs.
+b= Wrong: the dot goes with a cup, and the third row already has it.
+c= Wrong: the triangle goes with an arch, and the third row already has it.
+d= Wrong: the dot goes with a cup, and here it is at the wrong end.
+
+S: CSAT
+T: Data Interpretation
+Q: Consider the following figures A and B:
+[fig]
+The manufacturing cost and projected sales for a product are shown in the above figures A and B respectively. What is the minimum number of pieces that should be manufactured to avoid a loss?
+F: csat-2018-q67
+a) 2000
+b) 2500
+c) 3000
+d) 3500
+ANS: a
+EXP: There is no loss when the total sales are at least equal to the cost.
+At 1000 pieces: cost = ₹6 lakh, sales = 1000 × 400 = ₹4 lakh, a loss.
+At 2000 pieces: cost = ₹7 lakh, sales = 2000 × 350 = ₹7 lakh, no loss and no profit.
+So at least 2000 pieces are needed.
+a= Correct: cost and sales are both ₹7 lakh.
+b= Wrong: there is already no loss at 2000 pieces.
+c= Wrong: there is already no loss at 2000 pieces.
+d= Wrong: there is already no loss at 2000 pieces.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: A lift has the capacity of 18 adults or 30 children. How many children can board the lift with 12 adults?
+a) 6
+b) 10
+c) 12
+d) 15
+ANS: b
+EXP: 12 adults take 12/18 = 2/3 of the capacity, so 1/3 is left.
+1/3 of 30 children = 10 children.
+a= Wrong: 6 more adults could board, but they equal 10 children.
+b= Correct: one-third of 30 is 10.
+c= Wrong: one-third of 30 is 10.
+d= Wrong: 15 children need half the capacity, but only one-third is left.
+
+S: CSAT
+T: Profit, Loss and Interest
+Q: A person bought a refrigerator worth ₹22,800 with 12.5% interest compounded yearly. At the end of first year he paid ₹8,650 and at the end of second year ₹9,125. How much will he have to pay at the end of third year to clear the debt?
+a) ₹9,990
+b) ₹10,000
+c) ₹10,590
+d) ₹11,250
+ANS: d
+EXP: 12.5% is 1/8, so each year the debt is multiplied by 9/8.
+End of first year: 22,800 × 9/8 = 25,650; after paying 8,650, 17,000 is left.
+End of second year: 17,000 × 9/8 = 19,125; after paying 9,125, 10,000 is left.
+End of third year: 10,000 × 9/8 = ₹11,250.
+a= Wrong: interest for the third year must be added to 10,000.
+b= Wrong: this is the debt at the start of the third year.
+c= Wrong: the third year's interest is 1,250, not 590.
+d= Correct: 10,000 + 1,250 = 11,250.
+
+S: CSAT
+T: Logical Reasoning
+Q: Consider the following figures:
+[fig]
+In the figures (I) to (VI) above, some parts are shown to change their positions in regular directions. Following the same sequence, which of the figures given below will appear at (VII) stage?
+F: csat-2018-q70
+a) Figure (a)
+b) Figure (b)
+c) Figure (c)
+d) Figure (d)
+ANS: b
+EXP: The square moves one sector clockwise each time: top, upper right, lower right, bottom, lower left, upper left.
+The triangle moves one sector anticlockwise each time: lower left, bottom, lower right, upper right, top, upper left.
+At stage VII the square comes back to the top and the triangle to the lower left. This is the same as figure (I).
+Note: the four answer figures are drawn below the dotted line.
+a= Wrong: the square must be at the top.
+b= Correct: square at the top and triangle at the lower left.
+c= Wrong: the two are together only at stages III and VI.
+d= Wrong: the square must be at the top, not the triangle.
+
+S: CSAT
+T: Data Interpretation
+Q: Consider the following graphs. The curves in the graphs indicate different age groups in the populations of two countries A and B over a period of few decades:
+[fig]
+With reference to the above graphs, which of the following are the most logical and rational inferences that can be made?
+1. Over the last two and a half decades, the dependency ratio for country B has decreased.
+2. By the end of next two and a half decades, the dependency ratio of country A will be much less than that of country B.
+3. In the next two decades, the work-force relative to its total population will increase in country B as compared to country A.
+Select the correct answer using the code given below.
+F: csat-2018-q71
+a) 1 and 2 only
+b) 2 and 3 only
+c) 1 and 3 only
+d) 1, 2 and 3
+ANS: c
+EXP: Dependency ratio = (people under 15 + people over 64) ÷ people of 15 to 64. The paper is of 2018. All values below are read roughly from the graphs.
+Statement 1 is correct: in country B the ratio fell from about 0.36/0.52 = 0.7 in 1990 to about 0.45/0.77 = 0.6 in 2010.
+Statement 2 is not correct: around 2040 the ratio is about 0.5 in both countries, and it is slightly higher in A, which has many more people over 64.
+Statement 3 is correct: from 2010 to 2030 the share of the 15 to 64 group rises in B (from about 63% to 67%) and falls in A (from about 71% to 68%).
+a= Wrong: statement 2 is not correct.
+b= Wrong: statement 2 is not correct.
+c= Correct: the 15 to 64 group grows fastest in country B.
+d= Wrong: statement 2 is not correct.
+
+S: CSAT
+T: Logical Reasoning
+Q: Lakshmi, her brother, her daughter and her son are badminton players. A game of doubles is about to begin:
+(i) Lakshmi's brother is directly across the net from her daughter.
+(ii) Her son is diagonally across the net from the worst player's sibling.
+(iii) The best player and the worst player are on the same side of the net.
+Who is the best player?
+a) Her brother
+b) Her daughter
+c) Her son
+d) Lakshmi
+ANS: a
+EXP: From (i), the brother and the daughter face each other. So Lakshmi and the son are on opposite sides and also face each other.
+Case 1: the son is on the brother's side. Then the daughter is diagonal to the son, so she is the worst player's sibling. The worst player is the son, and his partner, the brother, is the best.
+Case 2: the son is on the daughter's side. Then the brother is diagonal to the son, so he is the worst player's sibling. The worst player is Lakshmi, and her partner, the brother, is the best.
+In both cases the best player is her brother.
+a= Correct: he is the worst player's partner in both cases.
+b= Wrong: she is on the other side from the worst player in both cases.
+c= Wrong: he is the worst player in case 1 and on the other side in case 2.
+d= Wrong: she is on the other side in case 1 and the worst player in case 2.
+
+S: CSAT
+T: Data Interpretation
+Q: The graph given below indicates the changes in key policy rates made by the Central Bank several times in a year:
+[fig]
+Which one of the following can be the most likely reason for the Central Bank for such an action?
+F: csat-2018-q73
+a) Encouraging foreign investment
+b) Increasing the liquidity
+c) Encouraging both public and private savings
+d) Anti-inflationary stance
+ANS: d
+EXP: The repo rate rose from 5.50% to 7.50% and the reverse repo rate from 4.00% to 6.50%, while the CRR stayed at 6.00%.
+Raising these rates makes borrowing costlier for banks and draws money out of the system. This lowers demand and is the usual step against inflation.
+a= Wrong: foreign investment is not the main aim of repeated repo rate rises.
+b= Wrong: higher rates reduce liquidity.
+c= Wrong: better returns on savings may follow, but this is not the main aim.
+d= Correct: repeated rate rises are meant to control prices.
+
+S: CSAT
+T: Data Interpretation
+Q: The following table gives the GDP growth rate and Tele-density data of different States of a country in a particular year. Study the table and answer the question that follows.
+State: per capita income ($); GDP growth rate (%); Tele-density
+State 1: 704; 9.52; 70.27
+State 2: 419; 5.31; 35.88
+State 3: 254; 10.83; 50.07
+State 4: 545; 9.78; 5.94
+State 5: 891; 10.8; 76.12
+State 6: 1077; 11.69; 77.5
+State 7: 900; 8.88; 104.86
+State 8: 395; 5.92; 6
+State 9: 720; 7.76; 82.25
+State 10: 893; 9.55; 96.7
+State 11: 363; 4.7; 57.7
+State 12: 966; 7.85; 63.8
+State 13: 495; 9.37; 52.3
+State 14: 864; 5.46; 97.9
+State 15: 497; 7.48; 62.3
+State 16: 777; 7.03; 93.8
+State 17: 335; 5.8; 49.9
+State 18: 599; 7.49; 47.84
+With reference to the above table, which of the following is/are the most logical and rational inference/inferences that can be made?
+1. Higher per capita income is generally associated with higher Tele-density.
+2. Higher GDP growth rate always ensures higher per capita income.
+3. Higher GDP growth rate does not necessarily ensure higher Tele-density.
+Select the correct answer using the code given below.
+a) 1 only
+b) 2 and 3
+c) 1 and 3
+d) 3 only
+ANS: c
+EXP: Statement 1 is correct: the nine States with incomes above $700 have a Tele-density of 63.8 or more, and the other nine have 62.3 or less.
+Statement 2 is not correct: State 3 grows at 10.83% but has the lowest income, $254.
+Statement 3 is correct: State 4 grows at 9.78% but has the lowest Tele-density, 5.94.
+a= Wrong: statement 3 is also correct.
+b= Wrong: "always" makes statement 2 wrong.
+c= Correct: the table supports both.
+d= Wrong: statement 1 is also correct.
+
+S: CSAT
+T: Data Interpretation
+Q: The following table gives the GDP growth rate and Tele-density data of different States of a country in a particular year. Study the table and answer the question that follows.
+State: per capita income ($); GDP growth rate (%); Tele-density
+State 1: 704; 9.52; 70.27
+State 2: 419; 5.31; 35.88
+State 3: 254; 10.83; 50.07
+State 4: 545; 9.78; 5.94
+State 5: 891; 10.8; 76.12
+State 6: 1077; 11.69; 77.5
+State 7: 900; 8.88; 104.86
+State 8: 395; 5.92; 6
+State 9: 720; 7.76; 82.25
+State 10: 893; 9.55; 96.7
+State 11: 363; 4.7; 57.7
+State 12: 966; 7.85; 63.8
+State 13: 495; 9.37; 52.3
+State 14: 864; 5.46; 97.9
+State 15: 497; 7.48; 62.3
+State 16: 777; 7.03; 93.8
+State 17: 335; 5.8; 49.9
+State 18: 599; 7.49; 47.84
+With reference to the above table, the following assumptions have been made:
+1. Nowadays, prosperity of an already high performing State cannot be sustained without making further large investments in its telecom infrastructure.
+2. Nowadays, a very high Tele-density is the most essential condition for promoting the business and economic growth in a State.
+Which of the above assumptions is/are valid?
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: d
+EXP: Assumption 1 is not valid: the table gives figures for one year only and says nothing about investment or about sustaining prosperity.
+Assumption 2 is not valid: State 4 has a Tele-density of only 5.94 and still grows at 9.78%, while State 14 has 97.9 and grows at 5.46%.
+a= Wrong: the table has no data on telecom investment.
+b= Wrong: some States grow fast with a low Tele-density.
+c= Wrong: neither is supported by the table.
+d= Correct: both go beyond the table.
+
+S: CSAT
+T: Data Interpretation
+Q: The following graph indicates the composition of our tax revenue for a period of two decades:
+[fig]
+With reference to the above graph, which of the following is/are the most logical and rational inference/inferences that can be made?
+1. During the given period, the revenue from Direct Taxes as percentage of gross tax revenue has increased while that of Indirect Taxes decreased.
+2. The trend in the revenue from Excise Duty demonstrates that the growth of manufacturing sector has been negative during the given period.
+Select the correct answer using the code given below.
+F: csat-2018-q76
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: a
+EXP: Corporate tax and personal income tax are direct taxes. Excise, customs and service tax are indirect taxes. The values are read roughly from the graph.
+Statement 1 is correct: direct taxes rose from about one-fifth of the total to nearly three-fifths, while indirect taxes fell from about four-fifths to a little over two-fifths.
+Statement 2 is not correct: the graph shows the share of excise in total tax revenue. The share can fall while manufacturing grows, if other taxes grow faster or excise rates are cut.
+a= Correct: only the first inference follows from the graph.
+b= Wrong: a falling share does not mean a shrinking sector.
+c= Wrong: statement 2 is not correct.
+d= Wrong: statement 1 is correct.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: If x − y = 8, then which of the following must be true?
+1. Both x and y must be positive for any value of x and y.
+2. If x is positive, y must be negative for any value of x and y.
+3. If x is negative, y must be positive for any value of x and y.
+Select the correct answer using the code given below.
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2 nor 3
+ANS: d
+EXP: x = y + 8, so x is always 8 more than y. Test each statement with one example.
+Statement 1 is not correct: x = 2 and y = −6 give 8.
+Statement 2 is not correct: x = 10 and y = 2 give 8, and both are positive.
+Statement 3 is not correct: if x is negative, y is even smaller. For example, x = −1 and y = −9.
+a= Wrong: y can be negative.
+b= Wrong: x and y can both be positive.
+c= Wrong: neither is always true.
+d= Correct: each statement fails for some values.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The quest for cheap and plentiful meat has resulted in factory farms where more and more animals are squeezed into smaller lots in cruel and shocking conditions. Such practices have resulted in many of the world's health pandemics such as the avian flu. Worldwide, livestock are increasingly raised in cruel, cramped conditions, where animals spend their short lives under artificial light, pumped full of antibiotics and growth hormones, until the day they are slaughtered. Meat production is water-intensive. 15000 litres of water is needed for every kilogram of meat compared with 3400 litres for rice, 3300 litres for eggs and 255 litres for a kilogram of potatoes."
+What is the most rational and crucial message given by the passage?
+a) Mass production of meat through industrial farming is cheap and is suitable for providing protein nutrition to poor countries.
+b) Meat-producing industry violates the laws against cruelty to animals.
+c) Mass production of meat through industrial farming is undesirable and should be stopped immediately.
+d) Environmental cost of meat production is unsustainable when it is produced through industrial farming.
+ANS: d
+EXP: The passage lists the costs of factory farms: health pandemics, cruel conditions, antibiotics and heavy use of water. A kilogram of meat needs 15000 litres of water, against 255 litres for potatoes. So producing meat this way costs the environment too much to go on.
+Option (c) is close, but the passage does not ask for an immediate stop.
+a= Wrong: the passage criticises such farming and does not mention protein for poor countries.
+b= Wrong: the passage speaks of cruelty, not of breaking laws.
+c= Wrong: "stopped immediately" goes beyond the passage.
+d= Correct: the use of water and the health risks show an unsustainable cost.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"A male tiger was removed from Pench Tiger Reserve and was relocated in Panna National Park. Later, this tiger trekked toward his home 250 miles away. The trek of this solitary tiger highlights a crisis. Many wildlife reserves exist OTL as islands of fragile habitat in a vast sea of humanity, yet tigers can range over a hundred miles, seeking prey, mates and territory. Nearly a third of India's tigers live outside tiger reserves, a situation that is dangerous for both human and animal. Prey and tigers can only disperse if there are recognized corridors of land between protected areas to allow unmolested passage."
+Which of the following is the most rational and crucial message given by the passage?
+a) The conflict between man and wildlife cannot be resolved, no matter what efforts we make.
+b) Safe wildlife corridors between protected areas is an essential aspect of conservation efforts.
+c) India needs to declare more protected areas and set up more tiger reserves.
+d) India's National Parks and Tiger Reserves need to be professionally managed.
+ANS: b
+EXP: The passage describes a tiger that walked 250 miles back home, and reserves that are like islands. It ends by saying that prey and tigers can disperse only if there are recognised corridors of land between protected areas. That is the message.
+a= Wrong: the passage offers corridors as a way out.
+b= Correct: the passage ends with the need for corridors.
+c= Wrong: the passage asks for links between reserves, not for more reserves.
+d= Wrong: the passage does not discuss how reserves are managed.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"A male tiger was removed from Pench Tiger Reserve and was relocated in Panna National Park. Later, this tiger trekked toward his home 250 miles away. The trek of this solitary tiger highlights a crisis. Many wildlife reserves exist OTL as islands of fragile habitat in a vast sea of humanity, yet tigers can range over a hundred miles, seeking prey, mates and territory. Nearly a third of India's tigers live outside tiger reserves, a situation that is dangerous for both human and animal. Prey and tigers can only disperse if there are recognized corridors of land between protected areas to allow unmolested passage."
+With reference to the above passage, the following assumptions have been made:
+1. The strategy of conservation of wildlife by relocating them from one protected area to another is not often successful.
+2. India does not have suitable legislation to save the tigers, and its conservation efforts have failed which forced the tigers to live outside protected areas.
+Which of the above assumptions is/are valid?
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: a
+EXP: Assumption 1 is not valid: the passage tells of one relocated tiger that walked back. One case does not show that relocation often fails.
+Assumption 2 is not valid: the passage does not mention laws or failed efforts. It says that tigers need to range widely and that reserves are cut off from each other.
+Note: assumption 1 may seem to fit the tiger's story, but "not often successful" is a general claim that the passage does not make. UPSC's answer is (d).
+a= Correct: one tiger's journey does not prove a general rule.
+b= Wrong: the passage does not speak of legislation.
+c= Wrong: neither is valid.
+d= Wrong: both go beyond the passage.
+
+# id: pyq-2018-csat
+# title: UPSC Prelims 2018: CSAT (Paper II)
+# subject: Previous papers
+# desc: The real paper of 3 June 2018, Series A, with answers from UPSC's final key. No question was dropped. The graphs and figures are redrawn from the booklet. This paper is qualifying: you need 33%, which is 66 out of 200.
+# minutes: 120
+# mark: 2.5
+# neg: 0.3333
+# qual: 66.67

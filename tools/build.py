@@ -19,6 +19,9 @@ Question tests
                                          that progress and the mistakes list know each question's subject)
       T: Topic name                     (optional; carries over to following questions)
       Q: Question text (may continue on following lines)
+      F: name                           (optional, English file only; the figure data/figures/<name>.svg, and
+                                         <name>.hi.svg if its labels are in words. Both question texts then need a
+                                         line [fig] where the figure goes. Draw with currentColor, not fixed colours)
       a) option A   b) ...   c) ...   d) ...   (one per line)
       ANS: c                            (ANS: x = dropped by UPSC: shown, explained, never scored; ANS: c/d = UPSC accepted both)
       EXP: Why the answer is right (may continue on following lines)
@@ -41,6 +44,7 @@ import flashcards  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / 'tools'
+FIGS = ROOT / 'data' / 'figures'
 EXAM = '2027-05-23'
 MILESTONES = [('2027-01-13', 'UPSC notification', 'UPSC अधिसूचना'),
               ('2027-02-02', 'Last date to apply', 'आवेदन की अंतिम तिथि'),
@@ -122,6 +126,9 @@ def parse(path):
             continue
         if cur is None:
             raise SystemExit(f'{path}:{ln}: text outside a question: {s[:60]}')
+        if s.startswith('F:') and mode == 'q':
+            cur['g'] = s[2:].strip()
+            continue
         m = OPT.match(s)
         if m and mode in ('q', 'o'):
             cur['o']['abcd'.index(m.group(1))] = m.group(2).strip()
@@ -170,6 +177,15 @@ def parse(path):
             errs.append(f'{where}: needs 4 option notes')
         q['id'] = f"{meta.get('id', path.stem)}-{i:03d}"
         del q['ln']
+        if ('g' in q or '[fig]' in q['q']) and not path.name.endswith('.hi.txt'):
+            if q['q'].count('[fig]') != 1 or 'g' not in q:
+                errs.append(f'{where}: a figure needs both "F: name" and one line [fig] in the question')
+            elif not (FIGS / f'{q["g"]}.svg').exists():
+                errs.append(f'{where}: no such figure: {q["g"]}.svg')
+            else:
+                hf = FIGS / f'{q["g"]}.hi.svg'
+                q['g_hi'] = hf.read_text(encoding='utf-8').strip() if hf.exists() else ''
+                q['g'] = (FIGS / f'{q["g"]}.svg').read_text(encoding='utf-8').strip()
     if errs:
         raise SystemExit('\n'.join(errs))
     return meta, qs
@@ -178,6 +194,8 @@ def parse(path):
 def attach_hindi(en_path, qs):
     hp = en_path.with_name(en_path.stem + '.hi.txt')
     if not hp.exists():
+        for q in qs:
+            q.pop('g_hi', None)
         return {}, 0
     meta, hq = parse(hp)
     n = min(len(hq), len(qs))
@@ -187,6 +205,12 @@ def attach_hindi(en_path, qs):
         qs[i]['h'] = {'t': hq[i]['t'], 'q': hq[i]['q'], 'o': hq[i]['o'], 'ex': hq[i]['ex'], 'w': hq[i]['w']}
     if len(hq) > len(qs):
         raise SystemExit(f'{hp.name}: has {len(hq)} questions but English has {len(qs)}')
+    for i, q in enumerate(qs):
+        g_hi = q.pop('g_hi', '')
+        if i < n and hq[i]['q'].count('[fig]') != ('g' in q):
+            raise SystemExit(f'{hp.name} Q{i+1}: the line [fig] must stand in both languages or in neither')
+        if i < n and g_hi:
+            q['h']['g'] = g_hi
     return meta, n
 
 
@@ -243,6 +267,8 @@ def tool_js(name):
     src = (TOOLS / name).read_text(encoding='utf-8')
     if name in ('engine.js', 'home.js', 'plan.js', 'cards.js'):   # these use the spaced-repetition scheduler
         src = (TOOLS / 'srs.js').read_text(encoding='utf-8') + src
+    if name in ('engine.js', 'search.js'):   # these print questions
+        src = (TOOLS / 'qtext.js').read_text(encoding='utf-8') + src
     return src
 
 
@@ -285,6 +311,12 @@ def ans_letters(q):
     return f'({"abcd"[q["a"]]})' + (f' / ({"abcd"[q["b"]]})' if 'b' in q else '')
 
 
+def qtext(text, fig='', hindi=False):
+    """Question text for a static page, with its figure at [fig]. Shown in both languages, the figure is drawn once."""
+    pic = f'<span class="fig{" only-hi" if hindi else ""}">{fig}</span>' + ('<span class="only-both">\n(चित्र ऊपर दिया गया है)\n</span>' if hindi else '')
+    return re.sub(r'\s*\[fig\]\s*', lambda m: pic, E(text))
+
+
 def answer_page(test, depth=1, active=''):
     """Printable answer sheet: every question with the right answer, a note on each option and the explanation."""
     qs = test['questions']
@@ -303,7 +335,7 @@ def answer_page(test, depth=1, active=''):
         parts.append(
             f'<article class="aq" data-q="{E(q["id"])}" data-a="{q["a"]}"{b_attr(q)}><div class="aq-h"><b>{i}.</b> '
             f'<span class="tp">{bi(tp, h.get("t", "") if h else "")}</span><span class="ya"></span></div>'
-            f'<div class="qtext l-en">{E(q["q"])}</div>' + (f'<div class="qtext l-hi sub">{E(h["q"])}</div>' if h.get('q') else '') +
+            f'<div class="qtext l-en">{qtext(q["q"], q.get("g", ""))}</div>' + (f'<div class="qtext l-hi sub">{qtext(h["q"], h.get("g") or q.get("g", ""), True)}</div>' if h.get('q') else '') +
             f'<ol class="aopts">{opts}</ol>'
             f'<div class="aex"><b>' + ('<span class="l-en">Dropped by UPSC. Explanation</span><span class="l-hi inl">UPSC द्वारा हटाया गया। व्याख्या</span>' if q.get('x') else
                                        f'<span class="l-en">Answer {ans_letters(q)}. Explanation</span><span class="l-hi inl">उत्तर {ans_letters(q)}। व्याख्या</span>') + '</b>'
