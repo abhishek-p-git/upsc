@@ -471,7 +471,7 @@ def build():
         meta, en, hi = read_md_pair(p)
         meta.setdefault('id', p.stem)
         notes.append((meta, en, hi))
-    notes.sort(key=lambda x: int(x[0].get('order', 99)))
+    notes.sort(key=lambda x: float(x[0].get('order', 99)))
     notes_by_subject = {m['subject']: f'notes/{m["id"]}.html' for m, _, _ in notes if m.get('subject')}
 
     for f in FOLDERS:
@@ -965,7 +965,7 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
     by = {c['kind']: c for c in catalog}
     notes_by_subject = {n['subject']: n['file'] for n in note_list if n['subject']}
     gs = by.get('gs', {'tests': []})['tests']
-    order = ['Polity', 'History', 'Art & Culture', 'Geography', 'Economy', 'Environment', 'Science & Technology']
+    order = ['Polity', 'History', 'Art & Culture', 'Geography', 'Economy', 'Environment', 'Science & Technology', 'Security & Defence', 'Society & Social Justice']
     gs_rows = ''
     for sub in order + sorted({t['subject'] for t in gs} - set(order)):
         ts = [t for t in gs if t['subject'] == sub]

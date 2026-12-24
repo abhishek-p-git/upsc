@@ -5921,10 +5921,121 @@
     ],
     [
      6,
-     312
+     405
     ]
    ],
-   "detail": null
+   "detail": {
+    "file": "detail/ca-revision.html",
+    "title": "World affairs and awards in detail: 10 chapters",
+    "title_hi": "विश्व और पुरस्कार विस्तार से: 10 अध्याय",
+    "desc": "The UN family, groupings, India's neighbours, trade partners, conflicts and places in the news, treaties, reports and rankings, summits and days, awards and sports, checked up to December 2026, with every UPSC current affairs question on them from 2017 to 2026 after its chapter.",
+    "desc_hi": "संयुक्त राष्ट्र परिवार, देशों के समूह, भारत के पड़ोसी, व्यापार साझेदार, संघर्ष और चर्चित स्थान, संधियाँ, रिपोर्ट और रैंकिंग, सम्मेलन और दिवस, पुरस्कार और खेल; दिसंबर 2026 तक जाँचे हुए; 2017 से 2026 तक इन पर UPSC का हर करेंट अफेयर्स प्रश्न अपने अध्याय के बाद।",
+    "short": "Current affairs revision 2025–26",
+    "short_hi": "करेंट अफेयर्स पुनरावृत्ति 2025–26",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "The United Nations family",
+      "title_hi": "संयुक्त राष्ट्र परिवार",
+      "sec": 0,
+      "quiz": "detail/ca-revision-ch01.html",
+      "qid": "ca-revision-ch01",
+      "nq": 6,
+      "m": 15
+     },
+     {
+      "n": 2,
+      "title": "Groups of countries and who is in them",
+      "title_hi": "देशों के समूह और उनके सदस्य",
+      "sec": 1,
+      "quiz": "detail/ca-revision-ch02.html",
+      "qid": "ca-revision-ch02",
+      "nq": 9,
+      "m": 15
+     },
+     {
+      "n": 3,
+      "title": "Neighbours, bridges and corridors",
+      "title_hi": "पड़ोसी, पुल और गलियारे",
+      "sec": 2,
+      "quiz": "detail/ca-revision-ch03.html",
+      "qid": "ca-revision-ch03",
+      "nq": 9,
+      "m": 15
+     },
+     {
+      "n": 4,
+      "title": "India and the wider world",
+      "title_hi": "भारत और बाक़ी दुनिया",
+      "sec": 3,
+      "quiz": "detail/ca-revision-ch04.html",
+      "qid": "ca-revision-ch04",
+      "nq": 6,
+      "m": 15
+     },
+     {
+      "n": 5,
+      "title": "Conflicts and places in the news",
+      "title_hi": "संघर्ष और चर्चित स्थान",
+      "sec": 4,
+      "quiz": "detail/ca-revision-ch05.html",
+      "qid": "ca-revision-ch05",
+      "nq": 13,
+      "m": 15
+     },
+     {
+      "n": 6,
+      "title": "Treaties, conventions and codes",
+      "title_hi": "संधियाँ, सम्मेलन और संहिताएँ",
+      "sec": 5,
+      "quiz": "detail/ca-revision-ch06.html",
+      "qid": "ca-revision-ch06",
+      "nq": 11,
+      "m": 15
+     },
+     {
+      "n": 7,
+      "title": "Reports, rankings and who runs what",
+      "title_hi": "रिपोर्ट, रैंकिंग और कौन क्या चलाता है",
+      "sec": 6,
+      "quiz": "detail/ca-revision-ch07.html",
+      "qid": "ca-revision-ch07",
+      "nq": 9,
+      "m": 15
+     },
+     {
+      "n": 8,
+      "title": "Summits, days, years and government programmes",
+      "title_hi": "सम्मेलन, दिवस, वर्ष और सरकारी कार्यक्रम",
+      "sec": 7,
+      "quiz": "detail/ca-revision-ch08.html",
+      "qid": "ca-revision-ch08",
+      "nq": 6,
+      "m": 15
+     },
+     {
+      "n": 9,
+      "title": "Awards, books and films",
+      "title_hi": "पुरस्कार, किताबें और फ़िल्में",
+      "sec": 8,
+      "quiz": "detail/ca-revision-ch09.html",
+      "qid": "ca-revision-ch09",
+      "nq": 5,
+      "m": 15
+     },
+     {
+      "n": 10,
+      "title": "Sports",
+      "title_hi": "खेल",
+      "sec": 9,
+      "quiz": "detail/ca-revision-ch10.html",
+      "qid": "ca-revision-ch10",
+      "nq": 8,
+      "m": 15
+     }
+    ],
+    "n_q": 82
+   }
   },
   {
    "id": "csat",

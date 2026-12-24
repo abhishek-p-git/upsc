@@ -98,7 +98,9 @@ S&T news to revise
 | Economics | Robert Hall, Michael Woodford | Microeconomic foundations of macroeconomic stabilisation |
 
 - Cricket: India won the **Men's T20 World Cup 2026** (co-hosted with Sri Lanka), beating New Zealand by 96 runs in the final at Ahmedabad on 8 March 2026: the first team to defend the title and to win three (2007, 2024, 2026). Captain: Suryakumar Yadav. India's women won their first **ODI World Cup** in November 2025 (captain Harmanpreet Kaur).
-- **Ahmedabad** will host the 2030 Commonwealth Games. Chess: D. Gukesh became world champion in December 2024; Divya Deshmukh won the 2025 Women's World Cup.
+- **Ahmedabad** will host the 2030 Commonwealth Games. Chess: D. Gukesh was world champion from December 2024 until **December 2026**, when **Javokhir Sindarov** of Uzbekistan won the title match at Geneva; Divya Deshmukh won the 2025 Women's World Cup.
+- Games of 2026: India came **fourth** at the Commonwealth Games in Glasgow (39 medals, 13 gold) and **fourth** at the Asian Games in Aichi–Nagoya (85 medals, 21 gold). **Spain** won the FIFA World Cup. The National Sports Awards for 2025 had no Khel Ratna.
+- Books and films: Booker Prize 2026, M. John Harrison (*The End of Everything*); International Booker 2026, *Taiwan Travelogue*; Dadasaheb Phalke Award for 2024, **Anant Nag**; BAFTA 2026 for children and family, ***Boong*** (Manipuri).
 
 ## How to revise current affairs
 
