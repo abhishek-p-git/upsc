@@ -1,6 +1,6 @@
 {
- "total": 8378,
- "hindi": 8378,
+ "total": 8408,
+ "hindi": 8408,
  "folders": [
   {
    "folder": "other-questions",
@@ -7633,14 +7633,62 @@
      "date": "2026-12-23",
      "period": "22 Dec 2026",
      "digest": "ca-live-2026-12-23-digest.html"
+    },
+    {
+     "id": "ca-live-2026-12-26",
+     "title": "CA Live: 23–25 Dec 2026",
+     "title_hi": "CA लाइव: 23–25 दिसंबर 2026",
+     "desc": "30 years of PESA, the anti-doping Bill, the GST amendment Bills, changes to the Scheduled Tribes list, disabilities in Census 2027, children's data, rail lines at Talcher, the Hyderabad–Vijayawada highway, trade agreements, electric cars, steel, fisheries, forex reserves, a safety standard for children's plastics, the SSB, DRDO's underwater vehicle, the nuclear roadmap, Gaganyaan, medical isotopes, supercomputers, biodiversity, climate targets for 2035, floating solar, olive ridley turtles, zoos, rural jobs in drought areas, the National Panchang, the Girmitiya Games, river projects and the Muslim World League.",
+     "desc_hi": "PESA के 30 वर्ष, डोपिंग रोधी विधेयक, GST संशोधन विधेयक, अनुसूचित जनजाति सूची में बदलाव, जनगणना 2027 में दिव्यांगता, बच्चों का डेटा, तालचेर की रेल लाइनें, हैदराबाद–विजयवाड़ा राजमार्ग, व्यापार समझौते, इलेक्ट्रिक कारें, इस्पात, मत्स्य पालन, विदेशी मुद्रा भंडार, बच्चों के प्लास्टिक उत्पादों का सुरक्षा मानक, SSB, DRDO का जलमग्न यान, परमाणु ऊर्जा की रूपरेखा, गगनयान, चिकित्सा समस्थानिक, सुपरकंप्यूटर, जैव विविधता, 2035 के जलवायु लक्ष्य, तैरते सौर संयंत्र, ऑलिव रिडले कछुए, चिड़ियाघर, सूखाग्रस्त क्षेत्रों में ग्रामीण रोज़गार, राष्ट्रीय पंचांग, गिरमिटिया खेल, नदी परियोजनाएँ और मुस्लिम वर्ल्ड लीग।",
+     "n": 30,
+     "n_hi": 30,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Economy",
+       8
+      ],
+      [
+       "Polity and Governance",
+       6
+      ],
+      [
+       "Environment",
+       5
+      ],
+      [
+       "Science and Technology",
+       4
+      ],
+      [
+       "Places and Culture",
+       3
+      ],
+      [
+       "Defence and Security",
+       2
+      ],
+      [
+       "Schemes and Reports",
+       1
+      ],
+      [
+       "International Relations",
+       1
+      ]
+     ],
+     "file": "ca-live/ca-live-2026-12-26.html",
+     "date": "2026-12-26",
+     "period": "23–25 Dec 2026",
+     "digest": "ca-live-2026-12-26-digest.html"
     }
    ],
    "months": [
     {
      "key": "2026-12",
      "id": "ca-live-month-2026-12",
-     "n": 168,
-     "sets": 7,
+     "n": 198,
+     "sets": 8,
      "file": "ca-live/ca-live-month-2026-12.html"
     }
    ]

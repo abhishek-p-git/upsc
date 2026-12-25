@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CA Live: 23–25 Dec 2026 (answers)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html" class=on aria-current=page><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page sheet-a" data-test="ca-live-2026-12-26"><div class="crumb noprint"><a href="index.html"><span class="l-en">Back</span><span class="l-hi">वापस</span></a></div><h1><span class="l-en">CA Live: 23–25 Dec 2026</span><span class="l-hi sub">CA लाइव: 23–25 दिसंबर 2026</span></h1><p class="lede"><span class="l-en">Answer sheet with explanations: 30 questions, +2 for a correct answer, −0.67 for a wrong one. ✓ marks the right option; every option has a note on why it is right or wrong.</span><span class="l-hi sub">व्याख्या सहित उत्तर पत्रक: 30 प्रश्न, सही उत्तर पर +2, ग़लत पर −0.67। ✓ सही विकल्प दिखाता है; हर विकल्प के साथ नोट है कि वह सही या ग़लत क्यों है।</span></p><p id="yours" class="yours" hidden></p><div class="row noprint" style="margin-bottom:16px"><button class="btn pri" onclick="window.print()"><span class="l-en">Download PDF (Print → Save as PDF)</span><span class="l-hi">PDF डाउनलोड (प्रिंट → PDF के रूप में सहेजें)</span></button><a class="btn" href="ca-live-2026-12-26.html"><span class="l-en">Take the test</span><span class="l-hi">टेस्ट दें</span></a></div><p class="sub noprint"><span class="l-en">Tip: choose EN, हिन्दी or EN + हिं at the top before saving; the PDF follows the language you see.</span><span class="l-hi sub">सुझाव: सहेजने से पहले ऊपर EN, हिन्दी या EN + हिं चुनें; PDF उसी भाषा में बनेगा जो आप देख रहे हैं।</span></p><article class="aq" data-q="ca-live-2026-12-26-001" data-a="2"><div class="aq-h"><b>1.</b> <span class="tp"><span class="l-en">Polity and Governance</span><span class="l-hi sub">राजव्यवस्था और शासन</span></span><span class="ya"></span></div><div class="qtext l-en">National PESA Day on 24 December 2026 marked 30 years of the Provisions of the Panchayats (Extension to the Scheduled Areas) Act, 1996. Consider the following statements:
+1. All ten States with Fifth Schedule areas have included PESA provisions in their Panchayati Raj laws.
+2. All ten of these States have also notified their PESA Rules.
+3. Scheduled Areas under the Fifth Schedule are declared by an order of the President.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">24 दिसंबर 2026 के राष्ट्रीय PESA दिवस पर पंचायत उपबंध (अनुसूचित क्षेत्रों पर विस्तार) अधिनियम, 1996 के 30 वर्ष पूरे हुए। निम्नलिखित कथनों पर विचार कीजिए:
+1. पाँचवीं अनुसूची के क्षेत्रों वाले सभी दस राज्यों ने अपने पंचायती राज कानूनों में PESA के उपबंध शामिल कर लिए हैं।
+2. इन सभी दस राज्यों ने अपने PESA नियम भी अधिसूचित कर दिए हैं।
+3. पाँचवीं अनुसूची के अंतर्गत अनुसूचित क्षेत्र राष्ट्रपति के आदेश से घोषित किए जाते हैं।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: statement 3 is also correct.</span><span class="l-hi sub">गलत: कथन 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: Odisha&#x27;s Rules are not yet notified.</span><span class="l-hi sub">गलत: ओडिशा के नियम अभी अधिसूचित नहीं हुए हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: statements 1 and 3 are correct.</span><span class="l-hi sub">सही: कथन 1 और 3 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 2 is incorrect.</span><span class="l-hi sub">गलत: कथन 2 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">News: the Ministry of Panchayati Raj released a commemorative stamp and launched a PESA App for reporting the work of PESA mobilisers and coordinators.
+S1 correct: the ten States are Andhra Pradesh, Chhattisgarh, Gujarat, Himachal Pradesh, Jharkhand, Madhya Pradesh, Maharashtra, Odisha, Rajasthan and Telangana.
+S2 incorrect: nine States have notified Rules; as of 24 December 2026 Odisha was still finalising its Rules.
+S3 correct: paragraph 6 of the Fifth Schedule gives this power to the President, who can also alter the areas after consulting the Governor.</div><div class="l-hi sub">समाचार: पंचायती राज मंत्रालय ने स्मारक डाक टिकट जारी किया और PESA मोबिलाइज़रों तथा समन्वयकों के काम की रिपोर्टिंग के लिए PESA ऐप शुरू किया।
+कथन 1 सही: ये दस राज्य हैं आंध्र प्रदेश, छत्तीसगढ़, गुजरात, हिमाचल प्रदेश, झारखंड, मध्य प्रदेश, महाराष्ट्र, ओडिशा, राजस्थान और तेलंगाना।
+कथन 2 गलत: नौ राज्यों ने नियम अधिसूचित किए हैं; 24 दिसंबर 2026 तक ओडिशा अपने नियमों को अंतिम रूप दे रहा था।
+कथन 3 सही: पाँचवीं अनुसूची का पैरा 6 यह शक्ति राष्ट्रपति को देता है, जो राज्यपाल से परामर्श के बाद इन क्षेत्रों में बदलाव भी कर सकते हैं।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-002" data-a="1"><div class="aq-h"><b>2.</b> <span class="tp"><span class="l-en">Polity and Governance</span><span class="l-hi sub">राजव्यवस्था और शासन</span></span><span class="ya"></span></div><div class="qtext l-en">On 23 December 2026 the Rajya Sabha passed the National Anti-Doping (Amendment) Bill, 2026. Consider the following statements:
+1. The Bill provides for imprisonment of up to 10 years for doping-related offences involving minors.
+2. The World Anti-Doping Agency (WADA) is a specialised agency of the United Nations.
+3. India&#x27;s National Anti-Doping Agency (NADA) is a statutory body.
+How many of the above statements are correct?</div><div class="qtext l-hi sub">23 दिसंबर 2026 को राज्यसभा ने राष्ट्रीय डोपिंग रोधी (संशोधन) विधेयक, 2026 पारित किया। निम्नलिखित कथनों पर विचार कीजिए:
+1. विधेयक में नाबालिगों से जुड़े डोपिंग अपराधों के लिए 10 वर्ष तक के कारावास का प्रावधान है।
+2. विश्व डोपिंग रोधी एजेंसी (WADA) संयुक्त राष्ट्र की एक विशिष्ट एजेंसी है।
+3. भारत की राष्ट्रीय डोपिंग रोधी एजेंसी (NADA) एक सांविधिक निकाय है।
+उपर्युक्त में से कितने कथन सही हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Only one</span><span class="l-hi sub">केवल एक</span><div class="nt"><span class="l-en">Wrong: statements 1 and 3 are both correct.</span><span class="l-hi sub">गलत: कथन 1 और 3 दोनों सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">Only two</span><span class="l-hi sub">केवल दो</span><div class="nt"><span class="l-en">Correct: only statement 2 is incorrect.</span><span class="l-hi sub">सही: केवल कथन 2 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">All three</span><span class="l-hi sub">तीनों</span><div class="nt"><span class="l-en">Wrong: WADA is not a UN agency.</span><span class="l-hi sub">गलत: WADA संयुक्त राष्ट्र की एजेंसी नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">None</span><span class="l-hi sub">कोई नहीं</span><div class="nt"><span class="l-en">Wrong: two statements are correct.</span><span class="l-hi sub">गलत: दो कथन सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">News: the Bill adds a chapter on offences to the National Anti-Doping Act, 2022, aimed at those who traffic, supply or administer banned substances. An athlete&#x27;s own rule violation stays within the sports disciplinary system. The Bill still had to be passed by the Lok Sabha.
+S1 correct: where no minor is involved, trafficking and supply carry up to five years.
+S2 incorrect: WADA, set up in 1999 with its headquarters in Montreal, is an independent foundation funded equally by the sports movement and governments. The related treaty is UNESCO&#x27;s International Convention against Doping in Sport (2005).
+S3 correct: the Act of 2022 gave NADA a statutory basis; earlier it was a registered society.</div><div class="l-hi sub">समाचार: विधेयक राष्ट्रीय डोपिंग रोधी अधिनियम, 2022 में अपराधों पर एक अध्याय जोड़ता है। इसका निशाना वे लोग हैं जो प्रतिबंधित पदार्थों की तस्करी या आपूर्ति करते हैं या उन्हें खिलाड़ियों को देते हैं। खिलाड़ी द्वारा नियम का उल्लंघन खेल की अनुशासनात्मक व्यवस्था में ही रहेगा। विधेयक का लोकसभा से पारित होना अभी बाकी था।
+कथन 1 सही: जहाँ नाबालिग शामिल न हों, वहाँ तस्करी और आपूर्ति पर पाँच वर्ष तक की सज़ा है।
+कथन 2 गलत: 1999 में बनी और मॉन्ट्रियल में मुख्यालय वाली WADA एक स्वतंत्र प्रतिष्ठान है, जिसे खेल जगत और सरकारें बराबर धन देती हैं। इससे जुड़ी संधि यूनेस्को का खेलों में डोपिंग के विरुद्ध अंतरराष्ट्रीय अभिसमय (2005) है।
+कथन 3 सही: 2022 के अधिनियम ने NADA को सांविधिक आधार दिया; पहले यह एक पंजीकृत सोसाइटी थी।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-003" data-a="0"><div class="aq-h"><b>3.</b> <span class="tp"><span class="l-en">Polity and Governance</span><span class="l-hi sub">राजव्यवस्था और शासन</span></span><span class="ya"></span></div><div class="qtext l-en">On 24 December 2026 the Lok Sabha passed three GST amendment Bills, which were sent to the Rajya Sabha as Money Bills. With reference to Money Bills, consider the following statements:
+1. The Rajya Sabha must return a Money Bill, with or without recommendations, within 14 days of receiving it.
+2. If the two Houses disagree on a Money Bill, the President may call a joint sitting.
+3. The decision of the Speaker of the Lok Sabha on whether a Bill is a Money Bill is final.
+4. The President may return a Money Bill to the Houses for reconsideration.
+Which of the statements given above are correct?</div><div class="qtext l-hi sub">24 दिसंबर 2026 को लोकसभा ने तीन GST संशोधन विधेयक पारित किए, जो धन विधेयक के रूप में राज्यसभा को भेजे गए। धन विधेयक के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:
+1. राज्यसभा को धन विधेयक मिलने के 14 दिनों के भीतर सिफ़ारिशों सहित या उनके बिना लौटाना होता है।
+2. धन विधेयक पर दोनों सदनों में असहमति हो तो राष्ट्रपति संयुक्त बैठक बुला सकते हैं।
+3. कोई विधेयक धन विधेयक है या नहीं, इस पर लोकसभा अध्यक्ष का निर्णय अंतिम होता है।
+4. राष्ट्रपति धन विधेयक को पुनर्विचार के लिए सदनों को लौटा सकते हैं।
+उपर्युक्त में से कौन-से कथन सही हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: statements 1 and 3 are correct.</span><span class="l-hi sub">सही: कथन 1 और 3 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: there is no joint sitting on a Money Bill.</span><span class="l-hi sub">गलत: धन विधेयक पर संयुक्त बैठक नहीं होती।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 and 4 only</span><span class="l-hi sub">केवल 3 और 4</span><div class="nt"><span class="l-en">Wrong: the President cannot return a Money Bill.</span><span class="l-hi sub">गलत: राष्ट्रपति धन विधेयक नहीं लौटा सकते।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2, 3 and 4 only</span><span class="l-hi sub">केवल 2, 3 और 4</span><div class="nt"><span class="l-en">Wrong: statements 2 and 4 are both incorrect.</span><span class="l-hi sub">गलत: कथन 2 और 4 दोनों सही नहीं हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">News: the Bills would end the power of GST officers to arrest, raise the threshold for prosecution from ₹1 crore to ₹5 crore and bar notices where the tax involved is below ₹10,000.
+S1 correct: this is Article 109. If the Bill is not returned in 14 days, it is deemed passed by both Houses.
+S2 incorrect: Article 108 on joint sittings does not apply to Money Bills, because the Lok Sabha&#x27;s decision prevails.
+S3 correct: Article 110(3). The Supreme Court has nevertheless said that this certification can be reviewed by courts in some cases.
+S4 incorrect: under Article 111 the President may return a Bill &quot;if it is not a Money Bill&quot;.</div><div class="l-hi sub">समाचार: ये विधेयक GST अधिकारियों की गिरफ़्तारी की शक्ति समाप्त करेंगे, अभियोजन की सीमा ₹1 करोड़ से बढ़ाकर ₹5 करोड़ करेंगे और ₹10,000 से कम कर वाले मामलों में नोटिस पर रोक लगाएँगे।
+कथन 1 सही: यह अनुच्छेद 109 है। 14 दिनों में न लौटाने पर विधेयक दोनों सदनों से पारित माना जाता है।
+कथन 2 गलत: संयुक्त बैठक का अनुच्छेद 108 धन विधेयक पर लागू नहीं होता, क्योंकि इसमें लोकसभा का निर्णय ही मान्य होता है।
+कथन 3 सही: अनुच्छेद 110(3)। फिर भी सर्वोच्च न्यायालय कह चुका है कि कुछ मामलों में न्यायालय इस प्रमाणन की समीक्षा कर सकते हैं।
+कथन 4 गलत: अनुच्छेद 111 के अनुसार राष्ट्रपति वही विधेयक लौटा सकते हैं जो धन विधेयक न हो।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-004" data-a="3"><div class="aq-h"><b>4.</b> <span class="tp"><span class="l-en">Polity and Governance</span><span class="l-hi sub">राजव्यवस्था और शासन</span></span><span class="ya"></span></div><div class="qtext l-en">On 24 December 2026 the Government told the Lok Sabha how claims such as those of the Kalanga community of Odisha and the Pulayan community of Tamil Nadu for Scheduled Tribe status are decided. Consider the following statements:
+1. The first list of Scheduled Tribes for a State is notified by the President after consulting the Governor.
+2. Later additions to or removals from the list can be made only by a law of Parliament.
+3. A community listed as a Scheduled Tribe in one State has that status in every State.
+4. Under the present procedure, a State&#x27;s proposal goes forward only if the Registrar General of India and the National Commission for Scheduled Tribes agree.
+Which of the statements given above are correct?</div><div class="qtext l-hi sub">24 दिसंबर 2026 को सरकार ने लोकसभा को बताया कि ओडिशा के कलंगा समुदाय और तमिलनाडु के पुलयन समुदाय जैसे अनुसूचित जनजाति दर्जे के दावों पर निर्णय कैसे होता है। निम्नलिखित कथनों पर विचार कीजिए:
+1. किसी राज्य के लिए अनुसूचित जनजातियों की पहली सूची राष्ट्रपति, राज्यपाल से परामर्श के बाद अधिसूचित करते हैं।
+2. इसके बाद सूची में नाम जोड़ना या हटाना केवल संसद के कानून से हो सकता है।
+3. एक राज्य में अनुसूचित जनजाति के रूप में सूचीबद्ध समुदाय को हर राज्य में यह दर्जा मिलता है।
+4. वर्तमान प्रक्रिया में राज्य का प्रस्ताव तभी आगे बढ़ता है जब भारत के महापंजीयक और राष्ट्रीय अनुसूचित जनजाति आयोग सहमत हों।
+उपर्युक्त में से कौन-से कथन सही हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: statement 4 is also correct.</span><span class="l-hi sub">गलत: कथन 4 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">3 and 4 only</span><span class="l-hi sub">केवल 3 और 4</span><div class="nt"><span class="l-en">Wrong: statement 3 is incorrect.</span><span class="l-hi sub">गलत: कथन 3 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1, 2 and 3 only</span><span class="l-hi sub">केवल 1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: the lists are specific to each State.</span><span class="l-hi sub">गलत: सूचियाँ हर राज्य के लिए अलग होती हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1, 2 and 4 only</span><span class="l-hi sub">केवल 1, 2 और 4</span><div class="nt"><span class="l-en">Correct: statements 1, 2 and 4 are correct.</span><span class="l-hi sub">सही: कथन 1, 2 और 4 सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">News: the procedure was laid down in June 1999 and amended in 2002 and 2022. The State Government must recommend and justify the proposal, with an ethnographic report.
+S1 correct: this is Article 342(1).
+S2 correct: Article 342(2) leaves changes in the notified list to Parliament.
+S3 incorrect: the lists are made State by State, so a community may be listed in one State and not in another.
+S4 correct: both bodies must concur before the law is amended.</div><div class="l-hi sub">समाचार: यह प्रक्रिया जून 1999 में तय हुई और 2002 तथा 2022 में संशोधित की गई। राज्य सरकार को नृवंशविज्ञान रिपोर्ट के साथ प्रस्ताव की सिफ़ारिश करनी और उसका औचित्य बताना होता है।
+कथन 1 सही: यह अनुच्छेद 342(1) है।
+कथन 2 सही: अनुच्छेद 342(2) अधिसूचित सूची में बदलाव संसद पर छोड़ता है।
+कथन 3 गलत: सूचियाँ राज्यवार बनती हैं, इसलिए कोई समुदाय एक राज्य में सूचीबद्ध हो सकता है और दूसरे में नहीं।
+कथन 4 सही: कानून में संशोधन से पहले दोनों निकायों की सहमति ज़रूरी है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-005" data-a="2"><div class="aq-h"><b>5.</b> <span class="tp"><span class="l-en">Polity and Governance</span><span class="l-hi sub">राजव्यवस्था और शासन</span></span><span class="ya"></span></div><div class="qtext l-en">On 23 December 2026 the Home Ministry told the Rajya Sabha how disabilities will be recorded in Census 2027. Consider the following statements:
+1. The questionnaire covers 21 disabilities, grouped under nine broad categories.
+2. For one person, up to three disabilities can be recorded, in order of severity.
+3. The Rights of Persons with Disabilities Act, 2016 recognises 21 specified disabilities.
+How many of the above statements are correct?</div><div class="qtext l-hi sub">23 दिसंबर 2026 को गृह मंत्रालय ने राज्यसभा को बताया कि जनगणना 2027 में दिव्यांगता कैसे दर्ज की जाएगी। निम्नलिखित कथनों पर विचार कीजिए:
+1. प्रश्नावली में 21 दिव्यांगताएँ शामिल हैं, जिन्हें नौ व्यापक श्रेणियों में रखा गया है।
+2. एक व्यक्ति के लिए गंभीरता के क्रम में अधिकतम तीन दिव्यांगताएँ दर्ज की जा सकती हैं।
+3. दिव्यांगजन अधिकार अधिनियम, 2016 में 21 निर्दिष्ट दिव्यांगताओं को मान्यता दी गई है।
+उपर्युक्त में से कितने कथन सही हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Only one</span><span class="l-hi sub">केवल एक</span><div class="nt"><span class="l-en">Wrong: all three statements are correct.</span><span class="l-hi sub">गलत: तीनों कथन सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Only two</span><span class="l-hi sub">केवल दो</span><div class="nt"><span class="l-en">Wrong: none of the statements is incorrect.</span><span class="l-hi sub">गलत: कोई भी कथन असत्य नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">All three</span><span class="l-hi sub">तीनों</span><div class="nt"><span class="l-en">Correct: all three statements are correct.</span><span class="l-hi sub">सही: तीनों कथन सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">None</span><span class="l-hi sub">कोई नहीं</span><div class="nt"><span class="l-en">Wrong: all three statements are correct.</span><span class="l-hi sub">गलत: तीनों कथन सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">News: the Ministry said the number of broad categories rises from seven in Census 2011 to nine. Thalassaemia, haemophilia and sickle cell disease come under a &quot;blood disorder&quot; category.
+S1 correct: the grouping is meant to make the work easier for enumerators, who are mostly school teachers without medical training.
+S2 correct: multiple disabilities can be recorded, up to a maximum of three.
+S3 correct: the Act of 2016 raised the number from 7 under the Act of 1995 to 21 and gave effect to the UN Convention on the Rights of Persons with Disabilities. &quot;Census&quot; is entry 69 of the Union List.</div><div class="l-hi sub">समाचार: मंत्रालय ने कहा कि व्यापक श्रेणियों की संख्या जनगणना 2011 की सात से बढ़कर नौ हो गई है। थैलेसीमिया, हीमोफ़ीलिया और सिकल सेल रोग &quot;रक्त विकार&quot; श्रेणी में आते हैं।
+कथन 1 सही: इस वर्गीकरण का उद्देश्य प्रगणकों का काम आसान करना है, जो अधिकतर स्कूली शिक्षक होते हैं और जिनके पास चिकित्सा का प्रशिक्षण नहीं होता।
+कथन 2 सही: एक से अधिक दिव्यांगताएँ दर्ज हो सकती हैं, अधिकतम तीन।
+कथन 3 सही: 2016 के अधिनियम ने यह संख्या 1995 के अधिनियम की 7 से बढ़ाकर 21 की और दिव्यांगजनों के अधिकारों पर संयुक्त राष्ट्र अभिसमय को लागू किया। &quot;जनगणना&quot; संघ सूची की प्रविष्टि 69 है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-006" data-a="0"><div class="aq-h"><b>6.</b> <span class="tp"><span class="l-en">Polity and Governance</span><span class="l-hi sub">राजव्यवस्था और शासन</span></span><span class="ya"></span></div><div class="qtext l-en">On 23 December 2026 the Government set out the safeguards for children under the Digital Personal Data Protection Act, 2023. Consider the following statements:
+1. The Act treats every person below 18 years of age as a child.
+2. A Data Fiduciary needs the verifiable consent of a parent or lawful guardian before processing a child&#x27;s personal data.
+3. Targeted advertising aimed at children is freely allowed once a parent has consented to data processing.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">23 दिसंबर 2026 को सरकार ने डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023 के अंतर्गत बच्चों के लिए सुरक्षा उपाय बताए। निम्नलिखित कथनों पर विचार कीजिए:
+1. यह अधिनियम 18 वर्ष से कम आयु के हर व्यक्ति को बच्चा मानता है।
+2. बच्चे के व्यक्तिगत डेटा का प्रसंस्करण करने से पहले डेटा न्यासी को माता-पिता या विधिक अभिभावक की सत्यापन योग्य सहमति चाहिए।
+3. माता-पिता के डेटा प्रसंस्करण पर सहमति देने के बाद बच्चों पर लक्षित विज्ञापन की खुली छूट है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: statements 1 and 2 are correct.</span><span class="l-hi sub">सही: कथन 1 और 2 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: statement 1 is also correct.</span><span class="l-hi sub">गलत: कथन 1 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: targeted advertising at children is prohibited.</span><span class="l-hi sub">गलत: बच्चों पर लक्षित विज्ञापन वर्जित है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 3 is incorrect.</span><span class="l-hi sub">गलत: कथन 3 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">News: the DPDP Rules, 2025 lay down how parental consent can be verified, for example through identity and age details or virtual tokens issued by authorised bodies.
+S1 correct: the Act sets the age at 18; several other countries use a lower age for online consent.
+S2 correct: this is Section 9 of the Act. The &quot;Data Fiduciary&quot; decides why and how data are processed; the &quot;Data Principal&quot; is the person the data are about.
+S3 incorrect: tracking, behavioural monitoring and targeted advertising directed at children are prohibited, apart from notified exemptions, and so is processing that harms a child&#x27;s well-being.</div><div class="l-hi sub">समाचार: DPDP नियम, 2025 बताते हैं कि माता-पिता की सहमति का सत्यापन कैसे हो, जैसे पहचान और आयु के विवरण से या अधिकृत संस्थाओं द्वारा जारी वर्चुअल टोकन से।
+कथन 1 सही: अधिनियम में यह आयु 18 वर्ष है; कई अन्य देशों में ऑनलाइन सहमति की आयु इससे कम है।
+कथन 2 सही: यह अधिनियम की धारा 9 है। &quot;डेटा न्यासी&quot; (Data Fiduciary) तय करता है कि डेटा का प्रसंस्करण क्यों और कैसे होगा; &quot;डेटा प्रिंसिपल&quot; वह व्यक्ति है जिसका डेटा है।
+कथन 3 गलत: अधिसूचित छूटों को छोड़कर बच्चों की ट्रैकिंग, व्यवहार की निगरानी और उन पर लक्षित विज्ञापन वर्जित हैं; बच्चे के हित को नुकसान पहुँचाने वाला प्रसंस्करण भी वर्जित है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-007" data-a="3"><div class="aq-h"><b>7.</b> <span class="tp"><span class="l-en">Economy</span><span class="l-hi sub">अर्थव्यवस्था</span></span><span class="ya"></span></div><div class="qtext l-en">On 24 December 2026 the Cabinet Committee on Economic Affairs approved two new railway lines, the first on Indian Railways under the Hybrid Annuity Model, to serve the Talcher coalfields. Consider the following statements:
+1. Indian Railways will pay 40% of the project cost as support linked to milestones during construction.
+2. The private concessionaire will recover its money by collecting freight charges from users of the lines.
+3. The Talcher coalfields are in Jharkhand.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">24 दिसंबर 2026 को आर्थिक मामलों की मंत्रिमंडलीय समिति ने तालचेर कोयला क्षेत्र के लिए दो नई रेल लाइनों को मंज़ूरी दी, जो भारतीय रेल में हाइब्रिड एन्युटी मॉडल की पहली परियोजनाएँ हैं। निम्नलिखित कथनों पर विचार कीजिए:
+1. भारतीय रेल निर्माण के दौरान परियोजना लागत का 40% चरणों की प्रगति से जुड़ी सहायता के रूप में देगी।
+2. निजी कंपनी लाइनों के उपयोगकर्ताओं से माल भाड़ा वसूलकर अपना पैसा वापस पाएगी।
+3. तालचेर कोयला क्षेत्र झारखंड में है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: the concessionaire is paid by annuity, not from freight.</span><span class="l-hi sub">गलत: कंपनी को भुगतान एन्युटी से होता है, माल भाड़े से नहीं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: statements 2 and 3 are both incorrect.</span><span class="l-hi sub">गलत: कथन 2 और 3 दोनों सही नहीं हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: Talcher is in Odisha.</span><span class="l-hi sub">गलत: तालचेर ओडिशा में है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Correct: only statement 1 is correct.</span><span class="l-hi sub">सही: केवल कथन 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">News: the Budhapank–Luburi line (113 km) and the Balaram–Putagadia–Tentuloi line (50 km) together cost about ₹11,220 crore and will give rail links to 32 coal blocks.
+S1 correct: the concessionaire arranges the other 60%.
+S2 incorrect: it gets back the 60% through scheduled annuity payments from the Railways after the lines open, so it does not carry the traffic risk. It also maintains the lines for 15 years for a separate payment.
+S3 incorrect: Talcher is in Angul district of Odisha. Its coal is of the Gondwana age, like most Indian coal.</div><div class="l-hi sub">समाचार: बुढ़ापंक–लुबुरी लाइन (113 किमी) और बलराम–पुटागड़िया–टेंटुलोई लाइन (50 किमी) की कुल लागत लगभग ₹11,220 करोड़ है और वे 32 कोयला ब्लॉकों को रेल से जोड़ेंगी।
+कथन 1 सही: बाकी 60% का प्रबंध निजी कंपनी करती है।
+कथन 2 गलत: लाइनें चालू होने के बाद उसे यह 60% रेलवे से तय वार्षिकी (एन्युटी) भुगतानों में वापस मिलता है, इसलिए यातायात का जोखिम उस पर नहीं होता। वह अलग भुगतान पर 15 वर्ष तक लाइनों का रखरखाव भी करेगी।
+कथन 3 गलत: तालचेर ओडिशा के अंगुल ज़िले में है। भारत के अधिकांश कोयले की तरह इसका कोयला गोंडवाना काल का है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-008" data-a="3"><div class="aq-h"><b>8.</b> <span class="tp"><span class="l-en">Economy</span><span class="l-hi sub">अर्थव्यवस्था</span></span><span class="ya"></span></div><div class="qtext l-en">The six-lane Hyderabad–Vijayawada section of NH-65, approved by the Cabinet Committee on Economic Affairs on 24 December 2026, will cross the Musi, Paleru and Muneru rivers. All three are tributaries of the:</div><div class="qtext l-hi sub">24 दिसंबर 2026 को आर्थिक मामलों की मंत्रिमंडलीय समिति द्वारा स्वीकृत NH-65 का छह लेन वाला हैदराबाद–विजयवाड़ा खंड मूसी, पालेरु और मुन्नेरु नदियों को पार करेगा। ये तीनों किस नदी की सहायक नदियाँ हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Godavari</span><span class="l-hi sub">गोदावरी</span><div class="nt"><span class="l-en">Wrong: the Godavari flows further north; its tributaries include the Manjira, Pranhita, Indravati and Sabari.</span><span class="l-hi sub">गलत: गोदावरी और उत्तर में बहती है; मंजीरा, प्राणहिता, इंद्रावती और साबरी उसकी सहायक नदियाँ हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Penna</span><span class="l-hi sub">पेन्ना</span><div class="nt"><span class="l-en">Wrong: the Penna flows through southern Andhra Pradesh and does not drain this area.</span><span class="l-hi sub">गलत: पेन्ना दक्षिणी आंध्र प्रदेश में बहती है और इस क्षेत्र का जल नहीं समेटती।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Tungabhadra</span><span class="l-hi sub">तुंगभद्रा</span><div class="nt"><span class="l-en">Wrong: the Tungabhadra is itself a right-bank tributary of the Krishna.</span><span class="l-hi sub">गलत: तुंगभद्रा स्वयं कृष्णा की दाएँ तट की सहायक नदी है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">Krishna</span><span class="l-hi sub">कृष्णा</span><div class="nt"><span class="l-en">Correct: all three are left-bank tributaries of the Krishna.</span><span class="l-hi sub">सही: तीनों कृष्णा की बाएँ तट की सहायक नदियाँ हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">News: the 226.30 km project will cost ₹10,287.08 crore and be built on the BOT (Toll) model, in which the company builds the road, collects the toll and bears the traffic risk. Tolling will be barrier-free and based on the distance travelled.
+The Musi, Paleru and Muneru join the Krishna from the left (north). Hyderabad stands on the Musi and Vijayawada on the Krishna.</div><div class="l-hi sub">समाचार: 226.30 किमी की इस परियोजना की लागत ₹10,287.08 करोड़ है और यह BOT (टोल) मॉडल पर बनेगी, जिसमें कंपनी सड़क बनाती है, टोल वसूलती है और यातायात का जोखिम उठाती है। टोल बिना बैरियर के और तय की गई दूरी के अनुसार लगेगा।
+मूसी, पालेरु और मुन्नेरु बाईं (उत्तर) ओर से कृष्णा में मिलती हैं। हैदराबाद मूसी पर और विजयवाड़ा कृष्णा पर बसा है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-009" data-a="2"><div class="aq-h"><b>9.</b> <span class="tp"><span class="l-en">Economy</span><span class="l-hi sub">अर्थव्यवस्था</span></span><span class="ya"></span></div><div class="qtext l-en">The year-end review of the Department of Commerce, released on 23 December 2026, listed India&#x27;s recent trade agreements. With how many of the following partners had the new agreement come into force by that date?
+1. United Kingdom
+2. Oman
+3. New Zealand
+4. European Union
+Select the correct answer:</div><div class="qtext l-hi sub">23 दिसंबर 2026 को जारी वाणिज्य विभाग की वर्षांत समीक्षा में भारत के हाल के व्यापार समझौते गिनाए गए। उस तिथि तक निम्नलिखित में से कितने साझेदारों के साथ नया समझौता लागू हो चुका था?
+1. यूनाइटेड किंगडम
+2. ओमान
+3. न्यूज़ीलैंड
+4. यूरोपीय संघ
+सही उत्तर चुनिए:</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Only one</span><span class="l-hi sub">केवल एक</span><div class="nt"><span class="l-en">Wrong: three of the agreements were in force.</span><span class="l-hi sub">गलत: तीन समझौते लागू थे।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Only two</span><span class="l-hi sub">केवल दो</span><div class="nt"><span class="l-en">Wrong: the United Kingdom, Oman and New Zealand agreements were all in force.</span><span class="l-hi sub">गलत: यूनाइटेड किंगडम, ओमान और न्यूज़ीलैंड, तीनों के समझौते लागू थे।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">Only three</span><span class="l-hi sub">केवल तीन</span><div class="nt"><span class="l-en">Correct: only the agreement with the European Union was not yet in force.</span><span class="l-hi sub">सही: केवल यूरोपीय संघ वाला समझौता अभी लागू नहीं हुआ था।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">All four</span><span class="l-hi sub">सभी चार</span><div class="nt"><span class="l-en">Wrong: the agreement with the European Union had only been signed.</span><span class="l-hi sub">गलत: यूरोपीय संघ वाले समझौते पर केवल हस्ताक्षर हुए थे।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">News: the review put India&#x27;s exports of goods and services at US$ 862.8 billion in 2025-26.
+The agreement with Oman came into force on 1 June 2026, the one with the United Kingdom on 15 July 2026 and the one with New Zealand on 20 October 2026. The agreement with the European Union was signed only on 16 December 2026 and still needed to be brought into force. With Canada, only the negotiations had been concluded (12 December 2026).
+Concept: an agreement passes through conclusion of talks, signing, ratification and entry into force; tariff cuts start only at the last stage.</div><div class="l-hi sub">समाचार: समीक्षा के अनुसार 2025-26 में भारत का वस्तु और सेवा निर्यात 862.8 अरब अमेरिकी डॉलर रहा।
+ओमान के साथ समझौता 1 जून 2026 को, यूनाइटेड किंगडम के साथ 15 जुलाई 2026 को और न्यूज़ीलैंड के साथ 20 अक्टूबर 2026 को लागू हुआ। यूरोपीय संघ के साथ समझौते पर 16 दिसंबर 2026 को केवल हस्ताक्षर हुए थे और उसका लागू होना बाकी था। कनाडा के साथ केवल वार्ता पूरी हुई थी (12 दिसंबर 2026)।
+अवधारणा: कोई समझौता वार्ता पूरी होने, हस्ताक्षर, अनुसमर्थन और लागू होने के चरणों से गुज़रता है; शुल्क में कटौती अंतिम चरण में ही शुरू होती है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-010" data-a="0"><div class="aq-h"><b>10.</b> <span class="tp"><span class="l-en">Economy</span><span class="l-hi sub">अर्थव्यवस्था</span></span><span class="ya"></span></div><div class="qtext l-en">On 23 December 2026 the Government reported that no applications had been received under the Scheme to Promote Manufacturing of Electric Passenger Cars in India (SPMEPCI). What did the scheme offer to approved companies?</div><div class="qtext l-hi sub">23 दिसंबर 2026 को सरकार ने बताया कि भारत में इलेक्ट्रिक यात्री कारों के विनिर्माण को बढ़ावा देने की योजना (SPMEPCI) में कोई आवेदन नहीं आया। इस योजना में स्वीकृत कंपनियों को क्या मिलना था?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">Import of a limited number of electric cars at a lower customs duty, in return for investing in a factory in India</span><span class="l-hi sub">भारत में कारखाने में निवेश के बदले, सीमित संख्या में इलेक्ट्रिक कारों का कम सीमा शुल्क पर आयात</span><div class="nt"><span class="l-en">Correct: it linked a duty concession to investment and local value addition.</span><span class="l-hi sub">सही: इसमें शुल्क की रियायत निवेश और स्थानीय मूल्यवर्धन से जुड़ी थी।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">A cash subsidy to every buyer of an imported electric car</span><span class="l-hi sub">आयातित इलेक्ट्रिक कार के हर ख़रीदार को नकद सब्सिडी</span><div class="nt"><span class="l-en">Wrong: the scheme was for manufacturers and gave no subsidy to buyers.</span><span class="l-hi sub">गलत: योजना विनिर्माताओं के लिए थी और ख़रीदारों को सब्सिडी नहीं देती थी।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Full exemption from GST on electric cars made in India for export</span><span class="l-hi sub">निर्यात के लिए भारत में बनी इलेक्ट्रिक कारों पर GST से पूरी छूट</span><div class="nt"><span class="l-en">Wrong: the concession was on customs duty, not GST.</span><span class="l-hi sub">गलत: रियायत सीमा शुल्क पर थी, GST पर नहीं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Free land and power for makers of battery cells</span><span class="l-hi sub">बैटरी सेल बनाने वालों को मुफ़्त भूमि और बिजली</span><div class="nt"><span class="l-en">Wrong: battery cells are covered by a separate production-linked incentive scheme.</span><span class="l-hi sub">गलत: बैटरी सेल के लिए उत्पादन से जुड़ी एक अलग प्रोत्साहन योजना है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">News: the application window, open till 21 October 2025, closed without a single applicant.
+The scheme, notified on 15 March 2024 by the Ministry of Heavy Industries, allowed up to 8,000 electric cars a year to be imported at 15% customs duty for five years, if each car was worth at least US$ 35,000. In return the company had to invest at least ₹4,150 crore within three years and reach domestic value addition of 25% by the third year and 50% by the fifth.</div><div class="l-hi sub">समाचार: आवेदन की अवधि 21 अक्टूबर 2025 तक खुली थी और एक भी आवेदन के बिना बंद हुई।
+भारी उद्योग मंत्रालय द्वारा 15 मार्च 2024 को अधिसूचित इस योजना में पाँच वर्ष तक हर वर्ष अधिकतम 8,000 इलेक्ट्रिक कारें 15% सीमा शुल्क पर आयात की जा सकती थीं, बशर्ते हर कार का मूल्य कम से कम 35,000 अमेरिकी डॉलर हो। बदले में कंपनी को तीन वर्ष में कम से कम ₹4,150 करोड़ का निवेश करना था और घरेलू मूल्यवर्धन तीसरे वर्ष तक 25% तथा पाँचवें वर्ष तक 50% करना था।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-011" data-a="1"><div class="aq-h"><b>11.</b> <span class="tp"><span class="l-en">Economy</span><span class="l-hi sub">अर्थव्यवस्था</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about India&#x27;s steel sector, on which data for November 2026 were released on 24 December 2026:
+1. India was a net importer of finished steel, by quantity, in April–November 2026.
+2. India is the second largest producer of crude steel in the world.
+3. India meets all its need for coking coal from its own mines.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">भारत के इस्पात क्षेत्र के नवंबर 2026 के आँकड़े 24 दिसंबर 2026 को जारी हुए। इस क्षेत्र के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. अप्रैल–नवंबर 2026 में भारत मात्रा के आधार पर तैयार इस्पात का शुद्ध आयातक था।
+2. भारत विश्व में कच्चे इस्पात का दूसरा सबसे बड़ा उत्पादक है।
+3. भारत कोकिंग कोयले की अपनी पूरी ज़रूरत अपनी खदानों से पूरी करता है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: statement 1 is also correct.</span><span class="l-hi sub">गलत: कथन 1 भी सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: statements 1 and 2 are correct.</span><span class="l-hi sub">सही: कथन 1 और 2 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: India depends on imported coking coal.</span><span class="l-hi sub">गलत: भारत आयातित कोकिंग कोयले पर निर्भर है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 3 is incorrect.</span><span class="l-hi sub">गलत: कथन 3 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">News: crude steel output was 14.4 million tonnes in November 2026, 5% more than a year earlier.
+S1 correct: imports were 5.64 million tonnes and exports 4.28 million tonnes in these eight months.
+S2 correct: India is second only to China.
+S3 incorrect: India imports most of its coking coal. Blast furnaces need it to make coke, which provides heat and removes oxygen from the iron ore; Indian coking coal is limited and high in ash.</div><div class="l-hi sub">समाचार: नवंबर 2026 में कच्चे इस्पात का उत्पादन 1.44 करोड़ टन रहा, जो एक वर्ष पहले से 5% अधिक है।
+कथन 1 सही: इन आठ महीनों में आयात 56.4 लाख टन और निर्यात 42.8 लाख टन रहा।
+कथन 2 सही: भारत केवल चीन से पीछे है।
+कथन 3 गलत: भारत अपना अधिकांश कोकिंग कोयला आयात करता है। वात्या भट्ठियों में इससे बना कोक ताप देता है और लौह अयस्क से ऑक्सीजन हटाता है; भारत में कोकिंग कोयला सीमित है और उसमें राख अधिक होती है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-012" data-a="0"><div class="aq-h"><b>12.</b> <span class="tp"><span class="l-en">Economy</span><span class="l-hi sub">अर्थव्यवस्था</span></span><span class="ya"></span></div><div class="qtext l-en">The Fisheries Department reported on 24 December 2026 that India&#x27;s seafood exports reached a record ₹73,890 crore in 2025-26. Consider the following statements:
+1. India is the largest fish-producing country in the world.
+2. The Access Pass introduced in 2026 is for fishing in India&#x27;s Exclusive Economic Zone, while the Letter of Authorisation is for fishing on the high seas.
+3. In its Exclusive Economic Zone a coastal State has the same full sovereignty as on its land territory.
+How many of the above statements are correct?</div><div class="qtext l-hi sub">मत्स्य पालन विभाग ने 24 दिसंबर 2026 को बताया कि 2025-26 में भारत का समुद्री खाद्य निर्यात ₹73,890 करोड़ के रिकॉर्ड पर पहुँचा। निम्नलिखित कथनों पर विचार कीजिए:
+1. भारत विश्व का सबसे बड़ा मछली उत्पादक देश है।
+2. 2026 में शुरू किया गया एक्सेस पास भारत के अनन्य आर्थिक क्षेत्र में मछली पकड़ने के लिए है, जबकि प्राधिकार पत्र (Letter of Authorisation) खुले समुद्र में मछली पकड़ने के लिए है।
+3. अपने अनन्य आर्थिक क्षेत्र में तटीय देश को वैसी ही पूर्ण संप्रभुता होती है जैसी अपने भू-भाग पर।
+उपर्युक्त में से कितने कथन सही हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">Only one</span><span class="l-hi sub">केवल एक</span><div class="nt"><span class="l-en">Correct: only statement 2 is correct.</span><span class="l-hi sub">सही: केवल कथन 2 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Only two</span><span class="l-hi sub">केवल दो</span><div class="nt"><span class="l-en">Wrong: statements 1 and 3 are both incorrect.</span><span class="l-hi sub">गलत: कथन 1 और 3 दोनों सही नहीं हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">All three</span><span class="l-hi sub">तीनों</span><div class="nt"><span class="l-en">Wrong: India is the second largest producer, and EEZ rights are limited.</span><span class="l-hi sub">गलत: भारत दूसरा सबसे बड़ा उत्पादक है और अनन्य आर्थिक क्षेत्र में अधिकार सीमित हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">None</span><span class="l-hi sub">कोई नहीं</span><div class="nt"><span class="l-en">Wrong: statement 2 is correct.</span><span class="l-hi sub">गलत: कथन 2 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">News: fish production rose to 215.56 lakh tonnes. The Access Pass, which is free, was launched at Veraval in February 2026 and the Letter of Authorisation at Bhubaneswar in July 2026.
+S1 incorrect: India is second, with about 8% of world output; China is first. India leads in shrimp production and exports.
+S2 correct: the high seas begin beyond the EEZ, which reaches up to 200 nautical miles from the baseline.
+S3 incorrect: in the EEZ a coastal State has only sovereign rights over resources and limited jurisdiction. Full sovereignty extends to the territorial sea, up to 12 nautical miles, subject to innocent passage.</div><div class="l-hi sub">समाचार: मछली उत्पादन बढ़कर 215.56 लाख टन हो गया। निःशुल्क एक्सेस पास फ़रवरी 2026 में वेरावल में और प्राधिकार पत्र जुलाई 2026 में भुवनेश्वर में शुरू किया गया।
+कथन 1 गलत: भारत विश्व उत्पादन के लगभग 8% के साथ दूसरे स्थान पर है; पहला स्थान चीन का है। झींगा उत्पादन और निर्यात में भारत सबसे आगे है।
+कथन 2 सही: खुला समुद्र अनन्य आर्थिक क्षेत्र के आगे शुरू होता है, जो आधार रेखा से 200 समुद्री मील तक फैला होता है।
+कथन 3 गलत: अनन्य आर्थिक क्षेत्र में तटीय देश को केवल संसाधनों पर संप्रभु अधिकार और सीमित अधिकारिता मिलती है। पूर्ण संप्रभुता 12 समुद्री मील तक के प्रादेशिक समुद्र तक होती है, वह भी निर्दोष आवागमन के अधीन।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-013" data-a="0"><div class="aq-h"><b>13.</b> <span class="tp"><span class="l-en">Economy</span><span class="l-hi sub">अर्थव्यवस्था</span></span><span class="ya"></span></div><div class="qtext l-en">RBI data released on 25 December 2026 put India&#x27;s foreign exchange reserves at US$ 700.869 billion on 18 December. Consider the following statements:
+1. The value of the foreign currency assets, stated in US dollars, changes when currencies such as the euro and the yen rise or fall against the dollar.
+2. India&#x27;s reserve position in the IMF is not counted in these reserves.
+3. A rise in the price of gold can raise the value of the reserves even if the RBI buys no gold.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">25 दिसंबर 2026 को जारी RBI के आँकड़ों के अनुसार 18 दिसंबर को भारत का विदेशी मुद्रा भंडार 700.869 अरब अमेरिकी डॉलर था। निम्नलिखित कथनों पर विचार कीजिए:
+1. अमेरिकी डॉलर में बताई गई विदेशी मुद्रा परिसंपत्तियों का मूल्य तब बदलता है जब यूरो और येन जैसी मुद्राएँ डॉलर की तुलना में चढ़ती या गिरती हैं।
+2. IMF में भारत की आरक्षित स्थिति (reserve position) इस भंडार में नहीं गिनी जाती।
+3. RBI सोना न ख़रीदे, तब भी सोने का भाव बढ़ने से भंडार का मूल्य बढ़ सकता है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: statements 1 and 3 are correct.</span><span class="l-hi sub">सही: कथन 1 और 3 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: the reserve position in the IMF is one of the four parts.</span><span class="l-hi sub">गलत: IMF में आरक्षित स्थिति चार भागों में से एक है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: statement 2 is incorrect.</span><span class="l-hi sub">गलत: कथन 2 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 2 is incorrect.</span><span class="l-hi sub">गलत: कथन 2 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">News: the reserves fell by US$ 1.173 billion in the week. Gold went down by US$ 2.089 billion, while foreign currency assets went up by US$ 0.920 billion.
+S1 correct: the RBI holds euros, pounds and yen as well as dollars, and their dollar value moves with exchange rates.
+S2 incorrect: the reserves have four parts: foreign currency assets (US$ 584.629 billion), gold (US$ 93.289 billion), Special Drawing Rights (US$ 18.224 billion) and the reserve position in the IMF (US$ 4.726 billion).
+S3 correct: gold is valued at a price linked to the market, so its share in the reserves can change without any purchase or sale.</div><div class="l-hi sub">समाचार: उस सप्ताह भंडार 1.173 अरब डॉलर घटा। सोने का मूल्य 2.089 अरब डॉलर घटा, जबकि विदेशी मुद्रा परिसंपत्तियाँ 0.920 अरब डॉलर बढ़ीं।
+कथन 1 सही: RBI के पास डॉलर के साथ यूरो, पाउंड और येन भी होते हैं, और उनका डॉलर मूल्य विनिमय दर के साथ बदलता है।
+कथन 2 गलत: भंडार के चार भाग हैं: विदेशी मुद्रा परिसंपत्तियाँ (584.629 अरब डॉलर), सोना (93.289 अरब डॉलर), विशेष आहरण अधिकार यानी SDR (18.224 अरब डॉलर) और IMF में आरक्षित स्थिति (4.726 अरब डॉलर)।
+कथन 3 सही: सोने का मूल्य बाज़ार से जुड़े भाव पर आँका जाता है, इसलिए ख़रीद या बिक्री के बिना भी भंडार में उसका हिस्सा बदल सकता है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-014" data-a="3"><div class="aq-h"><b>14.</b> <span class="tp"><span class="l-en">Economy</span><span class="l-hi sub">अर्थव्यवस्था</span></span><span class="ya"></span></div><div class="qtext l-en">The Bureau of Indian Standards (BIS) introduced a new standard, IS 20326:2026, for children&#x27;s plastic feeding and drinking products, as announced on 25 December 2026. Consider the following statements:
+1. The BIS is a statutory body and the National Standards Body of India.
+2. Every Indian Standard becomes compulsory for manufacturers as soon as it is published.
+3. Bisphenol A (BPA), which the new standard prohibits, can disturb the action of hormones in the body.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">25 दिसंबर 2026 की घोषणा के अनुसार भारतीय मानक ब्यूरो (BIS) ने बच्चों के खाने-पीने के प्लास्टिक उत्पादों के लिए नया मानक IS 20326:2026 लागू किया है। निम्नलिखित कथनों पर विचार कीजिए:
+1. BIS एक सांविधिक निकाय और भारत का राष्ट्रीय मानक निकाय है।
+2. हर भारतीय मानक प्रकाशित होते ही निर्माताओं के लिए अनिवार्य हो जाता है।
+3. बिस्फ़ेनॉल A (BPA), जिस पर नया मानक रोक लगाता है, शरीर में हार्मोन के काम में बाधा डाल सकता है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: statement 3 is also correct.</span><span class="l-hi sub">गलत: कथन 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 2 is incorrect.</span><span class="l-hi sub">गलत: कथन 2 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: a standard is voluntary until the Government makes it compulsory.</span><span class="l-hi sub">गलत: सरकार के अनिवार्य बनाने तक मानक स्वैच्छिक रहता है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: statements 1 and 3 are correct.</span><span class="l-hi sub">सही: कथन 1 और 3 सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">News: the standard also prohibits PVC, requires virgin (not recycled) material and limits the release of lead, cadmium and other harmful substances. Feeding bottles and teats have separate standards.
+S1 correct: it works under the BIS Act, 2016 and the Ministry of Consumer Affairs, Food and Public Distribution.
+S2 incorrect: Indian Standards are voluntary in general. The Central Government can make one compulsory, usually through a Quality Control Order.
+S3 correct: BPA is used to make polycarbonate plastic. Small amounts can pass into food and drink, more so when they are hot.</div><div class="l-hi sub">समाचार: मानक PVC पर भी रोक लगाता है, नई (पुनर्चक्रित नहीं) सामग्री को ज़रूरी बनाता है और सीसा, कैडमियम तथा अन्य हानिकारक पदार्थों के रिसाव की सीमा तय करता है। दूध की बोतलों और निपल के मानक अलग हैं।
+कथन 1 सही: यह BIS अधिनियम, 2016 के अंतर्गत और उपभोक्ता मामले, खाद्य और सार्वजनिक वितरण मंत्रालय के अधीन काम करता है।
+कथन 2 गलत: भारतीय मानक सामान्यतः स्वैच्छिक होते हैं। केंद्र सरकार किसी मानक को अनिवार्य बना सकती है, प्रायः गुणवत्ता नियंत्रण आदेश (Quality Control Order) से।
+कथन 3 सही: BPA से पॉलीकार्बोनेट प्लास्टिक बनता है। इसकी थोड़ी मात्रा खाने-पीने की चीज़ों में जा सकती है, गरम होने पर और अधिक।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-015" data-a="2"><div class="aq-h"><b>15.</b> <span class="tp"><span class="l-en">Defence and Security</span><span class="l-hi sub">रक्षा और सुरक्षा</span></span><span class="ya"></span></div><div class="qtext l-en">The Sashastra Seema Bal (SSB) celebrated its 63rd Raising Day in Bhopal on 25 December 2026. Consider the following statements:
+1. It guards India&#x27;s borders with Nepal and Bhutan.
+2. It began as the Special Service Bureau, set up after the war of 1962 with China.
+3. It works under the Ministry of Defence.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">सशस्त्र सीमा बल (SSB) ने 25 दिसंबर 2026 को भोपाल में अपना 63वाँ स्थापना दिवस मनाया। निम्नलिखित कथनों पर विचार कीजिए:
+1. यह नेपाल और भूटान के साथ भारत की सीमाओं की रक्षा करता है।
+2. इसकी शुरुआत 1962 के चीन युद्ध के बाद बने विशेष सेवा ब्यूरो (Special Service Bureau) के रूप में हुई।
+3. यह रक्षा मंत्रालय के अधीन काम करता है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: statement 2 is also correct.</span><span class="l-hi sub">गलत: कथन 2 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: the SSB is under the Ministry of Home Affairs.</span><span class="l-hi sub">गलत: SSB गृह मंत्रालय के अधीन है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: statements 1 and 2 are correct.</span><span class="l-hi sub">सही: कथन 1 और 2 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 3 is incorrect.</span><span class="l-hi sub">गलत: कथन 3 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">News: the Home Minister said that an open border without a fence is harder to guard than a fenced one. India follows the principle of &quot;One Border, One Force&quot;.
+S1 correct: the SSB was given the Nepal border in 2001 and the Bhutan border in 2004.
+S2 correct: the Bureau was raised in 1963 to prepare people in border areas to resist an attack.
+S3 incorrect: it is a Central Armed Police Force under the Ministry of Home Affairs. Among the other border forces, the BSF guards the borders with Pakistan and Bangladesh, the ITBP the border with China and the Assam Rifles the border with Myanmar.</div><div class="l-hi sub">समाचार: गृह मंत्री ने कहा कि बाड़ वाली सीमा की तुलना में बिना बाड़ वाली खुली सीमा की रक्षा करना अधिक कठिन है। भारत &quot;एक सीमा, एक बल&quot; के सिद्धांत पर चलता है।
+कथन 1 सही: SSB को 2001 में नेपाल सीमा और 2004 में भूटान सीमा सौंपी गई।
+कथन 2 सही: यह ब्यूरो 1963 में बना, ताकि सीमावर्ती क्षेत्रों के लोगों को हमले का सामना करने के लिए तैयार किया जा सके।
+कथन 3 गलत: यह गृह मंत्रालय के अधीन एक केंद्रीय सशस्त्र पुलिस बल है। अन्य सीमा बलों में BSF पाकिस्तान और बांग्लादेश की, ITBP चीन की और असम राइफ़ल्स म्यांमार की सीमा पर तैनात है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-016" data-a="3"><div class="aq-h"><b>16.</b> <span class="tp"><span class="l-en">Defence and Security</span><span class="l-hi sub">रक्षा और सुरक्षा</span></span><span class="ya"></span></div><div class="qtext l-en">The DRDO announced on 25 December 2026 that its High Endurance Autonomous Underwater Vehicle (HEAUV) had completed deep-dive trials in the Arabian Sea. Consider the following statements:
+1. An operator on a ship steers the vehicle through a cable during its mission.
+2. It uses sonar, that is, sound waves, to detect objects and to map the seabed.
+3. The Naval Science and Technological Laboratory, which carried out the trials, is in Visakhapatnam.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">DRDO ने 25 दिसंबर 2026 को बताया कि उसके दीर्घ-अवधि स्वायत्त जलमग्न यान (HEAUV) ने अरब सागर में गहरे गोते के परीक्षण पूरे कर लिए हैं। निम्नलिखित कथनों पर विचार कीजिए:
+1. मिशन के दौरान जहाज़ पर बैठा ऑपरेटर इस यान को केबल के माध्यम से चलाता है।
+2. यह वस्तुओं का पता लगाने और समुद्र तल का मानचित्र बनाने के लिए सोनार, यानी ध्वनि तरंगों, का उपयोग करता है।
+3. परीक्षण करने वाली नौसेना विज्ञान एवं प्रौद्योगिकी प्रयोगशाला (NSTL) विशाखापत्तनम में है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: statement 3 is also correct.</span><span class="l-hi sub">गलत: कथन 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: the vehicle is not steered through a cable.</span><span class="l-hi sub">गलत: यान को केबल से नहीं चलाया जाता।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: statement 1 is incorrect.</span><span class="l-hi sub">गलत: कथन 1 सही नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Correct: statements 2 and 3 are correct.</span><span class="l-hi sub">सही: कथन 2 और 3 सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">News: the trials lasted three days. The Indian Navy, Cochin Shipyard and two other DRDO laboratories took part.
+S1 incorrect: &quot;autonomous&quot; means that the vehicle finds its own way with its own navigation, guidance and autopilot. A vehicle steered through a cable is called a remotely operated vehicle (ROV).
+S2 correct: sound travels far in water, while radio waves and light fade quickly. The sonars came from the Naval Physical and Oceanographic Laboratory in Kochi.
+S3 correct: this DRDO laboratory also develops torpedoes and other underwater weapons.</div><div class="l-hi sub">समाचार: परीक्षण तीन दिन चले। भारतीय नौसेना, कोचीन शिपयार्ड और DRDO की दो अन्य प्रयोगशालाएँ भी इनमें शामिल थीं।
+कथन 1 गलत: &quot;स्वायत्त&quot; का अर्थ है कि यान अपने ही नौवहन, मार्गदर्शन और ऑटोपायलट से अपना रास्ता तय करता है। केबल से चलाए जाने वाले यान को दूर से संचालित यान (ROV) कहते हैं।
+कथन 2 सही: ध्वनि पानी में दूर तक जाती है, जबकि रेडियो तरंगें और प्रकाश जल्दी क्षीण हो जाते हैं। सोनार कोच्चि की नौसेना भौतिक एवं समुद्र विज्ञान प्रयोगशाला (NPOL) ने बनाए हैं।
+कथन 3 सही: DRDO की यह प्रयोगशाला टॉरपीडो और पानी के भीतर काम करने वाले अन्य हथियार भी विकसित करती है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-017" data-a="1"><div class="aq-h"><b>17.</b> <span class="tp"><span class="l-en">Science and Technology</span><span class="l-hi sub">विज्ञान और प्रौद्योगिकी</span></span><span class="ya"></span></div><div class="qtext l-en">On 23 December 2026 the Lok Sabha was told that India aims to raise its nuclear power capacity from 8.78 GW to 100 GW by 2047. Consider the following statements:
+1. The provision for private companies to take part in nuclear power generation will take effect only when the enabling rules and regulations under the SHANTI Act, 2025 are notified.
+2. Bharat Small Reactors are light water reactors of 1,000 MW each.
+3. ASHVINI, which is building the Mahi Banswara project in Rajasthan, is a joint venture of NPCIL and NTPC.
+4. The whole target of 100 GW is to be met by NPCIL alone.
+How many of the above statements are correct?</div><div class="qtext l-hi sub">23 दिसंबर 2026 को लोकसभा को बताया गया कि भारत अपनी परमाणु ऊर्जा क्षमता को 8.78 गीगावाट से बढ़ाकर 2047 तक 100 गीगावाट करना चाहता है। निम्नलिखित कथनों पर विचार कीजिए:
+1. परमाणु बिजली उत्पादन में निजी कंपनियों की भागीदारी का प्रावधान तभी प्रभावी होगा जब SHANTI अधिनियम, 2025 के अंतर्गत इसके लिए ज़रूरी नियम और विनियम अधिसूचित होंगे।
+2. भारत स्मॉल रिएक्टर 1,000 मेगावाट वाले हल्के जल रिएक्टर हैं।
+3. राजस्थान की माही बाँसवाड़ा परियोजना बना रही ASHVINI, NPCIL और NTPC का संयुक्त उद्यम है।
+4. 100 गीगावाट का पूरा लक्ष्य अकेले NPCIL को पूरा करना है।
+उपर्युक्त में से कितने कथन सही हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Only one</span><span class="l-hi sub">केवल एक</span><div class="nt"><span class="l-en">Wrong: statements 1 and 3 are both correct.</span><span class="l-hi sub">गलत: कथन 1 और 3 दोनों सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">Only two</span><span class="l-hi sub">केवल दो</span><div class="nt"><span class="l-en">Correct: statements 1 and 3 are correct.</span><span class="l-hi sub">सही: कथन 1 और 3 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Only three</span><span class="l-hi sub">केवल तीन</span><div class="nt"><span class="l-en">Wrong: statements 2 and 4 are both incorrect.</span><span class="l-hi sub">गलत: कथन 2 और 4 दोनों सही नहीं हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">All four</span><span class="l-hi sub">सभी चार</span><div class="nt"><span class="l-en">Wrong: Bharat Small Reactors are 220 MW heavy water reactors.</span><span class="l-hi sub">गलत: भारत स्मॉल रिएक्टर 220 मेगावाट वाले भारी जल रिएक्टर हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">News: capacity is expected to reach about 22 GW by 2031-32.
+S1 correct: the Government said on 24 December that this notification was still in progress. The Act does not allow foreign ownership of nuclear reactors.
+S2 incorrect: they are an upgraded version of India&#x27;s 220 MW pressurised heavy water reactors, which use natural uranium as fuel and heavy water as moderator and coolant. They are meant for captive use by industries such as steel and aluminium.
+S3 correct: ASHVINI combines the nuclear operator NPCIL with the power producer NTPC.
+S4 incorrect: NPCIL is to provide about 54 GW; the other 46 GW is expected from other public sector companies, States, private firms and joint ventures.</div><div class="l-hi sub">समाचार: 2031-32 तक क्षमता लगभग 22 गीगावाट होने की आशा है।
+कथन 1 सही: सरकार ने 24 दिसंबर को बताया कि यह अधिसूचना अभी प्रक्रिया में है। अधिनियम परमाणु रिएक्टरों के विदेशी स्वामित्व की अनुमति नहीं देता।
+कथन 2 गलत: ये भारत के 220 मेगावाट वाले दाबित भारी जल रिएक्टरों का उन्नत रूप हैं, जिनमें प्राकृतिक यूरेनियम ईंधन होता है और भारी जल मंदक तथा शीतलक। इन्हें इस्पात और एल्युमिनियम जैसे उद्योगों के अपने उपयोग के लिए बनाया जाना है।
+कथन 3 सही: ASHVINI में परमाणु संयंत्र चलाने वाली NPCIL और बिजली उत्पादक NTPC साथ हैं।
+कथन 4 गलत: NPCIL का हिस्सा लगभग 54 गीगावाट होगा; बाकी 46 गीगावाट सार्वजनिक क्षेत्र की अन्य कंपनियों, राज्यों, निजी कंपनियों और संयुक्त उद्यमों से आने की आशा है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-018" data-a="2"><div class="aq-h"><b>18.</b> <span class="tp"><span class="l-en">Science and Technology</span><span class="l-hi sub">विज्ञान और प्रौद्योगिकी</span></span><span class="ya"></span></div><div class="qtext l-en">On 23 December 2026 the Government said that all stages of the human-rated LVM3 rocket were ready for the first uncrewed Gaganyaan mission, G1, now targeted for the first quarter of 2027. Consider the following pairs of stages of the rocket and their propellants:
+1. HS200 : Solid propellant
+2. L110 : Liquid propellants that can be stored at normal temperature
+3. C32 : Liquid hydrogen and liquid oxygen
+How many of the above pairs are correctly matched?</div><div class="qtext l-hi sub">23 दिसंबर 2026 को सरकार ने बताया कि पहले मानवरहित गगनयान मिशन G1 के लिए मानव-योग्य LVM3 रॉकेट के सभी चरण तैयार हैं; इसका लक्ष्य अब 2027 की पहली तिमाही है। रॉकेट के चरणों और उनके प्रणोदकों के निम्नलिखित युग्मों पर विचार कीजिए:
+1. HS200 : ठोस प्रणोदक
+2. L110 : सामान्य ताप पर रखे जा सकने वाले द्रव प्रणोदक
+3. C32 : द्रव हाइड्रोजन और द्रव ऑक्सीजन
+उपर्युक्त में से कितने युग्म सही सुमेलित हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Only one</span><span class="l-hi sub">केवल एक</span><div class="nt"><span class="l-en">Wrong: all three pairs are correct.</span><span class="l-hi sub">गलत: तीनों युग्म सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Only two</span><span class="l-hi sub">केवल दो</span><div class="nt"><span class="l-en">Wrong: none of the pairs is wrongly matched.</span><span class="l-hi sub">गलत: कोई भी युग्म बेमेल नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">All three</span><span class="l-hi sub">तीनों</span><div class="nt"><span class="l-en">Correct: all three pairs are correctly matched.</span><span class="l-hi sub">सही: तीनों युग्म सही सुमेलित हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">None</span><span class="l-hi sub">कोई नहीं</span><div class="nt"><span class="l-en">Wrong: all three pairs are correct.</span><span class="l-hi sub">गलत: तीनों युग्म सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">News: two more uncrewed missions, G2 and G3, are to come before the first crewed mission, H1, targeted for 2028. The crew escape system is also ready, and the astronauts have finished two of the three semesters of training in India.
+Pair 1 correct: the two HS200 strap-on boosters burn solid propellant and give most of the thrust at lift-off.
+Pair 2 correct: the L110 core uses UH25 and nitrogen tetroxide, which ignite on contact.
+Pair 3 correct: C32 is the cryogenic upper stage. The letter in each name shows the type (solid, liquid, cryogenic) and the number the approximate propellant load in tonnes.</div><div class="l-hi sub">समाचार: 2028 के लक्ष्य वाले पहले मानवयुक्त मिशन H1 से पहले दो और मानवरहित मिशन G2 और G3 होंगे। चालक दल बचाव प्रणाली भी तैयार है और अंतरिक्ष यात्री भारत में प्रशिक्षण के तीन में से दो सत्र पूरे कर चुके हैं।
+युग्म 1 सही: दोनों HS200 स्ट्रैप-ऑन बूस्टर ठोस प्रणोदक जलाते हैं और उड़ान के समय अधिकांश प्रणोद देते हैं।
+युग्म 2 सही: L110 कोर में UH25 और नाइट्रोजन टेट्रॉक्साइड का उपयोग होता है, जो मिलते ही जल उठते हैं।
+युग्म 3 सही: C32 क्रायोजेनिक ऊपरी चरण है। हर नाम का अक्षर प्रकार (ठोस, द्रव, क्रायोजेनिक) और संख्या प्रणोदक की लगभग मात्रा टन में बताती है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-019" data-a="2"><div class="aq-h"><b>19.</b> <span class="tp"><span class="l-en">Science and Technology</span><span class="l-hi sub">विज्ञान और प्रौद्योगिकी</span></span><span class="ya"></span></div><div class="qtext l-en">The Government told the Rajya Sabha on 24 December 2026 that the Bhabha Atomic Research Centre meets over 90% of India&#x27;s need for one radioisotope used against cancer. Consider the following pairs of radioisotopes and their medical use:
+1. Lutetium-177 : Targeted treatment of neuroendocrine tumours
+2. Molybdenum-99 : Source of technetium-99m for scans
+3. Cobalt-60 : Radiation treatment from outside the body (teletherapy)
+4. Fluorine-18 : Treatment of an overactive thyroid
+How many of the above pairs are correctly matched?</div><div class="qtext l-hi sub">सरकार ने 24 दिसंबर 2026 को राज्यसभा को बताया कि भाभा परमाणु अनुसंधान केंद्र कैंसर के विरुद्ध काम आने वाले एक रेडियो समस्थानिक की भारत की 90% से अधिक ज़रूरत पूरी करता है। रेडियो समस्थानिकों और उनके चिकित्सा उपयोग के निम्नलिखित युग्मों पर विचार कीजिए:
+1. ल्यूटेशियम-177 : न्यूरोएंडोक्राइन ट्यूमर का लक्षित उपचार
+2. मॉलिब्डेनम-99 : स्कैन के लिए टेक्नीशियम-99m का स्रोत
+3. कोबाल्ट-60 : शरीर के बाहर से विकिरण उपचार (टेलीथेरेपी)
+4. फ़्लोरीन-18 : अतिसक्रिय थायरॉइड का उपचार
+उपर्युक्त में से कितने युग्म सही सुमेलित हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Only one</span><span class="l-hi sub">केवल एक</span><div class="nt"><span class="l-en">Wrong: three pairs are correct.</span><span class="l-hi sub">गलत: तीन युग्म सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Only two</span><span class="l-hi sub">केवल दो</span><div class="nt"><span class="l-en">Wrong: pairs 1, 2 and 3 are all correct.</span><span class="l-hi sub">गलत: युग्म 1, 2 और 3 सभी सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">Only three</span><span class="l-hi sub">केवल तीन</span><div class="nt"><span class="l-en">Correct: only pair 4 is wrongly matched.</span><span class="l-hi sub">सही: केवल युग्म 4 बेमेल है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">All four</span><span class="l-hi sub">सभी चार</span><div class="nt"><span class="l-en">Wrong: fluorine-18 is used for imaging, not for treating the thyroid.</span><span class="l-hi sub">गलत: फ़्लोरीन-18 चित्रण के लिए है, थायरॉइड के उपचार के लिए नहीं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">News: the isotope is lutetium-177, of which BARC makes about 1,400–1,500 curies a year. A dedicated isotope production reactor has been approved at BARC, Visakhapatnam.
+Pair 1 correct: it is also used against prostate cancer. A carrier molecule takes it to the tumour, where its beta particles kill cells.
+Pair 2 correct: molybdenum-99 decays into technetium-99m, the most widely used isotope in diagnostic scans.
+Pair 3 correct: cobalt-60 gives off gamma rays; it is also used to irradiate food and sterilise medical goods.
+Pair 4 incorrect: fluorine-18 is used in PET scans. Iodine-131 treats an overactive thyroid.</div><div class="l-hi sub">समाचार: यह समस्थानिक ल्यूटेशियम-177 है, जिसे BARC हर वर्ष लगभग 1,400–1,500 क्यूरी बनाता है। BARC, विशाखापत्तनम में समस्थानिक उत्पादन के लिए एक समर्पित रिएक्टर स्वीकृत हुआ है।
+युग्म 1 सही: इसका उपयोग प्रोस्टेट कैंसर में भी होता है। एक वाहक अणु इसे ट्यूमर तक ले जाता है, जहाँ इसके बीटा कण कोशिकाओं को मारते हैं।
+युग्म 2 सही: मॉलिब्डेनम-99 क्षय होकर टेक्नीशियम-99m बनता है, जो नैदानिक स्कैन में सबसे अधिक प्रयुक्त समस्थानिक है।
+युग्म 3 सही: कोबाल्ट-60 गामा किरणें देता है; इससे खाद्य पदार्थों का किरणन और चिकित्सा सामग्री का विसंक्रमण भी होता है।
+युग्म 4 गलत: फ़्लोरीन-18 का उपयोग PET स्कैन में होता है। अतिसक्रिय थायरॉइड का उपचार आयोडीन-131 से होता है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-020" data-a="3"><div class="aq-h"><b>20.</b> <span class="tp"><span class="l-en">Science and Technology</span><span class="l-hi sub">विज्ञान और प्रौद्योगिकी</span></span><span class="ya"></span></div><div class="qtext l-en">On 23 December 2026 the Government said that 43 supercomputers with a total capacity of about 100 petaflops had been set up under the National Supercomputing Mission. Consider the following statements:
+1. The Mission is run jointly by the Ministry of Electronics and Information Technology and the Department of Science and Technology.
+2. One petaflop means one trillion (10¹²) calculations per second.
+3. &quot;Rudra&quot;, a server board used in the Mission&#x27;s systems, was designed and developed in India.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">23 दिसंबर 2026 को सरकार ने बताया कि राष्ट्रीय सुपरकंप्यूटिंग मिशन के अंतर्गत लगभग 100 पेटाफ्लॉप की कुल क्षमता वाले 43 सुपरकंप्यूटर लगाए जा चुके हैं। निम्नलिखित कथनों पर विचार कीजिए:
+1. मिशन को इलेक्ट्रॉनिकी एवं सूचना प्रौद्योगिकी मंत्रालय और विज्ञान एवं प्रौद्योगिकी विभाग मिलकर चलाते हैं।
+2. एक पेटाफ्लॉप का अर्थ है प्रति सेकंड दस खरब (10¹²) गणनाएँ।
+3. मिशन की प्रणालियों में प्रयुक्त सर्वर बोर्ड &quot;रुद्र&quot; भारत में डिज़ाइन और विकसित किया गया है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: statement 3 is also correct.</span><span class="l-hi sub">गलत: कथन 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 10¹² operations per second is a teraflop.</span><span class="l-hi sub">गलत: प्रति सेकंड 10¹² गणनाएँ टेराफ्लॉप है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: statement 2 is incorrect.</span><span class="l-hi sub">गलत: कथन 2 सही नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: statements 1 and 3 are correct.</span><span class="l-hi sub">सही: कथन 1 और 3 सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">News: the Mission began in April 2015 with an outlay of ₹4,500 crore and supports more than 19,000 researchers.
+S1 correct: it is carried out through C-DAC, Pune, and the Indian Institute of Science, Bengaluru.
+S2 incorrect: one petaflop is 10¹⁵ floating-point operations per second; 10¹² is a teraflop and 10¹⁸ an exaflop.
+S3 correct: its technology has been passed to six Indian electronics manufacturers. PARAM Shavak, a small &quot;supercomputer in a box&quot; for colleges, was also made in India.</div><div class="l-hi sub">समाचार: मिशन अप्रैल 2015 में ₹4,500 करोड़ के परिव्यय से शुरू हुआ और 19,000 से अधिक शोधकर्ताओं की मदद करता है।
+कथन 1 सही: इसे C-DAC, पुणे और भारतीय विज्ञान संस्थान, बेंगलुरु के माध्यम से लागू किया जाता है।
+कथन 2 गलत: एक पेटाफ्लॉप प्रति सेकंड 10¹⁵ फ़्लोटिंग-पॉइंट गणनाएँ है; 10¹² टेराफ्लॉप और 10¹⁸ एक्साफ्लॉप है।
+कथन 3 सही: इसकी तकनीक छह भारतीय इलेक्ट्रॉनिक्स निर्माताओं को दी गई है। कॉलेजों के लिए बना छोटा सुपरकंप्यूटर परम शावक (PARAM Shavak) भी भारत में बना है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-021" data-a="1"><div class="aq-h"><b>21.</b> <span class="tp"><span class="l-en">Environment</span><span class="l-hi sub">पर्यावरण</span></span><span class="ya"></span></div><div class="qtext l-en">The Environment Ministry&#x27;s year-end review of 24 December 2026 said that 57 Biodiversity Heritage Sites had been notified in 19 States. Consider the following statements:
+1. Biodiversity Heritage Sites are notified by the Central Government on the advice of the National Biodiversity Authority.
+2. Biodiversity Management Committees are set up by local bodies under the Biological Diversity Act, 2002.
+3. The 17th Conference of the Parties (COP17) to the Convention on Biological Diversity was held in Yerevan, Armenia.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">पर्यावरण मंत्रालय की 24 दिसंबर 2026 की वर्षांत समीक्षा के अनुसार 19 राज्यों में 57 जैव विविधता विरासत स्थल अधिसूचित हो चुके हैं। निम्नलिखित कथनों पर विचार कीजिए:
+1. जैव विविधता विरासत स्थलों को राष्ट्रीय जैव विविधता प्राधिकरण की सलाह पर केंद्र सरकार अधिसूचित करती है।
+2. जैव विविधता प्रबंधन समितियाँ जैव विविधता अधिनियम, 2002 के अंतर्गत स्थानीय निकाय बनाते हैं।
+3. जैव विविधता अभिसमय के पक्षकारों का 17वाँ सम्मेलन (COP17) आर्मेनिया के येरेवन में हुआ।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: State Governments notify the sites.</span><span class="l-hi sub">गलत: इन स्थलों को राज्य सरकारें अधिसूचित करती हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Correct: statements 2 and 3 are correct.</span><span class="l-hi sub">सही: कथन 2 और 3 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: statement 1 is incorrect.</span><span class="l-hi sub">गलत: कथन 1 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 1 is incorrect.</span><span class="l-hi sub">गलत: कथन 1 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">News: the review also counted 2.76 lakh Biodiversity Management Committees and ₹278 crore raised through access and benefit sharing.
+S1 incorrect: under Section 37 of the Act, State Governments notify these sites in consultation with local bodies. The National Biodiversity Authority is a statutory body in Chennai.
+S2 correct: Section 41 asks every local body to form one; its main task is to prepare the People&#x27;s Biodiversity Register.
+S3 correct: at Yerevan India released guidelines for recognising &quot;other effective area-based conservation measures&quot; (OECMs).</div><div class="l-hi sub">समाचार: समीक्षा में 2.76 लाख जैव विविधता प्रबंधन समितियाँ और पहुँच एवं लाभ साझाकरण से मिले ₹278 करोड़ भी बताए गए।
+कथन 1 गलत: अधिनियम की धारा 37 के अनुसार राज्य सरकारें स्थानीय निकायों से परामर्श करके इन स्थलों को अधिसूचित करती हैं। राष्ट्रीय जैव विविधता प्राधिकरण चेन्नई स्थित सांविधिक निकाय है।
+कथन 2 सही: धारा 41 हर स्थानीय निकाय से ऐसी समिति बनाने को कहती है; इसका मुख्य काम लोक जैव विविधता पंजिका तैयार करना है।
+कथन 3 सही: येरेवन में भारत ने &quot;अन्य प्रभावी क्षेत्र-आधारित संरक्षण उपायों&quot; (OECM) की पहचान के दिशानिर्देश जारी किए।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-022" data-a="0"><div class="aq-h"><b>22.</b> <span class="tp"><span class="l-en">Environment</span><span class="l-hi sub">पर्यावरण</span></span><span class="ya"></span></div><div class="qtext l-en">The Environment Ministry&#x27;s review of 24 December 2026 recalled India&#x27;s Nationally Determined Contribution for 2031–2035. Consider the following statements about its targets for 2035:
+1. To reduce the emissions intensity of GDP by 47% from the 2005 level
+2. To produce 60% of all the electricity generated in the country from non-fossil sources
+3. To create a carbon sink of 3.5–4.0 billion tonnes of CO₂ equivalent through forest and tree cover
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">पर्यावरण मंत्रालय की 24 दिसंबर 2026 की समीक्षा में 2031–2035 के लिए भारत के राष्ट्रीय स्तर पर निर्धारित योगदान (NDC) का उल्लेख है। 2035 के लक्ष्यों के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. GDP की उत्सर्जन तीव्रता को 2005 के स्तर से 47% घटाना
+2. देश में उत्पादित कुल बिजली का 60% गैर-जीवाश्म स्रोतों से बनाना
+3. वन और वृक्ष आवरण से 3.5–4.0 अरब टन CO₂ समतुल्य का कार्बन सिंक बनाना
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: statements 1 and 3 are correct.</span><span class="l-hi sub">सही: कथन 1 और 3 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: the 60% target is for installed capacity.</span><span class="l-hi sub">गलत: 60% का लक्ष्य स्थापित क्षमता के लिए है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 2 is incorrect.</span><span class="l-hi sub">गलत: कथन 2 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 2 is incorrect.</span><span class="l-hi sub">गलत: कथन 2 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">News: the earlier targets for 2030 are 45%, 50% and 2.5–3.0 billion tonnes. The review said emissions intensity had already fallen by 37.38% between 2005 and 2022.
+S1 correct: emissions intensity is emissions per unit of GDP, so total emissions can still grow.
+S2 incorrect: the target of 60% is for installed capacity, not for electricity actually generated. Solar and wind plants run for fewer hours, so their share in generation is much lower than in capacity. The non-fossil share of capacity was 55.94% in November 2026.
+S3 correct: 2.44 billion tonnes had been added between 2005 and 2022.</div><div class="l-hi sub">समाचार: 2030 के पहले वाले लक्ष्य 45%, 50% और 2.5–3.0 अरब टन हैं। समीक्षा के अनुसार 2005 से 2022 के बीच उत्सर्जन तीव्रता 37.38% घट चुकी थी।
+कथन 1 सही: उत्सर्जन तीव्रता GDP की प्रति इकाई पर उत्सर्जन है, इसलिए कुल उत्सर्जन तब भी बढ़ सकता है।
+कथन 2 गलत: 60% का लक्ष्य स्थापित क्षमता के लिए है, वास्तव में उत्पादित बिजली के लिए नहीं। सौर और पवन संयंत्र कम घंटे चलते हैं, इसलिए उत्पादन में उनका हिस्सा क्षमता के हिस्से से काफ़ी कम रहता है। नवंबर 2026 में क्षमता में गैर-जीवाश्म हिस्सा 55.94% था।
+कथन 3 सही: 2005 से 2022 के बीच 2.44 अरब टन जुड़ चुका था।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-023" data-a="0"><div class="aq-h"><b>23.</b> <span class="tp"><span class="l-en">Environment</span><span class="l-hi sub">पर्यावरण</span></span><span class="ya"></span></div><div class="qtext l-en">With reference to the year-end review of the Ministry of New and Renewable Energy, released on 25 December 2026, consider the following statements:
+1. The PM Surya Sarovar Yojana supports floating solar plants together with energy storage.
+2. India&#x27;s installed wind power capacity is larger than its solar power capacity.
+3. India ranks third in the world in total renewable energy capacity.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">नवीन और नवीकरणीय ऊर्जा मंत्रालय की 25 दिसंबर 2026 को जारी वर्षांत समीक्षा के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:
+1. पीएम सूर्य सरोवर योजना ऊर्जा भंडारण के साथ तैरते सौर संयंत्रों को सहायता देती है।
+2. भारत में पवन ऊर्जा की स्थापित क्षमता सौर ऊर्जा की क्षमता से अधिक है।
+3. कुल नवीकरणीय ऊर्जा क्षमता में भारत विश्व में तीसरे स्थान पर है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: statements 1 and 3 are correct.</span><span class="l-hi sub">सही: कथन 1 और 3 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: statement 3 is also correct.</span><span class="l-hi sub">गलत: कथन 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: solar capacity is about three times wind capacity.</span><span class="l-hi sub">गलत: सौर क्षमता पवन क्षमता की लगभग तीन गुनी है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 2 is incorrect.</span><span class="l-hi sub">गलत: कथन 2 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">News: non-fossil capacity crossed 300 GW in July 2026 and reached 318.48 GW, out of a total of 569.35 GW, in November 2026.
+S1 correct: the scheme, approved on 31 July 2026 with ₹5,070 crore, is for 5,000 MW of floating solar plants with at least two hours of storage. Such plants stand on water, so they save land and also cut evaporation.
+S2 incorrect: solar capacity was 180.54 GW and wind capacity 59.77 GW in November 2026.
+S3 correct: India has passed Brazil, according to data of the International Renewable Energy Agency (IRENA) for the end of 2025. It is third in solar and fourth in wind power.</div><div class="l-hi sub">समाचार: गैर-जीवाश्म क्षमता जुलाई 2026 में 300 गीगावाट के पार गई और नवंबर 2026 में कुल 569.35 गीगावाट में से 318.48 गीगावाट हो गई।
+कथन 1 सही: ₹5,070 करोड़ की यह योजना 31 जुलाई 2026 को स्वीकृत हुई। इसमें कम से कम दो घंटे के भंडारण के साथ 5,000 मेगावाट के तैरते सौर संयंत्र लगेंगे। ये पानी पर बनते हैं, इसलिए भूमि बचती है और वाष्पीकरण भी घटता है।
+कथन 2 गलत: नवंबर 2026 में सौर क्षमता 180.54 गीगावाट और पवन क्षमता 59.77 गीगावाट थी।
+कथन 3 सही: अंतरराष्ट्रीय नवीकरणीय ऊर्जा एजेंसी (IRENA) के 2025 के अंत के आँकड़ों के अनुसार भारत ब्राज़ील से आगे निकल गया है। सौर ऊर्जा में वह तीसरे और पवन ऊर्जा में चौथे स्थान पर है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-024" data-a="3"><div class="aq-h"><b>24.</b> <span class="tp"><span class="l-en">Environment</span><span class="l-hi sub">पर्यावरण</span></span><span class="ya"></span></div><div class="qtext l-en">It was reported in the week of 24 December 2026 that GF05, an olive ridley turtle fitted with a satellite tag at Gahirmatha a year earlier, had come back to the Odisha coast after travelling to Sri Lankan waters. Consider the following statements:
+1. The olive ridley is listed as Vulnerable on the IUCN Red List.
+2. A satellite tag sends its signal all the time, even when the turtle is deep under water.
+3. Of the seven species of sea turtles in the world, five are found in Indian waters.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">24 दिसंबर 2026 वाले सप्ताह में समाचार आया कि एक वर्ष पहले गहिरमाथा में उपग्रह टैग लगाई गई ऑलिव रिडले कछुआ GF05 श्रीलंका के जलक्षेत्र तक जाकर ओडिशा तट पर लौट आई। निम्नलिखित कथनों पर विचार कीजिए:
+1. ऑलिव रिडले IUCN की लाल सूची में सुभेद्य (Vulnerable) श्रेणी में है।
+2. उपग्रह टैग हर समय संकेत भेजता है, तब भी जब कछुआ गहरे पानी में हो।
+3. विश्व की सात समुद्री कछुआ प्रजातियों में से पाँच भारतीय जलक्षेत्र में मिलती हैं।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: a tag cannot transmit from deep water.</span><span class="l-hi sub">गलत: गहरे पानी से टैग संकेत नहीं भेज सकता।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 2 is incorrect.</span><span class="l-hi sub">गलत: कथन 2 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: statement 1 is also correct.</span><span class="l-hi sub">गलत: कथन 1 भी सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: statements 1 and 3 are correct.</span><span class="l-hi sub">सही: कथन 1 और 3 सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">News: reports put the journey at 7,000 to 8,000 km. Tracking shows where turtles feed and which waters need protection from trawling.
+S1 correct: it is also in Schedule I of the Wild Life (Protection) Act, 1972 and Appendix I of CITES.
+S2 incorrect: radio waves are quickly absorbed by sea water, so the tag can send data only when the turtle comes up to breathe and the antenna is above the water.
+S3 correct: the five are the olive ridley, green, hawksbill, loggerhead and leatherback turtles. Kemp&#x27;s ridley and the flatback are not found here.</div><div class="l-hi sub">समाचार: रिपोर्टों में यह यात्रा 7,000 से 8,000 किमी बताई गई। ऐसी निगरानी से पता चलता है कि कछुए कहाँ भोजन करते हैं और किन जलक्षेत्रों को ट्रॉलरों से बचाना ज़रूरी है।
+कथन 1 सही: यह वन्य जीव (संरक्षण) अधिनियम, 1972 की अनुसूची I और CITES के परिशिष्ट I में भी है।
+कथन 2 गलत: समुद्री जल रेडियो तरंगों को जल्दी सोख लेता है, इसलिए टैग तभी डेटा भेज पाता है जब कछुआ साँस लेने ऊपर आए और एंटीना पानी से बाहर हो।
+कथन 3 सही: ये पाँच हैं ऑलिव रिडले, हरा कछुआ, हॉक्सबिल, लॉगरहेड और लेदरबैक। केम्प्स रिडले और फ़्लैटबैक यहाँ नहीं मिलते।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-025" data-a="1"><div class="aq-h"><b>25.</b> <span class="tp"><span class="l-en">Environment</span><span class="l-hi sub">पर्यावरण</span></span><span class="ya"></span></div><div class="qtext l-en">The Central Zoo Authority held its 47th meeting in New Delhi on 23 December 2026. Consider the following statements:
+1. It is a statutory body under the Wild Life (Protection) Act, 1972.
+2. No zoo in India may operate without being recognised by it.
+3. The National Referral Centre for Wildlife is being built at Pinjore in Haryana.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">केंद्रीय चिड़ियाघर प्राधिकरण की 47वीं बैठक 23 दिसंबर 2026 को नई दिल्ली में हुई। निम्नलिखित कथनों पर विचार कीजिए:
+1. यह वन्य जीव (संरक्षण) अधिनियम, 1972 के अंतर्गत एक सांविधिक निकाय है।
+2. इसकी मान्यता के बिना भारत में कोई चिड़ियाघर नहीं चलाया जा सकता।
+3. राष्ट्रीय वन्यजीव रेफ़रल केंद्र हरियाणा के पिंजौर में बन रहा है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: the referral centre is at Junagadh.</span><span class="l-hi sub">गलत: रेफ़रल केंद्र जूनागढ़ में है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: statements 1 and 2 are correct.</span><span class="l-hi sub">सही: कथन 1 और 2 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 3 is incorrect.</span><span class="l-hi sub">गलत: कथन 3 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 3 is incorrect.</span><span class="l-hi sub">गलत: कथन 3 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">News: the meeting reviewed breeding programmes for 74 identified species, of which 26 are to get priority.
+S1 correct: Chapter IVA, added to the Act in 1991, provides for it; it was set up in 1992.
+S2 correct: Section 38H requires recognition, which depends on standards of housing, upkeep and veterinary care.
+S3 incorrect: the referral centre is coming up at Junagadh in Gujarat, near Gir, and is due by June 2027. Pinjore is the proposed place for a conservation breeding centre for raptors (birds of prey); it is already known for vulture breeding.</div><div class="l-hi sub">समाचार: बैठक में 74 चिह्नित प्रजातियों के प्रजनन कार्यक्रमों की समीक्षा हुई, जिनमें से 26 को प्राथमिकता मिलेगी।
+कथन 1 सही: अधिनियम में 1991 में जोड़ा गया अध्याय IVA इसका आधार है; प्राधिकरण 1992 में बना।
+कथन 2 सही: धारा 38H के अनुसार मान्यता ज़रूरी है, जो आवास, देखभाल और पशु चिकित्सा के मानकों पर निर्भर करती है।
+कथन 3 गलत: रेफ़रल केंद्र गिर के पास गुजरात के जूनागढ़ में बन रहा है और जून 2027 तक पूरा होना है। पिंजौर में शिकारी पक्षियों (रैप्टर) के संरक्षण प्रजनन केंद्र का प्रस्ताव है; यह गिद्ध प्रजनन के लिए पहले से जाना जाता है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-026" data-a="3"><div class="aq-h"><b>26.</b> <span class="tp"><span class="l-en">Schemes and Reports</span><span class="l-hi sub">योजनाएँ और रिपोर्ट</span></span><span class="ya"></span></div><div class="qtext l-en">On 24 December 2026 the Rural Development Ministry approved more days of guaranteed work under Viksit Bharat–G RAM G in drought-affected areas of five States. Consider the following statements:
+1. Rural households in these areas can get up to 175 days of guaranteed work in 2026-27.
+2. MGNREGA too had a provision for 50 extra days of work in drought-affected areas.
+3. The Centre bears the whole cost of the programme in all the States.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">24 दिसंबर 2026 को ग्रामीण विकास मंत्रालय ने पाँच राज्यों के सूखाग्रस्त क्षेत्रों में विकसित भारत–जी राम जी (VB-G RAM G) के अंतर्गत गारंटीकृत काम के और दिन मंज़ूर किए। निम्नलिखित कथनों पर विचार कीजिए:
+1. इन क्षेत्रों के ग्रामीण परिवारों को 2026-27 में 175 दिन तक का गारंटीकृत काम मिल सकता है।
+2. MGNREGA में भी सूखाग्रस्त क्षेत्रों में 50 अतिरिक्त दिनों के काम का प्रावधान था।
+3. सभी राज्यों में कार्यक्रम की पूरी लागत केंद्र उठाता है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: statement 2 is also correct.</span><span class="l-hi sub">गलत: कथन 2 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: States share the cost.</span><span class="l-hi sub">गलत: राज्य भी लागत में हिस्सा देते हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: statement 3 is incorrect.</span><span class="l-hi sub">गलत: कथन 3 सही नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: statements 1 and 2 are correct.</span><span class="l-hi sub">सही: कथन 1 और 2 सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">News: the five States are Karnataka, Andhra Pradesh, Rajasthan, Telangana and Maharashtra. Women account for 61.20% of the person-days so far.
+S1 correct: 50 days are added to the normal guarantee of 125 days.
+S2 correct: there the total went up from 100 to 150 days in notified drought or calamity areas.
+S3 incorrect: the cost is shared, in general 60:40 between the Centre and the States, and 90:10 for the north-eastern and Himalayan States. The Centre pays in full only in Union Territories without a legislature.</div><div class="l-hi sub">समाचार: ये पाँच राज्य कर्नाटक, आंध्र प्रदेश, राजस्थान, तेलंगाना और महाराष्ट्र हैं। अब तक के व्यक्ति-दिवसों में महिलाओं का हिस्सा 61.20% है।
+कथन 1 सही: 125 दिनों की सामान्य गारंटी में 50 दिन जोड़े गए हैं।
+कथन 2 सही: वहाँ अधिसूचित सूखे या आपदा वाले क्षेत्रों में कुल दिन 100 से बढ़कर 150 हो जाते थे।
+कथन 3 गलत: लागत बाँटी जाती है: सामान्यतः केंद्र और राज्यों के बीच 60:40 तथा पूर्वोत्तर और हिमालयी राज्यों के लिए 90:10। केंद्र पूरा खर्च केवल बिना विधानमंडल वाले केंद्र शासित प्रदेशों में उठाता है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-027" data-a="1"><div class="aq-h"><b>27.</b> <span class="tp"><span class="l-en">Places and Culture</span><span class="l-hi sub">स्थान और संस्कृति</span></span><span class="ya"></span></div><div class="qtext l-en">The Government told the Rajya Sabha on 24 December 2026 that the National Panchang is now available online, free of cost, in 14 languages. Consider the following statements:
+1. India&#x27;s National Calendar was adopted on the recommendation of a committee headed by the scientist Meghnad Saha.
+2. The first month of the National Calendar is Chaitra.
+3. The Positional Astronomy Centre in Kolkata, which prepares the Panchang, is a unit of ISRO.
+How many of the above statements are correct?</div><div class="qtext l-hi sub">सरकार ने 24 दिसंबर 2026 को राज्यसभा को बताया कि राष्ट्रीय पंचांग अब 14 भाषाओं में ऑनलाइन और निःशुल्क उपलब्ध है। निम्नलिखित कथनों पर विचार कीजिए:
+1. भारत का राष्ट्रीय कैलेंडर वैज्ञानिक मेघनाद साहा की अध्यक्षता वाली समिति की सिफ़ारिश पर अपनाया गया।
+2. राष्ट्रीय कैलेंडर का पहला महीना चैत्र है।
+3. पंचांग तैयार करने वाला कोलकाता का खगोलीय स्थिति केंद्र (Positional Astronomy Centre) इसरो की इकाई है।
+उपर्युक्त में से कितने कथन सही हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Only one</span><span class="l-hi sub">केवल एक</span><div class="nt"><span class="l-en">Wrong: statements 1 and 2 are both correct.</span><span class="l-hi sub">गलत: कथन 1 और 2 दोनों सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">Only two</span><span class="l-hi sub">केवल दो</span><div class="nt"><span class="l-en">Correct: only statement 3 is incorrect.</span><span class="l-hi sub">सही: केवल कथन 3 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">All three</span><span class="l-hi sub">तीनों</span><div class="nt"><span class="l-en">Wrong: the Centre is under the India Meteorological Department.</span><span class="l-hi sub">गलत: केंद्र भारत मौसम विज्ञान विभाग के अधीन है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">None</span><span class="l-hi sub">कोई नहीं</span><div class="nt"><span class="l-en">Wrong: two statements are correct.</span><span class="l-hi sub">गलत: दो कथन सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">News: the Panchang gives the positions of heavenly bodies and is used to fix the dates of festivals. It has been published since 1958.
+S1 correct: the committee was formed in 1952 because many different calendars were in use in the country.
+S2 correct: the calendar follows the Saka Era, which began in 78 CE. Chaitra 1 falls on 22 March, or on 21 March in a leap year. It is used along with the Gregorian calendar, for example in the Gazette of India.
+S3 incorrect: the Centre, opened in 1980, is under the India Meteorological Department, Ministry of Earth Sciences.</div><div class="l-hi sub">समाचार: पंचांग आकाशीय पिंडों की स्थिति बताता है और इससे त्योहारों की तिथियाँ तय की जाती हैं। इसका प्रकाशन 1958 से हो रहा है।
+कथन 1 सही: समिति 1952 में बनी, क्योंकि देश में कई अलग-अलग कैलेंडर चलते थे।
+कथन 2 सही: यह कैलेंडर 78 ई. से शुरू हुए शक संवत पर आधारित है। 1 चैत्र 22 मार्च को और लीप वर्ष में 21 मार्च को पड़ता है। इसका उपयोग ग्रेगोरियन कैलेंडर के साथ होता है, जैसे भारत के राजपत्र में।
+कथन 3 गलत: 1980 में खुला यह केंद्र पृथ्वी विज्ञान मंत्रालय के भारत मौसम विज्ञान विभाग के अधीन है।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-028" data-a="0"><div class="aq-h"><b>28.</b> <span class="tp"><span class="l-en">Places and Culture</span><span class="l-hi sub">स्थान और संस्कृति</span></span><span class="ya"></span></div><div class="qtext l-en">The first World Girmitiya Games, to be held in Kolkata from 3 to 5 January 2027, were formally launched on 24 December 2026. With reference to the Girmitiyas, consider the following statements:
+1. The word &quot;Girmitiya&quot; comes from the English word &quot;agreement&quot;.
+2. Mauritius, Fiji and Suriname were among the places to which they were taken.
+3. The indenture system began before the British Empire abolished slavery and ended because of that abolition.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">कोलकाता में 3 से 5 जनवरी 2027 तक होने वाले पहले विश्व गिरमिटिया खेलों का औपचारिक शुभारंभ 24 दिसंबर 2026 को हुआ। गिरमिटियों के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:
+1. &quot;गिरमिटिया&quot; शब्द अंग्रेज़ी के &quot;agreement&quot; (एग्रीमेंट) शब्द से बना है।
+2. जिन स्थानों पर उन्हें ले जाया गया उनमें मॉरीशस, फ़िजी और सूरीनाम शामिल थे।
+3. गिरमिट प्रथा ब्रिटिश साम्राज्य में दास प्रथा के उन्मूलन से पहले शुरू हुई और उसी उन्मूलन के कारण समाप्त हुई।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: statements 1 and 2 are correct.</span><span class="l-hi sub">सही: कथन 1 और 2 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: statement 1 is also correct.</span><span class="l-hi sub">गलत: कथन 1 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: the system grew after slavery was abolished.</span><span class="l-hi sub">गलत: यह प्रथा दास प्रथा के उन्मूलन के बाद बढ़ी।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 3 is incorrect.</span><span class="l-hi sub">गलत: कथन 3 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">News: more than 500 athletes from 12 countries are expected. Kolkata was one of the main ports from which these workers sailed.
+S1 correct: labourers called the contract they signed a &quot;girmit&quot;.
+S2 correct: others went to Trinidad, British Guiana (now Guyana) and South Africa, mostly to work on sugar plantations.
+S3 incorrect: it was the other way round. Slavery was abolished in the British Empire by an Act of 1833, and planters then turned to Indian contract labour. Recruitment was stopped in 1917 after a campaign by Indian leaders.</div><div class="l-hi sub">समाचार: इनमें 12 देशों के 500 से अधिक खिलाड़ियों के आने की आशा है। कोलकाता उन प्रमुख बंदरगाहों में था जहाँ से ये श्रमिक जहाज़ों से भेजे जाते थे।
+कथन 1 सही: श्रमिक जिस अनुबंध पर हस्ताक्षर करते थे उसे &quot;गिरमिट&quot; कहते थे।
+कथन 2 सही: अन्य श्रमिक त्रिनिदाद, ब्रिटिश गुयाना (अब गुयाना) और दक्षिण अफ़्रीका गए, अधिकतर गन्ने के बागानों में काम करने के लिए।
+कथन 3 गलत: हुआ इसका उलटा। ब्रिटिश साम्राज्य में दास प्रथा 1833 के अधिनियम से समाप्त हुई और तब बागान मालिकों ने भारतीय अनुबंधित श्रमिकों का सहारा लिया। भारतीय नेताओं के अभियान के बाद 1917 में भर्ती रोकी गई।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-029" data-a="1"><div class="aq-h"><b>29.</b> <span class="tp"><span class="l-en">Places and Culture</span><span class="l-hi sub">स्थान और संस्कृति</span></span><span class="ya"></span></div><div class="qtext l-en">The Jal Shakti Ministry gave Parliament the status of the Kishau and Polavaram projects on 24 December 2026. Consider the following pairs of dam projects and the rivers on which they are planned or being built:
+1. Kishau : Tons
+2. Lakhwar : Bhagirathi
+3. Renukaji : Giri
+4. Polavaram : Krishna
+How many of the above pairs are correctly matched?</div><div class="qtext l-hi sub">जल शक्ति मंत्रालय ने 24 दिसंबर 2026 को संसद को किशाऊ और पोलावरम परियोजनाओं की स्थिति बताई। बाँध परियोजनाओं और उन नदियों के निम्नलिखित युग्मों पर विचार कीजिए जिन पर वे प्रस्तावित या निर्माणाधीन हैं:
+1. किशाऊ : टोंस
+2. लखवाड़ : भागीरथी
+3. रेणुकाजी : गिरि
+4. पोलावरम : कृष्णा
+उपर्युक्त में से कितने युग्म सही सुमेलित हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Only one</span><span class="l-hi sub">केवल एक</span><div class="nt"><span class="l-en">Wrong: pairs 1 and 3 are both correct.</span><span class="l-hi sub">गलत: युग्म 1 और 3 दोनों सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">Only two</span><span class="l-hi sub">केवल दो</span><div class="nt"><span class="l-en">Correct: pairs 1 and 3 are correctly matched.</span><span class="l-hi sub">सही: युग्म 1 और 3 सही सुमेलित हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Only three</span><span class="l-hi sub">केवल तीन</span><div class="nt"><span class="l-en">Wrong: pairs 2 and 4 are both wrong.</span><span class="l-hi sub">गलत: युग्म 2 और 4 दोनों बेमेल हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">All four</span><span class="l-hi sub">सभी चार</span><div class="nt"><span class="l-en">Wrong: Lakhwar is on the Yamuna and Polavaram on the Godavari.</span><span class="l-hi sub">गलत: लखवाड़ यमुना पर और पोलावरम गोदावरी पर है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">News: six governments (Himachal Pradesh, Uttarakhand, Uttar Pradesh, Haryana, Delhi and Rajasthan) signed the agreement on Kishau on 15 September 2026. At Polavaram the diaphragm wall was completed on 2 April 2026.
+Pair 1 correct: the Tons, the largest tributary of the Yamuna, forms part of the border between Himachal Pradesh and Uttarakhand.
+Pair 2 incorrect: Lakhwar is on the Yamuna in Uttarakhand. The Tehri dam is on the Bhagirathi.
+Pair 3 correct: the Giri is a tributary of the Yamuna in Himachal Pradesh.
+Pair 4 incorrect: Polavaram, a National Project in Andhra Pradesh, is on the Godavari; it will send 80 TMC of water to the Krishna basin.</div><div class="l-hi sub">समाचार: किशाऊ के समझौते पर छह सरकारों (हिमाचल प्रदेश, उत्तराखंड, उत्तर प्रदेश, हरियाणा, दिल्ली और राजस्थान) ने 15 सितंबर 2026 को हस्ताक्षर किए। पोलावरम में डायाफ़्राम दीवार 2 अप्रैल 2026 को पूरी हुई।
+युग्म 1 सही: यमुना की सबसे बड़ी सहायक नदी टोंस हिमाचल प्रदेश और उत्तराखंड की सीमा का एक भाग बनाती है।
+युग्म 2 गलत: लखवाड़ उत्तराखंड में यमुना पर है। भागीरथी पर टिहरी बाँध है।
+युग्म 3 सही: गिरि हिमाचल प्रदेश में यमुना की सहायक नदी है।
+युग्म 4 गलत: आंध्र प्रदेश की राष्ट्रीय परियोजना पोलावरम गोदावरी पर है; इससे 80 TMC जल कृष्णा बेसिन को भेजा जाएगा।</div></div></article><article class="aq" data-q="ca-live-2026-12-26-030" data-a="2"><div class="aq-h"><b>30.</b> <span class="tp"><span class="l-en">International Relations</span><span class="l-hi sub">अंतरराष्ट्रीय संबंध</span></span><span class="ya"></span></div><div class="qtext l-en">The Secretary-General of the Muslim World League, Mohammed bin Abdulkarim Al-Issa, met the Prime Minister in New Delhi on 23 December 2026. Consider the following statements:
+1. The Muslim World League is a non-governmental organisation with its headquarters in Makkah.
+2. India is a founding member of the Organisation of Islamic Cooperation (OIC).
+3. The General Secretariat of the OIC is in Jeddah.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">मुस्लिम वर्ल्ड लीग के महासचिव मोहम्मद बिन अब्दुलकरीम अल-ईसा 23 दिसंबर 2026 को नई दिल्ली में प्रधानमंत्री से मिले। निम्नलिखित कथनों पर विचार कीजिए:
+1. मुस्लिम वर्ल्ड लीग एक गैर-सरकारी संगठन है, जिसका मुख्यालय मक्का में है।
+2. भारत इस्लामी सहयोग संगठन (OIC) का संस्थापक सदस्य है।
+3. OIC का महासचिवालय जेद्दा में है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: statement 3 is also correct.</span><span class="l-hi sub">गलत: कथन 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: India is not a member of the OIC.</span><span class="l-hi sub">गलत: भारत OIC का सदस्य नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: statements 1 and 3 are correct.</span><span class="l-hi sub">सही: कथन 1 और 3 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 2 is incorrect.</span><span class="l-hi sub">गलत: कथन 2 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">News: the talks covered world peace and cultural exchanges; Al-Issa also met the Vice-President.
+S1 correct: it was founded in 1962 and is based in Saudi Arabia. It should not be confused with the OIC, whose members are governments.
+S2 incorrect: India is not a member of the OIC, though its Foreign Minister attended a meeting of the OIC Foreign Ministers in Abu Dhabi in 2019 as guest of honour.
+S3 correct: the OIC was set up in 1969 and has 57 member States.</div><div class="l-hi sub">समाचार: बातचीत विश्व शांति और सांस्कृतिक आदान-प्रदान पर हुई; अल-ईसा उपराष्ट्रपति से भी मिले।
+कथन 1 सही: इसकी स्थापना 1962 में हुई और यह सऊदी अरब में स्थित है। इसे OIC न समझें, जिसके सदस्य सरकारें हैं।
+कथन 2 गलत: भारत OIC का सदस्य नहीं है, हालाँकि 2019 में अबू धाबी में OIC के विदेश मंत्रियों की बैठक में भारत की ओर से विदेश मंत्री विशिष्ट अतिथि के रूप में शामिल हुए।
+कथन 3 सही: OIC 1969 में बना और इसके 57 सदस्य देश हैं।</div></div></article></main><script>(function(){var p=document.querySelector('[data-test]');if(!p)return;var id=p.getAttribute('data-test'),L='abcd',r=null;
+try{r=JSON.parse(localStorage.getItem('upsc-lastans:'+id))}catch(e){}
+if(r&&r.a){var c=0,w=0,k=0;document.querySelectorAll('.aq').forEach(function(q){if(q.getAttribute('data-a')==='-1')return;var a=+q.getAttribute('data-a'),a2=q.getAttribute('data-b'),y=r.a[q.getAttribute('data-q')],o=q.querySelectorAll('.aopts li'),b=q.querySelector('.ya');
+if(y==null){k++;b.innerHTML='<span class="l-en">Your answer: skipped</span><span class="l-hi inl">आपका उत्तर: छोड़ा</span>';b.className='ya sk';return;}
+o[y].classList.add('you');if(y===a||String(y)===a2){c++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): right</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): सही</span>';b.className='ya ok';}
+else{w++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): wrong</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): ग़लत</span>';b.className='ya no';}});
+var d=new Date(r.d),el=document.getElementById('yours');el.innerHTML='<span class="l-en">Your last attempt on this device ('+d.toLocaleDateString()+'): '+c+' right, '+w+' wrong, '+k+' skipped.</span><span class="l-hi sub">इस डिवाइस पर आपका पिछला प्रयास ('+d.toLocaleDateString()+'): '+c+' सही, '+w+' ग़लत, '+k+' छोड़े।</span>';el.hidden=false;}
+if(/[?&]print=1/.test(location.search))setTimeout(function(){window.print()},600);})();</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
