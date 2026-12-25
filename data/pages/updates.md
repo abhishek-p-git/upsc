@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (CSAT topic drills)
+- Added ten CSAT topic drills (245 new questions, each with full working): number system, percentages, time and work, algebra, coding and sequences, data sufficiency, logic, clocks and geometry, counting and data. The study plan now gives a drill every Friday and a full CSAT paper every Saturday. / CSAT के दस विषयवार अभ्यास जोड़े गए (245 नए प्रश्न, हर एक का पूरा हल): संख्या पद्धति, प्रतिशत, समय और कार्य, बीजगणित, कूट और अनुक्रम, आँकड़ों की पर्याप्तता, तर्क, घड़ी और ज्यामिति, गणना और आँकड़े। अध्ययन योजना में अब हर शुक्रवार एक अभ्यास और हर शनिवार एक पूरा CSAT प्रश्नपत्र है।
+
 ### 2026-12-25 (Fairer answers in seven subject tests)
 - In seven older subject tests, "all are correct" was the answer too often. 106 questions now have one or two wrong statements, with new explanations and notes. / सात पुराने विषय टेस्टों में "सभी सही" बहुत बार उत्तर था। अब 106 प्रश्नों में एक या दो कथन गलत हैं, नई व्याख्या और टिप्पणियों के साथ।
 

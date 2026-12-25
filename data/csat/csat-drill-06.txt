@@ -1,0 +1,337 @@
+# id: csat-drill-06
+# title: CSAT Drill 06: Coding, Sequences and Series
+# subject: CSAT
+# desc: 25 questions on letter and number codes, letters standing for digits, and missing terms.
+# minutes: 35
+# mark: 2.5
+# neg: 0.3333
+
+T: Sequences and Series
+Q: Which one comes next: A3, D7, G13, J21, …?
+a) M31
+b) N31
+c) L31
+d) M33
+ANS: a
+EXP: The letters move 3 places each time: A, D, G, J, M.
+The numbers are 3, 7, 13, 21, 31 (differences that rise by 2). So the next is M31.
+a= Correct: M31.
+b= Wrong: the number is right, but the letter is not.
+c= Wrong: the number is right, but the letter is not.
+d= Wrong: the letter is right, but the number is not.
+
+Q: What is X in the sequence 6, 24, 60, X, 210, 336, 504?
+a) 102
+b) 120
+c) 135
+d) 138
+ANS: b
+EXP: The rule: the terms are n³ − n, for n = 2, 3, 4, ….
+So X = 120, and the terms on both sides fit.
+a= Wrong: the working gives 120.
+b= Correct: 120.
+c= Wrong: the steps are not equal, so the middle value does not fit.
+d= Wrong: the working gives 120.
+
+Q: In each row, the third number is obtained from the first two by the same rule. What number should replace the question mark?
+Row 1: 7, 3, 24
+Row 2: 4, 5, 17
+Row 3: 9, 6, ?
+a) 9
+b) 33
+c) 45
+d) 87
+ANS: b
+EXP: If the first two numbers are a and b, the rule 3a + b fits rows 1 and 2.
+For row 3 it gives 33.
+a= Wrong: this rule does not fit both the first two rows.
+b= Correct: 33.
+c= Wrong: this rule does not fit both the first two rows.
+d= Wrong: this rule does not fit both the first two rows.
+
+Q: Which letter comes next in the series C, G, K, O, S, …?
+a) X
+b) U
+c) V
+d) W
+ANS: d
+EXP: Use the places of the letters: 3, 7, 11, 15, 19. Here each letter is 4 places after the last.
+The next place is 23, which is W.
+a= Wrong: the working gives W.
+b= Wrong: the working gives W.
+c= Wrong: the working gives W.
+d= Correct: W.
+
+Q: Which number should replace the question mark? 7 : 48 :: 11 : ?
+a) 114
+b) 120
+c) 143
+d) 243
+ANS: b
+EXP: The first pair follows n → n² − 1: 7 gives 48.
+For 11 it gives 120.
+a= Wrong: the working gives 120.
+b= Correct: 120.
+c= Wrong: this follows n² + 2n, which does not fit 7 : 48.
+d= Wrong: this follows 2n² + 1, which does not fit 7 : 48.
+
+Q: Consider the sequence ABBC_A_B_CA_B_CABBCC, which follows a certain pattern. Which one of the following completes the sequence?
+a) CAAAC
+b) ABBCB
+c) CBCBC
+d) ACCAA
+ANS: c
+EXP: There are 20 places. The block ABBCC repeats 4 times: ABBCC ABBCC ABBCC ABBCC.
+The missing letters are CBCBC.
+a= Wrong: with these letters no block repeats evenly.
+b= Wrong: with these letters no block repeats evenly.
+c= Correct: CBCBC.
+d= Wrong: with these letters no block repeats evenly.
+
+Q: What is the sum of the first 31 terms of the sequence 1, 1, 2, 1, 2, 3, 1, 2, 3, 4, 1, 2, 3, 4, 5, …?
+a) 83
+b) 84
+c) 90
+d) 98
+ANS: c
+EXP: The blocks are (1), (1, 2), (1, 2, 3), … The first 7 blocks have 28 terms, and their sums are 1, 3, 6, …, 28, which add up to 84.
+The next 3 terms add 6, so the total is 90.
+a= Wrong: the working gives 90.
+b= Wrong: the terms after the last full block were left out.
+c= Correct: 90.
+d= Wrong: the working gives 90.
+
+Q: What is X in the sequence 2, 3, 8, 27, X, 565, 3396?
+a) 98
+b) 112
+c) 126
+d) 140
+ANS: b
+EXP: The rule: multiply by 1 and add 1, multiply by 2 and add 2, and so on.
+So X = 112.
+a= Wrong: the working gives 112.
+b= Correct: 112.
+c= Wrong: the working gives 112.
+d= Wrong: the working gives 112.
+
+Q: What is X in the sequence 7, 42, 13, 37, 19, 32, 25, X, 31?
+a) 21
+b) 26
+c) 27
+d) 28
+ANS: c
+EXP: Two series are mixed. The 1st, 3rd, 5th, … terms rise by 6: 7, 13, 19, 25, 31. The 2nd, 4th, 6th, … terms fall by 5: 42, 37, 32, 27.
+So X = 27.
+a= Wrong: the working gives 27.
+b= Wrong: the working gives 27.
+c= Correct: 27.
+d= Wrong: the working gives 27.
+
+Q: One term is wrong in the series 1, 8, 27, 64, 129, 216. Which one?
+a) 8
+b) 27
+c) 216
+d) 129
+ANS: d
+EXP: The rule is: cubes, n³. The correct series is 1, 8, 27, 64, 125, 216.
+So 129 is wrong; it should be 125.
+a= Wrong: this term fits the rule.
+b= Wrong: this term fits the rule.
+c= Wrong: this term fits the rule.
+d= Correct: 129.
+
+Q: In the sequence 1, 2, 2, 3, 3, 3, 4, 4, 4, 4, …, each natural number k is written k times. What is the 101st term?
+a) 11
+b) 12
+c) 13
+d) 14
+ANS: d
+EXP: The last 13 is term number 1 + 2 + … + 13 = 91. The last 14 is term number 105.
+101 lies between 92 and 105, so the term is 14.
+a= Wrong: the working gives 14.
+b= Wrong: the working gives 14.
+c= Wrong: the working gives 14.
+d= Correct: 14.
+
+Q: Which letter comes next in the series D, W, F, U, H, …?
+a) S
+b) Q
+c) T
+d) R
+ANS: a
+EXP: Use the places of the letters: 4, 23, 6, 21, 8. Here the letters come in turn from the start and from the end, moving 2 places each time.
+The next place is 19, which is S.
+a= Correct: S.
+b= Wrong: the working gives S.
+c= Wrong: the working gives S.
+d= Wrong: the working gives S.
+
+T: Coding and Decoding
+Q: If LEAST is coded as 85126, how is STEAL coded?
+a) 26581
+b) 62518
+c) 81562
+d) 26518
+ANS: d
+EXP: Each letter has one fixed digit: L = 8, E = 5, A = 1, S = 2, T = 6.
+STEAL = 26518.
+a= Wrong: two or more digits are in the wrong places.
+b= Wrong: two or more digits are in the wrong places.
+c= Wrong: two or more digits are in the wrong places.
+d= Correct: 26518.
+
+Q: In a certain code, WHEAT is written as YJGCV. How is TRAIN written in that code?
+a) RPYGL
+b) VTCKP
+c) VTCPK
+d) WUDLQ
+ANS: b
+EXP: Compare the letters one by one: each letter moves 2 steps forward.
+TRAIN → VTCKP.
+a= Wrong: at least one letter does not follow the rule.
+b= Correct: VTCKP.
+c= Wrong: at least one letter does not follow the rule.
+d= Wrong: at least one letter does not follow the rule.
+
+Q: Three of the four letter groups JLN, ADF, DFH and CEG follow the same pattern. Which one does not?
+a) ADF
+b) DFH
+c) JLN
+d) CEG
+ANS: a
+EXP: Write the steps between the letters. Three groups move +2 and +2.
+ADF moves +3 and +2, so it is different.
+a= Correct: ADF.
+b= Wrong: it follows the pattern +2, +2.
+c= Wrong: it follows the pattern +2, +2.
+d= Wrong: it follows the pattern +2, +2.
+
+Q: In AA + BB = CBC, each letter stands for one digit and different letters stand for different digits. No number begins with 0. What is the value of B?
+a) 2
+b) 3
+c) 4
+d) 9
+ANS: a
+EXP: Test the possible digits from the unit place upwards. Only one set of digits fits: 99 + 22 = 121.
+So B = 2.
+a= Correct: 2.
+b= Wrong: the working gives 2.
+c= Wrong: the working gives 2.
+d= Wrong: this is the value of A.
+
+Q: In a certain code, FOREST is written as ESTFOR. How is WINTER written in that code?
+a) RETNIW
+b) NIWRET
+c) TERWIN
+d) IWTNRE
+ANS: c
+EXP: No letter is new; only the places change: the two halves of the word change places.
+WINTER → TERWIN.
+a= Wrong: this changes the places of the letters in another way.
+b= Wrong: this changes the places of the letters in another way.
+c= Correct: TERWIN.
+d= Wrong: this changes the places of the letters in another way.
+
+Q: In a certain code, PENCIL is written as KVMXRO. How is CANDLE written in that code?
+a) YANXPW
+b) WYLVNU
+c) XZMWOV
+d) VOWMZX
+ANS: c
+EXP: Each letter is replaced by the letter at the same place from the other end of the alphabet (A ↔ Z, B ↔ Y). The two places always add up to 27.
+CANDLE → XZMWOV.
+a= Wrong: at least one letter does not follow the rule.
+b= Wrong: at least one letter does not follow the rule.
+c= Correct: XZMWOV.
+d= Wrong: at least one letter does not follow the rule.
+
+Q: If 12 * 8 = 104 and 9 * 7 = 70, what is 9 * 4 equal to?
+a) 25
+b) 26
+c) 27
+d) 40
+ANS: d
+EXP: Test simple rules on both pairs. The rule that fits is a * b = a × b + b.
+For 9 and 4 it gives 40.
+a= Wrong: the working gives 40.
+b= Wrong: this rule does not fit both the given pairs.
+c= Wrong: this rule does not fit both the given pairs.
+d= Correct: 40.
+
+Q: If '+' means '−', '−' means '×', '×' means '÷' and '÷' means '+', what is the value of 24 × 36 − 15 ÷ 24? (Change all the signs together.)
+a) 22
+b) 26
+c) 30
+d) 34
+ANS: d
+EXP: After the change: 24 ÷ 36 × 15 + 24.
+Do × and ÷ first, then + and −: the value is 34.
+a= Wrong: the working gives 34.
+b= Wrong: the working gives 34.
+c= Wrong: the working gives 34.
+d= Correct: 34.
+
+Q: How many pairs of letters are there in the word ECONOMY that have as many letters between them in the word as they have in the English alphabet, counting in either direction?
+a) 1
+b) 2
+c) 3
+d) 4
+ANS: b
+EXP: Write the place of each letter: E = 5, C = 3, O = 15, N = 14, O = 15, M = 13, Y = 25.
+The gap in the word must equal the gap in the alphabet. The pairs are O–N and N–O: 2.
+a= Wrong: the working gives 2.
+b= Correct: 2.
+c= Wrong: the working gives 2.
+d= Wrong: the working gives 2.
+
+Q: In a certain language, "flows river water" is written as "fo so ne", "river clean very" as "pa so mu" and "water very fast" as "pa ga ne". The order of the code words need not match the order of the words. What is the code for "flows"?
+a) fo
+b) mu
+c) ga
+d) so
+ANS: a
+EXP: "river" is common to the first two sentences, so it is "so". "water" is common to the first and third, so it is "ne".
+What is left in the first sentence is "flows" = "fo".
+a= Correct: fo.
+b= Wrong: this is the code for another word.
+c= Wrong: this is the code for another word.
+d= Wrong: this is the code for another word.
+
+Q: In a certain code, TEN is written as 42 and BAT is written as 26. How is BUS written in that code?
+a) 45
+b) 47
+c) 50
+d) 54
+ANS: a
+EXP: The rule is: add the places of the letters (A = 1, B = 2, …) and then the number of letters. Check it with TEN and BAT.
+For BUS: 2 + 21 + 19 + 3 = 45.
+a= Correct: 45.
+b= Wrong: the working gives 45.
+c= Wrong: the working gives 45.
+d= Wrong: the working gives 45.
+
+Q: In a certain code, PLANET is written as QMBOFU. How is MONKEY written in that code?
+a) OQPMGA
+b) NPOLZF
+c) NPOLFZ
+d) LNMJDX
+ANS: c
+EXP: Compare the letters one by one: each letter moves 1 step forward.
+MONKEY → NPOLFZ.
+a= Wrong: at least one letter does not follow the rule.
+b= Wrong: at least one letter does not follow the rule.
+c= Correct: NPOLFZ.
+d= Wrong: at least one letter does not follow the rule.
+
+Q: In a certain code, LEMON is written as OVNLM. How is BRICK written in that code?
+a) YIRXP
+b) XHQWO
+c) ZJSYQ
+d) PXRIY
+ANS: a
+EXP: Each letter is replaced by the letter at the same place from the other end of the alphabet (A ↔ Z, B ↔ Y). The two places always add up to 27.
+BRICK → YIRXP.
+a= Correct: YIRXP.
+b= Wrong: at least one letter does not follow the rule.
+c= Wrong: at least one letter does not follow the rule.
+d= Wrong: at least one letter does not follow the rule.

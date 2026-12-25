@@ -1,6 +1,6 @@
 {
- "total": 7038,
- "hindi": 7038,
+ "total": 7283,
+ "hindi": 7283,
  "folders": [
   {
    "folder": "other-questions",
@@ -7106,8 +7106,8 @@
    "kind": "csat",
    "label": "CSAT (GS Paper II)",
    "label_hi": "CSAT (सामान्य अध्ययन प्रश्नपत्र II)",
-   "blurb": "Full-length Paper II tests: 80 questions, 2 hours, +2.5 / −0.83. You need 66.67 out of 200 to qualify.",
-   "blurb_hi": "पूर्ण-लंबाई प्रश्नपत्र II टेस्ट: 80 प्रश्न, 2 घंटे, +2.5 / −0.83। अर्हता के लिए 200 में से 66.67 अंक चाहिए।",
+   "blurb": "Ten topic drills with full working, then full-length Paper II tests: 80 questions, 2 hours, +2.5 / −0.83. You need 66.67 out of 200 to qualify.",
+   "blurb_hi": "पूरे हल के साथ दस विषयवार अभ्यास, और फिर पूर्ण-लंबाई प्रश्नपत्र II टेस्ट: 80 प्रश्न, 2 घंटे, +2.5 / −0.83। अर्हता के लिए 200 में से 66.67 अंक चाहिए।",
    "tests": [
     {
      "id": "csat-01",
@@ -7166,6 +7166,200 @@
       ]
      ],
      "file": "csat-questions/csat-02.html"
+    },
+    {
+     "id": "csat-drill-01",
+     "title": "CSAT Drill 01: Number System 1",
+     "title_hi": "CSAT अभ्यास 01: संख्या पद्धति 1",
+     "desc": "25 questions on divisibility, factors, HCF and LCM, remainders, digits and powers, with full working.",
+     "desc_hi": "विभाज्यता, गुणनखंड, HCF और LCM, शेषफल, अंक और घात पर 25 प्रश्न, पूरे हल के साथ।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Number System",
+       25
+      ]
+     ],
+     "file": "csat-questions/csat-drill-01.html"
+    },
+    {
+     "id": "csat-drill-02",
+     "title": "CSAT Drill 02: Number System 2",
+     "title_hi": "CSAT अभ्यास 02: संख्या पद्धति 2",
+     "desc": "25 more number questions of the kinds UPSC repeats most, with full working.",
+     "desc_hi": "संख्या पद्धति के 25 और प्रश्न, जिन्हें UPSC सबसे अधिक दोहराता है, पूरे हल के साथ।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Number System",
+       25
+      ]
+     ],
+     "file": "csat-questions/csat-drill-02.html"
+    },
+    {
+     "id": "csat-drill-03",
+     "title": "CSAT Drill 03: Percentage, Ratio, Average, Profit and Interest",
+     "title_hi": "CSAT अभ्यास 03: प्रतिशत, अनुपात, औसत, लाभ और ब्याज",
+     "desc": "25 questions on percentages, ratios, mixtures, averages, ages, profit and interest.",
+     "desc_hi": "प्रतिशत, अनुपात, मिश्रण, औसत, आयु, लाभ और ब्याज पर 25 प्रश्न।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Percentage, Ratio and Average",
+       18
+      ],
+      [
+       "Profit, Loss and Interest",
+       7
+      ]
+     ],
+     "file": "csat-questions/csat-drill-03.html"
+    },
+    {
+     "id": "csat-drill-04",
+     "title": "CSAT Drill 04: Time, Work, Speed and Distance",
+     "title_hi": "CSAT अभ्यास 04: समय, कार्य, चाल और दूरी",
+     "desc": "25 questions on work, pipes, trains, boats, races and average speed.",
+     "desc_hi": "कार्य, पाइप, रेलगाड़ी, नाव, दौड़ और औसत चाल पर 25 प्रश्न।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Time, Work and Speed",
+       25
+      ]
+     ],
+     "file": "csat-questions/csat-drill-04.html"
+    },
+    {
+     "id": "csat-drill-05",
+     "title": "CSAT Drill 05: Algebra and Inequalities",
+     "title_hi": "CSAT अभ्यास 05: बीजगणित और असमिकाएँ",
+     "desc": "20 questions on equations, ranges, comparing two values, and always-true statements.",
+     "desc_hi": "समीकरण, मानों की सीमा, दो मानों की तुलना और सदा सत्य कथनों पर 20 प्रश्न।",
+     "n": 20,
+     "n_hi": 20,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Algebra and Inequalities",
+       20
+      ]
+     ],
+     "file": "csat-questions/csat-drill-05.html"
+    },
+    {
+     "id": "csat-drill-06",
+     "title": "CSAT Drill 06: Coding, Sequences and Series",
+     "title_hi": "CSAT अभ्यास 06: कूटलेखन, अनुक्रम और श्रेणी",
+     "desc": "25 questions on letter and number codes, letters standing for digits, and missing terms.",
+     "desc_hi": "अक्षर और अंक कूट, अंकों की जगह अक्षर, और लुप्त पदों पर 25 प्रश्न।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Coding and Decoding",
+       13
+      ],
+      [
+       "Sequences and Series",
+       12
+      ]
+     ],
+     "file": "csat-questions/csat-drill-06.html"
+    },
+    {
+     "id": "csat-drill-07",
+     "title": "CSAT Drill 07: Data Sufficiency",
+     "title_hi": "CSAT अभ्यास 07: आँकड़ों की पर्याप्तता",
+     "desc": "25 questions with a question and two statements, in the exact form UPSC uses.",
+     "desc_hi": "एक प्रश्न और दो कथनों वाले 25 प्रश्न, ठीक UPSC के रूप में।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Data Sufficiency",
+       25
+      ]
+     ],
+     "file": "csat-questions/csat-drill-07.html"
+    },
+    {
+     "id": "csat-drill-08",
+     "title": "CSAT Drill 08: Logical Reasoning, Family Relations and Directions",
+     "title_hi": "CSAT अभ्यास 08: तार्किक विवेचन, रक्त संबंध और दिशा",
+     "desc": "25 questions on seating, schedules, true and false statements, conclusions, relations and directions.",
+     "desc_hi": "बैठक क्रम, समय-सारणी, सत्य-असत्य कथन, निष्कर्ष, संबंध और दिशा पर 25 प्रश्न।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Logical Reasoning",
+       18
+      ],
+      [
+       "Blood Relations",
+       4
+      ],
+      [
+       "Direction Sense",
+       3
+      ]
+     ],
+     "file": "csat-questions/csat-drill-08.html"
+    },
+    {
+     "id": "csat-drill-09",
+     "title": "CSAT Drill 09: Clocks, Calendars, Geometry and Mensuration",
+     "title_hi": "CSAT अभ्यास 09: घड़ी, कैलेंडर, ज्यामिति और क्षेत्रमिति",
+     "desc": "25 questions on clock angles, days and dates, cubes, areas, tiles and paths.",
+     "desc_hi": "घड़ी के कोण, दिन और तिथि, घन, क्षेत्रफल, टाइल और रास्तों पर 25 प्रश्न।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Geometry and Mensuration",
+       16
+      ],
+      [
+       "Clocks and Calendars",
+       9
+      ]
+     ],
+     "file": "csat-questions/csat-drill-09.html"
+    },
+    {
+     "id": "csat-drill-10",
+     "title": "CSAT Drill 10: Counting, Probability and Data Interpretation",
+     "title_hi": "CSAT अभ्यास 10: गणना, प्रायिकता और आँकड़ों की व्याख्या",
+     "desc": "25 questions on arrangements, teams, routes, chance, tables and pie charts.",
+     "desc_hi": "व्यवस्था, दल चुनना, रास्ते, संभावना, तालिका और वृत्त-आरेख पर 25 प्रश्न।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "CSAT",
+     "topics": [
+      [
+       "Counting and Probability",
+       15
+      ],
+      [
+       "Data Interpretation",
+       10
+      ]
+     ],
+     "file": "csat-questions/csat-drill-10.html"
     }
    ],
    "months": []

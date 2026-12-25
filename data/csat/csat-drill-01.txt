@@ -1,0 +1,339 @@
+# id: csat-drill-01
+# title: CSAT Drill 01: Number System 1
+# subject: CSAT
+# desc: 25 questions on divisibility, factors, HCF and LCM, remainders, digits and powers, with full working.
+# minutes: 35
+# mark: 2.5
+# neg: 0.3333
+
+T: Number System
+Q: What is the unit digit of 4⁸² + 9²²?
+a) 1
+b) 6
+c) 7
+d) 8
+ANS: c
+EXP: Unit digits of powers repeat every 4 steps (or 2 or 1).
+82 leaves 2 when divided by 4, so 4⁸² ends in 6. 22 leaves 2, so 9²² ends in 1.
+6 + 1 = 7, so the unit digit is 7.
+a= Wrong: this is the unit digit of 9²² alone.
+b= Wrong: this is the unit digit of 4⁸² alone.
+c= Correct: 7.
+d= Wrong: the working gives 7.
+
+Q: What is the sum of the digits of the number 10¹⁸ − 45?
+a) 144
+b) 154
+c) 162
+d) 163
+ANS: b
+EXP: 10¹⁸ − 45 is 16 nines followed by 55 (since 100 − 45 = 55).
+Sum = 9 × 16 + 10 = 154.
+a= Wrong: the last two digits were left out.
+b= Correct: 154.
+c= Wrong: this is for 10¹⁸ − 1.
+d= Wrong: there is one 9 too many here.
+
+Q: What is the sum of all the numbers from 100 to 200 that are divisible by 8?
+a) 1872
+b) 1976
+c) 1992
+d) 2184
+ANS: b
+EXP: The numbers are 104, 112, …, 200: 13 numbers, each 8 more than the last.
+Sum = 13 × (104 + 200) ÷ 2 = 1976.
+a= Wrong: the first number, 104, was left out.
+b= Correct: 1976.
+c= Wrong: the working gives 1976.
+d= Wrong: one number too many was added.
+
+Q: The HCF of two numbers is 4 and their LCM is 160. If one of the numbers is 20, what is the other?
+a) 20
+b) 24
+c) 28
+d) 32
+ANS: d
+EXP: Product of two numbers = HCF × LCM.
+Other number = 4 × 160 ÷ 20 = 32.
+a= Wrong: the working gives 32.
+b= Wrong: the working gives 32.
+c= Wrong: the working gives 32.
+d= Correct: 32.
+
+Q: How many digits are needed to number the pages of a book of 350 pages, starting from page 1?
+a) 933
+b) 936
+c) 939
+d) 942
+ANS: d
+EXP: Pages 1–9: 9 digits. Pages 10–99: 90 × 2 = 180 digits. Pages 100–350: 251 × 3 = 753 digits.
+Total = 9 + 180 + 753 = 942.
+a= Wrong: the nine one-digit pages were left out.
+b= Wrong: the working gives 942.
+c= Wrong: pages 100 to the end were counted one short.
+d= Correct: 942.
+
+Q: In a division, the divisor is 5 times the remainder and 10 times the quotient. If the remainder is 28, what is the dividend?
+a) 1988
+b) 2016
+c) 2072
+d) 2352
+ANS: a
+EXP: Divisor = 5 × 28 = 140. Quotient = 140 ÷ 10 = 14.
+Dividend = 140 × 14 + 28 = 1988.
+a= Correct: 1988.
+b= Wrong: the working gives 1988.
+c= Wrong: the working gives 1988.
+d= Wrong: dividend = divisor × quotient + remainder.
+
+Q: The natural numbers are written one after another: 1234567891011121314… What is the 774th digit?
+a) 0
+b) 1
+c) 2
+d) 4
+ANS: d
+EXP: 1 to 9 use 9 digits and 10 to 99 use 180, which is 189 digits.
+774 − 189 = 585. Each number from 100 uses 3 digits: 585 = 3 × 195.
+So the digit is number 3 of the three digits of 294, which is 4.
+a= Wrong: the working gives 4.
+b= Wrong: the working gives 4.
+c= Wrong: the working gives 4.
+d= Correct: 4.
+
+Q: What is the smallest natural number which, when divided by 5, 8 and 12, leaves remainders 3, 6 and 10 respectively?
+a) 109
+b) 112
+c) 118
+d) 120
+ANS: c
+EXP: Each remainder is 2 less than its divisor. So the number is 2 less than a common multiple.
+The LCM of 5, 8 and 12 is 120. The smallest number is 120 − 2 = 118.
+Tip: when "divisor − remainder" is the same each time, use LCM minus that gap.
+a= Wrong: the working gives 118.
+b= Wrong: the working gives 118.
+c= Correct: 118.
+d= Wrong: this leaves remainder 0 each time.
+
+Q: How many of the first 300 natural numbers are divisible by neither 2 nor 3?
+a) 50
+b) 100
+c) 104
+d) 200
+ANS: b
+EXP: Divisible by 2: 150. Divisible by 3: 100. Divisible by both, that is by 6: 50.
+Divisible by at least one = 150 + 100 − 50 = 200.
+Divisible by neither = 300 − 200 = 100.
+a= Wrong: the 50 numbers divisible by both were taken away twice.
+b= Correct: 100.
+c= Wrong: the working gives 100.
+d= Wrong: this counts the numbers that are divisible by at least one of them.
+
+Q: Consider the following statements:
+I. The product of two numbers is always greater than each of them.
+II. If n is a natural number, n² + n is always even.
+Which of the statements given above is/are correct?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: b
+EXP: Statement I is not correct: 5 × 1/2 = 5/2, which is less than 5.
+Statement II is correct: n² + n = n(n + 1), and one of two consecutive numbers is even.
+a= Wrong: I is not correct; II is correct.
+b= Correct: I is not correct; II is correct.
+c= Wrong: I is not correct; II is correct.
+d= Wrong: I is not correct; II is correct.
+
+Q: What is the smallest number that must be subtracted from 8786 so that the result is exactly divisible by 6, 8 and 9?
+a) 2
+b) 3
+c) 8
+d) 70
+ANS: a
+EXP: The LCM of 6, 8 and 9 is 72.
+8786 = 72 × 122 + 2. So the remainder 2 must be taken away.
+a= Correct: 2.
+b= Wrong: the working gives 2.
+c= Wrong: the working gives 2.
+d= Wrong: this is the number to be added.
+
+Q: What are the last two digits of 31¹⁷?
+a) 11
+b) 21
+c) 41
+d) 81
+ANS: a
+EXP: Multiply step by step and keep only the last two digits. 31¹⁰ ends in 01, so the endings repeat every 10 powers.
+17 = 10 × 1 + 7, so the ending is that of 31⁷: 11.
+a= Correct: 11.
+b= Wrong: the working gives 11.
+c= Wrong: this is for the next power.
+d= Wrong: this is for the power before.
+
+Q: A number is divided by 2 and the quotient is then divided by 3, and that quotient by 7. The remainders are 1, 1 and 4 in that order, and the last quotient is 0. What is the number?
+a) 25
+b) 26
+c) 27
+d) 32
+ANS: c
+EXP: Work backwards. Before the last division: 7 × 0 + 4 = 4. Before that: 3 × 4 + 1 = 13. The number: 2 × 13 + 1 = 27.
+a= Wrong: the working gives 27.
+b= Wrong: the second remainder must be multiplied by the first divisor.
+c= Correct: 27.
+d= Wrong: the steps were worked in the wrong order.
+
+Q: Three bells ring at intervals of 12, 15 and 20 minutes. They ring together at 9:00 a.m. Counting this one, how many times will they ring together up to 12:00 noon?
+a) 1
+b) 2
+c) 3
+d) 4
+ANS: d
+EXP: They ring together every LCM of 12, 15 and 20 = 60 minutes.
+In 180 minutes this happens 180 ÷ 60 → 3 more times. With the one at 9:00, the total is 3 + 1 = 4.
+a= Wrong: the working gives 4.
+b= Wrong: the working gives 4.
+c= Wrong: the first ring at 9:00 was not counted.
+d= Correct: 4.
+
+Q: For how many natural numbers n is (8n + 45)/n also a natural number?
+a) 4
+b) 5
+c) 6
+d) 8
+ANS: c
+EXP: (8n + 45)/n = 8 + 45/n. This is a natural number when n divides 45.
+The factors of 45 are 1, 3, 5, 9, 15 and 45: 6 values.
+a= Wrong: n = 1 and n = 45 also work.
+b= Wrong: n = 45 (or n = 1) also works.
+c= Correct: 6.
+d= Wrong: this is only the first part of the value.
+
+Q: Two numbers leave remainders 6 and 5 when divided by 13. What remainder will their product leave when divided by 13?
+a) 0
+b) 1
+c) 2
+d) 4
+ANS: d
+EXP: The remainder of a product is the remainder of the product of the remainders.
+6 × 5 = 30 = 13 × 2 + 4. The remainder is 4.
+a= Wrong: the working gives 4.
+b= Wrong: this is the difference of the remainders.
+c= Wrong: the working gives 4.
+d= Correct: 4.
+
+Q: One can holds 294 litres of milk and another holds 378 litres of oil. Both are to be filled, separately and completely, into bottles of one equal size, and the size is a whole number of litres. How many different bottle sizes are possible?
+a) 8
+b) 9
+c) 10
+d) 11
+ANS: a
+EXP: The size must divide both 294 and 378, so it must divide their HCF, 42.
+The factors of 42 are 1, 2, 3, 6, 7, 14, 21 and 42: 8 sizes.
+a= Correct: 8.
+b= Wrong: the working gives 8.
+c= Wrong: the working gives 8.
+d= Wrong: the working gives 8.
+
+Q: The sum of 3 consecutive natural numbers is 117. What is the product of the smallest and the largest of them?
+a) 1444
+b) 1520
+c) 1521
+d) 1523
+ANS: b
+EXP: The middle number is the average: 117 ÷ 3 = 39. So the numbers run from 38 to 40.
+38 × 40 = 1520.
+a= Wrong: the smallest number was multiplied by itself.
+b= Correct: 1520.
+c= Wrong: this is the square of the middle number.
+d= Wrong: the working gives 1520.
+
+Q: In how many ways can 50 be written as the sum of two prime numbers? (The order of the numbers does not matter.)
+a) 4
+b) 5
+c) 6
+d) 8
+ANS: a
+EXP: Try each prime up to 25: 3 + 47; 7 + 43; 13 + 37; 19 + 31.
+That is 4 ways. (1 is not a prime.)
+a= Correct: 4.
+b= Wrong: the working gives 4.
+c= Wrong: the working gives 4.
+d= Wrong: this counts each pair twice.
+
+Q: The six-digit number 226k21 is exactly divisible by 9. What is the digit k?
+a) 0
+b) 3
+c) 4
+d) 5
+ANS: d
+EXP: A number is divisible by 9 when the sum of its digits is. The known digits add up to 13.
+13 + k must be a multiple of 9: 13 + 5 = 18. So k = 5.
+a= Wrong: the working gives 5.
+b= Wrong: the working gives 5.
+c= Wrong: the working gives 5.
+d= Correct: 5.
+
+Q: What is the largest number that divides 153, 290 and 121 and leaves remainders 9, 2 and 1 respectively?
+a) 24
+b) 25
+c) 26
+d) 48
+ANS: a
+EXP: Take away the remainders: 144, 288 and 120. The number must divide all three.
+Their HCF is 24.
+a= Correct: 24.
+b= Wrong: the working gives 24.
+c= Wrong: the working gives 24.
+d= Wrong: the working gives 24.
+
+Q: How many two-digit numbers become greater by 36 when their digits are interchanged? (Neither digit is zero.)
+a) 1
+b) 5
+c) 6
+d) 7
+ANS: b
+EXP: Interchanging the digits changes the number by 9 × (difference of the digits). So the difference is 36 ÷ 9 = 4, and the unit digit is larger.
+The numbers are 15, 26, 37, 48 and 59: 5 in all.
+a= Wrong: one example is not enough; several numbers fit.
+b= Correct: 5.
+c= Wrong: the working gives 5.
+d= Wrong: the working gives 5.
+
+Q: How many three-digit numbers read the same from left to right and from right to left, and are also divisible by 5?
+a) 8
+b) 9
+c) 10
+d) 18
+ANS: c
+EXP: The last digit must be 5 (0 cannot be the first digit), so the numbers are 505, 515, …, 595.
+For a = 1 to 9 the counts are 0, 0, 0, 0, 10, 0, 0, 0, 0. The total is 10.
+a= Wrong: the working gives 10.
+b= Wrong: the working gives 10.
+c= Correct: 10.
+d= Wrong: the numbers are not spread so evenly.
+
+Q: A number leaves a remainder of 32 when divided by 84. What remainder will the same number leave when divided by 12?
+a) 2
+b) 4
+c) 8
+d) 9
+ANS: c
+EXP: The number is 84k + 32. As 84 = 12 × 7, the first part is divisible by 12.
+So only 32 matters: 32 = 12 × 2 + 8. The remainder is 8.
+a= Wrong: this is the quotient of 32 ÷ 12, not the remainder.
+b= Wrong: the working gives 8.
+c= Correct: 8.
+d= Wrong: the working gives 8.
+
+Q: What is the remainder when 7 + 7² + 7³ + … + 7³⁰ is divided by 6?
+a) 0
+b) 2
+c) 3
+d) 4
+ANS: a
+EXP: 7 leaves remainder 1 when divided by 6, so every power of 7 also leaves 1.
+There are 30 terms, so the sum leaves the same remainder as 30: 30 = 6 × 5 + 0. The remainder is 0.
+a= Correct: 0.
+b= Wrong: the working gives 0.
+c= Wrong: the working gives 0.
+d= Wrong: the working gives 0.

@@ -75,8 +75,8 @@ FOLDERS = [
          blurb_hi='प्रारंभिक परीक्षा तक हर 3 दिन में प्रश्नों का नया दिनांकित सेट और संक्षिप्त समाचार सार, साथ ही हर महीने का एक संयुक्त टेस्ट।'),
     dict(src='csat', out='csat-questions', kind='csat', nav='csat',
          label='CSAT (GS Paper II)', label_hi='CSAT (सामान्य अध्ययन प्रश्नपत्र II)',
-         blurb='Full-length Paper II tests: 80 questions, 2 hours, +2.5 / −0.83. You need 66.67 out of 200 to qualify.',
-         blurb_hi='पूर्ण-लंबाई प्रश्नपत्र II टेस्ट: 80 प्रश्न, 2 घंटे, +2.5 / −0.83। अर्हता के लिए 200 में से 66.67 अंक चाहिए।'),
+         blurb='Ten topic drills with full working, then full-length Paper II tests: 80 questions, 2 hours, +2.5 / −0.83. You need 66.67 out of 200 to qualify.',
+         blurb_hi='पूरे हल के साथ दस विषयवार अभ्यास, और फिर पूर्ण-लंबाई प्रश्नपत्र II टेस्ट: 80 प्रश्न, 2 घंटे, +2.5 / −0.83। अर्हता के लिए 200 में से 66.67 अंक चाहिए।'),
     dict(src='map', out='map-practice', kind='map', nav='map',
          label='Map practice', label_hi='मानचित्र अभ्यास',
          blurb='Location questions of the kind UPSC asks every year: rivers, mountains and passes, national parks and wetlands, and places in the news. Keep an atlas open while you practise.',
@@ -1196,8 +1196,8 @@ def plan_page(catalog, note_list, ncert):
                                                           'यह पेज खोलते ही योजना आपकी असली प्रगति से दोबारा बनती है, इसलिए छूटा हुआ दिन बाकी काम को बस आगे खिसकाता है।') + '</p>'
             '<div id="ahead"></div></section>'
             '<section class="sec"><h2><span class="l-en">How the plan works</span><span class="l-hi sub">योजना कैसे काम करती है</span></h2><ul class="howto">'
-            '<li>' + bi('Until 28 February: one subject at a time. Read its detailed chapters (where they are ready), answering the real UPSC questions after each, then its short notes and first-priority NCERT chapters, then take its 100-question test. Current-affairs test on Tuesday, maps on Thursday, CSAT on Saturday, a full GS paper on Sunday.',
-                         '28 फ़रवरी तक: एक समय में एक विषय। पहले उसके विस्तृत अध्याय पढ़ें (जहाँ तैयार हों) और हर अध्याय के बाद UPSC के असली प्रश्न हल करें, फिर संक्षिप्त नोट्स और पहली प्राथमिकता वाले NCERT अध्याय, फिर उसका 100 प्रश्नों का टेस्ट। मंगलवार को करेंट अफेयर्स टेस्ट, गुरुवार को मानचित्र, शनिवार को CSAT, रविवार को पूरा GS प्रश्नपत्र।') + '</li>'
+            '<li>' + bi('Until 28 February: one subject at a time. Read its detailed chapters (where they are ready), answering the real UPSC questions after each, then its short notes and first-priority NCERT chapters, then take its test. Current-affairs test on Tuesday, maps on Thursday, a CSAT topic drill on Friday, a full CSAT paper on Saturday, a full GS paper on Sunday.',
+                         '28 फ़रवरी तक: एक समय में एक विषय। पहले उसके विस्तृत अध्याय पढ़ें (जहाँ तैयार हों) और हर अध्याय के बाद UPSC के असली प्रश्न हल करें, फिर संक्षिप्त नोट्स और पहली प्राथमिकता वाले NCERT अध्याय, फिर उसका टेस्ट। मंगलवार को करेंट अफेयर्स टेस्ट, गुरुवार को मानचित्र, शुक्रवार को CSAT का विषयवार अभ्यास, शनिवार को पूरा CSAT प्रश्नपत्र, रविवार को पूरा GS प्रश्नपत्र।') + '</li>'
             '<li>' + bi('March and April: second and third reading of all notes, the remaining NCERT books, a full GS paper on Wednesday and Sunday, CSAT on Saturday, and your weakest subject and current-affairs tests on the other days.',
                          'मार्च और अप्रैल: सभी नोट्स का दूसरा और तीसरा पाठ, बाकी NCERT पुस्तकें, बुधवार और रविवार को पूरा GS प्रश्नपत्र, शनिवार को CSAT, और बाकी दिन आपके सबसे कमज़ोर विषय और करेंट अफेयर्स के टेस्ट।') + '</li>'
             '<li>' + bi('May: a full GS paper every other day, CSAT every fourth day, and one more reading of the notes. No full test on the last two days.',

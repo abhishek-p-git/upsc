@@ -1,0 +1,335 @@
+# id: csat-drill-03
+# title: CSAT Drill 03: Percentage, Ratio, Average, Profit and Interest
+# subject: CSAT
+# desc: 25 questions on percentages, ratios, mixtures, averages, ages, profit and interest.
+# minutes: 35
+# mark: 2.5
+# neg: 0.3333
+
+T: Percentage, Ratio and Average
+Q: P starts a business with ₹30,000. After 3 months Q joins with ₹45,000. At the end of the year the profit is ₹13,600. What is P's share?
+a) ₹5,440
+b) ₹6,400
+c) ₹6,800
+d) ₹7,200
+ANS: b
+EXP: Shares depend on money × time. P: 30,000 × 12; Q: 45,000 × 9. Ratio = 8 : 9.
+P's share = 13,600 × 8/17 = ₹6,400.
+a= Wrong: the time for which the money was used was left out.
+b= Correct: ₹6,400.
+c= Wrong: the shares are not equal.
+d= Wrong: this is Q's share.
+
+Q: The population of a town is 12,000. If the number of men rises by 10% and the number of women by 15%, the population becomes 13,440. How many men are there in the town now?
+a) 7,200
+b) 7,400
+c) 7,500
+d) 7,920
+ANS: a
+EXP: If all 12,000 rose by 15%, the rise would be 1,800. The real rise is 1,440, which is 360 less.
+Each man makes it less by 5%, so men = 360 × 100 ÷ 5 = 7,200.
+a= Correct: 7,200.
+b= Wrong: the working gives 7,200.
+c= Wrong: the working gives 7,200.
+d= Wrong: this is the number after the rise.
+
+Q: 25 litres of a mixture contain milk and water in the ratio 4 : 1. How much water must be added to make the ratio 2 : 1?
+a) 3 litres
+b) 5 litres
+c) 7 litres
+d) 10 litres
+ANS: b
+EXP: Milk = 25 × 4/5 = 20 litres; water = 5 litres. The milk does not change.
+New water = 20 × 1/2 = 10 litres. So 10 − 5 = 5 litres must be added.
+a= Wrong: the working gives 5 litres.
+b= Correct: 5 litres.
+c= Wrong: the working gives 5 litres.
+d= Wrong: this is the total water needed, not the water to be added.
+
+Q: The length of a rectangle is increased by 10% and its breadth is decreased by 10%. What happens to its area?
+a) Stays the same
+b) Decreases by 1%
+c) Increases by 21%
+d) Increases by 1%
+ANS: b
+EXP: Take both sides as 100: area 10000. New area = 110 × 90 = 9900.
+The change is −100 on 10000, that is 1% down.
+a= Wrong: the fall is larger than the rise here.
+b= Correct: Decreases by 1%.
+c= Wrong: the breadth falls; it does not rise.
+d= Wrong: the direction is wrong.
+
+Q: The average weight of 12 people rises by 2.5 kg when one of them, who weighs 46 kg, is replaced by a new person. What is the weight of the new person?
+a) 16 kg
+b) 58 kg
+c) 76 kg
+d) 82 kg
+ANS: c
+EXP: The total weight rises by 12 × 2.5 = 30 kg.
+So the new person weighs 46 + 30 = 76 kg.
+a= Wrong: the total rises, so the new person is heavier.
+b= Wrong: the rise in the average was taken as 1 kg.
+c= Correct: 76 kg.
+d= Wrong: the working gives 76 kg.
+
+Q: The price of petrol rises by 30%. By what percentage must a family cut its use of petrol so that its spending on it stays the same?
+a) 23 1/13%
+b) 28 1/13%
+c) 30%
+d) 42 6/7%
+ANS: a
+EXP: Spending = price × use. If the price becomes 130/100 of the old one, the use must become 100/130.
+Cut = 30/130 × 100 = 23 1/13%.
+a= Correct: 23 1/13%.
+b= Wrong: the working gives 23 1/13%.
+c= Wrong: the cut is measured on a different base.
+d= Wrong: this is the rise needed after a fall of the same size.
+
+Q: Fresh grapes contain 80% water and dried grapes contain 10% water. How many kilograms of fresh grapes are needed to get 20 kg of dried grapes?
+a) 79 kg
+b) 90 kg
+c) 100 kg
+d) 160 kg
+ANS: b
+EXP: The solid part does not change. In 20 kg of dried grapes it is 90% = 18 kg.
+This is 20% of the fresh grapes, so fresh grapes = 18 × 100 ÷ 20 = 90 kg.
+a= Wrong: the working gives 90 kg.
+b= Correct: 90 kg.
+c= Wrong: dried grapes also contain some water.
+d= Wrong: the water was compared instead of the solid part.
+
+Q: Two numbers are in the ratio 4 : 7. If 4 is added to each, the ratio becomes 5 : 8. What is the larger number?
+a) 7
+b) 16
+c) 21
+d) 28
+ANS: d
+EXP: Let the numbers be 4k and 7k. Then (4k + 4)/(7k + 4) = 5/8.
+8(4k + 4) = 5(7k + 4) gives k = 4. The larger number is 7 × 4 = 28.
+a= Wrong: the working gives 28.
+b= Wrong: this is the smaller number.
+c= Wrong: the working gives 28.
+d= Correct: 28.
+
+Q: In the 15th match a batter scores 65 runs, and the average rises by 3. The batter was out in every match. What is the average after this match?
+a) 18
+b) 20
+c) 23
+d) 27
+ANS: c
+EXP: Let the old average be A. Then 14A + 65 = 15(A + 3).
+So A = 65 − 45 = 20, and the new average is 20 + 3 = 23.
+a= Wrong: the working gives 23.
+b= Wrong: this is the average before the match.
+c= Correct: 23.
+d= Wrong: the working gives 23.
+
+Q: In a class, 25 boys scored an average of 52 marks and 15 girls scored an average of 48. What is the average of the whole class?
+a) 49.5
+b) 50
+c) 50.5
+d) 52.5
+ANS: c
+EXP: Total marks = 25 × 52 + 15 × 48 = 1300 + 720 = 2020.
+Average = 2020 ÷ 40 = 50.5.
+a= Wrong: the two averages were given to the wrong groups.
+b= Wrong: the groups are not of equal size, so the two averages cannot simply be averaged.
+c= Correct: 50.5.
+d= Wrong: the working gives 50.5.
+
+Q: In an examination, 45% of the students failed in Mathematics, 38% failed in Science and 12% failed in both. If 58 students passed in both subjects, how many students took the examination?
+a) 200
+b) 250
+c) 300
+d) 341
+ANS: a
+EXP: Failed in at least one subject = 45 + 38 − 12 = 71%. Passed in both = 29%.
+29% of the students = 58, so the total = 58 × 100 ÷ 29 = 200.
+a= Correct: 200.
+b= Wrong: the working gives 200.
+c= Wrong: the working gives 200.
+d= Wrong: the 12% who failed in both were counted twice.
+
+Q: A vessel holds 40 litres of pure milk. 4 litres are taken out and replaced with water. This is then done once more. How much milk is left in the vessel?
+a) 32.4 litres
+b) 33.2 litres
+c) 34.4 litres
+d) 36 litres
+ANS: a
+EXP: Each time, 4/40 of the milk goes and 36/40 stays.
+Milk left = 40 × 36/40 × 36/40 = 32.4 litres.
+a= Correct: 32.4 litres.
+b= Wrong: the working gives 32.4 litres.
+c= Wrong: the working gives 32.4 litres.
+d= Wrong: only the first step was counted.
+
+Q: The total weight of 5 boys equals the total weight of 6 girls, of 3 men and of 4 women. If the average weight of the women is 60 kg, what is the average weight of the boys?
+a) 40 kg
+b) 46 kg
+c) 48 kg
+d) 80 kg
+ANS: c
+EXP: Total weight of each group = 4 × 60 = 240 kg.
+Average of the boys = 240 ÷ 5 = 48 kg.
+a= Wrong: this is the average weight of the girls.
+b= Wrong: the working gives 48 kg.
+c= Correct: 48 kg.
+d= Wrong: this is the average weight of the men.
+
+Q: In an election with two candidates, 12,000 votes were cast, of which 5% were invalid. The winner got 60% of the valid votes. By how many votes did the winner win?
+a) 1,980
+b) 2,280
+c) 2,400
+d) 6,840
+ANS: b
+EXP: Valid votes = 95% of 12,000 = 11,400.
+Margin = 60% − 40% = 20% of 11,400 = 2,280.
+a= Wrong: the working gives 2,280.
+b= Correct: 2,280.
+c= Wrong: the invalid votes were not removed.
+d= Wrong: this is the winner's votes, not the margin.
+
+Q: Gita's income is 40% more than Hari's. By what percentage is Hari's income less than Gita's?
+a) 16 4/7%
+b) 24 4/7%
+c) 28 4/7%
+d) 40%
+ANS: c
+EXP: Let Hari's income be 100. Then Gita's is 140.
+The difference is 40, and it is now measured on 140: 40 ÷ 140 × 100 = 28 4/7%.
+a= Wrong: the working gives 28 4/7%.
+b= Wrong: the working gives 28 4/7%.
+c= Correct: 28 4/7%.
+d= Wrong: the base has changed, so the percentage is not the same.
+
+Q: A person saves 25% of the income. If the income rises by 20% and the spending rises by 10%, by what percentage do the savings rise?
+a) 10%
+b) 12 1/2%
+c) 20%
+d) 50%
+ANS: d
+EXP: Take income as 100: spending 75, savings 25.
+New income = 120, new spending = 82.5, new savings = 37.5.
+Rise = 12.5 on 25 = 50%.
+a= Wrong: the two percentages are on different amounts.
+b= Wrong: this is the rise in rupees on an income of ₹100, not the percentage.
+c= Wrong: savings do not rise at the same rate as income.
+d= Correct: 50%.
+
+Q: A bag has ₹1, ₹2 and ₹5 coins in the ratio 1 : 2 : 3. Their total value is ₹300. How many ₹1 coins are there?
+a) 0
+b) 5
+c) 10
+d) 15
+ANS: d
+EXP: Let the numbers be 1k, 2k and 3k. Value = 1k + 4k + 15k = 20k = 300, so k = 15.
+₹1 coins = 1 × 15 = 15.
+a= Wrong: the working gives 15.
+b= Wrong: the working gives 15.
+c= Wrong: the working gives 15.
+d= Correct: 15.
+
+Q: In what ratio must rice at ₹45 per kg be mixed with rice at ₹60 per kg to get a mixture worth ₹51 per kg?
+a) 3 : 2
+b) 1 : 1
+c) 2 : 3
+d) 5 : 2
+ANS: a
+EXP: Each kg of the cheaper rice is ₹6 below the target and each kg of the dearer is ₹9 above it.
+To balance, cheaper : dearer = 9 : 6 = 3 : 2.
+a= Correct: 3 : 2.
+b= Wrong: this does not give ₹51.
+c= Wrong: the ratio is the wrong way round.
+d= Wrong: one part was compared with the whole.
+
+T: Profit, Loss and Interest
+Q: By selling an article for ₹450, a shopkeeper loses 25%. At what price should it be sold to make a profit of 5%?
+a) ₹472
+b) ₹585
+c) ₹600
+d) ₹630
+ANS: d
+EXP: Cost price = 450 × 100 ÷ 75 = ₹600.
+New price = 600 × 105 ÷ 100 = ₹630.
+a= Wrong: the profit was taken on the old selling price.
+b= Wrong: the percentages are on the cost price, not on the selling price.
+c= Wrong: this is the cost price.
+d= Correct: ₹630.
+
+Q: At simple interest a sum of money doubles in 16 years. In how many years will it become 5 times itself at the same rate?
+a) 64 years
+b) 72 years
+c) 80 years
+d) 128 years
+ANS: a
+EXP: To double, the interest must equal the sum: this takes 16 years.
+To become 5 times, the interest must be 4 times the sum: 4 × 16 = 64 years.
+a= Correct: 64 years.
+b= Wrong: the working gives 64 years.
+c= Wrong: the first part is the sum itself, not interest.
+d= Wrong: this would be close to compound growth.
+
+Q: What is the difference between the compound interest (compounded yearly) and the simple interest on ₹12,000 for 2 years at 5% per year?
+a) ₹30
+b) ₹40
+c) ₹60
+d) ₹600
+ANS: a
+EXP: One year's interest = 5% of 12,000 = ₹600. Compound interest adds 5% of this in the second year.
+Difference = ₹30.
+a= Correct: ₹30.
+b= Wrong: the working gives ₹30.
+c= Wrong: the extra interest comes only in the second year.
+d= Wrong: this is one year's interest.
+
+Q: A shop offers "Buy 2, get 1 free". What single discount is this equal to?
+a) 21 1/3%
+b) 28 1/3%
+c) 33 1/3%
+d) 50%
+ANS: c
+EXP: The buyer pays for 2 but gets 3.
+Discount = 1/3 × 100 = 33 1/3%.
+a= Wrong: the working gives 33 1/3%.
+b= Wrong: the working gives 33 1/3%.
+c= Correct: 33 1/3%.
+d= Wrong: the discount is measured on all the items received.
+
+Q: A dishonest shopkeeper claims to sell rice at cost price but uses a weight of 950 g in place of 1 kg. What is the shopkeeper's real profit percentage?
+a) 5%
+b) 5 5/19%
+c) 7 5/19%
+d) 10 5/19%
+ANS: b
+EXP: The shopkeeper gives 950 g and takes the price of 1000 g. The gain is 50 g on 950 g.
+Profit = 50/950 × 100 = 5 5/19%.
+a= Wrong: the gain must be measured on the rice really given.
+b= Correct: 5 5/19%.
+c= Wrong: the working gives 5 5/19%.
+d= Wrong: the working gives 5 5/19%.
+
+Q: A trader marks goods 25% above cost and then gives a discount of 20%. What is the trader's profit or loss?
+a) 2% loss
+b) 4% profit
+c) 5% profit
+d) No profit, no loss
+ANS: d
+EXP: Let the cost be ₹100. Marked price = ₹125. After the discount: 125 × 80/100 = ₹100.
+Result: no profit, no loss.
+a= Wrong: the working gives No profit, no loss.
+b= Wrong: the working gives No profit, no loss.
+c= Wrong: the discount is on the marked price, not on the cost.
+d= Correct: No profit, no loss.
+
+Q: A dealer sells two phones at ₹600 each. On one the dealer gains 15% and on the other loses 15%. What is the overall result?
+a) 2.25% profit
+b) No profit, no loss
+c) 4.5% loss
+d) 2.25% loss
+ANS: d
+EXP: When two things are sold at the same price with equal gain and loss percentages, there is always a loss of (p²/100)%.
+Here it is 15² ÷ 100 = 2.25%.
+a= Wrong: the loss is on the larger cost price.
+b= Wrong: the two cost prices are different, so the percentages do not cancel.
+c= Wrong: this is double the right figure.
+d= Correct: 2.25% loss.

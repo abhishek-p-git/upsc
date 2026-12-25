@@ -67,7 +67,17 @@
   function kind(k) { return function (t) { return t.k === k; }; }
   function isCsatPyq(t) { return t.k === 'pyq' && /csat$/.test(t.id); }
   function isGsPyq(t) { return t.k === 'pyq' && !/csat$/.test(t.id); }
-  function csat(S) { return pick(S, function (t) { return isCsatPyq(t) || t.k === 'csat'; }); }
+  function isDrill(t) { return t.k === 'csat' && /-drill-/.test(t.id); }
+  function isCsatFull(t) { return t.k === 'csat' && !isDrill(t); }
+  // the next untaken full paper: real papers (oldest first) and this site's fixed papers in turn
+  function nextPaper(S, isReal, isFixed) {
+    function next(f) { return D.tests.filter(function (t) { return f(t) && !S.taken[t.id]; }).sort(function (a, b) { return a.id < b.id ? -1 : 1; })[0]; }
+    function done(f) { return D.tests.filter(function (t) { return f(t) && S.taken[t.id]; }).length; }
+    var real = next(isReal), fixed = next(isFixed);
+    return (done(isReal) <= done(isFixed) ? real || fixed : fixed || real) || null;
+  }
+  function csat(S) { return nextPaper(S, isCsatPyq, isCsatFull) || pick(S, function (t) { return isCsatPyq(t) || isCsatFull(t); }); }
+  function drill(S) { return D.tests.filter(function (t) { return isDrill(t) && !S.taken[t.id]; })[0] || null; }
   function testTask(t) {
     if (!t) return null;
     var paper = t.k === 'pyq' || t.k === 'csat' || t.k === 'mock';
@@ -75,9 +85,7 @@
   }
   // a full GS paper: real papers (oldest first) and the fixed mocks in turn, then a random mock
   function fullGs(S) {
-    function next(f) { return D.tests.filter(function (t) { return f(t) && !S.taken[t.id]; }).sort(function (a, b) { return a.id < b.id ? -1 : 1; })[0]; }
-    function done(f) { return D.tests.filter(function (t) { return f(t) && S.taken[t.id]; }).length; }
-    var real = next(isGsPyq), fixed = next(kind('mock')), p = done(isGsPyq) <= done(kind('mock')) ? real || fixed : fixed || real;
+    var p = nextPaper(S, isGsPyq, kind('mock'));
     return p ? testTask(p) : { id: 'mock', test: 'mock', u: 'mock.html', t: 'Full-length GS mock (100 questions, 2 hours; try 9:30 to 11:30 like the real exam)', th: 'पूर्ण-लंबाई GS मॉक (100 प्रश्न, 2 घंटे; असली परीक्षा की तरह 9:30 से 11:30)', tag: 'Mock', m: 180 };
   }
   // test of a subject whose reading is finished
@@ -106,13 +114,13 @@
       left.slice(0, perDay(d, S, left.length)).forEach(function (u) { if (u.note) L.push(noteTask(u.note, 1, 'Read the notes: ', 'नोट्स पढ़ें: ', 'Read')); else chTasks(u.k, L); });
       if (!left.length && dow) { D.more.filter(function (k) { return !S.read[k]; }).slice(0, 2).forEach(function (k) { chTasks(k, L); }); reviseNotes(S, 1, L); }
       if (dow === 0) main = fullGs(S);
-      else main = testTask(blockTest(S, left) || (dow === 2 ? pick(S, kind('ca')) : dow === 4 ? pick(S, kind('map')) : dow === 6 ? csat(S) : null));
+      else main = testTask(blockTest(S, left) || (dow === 2 ? pick(S, kind('ca')) : dow === 4 ? pick(S, kind('map')) : dow === 5 ? drill(S) : dow === 6 ? csat(S) : null));
     } else if (toExam > 2) {
       left.slice(0, 3).forEach(function (u) { if (u.note) L.push(noteTask(u.note, 1, 'Read the notes: ', 'नोट्स पढ़ें: ', 'Read')); else chTasks(u.k, L); });
       reviseNotes(S, Math.max(1, Math.ceil(D.parts.length / (ph === 'revise' ? 25 : 18))), L);
       if (ph === 'revise') {
         if (!left.length && dow !== 0 && dow !== 3) D.more.filter(function (k) { return !S.read[k]; }).slice(0, 1).forEach(function (k) { chTasks(k, L); });
-        main = dow === 0 || dow === 3 ? fullGs(S) : testTask(dow === 1 ? pick(S, kind('gs')) : dow === 2 ? pick(S, kind('ca')) : dow === 4 ? pick(S, kind('map')) : dow === 5 ? pick(S, kind('gs')) : csat(S));
+        main = dow === 0 || dow === 3 ? fullGs(S) : testTask(dow === 1 ? pick(S, kind('gs')) : dow === 2 ? pick(S, kind('ca')) : dow === 4 ? pick(S, kind('map')) : dow === 5 ? drill(S) || pick(S, kind('gs')) : csat(S));
       } else main = toExam % 2 ? fullGs(S) : toExam % 4 === 0 ? testTask(csat(S)) : testTask(pick(S, function (t) { return t.k === 'gs' || t.k === 'ca'; }));
     }
     if (main) L.push(main);

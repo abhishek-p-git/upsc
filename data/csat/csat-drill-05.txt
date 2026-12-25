@@ -1,0 +1,285 @@
+# id: csat-drill-05
+# title: CSAT Drill 05: Algebra and Inequalities
+# subject: CSAT
+# desc: 20 questions on equations, ranges, comparing two values, and always-true statements.
+# minutes: 28
+# mark: 2.5
+# neg: 0.3333
+
+T: Algebra and Inequalities
+Q: 3 apples, 7 bananas and 1 coconut cost ₹114. 4 apples, 10 bananas and 1 coconut cost ₹153. What is the total cost of 1 apple, 1 banana and 1 coconut?
+a) ₹31
+b) ₹33
+c) ₹34
+d) ₹36
+ANS: d
+EXP: Subtract: 1 apple + 3 bananas = ₹39. Twice this: 2 apples + 6 bananas = ₹78.
+Take this away from the first: 1 apple + 1 banana + 1 coconut = 114 − 78 = ₹36.
+a= Wrong: the working gives ₹36.
+b= Wrong: the working gives ₹36.
+c= Wrong: the working gives ₹36.
+d= Correct: ₹36.
+
+Q: Let x and y be two different positive numbers.
+Value-I = (x + y)²
+Value-II = 4xy
+Which one of the following is correct?
+a) Value-I is greater than Value-II.
+b) Value-I is less than Value-II.
+c) Value-I is equal to Value-II.
+d) The two values cannot be compared from the given data.
+ANS: a
+EXP: (x + y)² − 4xy = (x − y)². As x and y are different, this is always more than 0.
+Example: x = 1, y = 2 gives 9 and 8.
+a= Correct: Value-I = 9, Value-II = 8.
+b= Wrong: Value-I = 9, Value-II = 8.
+c= Wrong: Value-I = 9, Value-II = 8.
+d= Wrong: Value-I = 9, Value-II = 8.
+
+Q: 4 pens and 3 notebooks cost ₹85. 3 pens and 4 notebooks cost ₹76. What is the total cost of 1 pen and 1 notebook?
+a) ₹16
+b) ₹23
+c) ₹26
+d) ₹28
+ANS: b
+EXP: Add the two: 7 pens + 7 notebooks = ₹161.
+Divide by 7: 1 pen + 1 notebook = ₹23.
+Tip: when the numbers are swapped, add the equations; there is no need to find each price.
+a= Wrong: this is the cost of the pen alone.
+b= Correct: ₹23.
+c= Wrong: the working gives ₹23.
+d= Wrong: the working gives ₹23.
+
+Q: If 5 is added to both the numerator and the denominator of a fraction, it becomes 5/9. If 1 is subtracted from both, it becomes 1/3. What is the fraction?
+a) 5/14
+b) 6/13
+c) 6/15
+d) 5/13
+ANS: d
+EXP: Test the options. For 5/13: (5 + 5)/(13 + 5) = 10/18 = 5/9, and (5 − 1)/(13 − 1) = 4/12 = 1/3.
+Both conditions hold only for 5/13.
+a= Wrong: it does not satisfy both conditions.
+b= Wrong: it does not satisfy both conditions.
+c= Wrong: it does not satisfy both conditions.
+d= Correct: 5/13.
+
+Q: If each child gets 3 sweets, 11 sweets are left over. If each child gets 5, there are 65 sweets too few. How many children are there?
+a) 36
+b) 38
+c) 40
+d) 125
+ANS: b
+EXP: Giving 2 more to each child uses the 11 left over and 65 more: 11 + 65 = 76.
+Children = 76 ÷ 2 = 38. Sweets = 3 × 38 + 11 = 125.
+a= Wrong: the working gives 38.
+b= Correct: 38.
+c= Wrong: the working gives 38.
+d= Wrong: this is the number of sweets.
+
+Q: A farmer keeps cows and hens. Together they have 48 heads and 128 legs. How many cows are there?
+a) 10
+b) 12
+c) 14
+d) 16
+ANS: d
+EXP: If all were hens there would be 96 legs. There are 32 more.
+Each cow adds 2 more legs, so cows = 32 ÷ 2 = 16.
+a= Wrong: the working gives 16.
+b= Wrong: the working gives 16.
+c= Wrong: the working gives 16.
+d= Correct: 16.
+
+Q: If x + 1/x = 7, what is the value of x² + 1/x²?
+a) 47
+b) 49
+c) 51
+d) 53
+ANS: a
+EXP: Square both sides: x² + 2 + 1/x² = 49.
+So x² + 1/x² = 49 − 2 = 47.
+a= Correct: 47.
+b= Wrong: the middle term of the square, 2, was left out.
+c= Wrong: the middle term has the wrong sign.
+d= Wrong: the working gives 47.
+
+Q: Consider the following statements:
+I. If K = L > M ≥ N = O, then K is always greater than O.
+II. If P < Q > R < S = T, then P is always less than T.
+Which of the statements given above is/are correct?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: a
+EXP: Statement I is correct: every sign from K to O points the same way, and at least one is strict.
+Statement II is not correct: P = 2, Q = 3, R = 1, S = 2, T = 2 fits the chain, but there P is not less than T.
+a= Correct: I is correct; II is not correct.
+b= Wrong: I is correct; II is not correct.
+c= Wrong: I is correct; II is not correct.
+d= Wrong: I is correct; II is not correct.
+
+Q: Let x be a real number between 0 and 1 (0 < x < 1). Consider the following statements:
+I. 1 − x > 1.
+II. x² < x.
+Which of the statements given above is/are correct?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: b
+EXP: Statement I is not correct: a positive number is taken away from 1.
+Statement II is correct: for x = 1/2, x² = 1/4, which is smaller.
+a= Wrong: I is not correct; II is correct.
+b= Correct: I is not correct; II is correct.
+c= Wrong: I is not correct; II is correct.
+d= Wrong: I is not correct; II is correct.
+
+Q: A mother is 3 times as old as her daughter now. After 9 years she will be 2 times as old as her daughter. What is the mother's present age?
+a) 9 years
+b) 18 years
+c) 24 years
+d) 27 years
+ANS: d
+EXP: Let the daughter be s years old; the mother is 3s.
+3s + 9 = 2(s + 9) gives s = 9 and the mother is 27.
+Answer: 27 years.
+a= Wrong: this is the daughter's age.
+b= Wrong: the working gives 27 years.
+c= Wrong: the working gives 27 years.
+d= Correct: 27 years.
+
+Q: In a test of 75 questions, a correct answer earns 2 marks and a wrong answer loses 1 mark. A student answers every question and scores 123 marks. How many answers are correct?
+a) 9
+b) 62
+c) 66
+d) 68
+ANS: c
+EXP: If all were correct: 150 marks. The student has 27 fewer.
+Each wrong answer costs 2 + 1 = 3 marks, so wrong = 27 ÷ 3 = 9 and correct = 66.
+a= Wrong: this is the number of wrong answers.
+b= Wrong: the marks lost were not counted.
+c= Correct: 66.
+d= Wrong: the working gives 66.
+
+Q: P tells Q: "n years ago I was as old as you are now. My present age is 3 times your age n years ago." The sum of their present ages is 100 years. What is the difference between their ages?
+a) 20 years
+b) 22 years
+c) 24 years
+d) 40 years
+ANS: a
+EXP: P is n years older than Q. Let Q be q now: P = q + n and P = 3(q − n).
+q + n = 3q − 3n gives 2q = 4n. With 2q + n = 100, q = 40 and n = 20.
+a= Correct: 20 years.
+b= Wrong: the working gives 20 years.
+c= Wrong: the working gives 20 years.
+d= Wrong: this is Q's present age.
+
+Q: In how many ways can a person spend exactly ₹76 on ₹2 stamps and ₹5 stamps, buying at least one of each?
+a) 6
+b) 7
+c) 8
+d) 9
+ANS: b
+EXP: Let there be x stamps of ₹2 and y of ₹5: 2x + 5y = 76. Try y = 1, 2, 3, … and keep whole values of x.
+The pairs (x, y) are (3, 14), (8, 12), (13, 10), (18, 8), (23, 6), (28, 4) and (33, 2): 7 ways.
+a= Wrong: the working gives 7.
+b= Correct: 7.
+c= Wrong: the working gives 7.
+d= Wrong: the working gives 7.
+
+Q: If 7 ≤ x ≤ 15 and 2 ≤ y ≤ 4, what is the ratio of the greatest value of (x + y) to the least value of (x − y)?
+a) 19 : 3
+b) 22 : 3
+c) 25 : 3
+d) 28 : 3
+ANS: a
+EXP: Greatest (x + y) = 15 + 4 = 19. Least (x − y) = smallest x − largest y = 7 − 4 = 3.
+Ratio = 19 : 3.
+a= Correct: 19 : 3.
+b= Wrong: the working gives 19 : 3.
+c= Wrong: the working gives 19 : 3.
+d= Wrong: the working gives 19 : 3.
+
+Q: Let p + q = 13, where p and q are natural numbers.
+Value-I = the greatest value of p × q
+Value-II = the greatest value of p × q when p is also a multiple of 2
+Which one of the following is correct?
+a) Value-I is greater than Value-II.
+b) Value-I is less than Value-II.
+c) Value-I is equal to Value-II.
+d) The two values cannot be compared from the given data.
+ANS: c
+EXP: For a fixed sum, the product is greatest when the numbers are as close as possible: 6 × 7 = 42.
+For Value-II, with p a multiple of 2, take p = 6, q = 7: 42.
+a= Wrong: Value-I = 42, Value-II = 42.
+b= Wrong: Value-I = 42, Value-II = 42.
+c= Correct: Value-I = 42, Value-II = 42.
+d= Wrong: Value-I = 42, Value-II = 42.
+
+Q: 3 apples, 7 bananas and 1 coconut cost ₹75. 4 apples, 10 bananas and 1 coconut cost ₹102. What is the total cost of 1 apple, 1 banana and 1 coconut?
+a) ₹16
+b) ₹18
+c) ₹21
+d) ₹27
+ANS: c
+EXP: Subtract: 1 apple + 3 bananas = ₹27. Twice this: 2 apples + 6 bananas = ₹54.
+Take this away from the first: 1 apple + 1 banana + 1 coconut = 75 − 54 = ₹21.
+a= Wrong: the working gives ₹21.
+b= Wrong: the working gives ₹21.
+c= Correct: ₹21.
+d= Wrong: this is the cost of 1 apple and 3 bananas.
+
+Q: A price of ₹1,000 is changed in two ways.
+Value-I = the final price after a rise of 25% and then a fall of 25%
+Value-II = the final price after a fall of 25% and then a rise of 25%
+Which one of the following is correct?
+a) Value-I is greater than Value-II.
+b) Value-I is less than Value-II.
+c) Value-I is equal to Value-II.
+d) The two values cannot be compared from the given data.
+ANS: c
+EXP: Both are 1,000 × 125/100 × 75/100 = 937.5. The order of the two changes does not matter.
+a= Wrong: Value-I = ₹937.5, Value-II = ₹937.5.
+b= Wrong: Value-I = ₹937.5, Value-II = ₹937.5.
+c= Correct: Value-I = ₹937.5, Value-II = ₹937.5.
+d= Wrong: Value-I = ₹937.5, Value-II = ₹937.5.
+
+Q: A farmer keeps cows and hens. Together they have 42 heads and 100 legs. How many cows are there?
+a) 2
+b) 4
+c) 6
+d) 8
+ANS: d
+EXP: If all were hens there would be 84 legs. There are 16 more.
+Each cow adds 2 more legs, so cows = 16 ÷ 2 = 8.
+a= Wrong: the working gives 8.
+b= Wrong: the working gives 8.
+c= Wrong: the working gives 8.
+d= Correct: 8.
+
+Q: 5 pens and 4 notebooks cost ₹130. 4 pens and 5 notebooks cost ₹131. What is the total cost of 1 pen and 1 notebook?
+a) ₹14
+b) ₹29
+c) ₹32
+d) ₹34
+ANS: b
+EXP: Add the two: 9 pens + 9 notebooks = ₹261.
+Divide by 9: 1 pen + 1 notebook = ₹29.
+Tip: when the numbers are swapped, add the equations; there is no need to find each price.
+a= Wrong: this is the cost of the pen alone.
+b= Correct: ₹29.
+c= Wrong: the working gives ₹29.
+d= Wrong: the working gives ₹29.
+
+Q: If each child gets 4 sweets, 8 sweets are left over. If each child gets 7, there are 70 sweets too few. How many sweets are there?
+a) 26
+b) 108
+c) 112
+d) 119
+ANS: c
+EXP: Giving 3 more to each child uses the 8 left over and 70 more: 8 + 70 = 78.
+Children = 78 ÷ 3 = 26. Sweets = 4 × 26 + 8 = 112.
+a= Wrong: this is the number of children.
+b= Wrong: the working gives 112.
+c= Correct: 112.
+d= Wrong: the working gives 112.

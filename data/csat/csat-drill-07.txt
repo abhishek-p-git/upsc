@@ -1,0 +1,442 @@
+# id: csat-drill-07
+# title: CSAT Drill 07: Data Sufficiency
+# subject: CSAT
+# desc: 25 questions with a question and two statements, in the exact form UPSC uses.
+# minutes: 35
+# mark: 2.5
+# neg: 0.3333
+
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What day of the week is today?
+Statement I: Exactly 3 days ago it was Sunday.
+Statement II: Today's name begins with the letter W in English.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: b
+EXP: Statement I alone fixes the answer: Wednesday.
+Statement II alone fixes the answer: Wednesday.
+a= Wrong: I alone is enough, II alone is enough.
+b= Correct: I alone is enough, II alone is enough.
+c= Wrong: I alone is enough, II alone is enough.
+d= Wrong: I alone is enough, II alone is enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the area of a rectangle whose sides are whole numbers of centimetres and whose length is not less than its breadth?
+Statement I: The sum of its length and breadth is 28 cm.
+Statement II: Its diagonal is 20 cm.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: a
+EXP: Statement I alone is not enough: 14 × 14 gives 196 sq cm, but 15 × 13 gives 195 sq cm.
+Statement II alone fixes the answer: 192 sq cm.
+a= Correct: I alone is not enough, II alone is enough.
+b= Wrong: I alone is not enough, II alone is enough.
+c= Wrong: I alone is not enough, II alone is enough.
+d= Wrong: I alone is not enough, II alone is enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the present age of P, in whole years?
+Statement I: P and Q are now in the age ratio 9 : 2.
+Statement II: 3 years from now, the sum of their ages will be 72 years.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: c
+EXP: Statement I alone is not enough: the answer can be 18 years or 27 years, among others.
+Statement II alone is not enough: the answer can be 4 years or 5 years, among others.
+Both together fix the answer: 54 years.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+c= Correct: I alone is not enough, II alone is not enough, and both together are enough.
+d= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the two-digit prime number p?
+Statement I: p leaves remainder 3 when divided by 5.
+Statement II: 47 < p < 55
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: a
+EXP: Statement I alone is not enough: the answer can be 13 or 23, among others.
+Statement II alone fixes the answer: 53.
+a= Correct: I alone is not enough, II alone is enough.
+b= Wrong: I alone is not enough, II alone is enough.
+c= Wrong: I alone is not enough, II alone is enough.
+d= Wrong: I alone is not enough, II alone is enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the remainder when the natural number N is divided by 5?
+Statement I: N leaves remainder 0 when divided by 10.
+Statement II: 2N leaves remainder 0 when divided by 5.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: b
+EXP: Statement I alone fixes the answer: 0.
+Statement II alone fixes the answer: 0.
+a= Wrong: I alone is enough, II alone is enough.
+b= Correct: I alone is enough, II alone is enough.
+c= Wrong: I alone is enough, II alone is enough.
+d= Wrong: I alone is enough, II alone is enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the value of the integer x?
+Statement I: x is greater than 1.
+Statement II: x³ = 64
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: a
+EXP: Statement I alone is not enough: the answer can be 2 or 3, among others.
+Statement II alone fixes the answer: 4.
+a= Correct: I alone is not enough, II alone is enough.
+b= Wrong: I alone is not enough, II alone is enough.
+c= Wrong: I alone is not enough, II alone is enough.
+d= Wrong: I alone is not enough, II alone is enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the speed of a train that moves at a constant speed?
+Statement I: It passes a platform 300 m long in 54 seconds.
+Statement II: It passes a pole in 24 seconds.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: c
+EXP: Statement I alone is not enough: the answer can be 10 m/s or 15 m/s, among others.
+Statement II alone is not enough: the answer can be 5 m/s or 10 m/s, among others.
+Both together fix the answer: 10 m/s.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+c= Correct: I alone is not enough, II alone is not enough, and both together are enough.
+d= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the largest two-digit prime number?
+Statement I: The number is greater than 90.
+Statement II: Its unit digit is 7.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: d
+EXP: The question itself fixes the answer: 97. No statement is needed.
+a= Wrong: the question can be answered without the statements.
+b= Wrong: the question can be answered without the statements.
+c= Wrong: the question can be answered without the statements.
+d= Correct: the question can be answered without the statements.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: Who is the shortest among P, Q, R, S and T, all of different heights?
+Statement I: R is taller than Q, and Q is taller than S.
+Statement II: Exactly 3 persons are taller than P, and Q is taller than T.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: d
+EXP: Statement I alone is not enough: the answer can be T or S, among others.
+Statement II alone is not enough: the answer can be T or S, among others.
+Both together are not enough: the answer can be T or S.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+c= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+d= Correct: I alone is not enough, II alone is not enough, and both together are not enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the profit percentage on an article?
+Statement I: The ratio of the selling price to the cost price is 6 : 5.
+Statement II: The profit is one-fifth of the cost price.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: b
+EXP: Statement I alone fixes the answer: 20%.
+Statement II alone fixes the answer: 20%.
+a= Wrong: I alone is enough, II alone is enough.
+b= Correct: I alone is enough, II alone is enough.
+c= Wrong: I alone is enough, II alone is enough.
+d= Wrong: I alone is enough, II alone is enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: Is x greater than y, where x and y are integers?
+Statement I: x − y > 0
+Statement II: x = y + 3
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: b
+EXP: Statement I alone fixes the answer: Yes.
+Statement II alone fixes the answer: Yes.
+a= Wrong: I alone is enough, II alone is enough.
+b= Correct: I alone is enough, II alone is enough.
+c= Wrong: I alone is enough, II alone is enough.
+d= Wrong: I alone is enough, II alone is enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the two-digit number N, neither digit of which is zero?
+Statement I: When the digits are interchanged, the number becomes smaller by 18.
+Statement II: The sum of its digits is 12.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: c
+EXP: Statement I alone is not enough: the answer can be 31 or 42, among others.
+Statement II alone is not enough: the answer can be 39 or 48, among others.
+Both together fix the answer: 75.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+c= Correct: I alone is not enough, II alone is not enough, and both together are enough.
+d= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: Is the natural number N divisible by 6?
+Statement I: N is divisible by 3.
+Statement II: N is divisible by 4.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: c
+EXP: Statement I alone is not enough: N = 3 gives No, but N = 6 gives Yes.
+Statement II alone is not enough: N = 4 gives No, but N = 12 gives Yes.
+Both together fix the answer: Yes.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+c= Correct: I alone is not enough, II alone is not enough, and both together are enough.
+d= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: In a class of 60 students, how many play both cricket and football?
+Statement I: 25 play neither game.
+Statement II: 35 play at least one of the games.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: d
+EXP: Statement I alone is not enough: the answer can be 35 or 34, among others.
+Statement II alone is not enough: the answer can be 35 or 34, among others.
+Both together are not enough: the answer can be 35 or 34, among others.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+c= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+d= Correct: I alone is not enough, II alone is not enough, and both together are not enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What day of the week is today?
+Statement I: 100 days from now it will be Sunday.
+Statement II: Exactly 3 days ago it was Tuesday.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: b
+EXP: Statement I alone fixes the answer: Friday.
+Statement II alone fixes the answer: Friday.
+a= Wrong: I alone is enough, II alone is enough.
+b= Correct: I alone is enough, II alone is enough.
+c= Wrong: I alone is enough, II alone is enough.
+d= Wrong: I alone is enough, II alone is enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: Is p + q an even number, where p and q are natural numbers?
+Statement I: p² is even.
+Statement II: p × q is even.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: d
+EXP: Statement I alone is not enough: p = 2, q = 1 gives No, but p = 2, q = 2 gives Yes.
+Statement II alone is not enough: p = 1, q = 2 gives No, but p = 2, q = 2 gives Yes.
+Both together are not enough: p = 2, q = 1 gives No, but p = 2, q = 2 gives Yes.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+c= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+d= Correct: I alone is not enough, II alone is not enough, and both together are not enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the two-digit prime number p?
+Statement I: 21 < p < 27
+Statement II: p leaves remainder 3 when divided by 5.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: a
+EXP: Statement I alone fixes the answer: 23.
+Statement II alone is not enough: the answer can be 13 or 23, among others.
+a= Correct: I alone is enough, II alone is not enough.
+b= Wrong: I alone is enough, II alone is not enough.
+c= Wrong: I alone is enough, II alone is not enough.
+d= Wrong: I alone is enough, II alone is not enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the value of the integer x?
+Statement I: x³ = 216
+Statement II: |x| = 6
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: a
+EXP: Statement I alone fixes the answer: 6.
+Statement II alone is not enough: the answer can be −6 or 6.
+a= Correct: I alone is enough, II alone is not enough.
+b= Wrong: I alone is enough, II alone is not enough.
+c= Wrong: I alone is enough, II alone is not enough.
+d= Wrong: I alone is enough, II alone is not enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the present age of P, in whole years?
+Statement I: 6 years ago, P was 30 years older than Q.
+Statement II: P is 30 years older than Q.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: d
+EXP: Statement I alone is not enough: the answer can be 37 years or 38 years, among others.
+Statement II alone is not enough: the answer can be 37 years or 38 years, among others.
+Both together are not enough: the answer can be 37 years or 38 years, among others.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+c= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+d= Correct: I alone is not enough, II alone is not enough, and both together are not enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the area of a rectangle whose sides are whole numbers of centimetres and whose length is not less than its breadth?
+Statement I: Its diagonal is 15 cm.
+Statement II: Its perimeter is 42 cm.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: a
+EXP: Statement I alone fixes the answer: 108 sq cm.
+Statement II alone is not enough: 11 × 10 gives 110 sq cm, but 12 × 9 gives 108 sq cm.
+a= Correct: I alone is enough, II alone is not enough.
+b= Wrong: I alone is enough, II alone is not enough.
+c= Wrong: I alone is enough, II alone is not enough.
+d= Wrong: I alone is enough, II alone is not enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the remainder when the natural number N is divided by 6?
+Statement I: 2N leaves remainder 4 when divided by 6.
+Statement II: N leaves remainder 5 when divided by 18.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: a
+EXP: Statement I alone is not enough: N = 2 gives 2, but N = 5 gives 5.
+Statement II alone fixes the answer: 5.
+a= Correct: I alone is not enough, II alone is enough.
+b= Wrong: I alone is not enough, II alone is enough.
+c= Wrong: I alone is not enough, II alone is enough.
+d= Wrong: I alone is not enough, II alone is enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the speed of a train that moves at a constant speed?
+Statement I: It passes a pole in 4 seconds.
+Statement II: Its length is 100 m.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: c
+EXP: Statement I alone is not enough: the answer can be 5 m/s or 10 m/s, among others.
+Statement II alone is not enough: the answer can be 1 m/s or 2 m/s, among others.
+Both together fix the answer: 25 m/s.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+c= Correct: I alone is not enough, II alone is not enough, and both together are enough.
+d= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: Is x greater than y, where x and y are integers?
+Statement I: x³ > y³
+Statement II: x − y > 0
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: b
+EXP: Statement I alone fixes the answer: Yes.
+Statement II alone fixes the answer: Yes.
+a= Wrong: I alone is enough, II alone is enough.
+b= Correct: I alone is enough, II alone is enough.
+c= Wrong: I alone is enough, II alone is enough.
+d= Wrong: I alone is enough, II alone is enough.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: On which day of the week will 31 December 2030 fall, if 1 January 2030 is a Tuesday?
+Statement I: The year 2030 is not a leap year.
+Statement II: 1 March 2030 is a Friday.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: d
+EXP: 2030 is not divisible by 4, so it has 365 days = 52 weeks + 1 day. The last day is the same day of the week as the first.
+The question itself fixes the answer: Tuesday. No statement is needed.
+a= Wrong: the question can be answered without the statements.
+b= Wrong: the question can be answered without the statements.
+c= Wrong: the question can be answered without the statements.
+d= Correct: the question can be answered without the statements.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: In a class of 50 students, how many play both cricket and football?
+Statement I: 26 play neither game.
+Statement II: 12 play only cricket and 3 play only football.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: c
+EXP: Statement I alone is not enough: the answer can be 24 or 23, among others.
+Statement II alone is not enough: the answer can be 0 or 1, among others.
+Both together fix the answer: 9.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+c= Correct: I alone is not enough, II alone is not enough, and both together are enough.
+d= Wrong: I alone is not enough, II alone is not enough, and both together are enough.

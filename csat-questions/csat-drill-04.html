@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CSAT Drill 04: Time, Work, Speed and Distance</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html" class=on aria-current=page><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"csat-drill-04","title":"CSAT Drill 04: Time, Work, Speed and Distance","title_hi":"CSAT अभ्यास 04: समय, कार्य, चाल और दूरी","desc":"25 questions on work, pipes, trains, boats, races and average speed.","desc_hi":"कार्य, पाइप, रेलगाड़ी, नाव, दौड़ और औसत चाल पर 25 प्रश्न।","subject":"CSAT","back":"index.html","home":"../index.html","minutes":35,"questions":[{"t":"Time, Work and Speed","q":"Some workers can finish a job in 4k days, where k is a natural number. By what percentage must the number of workers be raised so that the job is finished in 3k days?","o":["33 1/3%","38 1/3%","43 1/3%","75%"],"a":0,"ex":"Workers × days stays the same. Days become 3/4 of the old, so workers become 4/3 of the old.\nRise = (4 − 3)/3 × 100 = 33 1/3%.","w":["Correct: 33 1/3%.","Wrong: the working gives 33 1/3%.","Wrong: the working gives 33 1/3%.","Wrong: this is the new time as a percentage of the old."],"id":"csat-drill-04-001","h":{"t":"समय, कार्य और चाल","q":"कुछ मज़दूर एक काम 4k दिन में पूरा कर सकते हैं, जहाँ k एक प्राकृत संख्या है। काम 3k दिन में पूरा करने के लिए मज़दूरों की संख्या कितने प्रतिशत बढ़ानी होगी?","o":["33 1/3%","38 1/3%","43 1/3%","75%"],"ex":"मज़दूर × दिन वही रहता है। दिन पुराने के 3/4 होते हैं, इसलिए मज़दूर पुराने के 4/3।\nवृद्धि = (4 − 3)/3 × 100 = 33 1/3%।","w":["सही: 33 1/3%।","गलत: हल से 33 1/3% आता है।","गलत: हल से 33 1/3% आता है।","गलत: यह नया समय पुराने के प्रतिशत के रूप में है।"]}},{"t":"Time, Work and Speed","q":"A boat goes 65 km downstream in 5 hours and comes back the same distance upstream in 13 hours. What is the speed of the boat in still water?","o":["4 km/h","5 km/h","9 km/h","13 km/h"],"a":2,"ex":"Downstream speed = 65 ÷ 5 = 13 km/h. Upstream speed = 65 ÷ 13 = 5 km/h.\nBoat = half the sum = (13 + 5) ÷ 2 = 9 km/h.","w":["Wrong: this is the speed of the stream.","Wrong: this is the upstream speed.","Correct: 9 km/h.","Wrong: this is the downstream speed."],"id":"csat-drill-04-002","h":{"t":"समय, कार्य और चाल","q":"एक नाव धारा की दिशा में 65 किमी 5 घंटे में जाती है और उतनी ही दूरी धारा के विरुद्ध 13 घंटे में लौटती है। शांत जल में नाव की चाल क्या है?","o":["4 किमी/घंटा","5 किमी/घंटा","9 किमी/घंटा","13 किमी/घंटा"],"ex":"धारा की दिशा में चाल = 65 ÷ 5 = 13 किमी/घंटा। विरुद्ध चाल = 65 ÷ 13 = 5 किमी/घंटा।\nनाव = योग का आधा = (13 + 5) ÷ 2 = 9 किमी/घंटा।","w":["गलत: यह धारा की चाल है।","गलत: यह धारा के विरुद्ध चाल है।","सही: 9 किमी/घंटा।","गलत: यह धारा की दिशा की चाल है।"]}},{"t":"Time, Work and Speed","q":"Towns P and Q are 245 km apart. A bus leaves P for Q at 6:00 a.m. at 45 km/h. A car leaves Q for P at 7:00 a.m. at 55 km/h. How far from P do they meet?","o":["90 km","110 km","125 km","135 km"],"a":3,"ex":"By 7:00 the bus has covered 45 km, so 200 km are left between them.\nThey come closer by 100 km each hour and meet after 2 hours. The bus has then covered 45 × 3 = 135 km.","w":["Wrong: the distance covered before 7:00 was left out.","Wrong: this is the distance from Q.","Wrong: the working gives 135 km.","Correct: 135 km."],"id":"csat-drill-04-003","h":{"t":"समय, कार्य और चाल","q":"नगर P और Q के बीच 245 किमी दूरी है। एक बस सुबह 6:00 बजे P से Q की ओर 45 किमी/घंटा से चलती है। एक कार सुबह 7:00 बजे Q से P की ओर 55 किमी/घंटा से चलती है। वे P से कितनी दूर मिलेंगे?","o":["90 किमी","110 किमी","125 किमी","135 किमी"],"ex":"7:00 बजे तक बस 45 किमी चल चुकी है, इसलिए बीच में 200 किमी बचते हैं।\nवे हर घंटे 100 किमी पास आते हैं और 2 घंटे बाद मिलते हैं। तब तक बस 45 × 3 = 135 किमी चल चुकी है।","w":["गलत: 7:00 बजे से पहले की दूरी छूट गई।","गलत: यह Q से दूरी है।","गलत: हल से 135 किमी आता है।","सही: 135 किमी।"]}},{"t":"Time, Work and Speed","q":"Without stops a bus averages 48 km/h. With stops it averages 40 km/h. For how many minutes in each hour does the bus stop, on average?","o":["4 minutes","8 minutes","10 minutes","12 minutes"],"a":2,"ex":"In one hour the bus loses 48 − 40 = 8 km because of stops.\nAt 48 km/h it would cover 8 km in 8/48 × 60 = 10 minutes.","w":["Wrong: the working gives 10 minutes.","Wrong: this is the loss in kilometres, not in minutes.","Correct: 10 minutes.","Wrong: the lost distance must be divided by the speed without stops."],"id":"csat-drill-04-004","h":{"t":"समय, कार्य और चाल","q":"बिना रुके एक बस की औसत चाल 48 किमी/घंटा है। रुकने के साथ यह 40 किमी/घंटा है। बस औसतन हर घंटे कितने मिनट रुकती है?","o":["4 मिनट","8 मिनट","10 मिनट","12 मिनट"],"ex":"रुकने के कारण बस एक घंटे में 48 − 40 = 8 किमी कम चलती है।\n48 किमी/घंटा से 8 किमी में 8/48 × 60 = 10 मिनट लगते।","w":["गलत: हल से 10 मिनट आता है।","गलत: यह किलोमीटर की कमी है, मिनटों की नहीं।","सही: 10 मिनट।","गलत: छूटी दूरी को बिना रुकने वाली चाल से भाग देना है।"]}},{"t":"Time, Work and Speed","q":"A pipe can fill a tank in 12 hours. Because of a leak at the bottom, the tank is filled in 15 hours. How long will the leak take to empty the full tank if the pipe is closed?","o":["3 hours","27 hours","60 hours","67 hours"],"a":2,"ex":"In one hour the pipe fills 1/12, but only 1/15 stays. The leak takes 1/12 − 1/15 = 1/60 of the tank each hour.\nSo it empties the tank in 60 hours.","w":["Wrong: the difference of the times is not the time of the leak.","Wrong: the times cannot be added.","Correct: 60 hours.","Wrong: the working gives 60 hours."],"id":"csat-drill-04-005","h":{"t":"समय, कार्य और चाल","q":"एक पाइप टंकी को 12 घंटे में भर सकता है। तली में रिसाव के कारण टंकी 15 घंटे में भरती है। पाइप बंद हो तो रिसाव भरी टंकी को कितने घंटे में खाली करेगा?","o":["3 घंटे","27 घंटे","60 घंटे","67 घंटे"],"ex":"एक घंटे में पाइप 1/12 भरता है, पर केवल 1/15 बचता है। रिसाव हर घंटे 1/12 − 1/15 = 1/60 टंकी खाली करता है।\nइसलिए वह टंकी 60 घंटे में खाली करेगा।","w":["गलत: समयों का अंतर रिसाव का समय नहीं है।","गलत: समय जोड़े नहीं जाते।","सही: 60 घंटे।","गलत: हल से 60 घंटे आता है।"]}},{"t":"Time, Work and Speed","q":"A train 200 m long runs at 45 km/h. How long does it take to pass a platform 200 m long completely?","o":["16 seconds","29 seconds","32 seconds","35 seconds"],"a":2,"ex":"Speed = 45 × 5/18 = 12.5 m/s. Distance = 200 + 200 = 400 m.\nTime = 400 ÷ 12.5 = 32 seconds.","w":["Wrong: the length of the train must be added to the platform.","Wrong: the working gives 32 seconds.","Correct: 32 seconds.","Wrong: the working gives 32 seconds."],"id":"csat-drill-04-006","h":{"t":"समय, कार्य और चाल","q":"200 मी लंबी एक रेलगाड़ी 45 किमी/घंटा से चलती है। 200 मी लंबे प्लेटफ़ॉर्म को पूरी तरह पार करने में उसे कितना समय लगेगा?","o":["16 सेकंड","29 सेकंड","32 सेकंड","35 सेकंड"],"ex":"चाल = 45 × 5/18 = 12.5 मी/से। दूरी = 200 + 200 = 400 मी।\nसमय = 400 ÷ 12.5 = 32 सेकंड।","w":["गलत: प्लेटफ़ॉर्म में रेलगाड़ी की लंबाई भी जोड़नी है।","गलत: हल से 32 सेकंड आता है।","सही: 32 सेकंड।","गलत: हल से 32 सेकंड आता है।"]}},{"t":"Time, Work and Speed","q":"P and Q start together from the same point on a circular track and walk in opposite directions. P makes 6 rounds an hour and Q makes 5. Not counting the start, how many times will they be together at one point in the first 3 hours?","o":["33","34","35","36"],"a":0,"ex":"In opposite directions they are together each time they cover one full round between them.\nIn one hour this is 6 + 5 = 11 times, so in 3 hours it is 33.","w":["Correct: 33.","Wrong: the start was counted.","Wrong: the working gives 33.","Wrong: the working gives 33."],"id":"csat-drill-04-007","h":{"t":"समय, कार्य और चाल","q":"P और Q एक गोल पथ पर एक ही बिंदु से साथ चलना शुरू करते हैं और विपरीत दिशाओं में चलते हैं। P एक घंटे में 6 और Q 5 चक्कर लगाता है। शुरुआत को छोड़कर, पहले 3 घंटे में वे कितनी बार एक ही बिंदु पर साथ होंगे?","o":["33","34","35","36"],"ex":"विपरीत दिशाओं में वे तब मिलते हैं जब दोनों मिलकर एक पूरा चक्कर पूरा करें।\nएक घंटे में यह 6 + 5 = 11 बार होता है, इसलिए 3 घंटे में 33 बार।","w":["सही: 33।","गलत: शुरुआत को भी गिन लिया गया।","गलत: हल से 33 आता है।","गलत: हल से 33 आता है।"]}},{"t":"Time, Work and Speed","q":"Pipes A and B can fill a tank in 8 and 12 hours. Pipe C can empty it in 24 hours. If all three are opened together when the tank is empty, how long will it take to fill?","o":["4 hours","6 hours","8 hours","10 hours"],"a":1,"ex":"In one hour: 1/8 + 1/12 − 1/24 = 1/6 of the tank.\nTime = 6 hours.","w":["Wrong: pipe C empties the tank, so its part must be taken away.","Correct: 6 hours.","Wrong: the working gives 6 hours.","Wrong: the working gives 6 hours."],"id":"csat-drill-04-008","h":{"t":"समय, कार्य और चाल","q":"पाइप A और B एक टंकी को 8 और 12 घंटे में भर सकते हैं। पाइप C उसे 24 घंटे में खाली कर सकता है। टंकी खाली हो और तीनों साथ खोले जाएँ, तो भरने में कितना समय लगेगा?","o":["4 घंटे","6 घंटे","8 घंटे","10 घंटे"],"ex":"एक घंटे में: 1/8 + 1/12 − 1/24 = टंकी का 1/6।\nसमय = 6 घंटे।","w":["गलत: पाइप C टंकी खाली करता है, इसलिए उसका भाग घटाना है।","सही: 6 घंटे।","गलत: हल से 6 घंटे आता है।","गलत: हल से 6 घंटे आता है।"]}},{"t":"Time, Work and Speed","q":"A can do a piece of work in 6 days and B in 9 days. They work on alternate days, and A works on the first day. In how many days will the work be finished?","o":["3 3/5 days","4 days","6 days","7 days"],"a":3,"ex":"In every 2 days they do 1/6 + 1/9 = 5/18 of the work. In 6 days: 5/6.\nLeft: 1/6. A does this in 1 day. Total = 7 days.","w":["Wrong: this is the time if both work together every day.","Wrong: the working gives 7 days.","Wrong: the working gives 7 days.","Correct: 7 days."],"id":"csat-drill-04-009","h":{"t":"समय, कार्य और चाल","q":"A एक काम को 6 दिन में और B 9 दिन में कर सकता है। वे एक-एक दिन छोड़कर बारी-बारी से काम करते हैं और पहले दिन A काम करता है। काम कितने दिनों में पूरा होगा?","o":["3 3/5 दिन","4 दिन","6 दिन","7 दिन"],"ex":"हर 2 दिन में वे 1/6 + 1/9 = 5/18 काम करते हैं। 6 दिन में: 5/6।\nबाकी: 1/6। A इसे 1 दिन में करता है। कुल = 7 दिन।","w":["गलत: यह दोनों के रोज़ साथ काम करने का समय है।","गलत: हल से 7 दिन आता है।","गलत: हल से 7 दिन आता है।","सही: 7 दिन।"]}},{"t":"Time, Work and Speed","q":"30 workers, working 8 hours a day, finish a job in 12 days. In how many days will 30 workers, working 6 hours a day, finish the same job?","o":["12 days","16 days","18 days","20 days"],"a":1,"ex":"Total work = 30 × 12 × 8 = 2880 worker-hours.\nDays = 2880 ÷ (30 × 6) = 16.","w":["Wrong: the hours per day were left out.","Correct: 16 days.","Wrong: the working gives 16 days.","Wrong: the working gives 16 days."],"id":"csat-drill-04-010","h":{"t":"समय, कार्य और चाल","q":"30 मज़दूर रोज़ 8 घंटे काम करके एक काम 12 दिन में पूरा करते हैं। 30 मज़दूर रोज़ 6 घंटे काम करके वही काम कितने दिन में पूरा करेंगे?","o":["12 दिन","16 दिन","18 दिन","20 दिन"],"ex":"कुल काम = 30 × 12 × 8 = 2880 मज़दूर-घंटे।\nदिन = 2880 ÷ (30 × 6) = 16।","w":["गलत: रोज़ के घंटे छोड़ दिए गए।","सही: 16 दिन।","गलत: हल से 16 दिन आता है।","गलत: हल से 16 दिन आता है।"]}},{"t":"Time, Work and Speed","q":"In a race of 200 m, A beats B by 20 m. In another race of 200 m, B beats C by 10 m. If everyone keeps the same speed, by how many metres will A beat C in a race of 200 m?","o":["25 m","29 m","30 m","171 m"],"a":1,"ex":"When A runs 200 m, B runs 180 m. When B runs 200 m, C runs 190 m.\nSo when B runs 180 m, C runs 180 × 190/200 = 171 m.\nA beats C by 200 − 171 = 29 m.","w":["Wrong: the working gives 29 m.","Correct: 29 m.","Wrong: the two leads cannot simply be added, because C also runs less while B runs less.","Wrong: this is the distance C has run."],"id":"csat-drill-04-011","h":{"t":"समय, कार्य और चाल","q":"200 मी की दौड़ में A, B को 20 मी से हराता है। 200 मी की दूसरी दौड़ में B, C को 10 मी से हराता है। यदि सबकी चाल वही रहे, तो 200 मी की दौड़ में A, C को कितने मीटर से हराएगा?","o":["25 मी","29 मी","30 मी","171 मी"],"ex":"A के 200 मी दौड़ने पर B 180 मी दौड़ता है। B के 200 मी दौड़ने पर C 190 मी दौड़ता है।\nइसलिए B के 180 मी पर C 180 × 190/200 = 171 मी दौड़ता है।\nA, C को 200 − 171 = 29 मी से हराता है।","w":["गलत: हल से 29 मी आता है।","सही: 29 मी।","गलत: दोनों बढ़त सीधे नहीं जुड़तीं, क्योंकि B कम दौड़े तो C भी कम दौड़ता है।","गलत: यह C की दौड़ी हुई दूरी है।"]}},{"t":"Time, Work and Speed","q":"A, B and C can finish a job in 12, 18 and 36 days respectively. They work together for 3 days, and then A and B leave. How many more days will C take to finish the job?","o":["18 days","19 days","21 days","33 days"],"a":0,"ex":"In one day together they do 1/12 + 1/18 + 1/36 = 1/6 of the job. In 3 days: 1/2.\nLeft = 1/2. C needs 1/2 × 36 = 18 days.","w":["Correct: 18 days.","Wrong: the working gives 18 days.","Wrong: this counts the first days too.","Wrong: A and B also did part of the work."],"id":"csat-drill-04-012","h":{"t":"समय, कार्य और चाल","q":"A, B और C एक काम को क्रमशः 12, 18 और 36 दिन में पूरा कर सकते हैं। वे 3 दिन साथ काम करते हैं, फिर A और B चले जाते हैं। C बाकी काम कितने और दिनों में पूरा करेगा?","o":["18 दिन","19 दिन","21 दिन","33 दिन"],"ex":"एक दिन में तीनों मिलकर 1/12 + 1/18 + 1/36 = 1/6 काम करते हैं। 3 दिन में: 1/2।\nबाकी = 1/2। C को 1/2 × 36 = 18 दिन लगेंगे।","w":["सही: 18 दिन।","गलत: हल से 18 दिन आता है।","गलत: इसमें शुरू के दिन भी गिने गए हैं।","गलत: A और B ने भी कुछ काम किया।"]}},{"t":"Time, Work and Speed","q":"A train overtakes two people walking in its direction at 2 km/h and 4 km/h, and passes them completely in 8 seconds and 9 seconds respectively. How long is the train?","o":["25 m","30 m","35 m","40 m"],"a":3,"ex":"Let the train's speed be S km/h. The same length is covered in both cases: (S − 2) × 8 = (S − 4) × 9, so S = 20.\nLength = (20 − 2) × 5/18 × 8 = 40 m.","w":["Wrong: the working gives 40 m.","Wrong: the working gives 40 m.","Wrong: the working gives 40 m.","Correct: 40 m."],"id":"csat-drill-04-013","h":{"t":"समय, कार्य और चाल","q":"एक रेलगाड़ी अपनी ही दिशा में 2 किमी/घंटा और 4 किमी/घंटा से चल रहे दो व्यक्तियों को क्रमशः 8 सेकंड और 9 सेकंड में पूरी तरह पार करती है। रेलगाड़ी कितनी लंबी है?","o":["25 मी","30 मी","35 मी","40 मी"],"ex":"रेलगाड़ी की चाल S किमी/घंटा मानें। दोनों बार वही लंबाई पार होती है: (S − 2) × 8 = (S − 4) × 9, इसलिए S = 20।\nलंबाई = (20 − 2) × 5/18 × 8 = 40 मी।","w":["गलत: हल से 40 मी आता है।","गलत: हल से 40 मी आता है।","गलत: हल से 40 मी आता है।","सही: 40 मी।"]}},{"t":"Time, Work and Speed","q":"A car goes from town P to town Q at 40 km/h and comes back by the same road at 60 km/h. What is its average speed for the whole trip?","o":["46 km/h","48 km/h","50 km/h","51 km/h"],"a":1,"ex":"Let the distance be 120 km. Going takes 3 hours and coming back 2 hours.\nAverage speed = 240 ÷ 5 = 48 km/h.\nTip: for equal distances use 2ab/(a + b).","w":["Wrong: the working gives 48 km/h.","Correct: 48 km/h.","Wrong: more time is spent at the lower speed, so the simple average is too high.","Wrong: the working gives 48 km/h."],"id":"csat-drill-04-014","h":{"t":"समय, कार्य और चाल","q":"एक कार नगर P से नगर Q तक 40 किमी/घंटा से जाती है और उसी सड़क से 60 किमी/घंटा से लौटती है। पूरी यात्रा में उसकी औसत चाल क्या है?","o":["46 किमी/घंटा","48 किमी/घंटा","50 किमी/घंटा","51 किमी/घंटा"],"ex":"दूरी 120 किमी मानें। जाने में 3 घंटे और लौटने में 2 घंटे लगते हैं।\nऔसत चाल = 240 ÷ 5 = 48 किमी/घंटा।\nसुझाव: बराबर दूरी के लिए 2ab/(a + b)।","w":["गलत: हल से 48 किमी/घंटा आता है।","सही: 48 किमी/घंटा।","गलत: धीमी चाल पर ज़्यादा समय लगता है, इसलिए सीधा औसत अधिक आता है।","गलत: हल से 48 किमी/घंटा आता है।"]}},{"t":"Time, Work and Speed","q":"If a student goes to school at 4 km/h, the student is 15 minutes late. At 5 km/h, the student is 15 minutes early. How far is the school?","o":["5 km","9.5 km","10 km","11 km"],"a":2,"ex":"The two times differ by 15 + 15 = 30 minutes = 1/2 hour.\nIf the distance is d: d/4 − d/5 = 1/2, so d = 1/2 × 4 × 5 ÷ 1 = 10 km.","w":["Wrong: only the late minutes were used.","Wrong: the working gives 10 km.","Correct: 10 km.","Wrong: late and early times must be added, not subtracted."],"id":"csat-drill-04-015","h":{"t":"समय, कार्य और चाल","q":"यदि कोई विद्यार्थी 4 किमी/घंटा से विद्यालय जाए, तो 15 मिनट देर से पहुँचता है। 5 किमी/घंटा से जाए, तो 15 मिनट पहले पहुँचता है। विद्यालय कितनी दूर है?","o":["5 किमी","9.5 किमी","10 किमी","11 किमी"],"ex":"दोनों समयों में 15 + 15 = 30 मिनट = 1/2 घंटे का अंतर है।\nदूरी d हो तो d/4 − d/5 = 1/2, इसलिए d = 1/2 × 4 × 5 ÷ 1 = 10 किमी।","w":["गलत: केवल देर के मिनट लिए गए।","गलत: हल से 10 किमी आता है।","सही: 10 किमी।","गलत: देर और जल्दी के मिनट जोड़ने हैं, घटाने नहीं।"]}},{"t":"Time, Work and Speed","q":"A works 2 times as fast as B. Working together, they finish a job in 30 days. In how many days can A alone finish it?","o":["39 days","43 days","45 days","90 days"],"a":2,"ex":"If B does 1 part a day, A does 2 parts, and together 3 parts. The job is 30 × 3 = 90 parts.\nA alone needs 90 ÷ 2 = 45 days.","w":["Wrong: the working gives 45 days.","Wrong: the working gives 45 days.","Correct: 45 days.","Wrong: this is the time for B alone."],"id":"csat-drill-04-016","h":{"t":"समय, कार्य और चाल","q":"A, B से 2 गुना तेज़ काम करता है। दोनों साथ मिलकर एक काम 30 दिन में पूरा करते हैं। A अकेला इसे कितने दिनों में पूरा करेगा?","o":["39 दिन","43 दिन","45 दिन","90 दिन"],"ex":"B रोज़ 1 भाग करे तो A 2 भाग करता है, और साथ में 3 भाग। काम 30 × 3 = 90 भाग है।\nA अकेले 90 ÷ 2 = 45 दिन लेगा।","w":["गलत: हल से 45 दिन आता है।","गलत: हल से 45 दिन आता है।","सही: 45 दिन।","गलत: यह अकेले B का समय है।"]}},{"t":"Time, Work and Speed","q":"A pipe can fill a tank in 4 hours. Because of a leak at the bottom, the tank is filled in 5 hours. How long will the leak take to empty the full tank if the pipe is closed?","o":["20 hours","22 hours","24 hours","32 hours"],"a":0,"ex":"In one hour the pipe fills 1/4, but only 1/5 stays. The leak takes 1/4 − 1/5 = 1/20 of the tank each hour.\nSo it empties the tank in 20 hours.","w":["Correct: 20 hours.","Wrong: the working gives 20 hours.","Wrong: the working gives 20 hours.","Wrong: the working gives 20 hours."],"id":"csat-drill-04-017","h":{"t":"समय, कार्य और चाल","q":"एक पाइप टंकी को 4 घंटे में भर सकता है। तली में रिसाव के कारण टंकी 5 घंटे में भरती है। पाइप बंद हो तो रिसाव भरी टंकी को कितने घंटे में खाली करेगा?","o":["20 घंटे","22 घंटे","24 घंटे","32 घंटे"],"ex":"एक घंटे में पाइप 1/4 भरता है, पर केवल 1/5 बचता है। रिसाव हर घंटे 1/4 − 1/5 = 1/20 टंकी खाली करता है।\nइसलिए वह टंकी 20 घंटे में खाली करेगा।","w":["सही: 20 घंटे।","गलत: हल से 20 घंटे आता है।","गलत: हल से 20 घंटे आता है।","गलत: हल से 20 घंटे आता है।"]}},{"t":"Time, Work and Speed","q":"Some workers can finish a job in 10k days, where k is a natural number. By what percentage must the number of workers be raised so that the job is finished in 8k days?","o":["25%","30%","35%","80%"],"a":0,"ex":"Workers × days stays the same. Days become 8/10 of the old, so workers become 10/8 of the old.\nRise = (10 − 8)/8 × 100 = 25%.","w":["Correct: 25%.","Wrong: the working gives 25%.","Wrong: the working gives 25%.","Wrong: this is the new time as a percentage of the old."],"id":"csat-drill-04-018","h":{"t":"समय, कार्य और चाल","q":"कुछ मज़दूर एक काम 10k दिन में पूरा कर सकते हैं, जहाँ k एक प्राकृत संख्या है। काम 8k दिन में पूरा करने के लिए मज़दूरों की संख्या कितने प्रतिशत बढ़ानी होगी?","o":["25%","30%","35%","80%"],"ex":"मज़दूर × दिन वही रहता है। दिन पुराने के 8/10 होते हैं, इसलिए मज़दूर पुराने के 10/8।\nवृद्धि = (10 − 8)/8 × 100 = 25%।","w":["सही: 25%।","गलत: हल से 25% आता है।","गलत: हल से 25% आता है।","गलत: यह नया समय पुराने के प्रतिशत के रूप में है।"]}},{"t":"Time, Work and Speed","q":"Without stops a bus averages 90 km/h. With stops it averages 75 km/h. For how many minutes in each hour does the bus stop, on average?","o":["8 minutes","10 minutes","12 minutes","15 minutes"],"a":1,"ex":"In one hour the bus loses 90 − 75 = 15 km because of stops.\nAt 90 km/h it would cover 15 km in 15/90 × 60 = 10 minutes.","w":["Wrong: the working gives 10 minutes.","Correct: 10 minutes.","Wrong: the lost distance must be divided by the speed without stops.","Wrong: this is the loss in kilometres, not in minutes."],"id":"csat-drill-04-019","h":{"t":"समय, कार्य और चाल","q":"बिना रुके एक बस की औसत चाल 90 किमी/घंटा है। रुकने के साथ यह 75 किमी/घंटा है। बस औसतन हर घंटे कितने मिनट रुकती है?","o":["8 मिनट","10 मिनट","12 मिनट","15 मिनट"],"ex":"रुकने के कारण बस एक घंटे में 90 − 75 = 15 किमी कम चलती है।\n90 किमी/घंटा से 15 किमी में 15/90 × 60 = 10 मिनट लगते।","w":["गलत: हल से 10 मिनट आता है।","सही: 10 मिनट।","गलत: छूटी दूरी को बिना रुकने वाली चाल से भाग देना है।","गलत: यह किलोमीटर की कमी है, मिनटों की नहीं।"]}},{"t":"Time, Work and Speed","q":"A train 300 m long runs at 72 km/h. How long does it take to pass a platform 180 m long completely?","o":["24 seconds","27 seconds","29 seconds","30 seconds"],"a":0,"ex":"Speed = 72 × 5/18 = 20 m/s. Distance = 300 + 180 = 480 m.\nTime = 480 ÷ 20 = 24 seconds.","w":["Correct: 24 seconds.","Wrong: the working gives 24 seconds.","Wrong: the working gives 24 seconds.","Wrong: the working gives 24 seconds."],"id":"csat-drill-04-020","h":{"t":"समय, कार्य और चाल","q":"300 मी लंबी एक रेलगाड़ी 72 किमी/घंटा से चलती है। 180 मी लंबे प्लेटफ़ॉर्म को पूरी तरह पार करने में उसे कितना समय लगेगा?","o":["24 सेकंड","27 सेकंड","29 सेकंड","30 सेकंड"],"ex":"चाल = 72 × 5/18 = 20 मी/से। दूरी = 300 + 180 = 480 मी।\nसमय = 480 ÷ 20 = 24 सेकंड।","w":["सही: 24 सेकंड।","गलत: हल से 24 सेकंड आता है।","गलत: हल से 24 सेकंड आता है।","गलत: हल से 24 सेकंड आता है।"]}},{"t":"Time, Work and Speed","q":"Pipes A and B can fill a tank in 6 and 8 hours. Pipe C can empty it in 12 hours. If all three are opened together when the tank is empty, how long will it take to fill?","o":["2 2/3 hours","3 3/7 hours","3 4/5 hours","4 4/5 hours"],"a":3,"ex":"In one hour: 1/6 + 1/8 − 1/12 = 5/24 of the tank.\nTime = 4 4/5 hours.","w":["Wrong: pipe C empties the tank, so its part must be taken away.","Wrong: pipe C was left out.","Wrong: the working gives 4 4/5 hours.","Correct: 4 4/5 hours."],"id":"csat-drill-04-021","h":{"t":"समय, कार्य और चाल","q":"पाइप A और B एक टंकी को 6 और 8 घंटे में भर सकते हैं। पाइप C उसे 12 घंटे में खाली कर सकता है। टंकी खाली हो और तीनों साथ खोले जाएँ, तो भरने में कितना समय लगेगा?","o":["2 2/3 घंटे","3 3/7 घंटे","3 4/5 घंटे","4 4/5 घंटे"],"ex":"एक घंटे में: 1/6 + 1/8 − 1/12 = टंकी का 5/24।\nसमय = 4 4/5 घंटे।","w":["गलत: पाइप C टंकी खाली करता है, इसलिए उसका भाग घटाना है।","गलत: पाइप C छोड़ दिया गया।","गलत: हल से 4 4/5 घंटे आता है।","सही: 4 4/5 घंटे।"]}},{"t":"Time, Work and Speed","q":"P and Q start together from the same point on a circular track and walk in opposite directions. P makes 5 rounds an hour and Q makes 2. Not counting the start, how many times will they be together at one point in the first 3 hours?","o":["9","21","22","23"],"a":1,"ex":"In opposite directions they are together each time they cover one full round between them.\nIn one hour this is 5 + 2 = 7 times, so in 3 hours it is 21.","w":["Wrong: this is for walking in the same direction.","Correct: 21.","Wrong: the start was counted.","Wrong: the working gives 21."],"id":"csat-drill-04-022","h":{"t":"समय, कार्य और चाल","q":"P और Q एक गोल पथ पर एक ही बिंदु से साथ चलना शुरू करते हैं और विपरीत दिशाओं में चलते हैं। P एक घंटे में 5 और Q 2 चक्कर लगाता है। शुरुआत को छोड़कर, पहले 3 घंटे में वे कितनी बार एक ही बिंदु पर साथ होंगे?","o":["9","21","22","23"],"ex":"विपरीत दिशाओं में वे तब मिलते हैं जब दोनों मिलकर एक पूरा चक्कर पूरा करें।\nएक घंटे में यह 5 + 2 = 7 बार होता है, इसलिए 3 घंटे में 21 बार।","w":["गलत: यह एक ही दिशा के लिए है।","सही: 21।","गलत: शुरुआत को भी गिन लिया गया।","गलत: हल से 21 आता है।"]}},{"t":"Time, Work and Speed","q":"Towns P and Q are 290 km apart. A bus leaves P for Q at 8:00 a.m. at 45 km/h. A car leaves Q for P at 10:00 a.m. at 55 km/h. How far from P do they meet?","o":["90 km","110 km","130 km","180 km"],"a":3,"ex":"By 10:00 the bus has covered 90 km, so 200 km are left between them.\nThey come closer by 100 km each hour and meet after 2 hours. The bus has then covered 45 × 4 = 180 km.","w":["Wrong: the distance covered before 10:00 was left out.","Wrong: this is the distance from Q.","Wrong: the bus started earlier than the car.","Correct: 180 km."],"id":"csat-drill-04-023","h":{"t":"समय, कार्य और चाल","q":"नगर P और Q के बीच 290 किमी दूरी है। एक बस सुबह 8:00 बजे P से Q की ओर 45 किमी/घंटा से चलती है। एक कार सुबह 10:00 बजे Q से P की ओर 55 किमी/घंटा से चलती है। वे P से कितनी दूर मिलेंगे?","o":["90 किमी","110 किमी","130 किमी","180 किमी"],"ex":"10:00 बजे तक बस 90 किमी चल चुकी है, इसलिए बीच में 200 किमी बचते हैं।\nवे हर घंटे 100 किमी पास आते हैं और 2 घंटे बाद मिलते हैं। तब तक बस 45 × 4 = 180 किमी चल चुकी है।","w":["गलत: 10:00 बजे से पहले की दूरी छूट गई।","गलत: यह Q से दूरी है।","गलत: बस कार से पहले चली थी।","सही: 180 किमी।"]}},{"t":"Time, Work and Speed","q":"A boat goes 16 km downstream in 1 hour and comes back the same distance upstream in 2 hours. What is the speed of the boat in still water?","o":["12 km/h","13 km/h","14 km/h","16 km/h"],"a":0,"ex":"Downstream speed = 16 ÷ 1 = 16 km/h. Upstream speed = 16 ÷ 2 = 8 km/h.\nBoat = half the sum = (16 + 8) ÷ 2 = 12 km/h.","w":["Correct: 12 km/h.","Wrong: the working gives 12 km/h.","Wrong: the working gives 12 km/h.","Wrong: this is the downstream speed."],"id":"csat-drill-04-024","h":{"t":"समय, कार्य और चाल","q":"एक नाव धारा की दिशा में 16 किमी 1 घंटे में जाती है और उतनी ही दूरी धारा के विरुद्ध 2 घंटे में लौटती है। शांत जल में नाव की चाल क्या है?","o":["12 किमी/घंटा","13 किमी/घंटा","14 किमी/घंटा","16 किमी/घंटा"],"ex":"धारा की दिशा में चाल = 16 ÷ 1 = 16 किमी/घंटा। विरुद्ध चाल = 16 ÷ 2 = 8 किमी/घंटा।\nनाव = योग का आधा = (16 + 8) ÷ 2 = 12 किमी/घंटा।","w":["सही: 12 किमी/घंटा।","गलत: हल से 12 किमी/घंटा आता है।","गलत: हल से 12 किमी/घंटा आता है।","गलत: यह धारा की दिशा की चाल है।"]}},{"t":"Time, Work and Speed","q":"In a race of 400 m, A beats B by 40 m. In another race of 400 m, B beats C by 20 m. If everyone keeps the same speed, by how many metres will A beat C in a race of 400 m?","o":["34 m","42 m","50 m","58 m"],"a":3,"ex":"When A runs 400 m, B runs 360 m. When B runs 400 m, C runs 380 m.\nSo when B runs 360 m, C runs 360 × 380/400 = 342 m.\nA beats C by 400 − 342 = 58 m.","w":["Wrong: the working gives 58 m.","Wrong: the working gives 58 m.","Wrong: the working gives 58 m.","Correct: 58 m."],"id":"csat-drill-04-025","h":{"t":"समय, कार्य और चाल","q":"400 मी की दौड़ में A, B को 40 मी से हराता है। 400 मी की दूसरी दौड़ में B, C को 20 मी से हराता है। यदि सबकी चाल वही रहे, तो 400 मी की दौड़ में A, C को कितने मीटर से हराएगा?","o":["34 मी","42 मी","50 मी","58 मी"],"ex":"A के 400 मी दौड़ने पर B 360 मी दौड़ता है। B के 400 मी दौड़ने पर C 380 मी दौड़ता है।\nइसलिए B के 360 मी पर C 360 × 380/400 = 342 मी दौड़ता है।\nA, C को 400 − 342 = 58 मी से हराता है।","w":["गलत: हल से 58 मी आता है।","गलत: हल से 58 मी आता है।","गलत: हल से 58 मी आता है।","सही: 58 मी।"]}}],"mark":2.5,"neg":0.3333};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
+   it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
+window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function put(s, svg) { return esc(s).replace(/\s*\[fig\]\s*/, function () { return svg ? '<span class="fig">' + svg + '</span>' : '\n(चित्र ऊपर दिया गया है)\n'; }); }
+  var h = q.h || {};
+  if (lang === 'hi' && h.q) return put(h.q, h.g || q.g);
+  var en = put(q.q, q.g);
+  return lang === 'en' || !h.q ? en : en + '<div class="' + hiClass + '">' + put(h.q, '') + '</div>';
+};
+/* Spaced repetition, shared by the tests, Revision, Flashcards, the home page and the task board.
+   A wrong answer comes back after 1 day. Each time it is answered right when due, the gap grows to
+   3, 7 and then 21 days; one more right answer and it leaves the list.
+   List entry: {n: times wrong, d: last wrong (ms), t: test id, b: step 0-3, due: day it returns (ms, local midnight)}. */
+var SRS = window.SRS = (function () {
+  'use strict';
+  var GAPS = [1, 3, 7, 21], CARD_GAPS = [1, 3, 7, 21, 45];
+  function day(add, from) { var d = from == null ? new Date() : new Date(from); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + (add || 0)).getTime(); }
+  function due(w) { return w.due != null ? w.due : day(GAPS[0], w.d); }   // entries saved before this feature have no date
+  function isDue(w) { return due(w) <= Date.now(); }
+  function wrong(w, test) { return { n: ((w && w.n) || 0) + 1, d: Date.now(), t: test, b: 0, due: day(GAPS[0]) }; }
+  /* returns the updated entry, or null when the question has been learnt; answering early changes nothing */
+  function right(w) {
+    if (!isDue(w)) return w;
+    var b = (w.b || 0) + 1;
+    return b >= GAPS.length ? null : { n: w.n, d: w.d, t: w.t, b: b, due: day(GAPS[b]) };
+  }
+  function card(c, knew) { var b = knew ? Math.min((c ? c.b : 0) + 1, CARD_GAPS.length - 1) : 0; return { b: b, due: day(CARD_GAPS[b]) }; }
+  function dueIds(o) { return Object.keys(o || {}).filter(function (id) { return isDue(o[id]); }).sort(function (a, b) { return due(o[a]) - due(o[b]) || (o[b].n || 0) - (o[a].n || 0); }); }
+  function daysTo(w) { return Math.round((due(w) - day(0)) / 864e5); }
+  return { GAPS: GAPS, day: day, due: due, isDue: isDue, wrong: wrong, right: right, card: card, dueIds: dueIds, daysTo: daysTo };
+})();
+/* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
+   Usage: window.UPSC.start(TEST)
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mark,neg,qual,subject,questions:[{id,t,q,g,o:[4],a,ex,w:[4],h:{t,q,g,o,ex,w},s}]}   (g = figure as SVG, drawn at [fig] in q; see qtext.js)
+   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT). */
+(function () {
+  'use strict';
+  var L = 'abcd';
+  var app, T, st, tick, view = 'home', lastR = null, lastF = 'all';
+  var LANG = 'both';
+  function sv(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function ld(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function rm(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function fmt(sec) { sec = Math.max(0, Math.round(sec)); var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return (h ? h + ':' : '') + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function MK() { return T.mark || 2; }
+  function PEN() { return MK() * (T.neg != null ? T.neg : 1 / 3); }
+  function KEY() { return 'upsc:' + T.id; }
+  function HKEY() { return 'upsc-hist:' + T.id; }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function Q(i) { return T.questions[st.order[i]]; }
+  function save() { if (st && !st.done) { st.elapsed = elapsed(); sv(KEY(), st); } }
+  function elapsed() { return st.elapsed0 + (Date.now() - st.t0) / 1000; }
+
+  /* ---------- i18n ---------- */
+  var UI = {
+    all: ['← All tests', '← सभी टेस्ट'], chap: ['← The chapter', '← अध्याय'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
+    exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
+    mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
+    time: ['Time limit (minutes)', 'समय सीमा (मिनट)'], notimer: ['0 = no timer', '0 = कोई टाइमर नहीं'], order: ['Question order', 'प्रश्न क्रम'],
+    asset: ['As set', 'निर्धारित क्रम'], shuf: ['Shuffled', 'मिश्रित क्रम'], lang: ['Language', 'भाषा'], start: ['Start test', 'टेस्ट शुरू करें'],
+    resume: ['Resume saved attempt', 'सहेजा गया प्रयास जारी रखें'], answered: ['answered', 'उत्तरित'],
+    keys: ['Keys while testing: 1–4 or A–D to choose · → / N next · ← / P previous · M mark for review', 'कुंजियाँ: 1–4 या A–D उत्तर चुनें · → / N अगला · ← / P पिछला · M समीक्षा हेतु चिह्नित'],
+    prev: ['Your previous attempts', 'आपके पिछले प्रयास'], date: ['Date', 'तिथि'], score: ['Score', 'अंक'], correct: ['Correct', 'सही'], wrong: ['Wrong', 'गलत'],
+    skipped: ['Skipped', 'छोड़े'], timeT: ['Time', 'समय'], submit: ['Submit', 'जमा करें'], question: ['Question', 'प्रश्न'], of: ['of', '/'],
+    back: ['← Previous', '← पिछला'], clear: ['Clear', 'हटाएँ'], mfr: ['Mark for review', 'समीक्षा हेतु चिह्नित करें'], unmark: ['Unmark', 'चिह्न हटाएँ'],
+    next: ['Save & next →', 'सहेजें और आगे →'], saveL: ['Save', 'सहेजें'], pal: ['Question palette', 'प्रश्न पैलेट'], ans: ['Answered', 'उत्तरित'],
+    notans: ['Not answered', 'अनुत्तरित'], marked: ['Marked', 'चिह्नित'], notvis: ['Not visited', 'नहीं देखा'], subtest: ['Submit test', 'टेस्ट जमा करें'],
+    confirm: ['Submit the test?', 'क्या टेस्ट जमा करना है?'], after: ['After submission you will see your score and a full explanation for every option.', 'जमा करने के बाद आपको अंक और हर विकल्प की पूरी व्याख्या दिखेगी।'],
+    keep: ['Keep going', 'जारी रखें'], result: ['Result', 'परिणाम'], net: ['net score', 'शुद्ध अंक'], acc: ['accuracy', 'सटीकता'], taken: ['time taken', 'लिया गया समय'],
+    na: ['not attempted', 'अनुत्तरित'],
+    cut: ['For reference, the UPSC Prelims GS Paper I general-category cut-off has usually fallen between roughly 75 and 100 out of 200 in recent years. Aim for a net score of 110+ in practice to be safe.', 'संदर्भ के लिए: हाल के वर्षों में UPSC प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I का सामान्य वर्ग कट-ऑफ लगभग 75 से 100 (200 में से) के बीच रहा है। सुरक्षित रहने के लिए अभ्यास में 110+ शुद्ध अंक का लक्ष्य रखें।'],
+    tperf: ['Topic-wise performance', 'विषयवार प्रदर्शन'], topic: ['Topic', 'विषय'], qn: ['Qs', 'प्रश्न'], retake: ['Retake test', 'टेस्ट दोबारा दें'],
+    redo: ['Retake only wrong + skipped', 'केवल गलत + छोड़े गए दोबारा'], ae: ['Answers and explanations', 'उत्तर और व्याख्या'], allf: ['All', 'सभी'],
+    answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
+    yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
+    corr2: ['Correct', 'सही'], drop: ['Dropped by UPSC: not scored', 'UPSC द्वारा हटाया गया: अंक नहीं'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या'], home: ['Home', 'मुख पृष्ठ'],
+    qualT: ['Qualifying', 'अर्हक'], bm: ['Bookmark', 'बुकमार्क'], bmd: ['Bookmarked', 'बुकमार्क किया'],
+    qualcut: ['CSAT is qualifying: you need at least 66.67 out of 200 (33%). Aim for 100+ in practice so a tough paper cannot catch you out.', 'CSAT अर्हक है: 200 में से कम से कम 66.67 (33%) अंक चाहिए। अभ्यास में 100+ का लक्ष्य रखें ताकि कठिन प्रश्नपत्र में भी जोखिम न रहे।']
+  };
+  function lb(k) { var v = UI[k]; if (!v) return k; return LANG === 'en' ? v[0] : LANG === 'hi' ? v[1] : v[0] + ' / ' + v[1]; }
+  function hasHi(q) { return !!(q && q.h); }
+  /* bilingual text: en string, hi string; block=true puts Hindi on its own line */
+  function bi(en, hi, block) {
+    if (LANG === 'hi') return esc(hi || en);
+    if (LANG === 'en' || !hi) return esc(en);
+    return esc(en) + (block ? '<div class="hi">' + esc(hi) + '</div>' : ' <span class="hi-in">/ ' + esc(hi) + '</span>');
+  }
+  function H(q, f, i) { if (!q.h) return ''; return i == null ? q.h[f] : (q.h[f] || [])[i]; }
+  function langBar() {
+    return '<div class="langbar" role="group" aria-label="Language">' + [['en', 'EN'], ['hi', 'हिन्दी'], ['both', 'EN + हिं']].map(function (p) {
+      return '<button data-lang="' + p[0] + '"' + (LANG === p[0] ? ' class="on"' : '') + '>' + p[1] + '</button>'; }).join('') + '</div>';
+  }
+  function wireLang(root) {
+    (root || document).querySelectorAll('.langbar button').forEach(function (b) {
+      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); refresh(); };
+    });
+  }
+  function crumb() {
+    var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb(T.chapter ? 'chap' : 'all') + '</a>';
+    return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
+  }
+  function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
+  function bmGet() { return ld('upsc-bm') || {}; }
+  function bmBtn(q) { var on = !!bmGet()[q.id]; return '<button class="btn bmk' + (on ? ' on' : '') + '" data-bm="' + esc(q.id) + '" aria-pressed="' + on + '">' + (on ? '★ ' + lb('bmd') : '☆ ' + lb('bm')) + '</button>'; }
+  function wireBm(root) {
+    (root || document).querySelectorAll('[data-bm]').forEach(function (b) {
+      b.onclick = function () { var B = bmGet(), id = b.getAttribute('data-bm'); if (B[id]) delete B[id]; else B[id] = Date.now(); sv('upsc-bm', B); var on = !!B[id]; b.className = 'btn bmk' + (on ? ' on' : ''); b.setAttribute('aria-pressed', on); b.innerHTML = on ? '★ ' + lb('bmd') : '☆ ' + lb('bm'); };
+    });
+  }
+  function refresh() {
+    if (view === 'home') home();
+    else if (view === 'test') { renderTop(); renderQ(); renderPal(); }
+    else if (view === 'results') results(lastR, lastF);
+  }
+
+  /* ---------- home ---------- */
+  function home() {
+    setView('home'); clearInterval(tick); document.onkeydown = null;
+    var saved = ld(KEY()), hist = ld(HKEY()) || [];
+    // a saved attempt stores question positions, so it only fits the same list of questions
+    if (saved && saved.qids && saved.qids.join() !== T.questions.map(function (q) { return q.id; }).join()) saved = null;
+    var n = T.questions.length, topics = {}, topicsHi = {};
+    T.questions.forEach(function (q) { var g = grp(q); topics[g] = (topics[g] || 0) + 1; topicsHi[g] = grpHi(q) || topicsHi[g]; });
+    var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
+    var mins = T.minutes || Math.round(n * 1.2);
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + bi(T.title, T.title_hi, true) + '</h1>' + (T.desc ? '<p class="muted">' + bi(T.desc, T.desc_hi, true) + '</p>' : '') +
+      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + r2((n - T.questions.filter(function (q) { return q.x; }).length) * MK()) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div>' + (T.qual ? '<div class="stat"><b>' + T.qual + '</b>' + lb('qualT') + '</div>' : '') + '</div>' +
+      '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
+      '<h2>' + lb('settings') + '</h2>' +
+      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice">' + lb('prac') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + ': +' + MK() + ' / −' + r2(PEN()) + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
+      '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
+      '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">' + lb('start') + '</button>' + (saved && !saved.done ? '<button class="btn" id="resume">' + lb('resume') + ' (' + Object.keys(saved.ans).length + ' ' + lb('answered') + ')</button>' : '') + '</div>' +
+      '<p class="kbd" style="margin-top:14px">' + lb('keys') + '</p></div>';
+    if (hist.length) {
+      h += '<div class="card" style="margin-top:16px"><h2>' + lb('prev') + '</h2><table class="hist"><tr><th>' + lb('date') + '</th><th class="n">' + lb('score') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th class="n">' + lb('timeT') + '</th></tr>' +
+        hist.slice(-10).reverse().map(function (x) { return '<tr><td>' + esc(x.d) + '</td><td class="n"><b>' + x.s + '</b>/' + x.m + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td class="n">' + fmt(x.t) + '</td></tr>'; }).join('') + '</table></div>';
+    }
+    app.innerHTML = h + '</div>';
+    wireLang(app);
+    document.getElementById('go').onclick = function () {
+      var order = T.questions.map(function (_, i) { return i; });
+      if (document.getElementById('shuf').value === '1') shuffle(order);
+      st = { u: location.href, ti: T.title, th: T.title_hi, qids: T.questions.map(function (q) { return q.id; }), order: order, ans: {}, mk: {}, vis: {}, cur: 0, mode: document.getElementById('mode').value, neg: document.getElementById('neg').value === '1', limit: (+document.getElementById('mins').value || 0) * 60, elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var r = document.getElementById('resume');
+    if (r) r.onclick = function () { st = saved; st.elapsed0 = saved.elapsed || 0; st.t0 = Date.now(); test(); };
+    window.scrollTo(0, 0);
+  }
+
+  function counts() {
+    var a = 0, m = 0;
+    for (var i = 0; i < st.order.length; i++) { var id = st.order[i]; if (st.ans[id] != null) a++; if (st.mk[id]) m++; }
+    return { a: a, m: m, u: st.order.length - a };
+  }
+
+  /* ---------- test ---------- */
+  function test() {
+    setView('test'); clearInterval(tick);
+    app.innerHTML = '<div class="topbar" id="tb"></div><div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
+    renderTop(); renderQ(); renderPal(); upTimer();
+    tick = setInterval(function () { upTimer(); if (Math.round(elapsed()) % 5 === 0) save(); }, 1000);
+    document.onkeydown = onKey;
+  }
+  function renderTop() {
+    var tb = document.getElementById('tb'); if (!tb) return;
+    tb.innerHTML = '<div class="wrap"><div class="ttl">' + bi(T.title, T.title_hi) + '</div>' + langBar() + '<div class="timer" id="tm"></div><button class="btn danger" id="sub">' + lb('submit') + '</button></div>';
+    wireLang(tb); document.getElementById('sub').onclick = confirmSubmit; upTimer();
+  }
+  function upTimer() {
+    var el = document.getElementById('tm'); if (!el || !st) return;
+    var e = elapsed();
+    if (st.limit) { var left = st.limit - e; el.textContent = '⏱ ' + fmt(left); el.className = 'timer' + (left < 300 ? ' low' : ''); if (left <= 0) { submit(); } }
+    else el.textContent = '⏱ ' + fmt(e);
+  }
+  function renderQ() {
+    var i = st.cur, q = Q(i), id = st.order[i];
+    st.vis[id] = 1;
+    var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></div>' +
+      '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+    q.o.forEach(function (o, k) {
+      var cls = 'opt';
+      if (locked) { if (isR(q, k)) cls += ' right'; else if (k === chosen) cls += q.x ? ' sel' : ' wrong'; }
+      else if (k === chosen) cls += ' sel';
+      h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></button>';
+    });
+    if (locked) h += explain(q, chosen);
+    h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>' + lb('back') + '</button>' +
+      '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>' + lb('clear') + '</button></div>' +
+      '<div class="row">' + bmBtn(q) + '<button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
+      '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? lb('saveL') : lb('next')) + '</button></div></div>';
+    var qp = document.getElementById('qp'); qp.innerHTML = h;
+    qp.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { choose(+b.getAttribute('data-k')); }; });
+    wireBm(qp);
+    document.getElementById('pv').onclick = function () { go(st.cur - 1); };
+    document.getElementById('nx').onclick = function () { if (st.cur < st.order.length - 1) go(st.cur + 1); else { save(); renderPal(); } };
+    document.getElementById('cl').onclick = function () { delete st.ans[id]; save(); renderQ(); renderPal(); };
+    document.getElementById('mkb').onclick = function () { if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); };
+  }
+  function choose(k) {
+    var id = st.order[st.cur];
+    if (st.mode === 'practice' && st.locked[id]) return;
+    st.ans[id] = k;
+    if (st.mode === 'practice') st.locked[id] = 1;
+    save(); renderQ(); renderPal();
+  }
+  function go(i) { if (i < 0 || i >= st.order.length) return; st.cur = i; save(); renderQ(); renderPal(); window.scrollTo(0, 0); }
+  function renderPal() {
+    var c = counts(), h = '<h2>' + lb('pal') + '</h2><div class="small muted">' + lb('ans') + ' ' + c.a + ' · ' + lb('notans') + ' ' + c.u + ' · ' + lb('marked') + ' ' + c.m + '</div><div class="pal">';
+    st.order.forEach(function (id, i) {
+      var cls = st.ans[id] != null ? (st.mk[id] ? 'am' : 'an') : (st.mk[id] ? 'mk' : (st.vis[id] ? 'nv' : ''));
+      if (i === st.cur) cls += ' cur';
+      h += '<button class="' + cls + '" data-i="' + i + '">' + (i + 1) + '</button>';
+    });
+    h += '</div><div class="legend"><span><i style="background:var(--okbg);border-color:var(--ok)"></i>' + lb('ans') + '</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>' + lb('notans') + '</span><span><i style="background:var(--mkbg);border-color:var(--mk)"></i>' + lb('marked') + '</span><span><i></i>' + lb('notvis') + '</span></div>' +
+      '<button class="btn danger" style="width:100%;margin-top:14px" id="sub2">' + lb('subtest') + '</button>';
+    var pp = document.getElementById('pp'); pp.innerHTML = h;
+    pp.querySelectorAll('.pal button').forEach(function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
+    document.getElementById('sub2').onclick = confirmSubmit;
+  }
+  function onKey(e) {
+    if (!st || st.done || document.querySelector('.modal')) return;
+    if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    var k = (e.key || '').toLowerCase();
+    if (k.length === 1 && '1234'.indexOf(k) >= 0) choose(+k - 1);
+    else if (k.length === 1 && 'abcd'.indexOf(k) >= 0) choose(L.indexOf(k));
+    else if (k === 'arrowright' || k === 'n') go(st.cur + 1);
+    else if (k === 'arrowleft' || k === 'p') go(st.cur - 1);
+    else if (k === 'm') { var id = st.order[st.cur]; if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); }
+  }
+  function confirmSubmit() {
+    var c = counts(), d = document.createElement('div'); d.className = 'modal';
+    d.innerHTML = '<div class="card"><h2>' + lb('confirm') + '</h2><p>' + lb('ans') + ' <b>' + c.a + '</b> · ' + lb('notans') + ' <b>' + c.u + '</b> · ' + lb('marked') + ' <b>' + c.m + '</b></p><p class="small muted">' + lb('after') + '</p><div class="row" style="justify-content:flex-end"><button class="btn" id="no">' + lb('keep') + '</button><button class="btn danger" id="yes">' + lb('submit') + '</button></div></div>';
+    document.body.appendChild(d);
+    d.querySelector('#no').onclick = function () { d.remove(); };
+    d.querySelector('#yes').onclick = function () { d.remove(); submit(); };
+  }
+  function submit() {
+    if (st.done) return;
+    clearInterval(tick); document.onkeydown = null;
+    st.elapsed = elapsed(); st.done = true;
+    var r = score();
+    var hist = ld(HKEY()) || [];
+    hist.push({ d: new Date().toLocaleString(), s: r.net, m: r.max, c: r.c, w: r.w, k: r.k, t: Math.round(st.elapsed) });
+    sv(HKEY(), hist.slice(-30)); rm(KEY());
+    try {
+      var la = {}; st.order.forEach(function (id) { if (st.ans[id] != null) la[T.questions[id].id] = st.ans[id]; });
+      sv('upsc-lastans:' + T.id, { d: Date.now(), a: la });
+      var dt = new Date(), dk = 'upsc-day:' + dt.getFullYear() + '-' + String(dt.getMonth() + 1).padStart(2, '0') + '-' + String(dt.getDate()).padStart(2, '0');
+      var dl = ld(dk) || []; if (dl.indexOf(T.id) < 0) dl.push(T.id); sv(dk, dl);
+    } catch (e) {}
+    track(r);
+    results(r, 'all');
+  }
+  function track(r) {
+    try {
+      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, now = Date.now();
+      st.order.forEach(function (id) {
+        var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
+        if (q.x) return;
+        if (a == null) { x.k++; return; }
+        if (isR(q, a)) { x.c++; if (W[q.id]) { var nw = SRS.right(W[q.id]); if (nw) W[q.id] = nw; else delete W[q.id]; } }
+        else { x.w++; W[q.id] = SRS.wrong(W[q.id], T.id); }
+      });
+      sv('upsc-wrong', W); sv('upsc-stats', S);
+      sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });
+    } catch (e) {}
+  }
+  // Papers that mix subjects (previous papers, mocks) are reported by subject; single-subject tests by topic.
+  var SUB_HI = { 'Polity': 'राजव्यवस्था', 'History': 'इतिहास', 'Art & Culture': 'कला एवं संस्कृति', 'Geography': 'भूगोल', 'Economy': 'अर्थव्यवस्था', 'Environment': 'पर्यावरण', 'Science & Technology': 'विज्ञान एवं प्रौद्योगिकी', 'Security & Defence': 'सुरक्षा एवं रक्षा', 'Society & Social Justice': 'समाज एवं सामाजिक न्याय', 'Current Affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT' };
+  function YR(q) { return q.y ? ' · UPSC ' + q.y : ''; }   // year of a real question shown outside its paper
+  function grp(q) { return q.s || q.t; }
+  function grpHi(q) { return q.s ? SUB_HI[q.s] : q.h && q.h.t; }
+  function score() {
+    var c = 0, w = 0, k = 0, dr = 0, by = {}, byHi = {};
+    st.order.forEach(function (id) {
+      if (T.questions[id].x) { dr++; return; }
+      var q = T.questions[id], a = st.ans[id], g = grp(q), t = by[g] || (by[g] = { n: 0, c: 0, w: 0, k: 0 });
+      byHi[g] = grpHi(q) || byHi[g];
+      t.n++;
+      if (a == null) { k++; t.k++; } else if (isR(q, a)) { c++; t.c++; } else { w++; t.w++; }
+    });
+    var pen = st.neg ? PEN() : 0;
+    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * MK() - w * pen), max: r2((st.order.length - dr) * MK()), neg: r2(w * pen), dr: dr };
+  }
+
+  /* ---------- results ---------- */
+  function results(r, f) {
+    setView('results'); lastR = r; lastF = f || 'all';
+    var n = st.order.length, att = r.c + r.w;
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + lb('result') + ': ' + bi(T.title, T.title_hi) + '</h1>' +
+      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + r2(r.c * MK()) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
+      (r.dr ? '<p class="small muted">' + r.dr + ' × ' + lb('drop') + '</p>' : '') + '<p class="small muted">' + lb(T.qual ? 'qualcut' : 'cut') + '</p>' +
+      '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
+      Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
+      '</table><div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
+      '<div class="card" style="margin-top:16px"><h2>' + lb('ae') + '</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
+    app.innerHTML = h;
+    wireLang(app);
+    document.getElementById('again').onclick = home;
+    var rd = document.getElementById('redo');
+    if (rd) rd.onclick = function () {
+      var ids = st.order.filter(function (id) { return !T.questions[id].x && !isR(T.questions[id], st.ans[id]); });
+      st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * ((T.minutes || 120) * 60 / Math.max(1, T.questions.length))), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var F = [['all', lb('allf') + ' (' + n + ')'], ['wrong', lb('wrong') + ' (' + r.w + ')'], ['skip', lb('na') + ' (' + r.k + ')'], ['right', lb('correct') + ' (' + r.c + ')'], ['mk', lb('marked') + ' (' + Object.keys(st.mk).length + ')']];
+    var fl = document.getElementById('flt');
+    fl.innerHTML = F.map(function (x) { return '<button data-f="' + x[0] + '"' + (x[0] === lastF ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('');
+    fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
+    review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
+  }
+  // q.b is a second option that UPSC also accepted as correct (rare; written "ANS: c/d")
+  function isR(q, k) { return k != null && (k === q.a || k === q.b); }
+  function ansL(q) { return '(' + L[q.a] + ')' + (q.b != null ? ' / (' + L[q.b] + ')' : ''); }
+  function explain(q, chosen) {
+    var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
+    var h = '<div class="expl">';
+    if (q.x) h += '<b>' + lb('drop') + '</b>\n' + bi(q.ex, hiEx, true);
+    else if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(q.o[q.a])) + '</b>\n' + esc(q.ex);
+    if (!q.x && LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(hiOpt)) + '</b>\n' + esc(hiEx) + '</div>';
+    h += '</div>';
+    if (q.w && q.w.length) {
+      h += '<div class="why"><div class="whyh">' + lb('why') + '</div>';
+      q.w.forEach(function (w, k) {
+        if (!w) return;
+        var tag = (q.x ? '' : isR(q, k) ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
+        h += '<div class="' + (isR(q, k) ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
+      });
+      h += '</div>';
+    }
+    return h;
+  }
+  function review(f) {
+    var out = '';
+    st.order.forEach(function (id, i) {
+      var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
+      if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
+      var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+      q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
+    });
+    var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
+  }
+
+  window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('upsc-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };
+})();
+</script><script>UPSC.start(window.TEST);</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>

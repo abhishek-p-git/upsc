@@ -1,0 +1,333 @@
+# id: csat-drill-09
+# title: CSAT Drill 09: Clocks, Calendars, Geometry and Mensuration
+# subject: CSAT
+# desc: 25 questions on clock angles, days and dates, cubes, areas, tiles and paths.
+# minutes: 35
+# mark: 2.5
+# neg: 0.3333
+
+T: Geometry and Mensuration
+Q: If each side of a square is increased by 30%, by what percentage does its area increase?
+a) 69%
+b) 74%
+c) 79%
+d) 89%
+ANS: a
+EXP: Take the side as 100. The new side is 130.
+Area changes from 10000 to 16900: an increase of 69%.
+a= Correct: 69%.
+b= Wrong: the working gives 69%.
+c= Wrong: the working gives 69%.
+d= Wrong: the percentages cannot be multiplied like this.
+
+Q: A rectangular park is 50 m long and 30 m wide. A path 3 m wide runs all around it on the inside. What is the area of the path?
+a) 444 sq m
+b) 462 sq m
+c) 480 sq m
+d) 1500 sq m
+ANS: a
+EXP: Park: 50 × 30 = 1500. Inner rectangle: 44 × 24 = 1056.
+Path = 1500 − 1056 = 444 square metres.
+a= Correct: 444 sq m.
+b= Wrong: the working gives 444 sq m.
+c= Wrong: the corners were counted wrongly.
+d= Wrong: this is the area of the park.
+
+Q: A wire in the shape of a square of side 24 cm is opened and bent again into a rectangle 28 cm long. By how much does the enclosed area fall?
+a) 0 sq cm
+b) 4 sq cm
+c) 16 sq cm
+d) 560 sq cm
+ANS: c
+EXP: Wire = 4 × 24 = 96 cm. The breadth of the rectangle = 48 − 28 = 20 cm.
+Areas: 576 and 28 × 20 = 560. The fall is 16 square cm.
+a= Wrong: the length of the wire stays the same, but the area does not.
+b= Wrong: the working gives 16 sq cm.
+c= Correct: 16 sq cm.
+d= Wrong: this is the new area, not the fall.
+
+Q: A cube is painted on all its faces and then cut into 27 equal small cubes. How many of the small cubes have exactly one painted face?
+a) 1
+b) 2
+c) 6
+d) 8
+ANS: c
+EXP: 27 = 3³, so each edge has 3 small cubes.
+One painted face: the inner part of each face, 6 × (3 − 2)² = 6.
+a= Wrong: these have no painted face.
+b= Wrong: the working gives 6.
+c= Correct: 6.
+d= Wrong: these are the corners, with three painted faces.
+
+Q: How many different triangles have sides of whole-number lengths and a perimeter of 9 cm?
+a) 2
+b) 3
+c) 4
+d) 7
+ANS: b
+EXP: The longest side must be less than half the perimeter, so it is at most 4 cm.
+The triangles are (1, 4, 4), (2, 3, 4) and (3, 3, 3): 3 in all.
+a= Wrong: the working gives 3.
+b= Correct: 3.
+c= Wrong: the working gives 3.
+d= Wrong: in some of these the two shorter sides do not add up to more than the longest.
+
+Q: What is the smallest number of straight cuts needed to cut a solid cube into 80 identical pieces? (The pieces are not moved between cuts.)
+a) 10
+b) 11
+c) 13
+d) 79
+ANS: a
+EXP: Make cuts in three directions. 80 = 4 × 4 × 5, with the three numbers as close as possible.
+Cuts = 3 + 3 + 4 = 10.
+a= Correct: 10.
+b= Wrong: the working gives 10.
+c= Wrong: n pieces along a side need n − 1 cuts.
+d= Wrong: one cut can pass through many pieces at once.
+
+Q: Two poles, 5 m and 11 m high, stand upright on level ground 8 m apart. What is the distance between their tops?
+a) 6 m
+b) 10 m
+c) 11 m
+d) 14 m
+ANS: b
+EXP: The difference in height is 6 m and the gap is 8 m. They make a right angle.
+Distance² = 6² + 8² = 100 = 10². Distance = 10 m.
+a= Wrong: this is only the difference in height.
+b= Correct: 10 m.
+c= Wrong: the working gives 10 m.
+d= Wrong: the two lengths cannot simply be added.
+
+Q: Poles are to be put up along the boundary of a rectangular field 90 m long and 60 m wide, 5 m apart, with one at each corner. How many poles are needed?
+a) 30
+b) 56
+c) 58
+d) 60
+ANS: d
+EXP: Boundary = 2 × (90 + 60) = 300 m.
+Poles on a closed boundary = 300 ÷ 5 = 60.
+a= Wrong: only half of the boundary was used.
+b= Wrong: the corner poles were left out.
+c= Wrong: the working gives 60.
+d= Correct: 60.
+
+Q: A tank with a rectangular base 50 cm by 40 cm is partly filled with water. A solid cube of side 20 cm is put into it and sinks completely. No water spills. By how much does the water level rise?
+a) 1 cm
+b) 2 cm
+c) 3 cm
+d) 4 cm
+ANS: d
+EXP: Volume of the cube = 20³ = 8000 cubic cm. The same volume of water is pushed up.
+Rise = 8000 ÷ (50 × 40) = 4 cm.
+a= Wrong: the working gives 4 cm.
+b= Wrong: the working gives 4 cm.
+c= Wrong: the working gives 4 cm.
+d= Correct: 4 cm.
+
+Q: A metal cube of side 20 cm is melted and made into small cubes of side 4 cm. How many small cubes are made, if no metal is lost?
+a) 5
+b) 15
+c) 25
+d) 125
+ANS: d
+EXP: Along each side there are 20 ÷ 4 = 5 small cubes.
+Number = 5³ = 125.
+a= Wrong: this is the number along one side.
+b= Wrong: the three numbers must be multiplied.
+c= Wrong: this is the number on one face.
+d= Correct: 125.
+
+Q: A large rectangle is divided into 3 rows and 4 columns of equal small squares. How many rectangles (squares included) of all sizes are there in the figure?
+a) 12
+b) 60
+c) 62
+d) 64
+ANS: b
+EXP: A rectangle is fixed by 2 of the 4 horizontal lines and 2 of the 5 vertical lines.
+C(4, 2) × C(5, 2) = 6 × 10 = 60.
+a= Wrong: only the small squares were counted.
+b= Correct: 60.
+c= Wrong: the working gives 60.
+d= Wrong: the working gives 60.
+
+Q: A floor is 400 cm long and 250 cm wide. It is to be covered with equal square tiles, without cutting any tile. What is the smallest number of tiles needed?
+a) 13
+b) 30
+c) 40
+d) 50
+ANS: c
+EXP: For the fewest tiles, the tile must be as large as possible: its side is the HCF of 400 and 250, which is 50 cm.
+Tiles = 8 × 5 = 40.
+a= Wrong: the numbers along the two sides must be multiplied.
+b= Wrong: the working gives 40.
+c= Correct: 40.
+d= Wrong: this is the side of the tile in centimetres.
+
+Q: How many different triangles have sides of whole-number lengths and a perimeter of 12 cm?
+a) 3
+b) 4
+c) 5
+d) 12
+ANS: a
+EXP: The longest side must be less than half the perimeter, so it is at most 5 cm.
+The triangles are (2, 5, 5), (3, 4, 5) and (4, 4, 4): 3 in all.
+a= Correct: 3.
+b= Wrong: the working gives 3.
+c= Wrong: the working gives 3.
+d= Wrong: in some of these the two shorter sides do not add up to more than the longest.
+
+Q: A floor is 360 cm long and 320 cm wide. It is to be covered with equal square tiles, without cutting any tile. What is the smallest number of tiles needed?
+a) 17
+b) 40
+c) 64
+d) 72
+ANS: d
+EXP: For the fewest tiles, the tile must be as large as possible: its side is the HCF of 360 and 320, which is 40 cm.
+Tiles = 9 × 8 = 72.
+a= Wrong: the numbers along the two sides must be multiplied.
+b= Wrong: this is the side of the tile in centimetres.
+c= Wrong: the working gives 72.
+d= Correct: 72.
+
+Q: Poles are to be put up along the boundary of a rectangular field 100 m long and 40 m wide, 5 m apart, with one at each corner. How many poles are needed?
+a) 52
+b) 56
+c) 57
+d) 60
+ANS: b
+EXP: Boundary = 2 × (100 + 40) = 280 m.
+Poles on a closed boundary = 280 ÷ 5 = 56.
+a= Wrong: the corner poles were left out.
+b= Correct: 56.
+c= Wrong: on a closed boundary the last pole is the first one, so 1 is not added.
+d= Wrong: the corner poles were counted twice.
+
+Q: A large square is divided into 5 rows and 5 columns of equal small squares. How many squares of all sizes are there in the figure?
+a) 25
+b) 26
+c) 55
+d) 57
+ANS: c
+EXP: Squares of side 1, 2, 3, …: 25 + 16 + 9 + 4 + 1 = 55.
+a= Wrong: only the small squares were counted.
+b= Wrong: squares and rectangles of middle sizes were left out.
+c= Correct: 55.
+d= Wrong: the working gives 55.
+
+T: Clocks and Calendars
+Q: If today is Sunday, what day will it be 143 days from now?
+a) Wednesday
+b) Friday
+c) Thursday
+d) Tuesday
+ANS: a
+EXP: Days repeat every 7. 143 = 7 × 20 + 3.
+So count 3 days on from Sunday: Wednesday.
+a= Correct: Wednesday.
+b= Wrong: the working gives Wednesday.
+c= Wrong: the days were counted in the wrong direction.
+d= Wrong: the working gives Wednesday.
+
+Q: 13 September 2026 is a Sunday. What day of the week is 8 March 2027?
+a) Friday
+b) Tuesday
+c) Monday
+d) Wednesday
+ANS: c
+EXP: From 13 September 2026 to 8 March 2027 is 176 days = 7 × 25 + 1.
+Count 1 day on from Sunday: Monday.
+a= Wrong: check the number of days in each month in between.
+b= Wrong: check the number of days in each month in between.
+c= Correct: Monday.
+d= Wrong: check the number of days in each month in between.
+
+Q: Which is the next year that will have the same calendar as 2025 (the same day of the week on every date)?
+a) 2030
+b) 2031
+c) 2032
+d) 2042
+ANS: b
+EXP: A normal year moves the calendar by 1 day and a leap year by 2 days. Add these from 2025 until the total is a multiple of 7 and the new year is also not a leap year.
+From 2025 to 2030: 1 + 1 + 1 + 2 + 1 + 1 = 7. So the answer is 2031.
+a= Wrong: the days of the week do not match.
+b= Correct: 2031.
+c= Wrong: leap years add one more odd day.
+d= Wrong: it has the same calendar, but it is not the next such year.
+
+Q: A wall clock without numbers is seen in a mirror and appears to show 6:45. What is the real time?
+a) 5:15
+b) 4:15
+c) 6:15
+d) 12:45
+ANS: a
+EXP: The real time and the mirror time add up to 12 hours (11:60).
+11:60 − 6:45 = 5:15.
+a= Correct: 5:15.
+b= Wrong: the hour is one too few.
+c= Wrong: the hour is one too many.
+d= Wrong: this is the clock turned upside down, not a mirror image.
+
+Q: A clock loses 4 minutes every hour. It is set right at 8:00 a.m. What time will it show after 24 hours of true time?
+a) 8:00
+b) 6:28
+c) 9:36
+d) 6:24
+ANS: d
+EXP: In 24 hours it loses 4 × 24 = 96 minutes = 1 hour 36 minutes.
+The true time is 8:00, so the clock shows 6:24.
+a= Wrong: this is the true time.
+b= Wrong: the working gives 6:24.
+c= Wrong: the clock loses time, so the change is in the other direction.
+d= Correct: 6:24.
+
+Q: How many times are the hour hand and the minute hand of a clock in a straight line, pointing in opposite directions, between 2:00 a.m. and 8:00 a.m. on the same day?
+a) 3
+b) 4
+c) 5
+d) 6
+ANS: c
+EXP: This happens every 12/11 hours, that is about 65 minutes 27 seconds.
+In this period the times are close to 2:43, 3:49, 4:54, 6:00, 7:05: 5 times.
+a= Wrong: the working gives 5.
+b= Wrong: the working gives 5.
+c= Correct: 5.
+d= Wrong: it does not happen once in every clock hour; the gap is a little over 65 minutes.
+
+Q: What is the smaller angle between the hour hand and the minute hand when a clock shows 4:05?
+a) 90°
+b) 92.5°
+c) 97.5°
+d) 267.5°
+ANS: b
+EXP: Hour hand: 30° × 4 + 1/2° × 5 = 122.5°. Minute hand: 6° × 5 = 30°.
+The gap is 92.5°.
+a= Wrong: the hour hand also moves between 4 and 5.
+b= Correct: 92.5°.
+c= Wrong: the working gives 92.5°.
+d= Wrong: this is the larger angle.
+
+Q: A month of 30 days begins on a Thursday. Which days of the week will come five times in that month?
+a) Thursday and Friday
+b) Wednesday and Thursday
+c) Friday and Saturday
+d) Saturday and Sunday
+ANS: a
+EXP: 28 days hold each day exactly four times. The 2 extra days are the first 2 of the month again.
+So Thursday and Friday come five times.
+a= Correct: Thursday and Friday.
+b= Wrong: the extra days are the first ones of the month.
+c= Wrong: the extra days are the first ones of the month.
+d= Wrong: the extra days are the first ones of the month.
+
+Q: Which is the next year that will have the same calendar as 2031 (the same day of the week on every date)?
+a) 2035
+b) 2036
+c) 2038
+d) 2042
+ANS: d
+EXP: A normal year moves the calendar by 1 day and a leap year by 2 days. Add these from 2031 until the total is a multiple of 7 and the new year is also not a leap year.
+From 2031 to 2041: 1 + 2 + 1 + 1 + 1 + 2 + 1 + 1 + 1 + 2 + 1 = 14. So the answer is 2042.
+a= Wrong: the days of the week do not match.
+b= Wrong: the days of the week do not match.
+c= Wrong: leap years add one more odd day.
+d= Correct: 2042.

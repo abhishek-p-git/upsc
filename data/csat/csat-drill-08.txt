@@ -1,0 +1,349 @@
+# id: csat-drill-08
+# title: CSAT Drill 08: Logical Reasoning, Family Relations and Directions
+# subject: CSAT
+# desc: 25 questions on seating, schedules, true and false statements, conclusions, relations and directions.
+# minutes: 38
+# mark: 2.5
+# neg: 0.3333
+
+T: Blood Relations
+Q: A woman introduces a man and says, "His mother is the only daughter of my mother." How is the woman related to the man?
+a) Aunt
+b) Sister
+c) Mother
+d) Grandmother
+ANS: c
+EXP: The only daughter of the woman's mother is the woman herself.
+So the man's mother is the woman.
+a= Wrong: her mother has no other daughter.
+b= Wrong: "the only daughter of my mother" is the woman herself.
+c= Correct: Mother.
+d= Wrong: the woman's own mother is the grandmother.
+
+Q: F is the sister of D. D is the brother of E. E is the wife of H. How is F related to H?
+a) Sister-in-law
+b) Sister
+c) Niece
+d) Brother-in-law
+ANS: a
+EXP: Join the links one by one: F is the sister of E; so F is the sister-in-law of H.
+Answer: sister-in-law.
+a= Correct: Sister-in-law.
+b= Wrong: the steps do not lead to this relation.
+c= Wrong: the steps do not lead to this relation.
+d= Wrong: F is female.
+
+Q: In a code, P × Q means P is the wife of Q; P + Q means P is the father of Q; P − Q means P is the mother of Q; P ÷ Q means P is the husband of Q. What does A − B × C mean about A?
+a) Mother
+b) Daughter-in-law
+c) Father-in-law
+d) Mother-in-law
+ANS: d
+EXP: A is the mother of B, and B is the wife of C.
+So A is the mother-in-law of C.
+a= Wrong: the symbols do not lead to this relation.
+b= Wrong: this is the relation the other way round.
+c= Wrong: A is female.
+d= Correct: Mother-in-law.
+
+Q: In a family, each son has as many brothers as sisters. Each daughter has twice as many brothers as sisters. How many children are there in the family?
+a) 3
+b) 4
+c) 7
+d) 8
+ANS: c
+EXP: Let there be b sons and g daughters. A son has b − 1 brothers and g sisters: b − 1 = g.
+A daughter has b brothers and g − 1 sisters: b = 2(g − 1).
+So g = 3, b = 4, and there are 7 children.
+a= Wrong: this is the number of daughters.
+b= Wrong: this is the number of sons.
+c= Correct: 7.
+d= Wrong: the working gives 7.
+
+T: Logical Reasoning
+Q: A snail is at the bottom of a well 22 m deep. Each day it climbs 5 m and each night it slips back 2 m. On which day will it reach the top?
+a) Day 5
+b) Day 6
+c) Day 7
+d) Day 8
+ANS: c
+EXP: In one day and night it gains 5 − 2 = 3 m. It gets out on the day it starts at 17 m or higher.
+After 6 days and nights it is at 18 m. On day 7 it needs only 4 m more, so it gets out.
+a= Wrong: the slipping at night was left out.
+b= Wrong: the working gives Day 7.
+c= Correct: Day 7.
+d= Wrong: on the last day the snail reaches the top and does not slip back.
+
+Q: A bag has 7 red, 4 blue and 10 green balls. Balls are taken out one by one without looking. What is the smallest number of balls that must be taken out to be sure of getting at least one ball of each colour?
+a) 18
+b) 19
+c) 20
+d) 21
+ANS: a
+EXP: To be sure, plan for the worst luck. The worst case is to take all the balls of the two larger groups first: 10 + 7 = 17. The next ball must be of the third colour.
+Answer: 18.
+a= Correct: 18.
+b= Wrong: the working gives 18.
+c= Wrong: the working gives 18.
+d= Wrong: the working gives 18.
+
+Q: A coin is in one of three boxes, A, B and C. The labels on them read:
+Box A: "The coin is not in box B."
+Box B: "The coin is not in box A."
+Box C: "The coin is not in box B."
+Exactly two of the three labels are true. Where is the coin?
+a) Box C
+b) Box A
+c) Box B
+d) It cannot be decided
+ANS: b
+EXP: Test each box and count the true labels: A: 2; B: 1; C: 3.
+Only box A gives exactly 2.
+a= Wrong: then 3 labels would be true.
+b= Correct: Box A.
+c= Wrong: then 1 label would be true.
+d= Wrong: only box A fits.
+
+Q: In a row of 33 students, P is 7th from the left end and Q is 9th from the right end. How many students are between P and Q?
+a) 14
+b) 15
+c) 16
+d) 17
+ANS: d
+EXP: Counted from the left, Q is in place 33 − 9 + 1 = 25. Between places 7 and 25 there are 25 − 7 − 1 = 17 students.
+a= Wrong: the working gives 17.
+b= Wrong: the working gives 17.
+c= Wrong: one student too few was counted.
+d= Correct: 17.
+
+Q: Two statements are given, followed by two conclusions. Take the statements as true, even if they do not match known facts. (Each group has at least one person.)
+Statements: No lawyer is a dancer. All dancers are teachers.
+Conclusion I: Some teachers are not lawyers.
+Conclusion II: Some dancers are not lawyers.
+Which of the conclusions follow(s) from the statements?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: c
+EXP: Conclusion I follows: it holds in every case that fits the two statements.
+Conclusion II follows: it holds in every case that fits the two statements.
+a= Wrong: I follows; II follows.
+b= Wrong: I follows; II follows.
+c= Correct: I follows; II follows.
+d= Wrong: I follows; II follows.
+
+Q: P, Q and R are a lawyer, a doctor and a teacher, not necessarily in that order. They live in Pune, Chennai and Mumbai, one in each city. The person who is a doctor lives in Pune. The person who is a lawyer lives in Chennai. P is not a lawyer. P is not a doctor. R does not live in Pune. Who is a doctor?
+a) R
+b) It cannot be decided
+c) P
+d) Q
+ANS: d
+EXP: Make a small table and cross out what the clues rule out. Only this fits: P: teacher, Mumbai; Q: doctor, Pune; R: lawyer, Chennai.
+a= Wrong: this does not fit all the clues.
+b= Wrong: the clues fix one arrangement.
+c= Wrong: this does not fit all the clues.
+d= Correct: Q.
+
+Q: Six persons P, Q, R, S, T and U sit around a round table, evenly spaced and facing the centre. T is second to the left of U. P is second to the right of R. U is second to the left of S. Q sits opposite T. Who is just to the right of P?
+a) S
+b) U
+c) T
+d) R
+ANS: b
+EXP: Facing the centre, the next person to the right is found by going anticlockwise.
+Starting from P and moving to the right each time, the order is P, U, Q, S, R, T. The answer is U.
+a= Wrong: the order round the table does not allow this.
+b= Correct: U.
+c= Wrong: the order round the table does not allow this.
+d= Wrong: the order round the table does not allow this.
+
+Q: Lectures on Physics, History, Economics, Geography and Mathematics are held from Monday to Friday, one each day. There are exactly 3 lectures between Physics and Geography. There are exactly 2 lectures between Geography and Mathematics. History is on the day just before Mathematics. Which lecture is held on Wednesday?
+a) History
+b) Economics
+c) Physics
+d) Geography
+ANS: a
+EXP: The only order that fits, from Monday to Friday, is Geography, Economics, History, Mathematics, Physics.
+a= Correct: History.
+b= Wrong: Economics is on Tuesday.
+c= Wrong: Physics is on Friday.
+d= Wrong: Geography is on Monday.
+
+Q: The following rule is always true: "If the train is on time, the guard blows the whistle twice."
+Which one of the following conclusions is certainly correct?
+a) The guard blew the whistle twice, so the train is on time.
+b) Nothing can be concluded for certain.
+c) The guard did not blow the whistle twice, so the train is not on time.
+d) The train is not on time, so the guard did not blow the whistle twice.
+ANS: c
+EXP: The rule has the form "if A, then B". Whenever A happens, B must happen. So if B has not happened, A cannot have happened.
+Nothing certain follows from "B happened" or from "A did not happen".
+a= Wrong: the second part can also happen for some other reason.
+b= Wrong: one conclusion does follow for certain.
+c= Correct: The guard did not blow the whistle twice, so the train is not on time.
+d= Wrong: the rule does not say what happens when the first part is not true.
+
+Q: There are 8 coins that look alike. One of them is heavier than the others, which all weigh the same. Using only a two-pan balance without weights, what is the smallest number of weighings that is always enough to find the heavier coin?
+a) 1
+b) 2
+c) 3
+d) 4
+ANS: b
+EXP: In each weighing, keep three groups: left pan, right pan and aside. The result shows which group has the heavy coin.
+So k weighings can handle up to 3ᵏ coins. 3 < 8 ≤ 9, so 2 weighings are needed.
+a= Wrong: 1 weighing can handle only 3 coins.
+b= Correct: 2.
+c= Wrong: each weighing can sort the coins into three groups, not two.
+d= Wrong: the working gives 2.
+
+Q: P, Q, R, S and T live on five different floors of a building. The lowest floor is floor 1 and the highest is floor 5. Q lives on floor 3. R does not live on floor 5. R lives above T. Exactly 2 persons live between T and S. S lives above P. Who lives on floor 1?
+a) R
+b) T
+c) P
+d) Q
+ANS: c
+EXP: Only one arrangement fits all the clues. From floor 1 up to floor 5: P, T, Q, R, S.
+So floor 1 has P.
+a= Wrong: R lives on floor 4.
+b= Wrong: T lives on floor 2.
+c= Correct: P.
+d= Wrong: Q lives on floor 3.
+
+Q: P, Q, R, S, T and U sit in a row facing north. P is third to the left of R. Q is at one end. P sits between U and Q, next to both. S is at one end. Who is just to the right of P?
+a) U
+b) T
+c) S
+d) R
+ANS: a
+EXP: Place the fixed clues first. The only order that fits, from left to right, is Q, P, U, T, R, S.
+The answer is U.
+a= Correct: U.
+b= Wrong: T is number 4 from the left.
+c= Wrong: S is number 6 from the left.
+d= Wrong: R is number 5 from the left.
+
+Q: One of S, P and R took a book.
+S says: "R took the book."
+P says: "R did not take the book."
+R says: "I took the book."
+Exactly one of the statements is false. Who took the book?
+a) R
+b) S
+c) It cannot be decided
+d) P
+ANS: a
+EXP: Suppose each person in turn took the book and count the true statements: S: 1; P: 1; R: 2.
+Only R gives exactly 2 true statements.
+a= Correct: R.
+b= Wrong: if S had taken it, 1 of the statements would be true.
+c= Wrong: only the case of R fits.
+d= Wrong: if P had taken it, 1 of the statements would be true.
+
+Q: In a group of 62 persons, 35 like tea, 25 like coffee and 10 like neither. How many like both?
+a) 6
+b) 8
+c) 44
+d) 52
+ANS: b
+EXP: At least one: 62 − 10 = 52. Both = 35 + 25 − 52 = 8.
+a= Wrong: the working gives 8.
+b= Correct: 8.
+c= Wrong: this is the number who like exactly one.
+d= Wrong: this is the number who like at least one.
+
+Q: A bag has 6 red, 9 blue and 10 green balls. Balls are taken out one by one without looking. What is the smallest number of balls that must be taken out to be sure of getting at least one red ball?
+a) 19
+b) 20
+c) 21
+d) 23
+ANS: b
+EXP: To be sure, plan for the worst luck. The worst case is to take all the other balls first: 25 − 6 = 19. The next ball must be red.
+Answer: 20.
+a= Wrong: these could all be of the other colours.
+b= Correct: 20.
+c= Wrong: the working gives 20.
+d= Wrong: the working gives 20.
+
+Q: In a row of students, P is 13th from the left end and Q is 8th from the right end. When they change places, P becomes 19th from the left end. How many students are in the row?
+a) 21
+b) 26
+c) 27
+d) 28
+ANS: b
+EXP: P now stands where Q was. This place is 19th from the left and 8th from the right.
+Total = 19 + 8 − 1 = 26.
+a= Wrong: this uses the old place of P.
+b= Correct: 26.
+c= Wrong: the place where P now stands was counted twice.
+d= Wrong: the working gives 26.
+
+Q: A snail is at the bottom of a well 22 m deep. Each day it climbs 5 m and each night it slips back 3 m. On which day will it reach the top?
+a) Day 5
+b) Day 8
+c) Day 9
+d) Day 10
+ANS: d
+EXP: In one day and night it gains 5 − 3 = 2 m. It gets out on the day it starts at 17 m or higher.
+After 9 days and nights it is at 18 m. On day 10 it needs only 4 m more, so it gets out.
+a= Wrong: the slipping at night was left out.
+b= Wrong: the working gives Day 10.
+c= Wrong: the working gives Day 10.
+d= Correct: Day 10.
+
+Q: A coin is in one of three boxes, A, B and C. The labels on them read:
+Box A: "The coin is not in this box."
+Box B: "The coin is not in box C."
+Box C: "The coin is not in box A."
+Only one of the three labels is true. Where is the coin?
+a) Box A
+b) Box B
+c) It cannot be decided
+d) Box C
+ANS: a
+EXP: Test each box and count the true labels: A: 1; B: 3; C: 2.
+Only box A gives exactly 1.
+a= Correct: Box A.
+b= Wrong: then 3 labels would be true.
+c= Wrong: only box A fits.
+d= Wrong: then 2 labels would be true.
+
+T: Direction Sense
+Q: B is 11 km south of A. C is 4 km west of B. D is 9 km south of C. In which direction is A from D?
+a) North-East
+b) South-East
+c) North-West
+d) South-West
+ANS: a
+EXP: From A to D the net movement is 4 km west and 20 km south, so D is south-west of A.
+A is therefore north-east of D.
+a= Correct: North-East.
+b= Wrong: the working gives North-East.
+c= Wrong: the working gives North-East.
+d= Wrong: this is the direction of D from A.
+
+Q: A person facing south-east turns 270° anticlockwise, then 45° clockwise and then 45° anticlockwise. Which direction is the person facing now?
+a) North-East
+b) West
+c) North-West
+d) South-West
+ANS: d
+EXP: Add clockwise turns and take away anticlockwise turns: − 270 + 45 − 45 = −270°.
+That is 270° anticlockwise from south-east: south-west.
+a= Wrong: the turns were taken in the opposite sense.
+b= Wrong: the working gives South-West.
+c= Wrong: the working gives South-West.
+d= Correct: South-West.
+
+Q: A person walks 90 m towards the east, turns left and walks 120 m, and then turns left again and walks 40 m. How far is the person from the starting point now?
+a) 100 m
+b) 110 m
+c) 120 m
+d) 130 m
+ANS: d
+EXP: The first and third walks are in opposite directions: 90 − 40 = 50 m east. The second is 120 m north.
+They make a right angle: distance = √(50² + 120²) = 130 m.
+a= Wrong: the working gives 130 m.
+b= Wrong: the working gives 130 m.
+c= Wrong: the working gives 130 m.
+d= Correct: 130 m.

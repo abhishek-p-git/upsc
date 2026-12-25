@@ -1,0 +1,375 @@
+# id: csat-drill-10
+# title: CSAT Drill 10: Counting, Probability and Data Interpretation
+# subject: CSAT
+# desc: 25 questions on arrangements, teams, routes, chance, tables and pie charts.
+# minutes: 35
+# mark: 2.5
+# neg: 0.3333
+
+T: Counting and Probability
+Q: A person must walk 3 blocks east and 5 blocks north to reach the office, always moving east or north. How many different routes are possible?
+a) 56
+b) 62
+c) 64
+d) 112
+ANS: a
+EXP: Every route has 8 steps, of which 3 are to the east.
+Routes = C(8, 3) = 56.
+a= Correct: 56.
+b= Wrong: the working gives 56.
+c= Wrong: the working gives 56.
+d= Wrong: this allows any number of steps in each direction.
+
+Q: There are 12 points in a plane. 5 of them lie on one straight line, and no other three points lie on a line. How many different triangles can be formed by joining these points?
+a) 201
+b) 207
+c) 210
+d) 220
+ANS: c
+EXP: All choices of 3 points: C(12, 3) = 220. The 5 points on a line give no triangle: C(5, 3) = 10.
+Triangles = 220 − 10 = 210.
+a= Wrong: the working gives 210.
+b= Wrong: the working gives 210.
+c= Correct: 210.
+d= Wrong: the 5 points on one line were treated like the others.
+
+Q: In how many ways can ₹80 be paid using only ₹10, ₹20 and ₹50 notes? (All three kinds need not be used.)
+a) 5
+b) 7
+c) 8
+d) 9
+ANS: b
+EXP: Fix the number of ₹50 notes, then count the choices of ₹20 notes; ₹10 notes fill the rest.
+0 notes of ₹50: 5 ways; 1 note of ₹50: 2 ways. Total = 7.
+a= Wrong: ways that use a ₹50 note were left out.
+b= Correct: 7.
+c= Wrong: the working gives 7.
+d= Wrong: the working gives 7.
+
+Q: A bag has 3 red and 5 green balls. Two balls are taken out together. What is the probability that they are of different colours?
+a) 3/28
+b) 1/3
+c) 13/28
+d) 15/28
+ANS: d
+EXP: Ways to take 2 balls from 8: 28.
+One red and one green: 3 × 5 = 15. Probability = 15/28.
+a= Wrong: this is only for two red balls.
+b= Wrong: the cases are not equally likely.
+c= Wrong: this is the probability of the opposite.
+d= Correct: 15/28.
+
+Q: 25 teams play in a league. Each team plays every other team twice. How many matches are played in all?
+a) 300
+b) 600
+c) 625
+d) 1200
+ANS: b
+EXP: Pairs of teams = 25 × 24 ÷ 2 = 300. Each pair plays 2 matches.
+Total = 600.
+a= Wrong: this is for one match between each pair.
+b= Correct: 600.
+c= Wrong: a team does not play itself.
+d= Wrong: each match was counted twice.
+
+Q: In how many ways can a team of 3 be chosen from 6 men and 5 women, if it must have at least one woman?
+a) 145
+b) 155
+c) 165
+d) 225
+ANS: a
+EXP: All teams: C(11, 3) = 165. Teams with only men: C(6, 3) = 20.
+At least one woman = 165 − 20 = 145.
+a= Correct: 145.
+b= Wrong: the working gives 145.
+c= Wrong: teams with no woman were not removed.
+d= Wrong: teams with two or more women were counted more than once.
+
+Q: In how many ways can 5 people stand in a row if two particular people must always stand next to each other?
+a) 48
+b) 58
+c) 60
+d) 120
+ANS: a
+EXP: Treat the two people as one block: 4! = 24 orders, and the two can change places: × 2 = 48.
+a= Correct: 48.
+b= Wrong: the working gives 48.
+c= Wrong: the two cases are not equal in number.
+d= Wrong: the condition was not used.
+
+Q: How many three-digit numbers that are divisible by 5 can be formed from the digits 1, 2, 3, 4 and 5, if no digit is repeated?
+a) 6
+b) 9
+c) 12
+d) 60
+ANS: c
+EXP: Fix the last digit first. Last digit 5: 12 numbers.
+Total = 12.
+a= Wrong: the working gives 12.
+b= Wrong: the working gives 12.
+c= Correct: 12.
+d= Wrong: this counts all three-digit numbers, without the condition.
+
+Q: There are 3 roads from P to Q and 4 roads from Q to R. In how many ways can a person go from P to R through Q and come back to P through Q, without using any road twice?
+a) 12
+b) 24
+c) 66
+d) 72
+ANS: d
+EXP: Going: 3 × 4 = 12 ways. Coming back, one road less is free on each part: 3 × 2 = 6 ways.
+Total = 12 × 6 = 72.
+a= Wrong: this is only for going from P to R.
+b= Wrong: the ways of going and coming back must be multiplied.
+c= Wrong: the working gives 72.
+d= Correct: 72.
+
+Q: Three different numbers x, y and z are chosen from the first 7 natural numbers so that x > 2y > z. How many such triplets (x, y, z) are possible?
+a) 10
+b) 11
+c) 12
+d) 13
+ANS: a
+EXP: Start with the smallest z and work up. The triplets are (5, 2, 1), (5, 2, 3), (6, 2, 1), (6, 2, 3), (7, 2, 1), (7, 2, 3), (7, 3, 1), (7, 3, 2), (7, 3, 4) and (7, 3, 5).
+That is 10 in all.
+a= Correct: 10.
+b= Wrong: the working gives 10.
+c= Wrong: the working gives 10.
+d= Wrong: the working gives 10.
+
+Q: In how many different ways can the letters of the word GOOGLE be arranged?
+a) 90
+b) 180
+c) 360
+d) 720
+ANS: b
+EXP: GOOGLE has 6 letters, with G 2 times and O 2 times.
+Ways = 6! ÷ (2! × 2!) = 180.
+a= Wrong: the working gives 180.
+b= Correct: 180.
+c= Wrong: the repeats were not all taken into account.
+d= Wrong: the repeated letters were treated as different.
+
+Q: Two dice are thrown together. What is the probability that the sum of the two numbers is 7?
+a) 1/11
+b) 7/36
+c) 1/6
+d) 5/6
+ANS: c
+EXP: There are 6 × 6 = 36 equally likely pairs. The pairs are (1, 6), (2, 5), (3, 4), (4, 3), (5, 2) and (6, 1): 6.
+Probability = 6/36 = 1/6.
+a= Wrong: the sums are not all equally likely.
+b= Wrong: the working gives 1/6.
+c= Correct: 1/6.
+d= Wrong: this is the probability of the opposite.
+
+Q: In how many ways can a team of 3 be chosen from 5 men and 3 women, if it must have at least one woman?
+a) 30
+b) 31
+c) 46
+d) 56
+ANS: c
+EXP: All teams: C(8, 3) = 56. Teams with only men: C(5, 3) = 10.
+At least one woman = 56 − 10 = 46.
+a= Wrong: this counts teams with exactly one woman.
+b= Wrong: the working gives 46.
+c= Correct: 46.
+d= Wrong: teams with no woman were not removed.
+
+Q: Three different numbers x, y and z are chosen from the first 6 natural numbers so that x > y > 2z. How many such triplets (x, y, z) are possible?
+a) 6
+b) 7
+c) 8
+d) 9
+ANS: b
+EXP: Start with the smallest z and work up. The triplets are (4, 3, 1), (5, 3, 1), (5, 4, 1), (6, 3, 1), (6, 4, 1), (6, 5, 1) and (6, 5, 2).
+That is 7 in all.
+a= Wrong: the working gives 7.
+b= Correct: 7.
+c= Wrong: the working gives 7.
+d= Wrong: the working gives 7.
+
+Q: How many three-digit numbers that are even can be formed from the digits 1, 3, 4, 6 and 8, if no digit is repeated?
+a) 27
+b) 30
+c) 33
+d) 36
+ANS: d
+EXP: Fix the last digit first. Last digit 4: 12 numbers; last digit 6: 12 numbers; last digit 8: 12 numbers.
+Total = 12 + 12 + 12 = 36.
+a= Wrong: the working gives 36.
+b= Wrong: the working gives 36.
+c= Wrong: the working gives 36.
+d= Correct: 36.
+
+T: Data Interpretation
+Q: The marks of five students, each out of 100, are given in the order Hindi, Mathematics, Science.
+Student P: 56, 54, 84
+Student Q: 56, 80, 60
+Student R: 82, 82, 58
+Student S: 88, 40, 50
+Student T: 94, 90, 44
+If the weights of Hindi, Mathematics and Science are 2, 3 and 5, what is the weighted average of R?
+a) 70
+b) 71
+c) 72
+d) 74
+ANS: a
+EXP: 82 × 2 + 82 × 3 + 58 × 5 = 700. The weights add up to 10.
+Weighted average = 70.
+a= Correct: 70.
+b= Wrong: the working gives 70.
+c= Wrong: the working gives 70.
+d= Wrong: this gives equal weight to the subjects.
+
+Q: The production of three crops in a district, in thousand tonnes, was as follows (order: rice, wheat, maize).
+2021: 65, 85, 85
+2022: 25, 70, 60
+2023: 20, 80, 70
+2024: 35, 25, 70
+2025: 20, 70, 65
+In which year was the total production of the three crops the highest?
+a) 2024
+b) 2021
+c) 2022
+d) 2025
+ANS: b
+EXP: Totals: 2021: 235; 2022: 155; 2023: 170; 2024: 130; 2025: 155.
+The highest is in 2021.
+a= Wrong: the total was 130.
+b= Correct: 2021.
+c= Wrong: the total was 155.
+d= Wrong: the total was 155.
+
+Q: A family divides its monthly income as follows: food 35%, rent 20%, education 15%, transport 10%, savings 20%. If ₹8,000 goes to savings, how much goes to education?
+a) ₹2,000
+b) ₹4,000
+c) ₹6,000
+d) ₹40,000
+ANS: c
+EXP: 20% = ₹8,000, so 1% = ₹400.
+15% = ₹6,000.
+a= Wrong: the working gives ₹6,000.
+b= Wrong: the working gives ₹6,000.
+c= Correct: ₹6,000.
+d= Wrong: this is the whole income.
+
+Q: A family divides its monthly income as follows: food 30%, rent 25%, education 20%, transport 10%, savings 15%. If ₹12,500 goes to rent, how much goes to savings?
+a) ₹5,000
+b) ₹7,500
+c) ₹12,500
+d) ₹50,000
+ANS: b
+EXP: 25% = ₹12,500, so 1% = ₹500.
+15% = ₹7,500.
+a= Wrong: the working gives ₹7,500.
+b= Correct: ₹7,500.
+c= Wrong: this is the given amount.
+d= Wrong: this is the whole income.
+
+Q: The production of three crops in a district, in thousand tonnes, was as follows (order: maize, wheat, pulses).
+2021: 35, 85, 40
+2022: 50, 25, 35
+2023: 35, 55, 45
+2024: 30, 90, 40
+2025: 40, 85, 85
+In which year was the percentage increase in the production of maize over the previous year the highest?
+a) 2022
+b) 2024
+c) 2025
+d) 2023
+ANS: a
+EXP: Percentage change over the previous year: 2022: 42.9%; 2023: −30%; 2024: −14.3%; 2025: 33.3%.
+The highest is in 2022.
+a= Correct: 2022.
+b= Wrong: the change was −14.3%.
+c= Wrong: the change was 33.3%.
+d= Wrong: the change was −30%.
+
+Q: The marks of five students, each out of 100, are given in the order Hindi, Mathematics, Science.
+Student P: 94, 52, 80
+Student Q: 46, 40, 80
+Student R: 90, 76, 54
+Student S: 68, 76, 84
+Student T: 86, 88, 86
+If the weights of Hindi, Mathematics and Science are 2, 3 and 5, what is the weighted average of S?
+a) 76
+b) 77.4
+c) 78.4
+d) 79.4
+ANS: c
+EXP: 68 × 2 + 76 × 3 + 84 × 5 = 784. The weights add up to 10.
+Weighted average = 78.4.
+a= Wrong: this gives equal weight to the subjects.
+b= Wrong: the working gives 78.4.
+c= Correct: 78.4.
+d= Wrong: the working gives 78.4.
+
+Q: The production of three crops in a district, in thousand tonnes, was as follows (order: rice, pulses, maize).
+2021: 70, 85, 85
+2022: 35, 50, 40
+2023: 50, 40, 75
+2024: 55, 30, 35
+2025: 70, 25, 50
+In how many years was the production of maize greater than that of pulses?
+a) 0
+b) 1
+c) 2
+d) 3
+ANS: d
+EXP: Compare the two numbers for each year: 2021: 85 and 85; 2022: 40 and 50; 2023: 75 and 40; 2024: 35 and 30; 2025: 50 and 25.
+The first is greater in 3 years.
+a= Wrong: the working gives 3.
+b= Wrong: the working gives 3.
+c= Wrong: this counts the other years.
+d= Correct: 3.
+
+Q: The marks of five students, each out of 100, are given in the order Hindi, Mathematics, Science.
+Student P: 82, 72, 86
+Student Q: 66, 68, 54
+Student R: 58, 62, 46
+Student S: 58, 80, 94
+Student T: 56, 50, 88
+If the weights of Hindi, Mathematics and Science are 2, 3 and 5, what is the weighted average of R?
+a) 53.2
+b) 54.2
+c) 54.7
+d) 55.2
+ANS: a
+EXP: 58 × 2 + 62 × 3 + 46 × 5 = 532. The weights add up to 10.
+Weighted average = 53.2.
+a= Correct: 53.2.
+b= Wrong: the working gives 53.2.
+c= Wrong: this gives equal weight to the subjects.
+d= Wrong: the working gives 53.2.
+
+Q: A family divides its monthly income as follows: food 30%, rent 25%, education 20%, transport 10%, savings 15%. If ₹12,500 goes to rent, how much goes to education?
+a) ₹2,500
+b) ₹5,000
+c) ₹7,500
+d) ₹10,000
+ANS: d
+EXP: 25% = ₹12,500, so 1% = ₹500.
+20% = ₹10,000.
+a= Wrong: the working gives ₹10,000.
+b= Wrong: the working gives ₹10,000.
+c= Wrong: the working gives ₹10,000.
+d= Correct: ₹10,000.
+
+Q: The production of three crops in a district, in thousand tonnes, was as follows (order: rice, maize, pulses).
+2021: 20, 55, 55
+2022: 20, 45, 35
+2023: 65, 80, 80
+2024: 25, 70, 35
+2025: 25, 60, 25
+In which year was the total production of the three crops the highest?
+a) 2024
+b) 2022
+c) 2021
+d) 2023
+ANS: d
+EXP: Totals: 2021: 130; 2022: 100; 2023: 225; 2024: 130; 2025: 110.
+The highest is in 2023.
+a= Wrong: the total was 130.
+b= Wrong: the total was 100.
+c= Wrong: the total was 130.
+d= Correct: 2023.
