@@ -1,6 +1,6 @@
 {
- "total": 5738,
- "hindi": 5738,
+ "total": 5838,
+ "hindi": 5838,
  "folders": [
   {
    "folder": "other-questions",
@@ -3710,6 +3710,202 @@
       ]
      ],
      "file": "pyq-papers/pyq-2026-gs1.html"
+    }
+   ],
+   "months": []
+  },
+  {
+   "folder": "mock-tests",
+   "kind": "mock",
+   "label": "Full-length GS mocks",
+   "label_hi": "पूर्ण-लंबाई GS मॉक",
+   "blurb": "Fixed 100-question papers built like the real GS Paper I: the same share of each subject and the same question formats as the UPSC papers of 2017 to 2026. Every question is new, so take each paper in one sitting, in Exam mode.",
+   "blurb_hi": "असली सामान्य अध्ययन I जैसे बने 100 प्रश्नों के तय प्रश्नपत्र: हर विषय का हिस्सा और प्रश्नों के प्रकार 2017 से 2026 के UPSC प्रश्नपत्रों जैसे। हर प्रश्न नया है, इसलिए हर पेपर एक बैठक में, परीक्षा मोड में दें।",
+   "tests": [
+    {
+     "id": "mock-01",
+     "title": "GS Mock 01: full-length paper",
+     "title_hi": "GS मॉक 01: पूर्ण-लंबाई प्रश्नपत्र",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "Physical geography",
+       5
+      ],
+      [
+       "Geography of India",
+       5
+      ],
+      [
+       "Biology and health",
+       4
+      ],
+      [
+       "National movement",
+       4
+      ],
+      [
+       "Information technology",
+       4
+      ],
+      [
+       "Constitutional and other bodies",
+       3
+      ],
+      [
+       "Groupings",
+       3
+      ],
+      [
+       "Public finance",
+       3
+      ],
+      [
+       "National income and prices",
+       3
+      ],
+      [
+       "Ecology",
+       3
+      ],
+      [
+       "Industry, infrastructure and markets",
+       3
+      ],
+      [
+       "Parliament",
+       3
+      ],
+      [
+       "Biodiversity and protected areas",
+       3
+      ],
+      [
+       "Medieval India",
+       3
+      ],
+      [
+       "Agreements and summits",
+       3
+      ],
+      [
+       "Money and banking",
+       3
+      ],
+      [
+       "Ancient India",
+       3
+      ],
+      [
+       "Growth and planning",
+       2
+      ],
+      [
+       "Physics and chemistry in daily life",
+       2
+      ],
+      [
+       "Temples and sculpture",
+       2
+      ],
+      [
+       "British rule and its effects",
+       2
+      ],
+      [
+       "Union and States",
+       2
+      ],
+      [
+       "Pollution",
+       2
+      ],
+      [
+       "Space",
+       2
+      ],
+      [
+       "Defence",
+       2
+      ],
+      [
+       "Fundamental Rights",
+       2
+      ],
+      [
+       "External sector",
+       2
+      ],
+      [
+       "Rights and welfare",
+       2
+      ],
+      [
+       "World geography",
+       2
+      ],
+      [
+       "Agriculture and food",
+       2
+      ],
+      [
+       "Materials and energy",
+       2
+      ],
+      [
+       "Climate change",
+       2
+      ],
+      [
+       "Laws and institutions",
+       2
+      ],
+      [
+       "Science in the news",
+       1
+      ],
+      [
+       "Local government",
+       1
+      ],
+      [
+       "Oceans",
+       1
+      ],
+      [
+       "Constitution and its amendment",
+       1
+      ],
+      [
+       "Places in the news",
+       1
+      ],
+      [
+       "Elections",
+       1
+      ],
+      [
+       "President and Governor",
+       1
+      ],
+      [
+       "State Legislatures and Parliament",
+       1
+      ],
+      [
+       "Heritage",
+       1
+      ],
+      [
+       "Performing arts",
+       1
+      ]
+     ],
+     "file": "mock-tests/mock-01.html"
     }
    ],
    "months": []

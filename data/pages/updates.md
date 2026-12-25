@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (Full-length GS mocks: Mock 01)
+- The first fixed GS mock is ready: 100 new questions in 2 hours, with the subject shares and question formats measured from UPSC's ten real papers of 2017 to 2026. The question bank now loads in parts, so pages open faster. / पहला तय GS मॉक तैयार है: 2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार 2017 से 2026 तक के UPSC के दस असली प्रश्नपत्रों से नापे गए हैं। प्रश्न बैंक अब हिस्सों में खुलता है, इसलिए पृष्ठ जल्दी खुलते हैं।
+
 ### 2026-12-25 (Society and Social Justice)
 - A new subject: ten detailed chapters on population and the Census, women, children, health, education, SCs, STs and backward classes, disability and minorities, poverty, work and pensions, and self-help groups, with 35 UPSC questions after the chapters, short notes with a mind map, and a 50-question test / नया विषय: जनसंख्या और जनगणना, महिलाएँ, बच्चे, स्वास्थ्य, शिक्षा, SC, ST और पिछड़ा वर्ग, दिव्यांगता और अल्पसंख्यक, ग़रीबी, काम और पेंशन, और स्वयं सहायता समूह पर दस विस्तृत अध्याय, अध्यायों के बाद 35 UPSC प्रश्न, माइंड मैप के साथ संक्षिप्त नोट्स, और 50 प्रश्नों का टेस्ट
 

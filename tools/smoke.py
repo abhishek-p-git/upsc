@@ -44,7 +44,7 @@ def check(b, path, shots=None):
         pg.click('#sub'); pg.click('#yes'); pg.wait_for_selector('#rvl')
         info = 'review cards %d' % pg.locator('#rvl .rv').count()
     elif path.name == 'revision.html':       # a mistake that is due must be practisable from here
-        pg.evaluate("localStorage.setItem('upsc-wrong', JSON.stringify({[BANK[0].id]: {n: 1, d: 0, t: 'x'}}))")
+        pg.evaluate("localStorage.setItem('upsc-wrong', JSON.stringify({'polity-01-001': {n: 1, d: 0, t: 'x'}, 'pyq-2024-gs1-001': {n: 1, d: 0, t: 'x'}}))")
         pg.reload(); pg.click('#rv-go'); pg.click('#go'); pg.click('.opt >> nth=0')
         pg.click('#sub'); pg.click('#yes'); pg.wait_for_selector('#rvl')
         info = 'due question practised'

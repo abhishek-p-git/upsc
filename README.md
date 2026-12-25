@@ -26,7 +26,8 @@ A bilingual (English and Hindi) Prelims preparation site: **5,000+ practice ques
 | Section / खंड | What it is / क्या है |
 |---|---|
 | [Task board](plan.html) | Today's reading, test and revision, plus every day's plan up to 23 May 2027. The plan is rebuilt from your real progress, so a missed day only moves the rest; tests tick themselves off, and you tick reading yourself / आज का पाठ, टेस्ट और दोहराव, और 23 मई 2027 तक हर दिन की योजना। योजना आपकी असली प्रगति से दोबारा बनती है, इसलिए छूटा दिन बाकी काम को बस आगे खिसकाता है; टेस्ट अपने-आप चिह्नित होते हैं, पढ़ाई आप चिह्नित करें |
-| [GS tests](other-questions/index.html) | 9 tests of 100 questions on Polity, History, Art and Culture, Geography, Economy, Environment, Science and Technology / 9 विषयवार टेस्ट, 100-100 प्रश्न |
+| [GS tests](other-questions/index.html) | Subject tests: 9 of 100 questions on Polity, History, Art and Culture, Geography, Economy, Environment, Science and Technology, and 50-question tests on Security and Defence, and Society and Social Justice / विषयवार टेस्ट: 100-100 प्रश्नों के 9, और सुरक्षा और रक्षा तथा समाज और सामाजिक न्याय पर 50-50 प्रश्नों के टेस्ट |
+| [Full-length GS mocks](mock-tests/index.html) | Fixed papers of 100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I; more are being added / 2 घंटे में 100 नए प्रश्नों के तय प्रश्नपत्र, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली GS प्रश्नपत्र I जैसे हैं; और जुड़ रहे हैं |
 | [Current affairs](current-affairs-questions/index.html) | 5 tests covering December 2024 to December 2026 / दिसंबर 2024 से दिसंबर 2026 तक के 5 टेस्ट |
 | [CA live](ca-live/index.html) | A dated set of about 25 questions every 3 days until the exam, with a one-page digest; sets are combined into a monthly test / परीक्षा तक हर 3 दिन में लगभग 25 प्रश्नों का दिनांकित सेट और एक-पृष्ठ सार; हर महीने का संयुक्त टेस्ट |
 | [Previous papers, solved](pyq-papers/index.html) | UPSC's real papers as timed tests, answered from UPSC's own key, with a note on every option. Ready: GS Paper I of all ten years from 2017 to 2026, and CSAT Paper II of 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018 and 2017; the CSAT paper of 2026 will follow once its key can be checked / UPSC के असली प्रश्नपत्र समयबद्ध टेस्ट के रूप में, UPSC की अपनी कुंजी के उत्तर और हर विकल्प पर टिप्पणी के साथ। तैयार: 2017 से 2026 तक सभी दस वर्षों के GS प्रश्नपत्र I, और 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018 तथा 2017 के CSAT प्रश्नपत्र II; 2026 का CSAT प्रश्नपत्र उसकी कुंजी जाँचने के बाद जुड़ेगा |
@@ -36,7 +37,7 @@ A bilingual (English and Hindi) Prelims preparation site: **5,000+ practice ques
 | [NCERT notes](ncert/index.html) | Chapter-wise short notes for NCERT books, each with a Prelims angle and updates since the book was printed, and a 10-question quiz after every chapter. Done so far (30 of 33 planned books, 2,105 quiz questions): Polity: Class 9 and 10 *Democratic Politics* I and II, Class 11 *Indian Constitution at Work* and *Political Theory*, Class 12 *Politics in India since Independence* and *Contemporary World Politics*; History: Class 6, 7 and 8 *Our Pasts*, Class 9 and 10 *India and the Contemporary World* I and II, Class 11 *Themes in World History*, Class 12 *Themes in Indian History* I, II and III; Art and Culture: Class 11 *An Introduction to Indian Art*; Geography: Class 6 *The Earth: Our Habitat*, Class 7 *Our Environment*, Class 9 and 10 *Contemporary India* I and II, Class 11 *Fundamentals of Physical Geography* and *India: Physical Environment*, Class 12 *Fundamentals of Human Geography* and *India: People and Economy*; Economy: Class 9 *Economics*, Class 10 *Understanding Economic Development*, Class 11 *Indian Economic Development*, Class 12 *Introductory Macroeconomics*; Science and Environment: Class 10 *Science*, Class 12 *Biology* (selected chapters). Chapters dropped from the current editions but still useful for UPSC are covered too. More books are added in batches / NCERT पुस्तकों के अध्यायवार संक्षिप्त नोट्स, प्रारंभिक परीक्षा दृष्टिकोण और पुस्तक के बाद के बदलावों के साथ, और हर अध्याय के बाद 10 प्रश्नों की क्विज़। अब तक नियोजित 33 में से 30 पुस्तकें (2,105 क्विज़ प्रश्न): राजव्यवस्था, इतिहास, कला और संस्कृति, भूगोल, अर्थव्यवस्था, और विज्ञान और पर्यावरण की; वर्तमान संस्करणों से हटाए गए पर UPSC के लिए उपयोगी अध्याय भी शामिल हैं; बाकी पुस्तकें बैच में जुड़ती हैं |
 | [Map practice](map-practice/index.html) | 4 sets, 85 questions: rivers and lakes; mountains and passes; national parks, tiger reserves and wetlands; places in the news / 4 सेट, 85 प्रश्न: नदियाँ और झीलें; पर्वत और दर्रे; राष्ट्रीय उद्यान, बाघ अभयारण्य और आर्द्रभूमियाँ; ख़बरों में रहे स्थान |
 | [PYQ & NCERT](pyq-ncert.html) | Official links for past papers and answer keys, the 2025 and 2026 subject mix, recurring themes, and an NCERT reading list by subject / पिछले प्रश्नपत्रों और उत्तर कुंजियों के आधिकारिक लिंक, विषयवार भार, बार-बार आने वाले विषय, NCERT सूची |
-| [Mock](mock.html) | A random 100-question GS mock in UPSC-like subject proportions; resumes if you leave midway / UPSC जैसे विषय-अनुपात में यादृच्छिक 100-प्रश्न मॉक |
+| [Random mock](mock.html) | A random 100-question GS mock in UPSC-like subject proportions; resumes if you leave midway / UPSC जैसे विषय-अनुपात में यादृच्छिक 100-प्रश्न मॉक |
 | [Revision](revision.html) | Every question you got wrong comes back the next day, then after 3, 7 and 21 days until you know it; bookmarks are kept here too / हर ग़लत प्रश्न अगले दिन लौटता है, फिर याद होने तक 3, 7 और 21 दिन बाद; बुकमार्क भी यहीं हैं |
 | [Flashcards](flashcards.html) | More than 500 facts taken straight from the notes, with the same spaced repetition / नोट्स से सीधे लिए गए 500 से अधिक तथ्य, इसी अंतराल वाले दोहराव के साथ |
 | [Search](search.html) | Search all questions in English or Hindi by word or subject / सभी प्रश्नों में अंग्रेज़ी या हिन्दी में खोज |
@@ -97,7 +98,7 @@ python3 tools/build.py
 
 | Content | Source files |
 |---|---|
-| Tests | `data/<folder>/<name>.txt` (English) and `<name>.hi.txt` (Hindi, same questions, same order, same answer letters). Folders: `other`, `current-affairs`, `csat`, `ca-live`, `map` |
+| Tests | `data/<folder>/<name>.txt` (English) and `<name>.hi.txt` (Hindi, same questions, same order, same answer letters). Folders: `other`, `current-affairs`, `csat`, `ca-live`, `map`, `mock` |
 | NCERT notes | `data/ncert/<book-id>.md` + `.hi.md`, one `## Chapter N: …` section per chapter (same count in both files); the book list is `data/ncert/plan.json` |
 | Chapter quizzes | `data/ncert-quiz/<book-id>.txt` + `.hi.txt`, topics `T: Chapter N: …` (Hindi `T: अध्याय N: …`); the build splits them into one page per chapter |
 | CA live sets | `data/ca-live/ca-live-YYYY-MM-DD.txt` + `.hi.txt`, with a digest in `.digest.md` + `.digest.hi.md` |
@@ -105,7 +106,7 @@ python3 tools/build.py
 | Notes | `data/notes/NN-<name>.md` + `.hi.md`; both files need the same number of `## ` sections. Extra blocks: `mindmap`, `flow`, `box` |
 | Pages | `data/pages/pyq-ncert.md`, `data/pages/updates.md` (+ `.hi.md`) |
 
-Every test page also gets a `-pdf.html` answer sheet. `python3 tools/rebalance.py <file>` evens out answer letters in an English file (run it before writing the Hindi file). The build checks that Hindi answer letters match the English ones, warns about duplicate questions, and regenerates every page, `assets/bank.js` and `catalog.json`. The question format is described at the top of `tools/build.py`. `python3 tools/smoke.py` opens every page in a headless browser and reports errors.
+Every test page also gets a `-pdf.html` answer sheet. `python3 tools/rebalance.py <file>` evens out answer letters in an English file (run it before writing the Hindi file). The build checks that Hindi answer letters match the English ones, warns about duplicate questions, and regenerates every page, the question bank `assets/bank-*.js` and `catalog.json`. The question format is described at the top of `tools/build.py`. `python3 tools/smoke.py` opens every page in a headless browser and reports errors.
 
 ```
 upsc/
@@ -118,11 +119,12 @@ upsc/
 ├── detail/                       detailed chapters and their tests of past questions
 ├── ncert/, ncert-quiz/           NCERT chapter notes and chapter quizzes
 ├── map-practice/                 map sets
+├── mock-tests/                   full-length GS mocks
 ├── plan.html                     today's tasks and the day-by-day plan (order of study: STUDY_BLOCKS in tools/build.py)
 ├── flashcards.html               cards generated from data/notes by tools/flashcards.py
 ├── pyq-ncert.html                past papers and NCERT guide
 ├── mock.html, revision.html, search.html, updates.html
-├── assets/bank.js                all questions (used by mock, search, revision)
+├── assets/bank-*.js              all questions, one file per section (used by mock, search, revision)
 ├── data/                         source files (English + Hindi)
 ├── docs/AUTOMATION.md            how the scheduled updates work
 └── tools/                        build script, test engine, styles, smoke test

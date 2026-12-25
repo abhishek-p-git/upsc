@@ -70,12 +70,14 @@
   function csat(S) { return pick(S, function (t) { return isCsatPyq(t) || t.k === 'csat'; }); }
   function testTask(t) {
     if (!t) return null;
-    var paper = t.k === 'pyq' || t.k === 'csat';
+    var paper = t.k === 'pyq' || t.k === 'csat' || t.k === 'mock';
     return { id: 'test:' + t.id, test: t.id, u: t.u, t: (t.k === 'pyq' ? 'Solve the real paper: ' : 'Take the test: ') + t.t + ' (' + t.n + ' questions)', th: (t.k === 'pyq' ? 'असली प्रश्नपत्र हल करें: ' : 'टेस्ट दें: ') + (t.th || t.t) + ' (' + t.n + ' प्रश्न)', tag: 'Test', m: Math.round(t.n * (paper ? 1.2 : 1) / 10) * 10 + (t.n >= 80 ? 60 : 15) };
   }
-  // a full GS paper: a real one not yet taken, oldest first, otherwise a fresh mock
+  // a full GS paper: real papers (oldest first) and the fixed mocks in turn, then a random mock
   function fullGs(S) {
-    var p = D.tests.filter(function (t) { return isGsPyq(t) && !S.taken[t.id]; }).sort(function (a, b) { return a.id < b.id ? -1 : 1; })[0];
+    function next(f) { return D.tests.filter(function (t) { return f(t) && !S.taken[t.id]; }).sort(function (a, b) { return a.id < b.id ? -1 : 1; })[0]; }
+    function done(f) { return D.tests.filter(function (t) { return f(t) && S.taken[t.id]; }).length; }
+    var real = next(isGsPyq), fixed = next(kind('mock')), p = done(isGsPyq) <= done(kind('mock')) ? real || fixed : fixed || real;
     return p ? testTask(p) : { id: 'mock', test: 'mock', u: 'mock.html', t: 'Full-length GS mock (100 questions, 2 hours; try 9:30 to 11:30 like the real exam)', th: 'पूर्ण-लंबाई GS मॉक (100 प्रश्न, 2 घंटे; असली परीक्षा की तरह 9:30 से 11:30)', tag: 'Mock', m: 180 };
   }
   // test of a subject whose reading is finished

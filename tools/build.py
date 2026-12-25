@@ -61,6 +61,10 @@ FOLDERS = [
          label='Previous papers, solved', label_hi='पिछले वर्षों के प्रश्नपत्र, हल सहित',
          blurb='Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.',
          blurb_hi='UPSC प्रारंभिक परीक्षा के असली प्रश्नपत्र टाइमर वाले टेस्ट के रूप में: आधिकारिक कुंजी, पूरी व्याख्या और हर विकल्प पर टिप्पणी। नवीनतम पहले।'),
+    dict(src='mock', out='mock-tests', kind='mock', nav='mock',
+         label='Full-length GS mocks', label_hi='पूर्ण-लंबाई GS मॉक',
+         blurb='Fixed 100-question papers built like the real GS Paper I: the same share of each subject and the same question formats as the UPSC papers of 2017 to 2026. Every question is new, so take each paper in one sitting, in Exam mode.',
+         blurb_hi='असली सामान्य अध्ययन I जैसे बने 100 प्रश्नों के तय प्रश्नपत्र: हर विषय का हिस्सा और प्रश्नों के प्रकार 2017 से 2026 के UPSC प्रश्नपत्रों जैसे। हर प्रश्न नया है, इसलिए हर पेपर एक बैठक में, परीक्षा मोड में दें।'),
     dict(src='current-affairs', out='current-affairs-questions', kind='ca', nav='ca',
          label='Current affairs: Dec 2024 to Dec 2026', label_hi='करेंट अफेयर्स: दिसंबर 2024 से दिसंबर 2026',
          blurb='Two years of news framed the way UPSC asks it: the event plus the static concept behind it.',
@@ -82,6 +86,7 @@ FOLDERS = [
 NAV = [('index.html', 'Home', 'मुख पृष्ठ', 'home'),
        ('plan.html', 'Task board', 'आज के काम', 'plan'),
        ('other-questions/index.html', 'GS tests', 'GS टेस्ट', 'gs'),
+       ('mock-tests/index.html', 'Mocks', 'मॉक', 'mock'),
        ('current-affairs-questions/index.html', 'Current affairs', 'करेंट अफेयर्स', 'ca'),
        ('ca-live/index.html', 'CA live', 'CA लाइव', 'live'),
        ('csat-questions/index.html', 'CSAT', 'CSAT', 'csat'),
@@ -93,6 +98,7 @@ NAV = [('index.html', 'Home', 'मुख पृष्ठ', 'home'),
        ('hindu.html', 'The Hindu', 'द हिंदू', 'hindu'),
        ('search.html', 'Search', 'खोज', 'search')]
 
+BANK_KINDS = ('gs', 'ca', 'live', 'map', 'ncert', 'mock', 'pyq', 'csat')
 MOCK_QUOTAS = {'Current Affairs': 17, 'Polity': 14, 'History': 10, 'Art & Culture': 4, 'Geography': 12,
                'Economy': 14, 'Environment': 12, 'Science & Technology': 11, 'Security & Defence': 3,
                'Society & Social Justice': 3}
@@ -590,11 +596,14 @@ def build():
                 updates = parse_updates(en)
 
     (ROOT / 'assets').mkdir(exist_ok=True)
-    (ROOT / 'assets' / 'bank.js').write_text('window.BANK=' + js_data(bank) + ';\n', encoding='utf-8')
+    # one file per kind of test, so a page loads only the questions it needs
+    for k in BANK_KINDS:
+        (ROOT / 'assets' / f'bank-{k}.js').write_text('window.BANK=(window.BANK||[]).concat(' + js_data([q for q in bank if q['k'] == k]) + ');\n', encoding='utf-8')
+    test_kind = {q['id'].rsplit('-', 1)[0]: q['k'] for q in bank}
     (ROOT / 'mock.html').write_text(mock_page(), encoding='utf-8')
     (ROOT / 'search.html').write_text(search_page(catalog), encoding='utf-8')
     (ROOT / 'hindu.html').write_text(hindu_page(), encoding='utf-8')
-    (ROOT / 'revision.html').write_text(revision_page(), encoding='utf-8')
+    (ROOT / 'revision.html').write_text(revision_page(test_kind), encoding='utf-8')
     (ROOT / 'flashcards.html').write_text(flashcards_page(notes), encoding='utf-8')
     (ROOT / 'plan.html').write_text(plan_page(catalog, note_list, ncert), encoding='utf-8')
     (ROOT / 'index.html').write_text(home_page(catalog, note_list, live_months, updates, stats, hi_stats, ncert), encoding='utf-8')
@@ -866,7 +875,7 @@ def notes_index(note_list):
 
 
 def mock_page():
-    js = ("(function(){var Q=" + json.dumps(MOCK_QUOTAS) + ",B=window.BANK.filter(function(q){return q.k!=='csat'&&q.k!=='pyq'}),pick=[],used={};"
+    js = ("(function(){var Q=" + json.dumps(MOCK_QUOTAS) + ",B=window.BANK,pick=[],used={};"
           "function sh(a){for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=a[i];a[i]=a[j];a[j]=t;}return a;}"
           "var sv=null;try{sv=JSON.parse(localStorage.getItem('upsc:mock'))}catch(e){}"
           "if(sv&&!sv.done&&sv.qids){var M={};B.forEach(function(q){M[q.id]=q});pick=sv.qids.map(function(id){return M[id]}).filter(Boolean);if(pick.length!==sv.qids.length)pick=[];}"
@@ -876,7 +885,8 @@ def mock_page():
           "desc:'Drawn at random from the whole GS bank in UPSC-like proportions. Reload the page for a new set.',"
           "desc_hi:'पूरे सामान्य अध्ययन बैंक से UPSC जैसे अनुपात में यादृच्छिक रूप से चुने गए। नए सेट के लिए पेज रीलोड करें।',home:'index.html',minutes:120,questions:pick};"
           "UPSC.start(T);})();")
-    body = ('<div id="app"></div><script src="assets/bank.js"></script><script>' + tool_js('engine.js') + '</script><script>' + js + '</script>')
+    # not from the real papers, the fixed mocks or CSAT: those are taken as whole papers
+    body = ('<div id="app"></div>' + ''.join(f'<script src="assets/bank-{k}.js"></script>' for k in BANK_KINDS[:5]) + '<script>' + tool_js('engine.js') + '</script><script>' + js + '</script>')
     return shell('Random UPSC mock', body, depth=0, active='', lang_toggle=False)
 
 
@@ -931,10 +941,10 @@ def search_page(catalog):
             '<label class="small"><input type="checkbox" id="ans"> <span class="l-en">Show answers</span><span class="l-hi">उत्तर दिखाएँ</span></label></div>'
             '<p class="small muted" id="cnt"></p><div id="res"></div><div class="pager" id="pg"></div></main>')
     return shell('Search questions', body, depth=0, active='search',
-                 scripts='<script src="assets/bank.js"></script><script>' + tool_js('search.js') + '</script>')
+                 scripts='<script>window.BANKS=' + json.dumps(['assets/bank-%s.js' % k for k in BANK_KINDS]) + '</script><script>' + tool_js('search.js') + '</script>')
 
 
-def revision_page():
+def revision_page(test_kind):
     body = ('<main class="page" id="rv-top"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
             '<h1><span class="l-en">Revision: your mistakes and bookmarks</span><span class="l-hi sub">दोहराव: आपकी गलतियाँ और बुकमार्क</span></h1>'
             '<p class="lede">' + bi('Every question you answer wrongly in any test lands here and returns the next day. Each time you get it right on the day it is due, it returns after a longer gap: 3 days, then 7, then 21. One more right answer and it leaves the list.',
@@ -942,7 +952,10 @@ def revision_page():
             '<p><a class="btn" href="flashcards.html">' + bih('Flashcards from the notes', 'नोट्स से बने फ़्लैशकार्ड') + '</a></p>'
             '<div class="filters" id="tabs"></div><div class="row" id="acts" style="margin:8px 0 4px"></div><div id="list"></div></main><div id="app"></div>')
     return shell('Revision', body, depth=0, active='rev',
-                 scripts='<script src="assets/bank.js"></script><script>' + tool_js('engine.js') + '</script><script>' + tool_js('revision.js') + '</script>')
+                 scripts='<script>(function(){var K=' + js_data(test_kind) + ',need={};function g(k){try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}}'
+                         'function add(id){var k=K[id.replace(/-[0-9]+$/,"")];if(k)need[k]=1}'
+                         'Object.keys(g("upsc-wrong")).concat(Object.keys(g("upsc-bm")),g("upsc:revision-due").qids||[],g("upsc:revision-wrong").qids||[],g("upsc:revision-bm").qids||[]).forEach(add);'
+                         'Object.keys(need).forEach(function(k){document.write("<script src=\\"assets/bank-"+k+".js\\"><\\/script>")})})()</script><script>' + tool_js('engine.js') + '</script><script>' + tool_js('revision.js') + '</script>')
 
 
 def flashcards_page(notes):
@@ -984,6 +997,7 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
                      '<span class="l-hi sub">पहला लाइव सेट अगले निर्धारित अपडेट के साथ आएगा। उसके बाद हर 3 दिन में नया दिनांकित सेट।</span></div><div></div></div>')
     pyq = sorted(by.get('pyq', {'tests': []})['tests'], key=lambda t: (-int(re.search(r'\d{4}', t['id']).group()), t['id'].endswith('csat')))
     pyq_rows = ''.join(test_row(t, 'pyq-papers/') for t in pyq)
+    mock_rows = ''.join(test_row(t, 'mock-tests/') for t in by.get('mock', {'tests': []})['tests'])
     csat = by.get('csat', {'tests': []})['tests']
     csat_rows = ''.join(test_row(t, 'csat-questions/', notes_by_subject.get('CSAT')) for t in csat) or \
         '<div class="tr"><span class="bub"></span><div class="muted">CSAT tests are being added.</div><div></div></div>'
@@ -1045,6 +1059,12 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
   <h2>{bih('Previous papers, solved', 'पिछले वर्षों के प्रश्नपत्र, हल सहित')}</h2>
   <p class="sub">{bi('Real UPSC papers with the official key and every option explained. Take them in Exam mode first, then read all the explanations.', 'UPSC के असली प्रश्नपत्र, आधिकारिक कुंजी और हर विकल्प की व्याख्या सहित। पहले परीक्षा मोड में दें, फिर सभी व्याख्याएँ पढ़ें।')}</p>
   <div class="tl">{pyq_rows}</div>
+</section>
+
+<section class="sec" id="mocks">
+  <h2>{bih('Full-length GS mocks', 'पूर्ण-लंबाई GS मॉक')}</h2>
+  <p class="sub">{bi('Fixed 100-question papers with the same share of subjects and formats as the real one. Take each in one sitting, 9:30 to 11:30 if you can.', '100 प्रश्नों के तय प्रश्नपत्र, जिनमें विषयों और प्रकारों का हिस्सा असली पेपर जैसा है। हर एक को एक बैठक में दें, हो सके तो 9:30 से 11:30।')}</p>
+  <div class="tl">{mock_rows}</div>
 </section>
 
 <section class="sec" id="ca">
