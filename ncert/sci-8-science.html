@@ -1,0 +1,1217 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>&quot;Class 8: Science (Curiosity)&quot;</title><meta name="description" content="Chapter-wise short notes on the 13 chapters of Curiosity, the present Class 8 Science textbook of NCERT (2025), plus the Prelims topics of the older book that it left out (crops, coal and petroleum, combustion, sound, hormones, electroplating, conservation)."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html" class=on aria-current=page><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../ncert/index.html"><span class="l-en">NCERT notes</span><span class="l-hi">NCERT नोट्स</span></a></div><h1><span class="l-en">&quot;Class 8: Science (Curiosity)&quot;</span><span class="l-hi sub">&quot;कक्षा 8: विज्ञान (जिज्ञासा)&quot;</span></h1><p class="lede"><span class="l-en">Chapter-wise short notes on the 13 chapters of Curiosity, the present Class 8 Science textbook of NCERT (2025), plus the Prelims topics of the older book that it left out (crops, coal and petroleum, combustion, sound, hormones, electroplating, conservation).</span><span class="l-hi sub">NCERT की वर्तमान कक्षा 8 विज्ञान पुस्तक जिज्ञासा (2025) के 13 अध्यायों के अध्यायवार संक्षिप्त नोट्स, और पुरानी पुस्तक के वे प्रारंभिक परीक्षा विषय जो नई पुस्तक में नहीं हैं (फ़सलें, कोयला और पेट्रोलियम, दहन, ध्वनि, हॉर्मोन, विद्युत लेपन, संरक्षण)।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../other-questions/science-tech-01.html"><span class="l-en">Practise: Science &amp; Technology Test 01</span><span class="l-hi sub">अभ्यास: विज्ञान और प्रौद्योगिकी टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: Exploring the Investigative World of Science</span><span class="l-hi">अध्याय 1: विज्ञान के अन्वेषी संसार की खोज यात्रा</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: The Invisible Living World: Beyond Our Naked Eye</span><span class="l-hi">अध्याय 2: अदृश्य जीव-जगत: हमारी आँखों की क्षमता से परे</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: Health: The Ultimate Treasure</span><span class="l-hi">अध्याय 3: स्वास्थ्य: एक अमूल्य निधि</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: Electricity: Magnetic and Heating Effects</span><span class="l-hi">अध्याय 4: विद्युत: चुंबकीय एवं तापीय प्रभाव</span></a></li><li><a href="#s4"><span class="l-en">Chapter 5: Exploring Forces</span><span class="l-hi">अध्याय 5: बलों को जानें</span></a></li><li><a href="#s5"><span class="l-en">Chapter 6: Pressure, Winds, Storms, and Cyclones</span><span class="l-hi">अध्याय 6: दाब, पवन, झंझावात एवं चक्रवात</span></a></li><li><a href="#s6"><span class="l-en">Chapter 7: Particulate Nature of Matter</span><span class="l-hi">अध्याय 7: द्रव्य की कणीय प्रकृति</span></a></li><li><a href="#s7"><span class="l-en">Chapter 8: Nature of Matter: Elements, Compounds, and Mixtures</span><span class="l-hi">अध्याय 8: द्रव्य की प्रकृति: तत्व, यौगिक और मिश्रण</span></a></li><li><a href="#s8"><span class="l-en">Chapter 9: The Amazing World of Solutes, Solvents, and Solutions</span><span class="l-hi">अध्याय 9: विलेयों, विलायकों और विलयनों का अद्भुत संसार</span></a></li><li><a href="#s9"><span class="l-en">Chapter 10: Light: Mirrors and Lenses</span><span class="l-hi">अध्याय 10: प्रकाश: दर्पण एवं लेंस</span></a></li><li><a href="#s10"><span class="l-en">Chapter 11: Keeping Time with the Skies</span><span class="l-hi">अध्याय 11: आकाशीय परिघटनाएँ और काल-निर्धारण</span></a></li><li><a href="#s11"><span class="l-en">Chapter 12: How Nature Works in Harmony</span><span class="l-hi">अध्याय 12: प्रकृति कैसे सामंजस्य में कार्य करती है</span></a></li><li><a href="#s12"><span class="l-en">Chapter 13: Our Home: Earth, a Unique Life Sustaining Planet</span><span class="l-hi">अध्याय 13: हमारा आवास: पृथ्वी, एक अद्वितीय जीवनदायी ग्रह</span></a></li><li><a href="#s13"><span class="l-en">Topics from the older edition worth reading: Crops, Coal and Petroleum, Combustion, Sound, Hormones, Electroplating, Conservation</span><span class="l-hi">पुराने संस्करण के पढ़ने योग्य विषय: फ़सलें, कोयला और पेट्रोलियम, दहन, ध्वनि, हॉर्मोन, विद्युत लेपन, संरक्षण</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: Exploring the Investigative World of Science</h2>
+<ul>
+<li>Science starts with a <strong>question</strong>, then careful observation, a simple experiment and a clear explanation.</li>
+<li>In a fair test, <strong>change only one thing at a time</strong> and keep the other conditions the same.</li>
+<li>Separate what you can <strong>change</strong> (thickness of the dough, temperature of the oil) from what you can <strong>measure</strong> (does the puri puff up, and in how many seconds).</li>
+<li>Write down everything you observe, because results often raise new questions.</li>
+<li>Scientific ideas can <strong>change</strong> when new evidence appears.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>This chapter gives method, not facts. Its use in Prelims is for statement questions: a claim is scientific only if it can be tested and could be shown to be wrong.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 1: विज्ञान के अन्वेषी संसार की खोज यात्रा</h2>
+<ul>
+<li>विज्ञान एक <strong>प्रश्न</strong> से शुरू होता है, फिर सावधान प्रेक्षण, सरल प्रयोग और स्पष्ट व्याख्या आती है।</li>
+<li>निष्पक्ष परीक्षण में <strong>एक बार में केवल एक चीज़ बदलें</strong> और बाकी दशाएँ समान रखें।</li>
+<li>जो आप <strong>बदल</strong> सकते हैं (आटे की मोटाई, तेल का तापमान) उसे उससे अलग रखें जो आप <strong>माप</strong> सकते हैं (पूरी फूली या नहीं, और कितने सेकंड में)।</li>
+<li>जो भी देखें उसे लिख लें, क्योंकि परिणाम अक्सर नए प्रश्न उठाते हैं।</li>
+<li>नए प्रमाण मिलने पर वैज्ञानिक विचार <strong>बदल</strong> सकते हैं।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>इस अध्याय में तथ्य नहीं, विधि है। प्रारंभिक परीक्षा में यह कथन वाले प्रश्नों में काम आता है: कोई दावा तभी वैज्ञानिक है जब उसका परीक्षण हो सके और उसे गलत सिद्ध करना संभव हो।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#1"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch01.html" data-tid="sci-8-science-ch01"><span class="l-en">Take the chapter 1 quiz (4 questions)</span><span class="l-hi sub">अध्याय 1 की प्रश्नोत्तरी दें (4 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch01-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: The Invisible Living World: Beyond Our Naked Eye</h2>
+<ul>
+<li><strong>Robert Hooke</strong> (1665, in his book <em>Micrographia</em>) saw empty compartments in cork and named them <strong>cells</strong>. <strong>Antonie van Leeuwenhoek</strong> was the first to see bacteria and blood cells clearly; he is called the <strong>father of microbiology</strong>.</li>
+<li><strong>Parts of a cell</strong>: cell membrane, cytoplasm and nucleus. Plant, fungal and bacterial cells also have a <strong>cell wall</strong>. <strong>Plastids</strong> store substances; the green ones are <strong>chloroplasts</strong>. Plant cells have a large <strong>vacuole</strong>.</li>
+<li><strong>Levels of organisation</strong>:</li>
+</ul>
+<div class="flow"><span class="st">Cell</span></div><div class="flow"><span class="st">Tissue</span></div><div class="flow"><span class="st">Organ</span></div><div class="flow"><span class="st">Organ system</span></div><div class="flow"><span class="st">Organism</span></div>
+<ul>
+<li><strong>Microorganisms compared</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Key point</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Bacteria</td>
+<td>one cell, <strong>no well-defined nucleus</strong> (a nucleoid instead)</td>
+</tr>
+<tr>
+<td>Protozoa</td>
+<td>one cell, such as <em>Amoeba</em></td>
+</tr>
+<tr>
+<td>Fungi</td>
+<td>one cell (yeast) or many cells (moulds)</td>
+</tr>
+<tr>
+<td>Viruses</td>
+<td><strong>not cells at all</strong> (acellular); multiply only inside a living cell</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Useful microbes</strong>: <strong>yeast</strong> makes dough rise by giving out carbon dioxide and also makes alcohol; <strong><em>Lactobacillus</em></strong> turns milk into curd by making lactic acid; <strong><em>Rhizobium</em></strong> in the root nodules of legumes traps nitrogen from the air.</li>
+<li><strong>Decomposers</strong> return nutrients to the soil. Bacteria that live without oxygen make <strong>biogas</strong>, mostly methane and carbon dioxide.</li>
+<li><strong>Ananda Mohan Chakrabarty</strong> developed a bacterium that breaks down <strong>oil spills</strong> (1971); in <strong>1980</strong> the US Supreme Court ruled that such a living organism could be patented.</li>
+<li>Vedic texts speak of <em>krimi</em>, both visible (<em>drishya</em>) and invisible (<em>adrishya</em>).</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Viruses are the odd ones out: no cell, no growth outside a host. Yeast is a <strong>fungus</strong>, <em>Lactobacillus</em> and <em>Rhizobium</em> are <strong>bacteria</strong>. Hooke named the cell; Leeuwenhoek first saw living microbes.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 2: अदृश्य जीव-जगत: हमारी आँखों की क्षमता से परे</h2>
+<ul>
+<li><strong>रॉबर्ट हुक</strong> (1665, अपनी पुस्तक <em>माइक्रोग्राफ़िया</em> में) ने कॉर्क में खाली कोष्ठ देखे और उन्हें <strong>कोशिका</strong> नाम दिया। <strong>एंटनी वान ल्यूवेनहॉक</strong> ने सबसे पहले जीवाणु और रक्त कोशिकाएँ स्पष्ट देखीं; उन्हें <strong>सूक्ष्मजीव विज्ञान का जनक</strong> कहते हैं।</li>
+<li><strong>कोशिका के भाग</strong>: कोशिका झिल्ली, कोशिकाद्रव्य और केंद्रक। पौधों, कवकों और जीवाणुओं की कोशिकाओं में <strong>कोशिका भित्ति</strong> भी होती है। <strong>प्लास्टिड</strong> पदार्थ जमा करते हैं; हरे प्लास्टिड <strong>क्लोरोप्लास्ट</strong> हैं। पादप कोशिका में बड़ी <strong>रसधानी</strong> होती है।</li>
+<li><strong>संगठन के स्तर</strong>:</li>
+</ul>
+<div class="flow"><span class="st">कोशिका</span></div><div class="flow"><span class="st">ऊतक</span></div><div class="flow"><span class="st">अंग</span></div><div class="flow"><span class="st">अंग तंत्र</span></div><div class="flow"><span class="st">जीव</span></div>
+<ul>
+<li><strong>सूक्ष्मजीवों की तुलना</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>समूह</th>
+<th>मुख्य बात</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>जीवाणु</td>
+<td>एक कोशिका, <strong>सुस्पष्ट केंद्रक नहीं</strong> (उसकी जगह केंद्रकाभ)</td>
+</tr>
+<tr>
+<td>प्रोटोज़ोआ</td>
+<td>एक कोशिका, जैसे <em>अमीबा</em></td>
+</tr>
+<tr>
+<td>कवक</td>
+<td>एक कोशिका (यीस्ट) या अनेक कोशिकाएँ (फफूँद)</td>
+</tr>
+<tr>
+<td>विषाणु</td>
+<td><strong>कोशिका ही नहीं</strong> (अकोशिकीय); केवल सजीव कोशिका के अंदर गुणन</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>उपयोगी सूक्ष्मजीव</strong>: <strong>यीस्ट</strong> कार्बन डाइऑक्साइड छोड़कर आटे को फुलाता है और ऐल्कोहॉल भी बनाता है; <strong><em>लैक्टोबैसिलस</em></strong> लैक्टिक अम्ल बनाकर दूध को दही में बदलता है; दलहनी पौधों की जड़ ग्रंथिकाओं में <strong><em>राइज़ोबियम</em></strong> वायु की नाइट्रोजन को बाँधता है।</li>
+<li><strong>अपघटक</strong> पोषक तत्व मृदा को लौटाते हैं। बिना ऑक्सीजन के रहने वाले जीवाणु <strong>बायोगैस</strong> बनाते हैं, जिसमें मुख्यतः मीथेन और कार्बन डाइऑक्साइड होती है।</li>
+<li><strong>आनंद मोहन चक्रवर्ती</strong> ने <strong>तेल रिसाव</strong> को विघटित करने वाला जीवाणु बनाया (1971); <strong>1980</strong> में USA के सर्वोच्च न्यायालय ने कहा कि ऐसे सजीव का पेटेंट हो सकता है।</li>
+<li>वैदिक ग्रंथों में <em>कृमि</em> का उल्लेख है, दिखने वाले (<em>दृश्य</em>) और न दिखने वाले (<em>अदृश्य</em>) दोनों।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>विषाणु सबसे अलग हैं: न कोशिका, न परपोषी के बाहर वृद्धि। यीस्ट <strong>कवक</strong> है, <em>लैक्टोबैसिलस</em> और <em>राइज़ोबियम</em> <strong>जीवाणु</strong> हैं। कोशिका को नाम हुक ने दिया; सजीव सूक्ष्मजीव पहले ल्यूवेनहॉक ने देखे।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#2"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch02.html" data-tid="sci-8-science-ch02"><span class="l-en">Take the chapter 2 quiz (6 questions)</span><span class="l-hi sub">अध्याय 2 की प्रश्नोत्तरी दें (6 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: Health: The Ultimate Treasure</h2>
+<ul>
+<li><strong>WHO</strong>: health is a state of complete <strong>physical, mental and social</strong> well-being, not merely the absence of disease.</li>
+<li><strong>Symptoms</strong> are what a patient feels (pain, tiredness); <strong>signs</strong> can be seen or measured (fever, rash).</li>
+<li><strong>Communicable</strong> diseases are caused by <strong>pathogens</strong> and spread; <strong>non-communicable</strong> diseases (cancer, diabetes, asthma, heart disease) do not. Most deaths in India are now from non-communicable diseases. <strong>Deficiency diseases</strong> (scurvy, anaemia, goitre) are also non-communicable.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Disease</th>
+<th>Cause</th>
+<th>How it spreads</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Influenza, chickenpox, measles</td>
+<td>virus</td>
+<td>air</td>
+</tr>
+<tr>
+<td>Tuberculosis</td>
+<td>bacteria</td>
+<td>air</td>
+</tr>
+<tr>
+<td>Hepatitis A</td>
+<td>virus</td>
+<td>dirty water and food</td>
+</tr>
+<tr>
+<td>Cholera, typhoid</td>
+<td>bacteria</td>
+<td>dirty water and food</td>
+</tr>
+<tr>
+<td>Malaria</td>
+<td><strong>protozoa</strong></td>
+<td><em>Anopheles</em> mosquito</td>
+</tr>
+<tr>
+<td>Dengue</td>
+<td>virus</td>
+<td><em>Aedes</em> mosquito</td>
+</tr>
+<tr>
+<td>Ascariasis</td>
+<td>roundworm</td>
+<td>dirty food, water, soil</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Vectors</strong> are insects that carry pathogens, such as mosquitoes and houseflies.</li>
+<li><strong>Immunity</strong> is the body's natural ability to fight disease. <strong>Vaccines</strong> give <strong>acquired immunity</strong>; they use weakened or dead germs, harmless parts, or instructions to make a harmless part. They <strong>prevent</strong>, they do not cure.</li>
+<li><strong>Edward Jenner</strong> made the first vaccine (cowpox against <strong>smallpox</strong>, late 1700s). India had an older practice, <strong>variolation</strong>, done by <em>teekedaars</em>.</li>
+<li><strong>Alexander Fleming</strong> discovered <strong>penicillin</strong>, the first antibiotic, in <strong>1928</strong>. Antibiotics work only on <strong>bacteria</strong>, not on viruses. Misuse leads to <strong>antibiotic resistance</strong>.</li>
+<li><strong>Indian scientists</strong>: <strong>Kamal Ranadive</strong> (cancer research); <strong>Maharaj Kishan Bhan</strong> (Rotavirus vaccine against severe diarrhoea in children).</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Malaria is caused by a protozoan, dengue by a virus: both are carried by mosquitoes, but of different kinds. Antibiotics do nothing against colds, flu, dengue or COVID-19.</p></div>
+<div class="callout"><div class="ct">Updates since the book</div><p>India launched its second National Action Plan on Antimicrobial Resistance (2025–29) on 18 November 2025. The IDF Diabetes Atlas (2025) counts about 9 crore adults with diabetes in India, second only to China.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 3: स्वास्थ्य: एक अमूल्य निधि</h2>
+<ul>
+<li><strong>WHO</strong>: स्वास्थ्य पूर्ण <strong>शारीरिक, मानसिक और सामाजिक</strong> कल्याण की अवस्था है, केवल रोग का न होना नहीं।</li>
+<li><strong>लक्षण</strong> वे हैं जो रोगी महसूस करता है (दर्द, थकान); <strong>चिह्न</strong> देखे या मापे जा सकते हैं (बुख़ार, चकत्ते)।</li>
+<li><strong>संचारी</strong> रोग <strong>रोगजनकों</strong> से होते हैं और फैलते हैं; <strong>असंचारी</strong> रोग (कैंसर, मधुमेह, दमा, हृदय रोग) नहीं फैलते। भारत में अब अधिकतर मौतें असंचारी रोगों से होती हैं। <strong>अभावजन्य रोग</strong> (स्कर्वी, एनीमिया, घेंघा) भी असंचारी हैं।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>रोग</th>
+<th>कारण</th>
+<th>कैसे फैलता है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>इन्फ़्लुएंज़ा, छोटी माता (चिकनपॉक्स), ख़सरा</td>
+<td>विषाणु</td>
+<td>वायु</td>
+</tr>
+<tr>
+<td>तपेदिक</td>
+<td>जीवाणु</td>
+<td>वायु</td>
+</tr>
+<tr>
+<td>हेपेटाइटिस A</td>
+<td>विषाणु</td>
+<td>दूषित जल और भोजन</td>
+</tr>
+<tr>
+<td>हैज़ा, टाइफ़ॉइड</td>
+<td>जीवाणु</td>
+<td>दूषित जल और भोजन</td>
+</tr>
+<tr>
+<td>मलेरिया</td>
+<td><strong>प्रोटोज़ोआ</strong></td>
+<td><em>एनाफ़िलीज़</em> मच्छर</td>
+</tr>
+<tr>
+<td>डेंगू</td>
+<td>विषाणु</td>
+<td><em>एडीज़</em> मच्छर</td>
+</tr>
+<tr>
+<td>एस्केरिएसिस</td>
+<td>गोल कृमि</td>
+<td>दूषित भोजन, जल, मृदा</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>रोगवाहक</strong> वे कीट हैं जो रोगजनक ले जाते हैं, जैसे मच्छर और घरेलू मक्खी।</li>
+<li><strong>प्रतिरक्षा</strong> रोग से लड़ने की शरीर की प्राकृतिक क्षमता है। <strong>टीके</strong> <strong>उपार्जित प्रतिरक्षा</strong> देते हैं; उनमें कमज़ोर या मृत रोगाणु, हानिरहित भाग, या हानिरहित भाग बनाने के निर्देश होते हैं। वे <strong>बचाव</strong> करते हैं, इलाज नहीं।</li>
+<li><strong>एडवर्ड जेनर</strong> ने पहला टीका बनाया (<strong>चेचक</strong> के विरुद्ध गोचेचक, 1700 के दशक के अंत में)। भारत में इससे पुरानी प्रथा <strong>वैरियोलेशन</strong> थी, जिसे <em>टीकेदार</em> करते थे।</li>
+<li><strong>अलेक्ज़ेंडर फ़्लेमिंग</strong> ने <strong>1928</strong> में पहला एंटीबायोटिक <strong>पेनिसिलिन</strong> खोजा। एंटीबायोटिक केवल <strong>जीवाणुओं</strong> पर काम करते हैं, विषाणुओं पर नहीं। दुरुपयोग से <strong>एंटीबायोटिक प्रतिरोध</strong> होता है।</li>
+<li><strong>भारतीय वैज्ञानिक</strong>: <strong>कमल रणदिवे</strong> (कैंसर शोध); <strong>महाराज किशन भान</strong> (बच्चों में गंभीर दस्त के विरुद्ध रोटावायरस टीका)।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>मलेरिया प्रोटोज़ोआ से और डेंगू विषाणु से होता है: दोनों मच्छर फैलाते हैं, पर अलग-अलग प्रकार के। सर्दी, फ़्लू, डेंगू या COVID-19 पर एंटीबायोटिक का कोई असर नहीं होता।</p></div>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>भारत ने 18 नवंबर 2025 को रोगाणुरोधी प्रतिरोध पर दूसरी राष्ट्रीय कार्य योजना (2025–29) शुरू की। IDF डायबिटीज़ एटलस (2025) के अनुसार भारत में मधुमेह वाले लगभग 9 करोड़ वयस्क हैं, जो चीन के बाद सबसे अधिक है।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#3"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch03.html" data-tid="sci-8-science-ch03"><span class="l-en">Take the chapter 3 quiz (7 questions)</span><span class="l-hi sub">अध्याय 3 की प्रश्नोत्तरी दें (7 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: Electricity: Magnetic and Heating Effects</h2>
+<ul>
+<li><strong>Hans Christian Oersted</strong> (1820) found that a current deflects a compass needle: a current makes a <strong>magnetic field</strong>.</li>
+<li>An <strong>electromagnet</strong> is a coil that acts as a magnet only while current flows. An <strong>iron core</strong>, more turns or more current make it stronger. It is used in cranes, electric bells and loudspeakers.</li>
+<li><strong>Heating effect</strong>: a conductor resists current and gets hot. <strong>Nichrome</strong> has high resistance, so it is used in heaters, irons and kettles.</li>
+<li><strong>Cells</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Main points</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Voltaic (Galvanic) cell</td>
+<td>two different metals in a liquid <strong>electrolyte</strong></td>
+</tr>
+<tr>
+<td>Dry cell</td>
+<td><strong>zinc</strong> container is the negative terminal, <strong>carbon</strong> rod the positive; paste electrolyte; single use</td>
+</tr>
+<tr>
+<td>Rechargeable</td>
+<td><strong>lithium-ion</strong> is the most common; needs lithium and cobalt</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Luigi Galvani</strong> thought the electricity came from the frog's leg; <strong>Alessandro Volta</strong> showed that it came from the metals and the liquid, and made the first battery.</li>
+<li><strong>Solid-state batteries</strong> use a solid electrolyte; they promise to be safer and quicker to charge.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>In a dry cell, zinc is negative and carbon is positive. An electromagnet is temporary: switch off the current and the magnetism goes. Lithium and cobalt are "critical minerals", a favourite current affairs link.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 4: विद्युत: चुंबकीय एवं तापीय प्रभाव</h2>
+<ul>
+<li><strong>हैंस क्रिश्चियन ओर्स्टेड</strong> (1820) ने पाया कि धारा कंपास की सुई को विक्षेपित करती है: धारा <strong>चुंबकीय क्षेत्र</strong> बनाती है।</li>
+<li><strong>विद्युत चुंबक</strong> ऐसी कुंडली है जो केवल धारा बहने पर चुंबक का काम करती है। <strong>लोहे का क्रोड</strong>, अधिक फेरे या अधिक धारा उसे प्रबल बनाते हैं। इसका उपयोग क्रेन, विद्युत घंटी और लाउडस्पीकर में होता है।</li>
+<li><strong>ऊष्मीय प्रभाव</strong>: चालक धारा का प्रतिरोध करता है और गर्म होता है। <strong>नाइक्रोम</strong> का प्रतिरोध अधिक है, इसलिए वह हीटर, इस्तरी और केतली में लगता है।</li>
+<li><strong>सेल</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>मुख्य बातें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>वोल्टीय (गैल्वेनी) सेल</td>
+<td>द्रव <strong>विद्युत अपघट्य</strong> में दो अलग धातुएँ</td>
+</tr>
+<tr>
+<td>शुष्क सेल</td>
+<td><strong>जस्ते</strong> का पात्र ऋण टर्मिनल, <strong>कार्बन</strong> छड़ धन टर्मिनल; पेस्ट जैसा अपघट्य; एक बार उपयोग</td>
+</tr>
+<tr>
+<td>पुनः आवेशनीय</td>
+<td><strong>लिथियम-आयन</strong> सबसे आम; लिथियम और कोबाल्ट चाहिए</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>लुइजी गैल्वानी</strong> मानते थे कि बिजली मेंढक की टाँग से आई; <strong>एलेसांद्रो वोल्टा</strong> ने दिखाया कि वह धातुओं और द्रव से आई, और पहली बैटरी बनाई।</li>
+<li><strong>सॉलिड-स्टेट बैटरी</strong> में ठोस विद्युत अपघट्य होता है; इनके अधिक सुरक्षित और जल्दी चार्ज होने की आशा है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>शुष्क सेल में जस्ता ऋण और कार्बन धन है। विद्युत चुंबक अस्थायी है: धारा बंद करते ही चुंबकत्व चला जाता है। लिथियम और कोबाल्ट "क्रिटिकल मिनरल" हैं, जिन पर करेंट अफेयर्स से जुड़े प्रश्न आते हैं।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#4"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch04.html" data-tid="sci-8-science-ch04"><span class="l-en">Take the chapter 4 quiz (5 questions)</span><span class="l-hi sub">अध्याय 4 की प्रश्नोत्तरी दें (5 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Chapter 5: Exploring Forces</h2>
+<ul>
+<li>A <strong>force</strong> is a push or a pull that comes from the interaction of two objects. SI unit: <strong>newton (N)</strong>. It can change speed, direction or shape.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Contact forces</th>
+<th>Non-contact forces</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>muscular force, <strong>friction</strong></td>
+<td><strong>magnetic</strong>, <strong>electrostatic</strong>, <strong>gravitational</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Friction</strong> acts opposite to motion. It arises from tiny unevenness of surfaces. Air and water also cause friction, so aircraft and ships are streamlined.</li>
+<li><strong>Electrostatic force</strong>: like charges repel, unlike charges attract. A charged body can also attract an uncharged one.</li>
+<li><strong>Gravitational force</strong> only <strong>attracts</strong>; magnetic and electrostatic forces can attract or repel.</li>
+<li><strong>Mass</strong> is the amount of matter and stays the same everywhere. <strong>Weight</strong> is the pull of the Earth; it is measured in newtons and changes from place to place. On the Moon, weight is about <strong>one-sixth</strong>.</li>
+<li><strong>Upthrust</strong> (buoyant force) is the upward push of a liquid. <strong>Archimedes' principle</strong>: upthrust equals the weight of the liquid displaced.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Weight changes, mass does not. A spring balance measures weight; a beam balance measures mass. An object floats when it displaces liquid equal to its own weight.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 5: बलों को जानें</h2>
+<ul>
+<li><strong>बल</strong> दो वस्तुओं की अन्योन्यक्रिया से लगने वाला धक्का या खिंचाव है। SI मात्रक: <strong>न्यूटन (N)</strong>। यह चाल, दिशा या आकृति बदल सकता है।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>संपर्क बल</th>
+<th>असंपर्क बल</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>पेशीय बल, <strong>घर्षण</strong></td>
+<td><strong>चुंबकीय</strong>, <strong>स्थिरवैद्युत</strong>, <strong>गुरुत्वाकर्षण</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>घर्षण</strong> गति के विपरीत लगता है। यह सतहों की सूक्ष्म असमानता से पैदा होता है। वायु और जल में भी घर्षण होता है, इसलिए वायुयान और जहाज़ धारारेखीय बनाए जाते हैं।</li>
+<li><strong>स्थिरवैद्युत बल</strong>: समान आवेश एक-दूसरे को हटाते हैं, असमान आवेश खींचते हैं। आवेशित वस्तु अनावेशित वस्तु को भी खींच सकती है।</li>
+<li><strong>गुरुत्वाकर्षण बल</strong> केवल <strong>आकर्षित</strong> करता है; चुंबकीय और स्थिरवैद्युत बल खींच भी सकते हैं और हटा भी सकते हैं।</li>
+<li><strong>द्रव्यमान</strong> पदार्थ की मात्रा है और हर जगह समान रहता है। <strong>भार</strong> पृथ्वी का खिंचाव है; इसे न्यूटन में मापते हैं और यह स्थान के साथ बदलता है। चंद्रमा पर भार लगभग <strong>छठा भाग</strong> होता है।</li>
+<li><strong>उत्प्लावन बल</strong> द्रव का ऊपर की ओर धक्का है। <strong>आर्किमिडीज़ का सिद्धांत</strong>: उत्प्लावन बल हटाए गए द्रव के भार के बराबर होता है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>भार बदलता है, द्रव्यमान नहीं। कमानीदार तुला भार मापती है; दंड तुला द्रव्यमान। वस्तु तब तैरती है जब वह अपने भार के बराबर द्रव हटाती है।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#5"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch05.html" data-tid="sci-8-science-ch05"><span class="l-en">Take the chapter 5 quiz (5 questions)</span><span class="l-hi sub">अध्याय 5 की प्रश्नोत्तरी दें (5 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch05-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s5"><div class="l-en"><h2>Chapter 6: Pressure, Winds, Storms, and Cyclones</h2>
+<ul>
+<li><strong>Pressure = force ÷ area</strong>. Unit: <strong>pascal (Pa)</strong>, or N/m². A smaller area gives more pressure (sharp knife, pointed nail); broad straps reduce it.</li>
+<li><strong>Liquid pressure</strong> grows with depth, so <strong>dams</strong> are broader at the base and water tanks are kept high.</li>
+<li><strong>Atmospheric pressure</strong> is measured in <strong>millibar</strong> or <strong>hectopascal</strong> (1 mb = 1 hPa = 100 Pa); at sea level it is about 1,013 mb.</li>
+<li><strong>Winds</strong> blow from <strong>high</strong> to <strong>low</strong> pressure. Fast winds <strong>lower</strong> the air pressure, which is why a storm can lift a roof.</li>
+<li><strong>Sea breeze</strong> by day, <strong>land breeze</strong> by night, because land heats and cools faster than water.</li>
+<li><strong>Thunderstorm</strong>: lighter, positively charged ice particles rise to the top of the cloud; heavier, negatively charged drops stay below. The sudden flow of charge is <strong>lightning</strong>; the heated air expands with <strong>thunder</strong>. A <strong>lightning conductor</strong> protects a building.</li>
+<li><strong>Local storms before the monsoon</strong>: <strong>Kalboishakhi</strong> (West Bengal, Bihar, Jharkhand), <strong>Bordoisila</strong> (Assam), <strong>mango showers</strong> (Kerala, Karnataka, Tamil Nadu).</li>
+<li><strong>Cyclones</strong> form over <strong>warm oceans</strong>. Heat released when vapour condenses feeds them, and the Earth's rotation makes them spin. The centre, the <strong>eye</strong>, has the lowest pressure and is <strong>calm</strong>. They weaken over land because the supply of moist air is cut off.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Calm at the eye, violent around it. The energy of a cyclone is the <strong>latent heat of condensation</strong>. IMD issues the warnings. In lightning, stay inside a building or a closed car, never under a lone tree.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 6: दाब, पवन, झंझावात एवं चक्रवात</h2>
+<ul>
+<li><strong>दाब = बल ÷ क्षेत्रफल</strong>। मात्रक: <strong>पास्कल (Pa)</strong>, यानी N/m²। कम क्षेत्रफल पर दाब अधिक होता है (तेज़ चाकू, नुकीली कील); चौड़ी पट्टियाँ उसे घटाती हैं।</li>
+<li><strong>द्रव का दाब</strong> गहराई के साथ बढ़ता है, इसलिए <strong>बाँध</strong> नीचे से चौड़े होते हैं और पानी की टंकी ऊँचाई पर रखी जाती है।</li>
+<li><strong>वायुमंडलीय दाब</strong> <strong>मिलीबार</strong> या <strong>हेक्टोपास्कल</strong> में मापते हैं (1 mb = 1 hPa = 100 Pa); समुद्र तल पर यह लगभग 1,013 mb होता है।</li>
+<li><strong>पवन</strong> <strong>उच्च</strong> से <strong>निम्न</strong> दाब की ओर चलती है। तेज़ पवन वायुदाब <strong>घटाती</strong> है, इसीलिए तूफ़ान छत उड़ा सकता है।</li>
+<li>दिन में <strong>समुद्री समीर</strong>, रात में <strong>स्थलीय समीर</strong>, क्योंकि स्थल जल से जल्दी गर्म और ठंडा होता है।</li>
+<li><strong>तड़ित झंझा</strong>: हल्के, धन आवेशित हिमकण बादल के ऊपर चले जाते हैं; भारी, ऋण आवेशित बूँदें नीचे रहती हैं। आवेश का अचानक प्रवाह <strong>तड़ित</strong> है; गर्म वायु फैलकर <strong>गर्जन</strong> करती है। <strong>तड़ित चालक</strong> इमारत की रक्षा करता है।</li>
+<li><strong>मानसून से पहले के स्थानीय तूफ़ान</strong>: <strong>कालबैसाखी</strong> (पश्चिम बंगाल, बिहार, झारखंड), <strong>बोरदोइसिला</strong> (असम), <strong>आम्र वर्षा</strong> (केरल, कर्नाटक, तमिलनाडु)।</li>
+<li><strong>चक्रवात</strong> <strong>गर्म महासागरों</strong> पर बनते हैं। वाष्प के संघनन से निकली ऊष्मा उन्हें ऊर्जा देती है, और पृथ्वी का घूर्णन उन्हें घुमाता है। केंद्र, यानी <strong>आँख</strong>, में दाब सबसे कम होता है और वह <strong>शांत</strong> होती है। स्थल पर वे कमज़ोर पड़ते हैं, क्योंकि नम वायु मिलनी बंद हो जाती है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>आँख में शांति, चारों ओर उग्रता। चक्रवात की ऊर्जा <strong>संघनन की गुप्त ऊष्मा</strong> है। चेतावनी IMD जारी करता है। तड़ित के समय इमारत या बंद कार में रहें, अकेले पेड़ के नीचे कभी नहीं।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#6"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch06.html" data-tid="sci-8-science-ch06"><span class="l-en">Take the chapter 6 quiz (6 questions)</span><span class="l-hi sub">अध्याय 6 की प्रश्नोत्तरी दें (6 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch06-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s6"><div class="l-en"><h2>Chapter 7: Particulate Nature of Matter</h2>
+<ul>
+<li>Matter is made of tiny <strong>constituent particles</strong> held by <strong>interparticle attractions</strong>, with spaces between them.</li>
+<li><strong>Acharya Kanad</strong> spoke of the <strong><em>parmanu</em></strong>, tiny and indivisible, in the <strong><em>Vaisheshika Sutras</em></strong>.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Solid</th>
+<th>Liquid</th>
+<th>Gas</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Attraction</td>
+<td>strongest</td>
+<td>a little weaker</td>
+<td>negligible</td>
+</tr>
+<tr>
+<td>Space between particles</td>
+<td>least</td>
+<td>a little more</td>
+<td>most</td>
+</tr>
+<tr>
+<td>Shape</td>
+<td>fixed</td>
+<td>not fixed</td>
+<td>not fixed</td>
+</tr>
+<tr>
+<td>Volume</td>
+<td>fixed</td>
+<td>fixed</td>
+<td>not fixed</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Melting point</strong> and <strong>boiling point</strong> are measured at atmospheric pressure. <strong>Boiling</strong> happens throughout the liquid at one temperature; <strong>evaporation</strong> happens only at the <strong>surface</strong> and at <strong>any</strong> temperature.</li>
+<li><strong>Ice is an exception</strong>: its particles are farther apart than those of water.</li>
+<li>Heating makes particles move faster, so substances spread (diffuse) faster in hot conditions.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Boiling against evaporation, and ice being less dense than water, are the two usual statement traps. Gases can be squeezed because of the large spaces between particles.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 7: द्रव्य की कणीय प्रकृति</h2>
+<ul>
+<li>पदार्थ सूक्ष्म <strong>घटक कणों</strong> से बना है, जो <strong>अंतराकणीय आकर्षण</strong> से जुड़े हैं और जिनके बीच रिक्त स्थान होता है।</li>
+<li><strong>आचार्य कणाद</strong> ने <strong><em>वैशेषिक सूत्र</em></strong> में सूक्ष्म और अविभाज्य <strong><em>परमाणु</em></strong> की बात कही।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>ठोस</th>
+<th>द्रव</th>
+<th>गैस</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>आकर्षण</td>
+<td>सबसे प्रबल</td>
+<td>थोड़ा कम</td>
+<td>नगण्य</td>
+</tr>
+<tr>
+<td>कणों के बीच स्थान</td>
+<td>सबसे कम</td>
+<td>थोड़ा अधिक</td>
+<td>सबसे अधिक</td>
+</tr>
+<tr>
+<td>आकृति</td>
+<td>निश्चित</td>
+<td>निश्चित नहीं</td>
+<td>निश्चित नहीं</td>
+</tr>
+<tr>
+<td>आयतन</td>
+<td>निश्चित</td>
+<td>निश्चित</td>
+<td>निश्चित नहीं</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>गलनांक</strong> और <strong>क्वथनांक</strong> वायुमंडलीय दाब पर मापे जाते हैं। <strong>क्वथन</strong> एक ही तापमान पर पूरे द्रव में होता है; <strong>वाष्पन</strong> केवल <strong>सतह</strong> पर और <strong>हर</strong> तापमान पर होता है।</li>
+<li><strong>बर्फ़ अपवाद है</strong>: इसके कण जल के कणों से अधिक दूर होते हैं।</li>
+<li>गर्म करने पर कण तेज़ चलते हैं, इसलिए गर्म दशा में पदार्थ जल्दी फैलते (विसरित होते) हैं।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>क्वथन बनाम वाष्पन, और बर्फ़ का जल से कम घना होना, कथनों के दो सामान्य जाल हैं। गैसों को दबाया जा सकता है, क्योंकि उनके कणों के बीच बहुत स्थान होता है।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#7"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch07.html" data-tid="sci-8-science-ch07"><span class="l-en">Take the chapter 7 quiz (4 questions)</span><span class="l-hi sub">अध्याय 7 की प्रश्नोत्तरी दें (4 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch07-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s7"><div class="l-en"><h2>Chapter 8: Nature of Matter: Elements, Compounds, and Mixtures</h2>
+<ul>
+<li><strong>Mixture</strong>: components keep their properties and can be separated by physical methods. <strong>Compound</strong>: elements join chemically in a <strong>fixed ratio</strong> and the properties change. <strong>Element</strong>: cannot be broken into simpler substances.</li>
+<li><strong>Air</strong> is a uniform mixture (nitrogen about 78%). <strong>Lime water turns milky</strong> with carbon dioxide because calcium carbonate forms.</li>
+<li><strong>Alloys are uniform mixtures</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Alloy</th>
+<th>Made of</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stainless steel</td>
+<td>iron, nickel, chromium, a little carbon</td>
+</tr>
+<tr>
+<td>Brass</td>
+<td>copper and <strong>zinc</strong></td>
+</tr>
+<tr>
+<td>Bronze (<em>kamsya</em>)</td>
+<td>copper and <strong>tin</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Metalloids</strong> (silicon, boron) have properties between those of metals and non-metals.</li>
+<li><strong>Minerals</strong> are natural solids with a fixed composition: mostly compounds (quartz, calcite, mica), rarely pure elements (<strong>native</strong> gold, silver, copper, sulphur).</li>
+<li><strong>Graphene aerogel</strong>, made from carbon, is extremely light and porous; it can soak up oil spills.</li>
+<li><strong>Dhokra</strong> art uses the <strong>lost-wax</strong> method: a wax model is covered with clay, the wax is melted out and molten brass or bronze is poured in.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Brass has zinc, bronze has tin. Alloys and air are mixtures, not compounds. Dhokra is lost-wax casting, the method already used for the Dancing Girl of Mohenjo-daro.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 8: द्रव्य की प्रकृति: तत्व, यौगिक और मिश्रण</h2>
+<ul>
+<li><strong>मिश्रण</strong>: घटक अपने गुण बनाए रखते हैं और भौतिक विधियों से अलग हो सकते हैं। <strong>यौगिक</strong>: तत्व <strong>निश्चित अनुपात</strong> में रासायनिक रूप से जुड़ते हैं और गुण बदल जाते हैं। <strong>तत्व</strong>: इससे सरल पदार्थों में नहीं तोड़ा जा सकता।</li>
+<li><strong>वायु</strong> एक समांगी मिश्रण है (नाइट्रोजन लगभग 78%)। कार्बन डाइऑक्साइड से <strong>चूने का पानी दूधिया</strong> हो जाता है, क्योंकि कैल्शियम कार्बोनेट बनता है।</li>
+<li><strong>मिश्रधातुएँ समांगी मिश्रण हैं</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>मिश्रधातु</th>
+<th>किससे बनी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>स्टेनलेस स्टील</td>
+<td>लोहा, निकल, क्रोमियम, थोड़ा कार्बन</td>
+</tr>
+<tr>
+<td>पीतल</td>
+<td>ताँबा और <strong>जस्ता</strong></td>
+</tr>
+<tr>
+<td>काँसा (<em>कांस्य</em>)</td>
+<td>ताँबा और <strong>टिन</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>उपधातुओं</strong> (सिलिकॉन, बोरॉन) के गुण धातुओं और अधातुओं के बीच के होते हैं।</li>
+<li><strong>खनिज</strong> निश्चित संघटन वाले प्राकृतिक ठोस हैं: अधिकतर यौगिक (क्वार्ट्ज़, कैल्साइट, अभ्रक), कभी-कभी शुद्ध तत्व (<strong>मुक्त</strong> सोना, चाँदी, ताँबा, गंधक)।</li>
+<li>कार्बन से बना <strong>ग्राफ़ीन एरोजेल</strong> अत्यंत हल्का और छिद्रयुक्त है; यह तेल रिसाव सोख सकता है।</li>
+<li><strong>ढोकरा</strong> कला में <strong>लुप्त मोम</strong> विधि है: मोम के प्रतिरूप पर मिट्टी चढ़ाते हैं, मोम पिघलाकर निकालते हैं और पिघला पीतल या काँसा भरते हैं।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>पीतल में जस्ता, काँसे में टिन। मिश्रधातु और वायु मिश्रण हैं, यौगिक नहीं। ढोकरा लुप्त मोम ढलाई है; मोहनजोदड़ो की नर्तकी भी इसी विधि से बनी थी।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#8"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch08.html" data-tid="sci-8-science-ch08"><span class="l-en">Take the chapter 8 quiz (6 questions)</span><span class="l-hi sub">अध्याय 8 की प्रश्नोत्तरी दें (6 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch08-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s8"><div class="l-en"><h2>Chapter 9: The Amazing World of Solutes, Solvents, and Solutions</h2>
+<ul>
+<li><strong>Solute</strong> dissolves, <strong>solvent</strong> dissolves it. When two liquids mix, the one in <strong>larger</strong> amount is the solvent. In sugar syrup, water is still called the solvent.</li>
+<li>A <strong>saturated</strong> solution can take no more solute at that temperature.</li>
+<li>With rising temperature, the solubility of most <strong>solids increases</strong> and that of <strong>gases decreases</strong>. Cold water therefore holds more oxygen for fish, and warm water discharge harms them.</li>
+<li><strong>Density = mass ÷ volume</strong>. Heating usually lowers density. Pressure changes the density of gases a lot, of solids and liquids very little.</li>
+<li><strong>Water is densest at 4 °C</strong>. Ice is less dense, so it floats and keeps the water below liquid: fish survive in frozen lakes.</li>
+<li>The density of the Earth's layers <strong>increases</strong> towards the centre.</li>
+<li><strong>Asima Chatterjee</strong> worked on medicinal plants (drugs against epilepsy and malaria) and was the first woman to receive the <strong>Shanti Swarup Bhatnagar</strong> award in chemical science.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Solids and gases behave in opposite ways when water is warmed. "Thermal pollution" is this chapter in one phrase: warm water holds less oxygen.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 9: विलेयों, विलायकों और विलयनों का अद्भुत संसार</h2>
+<ul>
+<li><strong>विलेय</strong> घुलता है, <strong>विलायक</strong> उसे घोलता है। दो द्रव मिलने पर <strong>अधिक</strong> मात्रा वाला विलायक है। चाशनी में भी जल को ही विलायक कहते हैं।</li>
+<li><strong>संतृप्त</strong> विलयन उस तापमान पर और विलेय नहीं घोल सकता।</li>
+<li>तापमान बढ़ने पर अधिकतर <strong>ठोसों की विलेयता बढ़ती</strong> है और <strong>गैसों की घटती</strong> है। इसलिए ठंडे जल में मछलियों के लिए अधिक ऑक्सीजन होती है, और गर्म जल छोड़ने से उन्हें हानि होती है।</li>
+<li><strong>घनत्व = द्रव्यमान ÷ आयतन</strong>। गर्म करने पर घनत्व प्रायः घटता है। दाब से गैसों का घनत्व बहुत बदलता है, ठोस और द्रव का बहुत कम।</li>
+<li><strong>जल का घनत्व 4 °C पर सबसे अधिक</strong> होता है। बर्फ़ कम घनी है, इसलिए वह तैरती है और नीचे का जल द्रव बना रहता है: जमी झीलों में मछलियाँ जीवित रहती हैं।</li>
+<li>पृथ्वी की परतों का घनत्व केंद्र की ओर <strong>बढ़ता</strong> है।</li>
+<li><strong>असीमा चटर्जी</strong> ने औषधीय पौधों पर काम किया (मिर्गी और मलेरिया की दवाएँ) और रासायनिक विज्ञान में <strong>शांति स्वरूप भटनागर</strong> पुरस्कार पाने वाली पहली महिला बनीं।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>जल गर्म होने पर ठोस और गैस उलटा व्यवहार करते हैं। "तापीय प्रदूषण" इस अध्याय का सार है: गर्म जल में ऑक्सीजन कम होती है।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#9"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch09.html" data-tid="sci-8-science-ch09"><span class="l-en">Take the chapter 9 quiz (5 questions)</span><span class="l-hi sub">अध्याय 9 की प्रश्नोत्तरी दें (5 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch09-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s9"><div class="l-en"><h2>Chapter 10: Light: Mirrors and Lenses</h2>
+<ul>
+<li><strong>Laws of reflection</strong>: angle of incidence = angle of reflection; the incident ray, the normal and the reflected ray lie in one plane. They hold for <strong>all</strong> mirrors.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>What it does to light</th>
+<th>Image</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Concave mirror</td>
+<td><strong>converges</strong></td>
+<td>erect and enlarged when near; inverted when far</td>
+<td>torches, headlights, dentist's mirror, solar furnace</td>
+</tr>
+<tr>
+<td>Convex mirror</td>
+<td><strong>diverges</strong></td>
+<td>always erect and smaller; wide view</td>
+<td>side-view mirrors, road bends</td>
+</tr>
+<tr>
+<td>Convex lens</td>
+<td><strong>converges</strong></td>
+<td>enlarged when near</td>
+<td>magnifying glass, camera, eye</td>
+</tr>
+<tr>
+<td>Concave lens</td>
+<td><strong>diverges</strong></td>
+<td>always erect and smaller</td>
+<td>spectacles for short sight</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>"Objects in mirror are closer than they appear"</strong>: a convex mirror makes them look small and far.</li>
+<li><strong>Solar concentrators</strong> use mirrors or lenses to make steam for electricity or cooking.</li>
+<li>More than 800 years ago, in the time of <strong>Bhaskara II</strong>, astronomers watched planets reflected in bowls of water.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Concave <strong>mirror</strong> and convex <strong>lens</strong> converge; convex mirror and concave lens diverge. The two that always give an erect, smaller image are the convex mirror and the concave lens.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 10: प्रकाश: दर्पण एवं लेंस</h2>
+<ul>
+<li><strong>परावर्तन के नियम</strong>: आपतन कोण = परावर्तन कोण; आपतित किरण, अभिलंब और परावर्तित किरण एक ही तल में होते हैं। ये <strong>सभी</strong> दर्पणों पर लागू हैं।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>प्रकाश पर प्रभाव</th>
+<th>प्रतिबिंब</th>
+<th>उपयोग</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>अवतल दर्पण</td>
+<td><strong>अभिसारित</strong> करता है</td>
+<td>पास होने पर सीधा और बड़ा; दूर होने पर उलटा</td>
+<td>टॉर्च, हेडलाइट, दंत दर्पण, सौर भट्ठी</td>
+</tr>
+<tr>
+<td>उत्तल दर्पण</td>
+<td><strong>अपसारित</strong> करता है</td>
+<td>हमेशा सीधा और छोटा; विस्तृत दृश्य</td>
+<td>वाहन के बग़ल के दर्पण, सड़क के मोड़</td>
+</tr>
+<tr>
+<td>उत्तल लेंस</td>
+<td><strong>अभिसारित</strong> करता है</td>
+<td>पास होने पर बड़ा</td>
+<td>आवर्धक लेंस, कैमरा, आँख</td>
+</tr>
+<tr>
+<td>अवतल लेंस</td>
+<td><strong>अपसारित</strong> करता है</td>
+<td>हमेशा सीधा और छोटा</td>
+<td>निकट दृष्टि दोष का चश्मा</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>"दर्पण में दिखने वाली वस्तुएँ वास्तव में अधिक पास हैं"</strong>: उत्तल दर्पण उन्हें छोटा और दूर दिखाता है।</li>
+<li><strong>सौर सांद्रक</strong> दर्पण या लेंस से भाप बनाते हैं, जो बिजली या खाना पकाने में काम आती है।</li>
+<li>800 से अधिक वर्ष पहले, <strong>भास्कर द्वितीय</strong> के समय, खगोलविद पानी के कटोरों में ग्रहों का परावर्तन देखते थे।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>अवतल <strong>दर्पण</strong> और उत्तल <strong>लेंस</strong> अभिसारित करते हैं; उत्तल दर्पण और अवतल लेंस अपसारित। हमेशा सीधा और छोटा प्रतिबिंब देने वाले दो हैं: उत्तल दर्पण और अवतल लेंस।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#10"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch10.html" data-tid="sci-8-science-ch10"><span class="l-en">Take the chapter 10 quiz (5 questions)</span><span class="l-hi sub">अध्याय 10 की प्रश्नोत्तरी दें (5 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch10-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s10"><div class="l-en"><h2>Chapter 11: Keeping Time with the Skies</h2>
+<ul>
+<li><strong>Phases of the Moon</strong> occur because we see different parts of its lit half as it goes round the Earth, <strong>not</strong> because of the Earth's shadow. <strong>Waning</strong> is <em>Krishna Paksha</em>, <strong>waxing</strong> is <em>Shukla Paksha</em>. The Moon rises about <strong>50 minutes later</strong> each day.</li>
+<li><strong>Calendars</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Based on</th>
+<th>Length of year</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lunar</td>
+<td>phases of the Moon</td>
+<td>354 days; seasons shift (Eid)</td>
+</tr>
+<tr>
+<td>Solar</td>
+<td>the Earth's revolution</td>
+<td>about 365¼ days (Gregorian)</td>
+</tr>
+<tr>
+<td>Luni-solar</td>
+<td>both; an extra month (<strong><em>Adhika Maasa</em></strong>) is added every few years</td>
+<td>Diwali, Holi</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Leap year rule</strong>: every 4 years, but century years only if divisible by <strong>400</strong> (2000 was a leap year, 1900 was not).</li>
+<li>The <strong>sidereal</strong> year (by the stars) is about 20 minutes longer than the <strong>tropical</strong> year (by the seasons). So Makar Sankranti moves ahead by one day in about 71 years.</li>
+<li><strong>Indian National Calendar</strong>: a <strong>solar</strong> calendar of the <strong>Saka</strong> era. The year begins with <strong>Chaitra</strong> on <strong>22 March</strong> (21 March in a leap year). It was recommended by the <strong>Calendar Reform Committee</strong> (1952), chaired by <strong>Meghnad Saha</strong>.</li>
+<li><em>Amant</em> months end on the new Moon, <em>Purnimant</em> months on the full Moon. The <strong>Rashtriya Panchang</strong> is published by the Positional Astronomy Centre of IMD.</li>
+<li><strong>Artificial satellites</strong> mostly orbit about 800 km up, once in about 100 minutes. <strong>Cartosat</strong> maps the Earth, <strong>AstroSat</strong> studies stars, <strong>Aditya-L1</strong> studies the Sun; <strong>Bhuvan</strong> is ISRO's map platform. <strong>Vikram Sarabhai</strong> is the father of the Indian space programme.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>The national calendar is solar, not luni-solar. The Moon's phases have nothing to do with the Earth's shadow; that causes a lunar eclipse. Saka year = Gregorian year − 78 (from 22 March).</p></div>
+<div class="callout"><div class="ct">Updates since the book</div><p>The book gives 21 March 1956 for the start of the national calendar; the government's own portal gives <strong>22 March 1957</strong> (1 Chaitra 1879 Saka), and that is the date to remember for the exam.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 11: आकाशीय परिघटनाएँ और काल-निर्धारण</h2>
+<ul>
+<li><strong>चंद्रमा की कलाएँ</strong> इसलिए होती हैं कि पृथ्वी की परिक्रमा करते समय हमें उसके प्रकाशित आधे भाग के अलग-अलग अंश दिखते हैं, पृथ्वी की छाया के कारण <strong>नहीं</strong>। <strong>घटता</strong> काल <em>कृष्ण पक्ष</em> है, <strong>बढ़ता</strong> काल <em>शुक्ल पक्ष</em>। चंद्रमा हर दिन लगभग <strong>50 मिनट देर से</strong> उगता है।</li>
+<li><strong>कैलेंडर</strong>:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>आधार</th>
+<th>वर्ष की लंबाई</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>चांद्र</td>
+<td>चंद्रमा की कलाएँ</td>
+<td>354 दिन; ऋतुएँ खिसकती हैं (ईद)</td>
+</tr>
+<tr>
+<td>सौर</td>
+<td>पृथ्वी का परिक्रमण</td>
+<td>लगभग 365¼ दिन (ग्रेगोरियन)</td>
+</tr>
+<tr>
+<td>चांद्र-सौर</td>
+<td>दोनों; हर कुछ वर्ष में एक अतिरिक्त मास (<strong><em>अधिक मास</em></strong>) जुड़ता है</td>
+<td>दीवाली, होली</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>लीप वर्ष का नियम</strong>: हर 4 वर्ष में, पर शताब्दी वर्ष तभी जब वह <strong>400</strong> से विभाज्य हो (2000 लीप वर्ष था, 1900 नहीं)।</li>
+<li><strong>नाक्षत्र</strong> वर्ष (तारों के अनुसार) <strong>सायन</strong> वर्ष (ऋतुओं के अनुसार) से लगभग 20 मिनट लंबा है। इसलिए मकर संक्रांति लगभग 71 वर्ष में एक दिन आगे खिसकती है।</li>
+<li><strong>भारतीय राष्ट्रीय कैलेंडर</strong>: <strong>शक</strong> संवत् का <strong>सौर</strong> कैलेंडर। वर्ष <strong>चैत्र</strong> से, <strong>22 मार्च</strong> को शुरू होता है (लीप वर्ष में 21 मार्च)। इसकी सिफ़ारिश <strong>कैलेंडर सुधार समिति</strong> (1952) ने की, जिसके अध्यक्ष <strong>मेघनाद साहा</strong> थे।</li>
+<li><em>अमांत</em> मास अमावस्या को और <em>पूर्णिमांत</em> मास पूर्णिमा को समाप्त होता है। <strong>राष्ट्रीय पंचांग</strong> IMD का पोज़ीशनल एस्ट्रोनॉमी सेंटर प्रकाशित करता है।</li>
+<li><strong>कृत्रिम उपग्रह</strong> अधिकतर लगभग 800 किमी ऊपर, लगभग 100 मिनट में एक चक्कर लगाते हैं। <strong>कार्टोसैट</strong> पृथ्वी का मानचित्रण करता है, <strong>एस्ट्रोसैट</strong> तारों का और <strong>आदित्य-L1</strong> सूर्य का अध्ययन करता है; <strong>भुवन</strong> ISRO का मानचित्र मंच है। <strong>विक्रम साराभाई</strong> भारतीय अंतरिक्ष कार्यक्रम के जनक हैं।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>राष्ट्रीय कैलेंडर सौर है, चांद्र-सौर नहीं। चंद्रमा की कलाओं का पृथ्वी की छाया से कोई संबंध नहीं; छाया से चंद्र ग्रहण होता है। शक वर्ष = ग्रेगोरियन वर्ष − 78 (22 मार्च से)।</p></div>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>पुस्तक में राष्ट्रीय कैलेंडर की शुरुआत 21 मार्च 1956 दी गई है; सरकार के अपने पोर्टल पर यह <strong>22 मार्च 1957</strong> (1 चैत्र 1879 शक) है, और परीक्षा के लिए यही तारीख़ याद रखें।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#11"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch11.html" data-tid="sci-8-science-ch11"><span class="l-en">Take the chapter 11 quiz (6 questions)</span><span class="l-hi sub">अध्याय 11 की प्रश्नोत्तरी दें (6 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch11-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s11"><div class="l-en"><h2>Chapter 12: How Nature Works in Harmony</h2>
+<ul>
+<li><strong>Habitat</strong> has <strong>biotic</strong> (living) and <strong>abiotic</strong> (non-living) parts. A <strong>population</strong> is one kind of organism in a place; a <strong>community</strong> is all the populations; community plus abiotic parts make an <strong>ecosystem</strong>.</li>
+<li><strong>Producers</strong> (first trophic level) → <strong>consumers</strong> → <strong>decomposers</strong> (saprotrophs) that recycle nutrients. Linked food chains form a <strong>food web</strong>.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Relationship</th>
+<th>Who gains</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Mutualism</td>
+<td>both</td>
+<td>bee and flower</td>
+</tr>
+<tr>
+<td>Commensalism</td>
+<td>one gains, the other is unaffected</td>
+<td>orchid on a tree</td>
+</tr>
+<tr>
+<td>Parasitism</td>
+<td>one gains, the other is harmed</td>
+<td>tick on a dog</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Frog legs</strong>: India exported them in large numbers in the 1980s; frogs fell, insect pests rose and more pesticide was used, so the export was <strong>banned</strong>.</li>
+<li><strong>Elephant corridors</strong> join forests and reduce conflict with people.</li>
+<li><strong>Khichan</strong> village (Jodhpur region, Rajasthan) is a winter home of the <strong>demoiselle crane</strong>.</li>
+<li><strong>Sundarbans</strong>: the largest mangrove forest in the world and a World Heritage Site since <strong>1987</strong>. Mangroves slow storms and store carbon.</li>
+<li><strong>A.J.T. Johnsingh</strong> studied predators and prey in <strong>Bandipur</strong>.</li>
+<li><strong><em>Vrikshayurveda</em></strong> advises feeding the soil with <strong>Kunapa Jala</strong>, a fermented liquid manure.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Keep the ladder clear: population → community → ecosystem. Protected areas named in the book are map questions: Keibul Lamjao (Manipur), Hemis (Ladakh), Eaglenest (Arunachal Pradesh), Pirotan (Gujarat), Manas (Assam).</p></div>
+<div class="callout"><div class="ct">Updates since the book</div><p><strong>Khichan</strong> and Menar, both in Rajasthan, became Ramsar sites in June 2025.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 12: प्रकृति कैसे सामंजस्य में कार्य करती है</h2>
+<ul>
+<li><strong>आवास</strong> के <strong>जैव</strong> (सजीव) और <strong>अजैव</strong> (निर्जीव) भाग होते हैं। <strong>समष्टि</strong> एक स्थान पर एक ही प्रकार के जीव हैं; सभी समष्टियाँ मिलकर <strong>समुदाय</strong> बनाती हैं; समुदाय और अजैव भाग मिलकर <strong>पारितंत्र</strong> बनाते हैं।</li>
+<li><strong>उत्पादक</strong> (पहला पोषी स्तर) → <strong>उपभोक्ता</strong> → <strong>अपघटक</strong> (मृतजीवी), जो पोषक तत्वों का पुनर्चक्रण करते हैं। जुड़ी हुई खाद्य शृंखलाएँ <strong>खाद्य जाल</strong> बनाती हैं।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>संबंध</th>
+<th>किसे लाभ</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सहोपकारिता</td>
+<td>दोनों को</td>
+<td>मधुमक्खी और फूल</td>
+</tr>
+<tr>
+<td>सहभोजिता</td>
+<td>एक को लाभ, दूसरे पर असर नहीं</td>
+<td>पेड़ पर ऑर्किड</td>
+</tr>
+<tr>
+<td>परजीविता</td>
+<td>एक को लाभ, दूसरे को हानि</td>
+<td>कुत्ते पर किलनी</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>मेंढक की टाँगें</strong>: भारत ने 1980 के दशक में इनका बड़ा निर्यात किया; मेंढक घटे, कीट बढ़े और अधिक पीड़कनाशी लगे, इसलिए निर्यात पर <strong>प्रतिबंध</strong> लगा।</li>
+<li><strong>हाथी गलियारे</strong> वनों को जोड़ते हैं और लोगों से टकराव घटाते हैं।</li>
+<li><strong>खीचन</strong> गाँव (जोधपुर क्षेत्र, राजस्थान) <strong>कुरजां (डेमोइसेल क्रेन)</strong> का शीतकालीन घर है।</li>
+<li><strong>सुंदरबन</strong>: विश्व का सबसे बड़ा मैंग्रोव वन और <strong>1987</strong> से विश्व धरोहर स्थल। मैंग्रोव तूफ़ानों को धीमा करते हैं और कार्बन जमा रखते हैं।</li>
+<li><strong>ए.जे.टी. जॉनसिंह</strong> ने <strong>बांदीपुर</strong> में परभक्षी और शिकार का अध्ययन किया।</li>
+<li><strong><em>वृक्षायुर्वेद</em></strong> मृदा को <strong>कुणप जल</strong> नामक किण्वित द्रव खाद से पोषित करने की सलाह देता है।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>क्रम स्पष्ट रखें: समष्टि → समुदाय → पारितंत्र। पुस्तक में दिए संरक्षित क्षेत्र मानचित्र के प्रश्न हैं: केइबुल लामजाओ (मणिपुर), हेमिस (लद्दाख), ईगलनेस्ट (अरुणाचल प्रदेश), पिरोटन (गुजरात), मानस (असम)।</p></div>
+<div class="callout"><div class="ct">पुस्तक के बाद के बदलाव</div><p>राजस्थान के <strong>खीचन</strong> और मेनार जून 2025 में रामसर स्थल बने।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#12"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch12.html" data-tid="sci-8-science-ch12"><span class="l-en">Take the chapter 12 quiz (6 questions)</span><span class="l-hi sub">अध्याय 12 की प्रश्नोत्तरी दें (6 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch12-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s12"><div class="l-en"><h2>Chapter 13: Our Home: Earth, a Unique Life Sustaining Planet</h2>
+<ul>
+<li><strong>Habitable (Goldilocks) zone</strong>: the range of distances from a star where water stays liquid. <strong>Mars</strong> lies at its edge.</li>
+<li><strong>Greenhouse effect</strong> keeps the Earth warm enough. <strong>Venus</strong> is hotter than Mercury because its air is almost all <strong>carbon dioxide</strong>.</li>
+<li><strong>Size</strong> matters: enough gravity to hold an atmosphere. <strong>Ozone</strong> (three oxygen atoms) blocks ultraviolet rays.</li>
+<li>The <strong>magnetic field</strong>, probably due to moving <strong>molten iron</strong> in the core, turns away <strong>cosmic rays</strong> and the <strong>solar wind</strong>.</li>
+<li><strong>Spheres</strong>: atmosphere, hydrosphere, <strong>geosphere</strong> and biosphere. <strong>Geodiversity</strong> is the variety of rocks, soils and landforms.</li>
+<li><strong>Reproduction</strong>: <strong>asexual</strong> gives exact copies (<em>Amoeba</em> divides, <em>Hydra</em> buds, plants grow from cuttings); <strong>sexual</strong> mixes the genes of two parents. <strong>Gametes</strong> carry half the genetic material.</li>
+<li><strong>Triple planetary crisis</strong>: <strong>climate change, biodiversity loss and pollution</strong>.</li>
+<li><strong>Agreements</strong>: <strong>Montreal Protocol</strong> 1987 (CFCs and ozone), <strong>Earth Summit</strong> 1992, <strong>Kyoto Protocol</strong> (in force 2005), <strong>Paris Agreement</strong> 2015.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>The triple planetary crisis has three fixed parts; "water scarcity" is a common false option. The Montreal Protocol deals with ozone, not directly with climate, though its Kigali Amendment (2016) cuts HFCs, which are greenhouse gases.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 13: हमारा आवास: पृथ्वी, एक अद्वितीय जीवनदायी ग्रह</h2>
+<ul>
+<li><strong>वासयोग्य (गोल्डीलॉक्स) क्षेत्र</strong>: तारे से दूरी की वह सीमा जिसमें जल द्रव रहता है। <strong>मंगल</strong> इसके किनारे पर है।</li>
+<li><strong>ग्रीनहाउस प्रभाव</strong> पृथ्वी को पर्याप्त गर्म रखता है। <strong>शुक्र</strong> बुध से अधिक गर्म है, क्योंकि उसकी वायु लगभग पूरी <strong>कार्बन डाइऑक्साइड</strong> है।</li>
+<li><strong>आकार</strong> महत्वपूर्ण है: वायुमंडल को रोकने लायक़ गुरुत्व। <strong>ओज़ोन</strong> (ऑक्सीजन के तीन परमाणु) पराबैंगनी किरणें रोकती है।</li>
+<li><strong>चुंबकीय क्षेत्र</strong>, जो संभवतः क्रोड में <strong>पिघले लोहे</strong> की गति से बनता है, <strong>ब्रह्मांडीय किरणों</strong> और <strong>सौर पवन</strong> को मोड़ देता है।</li>
+<li><strong>मंडल</strong>: वायुमंडल, जलमंडल, <strong>भूमंडल</strong> और जैवमंडल। <strong>भू-विविधता</strong> शैलों, मृदाओं और स्थलरूपों की विविधता है।</li>
+<li><strong>जनन</strong>: <strong>अलैंगिक</strong> में हूबहू प्रतियाँ बनती हैं (<em>अमीबा</em> विभाजित होता है, <em>हाइड्रा</em> में मुकुल बनते हैं, पौधे कलम से उगते हैं); <strong>लैंगिक</strong> में दो जनकों के जीन मिलते हैं। <strong>युग्मकों</strong> में आधा आनुवंशिक पदार्थ होता है।</li>
+<li><strong>तिहरा ग्रहीय संकट</strong>: <strong>जलवायु परिवर्तन, जैव विविधता की हानि और प्रदूषण</strong>।</li>
+<li><strong>समझौते</strong>: <strong>मॉन्ट्रियल प्रोटोकॉल</strong> 1987 (CFC और ओज़ोन), <strong>पृथ्वी शिखर सम्मेलन</strong> 1992, <strong>क्योटो प्रोटोकॉल</strong> (2005 में लागू), <strong>पेरिस समझौता</strong> 2015।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>तिहरे ग्रहीय संकट के तीन निश्चित भाग हैं; "जल की कमी" एक सामान्य गलत विकल्प है। मॉन्ट्रियल प्रोटोकॉल ओज़ोन से संबंधित है, सीधे जलवायु से नहीं, हालाँकि इसका किगाली संशोधन (2016) HFC घटाता है, जो ग्रीनहाउस गैसें हैं।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#13"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch13.html" data-tid="sci-8-science-ch13"><span class="l-en">Take the chapter 13 quiz (6 questions)</span><span class="l-hi sub">अध्याय 13 की प्रश्नोत्तरी दें (6 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch13-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s13"><div class="l-en"><h2>Topics from the older edition worth reading: Crops, Coal and Petroleum, Combustion, Sound, Hormones, Electroplating, Conservation</h2>
+<p>These chapters were in the earlier Class 8 book. They are still useful for Prelims.</p>
+<ul>
+<li><strong>Crops</strong>: <strong>kharif</strong> (June to September: paddy, maize, soyabean, groundnut, cotton) and <strong>rabi</strong> (October to March: wheat, gram, pea, mustard, linseed). <strong>Manure</strong> adds humus; <strong>fertilisers</strong> add nutrients but no humus.</li>
+<li><strong>Coal</strong> formed from buried plants by <strong>carbonisation</strong>. Heating it without air gives:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Product</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coke</td>
+<td>making steel</td>
+</tr>
+<tr>
+<td>Coal tar</td>
+<td>dyes, drugs, paints, naphthalene balls</td>
+</tr>
+<tr>
+<td>Coal gas</td>
+<td>fuel</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Petroleum</strong> formed from dead <strong>sea organisms</strong>. Refining gives LPG, petrol, kerosene, diesel, lubricating oil, paraffin wax and <strong>bitumen</strong> (for roads).</li>
+<li><strong>Combustion</strong> needs fuel, air and heat up to the <strong>ignition temperature</strong>. <strong>Carbon dioxide</strong> is the best extinguisher for electrical and petrol fires; water is not. The <strong>outer</strong> zone of a candle flame is the hottest. <strong>Calorific value</strong> is highest for <strong>hydrogen</strong>. Unburnt carbon and carbon monoxide come from incomplete burning; oxides of sulphur and nitrogen cause <strong>acid rain</strong>.</li>
+<li><strong>Sound</strong> needs a medium; it cannot travel in a vacuum. <strong>Loudness</strong> depends on <strong>amplitude</strong>, <strong>pitch</strong> on <strong>frequency</strong>. Human hearing: <strong>20 Hz to 20,000 Hz</strong>. Noise is measured in <strong>decibels</strong>.</li>
+<li><strong>Hormones</strong> come from endocrine glands: <strong>pituitary</strong> (growth hormone), <strong>thyroid</strong> (thyroxine, needs <strong>iodine</strong>), <strong>pancreas</strong> (insulin), <strong>adrenal</strong> (adrenaline). In insects and frogs, hormones control <strong>metamorphosis</strong>. <strong>Sex</strong> of a child is decided by the father's X or Y chromosome.</li>
+<li><strong>Electroplating</strong> coats one metal with another using current: <strong>chromium</strong> on car parts, <strong>tin</strong> on food cans, <strong>zinc</strong> on iron (galvanising).</li>
+<li><strong>Conservation</strong>: <strong>endemic</strong> species live only in one area; the <strong>Red Data Book</strong> lists endangered species; a <strong>biosphere reserve</strong> has core, buffer and transition zones.</li>
+<li><strong>Plastics and fibres</strong>: <strong>thermoplastics</strong> (PVC, polythene) soften on heating; <strong>thermosetting</strong> plastics (<strong>Bakelite</strong>, melamine) do not. <strong>Rayon</strong> is made from wood pulp; <strong>nylon</strong> was the first fully synthetic fibre.</li>
+</ul>
+<div class="callout"><div class="ct">Prelims angle</div><p>Coke, coal tar and bitumen are easily confused: bitumen comes from petroleum. Pitch goes with frequency, loudness with amplitude. Water must never be used on an oil or electrical fire.</p></div></div><div class="l-hi" lang="hi"><h2>पुराने संस्करण के पढ़ने योग्य विषय: फ़सलें, कोयला और पेट्रोलियम, दहन, ध्वनि, हॉर्मोन, विद्युत लेपन, संरक्षण</h2>
+<p>ये अध्याय कक्षा 8 की पिछली पुस्तक में थे। प्रारंभिक परीक्षा के लिए ये अब भी उपयोगी हैं।</p>
+<ul>
+<li><strong>फ़सलें</strong>: <strong>खरीफ़</strong> (जून से सितंबर: धान, मक्का, सोयाबीन, मूँगफली, कपास) और <strong>रबी</strong> (अक्टूबर से मार्च: गेहूँ, चना, मटर, सरसों, अलसी)। <strong>खाद</strong> ह्यूमस देती है; <strong>उर्वरक</strong> पोषक तत्व देते हैं पर ह्यूमस नहीं।</li>
+<li><strong>कोयला</strong> दबे हुए पौधों से <strong>कार्बनीकरण</strong> द्वारा बना। उसे बिना वायु के गर्म करने पर मिलता है:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>उत्पाद</th>
+<th>उपयोग</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>कोक</td>
+<td>इस्पात बनाना</td>
+</tr>
+<tr>
+<td>कोलतार</td>
+<td>रंजक, दवाएँ, पेंट, नैफ़्थलीन की गोलियाँ</td>
+</tr>
+<tr>
+<td>कोल गैस</td>
+<td>ईंधन</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>पेट्रोलियम</strong> मृत <strong>समुद्री जीवों</strong> से बना। परिष्करण से LPG, पेट्रोल, मिट्टी का तेल, डीज़ल, स्नेहक तेल, पैराफ़िन मोम और <strong>बिटुमेन</strong> (सड़कों के लिए) मिलते हैं।</li>
+<li><strong>दहन</strong> के लिए ईंधन, वायु और <strong>ज्वलन ताप</strong> तक ऊष्मा चाहिए। बिजली और पेट्रोल की आग के लिए <strong>कार्बन डाइऑक्साइड</strong> सबसे अच्छा अग्निशामक है; पानी नहीं। मोमबत्ती की लौ का <strong>बाहरी</strong> भाग सबसे गर्म होता है। <strong>ऊष्मीय मान</strong> <strong>हाइड्रोजन</strong> का सबसे अधिक है। अपूर्ण दहन से बिना जला कार्बन और कार्बन मोनोऑक्साइड बनते हैं; सल्फ़र और नाइट्रोजन के ऑक्साइड से <strong>अम्ल वर्षा</strong> होती है।</li>
+<li><strong>ध्वनि</strong> को माध्यम चाहिए; वह निर्वात में नहीं चल सकती। <strong>प्रबलता</strong> <strong>आयाम</strong> पर और <strong>तारत्व</strong> <strong>आवृत्ति</strong> पर निर्भर है। मनुष्य की श्रवण सीमा: <strong>20 Hz से 20,000 Hz</strong>। शोर <strong>डेसिबल</strong> में मापते हैं।</li>
+<li><strong>हॉर्मोन</strong> अंतःस्रावी ग्रंथियों से आते हैं: <strong>पीयूष</strong> (वृद्धि हॉर्मोन), <strong>थायरॉइड</strong> (थायरॉक्सिन, जिसे <strong>आयोडीन</strong> चाहिए), <strong>अग्न्याशय</strong> (इंसुलिन), <strong>अधिवृक्क</strong> (एड्रिनलिन)। कीटों और मेंढकों में हॉर्मोन <strong>कायांतरण</strong> को नियंत्रित करते हैं। बच्चे का <strong>लिंग</strong> पिता के X या Y गुणसूत्र से तय होता है।</li>
+<li><strong>विद्युत लेपन</strong> में धारा से एक धातु पर दूसरी की परत चढ़ाते हैं: कार के पुर्ज़ों पर <strong>क्रोमियम</strong>, भोजन के डिब्बों पर <strong>टिन</strong>, लोहे पर <strong>जस्ता</strong> (गैल्वनीकरण)।</li>
+<li><strong>संरक्षण</strong>: <strong>स्थानिक</strong> प्रजातियाँ केवल एक क्षेत्र में रहती हैं; <strong>रेड डाटा बुक</strong> संकटग्रस्त प्रजातियों की सूची है; <strong>जैवमंडल आरक्षित क्षेत्र</strong> में क्रोड, बफ़र और संक्रमण क्षेत्र होते हैं।</li>
+<li><strong>प्लास्टिक और रेशे</strong>: <strong>थर्मोप्लास्टिक</strong> (PVC, पॉलिथीन) गर्म करने पर नरम होते हैं; <strong>थर्मोसेटिंग</strong> प्लास्टिक (<strong>बैकेलाइट</strong>, मेलामाइन) नहीं होते। <strong>रेयॉन</strong> काष्ठ लुगदी से बनता है; <strong>नायलॉन</strong> पहला पूर्णतः संश्लेषित रेशा था।</li>
+</ul>
+<div class="callout"><div class="ct">प्रारंभिक परीक्षा दृष्टिकोण</div><p>कोक, कोलतार और बिटुमेन में भ्रम होता है: बिटुमेन पेट्रोलियम से मिलता है। तारत्व आवृत्ति से, प्रबलता आयाम से जुड़ी है। तेल या बिजली की आग पर पानी कभी न डालें।</p></div></div></section><div class="qz noprint" data-rk="sci-8-science#14"><a class="btn pri" href="../ncert-quiz/sci-8-science-ch14.html" data-tid="sci-8-science-ch14"><span class="l-en">Take the chapter 14 quiz (8 questions)</span><span class="l-hi sub">अध्याय 14 की प्रश्नोत्तरी दें (8 प्रश्न)</span></a><a class="btn" href="../ncert-quiz/sci-8-science-ch14-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>

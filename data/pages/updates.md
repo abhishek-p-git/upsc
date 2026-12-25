@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (Class 8 Science added)
+- NCERT notes and 79 chapter questions for Class 8 *Science* (*Curiosity*, the 2025 book): 13 chapters and the useful topics of the older book. / कक्षा 8 *विज्ञान* (*जिज्ञासा*, 2025 की पुस्तक) के NCERT नोट्स और 79 अध्याय प्रश्न: 13 अध्याय और पुरानी पुस्तक के उपयोगी विषय।
+
 ### 2026-12-25 (Class 8 Resources and Development added)
 - NCERT notes and 60 chapter questions for Class 8 *Resources and Development*: five chapters and the dropped chapter on mineral and power resources. / कक्षा 8 *संसाधन एवं विकास* के NCERT नोट्स और 60 अध्याय प्रश्न: पाँच अध्याय और खनिज तथा शक्ति संसाधन का हटाया गया अध्याय।
 
