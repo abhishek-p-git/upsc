@@ -1,6 +1,6 @@
 {
- "total": 8658,
- "hindi": 8658,
+ "total": 8708,
+ "hindi": 8708,
  "folders": [
   {
    "folder": "other-questions",
@@ -838,6 +838,59 @@
       ]
      ],
      "file": "other-questions/society-01.html"
+    },
+    {
+     "id": "society-02",
+     "title": "Society & Social Justice Test 02: Cases, Findings and Matching Lists",
+     "title_hi": "समाज और सामाजिक न्याय टेस्ट 02: स्थितियाँ, निष्कर्ष और मिलान सूचियाँ",
+     "desc": "50 new questions in the style of the 2026 paper on every chapter: population, women, children and food, health, schools, Scheduled Castes and Tribes, disability and old age, poverty, work and pensions, water and self-help groups.",
+     "desc_hi": "हर अध्याय पर 2026 के प्रश्नपत्र के ढंग के 50 नए प्रश्न: जनसंख्या, महिलाएँ, बच्चे और भोजन, स्वास्थ्य, स्कूल, अनुसूचित जातियाँ और जनजातियाँ, दिव्यांगता और वृद्धावस्था, ग़रीबी, काम और पेंशन, पानी और स्वयं सहायता समूह।",
+     "n": 50,
+     "n_hi": 50,
+     "subject": "Society & Social Justice",
+     "topics": [
+      [
+       "Women",
+       6
+      ],
+      [
+       "Children and food",
+       6
+      ],
+      [
+       "Health",
+       6
+      ],
+      [
+       "Scheduled Castes, Scheduled Tribes and Backward Classes",
+       6
+      ],
+      [
+       "Population",
+       5
+      ],
+      [
+       "Education",
+       5
+      ],
+      [
+       "Disability, old age and equal rights",
+       5
+      ],
+      [
+       "Work and pensions",
+       4
+      ],
+      [
+       "Water, toilets and self-help groups",
+       4
+      ],
+      [
+       "Poverty and inequality",
+       3
+      ]
+     ],
+     "file": "other-questions/society-02.html"
     }
    ],
    "months": []
