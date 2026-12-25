@@ -1,6 +1,6 @@
 {
- "total": 7763,
- "hindi": 7763,
+ "total": 7863,
+ "hindi": 7863,
  "folders": [
   {
    "folder": "other-questions",
@@ -3804,15 +3804,15 @@
    "kind": "mock",
    "label": "Full-length GS mocks",
    "label_hi": "पूर्ण-लंबाई GS मॉक",
-   "blurb": "Fixed 100-question papers built like the real GS Paper I: the same share of each subject and the same question formats as the UPSC papers of 2017 to 2026. Every question is new, so take each paper in one sitting, in Exam mode.",
-   "blurb_hi": "असली सामान्य अध्ययन I जैसे बने 100 प्रश्नों के तय प्रश्नपत्र: हर विषय का हिस्सा और प्रश्नों के प्रकार 2017 से 2026 के UPSC प्रश्नपत्रों जैसे। हर प्रश्न नया है, इसलिए हर पेपर एक बैठक में, परीक्षा मोड में दें।",
+   "blurb": "Fixed 100-question papers built like the real GS Paper I: the same share of each subject and the same question formats as the UPSC papers of 2017 to 2026. Every question is new, so take each paper in one sitting, in Exam mode. Mocks 01 to 12 test the basics and are easier than the real paper; from Mock 13 the questions come closer to its difficulty.",
+   "blurb_hi": "असली सामान्य अध्ययन I जैसे बने 100 प्रश्नों के तय प्रश्नपत्र: हर विषय का हिस्सा और प्रश्नों के प्रकार 2017 से 2026 के UPSC प्रश्नपत्रों जैसे। हर प्रश्न नया है, इसलिए हर पेपर एक बैठक में, परीक्षा मोड में दें। मॉक 01 से 12 बुनियाद की जाँच करते हैं और असली पेपर से आसान हैं; मॉक 13 से प्रश्न उसकी कठिनाई के और पास हैं।",
    "tests": [
     {
      "id": "mock-01",
      "title": "GS Mock 01: full-length paper",
      "title_hi": "GS मॉक 01: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -3996,8 +3996,8 @@
      "id": "mock-02",
      "title": "GS Mock 02: full-length paper",
      "title_hi": "GS मॉक 02: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -4205,8 +4205,8 @@
      "id": "mock-03",
      "title": "GS Mock 03: full-length paper",
      "title_hi": "GS मॉक 03: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -4402,8 +4402,8 @@
      "id": "mock-04",
      "title": "GS Mock 04: full-length paper",
      "title_hi": "GS मॉक 04: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -4619,8 +4619,8 @@
      "id": "mock-05",
      "title": "GS Mock 05: full-length paper",
      "title_hi": "GS मॉक 05: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -4844,8 +4844,8 @@
      "id": "mock-06",
      "title": "GS Mock 06: full-length paper",
      "title_hi": "GS मॉक 06: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -5073,8 +5073,8 @@
      "id": "mock-07",
      "title": "GS Mock 07: full-length paper",
      "title_hi": "GS मॉक 07: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -5278,8 +5278,8 @@
      "id": "mock-08",
      "title": "GS Mock 08: full-length paper",
      "title_hi": "GS मॉक 08: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -5491,8 +5491,8 @@
      "id": "mock-09",
      "title": "GS Mock 09: full-length paper",
      "title_hi": "GS मॉक 09: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -5720,8 +5720,8 @@
      "id": "mock-10",
      "title": "GS Mock 10: full-length paper",
      "title_hi": "GS मॉक 10: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -5961,8 +5961,8 @@
      "id": "mock-11",
      "title": "GS Mock 11: full-length paper",
      "title_hi": "GS मॉक 11: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -6234,8 +6234,8 @@
      "id": "mock-12",
      "title": "GS Mock 12: full-length paper",
      "title_hi": "GS मॉक 12: पूर्ण-लंबाई प्रश्नपत्र",
-     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
-     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I. Easier than the real paper: use it to test your basics.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं। असली पेपर से आसान: इसे अपनी बुनियाद जाँचने के लिए दें।",
      "n": 100,
      "n_hi": 100,
      "subject": "Full GS mock",
@@ -6498,6 +6498,171 @@
       ]
      ],
      "file": "mock-tests/mock-12.html"
+    },
+    {
+     "id": "mock-13",
+     "title": "GS Mock 13: full-length paper, exam level",
+     "title_hi": "GS मॉक 13: पूर्ण-लंबाई प्रश्नपत्र, परीक्षा स्तर",
+     "desc": "100 new questions in 2 hours, written to come closer to the difficulty of the real GS Paper I: close options, exact facts and more reasoning.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जो असली सामान्य अध्ययन I की कठिनाई के और पास रखे गए हैं: मिलते-जुलते विकल्प, सटीक तथ्य और ज़्यादा तर्क।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "The world in 2026",
+       5
+      ],
+      [
+       "Cycles and pollution",
+       4
+      ],
+      [
+       "Geography of India",
+       4
+      ],
+      [
+       "Struggle for freedom",
+       4
+      ],
+      [
+       "Climate",
+       4
+      ],
+      [
+       "Union and States",
+       4
+      ],
+      [
+       "Central banking",
+       4
+      ],
+      [
+       "Banking and insolvency",
+       3
+      ],
+      [
+       "Space",
+       3
+      ],
+      [
+       "Medieval India",
+       3
+      ],
+      [
+       "Company rule",
+       3
+      ],
+      [
+       "India in 2026",
+       3
+      ],
+      [
+       "Oceans",
+       3
+      ],
+      [
+       "Materials and physics",
+       3
+      ],
+      [
+       "Health science",
+       3
+      ],
+      [
+       "Farm prices and policy bodies",
+       3
+      ],
+      [
+       "Courts and tribunals",
+       3
+      ],
+      [
+       "Public finance",
+       3
+      ],
+      [
+       "Climate and air treaties",
+       3
+      ],
+      [
+       "Parliament",
+       3
+      ],
+      [
+       "Forces and weapons",
+       2
+      ],
+      [
+       "National income and prices",
+       2
+      ],
+      [
+       "Wetlands and forests",
+       2
+      ],
+      [
+       "Early India",
+       2
+      ],
+      [
+       "Rights and welfare",
+       2
+      ],
+      [
+       "The Earth",
+       2
+      ],
+      [
+       "Local government and citizens",
+       2
+      ],
+      [
+       "Nature conservation",
+       2
+      ],
+      [
+       "Faiths and philosophy",
+       2
+      ],
+      [
+       "Constitutional bodies",
+       2
+      ],
+      [
+       "Buildings and arts",
+       2
+      ],
+      [
+       "Energy",
+       2
+      ],
+      [
+       "Government securities",
+       2
+      ],
+      [
+       "Computing",
+       2
+      ],
+      [
+       "Gene science",
+       1
+      ],
+      [
+       "Foreign trade",
+       1
+      ],
+      [
+       "Executive",
+       1
+      ],
+      [
+       "Environmental law",
+       1
+      ]
+     ],
+     "file": "mock-tests/mock-13.html"
     }
    ],
    "months": []
