@@ -1,6 +1,6 @@
 {
- "total": 5838,
- "hindi": 5838,
+ "total": 5938,
+ "hindi": 5938,
  "folders": [
   {
    "folder": "other-questions",
@@ -3906,6 +3906,215 @@
       ]
      ],
      "file": "mock-tests/mock-01.html"
+    },
+    {
+     "id": "mock-02",
+     "title": "GS Mock 02: full-length paper",
+     "title_hi": "GS मॉक 02: पूर्ण-लंबाई प्रश्नपत्र",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "Geography of India",
+       5
+      ],
+      [
+       "Everyday physics and chemistry",
+       5
+      ],
+      [
+       "Money and banking",
+       5
+      ],
+      [
+       "Physical geography",
+       4
+      ],
+      [
+       "Biology and health",
+       4
+      ],
+      [
+       "Ecology",
+       3
+      ],
+      [
+       "Medieval India",
+       3
+      ],
+      [
+       "Biodiversity and protected areas",
+       3
+      ],
+      [
+       "National movement",
+       3
+      ],
+      [
+       "External sector",
+       3
+      ],
+      [
+       "National income and prices",
+       3
+      ],
+      [
+       "Parliament",
+       3
+      ],
+      [
+       "Laws and bodies",
+       2
+      ],
+      [
+       "Industry, infrastructure and markets",
+       2
+      ],
+      [
+       "Groupings",
+       2
+      ],
+      [
+       "State Legislatures and Parliament",
+       2
+      ],
+      [
+       "British rule and its effects",
+       2
+      ],
+      [
+       "Public finance",
+       2
+      ],
+      [
+       "World geography",
+       2
+      ],
+      [
+       "Information technology",
+       2
+      ],
+      [
+       "Internal security",
+       2
+      ],
+      [
+       "Transport and trade",
+       2
+      ],
+      [
+       "Ancient India",
+       2
+      ],
+      [
+       "Union and States",
+       2
+      ],
+      [
+       "Agriculture and food",
+       2
+      ],
+      [
+       "Climate change",
+       2
+      ],
+      [
+       "Places in the news",
+       2
+      ],
+      [
+       "Space",
+       2
+      ],
+      [
+       "Pollution",
+       2
+      ],
+      [
+       "Awards",
+       2
+      ],
+      [
+       "Constitutional and other bodies",
+       2
+      ],
+      [
+       "Population",
+       1
+      ],
+      [
+       "Money and Parliament",
+       1
+      ],
+      [
+       "Performing arts",
+       1
+      ],
+      [
+       "Special areas",
+       1
+      ],
+      [
+       "Vulnerable groups",
+       1
+      ],
+      [
+       "Buddhist and Jain heritage",
+       1
+      ],
+      [
+       "Fundamental Rights",
+       1
+      ],
+      [
+       "Painting",
+       1
+      ],
+      [
+       "Growth and planning",
+       1
+      ],
+      [
+       "Revolts",
+       1
+      ],
+      [
+       "Local government",
+       1
+      ],
+      [
+       "Judiciary and tribunals",
+       1
+      ],
+      [
+       "Social reform",
+       1
+      ],
+      [
+       "Sports",
+       1
+      ],
+      [
+       "Materials and energy",
+       1
+      ],
+      [
+       "Temples and sculpture",
+       1
+      ],
+      [
+       "Directive Principles",
+       1
+      ],
+      [
+       "Agreements and summits",
+       1
+      ]
+     ],
+     "file": "mock-tests/mock-02.html"
     }
    ],
    "months": []

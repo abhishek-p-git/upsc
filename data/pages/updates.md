@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (GS Mock 02)
+- Mock 02 is ready: another 100 new questions. In both mocks the number of true statements now varies as in the real papers, so the answer cannot be guessed from a pattern. / मॉक 02 तैयार है: और 100 नए प्रश्न। दोनों मॉक में सही कथनों की संख्या अब असली प्रश्नपत्रों की तरह बदलती रहती है, इसलिए ढर्रे से उत्तर का अनुमान नहीं लगाया जा सकता।
+
 ### 2026-12-25 (Full-length GS mocks: Mock 01)
 - The first fixed GS mock is ready: 100 new questions in 2 hours, with the subject shares and question formats measured from UPSC's ten real papers of 2017 to 2026. The question bank now loads in parts, so pages open faster. / पहला तय GS मॉक तैयार है: 2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार 2017 से 2026 तक के UPSC के दस असली प्रश्नपत्रों से नापे गए हैं। प्रश्न बैंक अब हिस्सों में खुलता है, इसलिए पृष्ठ जल्दी खुलते हैं।
 
