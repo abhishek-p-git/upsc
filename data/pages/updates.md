@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (Class 8 Resources and Development added)
+- NCERT notes and 60 chapter questions for Class 8 *Resources and Development*: five chapters and the dropped chapter on mineral and power resources. / कक्षा 8 *संसाधन एवं विकास* के NCERT नोट्स और 60 अध्याय प्रश्न: पाँच अध्याय और खनिज तथा शक्ति संसाधन का हटाया गया अध्याय।
+
 ### 2026-12-25 (CSAT 2026 solved: all 20 papers ready)
 - UPSC's CSAT paper of 2026 is live with full working and a note on every option, so GS Paper I and CSAT of all ten years from 2017 to 2026 are now ready (20 papers). The 2026 answers follow UPSC's provisional key, and close calls are pointed out in the explanations. Also added: the RBI Integrated Ombudsman Scheme, 2026 in the Economy chapters and in GS Mock 09. / UPSC का 2026 का CSAT प्रश्नपत्र पूरे हल और हर विकल्प पर टिप्पणी के साथ लाइव है। अब 2017 से 2026 तक सभी दस वर्षों के GS प्रश्नपत्र I और CSAT तैयार हैं (20 प्रश्नपत्र)। 2026 के उत्तर UPSC की अनंतिम कुंजी के अनुसार हैं, और जहाँ अंतर बारीक है, वहाँ व्याख्या में बताया गया है। साथ ही RBI की एकीकृत लोकपाल योजना, 2026 को अर्थव्यवस्था के अध्यायों और GS मॉक 09 में जोड़ा गया।
 
