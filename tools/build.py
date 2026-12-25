@@ -55,8 +55,8 @@ MILESTONES = [('2027-01-13', 'UPSC notification', 'UPSC अधिसूचना
 FOLDERS = [
     dict(src='other', out='other-questions', kind='gs', nav='gs',
          label='GS Paper I: subject tests', label_hi='सामान्य अध्ययन I: विषयवार टेस्ट',
-         blurb='Static GS for every Prelims subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology.',
-         blurb_hi='प्रारंभिक परीक्षा के हर विषय का स्थैतिक सामान्य अध्ययन: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी।'),
+         blurb='Static GS for every Prelims subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology, Security & Defence.',
+         blurb_hi='प्रारंभिक परीक्षा के हर विषय का स्थैतिक सामान्य अध्ययन: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी, सुरक्षा एवं रक्षा।'),
     dict(src='pyq', out='pyq-papers', kind='pyq', nav='pyq',
          label='Previous papers, solved', label_hi='पिछले वर्षों के प्रश्नपत्र, हल सहित',
          blurb='Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.',
@@ -93,8 +93,8 @@ NAV = [('index.html', 'Home', 'मुख पृष्ठ', 'home'),
        ('hindu.html', 'The Hindu', 'द हिंदू', 'hindu'),
        ('search.html', 'Search', 'खोज', 'search')]
 
-MOCK_QUOTAS = {'Current Affairs': 20, 'Polity': 14, 'History': 10, 'Art & Culture': 5, 'Geography': 14,
-               'Economy': 13, 'Environment': 12, 'Science & Technology': 12}
+MOCK_QUOTAS = {'Current Affairs': 18, 'Polity': 14, 'History': 10, 'Art & Culture': 5, 'Geography': 13,
+               'Economy': 14, 'Environment': 12, 'Science & Technology': 11, 'Security & Defence': 3}
 
 OPT = re.compile(r'^([a-d])\)\s+(.*)$')
 NOTE = re.compile(r'^([a-d])=\s*(.*)$')
@@ -1115,6 +1115,7 @@ STUDY_BLOCKS = [
                                   'his-12-themes-indian-history-2'], ['history-ancient-medieval-01']),
     ('art-culture', ['art-11-introduction-indian-art'], ['art-culture-01']),
     ('science-tech', ['sci-10-science'], ['science-tech-01']),
+    ('security-defence', [], ['security-defence-01']),
     ('ca-revision', [], []),
 ]
 

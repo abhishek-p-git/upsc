@@ -1,0 +1,4607 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Security and Defence in detail: 11 chapters</title><meta name="description" content="Who runs defence, commands and corps, weapons made in India, joint exercises, wars and operations, borders and their forces, threats inside the country, security laws, cyber security, INTERPOL and dirty money, and disaster management, with every UPSC question on them from 2017 to 2026 after its chapter."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div><h1><span class="l-en">Security and Defence in detail: 11 chapters</span><span class="l-hi sub">सुरक्षा और रक्षा विस्तार से: 11 अध्याय</span></h1><p class="lede"><span class="l-en">Who runs defence, commands and corps, weapons made in India, joint exercises, wars and operations, borders and their forces, threats inside the country, security laws, cyber security, INTERPOL and dirty money, and disaster management, with every UPSC question on them from 2017 to 2026 after its chapter.</span><span class="l-hi sub">रक्षा कौन चलाता है, कमान और कोर, भारत में बने हथियार, संयुक्त अभ्यास, युद्ध और ऑपरेशन, सीमाएँ और उनके बल, भीतर के ख़तरे, सुरक्षा के क़ानून, साइबर सुरक्षा, इंटरपोल और काला धन, और आपदा प्रबंधन; 2017 से 2026 तक इन पर UPSC का हर प्रश्न अपने अध्याय के बाद।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn" href="../notes/security-defence.html"><span class="l-en">Short notes</span><span class="l-hi sub">संक्षिप्त नोट्स</span></a><a class="btn" href="../other-questions/security-defence-01.html"><span class="l-en">Practise: Security &amp; Defence Test 01</span><span class="l-hi sub">अभ्यास: सुरक्षा और रक्षा टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: Who runs India&#x27;s defence</span><span class="l-hi">अध्याय 1: भारत की रक्षा कौन चलाता है</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: The Army, Navy and Air Force</span><span class="l-hi">अध्याय 2: थल सेना, नौसेना और वायु सेना</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: Making and buying weapons</span><span class="l-hi">अध्याय 3: हथियार बनाना और ख़रीदना</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: Joint exercises and the Indian Ocean navies</span><span class="l-hi">अध्याय 4: संयुक्त अभ्यास और हिंद महासागर की नौसेनाएँ</span></a></li><li><a href="#s4"><span class="l-en">Chapter 5: Wars and operations</span><span class="l-hi">अध्याय 5: युद्ध और ऑपरेशन</span></a></li><li><a href="#s5"><span class="l-en">Chapter 6: Borders, coast and the forces that guard them</span><span class="l-hi">अध्याय 6: सीमाएँ, तट और उनकी रक्षा करने वाले बल</span></a></li><li><a href="#s6"><span class="l-en">Chapter 7: Threats inside the country</span><span class="l-hi">अध्याय 7: देश के भीतर के ख़तरे</span></a></li><li><a href="#s7"><span class="l-en">Chapter 8: Security laws</span><span class="l-hi">अध्याय 8: सुरक्षा के क़ानून</span></a></li><li><a href="#s8"><span class="l-en">Chapter 9: Cyber security</span><span class="l-hi">अध्याय 9: साइबर सुरक्षा</span></a></li><li><a href="#s9"><span class="l-en">Chapter 10: Crime across borders</span><span class="l-hi">अध्याय 10: सीमा पार अपराध</span></a></li><li><a href="#s10"><span class="l-en">Chapter 11: Managing disasters</span><span class="l-hi">अध्याय 11: आपदा प्रबंधन</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: Who runs India's defence</h2>
+<p>Two questions, both in 2024: the equal ranks of the three services, and the duties of the Chief of Defence Staff. Both are pure tables.</p>
+<p><strong>At the top</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Post or body</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>President</strong></td>
+<td><strong>Supreme Commander</strong> of the armed forces (Article 53)</td>
+</tr>
+<tr>
+<td><strong>Cabinet Committee on Security</strong></td>
+<td>Led by the Prime Minister; Defence, Home, External Affairs and Finance Ministers; takes the big decisions</td>
+</tr>
+<tr>
+<td><strong>National Security Council</strong>, 1998</td>
+<td>Led by the Prime Minister; run by the <strong>National Security Adviser</strong></td>
+</tr>
+<tr>
+<td><strong>Defence Acquisition Council</strong></td>
+<td>Led by the <strong>Defence Minister</strong>; clears large purchases</td>
+</tr>
+<tr>
+<td><strong>Nuclear Command Authority</strong>, 2003</td>
+<td><strong>Political Council led by the Prime Minister</strong> gives the order; the Executive Council, led by the National Security Adviser, advises</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Defence Ministry: five departments</strong>: Defence; <strong>Military Affairs</strong>; Defence Production; Defence Research and Development; Ex-Servicemen Welfare.</li>
+</ul>
+<p><strong>Chief of Defence Staff (CDS)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>The CDS does</th>
+<th>The CDS does <em>not</em></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Heads the <strong>Department of Military Affairs</strong></td>
+<td><em>Command the three service chiefs</em></td>
+</tr>
+<tr>
+<td>Is <strong>permanent chairman of the Chiefs of Staff Committee</strong></td>
+<td><em>Order troops into battle</em></td>
+</tr>
+<tr>
+<td>Is <strong>principal military adviser</strong> to the Defence Minister on matters of <strong>all three services</strong></td>
+<td><em>Replace the chiefs</em>, who still advise on their own service</td>
+</tr>
+<tr>
+<td>Advises the Nuclear Command Authority</td>
+<td><em>Hold a rank above four stars</em></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The post was made in <strong>December 2019</strong>. First: <strong>General Bipin Rawat</strong>. The idea goes back to the <strong>Kargil Review Committee</strong> (1999) and the ministers' group of 2001.</li>
+</ul>
+<p><strong>Who holds the posts, December 2026</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Post</th>
+<th>Name</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Chief of Defence Staff</td>
+<td>General N.S. Raja Subramani</td>
+</tr>
+<tr>
+<td>Army</td>
+<td>General Dhiraj Seth</td>
+</tr>
+<tr>
+<td>Navy</td>
+<td>Admiral Krishna Swaminathan</td>
+</tr>
+<tr>
+<td>Air Force</td>
+<td>Air Chief Marshal Ashutosh Dixit</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Equal ranks</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Army</th>
+<th>Navy</th>
+<th>Air Force</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>General</strong></td>
+<td><strong>Admiral</strong></td>
+<td><strong>Air Chief Marshal</strong></td>
+</tr>
+<tr>
+<td>Lieutenant General</td>
+<td>Vice Admiral</td>
+<td>Air Marshal</td>
+</tr>
+<tr>
+<td><strong>Major General</strong></td>
+<td><strong>Rear Admiral</strong></td>
+<td><strong>Air Vice Marshal</strong></td>
+</tr>
+<tr>
+<td><strong>Brigadier</strong></td>
+<td><strong>Commodore</strong></td>
+<td><strong>Air Commodore</strong></td>
+</tr>
+<tr>
+<td><strong>Colonel</strong></td>
+<td><strong>Captain</strong></td>
+<td><strong>Group Captain</strong></td>
+</tr>
+<tr>
+<td><strong>Lieutenant Colonel</strong></td>
+<td><strong>Commander</strong></td>
+<td><strong>Wing Commander</strong></td>
+</tr>
+<tr>
+<td><strong>Major</strong></td>
+<td><strong>Lieutenant Commander</strong></td>
+<td><strong>Squadron Leader</strong></td>
+</tr>
+<tr>
+<td>Captain</td>
+<td>Lieutenant</td>
+<td>Flight Lieutenant</td>
+</tr>
+<tr>
+<td>Lieutenant</td>
+<td>Sub Lieutenant</td>
+<td>Flying Officer</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><em>Trap</em>: an Army <strong>Captain</strong> is junior, a Navy <strong>Captain</strong> is equal to a <strong>Colonel</strong>.</li>
+<li><strong>Five-star ranks</strong>, for life: Field Marshals <strong>Sam Manekshaw</strong> (1973) and <strong>K.M. Cariappa</strong> (1986); Marshal of the Air Force <strong>Arjan Singh</strong> (2002).</li>
+</ul>
+<p><strong>Fighting together</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Joint body</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Andaman and Nicobar Command</strong>, 2001</td>
+<td><strong>First and only command with all three services</strong>; at Sri Vijaya Puram (Port Blair)</td>
+</tr>
+<tr>
+<td><strong>Strategic Forces Command</strong>, 2003</td>
+<td>Looks after nuclear weapons</td>
+</tr>
+<tr>
+<td>Defence Cyber Agency; Defence Space Agency</td>
+<td>From 2018–19</td>
+</tr>
+<tr>
+<td>Law of 2023</td>
+<td>Lets the head of a joint body discipline staff of all three services</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Theatre commands</strong>: one commander for all forces in an area. The plan has three (north, west, sea). <em>By December 2026 no approval had been announced.</em></li>
+</ul>
+<p><strong>People in uniform</strong></p>
+<ul>
+<li><strong>Agnipath</strong>, 2022: soldiers, sailors and airmen join for <strong>four years</strong>; up to <strong>25%</strong> stay on for 15 more years.</li>
+<li><strong>Women</strong>: permanent commission in the Army upheld by the Supreme Court in <strong>2020</strong>; first women cadets left the <strong>National Defence Academy in May 2025</strong>.</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Ranks in three columns, with one name moved a row (2024: only Major, Squadron Leader, Lieutenant Commander was right). "The CDS commands the three chiefs" (2024: wrong).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 1: भारत की रक्षा कौन चलाता है</h2>
+<p>दो प्रश्न, दोनों 2024 में: तीनों सेनाओं के बराबर पद, और चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ के काम। दोनों सीधे तालिका से आते हैं।</p>
+<p><strong>सबसे ऊपर</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>पद या संस्था</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>राष्ट्रपति</strong></td>
+<td>सशस्त्र सेनाओं के <strong>सर्वोच्च सेनापति</strong> (अनुच्छेद 53)</td>
+</tr>
+<tr>
+<td><strong>सुरक्षा पर मंत्रिमंडल समिति (CCS)</strong></td>
+<td>अध्यक्ष प्रधानमंत्री; रक्षा, गृह, विदेश और वित्त मंत्री; बड़े फ़ैसले यहीं होते हैं</td>
+</tr>
+<tr>
+<td><strong>राष्ट्रीय सुरक्षा परिषद</strong>, 1998</td>
+<td>अध्यक्ष प्रधानमंत्री; काम <strong>राष्ट्रीय सुरक्षा सलाहकार</strong> चलाते हैं</td>
+</tr>
+<tr>
+<td><strong>रक्षा अधिग्रहण परिषद</strong></td>
+<td>अध्यक्ष <strong>रक्षा मंत्री</strong>; बड़ी ख़रीद मंज़ूर करती है</td>
+</tr>
+<tr>
+<td><strong>परमाणु कमान प्राधिकरण</strong>, 2003</td>
+<td>आदेश <strong>प्रधानमंत्री की अध्यक्षता वाली राजनीतिक परिषद</strong> देती है; सलाह राष्ट्रीय सुरक्षा सलाहकार की अध्यक्षता वाली कार्यकारी परिषद देती है</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>रक्षा मंत्रालय: पाँच विभाग</strong>: रक्षा; <strong>सैन्य मामले</strong>; रक्षा उत्पादन; रक्षा अनुसंधान और विकास; पूर्व सैनिक कल्याण।</li>
+</ul>
+<p><strong>चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ (CDS)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>CDS क्या करते हैं</th>
+<th>CDS क्या <em>नहीं</em> करते</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>सैन्य मामलों के विभाग</strong> के प्रमुख हैं</td>
+<td><em>तीनों सेना प्रमुखों को आदेश देना</em></td>
+</tr>
+<tr>
+<td><strong>चीफ़्स ऑफ़ स्टाफ़ कमेटी के स्थायी अध्यक्ष</strong> हैं</td>
+<td><em>सैनिकों को युद्ध में भेजना</em></td>
+</tr>
+<tr>
+<td><strong>तीनों सेनाओं</strong> के साझा मामलों पर रक्षा मंत्री के <strong>प्रधान सैन्य सलाहकार</strong> हैं</td>
+<td><em>सेना प्रमुखों की जगह लेना</em>, जो अपनी सेना पर अब भी ख़ुद सलाह देते हैं</td>
+</tr>
+<tr>
+<td>परमाणु कमान प्राधिकरण को सलाह देते हैं</td>
+<td><em>चार सितारों से ऊपर का पद रखना</em></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>यह पद <strong>दिसंबर 2019</strong> में बना। पहले: <strong>जनरल बिपिन रावत</strong>। यह विचार <strong>कारगिल समीक्षा समिति</strong> (1999) और 2001 के मंत्री समूह से आया।</li>
+</ul>
+<p><strong>पदों पर कौन, दिसंबर 2026</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>पद</th>
+<th>नाम</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>चीफ़ ऑफ़ डिफ़ेंस स्टाफ़</td>
+<td>जनरल एन.एस. राजा सुब्रमणि</td>
+</tr>
+<tr>
+<td>थल सेना</td>
+<td>जनरल धीरज सेठ</td>
+</tr>
+<tr>
+<td>नौसेना</td>
+<td>एडमिरल कृष्णा स्वामीनाथन</td>
+</tr>
+<tr>
+<td>वायु सेना</td>
+<td>एयर चीफ़ मार्शल आशुतोष दीक्षित</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>बराबर पद</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>थल सेना</th>
+<th>नौसेना</th>
+<th>वायु सेना</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>जनरल</strong></td>
+<td><strong>एडमिरल</strong></td>
+<td><strong>एयर चीफ़ मार्शल</strong></td>
+</tr>
+<tr>
+<td>लेफ़्टिनेंट जनरल</td>
+<td>वाइस एडमिरल</td>
+<td>एयर मार्शल</td>
+</tr>
+<tr>
+<td><strong>मेजर जनरल</strong></td>
+<td><strong>रियर एडमिरल</strong></td>
+<td><strong>एयर वाइस मार्शल</strong></td>
+</tr>
+<tr>
+<td><strong>ब्रिगेडियर</strong></td>
+<td><strong>कमोडोर</strong></td>
+<td><strong>एयर कमोडोर</strong></td>
+</tr>
+<tr>
+<td><strong>कर्नल</strong></td>
+<td><strong>कैप्टन</strong></td>
+<td><strong>ग्रुप कैप्टन</strong></td>
+</tr>
+<tr>
+<td><strong>लेफ़्टिनेंट कर्नल</strong></td>
+<td><strong>कमांडर</strong></td>
+<td><strong>विंग कमांडर</strong></td>
+</tr>
+<tr>
+<td><strong>मेजर</strong></td>
+<td><strong>लेफ़्टिनेंट कमांडर</strong></td>
+<td><strong>स्क्वाड्रन लीडर</strong></td>
+</tr>
+<tr>
+<td>कैप्टन</td>
+<td>लेफ़्टिनेंट</td>
+<td>फ़्लाइट लेफ़्टिनेंट</td>
+</tr>
+<tr>
+<td>लेफ़्टिनेंट</td>
+<td>सब लेफ़्टिनेंट</td>
+<td>फ़्लाइंग ऑफ़िसर</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><em>जाल</em>: थल सेना का <strong>कैप्टन</strong> कनिष्ठ होता है, नौसेना का <strong>कैप्टन</strong> <strong>कर्नल</strong> के बराबर।</li>
+<li><strong>पाँच सितारा पद</strong>, जीवन भर के लिए: फ़ील्ड मार्शल <strong>सैम मानेकशॉ</strong> (1973) और <strong>के.एम. करिअप्पा</strong> (1986); वायु सेना के मार्शल <strong>अर्जन सिंह</strong> (2002)।</li>
+</ul>
+<p><strong>साथ मिलकर लड़ना</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>साझा संस्था</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>अंडमान और निकोबार कमान</strong>, 2001</td>
+<td><strong>तीनों सेनाओं वाली पहली और अकेली कमान</strong>; श्री विजयपुरम (पोर्ट ब्लेयर) में</td>
+</tr>
+<tr>
+<td><strong>सामरिक बल कमान (Strategic Forces Command)</strong>, 2003</td>
+<td>परमाणु हथियारों की देखरेख</td>
+</tr>
+<tr>
+<td>रक्षा साइबर एजेंसी; रक्षा अंतरिक्ष एजेंसी</td>
+<td>2018–19 से</td>
+</tr>
+<tr>
+<td>2023 का क़ानून</td>
+<td>साझा संस्था का प्रमुख तीनों सेनाओं के कर्मियों पर अनुशासन की कार्रवाई कर सकता है</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>थिएटर कमान</strong>: एक इलाक़े की सारी सेनाओं का एक कमांडर। योजना में तीन हैं (उत्तर, पश्चिम, समुद्र)। <em>दिसंबर 2026 तक मंज़ूरी की घोषणा नहीं हुई थी।</em></li>
+</ul>
+<p><strong>वर्दी में लोग</strong></p>
+<ul>
+<li><strong>अग्निपथ</strong>, 2022: सैनिक, नाविक और वायु सैनिक <strong>चार साल</strong> के लिए भर्ती होते हैं; अधिकतम <strong>25%</strong> और 15 साल रुकते हैं।</li>
+<li><strong>महिलाएँ</strong>: थल सेना में स्थायी कमीशन पर सुप्रीम कोर्ट ने <strong>2020</strong> में मुहर लगाई; पहली महिला कैडेट <strong>मई 2025 में राष्ट्रीय रक्षा अकादमी</strong> से निकलीं।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>तीन स्तंभों में पद, एक नाम एक पंक्ति खिसका हुआ (2024: सिर्फ़ मेजर, स्क्वाड्रन लीडर, लेफ़्टिनेंट कमांडर सही था)। "CDS तीनों सेना प्रमुखों की कमान सँभालते हैं" (2024: ग़लत)।</p></div></div></section><div class="qz noprint" data-rk="detail-security-defence#1"><a class="btn pri" href="security-defence-ch01.html" data-tid="security-defence-ch01"><span class="l-en">UPSC questions on this chapter (2)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (2)</span></a><a class="btn" href="security-defence-ch01-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: The Army, Navy and Air Force</h2>
+<p>One question, in 2026: a corps and its headquarters. The same can be asked of commands, so learn the city of each.</p>
+<p><strong>Army: seven commands</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Headquarters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Northern</strong></td>
+<td><strong>Udhampur</strong></td>
+</tr>
+<tr>
+<td><strong>Western</strong></td>
+<td><strong>Chandimandir</strong>, near Chandigarh</td>
+</tr>
+<tr>
+<td><strong>South Western</strong></td>
+<td><strong>Jaipur</strong></td>
+</tr>
+<tr>
+<td><strong>Central</strong></td>
+<td><strong>Lucknow</strong></td>
+</tr>
+<tr>
+<td><strong>Eastern</strong></td>
+<td><strong>Kolkata</strong></td>
+</tr>
+<tr>
+<td><strong>Southern</strong></td>
+<td><strong>Pune</strong></td>
+</tr>
+<tr>
+<td>Training</td>
+<td>Shimla</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Army: fourteen corps</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Corps</th>
+<th>Headquarters</th>
+<th>Corps</th>
+<th>Headquarters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Mathura</td>
+<td>12</td>
+<td>Jodhpur</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Ambala</td>
+<td><strong>14</strong>, raised after Kargil</td>
+<td><strong>Leh</strong></td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td><strong>Dimapur</strong></td>
+<td><strong>15</strong>, Chinar</td>
+<td><strong>Srinagar</strong></td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td><strong>Tezpur</strong></td>
+<td>16</td>
+<td>Nagrota</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Yol</td>
+<td><strong>17</strong>, mountain strike</td>
+<td>Panagarh</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Bathinda</td>
+<td>21</td>
+<td>Bhopal</td>
+</tr>
+<tr>
+<td>11</td>
+<td>Jalandhar</td>
+<td><strong>33</strong>, Trishakti</td>
+<td><strong>Sukna, near Siliguri</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The Army's new units</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Unit</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Integrated Battle Group</strong></td>
+<td>Tanks, infantry, guns and engineers in one self-contained force; cleared in <strong>January 2026</strong>, first in 17 Corps</td>
+</tr>
+<tr>
+<td><strong>Rudra</strong></td>
+<td>Brigade with all arms and drones</td>
+</tr>
+<tr>
+<td><strong>Bhairav</strong></td>
+<td>Small, fast commando battalion</td>
+</tr>
+<tr>
+<td><strong>Shaktibaan</strong></td>
+<td>Artillery regiment with drones and loitering munitions</td>
+</tr>
+<tr>
+<td>Ashni</td>
+<td>Drone platoon inside an infantry battalion</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Navy: three commands</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Headquarters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Western</strong></td>
+<td><strong>Mumbai</strong></td>
+</tr>
+<tr>
+<td><strong>Eastern</strong></td>
+<td><strong>Visakhapatnam</strong></td>
+</tr>
+<tr>
+<td><strong>Southern</strong> (training)</td>
+<td><strong>Kochi</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Karwar</strong>, Karnataka: large base for aircraft carriers and submarines. <strong>INS Vikramaditya</strong> (from Russia, 2013) and <strong>INS Vikrant</strong> (built at Kochi, 2022) are the two carriers.</li>
+</ul>
+<p><strong>Air Force: seven commands</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Command</th>
+<th>Headquarters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Western</td>
+<td>Delhi</td>
+</tr>
+<tr>
+<td>South Western</td>
+<td>Gandhinagar</td>
+</tr>
+<tr>
+<td>Central</td>
+<td>Prayagraj</td>
+</tr>
+<tr>
+<td><strong>Eastern</strong></td>
+<td><strong>Shillong</strong></td>
+</tr>
+<tr>
+<td>Southern</td>
+<td>Thiruvananthapuram</td>
+</tr>
+<tr>
+<td>Training</td>
+<td>Bengaluru</td>
+</tr>
+<tr>
+<td>Maintenance</td>
+<td>Nagpur</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Special forces</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Force</th>
+<th>Belongs to</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Para (Special Forces)</td>
+<td>Army</td>
+</tr>
+<tr>
+<td><strong>MARCOS</strong></td>
+<td>Navy</td>
+</tr>
+<tr>
+<td><strong>Garud</strong></td>
+<td>Air Force</td>
+</tr>
+<tr>
+<td><strong>National Security Guard</strong>, 1984</td>
+<td><strong>Home Ministry</strong></td>
+</tr>
+<tr>
+<td>COBRA</td>
+<td>CRPF, for jungle war</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Days to remember</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Day</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Army Day, 15 January</strong></td>
+<td>1949: <strong>K.M. Cariappa</strong> became the first Indian to lead the Army</td>
+</tr>
+<tr>
+<td>Coast Guard Day, 1 February</td>
+<td>1977</td>
+</tr>
+<tr>
+<td>Kargil Victory Day, 26 July</td>
+<td>1999</td>
+</tr>
+<tr>
+<td>Air Force Day, 8 October</td>
+<td>1932</td>
+</tr>
+<tr>
+<td><strong>Navy Day, 4 December</strong></td>
+<td>1971: attack on <strong>Karachi</strong></td>
+</tr>
+<tr>
+<td>Flag Day, 7 December</td>
+<td>Money for former soldiers</td>
+</tr>
+<tr>
+<td><strong>Victory Day, 16 December</strong></td>
+<td>1971: Pakistan's forces surrendered at Dhaka</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Bravery awards</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>In war</th>
+<th>In peace</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Param Vir Chakra</strong></td>
+<td><strong>Ashoka Chakra</strong></td>
+</tr>
+<tr>
+<td>Maha Vir Chakra</td>
+<td>Kirti Chakra</td>
+</tr>
+<tr>
+<td>Vir Chakra</td>
+<td>Shaurya Chakra</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>First Param Vir Chakra: <strong>Major Somnath Sharma</strong>, 1947. <strong>Savitri Khanolkar</strong> designed the medal. <strong>21</strong> have been given.</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Corps and headquarters, one wrong (2026: 33 Corps is not at Srinagar). To solve it, fix the two easy ones first: 14 is Leh, 15 is Srinagar.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 2: थल सेना, नौसेना और वायु सेना</h2>
+<p>एक प्रश्न, 2026 में: कोर और उसका मुख्यालय। यही बात कमानों पर भी पूछी जा सकती है, इसलिए हर एक का शहर याद करें।</p>
+<p><strong>थल सेना: सात कमान</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>कमान</th>
+<th>मुख्यालय</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>उत्तरी</strong></td>
+<td><strong>उधमपुर</strong></td>
+</tr>
+<tr>
+<td><strong>पश्चिमी</strong></td>
+<td><strong>चंडीमंदिर</strong>, चंडीगढ़ के पास</td>
+</tr>
+<tr>
+<td><strong>दक्षिण पश्चिमी</strong></td>
+<td><strong>जयपुर</strong></td>
+</tr>
+<tr>
+<td><strong>मध्य</strong></td>
+<td><strong>लखनऊ</strong></td>
+</tr>
+<tr>
+<td><strong>पूर्वी</strong></td>
+<td><strong>कोलकाता</strong></td>
+</tr>
+<tr>
+<td><strong>दक्षिणी</strong></td>
+<td><strong>पुणे</strong></td>
+</tr>
+<tr>
+<td>प्रशिक्षण</td>
+<td>शिमला</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>थल सेना: चौदह कोर</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>कोर</th>
+<th>मुख्यालय</th>
+<th>कोर</th>
+<th>मुख्यालय</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>मथुरा</td>
+<td>12</td>
+<td>जोधपुर</td>
+</tr>
+<tr>
+<td>2</td>
+<td>अंबाला</td>
+<td><strong>14</strong>, कारगिल के बाद बनी</td>
+<td><strong>लेह</strong></td>
+</tr>
+<tr>
+<td><strong>3</strong></td>
+<td><strong>दीमापुर</strong></td>
+<td><strong>15</strong>, चिनार</td>
+<td><strong>श्रीनगर</strong></td>
+</tr>
+<tr>
+<td><strong>4</strong></td>
+<td><strong>तेज़पुर</strong></td>
+<td>16</td>
+<td>नगरोटा</td>
+</tr>
+<tr>
+<td>9</td>
+<td>योल</td>
+<td><strong>17</strong>, पर्वतीय प्रहार</td>
+<td>पानागढ़</td>
+</tr>
+<tr>
+<td>10</td>
+<td>बठिंडा</td>
+<td>21</td>
+<td>भोपाल</td>
+</tr>
+<tr>
+<td>11</td>
+<td>जालंधर</td>
+<td><strong>33</strong>, त्रिशक्ति</td>
+<td><strong>सुकना, सिलीगुड़ी के पास</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>थल सेना की नई इकाइयाँ</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>इकाई</th>
+<th>क्या है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>एकीकृत युद्ध समूह (Integrated Battle Group)</strong></td>
+<td>टैंक, पैदल सेना, तोपें और इंजीनियर एक ही आत्मनिर्भर टुकड़ी में; <strong>जनवरी 2026</strong> में मंज़ूरी, पहली 17 कोर में</td>
+</tr>
+<tr>
+<td><strong>रुद्र</strong></td>
+<td>सभी अंगों और ड्रोन वाली ब्रिगेड</td>
+</tr>
+<tr>
+<td><strong>भैरव</strong></td>
+<td>छोटी, तेज़ कमांडो बटालियन</td>
+</tr>
+<tr>
+<td><strong>शक्तिबाण</strong></td>
+<td>ड्रोन और मँडराकर मारने वाले हथियारों वाली तोपख़ाना रेजिमेंट</td>
+</tr>
+<tr>
+<td>अश्नि</td>
+<td>पैदल बटालियन के भीतर ड्रोन पलटन</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>नौसेना: तीन कमान</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>कमान</th>
+<th>मुख्यालय</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>पश्चिमी</strong></td>
+<td><strong>मुंबई</strong></td>
+</tr>
+<tr>
+<td><strong>पूर्वी</strong></td>
+<td><strong>विशाखापत्तनम</strong></td>
+</tr>
+<tr>
+<td><strong>दक्षिणी</strong> (प्रशिक्षण)</td>
+<td><strong>कोच्चि</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>कारवार</strong>, कर्नाटक: विमानवाहक पोतों और पनडुब्बियों का बड़ा अड्डा। <strong>INS विक्रमादित्य</strong> (रूस से, 2013) और <strong>INS विक्रांत</strong> (कोच्चि में बना, 2022) दो विमानवाहक पोत हैं।</li>
+</ul>
+<p><strong>वायु सेना: सात कमान</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>कमान</th>
+<th>मुख्यालय</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>पश्चिमी</td>
+<td>दिल्ली</td>
+</tr>
+<tr>
+<td>दक्षिण पश्चिमी</td>
+<td>गांधीनगर</td>
+</tr>
+<tr>
+<td>मध्य</td>
+<td>प्रयागराज</td>
+</tr>
+<tr>
+<td><strong>पूर्वी</strong></td>
+<td><strong>शिलांग</strong></td>
+</tr>
+<tr>
+<td>दक्षिणी</td>
+<td>तिरुवनंतपुरम</td>
+</tr>
+<tr>
+<td>प्रशिक्षण</td>
+<td>बेंगलुरु</td>
+</tr>
+<tr>
+<td>रखरखाव (Maintenance)</td>
+<td>नागपुर</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>विशेष बल</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बल</th>
+<th>किसका</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>पैरा (स्पेशल फ़ोर्सेज़)</td>
+<td>थल सेना</td>
+</tr>
+<tr>
+<td><strong>मार्कोस (MARCOS)</strong></td>
+<td>नौसेना</td>
+</tr>
+<tr>
+<td><strong>गरुड़</strong></td>
+<td>वायु सेना</td>
+</tr>
+<tr>
+<td><strong>राष्ट्रीय सुरक्षा गार्ड (NSG)</strong>, 1984</td>
+<td><strong>गृह मंत्रालय</strong></td>
+</tr>
+<tr>
+<td>कोबरा (COBRA)</td>
+<td>CRPF, जंगल की लड़ाई के लिए</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>याद रखने वाले दिन</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>दिन</th>
+<th>क्यों</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>थल सेना दिवस, 15 जनवरी</strong></td>
+<td>1949: <strong>के.एम. करिअप्पा</strong> सेना की कमान सँभालने वाले पहले भारतीय बने</td>
+</tr>
+<tr>
+<td>तटरक्षक दिवस, 1 फ़रवरी</td>
+<td>1977</td>
+</tr>
+<tr>
+<td>कारगिल विजय दिवस, 26 जुलाई</td>
+<td>1999</td>
+</tr>
+<tr>
+<td>वायु सेना दिवस, 8 अक्टूबर</td>
+<td>1932</td>
+</tr>
+<tr>
+<td><strong>नौसेना दिवस, 4 दिसंबर</strong></td>
+<td>1971: <strong>कराची</strong> पर हमला</td>
+</tr>
+<tr>
+<td>झंडा दिवस, 7 दिसंबर</td>
+<td>पूर्व सैनिकों के लिए राशि</td>
+</tr>
+<tr>
+<td><strong>विजय दिवस, 16 दिसंबर</strong></td>
+<td>1971: ढाका में पाकिस्तानी सेना का आत्मसमर्पण</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>वीरता पुरस्कार</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>युद्ध में</th>
+<th>शांति में</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>परमवीर चक्र</strong></td>
+<td><strong>अशोक चक्र</strong></td>
+</tr>
+<tr>
+<td>महावीर चक्र</td>
+<td>कीर्ति चक्र</td>
+</tr>
+<tr>
+<td>वीर चक्र</td>
+<td>शौर्य चक्र</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>पहला परमवीर चक्र: <strong>मेजर सोमनाथ शर्मा</strong>, 1947। पदक की रूपरेखा <strong>सावित्री खानोलकर</strong> ने बनाई। अब तक <strong>21</strong> दिए गए हैं।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>कोर और मुख्यालय, एक ग़लत (2026: 33 कोर श्रीनगर में नहीं है)। हल करने के लिए पहले दो आसान पक्के करें: 14 लेह है, 15 श्रीनगर।</p></div></div></section><div class="qz noprint" data-rk="detail-security-defence#2"><a class="btn pri" href="security-defence-ch02.html" data-tid="security-defence-ch02"><span class="l-en">UPSC questions on this chapter (1)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (1)</span></a><a class="btn" href="security-defence-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: Making and buying weapons</h2>
+<p>Two questions, both in 2026: what is built in India, and Mission Sudarshan Chakra. Missiles, aircraft and drones as machines are in Science and Technology, chapter 14.</p>
+<p><strong>Built in India?</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Item</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Su-30MKI</strong></td>
+<td><strong>Yes</strong>: Hindustan Aeronautics, <strong>Nashik</strong>, under Russian licence</td>
+</tr>
+<tr>
+<td><strong>T-90 Bhishma tank</strong></td>
+<td><strong>Yes</strong>: <strong>Avadi</strong>, near Chennai</td>
+</tr>
+<tr>
+<td>Tejas; Prachand; Dhruv</td>
+<td>Yes: Hindustan Aeronautics</td>
+</tr>
+<tr>
+<td><strong>C-295 transport</strong></td>
+<td>Yes: Tata with Airbus, <strong>Vadodara</strong></td>
+</tr>
+<tr>
+<td><strong>BrahMos</strong></td>
+<td>Yes: with Russia; new plant at <strong>Lucknow</strong>, 2025</td>
+</tr>
+<tr>
+<td>Scorpene submarines</td>
+<td>Yes: Mazagon Dock, <strong>Mumbai</strong></td>
+</tr>
+<tr>
+<td><strong>Arihant class</strong></td>
+<td>Yes: <strong>Visakhapatnam</strong></td>
+</tr>
+<tr>
+<td>INS Vikrant</td>
+<td>Yes: <strong>Cochin Shipyard</strong></td>
+</tr>
+<tr>
+<td>AK-203 rifle</td>
+<td>Yes: Korwa, Amethi</td>
+</tr>
+<tr>
+<td><strong><em>Akula submarine</em></strong></td>
+<td><em>No</em>: Russian; India leased two, both named <strong>INS Chakra</strong></td>
+</tr>
+<tr>
+<td><em>S-400; C-17; P-8I; MQ-9B</em></td>
+<td><em>No</em>: from Russia; the rest from the USA</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Who makes what</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Company</th>
+<th>Known for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hindustan Aeronautics (HAL)</td>
+<td>Aircraft, helicopters</td>
+</tr>
+<tr>
+<td>Bharat Electronics (BEL)</td>
+<td>Radars, electronics</td>
+</tr>
+<tr>
+<td>Bharat Dynamics (BDL)</td>
+<td>Missiles</td>
+</tr>
+<tr>
+<td>Mazagon Dock; Garden Reach; Goa Shipyard</td>
+<td>Warships</td>
+</tr>
+<tr>
+<td><strong>Seven companies made from the Ordnance Factory Board</strong>, 2021</td>
+<td>Guns, tanks, ammunition</td>
+</tr>
+<tr>
+<td><strong>DRDO</strong>, 1958</td>
+<td>Research and design</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Mission Sudarshan Chakra</strong></p>
+<ul>
+<li>Announced by the Prime Minister on <strong>15 August 2025</strong>. A <strong>layered shield</strong> that <strong>finds and stops</strong> drones, aircraft and missiles, <strong>and can strike back</strong>. Aim: by <strong>2035</strong> all <strong>public places</strong> under it.</li>
+<li>First step: the <strong>Integrated Air Defence Weapon System</strong>, tested off Odisha on 23 August 2025. It joins quick-reaction missiles, very short-range missiles and a <strong>laser</strong>.</li>
+<li><em>Do not confuse</em>: the Russian <strong>S-400</strong> in Indian service is also called "Sudarshan Chakra".</li>
+</ul>
+<p><strong>The numbers</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Figure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Defence budget, 2026–27</td>
+<td><strong>₹7.85 lakh crore</strong>, about 2% of GDP</td>
+</tr>
+<tr>
+<td><strong>Production, 2025–26</strong></td>
+<td><strong>₹1.78 lakh crore</strong>; private firms nearly a quarter</td>
+</tr>
+<tr>
+<td><strong>Exports, 2025–26</strong></td>
+<td><strong>₹38,424 crore</strong>, to more than 80 countries</td>
+</tr>
+<tr>
+<td>Targets for 2029</td>
+<td>Production ₹3 lakh crore; exports ₹50,000 crore</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Armenia</strong> and the <strong>Philippines</strong> (BrahMos) are well-known buyers. India is still one of the largest <em>importers</em> of arms.</li>
+</ul>
+<p><strong>Rules for buying</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Rule</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Defence Acquisition Procedure, 2020</strong></td>
+<td>First choice: items <strong>designed, developed and made in India</strong>; a new draft came out in February 2026</td>
+</tr>
+<tr>
+<td><strong>Positive indigenisation lists</strong></td>
+<td>Items that must be bought <strong>in India</strong> after a fixed date</td>
+</tr>
+<tr>
+<td><strong>Foreign investment</strong></td>
+<td><strong>74% automatic</strong>, up to <strong>100%</strong> with approval</td>
+</tr>
+<tr>
+<td><strong>iDEX</strong>, 2018</td>
+<td>Money for <strong>start-ups</strong> with defence ideas</td>
+</tr>
+<tr>
+<td><strong>Corridors</strong>, 2018</td>
+<td><strong>Uttar Pradesh</strong> and <strong>Tamil Nadu</strong></td>
+</tr>
+<tr>
+<td>Money kept for Indian makers</td>
+<td>75% of the purchase budget, 2026–27</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>"Which of these is manufactured in India: Su-30MKI, T-90, Akula?" (2026: the first two). Three statements on Mission Sudarshan Chakra (2026: all correct, taken from the Prime Minister's speech).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 3: हथियार बनाना और ख़रीदना</h2>
+<p>दो प्रश्न, दोनों 2026 में: भारत में क्या बनता है, और मिशन सुदर्शन चक्र। मिसाइल, विमान और ड्रोन मशीन के रूप में विज्ञान और प्रौद्योगिकी के अध्याय 14 में हैं।</p>
+<p><strong>भारत में बनता है?</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>चीज़</th>
+<th>कहाँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Su-30MKI</strong></td>
+<td><strong>हाँ</strong>: हिंदुस्तान एयरोनॉटिक्स, <strong>नासिक</strong>, रूसी लाइसेंस से</td>
+</tr>
+<tr>
+<td><strong>T-90 भीष्म टैंक</strong></td>
+<td><strong>हाँ</strong>: <strong>आवडी</strong>, चेन्नई के पास</td>
+</tr>
+<tr>
+<td>तेजस; प्रचंड; ध्रुव</td>
+<td>हाँ: हिंदुस्तान एयरोनॉटिक्स</td>
+</tr>
+<tr>
+<td><strong>C-295 परिवहन विमान</strong></td>
+<td>हाँ: एयरबस के साथ टाटा, <strong>वडोदरा</strong></td>
+</tr>
+<tr>
+<td><strong>ब्रह्मोस</strong></td>
+<td>हाँ: रूस के साथ; नया कारख़ाना <strong>लखनऊ</strong> में, 2025</td>
+</tr>
+<tr>
+<td>स्कॉर्पीन पनडुब्बियाँ</td>
+<td>हाँ: मझगाँव डॉक, <strong>मुंबई</strong></td>
+</tr>
+<tr>
+<td><strong>अरिहंत श्रेणी</strong></td>
+<td>हाँ: <strong>विशाखापत्तनम</strong></td>
+</tr>
+<tr>
+<td>INS विक्रांत</td>
+<td>हाँ: <strong>कोचीन शिपयार्ड</strong></td>
+</tr>
+<tr>
+<td>AK-203 राइफ़ल</td>
+<td>हाँ: कोरवा, अमेठी</td>
+</tr>
+<tr>
+<td><strong><em>अकूला पनडुब्बी</em></strong></td>
+<td><em>नहीं</em>: रूसी; भारत ने दो पट्टे पर लीं, दोनों का नाम <strong>INS चक्र</strong> रखा</td>
+</tr>
+<tr>
+<td><em>S-400; C-17; P-8I; MQ-9B</em></td>
+<td><em>नहीं</em>: पहला रूस से, बाक़ी अमेरिका से</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>कौन क्या बनाता है</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>कंपनी</th>
+<th>किसके लिए जानी जाती है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>हिंदुस्तान एयरोनॉटिक्स (HAL)</td>
+<td>विमान, हेलिकॉप्टर</td>
+</tr>
+<tr>
+<td>भारत इलेक्ट्रॉनिक्स (BEL)</td>
+<td>रडार, इलेक्ट्रॉनिक्स</td>
+</tr>
+<tr>
+<td>भारत डायनामिक्स (BDL)</td>
+<td>मिसाइल</td>
+</tr>
+<tr>
+<td>मझगाँव डॉक; गार्डन रीच; गोवा शिपयार्ड</td>
+<td>युद्धपोत</td>
+</tr>
+<tr>
+<td><strong>आयुध निर्माणी बोर्ड से बनी सात कंपनियाँ</strong>, 2021</td>
+<td>तोपें, टैंक, गोला-बारूद</td>
+</tr>
+<tr>
+<td><strong>DRDO</strong>, 1958</td>
+<td>शोध और रूपरेखा</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>मिशन सुदर्शन चक्र</strong></p>
+<ul>
+<li>प्रधानमंत्री ने <strong>15 अगस्त 2025</strong> को घोषित किया। <strong>कई परतों वाली ढाल</strong>, जो ड्रोन, विमान और मिसाइल को <strong>खोजकर रोके</strong> और <strong>पलटकर वार भी कर सके</strong>। लक्ष्य: <strong>2035</strong> तक सभी <strong>सार्वजनिक स्थान</strong> इसके नीचे।</li>
+<li>पहला क़दम: <strong>एकीकृत हवाई रक्षा हथियार प्रणाली (IADWS)</strong>, 23 अगस्त 2025 को ओडिशा के पास परखी गई। इसमें तुरंत जवाब देने वाली मिसाइलें, बहुत कम दूरी की मिसाइलें और एक <strong>लेज़र</strong> जुड़े हैं।</li>
+<li><em>भ्रम न हो</em>: भारतीय सेवा में रूसी <strong>S-400</strong> को भी "सुदर्शन चक्र" कहते हैं।</li>
+</ul>
+<p><strong>आँकड़े</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बात</th>
+<th>आँकड़ा</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>रक्षा बजट, 2026–27</td>
+<td><strong>₹7.85 लाख करोड़</strong>, GDP का लगभग 2%</td>
+</tr>
+<tr>
+<td><strong>उत्पादन, 2025–26</strong></td>
+<td><strong>₹1.78 लाख करोड़</strong>; निजी कंपनियाँ लगभग एक चौथाई</td>
+</tr>
+<tr>
+<td><strong>निर्यात, 2025–26</strong></td>
+<td><strong>₹38,424 करोड़</strong>, 80 से ज़्यादा देशों को</td>
+</tr>
+<tr>
+<td>2029 के लक्ष्य</td>
+<td>उत्पादन ₹3 लाख करोड़; निर्यात ₹50,000 करोड़</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>आर्मेनिया</strong> और <strong>फ़िलीपींस</strong> (ब्रह्मोस) जाने-माने ख़रीदार हैं। भारत अब भी हथियारों के सबसे बड़े <em>आयातकों</em> में है।</li>
+</ul>
+<p><strong>ख़रीद के नियम</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>नियम</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>रक्षा अधिग्रहण प्रक्रिया (DAP), 2020</strong></td>
+<td>पहली पसंद: <strong>भारत में रूपरेखा बनी, विकसित और निर्मित</strong> चीज़ें; नया मसौदा फ़रवरी 2026 में आया</td>
+</tr>
+<tr>
+<td><strong>सकारात्मक स्वदेशीकरण सूचियाँ</strong></td>
+<td>तय तारीख़ के बाद <strong>भारत में ही</strong> ख़रीदी जाने वाली चीज़ें</td>
+</tr>
+<tr>
+<td><strong>विदेशी निवेश</strong></td>
+<td><strong>74% अपने आप</strong>, मंज़ूरी से <strong>100%</strong> तक</td>
+</tr>
+<tr>
+<td><strong>iDEX</strong>, 2018</td>
+<td>रक्षा के विचार वाले <strong>स्टार्टअप</strong> के लिए पैसा</td>
+</tr>
+<tr>
+<td><strong>गलियारे</strong>, 2018</td>
+<td><strong>उत्तर प्रदेश</strong> और <strong>तमिलनाडु</strong></td>
+</tr>
+<tr>
+<td>भारतीय निर्माताओं के लिए रखा पैसा</td>
+<td>ख़रीद बजट का 75%, 2026–27</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>"इनमें से भारत में क्या बनता है: Su-30MKI, T-90, अकूला?" (2026: पहले दो)। मिशन सुदर्शन चक्र पर तीन कथन (2026: सभी सही, प्रधानमंत्री के भाषण से लिए गए)।</p></div></div></section><div class="qz noprint" data-rk="detail-security-defence#3"><a class="btn pri" href="security-defence-ch03.html" data-tid="security-defence-ch03"><span class="l-en">UPSC questions on this chapter (2)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (2)</span></a><a class="btn" href="security-defence-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: Joint exercises and the Indian Ocean navies</h2>
+<p>Two questions: the navies' meeting called IONS, and Exercise Mitra Shakti. The usual trap is the wrong partner country.</p>
+<p><strong>Army exercises</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Exercise</th>
+<th>With</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Yudh Abhyas</strong>; Vajra Prahar</td>
+<td><strong>USA</strong></td>
+</tr>
+<tr>
+<td><strong>Shakti</strong></td>
+<td><strong>France</strong></td>
+</tr>
+<tr>
+<td>Ajeya Warrior</td>
+<td>Britain</td>
+</tr>
+<tr>
+<td><strong>Mitra Shakti</strong></td>
+<td><strong>Sri Lanka</strong></td>
+</tr>
+<tr>
+<td><strong>Sampriti</strong></td>
+<td><strong>Bangladesh</strong></td>
+</tr>
+<tr>
+<td><strong>Surya Kiran</strong></td>
+<td><strong>Nepal</strong></td>
+</tr>
+<tr>
+<td><strong>Ekuverin</strong></td>
+<td>Maldives</td>
+</tr>
+<tr>
+<td><strong>Nomadic Elephant</strong></td>
+<td>Mongolia</td>
+</tr>
+<tr>
+<td><strong>Dharma Guardian</strong></td>
+<td>Japan</td>
+</tr>
+<tr>
+<td><strong>Garuda Shakti</strong></td>
+<td>Indonesia</td>
+</tr>
+<tr>
+<td>Harimau Shakti</td>
+<td>Malaysia</td>
+</tr>
+<tr>
+<td>Maitree</td>
+<td>Thailand</td>
+</tr>
+<tr>
+<td>VINBAX</td>
+<td>Vietnam</td>
+</tr>
+<tr>
+<td>Austrahind</td>
+<td>Australia</td>
+</tr>
+<tr>
+<td>Dustlik; KAZIND; Khanjar</td>
+<td>Uzbekistan; Kazakhstan; Kyrgyzstan</td>
+</tr>
+<tr>
+<td>Desert Cyclone; Al Najah; Sada Tanseeq</td>
+<td>UAE; Oman; Saudi Arabia</td>
+</tr>
+<tr>
+<td><strong>Hand-in-Hand</strong></td>
+<td><strong>China</strong>; last held in 2019</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Mitra Shakti 2023</strong>: at <strong>Aundh, Pune</strong>; joint action against terrorists; <strong>air force staff took part too</strong>.</li>
+</ul>
+<p><strong>Navy exercises</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Exercise</th>
+<th>With</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Malabar</strong></td>
+<td><strong>USA, Japan, Australia</strong>; began in 1992 with the USA</td>
+</tr>
+<tr>
+<td><strong>MILAN</strong></td>
+<td><strong>Many navies</strong>, hosted by India every two years; Visakhapatnam, February 2026</td>
+</tr>
+<tr>
+<td><strong>Varuna</strong></td>
+<td>France</td>
+</tr>
+<tr>
+<td>Konkan</td>
+<td>Britain</td>
+</tr>
+<tr>
+<td>SLINEX</td>
+<td>Sri Lanka</td>
+</tr>
+<tr>
+<td>JIMEX</td>
+<td>Japan</td>
+</tr>
+<tr>
+<td>SIMBEX</td>
+<td>Singapore</td>
+</tr>
+<tr>
+<td>AUSINDEX</td>
+<td>Australia</td>
+</tr>
+<tr>
+<td>Bongosagar</td>
+<td>Bangladesh</td>
+</tr>
+<tr>
+<td>Naseem Al Bahr</td>
+<td>Oman</td>
+</tr>
+<tr>
+<td><strong>Tiger Triumph</strong></td>
+<td>USA, all three services, for disaster relief</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Air and three-service exercises</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Exercise</th>
+<th>With</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Garuda</strong></td>
+<td>France, air</td>
+</tr>
+<tr>
+<td><strong>Tarang Shakti</strong></td>
+<td>Many air forces, hosted by India; second time at Jodhpur, 2026</td>
+</tr>
+<tr>
+<td>Cope India</td>
+<td>USA, air</td>
+</tr>
+<tr>
+<td>Pitch Black</td>
+<td>Australia hosts, air</td>
+</tr>
+<tr>
+<td><strong>INDRA</strong></td>
+<td>Russia, all three services</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><em>Trap</em>: <strong>Garuda</strong> (France, air), <strong>Garuda Shakti</strong> (Indonesia, army), <strong>Shakti</strong> (France, army).</li>
+</ul>
+<p><strong>Indian Ocean Naval Symposium (IONS)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What</td>
+<td><strong>Voluntary</strong> group of the navies of countries <strong>on the Indian Ocean</strong></td>
+</tr>
+<tr>
+<td>First meeting</td>
+<td><strong>New Delhi, 2008</strong> (<em>not 2015</em>), started by the <strong>Indian Navy</strong></td>
+</tr>
+<tr>
+<td>How often</td>
+<td>Every two years; the chair moves</td>
+</tr>
+<tr>
+<td>Chair now</td>
+<td><strong>India, 2026–28</strong>, taken at Visakhapatnam in February 2026</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Do not mix these up</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Body</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IONS</strong></td>
+<td><strong>Navies</strong></td>
+</tr>
+<tr>
+<td><strong>IORA</strong></td>
+<td><strong>Governments</strong>; trade and safety at sea; office in Mauritius</td>
+</tr>
+<tr>
+<td>Information Fusion Centre, 2018</td>
+<td><strong>Gurugram</strong>; shares news of ships in the Indian Ocean</td>
+</tr>
+<tr>
+<td>Colombo Security Conclave</td>
+<td>India, Sri Lanka, Maldives, Mauritius, Bangladesh, Seychelles</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Policy words</strong></p>
+<ul>
+<li><strong>SAGAR</strong> (2015) and <strong>MAHASAGAR</strong> (2025): India's plan for a safe Indian Ocean and for the Global South. <strong>Net security provider</strong>: a country that also protects others in its region.</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>"The first IONS was held in India in 2015" (2017: wrong, 2008). "Mitra Shakti is with Bangladesh" (2024: wrong, Sri Lanka).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 4: संयुक्त अभ्यास और हिंद महासागर की नौसेनाएँ</h2>
+<p>दो प्रश्न: नौसेनाओं की बैठक IONS, और अभ्यास मित्र शक्ति। आम जाल है ग़लत साझेदार देश।</p>
+<p><strong>थल सेना के अभ्यास</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>अभ्यास</th>
+<th>किसके साथ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>युद्ध अभ्यास</strong>; वज्र प्रहार</td>
+<td><strong>अमेरिका</strong></td>
+</tr>
+<tr>
+<td><strong>शक्ति</strong></td>
+<td><strong>फ्रांस</strong></td>
+</tr>
+<tr>
+<td>अजेय वॉरियर</td>
+<td>ब्रिटेन</td>
+</tr>
+<tr>
+<td><strong>मित्र शक्ति</strong></td>
+<td><strong>श्रीलंका</strong></td>
+</tr>
+<tr>
+<td><strong>संप्रीति</strong></td>
+<td><strong>बांग्लादेश</strong></td>
+</tr>
+<tr>
+<td><strong>सूर्य किरण</strong></td>
+<td><strong>नेपाल</strong></td>
+</tr>
+<tr>
+<td><strong>एकुवेरिन</strong></td>
+<td>मालदीव</td>
+</tr>
+<tr>
+<td><strong>नोमैडिक एलिफ़ेंट</strong></td>
+<td>मंगोलिया</td>
+</tr>
+<tr>
+<td><strong>धर्म गार्जियन</strong></td>
+<td>जापान</td>
+</tr>
+<tr>
+<td><strong>गरुड़ शक्ति</strong></td>
+<td>इंडोनेशिया</td>
+</tr>
+<tr>
+<td>हरिमाऊ शक्ति</td>
+<td>मलेशिया</td>
+</tr>
+<tr>
+<td>मैत्री</td>
+<td>थाईलैंड</td>
+</tr>
+<tr>
+<td>VINBAX</td>
+<td>वियतनाम</td>
+</tr>
+<tr>
+<td>ऑस्ट्राहिंद</td>
+<td>ऑस्ट्रेलिया</td>
+</tr>
+<tr>
+<td>दुस्तलिक; काज़िंद; खंजर</td>
+<td>उज़्बेकिस्तान; कज़ाख़स्तान; किर्गिज़स्तान</td>
+</tr>
+<tr>
+<td>डेज़र्ट साइक्लोन; अल नजाह; सदा तनसीक</td>
+<td>UAE; ओमान; सऊदी अरब</td>
+</tr>
+<tr>
+<td><strong>हैंड-इन-हैंड</strong></td>
+<td><strong>चीन</strong>; आख़िरी बार 2019 में</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>मित्र शक्ति 2023</strong>: <strong>औंध, पुणे</strong> में; आतंकवादियों के ख़िलाफ़ साझा कार्रवाई; <strong>वायु सेना के कर्मी भी शामिल हुए</strong>।</li>
+</ul>
+<p><strong>नौसेना के अभ्यास</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>अभ्यास</th>
+<th>किसके साथ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>मालाबार</strong></td>
+<td><strong>अमेरिका, जापान, ऑस्ट्रेलिया</strong>; 1992 में अमेरिका के साथ शुरू</td>
+</tr>
+<tr>
+<td><strong>मिलन (MILAN)</strong></td>
+<td><strong>कई नौसेनाएँ</strong>, भारत हर दो साल में कराता है; विशाखापत्तनम, फ़रवरी 2026</td>
+</tr>
+<tr>
+<td><strong>वरुण</strong></td>
+<td>फ्रांस</td>
+</tr>
+<tr>
+<td>कोंकण</td>
+<td>ब्रिटेन</td>
+</tr>
+<tr>
+<td>SLINEX</td>
+<td>श्रीलंका</td>
+</tr>
+<tr>
+<td>JIMEX</td>
+<td>जापान</td>
+</tr>
+<tr>
+<td>SIMBEX</td>
+<td>सिंगापुर</td>
+</tr>
+<tr>
+<td>AUSINDEX</td>
+<td>ऑस्ट्रेलिया</td>
+</tr>
+<tr>
+<td>बोंगोसागर</td>
+<td>बांग्लादेश</td>
+</tr>
+<tr>
+<td>नसीम अल बहर</td>
+<td>ओमान</td>
+</tr>
+<tr>
+<td><strong>टाइगर ट्रायम्फ</strong></td>
+<td>अमेरिका, तीनों सेनाएँ, आपदा राहत के लिए</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>वायु सेना और तीनों सेनाओं के अभ्यास</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>अभ्यास</th>
+<th>किसके साथ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>गरुड़</strong></td>
+<td>फ्रांस, वायु</td>
+</tr>
+<tr>
+<td><strong>तरंग शक्ति</strong></td>
+<td>कई वायु सेनाएँ, मेज़बान भारत; दूसरी बार जोधपुर में, 2026</td>
+</tr>
+<tr>
+<td>कोप इंडिया</td>
+<td>अमेरिका, वायु</td>
+</tr>
+<tr>
+<td>पिच ब्लैक</td>
+<td>मेज़बान ऑस्ट्रेलिया, वायु</td>
+</tr>
+<tr>
+<td><strong>इंद्र (INDRA)</strong></td>
+<td>रूस, तीनों सेनाएँ</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><em>जाल</em>: <strong>गरुड़</strong> (फ्रांस, वायु), <strong>गरुड़ शक्ति</strong> (इंडोनेशिया, थल), <strong>शक्ति</strong> (फ्रांस, थल)।</li>
+</ul>
+<p><strong>हिंद महासागर नौसेना संगोष्ठी (IONS)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बात</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>क्या</td>
+<td><strong>हिंद महासागर के</strong> देशों की नौसेनाओं का <strong>स्वैच्छिक</strong> समूह</td>
+</tr>
+<tr>
+<td>पहली बैठक</td>
+<td><strong>नई दिल्ली, 2008</strong> (<em>2015 नहीं</em>), <strong>भारतीय नौसेना</strong> ने शुरू की</td>
+</tr>
+<tr>
+<td>कितनी बार</td>
+<td>हर दो साल; अध्यक्ष बदलता है</td>
+</tr>
+<tr>
+<td>अभी अध्यक्ष</td>
+<td><strong>भारत, 2026–28</strong>, फ़रवरी 2026 में विशाखापत्तनम में पद लिया</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>इन्हें न मिलाएँ</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>संस्था</th>
+<th>क्या है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>IONS</strong></td>
+<td><strong>नौसेनाएँ</strong></td>
+</tr>
+<tr>
+<td><strong>IORA</strong></td>
+<td><strong>सरकारें</strong>; व्यापार और समुद्री सुरक्षा; कार्यालय मॉरीशस</td>
+</tr>
+<tr>
+<td>सूचना संलयन केंद्र (Information Fusion Centre), 2018</td>
+<td><strong>गुरुग्राम</strong>; हिंद महासागर के जहाज़ों की जानकारी बाँटता है</td>
+</tr>
+<tr>
+<td>कोलंबो सुरक्षा सम्मेलन (Conclave)</td>
+<td>भारत, श्रीलंका, मालदीव, मॉरीशस, बांग्लादेश, सेशेल्स</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>नीति के शब्द</strong></p>
+<ul>
+<li><strong>SAGAR</strong> (2015) और <strong>MAHASAGAR</strong> (2025): सुरक्षित हिंद महासागर और ग्लोबल साउथ के लिए भारत की योजना। <strong>नेट सिक्योरिटी प्रोवाइडर</strong>: वह देश जो अपने क्षेत्र में दूसरों की भी रक्षा करे।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>"पहला IONS भारत में 2015 में हुआ" (2017: ग़लत, 2008)। "मित्र शक्ति बांग्लादेश के साथ है" (2024: ग़लत, श्रीलंका)।</p></div></div></section><div class="qz noprint" data-rk="detail-security-defence#4"><a class="btn pri" href="security-defence-ch04.html" data-tid="security-defence-ch04"><span class="l-en">UPSC questions on this chapter (2)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (2)</span></a><a class="btn" href="security-defence-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Chapter 5: Wars and operations</h2>
+<p>One question, in 2024: the Army's goodwill work, Operation Sadbhavana. Learn each name with one purpose; many names sound alike.</p>
+<p><strong>India's wars</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Year</th>
+<th>War</th>
+<th>How it ended</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1947–48</strong></td>
+<td>Pakistan, over Jammu and Kashmir</td>
+<td>UN ceasefire, 1 January 1949; the ceasefire line</td>
+</tr>
+<tr>
+<td><strong>1962</strong></td>
+<td>China</td>
+<td>China stopped on its own; <strong>Line of Actual Control</strong></td>
+</tr>
+<tr>
+<td><strong>1965</strong></td>
+<td>Pakistan; began with its <strong>Operation Gibraltar</strong></td>
+<td><strong>Tashkent Declaration, January 1966</strong></td>
+</tr>
+<tr>
+<td><strong>1971</strong></td>
+<td>Pakistan; <strong>Bangladesh</strong> born</td>
+<td><strong>Simla Agreement, July 1972</strong>: the <strong>Line of Control</strong></td>
+</tr>
+<tr>
+<td><strong>1999</strong></td>
+<td>Pakistan, at <strong>Kargil</strong></td>
+<td>Heights won back, 26 July 1999</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Lal Bahadur Shastri signed at Tashkent, Indira Gandhi at Simla.</li>
+</ul>
+<p><strong>Operations of war and security</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Polo</strong>, 1948</td>
+<td><strong>Hyderabad</strong> joined India</td>
+</tr>
+<tr>
+<td><strong>Vijay</strong>, 1961</td>
+<td><strong>Goa</strong> freed from Portugal</td>
+</tr>
+<tr>
+<td><strong>Trident, Python</strong>, 1971</td>
+<td>Navy attacks on <strong>Karachi</strong></td>
+</tr>
+<tr>
+<td><strong>Meghdoot</strong>, 1984</td>
+<td><strong>Siachen</strong> glacier held</td>
+</tr>
+<tr>
+<td>Blue Star, 1984</td>
+<td>Golden Temple, Amritsar</td>
+</tr>
+<tr>
+<td><strong>Pawan</strong>, 1987</td>
+<td>Indian peace force in <strong>Sri Lanka</strong></td>
+</tr>
+<tr>
+<td><strong>Cactus</strong>, 1988</td>
+<td>Coup stopped in <strong>Maldives</strong></td>
+</tr>
+<tr>
+<td><strong>Vijay</strong>, 1999</td>
+<td><strong>Kargil</strong>, by the Army</td>
+</tr>
+<tr>
+<td><strong>Safed Sagar</strong>, 1999</td>
+<td><strong>Kargil</strong>, by the Air Force</td>
+</tr>
+<tr>
+<td>Talwar, 1999</td>
+<td>Kargil, by the Navy</td>
+</tr>
+<tr>
+<td>Parakram, 2001–02</td>
+<td>Troops at the border after the attack on Parliament</td>
+</tr>
+<tr>
+<td>Strikes across the Line of Control, 2016</td>
+<td>After the Uri attack</td>
+</tr>
+<tr>
+<td><strong>Balakot</strong>, February 2019</td>
+<td>Air strike after the Pulwama attack</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Operation Sindoor, 2025</strong></p>
+<div class="flow"><span class="st">22 April: terrorists kill 26 people at Pahalgam</span><span class="ar" aria-hidden="true">›</span><span class="st">23 April: Indus Waters Treaty put on hold</span><span class="ar" aria-hidden="true">›</span><span class="st">7 May: strikes on nine terror sites in Pakistan and Pakistan-occupied Kashmir</span><span class="ar" aria-hidden="true">›</span><span class="st">10 May: firing stops</span><span class="ar" aria-hidden="true">›</span><span class="st">28 July: Operation Mahadev kills the Pahalgam attackers near Srinagar</span></div>
+<ul>
+<li>Used: <strong>Rafale, BrahMos, Akash, S-400</strong> and drones.</li>
+</ul>
+<p><strong>Helping people</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Operation</th>
+<th>What</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Sadbhavana</strong> ("goodwill")</td>
+<td><strong>Army in remote areas</strong>, first in Jammu and Kashmir: schools, health camps, women's skills, small works</td>
+</tr>
+<tr>
+<td><strong>Sankalp</strong>, 2019</td>
+<td>Navy guards ships in the <strong>Gulf</strong></td>
+</tr>
+<tr>
+<td><strong>Maitri</strong>, 2015</td>
+<td><strong>Nepal</strong> earthquake</td>
+</tr>
+<tr>
+<td><strong>Madad</strong>, 2018</td>
+<td><strong>Kerala</strong> floods</td>
+</tr>
+<tr>
+<td>Rahat, 2015</td>
+<td>People brought out of Yemen</td>
+</tr>
+<tr>
+<td>Samudra Setu, 2020</td>
+<td>People brought home by ship during Covid</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Newer rescue names (Ganga, Dost, Kaveri, Brahma, Sindhu, Sagar Bandhu) are in World affairs, chapter 4.</li>
+</ul>
+<p><strong>Lines on the map</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Between</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Radcliffe Line</strong>, 1947</td>
+<td>India and Pakistan (and Bangladesh)</td>
+</tr>
+<tr>
+<td><strong>Line of Control</strong>, 1972</td>
+<td>India and Pakistan-occupied Kashmir</td>
+</tr>
+<tr>
+<td><strong>Actual Ground Position Line</strong></td>
+<td><strong>Siachen</strong></td>
+</tr>
+<tr>
+<td><strong>Line of Actual Control</strong></td>
+<td>India and China</td>
+</tr>
+<tr>
+<td><strong>McMahon Line</strong>, 1914</td>
+<td>Eastern part, Arunachal Pradesh</td>
+</tr>
+<tr>
+<td>Durand Line, 1893</td>
+<td>Afghanistan and Pakistan</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>After Kargil</strong>: the review committee under <strong>K. Subrahmanyam</strong> led to a tri-service command, a defence intelligence agency, one force for each border, and later the CDS.</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>"Operations by the Army to help people in remote areas are called" (2024: Sadbhavana). The wrong options were real names too: Sankalp, Maitri, Madad.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 5: युद्ध और ऑपरेशन</h2>
+<p>एक प्रश्न, 2024 में: सेना का सद्भावना कार्य, ऑपरेशन सद्भावना। हर नाम के साथ एक काम याद करें; कई नाम एक जैसे लगते हैं।</p>
+<p><strong>भारत के युद्ध</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>वर्ष</th>
+<th>युद्ध</th>
+<th>कैसे ख़त्म हुआ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1947–48</strong></td>
+<td>पाकिस्तान, जम्मू और कश्मीर पर</td>
+<td>UN युद्धविराम, 1 जनवरी 1949; युद्धविराम रेखा</td>
+</tr>
+<tr>
+<td><strong>1962</strong></td>
+<td>चीन</td>
+<td>चीन ख़ुद रुका; <strong>वास्तविक नियंत्रण रेखा (LAC)</strong></td>
+</tr>
+<tr>
+<td><strong>1965</strong></td>
+<td>पाकिस्तान; उसके <strong>ऑपरेशन जिब्राल्टर</strong> से शुरू</td>
+<td><strong>ताशकंद घोषणा, जनवरी 1966</strong></td>
+</tr>
+<tr>
+<td><strong>1971</strong></td>
+<td>पाकिस्तान; <strong>बांग्लादेश</strong> का जन्म</td>
+<td><strong>शिमला समझौता, जुलाई 1972</strong>: <strong>नियंत्रण रेखा (LoC)</strong></td>
+</tr>
+<tr>
+<td><strong>1999</strong></td>
+<td>पाकिस्तान, <strong>कारगिल</strong> में</td>
+<td>चोटियाँ वापस लीं, 26 जुलाई 1999</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>ताशकंद में लाल बहादुर शास्त्री ने और शिमला में इंदिरा गांधी ने हस्ताक्षर किए।</li>
+</ul>
+<p><strong>युद्ध और सुरक्षा के ऑपरेशन</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>ऑपरेशन</th>
+<th>क्या</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>पोलो</strong>, 1948</td>
+<td><strong>हैदराबाद</strong> भारत में मिला</td>
+</tr>
+<tr>
+<td><strong>विजय</strong>, 1961</td>
+<td><strong>गोवा</strong> पुर्तगाल से आज़ाद</td>
+</tr>
+<tr>
+<td><strong>ट्राइडेंट, पाइथन</strong>, 1971</td>
+<td><strong>कराची</strong> पर नौसेना के हमले</td>
+</tr>
+<tr>
+<td><strong>मेघदूत</strong>, 1984</td>
+<td><strong>सियाचिन</strong> हिमनद पर क़ब्ज़ा</td>
+</tr>
+<tr>
+<td>ब्लू स्टार, 1984</td>
+<td>स्वर्ण मंदिर, अमृतसर</td>
+</tr>
+<tr>
+<td><strong>पवन</strong>, 1987</td>
+<td><strong>श्रीलंका</strong> में भारतीय शांति सेना</td>
+</tr>
+<tr>
+<td><strong>कैक्टस</strong>, 1988</td>
+<td><strong>मालदीव</strong> में तख़्तापलट रोका</td>
+</tr>
+<tr>
+<td><strong>विजय</strong>, 1999</td>
+<td><strong>कारगिल</strong>, थल सेना</td>
+</tr>
+<tr>
+<td><strong>सफ़ेद सागर</strong>, 1999</td>
+<td><strong>कारगिल</strong>, वायु सेना</td>
+</tr>
+<tr>
+<td>तलवार, 1999</td>
+<td>कारगिल, नौसेना</td>
+</tr>
+<tr>
+<td>पराक्रम, 2001–02</td>
+<td>संसद पर हमले के बाद सीमा पर सेना</td>
+</tr>
+<tr>
+<td>नियंत्रण रेखा के पार हमले, 2016</td>
+<td>उरी हमले के बाद</td>
+</tr>
+<tr>
+<td><strong>बालाकोट</strong>, फ़रवरी 2019</td>
+<td>पुलवामा हमले के बाद हवाई हमला</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>ऑपरेशन सिंदूर, 2025</strong></p>
+<div class="flow"><span class="st">22 अप्रैल: पहलगाम में आतंकवादियों ने 26 लोगों को मारा</span><span class="ar" aria-hidden="true">›</span><span class="st">23 अप्रैल: सिंधु जल संधि स्थगित</span><span class="ar" aria-hidden="true">›</span><span class="st">7 मई: पाकिस्तान और पाक-अधिकृत कश्मीर में नौ आतंकी ठिकानों पर हमले</span><span class="ar" aria-hidden="true">›</span><span class="st">10 मई: गोलीबारी रुकी</span><span class="ar" aria-hidden="true">›</span><span class="st">28 जुलाई: श्रीनगर के पास ऑपरेशन महादेव में पहलगाम के हमलावर मारे गए</span></div>
+<ul>
+<li>इस्तेमाल हुए: <strong>राफ़ेल, ब्रह्मोस, आकाश, S-400</strong> और ड्रोन।</li>
+</ul>
+<p><strong>लोगों की मदद</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>ऑपरेशन</th>
+<th>क्या</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>सद्भावना</strong></td>
+<td><strong>दूर-दराज़ इलाक़ों में सेना</strong>, पहले जम्मू और कश्मीर में: स्कूल, स्वास्थ्य शिविर, महिलाओं का कौशल, छोटे निर्माण</td>
+</tr>
+<tr>
+<td><strong>संकल्प</strong>, 2019</td>
+<td>नौसेना <strong>खाड़ी</strong> में जहाज़ों की रक्षा करती है</td>
+</tr>
+<tr>
+<td><strong>मैत्री</strong>, 2015</td>
+<td><strong>नेपाल</strong> का भूकंप</td>
+</tr>
+<tr>
+<td><strong>मदद</strong>, 2018</td>
+<td><strong>केरल</strong> की बाढ़</td>
+</tr>
+<tr>
+<td>राहत, 2015</td>
+<td>यमन से लोगों को निकाला</td>
+</tr>
+<tr>
+<td>समुद्र सेतु, 2020</td>
+<td>कोविड में जहाज़ से लोगों को घर लाया</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>बचाव के नए नाम (गंगा, दोस्त, कावेरी, ब्रह्मा, सिंधु, सागर बंधु) विश्व वाले नोट्स के अध्याय 4 में हैं।</li>
+</ul>
+<p><strong>नक़्शे की रेखाएँ</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>रेखा</th>
+<th>किनके बीच</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>रेडक्लिफ़ रेखा</strong>, 1947</td>
+<td>भारत और पाकिस्तान (और बांग्लादेश)</td>
+</tr>
+<tr>
+<td><strong>नियंत्रण रेखा (LoC)</strong>, 1972</td>
+<td>भारत और पाक-अधिकृत कश्मीर</td>
+</tr>
+<tr>
+<td><strong>वास्तविक ज़मीनी स्थिति रेखा (AGPL)</strong></td>
+<td><strong>सियाचिन</strong></td>
+</tr>
+<tr>
+<td><strong>वास्तविक नियंत्रण रेखा (LAC)</strong></td>
+<td>भारत और चीन</td>
+</tr>
+<tr>
+<td><strong>मैकमहोन रेखा</strong>, 1914</td>
+<td>पूर्वी भाग, अरुणाचल प्रदेश</td>
+</tr>
+<tr>
+<td>डूरंड रेखा, 1893</td>
+<td>अफ़ग़ानिस्तान और पाकिस्तान</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>कारगिल के बाद</strong>: <strong>के. सुब्रह्मण्यम</strong> की समीक्षा समिति से तीनों सेनाओं की कमान, रक्षा ख़ुफ़िया एजेंसी, हर सीमा पर एक बल, और आगे चलकर CDS निकले।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>"दूर-दराज़ इलाक़ों में लोगों की मदद के लिए सेना के अभियान को क्या कहते हैं" (2024: सद्भावना)। ग़लत विकल्प भी असली नाम थे: संकल्प, मैत्री, मदद।</p></div></div></section><div class="qz noprint" data-rk="detail-security-defence#5"><a class="btn pri" href="security-defence-ch05.html" data-tid="security-defence-ch05"><span class="l-en">UPSC questions on this chapter (1)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (1)</span></a><a class="btn" href="security-defence-ch05-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s5"><div class="l-en"><h2>Chapter 6: Borders, coast and the forces that guard them</h2>
+<p>One question, in 2023, on Home Guards. Which force stands on which border has not come yet and is easy to ask.</p>
+<p><strong>Land borders</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Country</th>
+<th>Length, km</th>
+<th>Guarded by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Bangladesh</strong>, longest</td>
+<td>4,096</td>
+<td><strong>Border Security Force (BSF)</strong></td>
+</tr>
+<tr>
+<td>China</td>
+<td>3,488</td>
+<td><strong>Indo-Tibetan Border Police (ITBP)</strong></td>
+</tr>
+<tr>
+<td>Pakistan</td>
+<td>3,323</td>
+<td><strong>BSF</strong>; the Army on the Line of Control</td>
+</tr>
+<tr>
+<td><strong>Nepal</strong></td>
+<td>1,751</td>
+<td><strong>Sashastra Seema Bal (SSB)</strong></td>
+</tr>
+<tr>
+<td><strong>Myanmar</strong></td>
+<td>1,643</td>
+<td><strong>Assam Rifles</strong></td>
+</tr>
+<tr>
+<td><strong>Bhutan</strong></td>
+<td>699</td>
+<td><strong>SSB</strong></td>
+</tr>
+<tr>
+<td>Afghanistan, shortest</td>
+<td>106</td>
+<td>In Pakistan-occupied Kashmir</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>One border, one force</strong>: a lesson of the Kargil war.</li>
+<li><strong>Bangladesh</strong> touches West Bengal, Assam, Meghalaya, Tripura, Mizoram. <strong>Myanmar</strong> touches Arunachal Pradesh, Nagaland, Manipur, Mizoram.</li>
+</ul>
+<p><strong>Forces under the Home Ministry</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Force</th>
+<th>Began</th>
+<th>Main work</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Assam Rifles</strong></td>
+<td><strong>1835</strong>, the oldest</td>
+<td><strong>Home Ministry pays and administers; the Army commands</strong></td>
+</tr>
+<tr>
+<td><strong>CRPF</strong></td>
+<td>1939</td>
+<td>Help States keep order; has the Rapid Action Force (riots) and COBRA (jungle)</td>
+</tr>
+<tr>
+<td>ITBP</td>
+<td>1962</td>
+<td>China border</td>
+</tr>
+<tr>
+<td>SSB</td>
+<td>1963</td>
+<td>Nepal, Bhutan borders</td>
+</tr>
+<tr>
+<td>BSF</td>
+<td>1965</td>
+<td>Pakistan, Bangladesh borders</td>
+</tr>
+<tr>
+<td><strong>CISF</strong></td>
+<td>1969</td>
+<td><strong>Airports</strong>, metros, factories, Parliament</td>
+</tr>
+<tr>
+<td><strong>National Security Guard</strong></td>
+<td>1984</td>
+<td>Terror attacks, hostages</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><em>Not in this list</em>: the <strong>Coast Guard</strong> (Defence Ministry), the <strong>Railway Protection Force</strong> (Railways), the <strong>Special Protection Group</strong> (guards the Prime Minister; Cabinet Secretariat).</li>
+<li><strong>Law of 2026</strong> for five forces (CRPF, BSF, CISF, ITBP, SSB): <strong>all posts of Director General</strong>, and half of the Inspector General posts, go to officers of the <strong>Indian Police Service</strong>.</li>
+</ul>
+<p><strong>Home Guards</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Law</td>
+<td><strong>State Acts and rules</strong> (<em>not a central Act</em>)</td>
+</tr>
+<tr>
+<td>Who</td>
+<td><strong>Volunteers</strong></td>
+</tr>
+<tr>
+<td>Work</td>
+<td><strong>Help the police</strong>, serve in fires, floods and other disasters</td>
+</tr>
+<tr>
+<td><strong>Border Wing</strong></td>
+<td>Battalions in some border States <strong>stop infiltration</strong> on land borders and the coast</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><em>Police and public order are State subjects.</em> The Centre sends its forces when a State asks for help.</li>
+</ul>
+<p><strong>Guarding the sea</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Who</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>State marine police</strong></td>
+<td>Near the shore, up to <strong>12</strong> nautical miles</td>
+</tr>
+<tr>
+<td><strong>Indian Coast Guard</strong>, 1978</td>
+<td>Out to <strong>200</strong> nautical miles</td>
+</tr>
+<tr>
+<td><strong>Indian Navy</strong></td>
+<td><strong>In charge of all maritime security</strong> since the Mumbai attack of 26 November 2008</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The coastline is now put at <strong>11,098.81 km</strong>. <strong>Sir Creek</strong>, in the Rann of Kutch, is disputed with Pakistan.</li>
+</ul>
+<p><strong>Living at the border</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Vibrant Villages Programme</strong></td>
+<td>2023: villages on the <strong>China</strong> border; 2025: second part, <strong>other land borders</strong></td>
+</tr>
+<tr>
+<td><strong>Smart fence</strong></td>
+<td>Cameras, radars and sensors where a fence is hard to build</td>
+</tr>
+<tr>
+<td><strong>Free movement with Myanmar</strong></td>
+<td>People living near the border could cross without a visa; cut to <strong>10 km</strong> and pass-based from the end of 2024</td>
+</tr>
+<tr>
+<td>Land Ports Authority, 2012</td>
+<td>Runs border check posts such as Attari and Petrapole</td>
+</tr>
+<tr>
+<td><strong>Siliguri corridor</strong></td>
+<td>Narrow strip that joins the north-east to the rest of India</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>"Home Guards are raised under a central Act" (2023: wrong, State laws; helping the police and the Border Wing were right).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 6: सीमाएँ, तट और उनकी रक्षा करने वाले बल</h2>
+<p>एक प्रश्न, 2023 में, होम गार्ड पर। कौन-सा बल किस सीमा पर है, यह अब तक नहीं आया और पूछना आसान है।</p>
+<p><strong>ज़मीनी सीमाएँ</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>देश</th>
+<th>लंबाई, किमी</th>
+<th>कौन रक्षा करता है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>बांग्लादेश</strong>, सबसे लंबी</td>
+<td>4,096</td>
+<td><strong>सीमा सुरक्षा बल (BSF)</strong></td>
+</tr>
+<tr>
+<td>चीन</td>
+<td>3,488</td>
+<td><strong>भारत-तिब्बत सीमा पुलिस (ITBP)</strong></td>
+</tr>
+<tr>
+<td>पाकिस्तान</td>
+<td>3,323</td>
+<td><strong>BSF</strong>; नियंत्रण रेखा पर थल सेना</td>
+</tr>
+<tr>
+<td><strong>नेपाल</strong></td>
+<td>1,751</td>
+<td><strong>सशस्त्र सीमा बल (SSB)</strong></td>
+</tr>
+<tr>
+<td><strong>म्यांमार</strong></td>
+<td>1,643</td>
+<td><strong>असम राइफ़ल्स</strong></td>
+</tr>
+<tr>
+<td><strong>भूटान</strong></td>
+<td>699</td>
+<td><strong>SSB</strong></td>
+</tr>
+<tr>
+<td>अफ़ग़ानिस्तान, सबसे छोटी</td>
+<td>106</td>
+<td>पाक-अधिकृत कश्मीर में</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>एक सीमा, एक बल</strong>: कारगिल युद्ध का सबक।</li>
+<li><strong>बांग्लादेश</strong> से लगे राज्य: पश्चिम बंगाल, असम, मेघालय, त्रिपुरा, मिज़ोरम। <strong>म्यांमार</strong> से लगे राज्य: अरुणाचल प्रदेश, नागालैंड, मणिपुर, मिज़ोरम।</li>
+</ul>
+<p><strong>गृह मंत्रालय के बल</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बल</th>
+<th>शुरुआत</th>
+<th>मुख्य काम</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>असम राइफ़ल्स</strong></td>
+<td><strong>1835</strong>, सबसे पुराना</td>
+<td><strong>वेतन और प्रशासन गृह मंत्रालय का; कमान थल सेना की</strong></td>
+</tr>
+<tr>
+<td><strong>CRPF</strong></td>
+<td>1939</td>
+<td>राज्यों को व्यवस्था में मदद; इसमें रैपिड एक्शन फ़ोर्स (दंगे) और कोबरा (जंगल) हैं</td>
+</tr>
+<tr>
+<td>ITBP</td>
+<td>1962</td>
+<td>चीन सीमा</td>
+</tr>
+<tr>
+<td>SSB</td>
+<td>1963</td>
+<td>नेपाल, भूटान सीमाएँ</td>
+</tr>
+<tr>
+<td>BSF</td>
+<td>1965</td>
+<td>पाकिस्तान, बांग्लादेश सीमाएँ</td>
+</tr>
+<tr>
+<td><strong>CISF</strong></td>
+<td>1969</td>
+<td><strong>हवाई अड्डे</strong>, मेट्रो, कारख़ाने, संसद</td>
+</tr>
+<tr>
+<td><strong>राष्ट्रीय सुरक्षा गार्ड</strong></td>
+<td>1984</td>
+<td>आतंकी हमले, बंधक</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><em>इस सूची में नहीं</em>: <strong>तटरक्षक बल</strong> (रक्षा मंत्रालय), <strong>रेलवे सुरक्षा बल</strong> (रेलवे), <strong>विशेष सुरक्षा समूह</strong> (प्रधानमंत्री की सुरक्षा; मंत्रिमंडल सचिवालय)।</li>
+<li>पाँच बलों (CRPF, BSF, CISF, ITBP, SSB) के लिए <strong>2026 का क़ानून</strong>: <strong>महानिदेशक के सभी पद</strong> और महानिरीक्षक के आधे पद <strong>भारतीय पुलिस सेवा</strong> के अधिकारियों को मिलते हैं।</li>
+</ul>
+<p><strong>होम गार्ड</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बात</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>क़ानून</td>
+<td><strong>राज्यों के अधिनियम और नियम</strong> (<em>केंद्रीय अधिनियम नहीं</em>)</td>
+</tr>
+<tr>
+<td>कौन</td>
+<td><strong>स्वयंसेवक</strong></td>
+</tr>
+<tr>
+<td>काम</td>
+<td><strong>पुलिस की मदद</strong>, आग, बाढ़ और दूसरी आपदाओं में सेवा</td>
+</tr>
+<tr>
+<td><strong>बॉर्डर विंग</strong></td>
+<td>कुछ सीमावर्ती राज्यों की बटालियनें ज़मीनी सीमा और तट पर <strong>घुसपैठ रोकती हैं</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><em>पुलिस और लोक व्यवस्था राज्य के विषय हैं।</em> राज्य के माँगने पर केंद्र अपने बल भेजता है।</li>
+</ul>
+<p><strong>समुद्र की रक्षा</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>कौन</th>
+<th>कहाँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>राज्यों की समुद्री पुलिस</strong></td>
+<td>तट के पास, <strong>12</strong> समुद्री मील तक</td>
+</tr>
+<tr>
+<td><strong>भारतीय तटरक्षक बल</strong>, 1978</td>
+<td><strong>200</strong> समुद्री मील तक</td>
+</tr>
+<tr>
+<td><strong>भारतीय नौसेना</strong></td>
+<td>26 नवंबर 2008 के मुंबई हमले के बाद से <strong>पूरी समुद्री सुरक्षा की ज़िम्मेदार</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>तटरेखा अब <strong>11,098.81 किमी</strong> मानी जाती है। कच्छ के रण की <strong>सर क्रीक</strong> पर पाकिस्तान से विवाद है।</li>
+</ul>
+<p><strong>सीमा पर जीवन</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बात</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>वाइब्रेंट विलेजेज़ कार्यक्रम</strong></td>
+<td>2023: <strong>चीन</strong> सीमा के गाँव; 2025: दूसरा भाग, <strong>बाक़ी ज़मीनी सीमाएँ</strong></td>
+</tr>
+<tr>
+<td><strong>स्मार्ट बाड़</strong></td>
+<td>जहाँ बाड़ लगाना मुश्किल है, वहाँ कैमरे, रडार और सेंसर</td>
+</tr>
+<tr>
+<td><strong>म्यांमार के साथ मुक्त आवाजाही</strong></td>
+<td>सीमा के पास रहने वाले बिना वीज़ा पार कर सकते थे; 2024 के अंत से सिर्फ़ <strong>10 किमी</strong> तक और पास लेकर</td>
+</tr>
+<tr>
+<td>भूमि पत्तन प्राधिकरण (Land Ports Authority), 2012</td>
+<td>अटारी और पेट्रापोल जैसी सीमा चौकियाँ चलाता है</td>
+</tr>
+<tr>
+<td><strong>सिलीगुड़ी गलियारा</strong></td>
+<td>पूर्वोत्तर को बाक़ी भारत से जोड़ने वाली पतली पट्टी</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>"होम गार्ड केंद्रीय अधिनियम से बनते हैं" (2023: ग़लत, राज्यों के क़ानून; पुलिस की मदद और बॉर्डर विंग सही थे)।</p></div></div></section><div class="qz noprint" data-rk="detail-security-defence#6"><a class="btn pri" href="security-defence-ch06.html" data-tid="security-defence-ch06"><span class="l-en">UPSC questions on this chapter (1)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (1)</span></a><a class="btn" href="security-defence-ch06-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s6"><div class="l-en"><h2>Chapter 7: Threats inside the country</h2>
+<p>No question in the last ten papers was on this alone, but it is in the news every month. Learn places, years and which agency does what.</p>
+<p><strong>Left-wing extremism</strong></p>
+<div class="flow"><span class="st">1967: Naxalbari, West Bengal</span><span class="ar" aria-hidden="true">›</span><span class="st">2004: groups join as CPI (Maoist)</span><span class="ar" aria-hidden="true">›</span><span class="st">2010: worst year</span><span class="ar" aria-hidden="true">›</span><span class="st">2018: 126 districts affected</span><span class="ar" aria-hidden="true">›</span><span class="st">May 2025: its leader Basavaraju killed in Abujhmarh</span><span class="ar" aria-hidden="true">›</span><span class="st">April 2026: no district listed as affected</span></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>State force</th>
+<th>State</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Greyhounds</strong></td>
+<td>Andhra Pradesh, Telangana</td>
+</tr>
+<tr>
+<td><strong>District Reserve Guard</strong></td>
+<td>Chhattisgarh</td>
+</tr>
+<tr>
+<td>C-60</td>
+<td>Maharashtra</td>
+</tr>
+<tr>
+<td><strong>COBRA</strong></td>
+<td>Not a State force: part of the CRPF</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>SAMADHAN</strong> (2017) was the Centre's plan: leadership, training, intelligence, technology and cutting off money. Roads, phones, schools and banks came with it.</li>
+</ul>
+<p><strong>The north-east: accords</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Accord</th>
+<th>With</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1975</td>
+<td>Shillong</td>
+<td>Naga groups</td>
+</tr>
+<tr>
+<td><strong>1985</strong></td>
+<td><strong>Assam</strong></td>
+<td>Student groups; cut-off date for migrants <strong>25 March 1971</strong></td>
+</tr>
+<tr>
+<td><strong>1986</strong></td>
+<td><strong>Mizo</strong></td>
+<td>Mizo National Front; <strong>Mizoram a State in 1987</strong></td>
+</tr>
+<tr>
+<td><strong>2015</strong></td>
+<td><strong>Naga framework agreement</strong></td>
+<td>NSCN (IM); <em>final accord not signed</em></td>
+</tr>
+<tr>
+<td><strong>2020</strong></td>
+<td><strong>Bodo</strong></td>
+<td>Bodoland Territorial Region</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>Bru–Reang</td>
+<td>Displaced people settled in <strong>Tripura</strong></td>
+</tr>
+<tr>
+<td>2021</td>
+<td>Karbi Anglong</td>
+<td>Five groups, Assam</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>Dimasa; UNLF; ULFA (pro-talks)</td>
+<td>Assam; Manipur; Assam</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>NLFT and ATTF</td>
+<td>Tripura</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>Kuki-Zo groups</td>
+<td>Manipur: operations suspended</td>
+</tr>
+<tr>
+<td><strong>February 2026</strong></td>
+<td><strong>Eastern Nagaland</strong></td>
+<td><strong>Frontier Nagaland Territorial Authority</strong>, six districts</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Manipur</strong>: violence between Meitei and Kuki-Zo people from <strong>May 2023</strong>; President's Rule from 13 February 2025 to <strong>4 February 2026</strong>.</li>
+</ul>
+<p><strong>Armed Forces (Special Powers) Act, 1958</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Works only in</td>
+<td>A <strong>"disturbed area"</strong> declared by the <strong>Governor or the Centre</strong></td>
+</tr>
+<tr>
+<td>Powers</td>
+<td>Fire after warning, arrest and search <strong>without a warrant</strong></td>
+</tr>
+<tr>
+<td>Court cases</td>
+<td>Need the <strong>Centre's permission</strong> first</td>
+</tr>
+<tr>
+<td>Now</td>
+<td>Most of <strong>Manipur</strong>, parts of <strong>Nagaland</strong> and <strong>Arunachal Pradesh</strong>, to March 2027</td>
+</tr>
+<tr>
+<td>Jammu and Kashmir</td>
+<td>Its own Act of <strong>1990</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The <strong>Justice Jeevan Reddy Committee</strong> (2005) advised repeal.</li>
+</ul>
+<p><strong>Terrorism</strong></p>
+<ul>
+<li>The <strong>PRAHAAR</strong> policy of <strong>February 2026</strong> is India's <strong>first national policy against terrorism</strong>: seven pillars, from prevention to rights and the rule of law.</li>
+<li><strong>The Resistance Front</strong>, tied to the Pahalgam attack, is a front of <strong>Lashkar-e-Taiba</strong>.</li>
+</ul>
+<p><strong>Who does what</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Agency</th>
+<th>Work</th>
+<th>Under</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Intelligence Bureau</strong></td>
+<td>Spying <strong>inside</strong> India</td>
+<td>Home Ministry</td>
+</tr>
+<tr>
+<td><strong>R&amp;AW</strong>, 1968</td>
+<td>Spying <strong>abroad</strong></td>
+<td>Cabinet Secretariat</td>
+</tr>
+<tr>
+<td><strong>National Investigation Agency</strong>, 2008</td>
+<td><strong>Investigates</strong> terror cases across States</td>
+<td>Home Ministry</td>
+</tr>
+<tr>
+<td><strong>NTRO</strong>, 2004</td>
+<td>Technical intelligence</td>
+<td>National Security Adviser</td>
+</tr>
+<tr>
+<td>Multi Agency Centre</td>
+<td>Agencies share information</td>
+<td>Intelligence Bureau</td>
+</tr>
+<tr>
+<td><strong>NATGRID</strong></td>
+<td>Links databases for agencies</td>
+<td>Home Ministry</td>
+</tr>
+<tr>
+<td>Narcotics Control Bureau, 1986</td>
+<td>Drugs</td>
+<td>Home Ministry</td>
+</tr>
+<tr>
+<td><strong>Enforcement Directorate</strong></td>
+<td>Money laundering</td>
+<td><strong>Finance Ministry</strong></td>
+</tr>
+<tr>
+<td><strong>CBI</strong></td>
+<td>Corruption, serious crime</td>
+<td>Personnel Ministry</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Not asked directly in the last ten papers. Likely forms: accord and State, agency and ministry, "the National Investigation Agency gathers foreign intelligence" (wrong), "the Special Powers Act applies to a whole State by itself" (wrong: the area must be declared disturbed).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 7: देश के भीतर के ख़तरे</h2>
+<p>पिछले दस प्रश्नपत्रों में सिर्फ़ इस पर कोई प्रश्न नहीं आया, पर यह हर महीने ख़बरों में रहता है। जगह, वर्ष और कौन-सी एजेंसी क्या करती है, यह याद करें।</p>
+<p><strong>वामपंथी उग्रवाद</strong></p>
+<div class="flow"><span class="st">1967: नक्सलबाड़ी, पश्चिम बंगाल</span><span class="ar" aria-hidden="true">›</span><span class="st">2004: गुट मिलकर CPI (माओवादी) बने</span><span class="ar" aria-hidden="true">›</span><span class="st">2010: सबसे बुरा साल</span><span class="ar" aria-hidden="true">›</span><span class="st">2018: 126 ज़िले प्रभावित</span><span class="ar" aria-hidden="true">›</span><span class="st">मई 2025: उसका नेता बसवराजू अबूझमाड़ में मारा गया</span><span class="ar" aria-hidden="true">›</span><span class="st">अप्रैल 2026: सूची में कोई प्रभावित ज़िला नहीं</span></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>राज्य का बल</th>
+<th>राज्य</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>ग्रेहाउंड्स</strong></td>
+<td>आंध्र प्रदेश, तेलंगाना</td>
+</tr>
+<tr>
+<td><strong>ज़िला रिज़र्व गार्ड (DRG)</strong></td>
+<td>छत्तीसगढ़</td>
+</tr>
+<tr>
+<td>C-60</td>
+<td>महाराष्ट्र</td>
+</tr>
+<tr>
+<td><strong>कोबरा</strong></td>
+<td>राज्य का बल नहीं: CRPF का हिस्सा</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>SAMADHAN</strong> (2017) केंद्र की योजना थी: नेतृत्व, प्रशिक्षण, ख़ुफ़िया जानकारी, तकनीक और पैसे का रास्ता बंद करना। साथ में सड़क, फ़ोन, स्कूल और बैंक आए।</li>
+</ul>
+<p><strong>पूर्वोत्तर: समझौते</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>वर्ष</th>
+<th>समझौता</th>
+<th>किसके साथ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1975</td>
+<td>शिलांग</td>
+<td>नागा गुट</td>
+</tr>
+<tr>
+<td><strong>1985</strong></td>
+<td><strong>असम</strong></td>
+<td>छात्र संगठन; प्रवासियों के लिए अंतिम तारीख़ <strong>25 मार्च 1971</strong></td>
+</tr>
+<tr>
+<td><strong>1986</strong></td>
+<td><strong>मिज़ो</strong></td>
+<td>मिज़ो नेशनल फ़्रंट; <strong>1987 में मिज़ोरम राज्य</strong></td>
+</tr>
+<tr>
+<td><strong>2015</strong></td>
+<td><strong>नागा रूपरेखा समझौता</strong></td>
+<td>NSCN (IM); <em>अंतिम समझौते पर हस्ताक्षर नहीं</em></td>
+</tr>
+<tr>
+<td><strong>2020</strong></td>
+<td><strong>बोडो</strong></td>
+<td>बोडोलैंड प्रादेशिक क्षेत्र</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>ब्रू–रियांग</td>
+<td>विस्थापित लोग <strong>त्रिपुरा</strong> में बसाए गए</td>
+</tr>
+<tr>
+<td>2021</td>
+<td>कार्बी आंगलोंग</td>
+<td>पाँच गुट, असम</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>दिमासा; UNLF; ULFA (वार्ता समर्थक)</td>
+<td>असम; मणिपुर; असम</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>NLFT और ATTF</td>
+<td>त्रिपुरा</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>कुकी-ज़ो गुट</td>
+<td>मणिपुर: कार्रवाई स्थगित</td>
+</tr>
+<tr>
+<td><strong>फ़रवरी 2026</strong></td>
+<td><strong>पूर्वी नागालैंड</strong></td>
+<td><strong>फ़्रंटियर नागालैंड प्रादेशिक प्राधिकरण</strong>, छह ज़िले</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>मणिपुर</strong>: <strong>मई 2023</strong> से मैतेई और कुकी-ज़ो लोगों के बीच हिंसा; राष्ट्रपति शासन 13 फ़रवरी 2025 से <strong>4 फ़रवरी 2026</strong> तक।</li>
+</ul>
+<p><strong>सशस्त्र बल (विशेष शक्तियाँ) अधिनियम (AFSPA), 1958</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बात</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सिर्फ़ कहाँ लागू</td>
+<td><strong>राज्यपाल या केंद्र</strong> द्वारा घोषित <strong>"अशांत क्षेत्र"</strong> में</td>
+</tr>
+<tr>
+<td>शक्तियाँ</td>
+<td>चेतावनी के बाद गोली, <strong>बिना वारंट</strong> गिरफ़्तारी और तलाशी</td>
+</tr>
+<tr>
+<td>मुक़दमा</td>
+<td>पहले <strong>केंद्र की अनुमति</strong> चाहिए</td>
+</tr>
+<tr>
+<td>अभी</td>
+<td><strong>मणिपुर</strong> का ज़्यादातर भाग, <strong>नागालैंड</strong> और <strong>अरुणाचल प्रदेश</strong> के हिस्से, मार्च 2027 तक</td>
+</tr>
+<tr>
+<td>जम्मू और कश्मीर</td>
+<td>उसका अपना अधिनियम, <strong>1990</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>जस्टिस जीवन रेड्डी समिति</strong> (2005) ने इसे हटाने की सलाह दी।</li>
+</ul>
+<p><strong>आतंकवाद</strong></p>
+<ul>
+<li><strong>फ़रवरी 2026</strong> की <strong>PRAHAAR</strong> नीति <strong>आतंकवाद के ख़िलाफ़ भारत की पहली राष्ट्रीय नीति</strong> है: रोकथाम से लेकर अधिकार और क़ानून के शासन तक सात स्तंभ।</li>
+<li>पहलगाम हमले से जुड़ा <strong>द रेज़िस्टेंस फ़्रंट</strong>, <strong>लश्कर-ए-तैयबा</strong> का मुखौटा संगठन है।</li>
+</ul>
+<p><strong>कौन क्या करता है</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>एजेंसी</th>
+<th>काम</th>
+<th>किसके अधीन</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>इंटेलिजेंस ब्यूरो (IB)</strong></td>
+<td>देश के <strong>भीतर</strong> ख़ुफ़िया काम</td>
+<td>गृह मंत्रालय</td>
+</tr>
+<tr>
+<td><strong>R&amp;AW</strong>, 1968</td>
+<td><strong>विदेश में</strong> ख़ुफ़िया काम</td>
+<td>मंत्रिमंडल सचिवालय</td>
+</tr>
+<tr>
+<td><strong>राष्ट्रीय अन्वेषण अभिकरण (NIA)</strong>, 2008</td>
+<td>राज्यों में फैले आतंकी मामलों की <strong>जाँच</strong></td>
+<td>गृह मंत्रालय</td>
+</tr>
+<tr>
+<td><strong>NTRO</strong>, 2004</td>
+<td>तकनीकी ख़ुफ़िया जानकारी</td>
+<td>राष्ट्रीय सुरक्षा सलाहकार</td>
+</tr>
+<tr>
+<td>मल्टी एजेंसी सेंटर</td>
+<td>एजेंसियाँ जानकारी बाँटती हैं</td>
+<td>इंटेलिजेंस ब्यूरो</td>
+</tr>
+<tr>
+<td><strong>NATGRID</strong></td>
+<td>एजेंसियों के लिए डेटाबेस जोड़ता है</td>
+<td>गृह मंत्रालय</td>
+</tr>
+<tr>
+<td>नारकोटिक्स कंट्रोल ब्यूरो, 1986</td>
+<td>नशीले पदार्थ</td>
+<td>गृह मंत्रालय</td>
+</tr>
+<tr>
+<td><strong>प्रवर्तन निदेशालय (ED)</strong></td>
+<td>धन शोधन</td>
+<td><strong>वित्त मंत्रालय</strong></td>
+</tr>
+<tr>
+<td><strong>CBI</strong></td>
+<td>भ्रष्टाचार, गंभीर अपराध</td>
+<td>कार्मिक मंत्रालय</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>पिछले दस प्रश्नपत्रों में सीधे नहीं पूछा गया। संभावित रूप: समझौता और राज्य, एजेंसी और मंत्रालय, "राष्ट्रीय अन्वेषण अभिकरण विदेशी ख़ुफ़िया जानकारी जुटाता है" (ग़लत), "विशेष शक्तियाँ अधिनियम पूरे राज्य पर अपने आप लागू होता है" (ग़लत: क्षेत्र को अशांत घोषित करना ज़रूरी है)।</p></div></div></section><div class="qz noprint" data-rk="detail-security-defence#7"><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s7"><div class="l-en"><h2>Chapter 8: Security laws</h2>
+<p>One question, in 2023: which act of crime falls under which law. The names of the laws often do not tell you what is inside.</p>
+<p><strong>What the Constitution says</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Article</th>
+<th>Point</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>355</strong></td>
+<td>The Union must <strong>protect every State</strong> against attack from outside and <strong>disorder inside</strong></td>
+</tr>
+<tr>
+<td>352</td>
+<td>National emergency: war, attack from outside, <strong>armed rebellion</strong></td>
+</tr>
+<tr>
+<td><strong>22</strong></td>
+<td><strong>Preventive detention</strong>: more than <strong>three months</strong> only if an advisory board agrees</td>
+</tr>
+<tr>
+<td><strong>33</strong></td>
+<td>Parliament may <strong>limit the Fundamental Rights</strong> of the forces</td>
+</tr>
+<tr>
+<td>34</td>
+<td>Martial law</td>
+</tr>
+<tr>
+<td>Seventh Schedule</td>
+<td>Defence and central forces: Union. <strong>Police, public order: State</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Laws against terror</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Law</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Unlawful Activities (Prevention) Act (UAPA), 1967</strong></td>
+<td>Bans <strong>groups</strong>; since <strong>2019</strong> also names <strong>individuals</strong> as terrorists. Charge sheet within <strong>180 days</strong>; bail is hard</td>
+</tr>
+<tr>
+<td>National Investigation Agency Act, 2008</td>
+<td>Agency can take over cases in any State; since 2019 also crimes against Indians abroad</td>
+</tr>
+<tr>
+<td><strong>Bharatiya Nyaya Sanhita, 2023</strong></td>
+<td>Defines a <strong>terrorist act</strong> and <strong>organised crime</strong> for the first time in the main criminal law</td>
+</tr>
+<tr>
+<td>National Security Act, 1980</td>
+<td>Preventive detention <strong>up to 12 months</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>UAPA lists: <strong>First Schedule</strong>, terrorist groups (46 by September 2026); <strong>Fourth Schedule</strong>, individuals. <em>TADA (1985–95) and POTA (2002–04) are no longer in force.</em></li>
+</ul>
+<p><strong>Which act, which law</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Act</th>
+<th>Law</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Wearing a police or military uniform without right</strong> to enter a prohibited place</td>
+<td><strong>Official Secrets Act, 1923</strong></td>
+</tr>
+<tr>
+<td><strong>Misleading or blocking a guard or officer</strong> at a prohibited place</td>
+<td><strong>Official Secrets Act, 1923</strong> (<em>not the Evidence Act</em>)</td>
+</tr>
+<tr>
+<td><strong>Firing a gun in celebration</strong></td>
+<td><strong>Arms (Amendment) Act, 2019</strong></td>
+</tr>
+<tr>
+<td>Keeping more than <strong>two</strong> guns</td>
+<td>Arms (Amendment) Act, 2019 (earlier three)</td>
+</tr>
+<tr>
+<td>Entering or staying in India without papers</td>
+<td>Immigration and Foreigners Act, 2025</td>
+</tr>
+<tr>
+<td>Selling banned drugs</td>
+<td>NDPS Act, 1985</td>
+</tr>
+<tr>
+<td>Hiding money made from crime</td>
+<td>Prevention of Money Laundering Act, 2002</td>
+</tr>
+<tr>
+<td>Fleeing abroad after a fraud of <strong>₹100 crore</strong> or more</td>
+<td>Fugitive Economic Offenders Act, 2018</td>
+</tr>
+<tr>
+<td>Hijacking a plane</td>
+<td>Anti-Hijacking Act, 2016</td>
+</tr>
+<tr>
+<td>Piracy at sea</td>
+<td>Maritime Anti-Piracy Act, 2022</td>
+</tr>
+<tr>
+<td>Helping others make nuclear, chemical or biological weapons, <strong>or paying for it</strong></td>
+<td>Weapons of Mass Destruction Act, 2005; money added in 2022</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>An <strong>evidence law</strong> only says <strong>what can be proved in court</strong>. It creates no crime of its own.</li>
+</ul>
+<p><strong>Old law, new law: since 1 July 2024</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Old</th>
+<th>New</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Indian Penal Code, 1860</td>
+<td><strong>Bharatiya Nyaya Sanhita</strong></td>
+</tr>
+<tr>
+<td>Code of Criminal Procedure, 1973</td>
+<td><strong>Bharatiya Nagarik Suraksha Sanhita</strong></td>
+</tr>
+<tr>
+<td><strong>Indian Evidence Act, 1872</strong></td>
+<td><strong>Bharatiya Sakshya Adhiniyam, 2023</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Sedition</strong> as a word has gone. Section <strong>152</strong> now punishes acts that endanger the sovereignty, unity and integrity of India.</li>
+<li><strong>Zero FIR</strong>: any police station must record a crime, wherever it happened.</li>
+</ul>
+<p><strong>Two money laws</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>FEMA, 1999</th>
+<th>Money laundering Act, 2002</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kind</td>
+<td><strong>Civil</strong>: a fine</td>
+<td><strong>Criminal</strong>: jail</td>
+</tr>
+<tr>
+<td>About</td>
+<td>Foreign exchange</td>
+<td>Money made from crime</td>
+</tr>
+<tr>
+<td>Run by</td>
+<td>Enforcement Directorate</td>
+<td>Enforcement Directorate</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Three pairs of act and law (2023: uniform and Official Secrets Act, right; misleading an officer and Evidence Act, wrong; celebratory gunfire and Arms Amendment Act, right).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 8: सुरक्षा के क़ानून</h2>
+<p>एक प्रश्न, 2023 में: कौन-सा अपराध किस क़ानून में आता है। क़ानून के नाम से अक्सर पता नहीं चलता कि भीतर क्या है।</p>
+<p><strong>संविधान क्या कहता है</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>अनुच्छेद</th>
+<th>बात</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>355</strong></td>
+<td>संघ को <strong>हर राज्य की</strong> बाहरी हमले और <strong>भीतरी अशांति से रक्षा</strong> करनी है</td>
+</tr>
+<tr>
+<td>352</td>
+<td>राष्ट्रीय आपातकाल: युद्ध, बाहरी हमला, <strong>सशस्त्र विद्रोह</strong></td>
+</tr>
+<tr>
+<td><strong>22</strong></td>
+<td><strong>निवारक नज़रबंदी</strong>: <strong>तीन महीने</strong> से ज़्यादा तभी जब सलाहकार बोर्ड माने</td>
+</tr>
+<tr>
+<td><strong>33</strong></td>
+<td>संसद बलों के <strong>मौलिक अधिकार सीमित</strong> कर सकती है</td>
+</tr>
+<tr>
+<td>34</td>
+<td>मार्शल लॉ</td>
+</tr>
+<tr>
+<td>सातवीं अनुसूची</td>
+<td>रक्षा और केंद्रीय बल: संघ। <strong>पुलिस, लोक व्यवस्था: राज्य</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>आतंक के ख़िलाफ़ क़ानून</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>क़ानून</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>विधिविरुद्ध क्रियाकलाप (निवारण) अधिनियम (UAPA), 1967</strong></td>
+<td><strong>संगठनों</strong> पर रोक; <strong>2019</strong> से <strong>व्यक्तियों</strong> को भी आतंकवादी घोषित करता है। आरोप-पत्र <strong>180 दिन</strong> में; ज़मानत कठिन</td>
+</tr>
+<tr>
+<td>राष्ट्रीय अन्वेषण अभिकरण अधिनियम, 2008</td>
+<td>एजेंसी किसी भी राज्य का मामला ले सकती है; 2019 से विदेश में भारतीयों के ख़िलाफ़ अपराध भी</td>
+</tr>
+<tr>
+<td><strong>भारतीय न्याय संहिता, 2023</strong></td>
+<td>मुख्य आपराधिक क़ानून में पहली बार <strong>आतंकवादी कृत्य</strong> और <strong>संगठित अपराध</strong> की परिभाषा</td>
+</tr>
+<tr>
+<td>राष्ट्रीय सुरक्षा अधिनियम, 1980</td>
+<td>निवारक नज़रबंदी <strong>अधिकतम 12 महीने</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>UAPA की सूचियाँ: <strong>पहली अनुसूची</strong>, आतंकवादी संगठन (सितंबर 2026 तक 46); <strong>चौथी अनुसूची</strong>, व्यक्ति। <em>TADA (1985–95) और POTA (2002–04) अब लागू नहीं हैं।</em></li>
+</ul>
+<p><strong>कौन-सा काम, कौन-सा क़ानून</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>काम</th>
+<th>क़ानून</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>निषिद्ध स्थान में जाने के लिए <strong>बिना अधिकार पुलिस या सेना की वर्दी पहनना</strong></td>
+<td><strong>शासकीय गुप्त बात अधिनियम (Official Secrets Act), 1923</strong></td>
+</tr>
+<tr>
+<td>निषिद्ध स्थान पर <strong>पहरेदार या अधिकारी को गुमराह करना या रोकना</strong></td>
+<td><strong>शासकीय गुप्त बात अधिनियम, 1923</strong> (<em>साक्ष्य अधिनियम नहीं</em>)</td>
+</tr>
+<tr>
+<td><strong>जश्न में गोली चलाना</strong></td>
+<td><strong>आयुध (संशोधन) अधिनियम, 2019</strong></td>
+</tr>
+<tr>
+<td><strong>दो</strong> से ज़्यादा बंदूकें रखना</td>
+<td>आयुध (संशोधन) अधिनियम, 2019 (पहले तीन)</td>
+</tr>
+<tr>
+<td>बिना काग़ज़ भारत में आना या रहना</td>
+<td>आप्रवास और विदेशी विषयक अधिनियम, 2025</td>
+</tr>
+<tr>
+<td>प्रतिबंधित नशीले पदार्थ बेचना</td>
+<td>NDPS अधिनियम, 1985</td>
+</tr>
+<tr>
+<td>अपराध से कमाया पैसा छिपाना</td>
+<td>धन शोधन निवारण अधिनियम, 2002</td>
+</tr>
+<tr>
+<td><strong>₹100 करोड़</strong> या ज़्यादा की धोखाधड़ी कर विदेश भागना</td>
+<td>भगोड़ा आर्थिक अपराधी अधिनियम, 2018</td>
+</tr>
+<tr>
+<td>विमान अपहरण</td>
+<td>विमान अपहरण-रोधी अधिनियम, 2016</td>
+</tr>
+<tr>
+<td>समुद्री डकैती</td>
+<td>समुद्री जलदस्युता रोधी अधिनियम, 2022</td>
+</tr>
+<tr>
+<td>परमाणु, रासायनिक या जैविक हथियार बनाने में मदद, <strong>या उसके लिए पैसा देना</strong></td>
+<td>जनसंहार के हथियार अधिनियम, 2005; पैसे वाली बात 2022 में जुड़ी</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>साक्ष्य क़ानून</strong> सिर्फ़ बताता है कि <strong>अदालत में क्या साबित किया जा सकता है</strong>। वह अपने आप कोई अपराध नहीं बनाता।</li>
+</ul>
+<p><strong>पुराना क़ानून, नया क़ानून: 1 जुलाई 2024 से</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>पुराना</th>
+<th>नया</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>भारतीय दंड संहिता, 1860</td>
+<td><strong>भारतीय न्याय संहिता</strong></td>
+</tr>
+<tr>
+<td>दंड प्रक्रिया संहिता, 1973</td>
+<td><strong>भारतीय नागरिक सुरक्षा संहिता</strong></td>
+</tr>
+<tr>
+<td><strong>भारतीय साक्ष्य अधिनियम, 1872</strong></td>
+<td><strong>भारतीय साक्ष्य अधिनियम, 2023</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>राजद्रोह (sedition)</strong> शब्द हट गया है। अब धारा <strong>152</strong> भारत की संप्रभुता, एकता और अखंडता को ख़तरे में डालने वाले कामों पर सज़ा देती है।</li>
+<li><strong>ज़ीरो FIR</strong>: अपराध कहीं भी हुआ हो, कोई भी थाना उसे दर्ज करेगा।</li>
+</ul>
+<p><strong>पैसे के दो क़ानून</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बात</th>
+<th>FEMA, 1999</th>
+<th>धन शोधन अधिनियम, 2002</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>प्रकार</td>
+<td><strong>दीवानी</strong>: जुर्माना</td>
+<td><strong>आपराधिक</strong>: जेल</td>
+</tr>
+<tr>
+<td>किस पर</td>
+<td>विदेशी मुद्रा</td>
+<td>अपराध से कमाया पैसा</td>
+</tr>
+<tr>
+<td>कौन चलाता है</td>
+<td>प्रवर्तन निदेशालय</td>
+<td>प्रवर्तन निदेशालय</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>काम और क़ानून के तीन जोड़े (2023: वर्दी और शासकीय गुप्त बात अधिनियम, सही; अधिकारी को गुमराह करना और साक्ष्य अधिनियम, ग़लत; जश्न में गोली और आयुध संशोधन अधिनियम, सही)।</p></div></div></section><div class="qz noprint" data-rk="detail-security-defence#8"><a class="btn pri" href="security-defence-ch08.html" data-tid="security-defence-ch08"><span class="l-en">UPSC questions on this chapter (1)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (1)</span></a><a class="btn" href="security-defence-ch08-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s8"><div class="l-en"><h2>Chapter 9: Cyber security</h2>
+<p>One question, in 2017: who must report a cyber attack. The names of the agencies are close to each other, so learn the ministry with each.</p>
+<p><strong>Who does what</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Body</th>
+<th>Work</th>
+<th>Under</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CERT-In</strong>, 2004</td>
+<td><strong>National agency for cyber incidents</strong></td>
+<td><strong>IT Ministry</strong></td>
+</tr>
+<tr>
+<td><strong>NCIIPC</strong>, 2014</td>
+<td>Guards <strong>critical</strong> systems: power, banks, telecom, transport</td>
+<td><strong>NTRO</strong></td>
+</tr>
+<tr>
+<td><strong>I4C</strong></td>
+<td>Police work against cyber <strong>crime</strong></td>
+<td><strong>Home Ministry</strong></td>
+</tr>
+<tr>
+<td>Defence Cyber Agency</td>
+<td>The three services</td>
+<td>Defence Ministry</td>
+</tr>
+<tr>
+<td>National Cyber Security Coordinator</td>
+<td>Joins up all the agencies</td>
+<td>National Security Council Secretariat</td>
+</tr>
+<tr>
+<td>Cyber Swachhta Kendra</td>
+<td>Free tools to clean infected devices</td>
+<td>CERT-In</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>1930</strong> and <strong>cybercrime.gov.in</strong>: report online fraud <strong>at once</strong>. For large sums the complaint becomes an <strong>e-Zero FIR</strong> by itself.</li>
+</ul>
+<p><strong>Who must report an attack</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Who</td>
+<td><strong>Service providers, data centres, companies</strong> and other bodies: <em>all of them</em></td>
+</tr>
+<tr>
+<td>To whom</td>
+<td><strong>CERT-In</strong></td>
+</tr>
+<tr>
+<td>How fast</td>
+<td><strong>Within 6 hours</strong> of noticing (rule of April 2022)</td>
+</tr>
+<tr>
+<td>Records</td>
+<td>Keep system logs for <strong>180 days</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The IT Act, 2000</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Point</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>66A</td>
+<td>Offensive messages: <strong>struck down in 2015</strong> (<em>Shreya Singhal</em>)</td>
+</tr>
+<tr>
+<td><strong>66F</strong></td>
+<td><strong>Cyber terrorism</strong>: up to life in prison</td>
+</tr>
+<tr>
+<td><strong>69A</strong></td>
+<td>The Centre can <strong>block</strong> websites and apps</td>
+</tr>
+<tr>
+<td>70A; 70B</td>
+<td>NCIIPC; CERT-In</td>
+</tr>
+<tr>
+<td>79</td>
+<td>Platforms are not guilty of what users post <strong>if they follow the rules</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Digital Personal Data Protection Act, 2023</strong>: consent before using a person's data; a Data Protection Board; rules of November 2025 come in over 18 months.</li>
+</ul>
+<p><strong>Kinds of attack</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Ransomware</strong></td>
+<td>Locks files and asks for money</td>
+</tr>
+<tr>
+<td><strong>Phishing</strong></td>
+<td>False mail or site to steal passwords</td>
+</tr>
+<tr>
+<td><strong>Denial of service</strong></td>
+<td>Floods a site until it stops</td>
+</tr>
+<tr>
+<td><strong>Zero-day</strong></td>
+<td>Uses a fault the maker does not know yet</td>
+</tr>
+<tr>
+<td>Worm; Trojan</td>
+<td>Spreads by itself; hides inside a useful program</td>
+</tr>
+<tr>
+<td><strong>Spyware</strong></td>
+<td>Watches the user in secret</td>
+</tr>
+<tr>
+<td>Botnet</td>
+<td>Many infected devices under one control</td>
+</tr>
+<tr>
+<td><strong>Digital arrest</strong></td>
+<td>A fraudster on a video call acts as police. <em>No agency arrests anyone by video call</em></td>
+</tr>
+<tr>
+<td>Deepfake</td>
+<td>False video or voice made by AI</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Treaties</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Treaty</th>
+<th>India</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Budapest Convention</strong>, 2001, Council of Europe</td>
+<td><em>Not a member</em></td>
+</tr>
+<tr>
+<td><strong>UN Convention against Cybercrime</strong>, opened at <strong>Hanoi, October 2025</strong></td>
+<td><strong>Signed, September 2026</strong>; it starts after <strong>40 countries ratify</strong></td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>"For whom is it legally mandatory to report cyber security incidents: service providers, data centres, body corporate?" (2017: all three).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 9: साइबर सुरक्षा</h2>
+<p>एक प्रश्न, 2017 में: साइबर हमले की सूचना किसे देनी होती है। एजेंसियों के नाम मिलते-जुलते हैं, इसलिए हर एक के साथ मंत्रालय याद करें।</p>
+<p><strong>कौन क्या करता है</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>संस्था</th>
+<th>काम</th>
+<th>किसके अधीन</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>CERT-In</strong>, 2004</td>
+<td><strong>साइबर घटनाओं की राष्ट्रीय एजेंसी</strong></td>
+<td><strong>IT मंत्रालय</strong></td>
+</tr>
+<tr>
+<td><strong>NCIIPC</strong>, 2014</td>
+<td><strong>अति महत्वपूर्ण</strong> प्रणालियों की रक्षा: बिजली, बैंक, दूरसंचार, परिवहन</td>
+<td><strong>NTRO</strong></td>
+</tr>
+<tr>
+<td><strong>I4C</strong></td>
+<td>साइबर <strong>अपराध</strong> के ख़िलाफ़ पुलिस का काम</td>
+<td><strong>गृह मंत्रालय</strong></td>
+</tr>
+<tr>
+<td>रक्षा साइबर एजेंसी</td>
+<td>तीनों सेनाएँ</td>
+<td>रक्षा मंत्रालय</td>
+</tr>
+<tr>
+<td>राष्ट्रीय साइबर सुरक्षा समन्वयक</td>
+<td>सारी एजेंसियों को जोड़ते हैं</td>
+<td>राष्ट्रीय सुरक्षा परिषद सचिवालय</td>
+</tr>
+<tr>
+<td>साइबर स्वच्छता केंद्र</td>
+<td>संक्रमित उपकरण साफ़ करने के मुफ़्त औज़ार</td>
+<td>CERT-In</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>1930</strong> और <strong>cybercrime.gov.in</strong>: ऑनलाइन धोखाधड़ी की सूचना <strong>तुरंत</strong> दें। बड़ी राशि की शिकायत अपने आप <strong>e-Zero FIR</strong> बन जाती है।</li>
+</ul>
+<p><strong>हमले की सूचना किसे देनी है</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बात</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>कौन देगा</td>
+<td><strong>सेवा प्रदाता, डेटा सेंटर, कंपनियाँ</strong> और दूसरी संस्थाएँ: <em>सभी</em></td>
+</tr>
+<tr>
+<td>किसको</td>
+<td><strong>CERT-In</strong></td>
+</tr>
+<tr>
+<td>कितनी जल्दी</td>
+<td>पता चलने के <strong>6 घंटे के भीतर</strong> (अप्रैल 2022 का नियम)</td>
+</tr>
+<tr>
+<td>अभिलेख</td>
+<td>सिस्टम के लॉग <strong>180 दिन</strong> रखें</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>IT अधिनियम, 2000</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>धारा</th>
+<th>बात</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>66A</td>
+<td>आपत्तिजनक संदेश: <strong>2015 में रद्द</strong> (<em>श्रेया सिंघल</em>)</td>
+</tr>
+<tr>
+<td><strong>66F</strong></td>
+<td><strong>साइबर आतंकवाद</strong>: आजीवन कारावास तक</td>
+</tr>
+<tr>
+<td><strong>69A</strong></td>
+<td>केंद्र वेबसाइट और ऐप <strong>बंद</strong> कर सकता है</td>
+</tr>
+<tr>
+<td>70A; 70B</td>
+<td>NCIIPC; CERT-In</td>
+</tr>
+<tr>
+<td>79</td>
+<td>उपयोगकर्ता की पोस्ट के लिए मंच दोषी नहीं, <strong>बशर्ते वह नियम माने</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम, 2023</strong>: किसी का डेटा लेने से पहले सहमति; डेटा संरक्षण बोर्ड; नवंबर 2025 के नियम 18 महीनों में लागू हो रहे हैं।</li>
+</ul>
+<p><strong>हमलों के प्रकार</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>शब्द</th>
+<th>अर्थ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>रैनसमवेयर</strong></td>
+<td>फ़ाइलें बंद कर पैसा माँगता है</td>
+</tr>
+<tr>
+<td><strong>फ़िशिंग</strong></td>
+<td>पासवर्ड चुराने के लिए नक़ली मेल या साइट</td>
+</tr>
+<tr>
+<td><strong>डिनायल ऑफ़ सर्विस</strong></td>
+<td>साइट पर इतनी भीड़ कि वह रुक जाए</td>
+</tr>
+<tr>
+<td><strong>ज़ीरो-डे</strong></td>
+<td>ऐसी कमी का फ़ायदा जो बनाने वाले को अभी पता नहीं</td>
+</tr>
+<tr>
+<td>वर्म; ट्रोजन</td>
+<td>ख़ुद फैलता है; काम के प्रोग्राम में छिपता है</td>
+</tr>
+<tr>
+<td><strong>स्पाइवेयर</strong></td>
+<td>चुपके से उपयोगकर्ता पर नज़र रखता है</td>
+</tr>
+<tr>
+<td>बॉटनेट</td>
+<td>एक के नियंत्रण में बहुत-से संक्रमित उपकरण</td>
+</tr>
+<tr>
+<td><strong>डिजिटल अरेस्ट</strong></td>
+<td>ठग वीडियो कॉल पर पुलिस बनता है। <em>कोई एजेंसी वीडियो कॉल पर गिरफ़्तार नहीं करती</em></td>
+</tr>
+<tr>
+<td>डीपफ़ेक</td>
+<td>AI से बना नक़ली वीडियो या आवाज़</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>संधियाँ</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>संधि</th>
+<th>भारत</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>बुडापेस्ट अभिसमय</strong>, 2001, यूरोप परिषद</td>
+<td><em>सदस्य नहीं</em></td>
+</tr>
+<tr>
+<td><strong>साइबर अपराध पर UN अभिसमय</strong>, <strong>हनोई में अक्टूबर 2025</strong> में हस्ताक्षर के लिए खुला</td>
+<td><strong>सितंबर 2026 में हस्ताक्षर</strong>; <strong>40 देशों के अनुसमर्थन</strong> के बाद लागू होगा</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>"साइबर सुरक्षा घटनाओं की सूचना देना किनके लिए क़ानूनन अनिवार्य है: सेवा प्रदाता, डेटा सेंटर, निगमित निकाय?" (2017: तीनों)।</p></div></div></section><div class="qz noprint" data-rk="detail-security-defence#9"><a class="btn pri" href="security-defence-ch09.html" data-tid="security-defence-ch09"><span class="l-en">UPSC questions on this chapter (1)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (1)</span></a><a class="btn" href="security-defence-ch09-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s9"><div class="l-en"><h2>Chapter 10: Crime across borders</h2>
+<p>One question, in 2026: the colours of INTERPOL notices. Dirty-money bodies such as the FATF belong to the same family.</p>
+<p><strong>INTERPOL</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What</td>
+<td>Links the police of <strong>196 countries</strong>; <em>it has no police force that arrests people</em></td>
+</tr>
+<tr>
+<td>Office</td>
+<td><strong>Lyon, France</strong></td>
+</tr>
+<tr>
+<td><strong>India's contact point</strong></td>
+<td><strong>CBI</strong>; the <strong>Bharatpol</strong> portal (2025) links State police</td>
+</tr>
+<tr>
+<td>Meeting</td>
+<td>General Assembly each year; Hong Kong 2026, Doha 2027</td>
+</tr>
+<tr>
+<td>Limit</td>
+<td>Must stay out of political, military, religious and racial matters</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The notices</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Notice</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Red</strong></td>
+<td><strong>Find and hold a wanted person</strong> until a country asks for them; <em>not itself an arrest warrant</em></td>
+</tr>
+<tr>
+<td><strong>Blue</strong></td>
+<td><strong>More information</strong> on a person: identity, place, activities</td>
+</tr>
+<tr>
+<td><strong>Green</strong></td>
+<td><strong>Warning</strong> about a person who may be a <strong>danger to the public</strong></td>
+</tr>
+<tr>
+<td><strong>Yellow</strong></td>
+<td>Find a <strong>missing</strong> person</td>
+</tr>
+<tr>
+<td><strong>Black</strong></td>
+<td><strong>Unidentified bodies</strong></td>
+</tr>
+<tr>
+<td>Orange</td>
+<td>Warning of a danger such as a hidden weapon</td>
+</tr>
+<tr>
+<td>Purple</td>
+<td>How criminals work: methods, tools</td>
+</tr>
+<tr>
+<td><strong>Silver</strong></td>
+<td><strong>Trace criminal property</strong>; trial from January 2025, made permanent in December 2026</td>
+</tr>
+<tr>
+<td>UN special notice</td>
+<td>People and groups under UN sanctions</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Black money: three steps</strong></p>
+<div class="flow"><span class="st">Placement: cash enters the banks</span><span class="ar" aria-hidden="true">›</span><span class="st">Layering: many transfers hide its source</span><span class="ar" aria-hidden="true">›</span><span class="st">Integration: it returns as clean money</span></div>
+<ul>
+<li><strong>Hawala</strong>: money moves through brokers on trust, with no bank record. It is illegal in India.</li>
+</ul>
+<p><strong>Financial Action Task Force (FATF)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Began</td>
+<td><strong>G7, 1989</strong>; office in <strong>Paris</strong></td>
+</tr>
+<tr>
+<td>Work</td>
+<td>Rules against <strong>money laundering, terror money</strong> and money for weapons of mass destruction</td>
+</tr>
+<tr>
+<td><strong>India</strong></td>
+<td>Member since <strong>2010</strong></td>
+</tr>
+<tr>
+<td><strong>Black list</strong></td>
+<td><strong>North Korea, Iran, Myanmar</strong></td>
+</tr>
+<tr>
+<td><strong>Grey list</strong></td>
+<td>18 places in October 2026; closer watch</td>
+</tr>
+<tr>
+<td>Pakistan</td>
+<td>On the grey list <strong>2018 to 2022</strong>; <em>not now</em></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><em>The FATF is not a UN body, and it does not itself impose sanctions.</em> The <strong>Egmont Group</strong> joins financial intelligence units; India's is <strong>FIU-IND</strong>, under the Finance Ministry.</li>
+</ul>
+<p><strong>Other bodies</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Body</th>
+<th>Work</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>UNODC</strong>, Vienna</td>
+<td>Drugs, organised crime, corruption</td>
+</tr>
+<tr>
+<td>UN "1267" committee</td>
+<td>Sanctions on al-Qaeda, ISIS and those tied to them</td>
+</tr>
+<tr>
+<td><strong>RATS</strong>, Tashkent</td>
+<td>SCO's centre against terrorism</td>
+</tr>
+<tr>
+<td>Europol, The Hague</td>
+<td>Police of the EU</td>
+</tr>
+<tr>
+<td>Counter Terrorism Committee, UN</td>
+<td>Set up after 11 September 2001</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>India proposed a <strong>Comprehensive Convention on International Terrorism</strong> at the UN in <strong>1996</strong>; countries still do not agree on what terrorism means.</li>
+</ul>
+<p><strong>Drug routes</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Area</th>
+<th>Countries</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Golden Crescent</strong></td>
+<td><strong>Afghanistan, Iran, Pakistan</strong></td>
+</tr>
+<tr>
+<td><strong>Golden Triangle</strong></td>
+<td><strong>Myanmar, Laos, Thailand</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>India lies between the two. <strong>Extradition</strong> is sending a wanted person to another country for trial; it needs a treaty or an arrangement.</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Match the notice and its use (2026: Silver, criminal assets; Blue, information; Black, unidentified bodies; Green, warning). Silver was new, and the paper asked about it within two years.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 10: सीमा पार अपराध</h2>
+<p>एक प्रश्न, 2026 में: इंटरपोल नोटिस के रंग। FATF जैसी काले धन वाली संस्थाएँ इसी परिवार की हैं।</p>
+<p><strong>इंटरपोल</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बात</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>क्या</td>
+<td><strong>196 देशों</strong> की पुलिस को जोड़ता है; <em>इसका अपना कोई बल नहीं जो गिरफ़्तार करे</em></td>
+</tr>
+<tr>
+<td>कार्यालय</td>
+<td><strong>ल्यों, फ्रांस</strong></td>
+</tr>
+<tr>
+<td><strong>भारत का संपर्क</strong></td>
+<td><strong>CBI</strong>; <strong>भारतपोल</strong> पोर्टल (2025) राज्यों की पुलिस को जोड़ता है</td>
+</tr>
+<tr>
+<td>बैठक</td>
+<td>हर साल महासभा; हांगकांग 2026, दोहा 2027</td>
+</tr>
+<tr>
+<td>सीमा</td>
+<td>राजनीतिक, सैन्य, धार्मिक और नस्ली मामलों से दूर रहना है</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>नोटिस</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>नोटिस</th>
+<th>काम</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>लाल</strong></td>
+<td>देश के माँगने तक <strong>वांछित व्यक्ति को खोजना और रोकना</strong>; <em>यह ख़ुद गिरफ़्तारी वारंट नहीं</em></td>
+</tr>
+<tr>
+<td><strong>नीला</strong></td>
+<td>व्यक्ति पर <strong>और जानकारी</strong>: पहचान, जगह, गतिविधियाँ</td>
+</tr>
+<tr>
+<td><strong>हरा</strong></td>
+<td>ऐसे व्यक्ति की <strong>चेतावनी</strong> जो <strong>जनता के लिए ख़तरा</strong> हो सकता है</td>
+</tr>
+<tr>
+<td><strong>पीला</strong></td>
+<td><strong>लापता</strong> व्यक्ति को खोजना</td>
+</tr>
+<tr>
+<td><strong>काला</strong></td>
+<td><strong>अज्ञात शव</strong></td>
+</tr>
+<tr>
+<td>नारंगी</td>
+<td>छिपे हथियार जैसे ख़तरे की चेतावनी</td>
+</tr>
+<tr>
+<td>बैंगनी</td>
+<td>अपराधियों के काम करने के तरीक़े, औज़ार</td>
+</tr>
+<tr>
+<td><strong>सिल्वर</strong></td>
+<td><strong>अपराध की संपत्ति का पता</strong>; जनवरी 2025 से परीक्षण, दिसंबर 2026 में स्थायी</td>
+</tr>
+<tr>
+<td>UN विशेष नोटिस</td>
+<td>UN प्रतिबंध वाले लोग और गुट</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>काला धन: तीन क़दम</strong></p>
+<div class="flow"><span class="st">प्लेसमेंट: नक़दी बैंकों में जाती है</span><span class="ar" aria-hidden="true">›</span><span class="st">लेयरिंग: कई लेन-देन स्रोत छिपाते हैं</span><span class="ar" aria-hidden="true">›</span><span class="st">इंटीग्रेशन: वह साफ़ पैसा बनकर लौटती है</span></div>
+<ul>
+<li><strong>हवाला</strong>: बिना बैंक रिकॉर्ड के, दलालों के भरोसे पैसा भेजना। भारत में यह अवैध है।</li>
+</ul>
+<p><strong>वित्तीय कार्रवाई कार्य बल (FATF)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बात</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>शुरुआत</td>
+<td><strong>G7, 1989</strong>; कार्यालय <strong>पेरिस</strong></td>
+</tr>
+<tr>
+<td>काम</td>
+<td><strong>धन शोधन, आतंक के पैसे</strong> और जनसंहार के हथियारों के पैसे के ख़िलाफ़ नियम</td>
+</tr>
+<tr>
+<td><strong>भारत</strong></td>
+<td><strong>2010</strong> से सदस्य</td>
+</tr>
+<tr>
+<td><strong>काली सूची</strong></td>
+<td><strong>उत्तर कोरिया, ईरान, म्यांमार</strong></td>
+</tr>
+<tr>
+<td><strong>ग्रे सूची</strong></td>
+<td>अक्टूबर 2026 में 18 जगहें; ज़्यादा निगरानी</td>
+</tr>
+<tr>
+<td>पाकिस्तान</td>
+<td><strong>2018 से 2022</strong> तक ग्रे सूची में; <em>अब नहीं</em></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><em>FATF, UN की संस्था नहीं है और ख़ुद प्रतिबंध नहीं लगाता।</em> <strong>एगमोंट समूह</strong> वित्तीय ख़ुफ़िया इकाइयों को जोड़ता है; भारत की इकाई <strong>FIU-IND</strong> है, वित्त मंत्रालय के अधीन।</li>
+</ul>
+<p><strong>दूसरी संस्थाएँ</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>संस्था</th>
+<th>काम</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>UNODC</strong>, वियना</td>
+<td>नशीले पदार्थ, संगठित अपराध, भ्रष्टाचार</td>
+</tr>
+<tr>
+<td>UN की "1267" समिति</td>
+<td>अल-क़ायदा, ISIS और उनसे जुड़े लोगों पर प्रतिबंध</td>
+</tr>
+<tr>
+<td><strong>RATS</strong>, ताशकंद</td>
+<td>आतंकवाद के ख़िलाफ़ SCO का केंद्र</td>
+</tr>
+<tr>
+<td>यूरोपोल, हेग</td>
+<td>EU की पुलिस</td>
+</tr>
+<tr>
+<td>आतंकवाद-रोधी समिति, UN</td>
+<td>11 सितंबर 2001 के बाद बनी</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>भारत ने <strong>1996</strong> में UN में <strong>अंतरराष्ट्रीय आतंकवाद पर व्यापक अभिसमय</strong> का प्रस्ताव रखा; आतंकवाद के अर्थ पर देश अब भी सहमत नहीं हैं।</li>
+</ul>
+<p><strong>नशीले पदार्थों के रास्ते</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>इलाक़ा</th>
+<th>देश</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>गोल्डन क्रेसेंट</strong></td>
+<td><strong>अफ़ग़ानिस्तान, ईरान, पाकिस्तान</strong></td>
+</tr>
+<tr>
+<td><strong>गोल्डन ट्राएंगल</strong></td>
+<td><strong>म्यांमार, लाओस, थाईलैंड</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>भारत दोनों के बीच में है। <strong>प्रत्यर्पण (extradition)</strong>: वांछित व्यक्ति को मुक़दमे के लिए दूसरे देश को सौंपना; इसके लिए संधि या व्यवस्था चाहिए।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>नोटिस और उसका काम मिलाएँ (2026: सिल्वर, अपराध की संपत्ति; नीला, जानकारी; काला, अज्ञात शव; हरा, चेतावनी)। सिल्वर नया था, और दो साल के भीतर प्रश्नपत्र में आ गया।</p></div></div></section><div class="qz noprint" data-rk="detail-security-defence#10"><a class="btn pri" href="security-defence-ch10.html" data-tid="security-defence-ch10"><span class="l-en">UPSC questions on this chapter (1)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (1)</span></a><a class="btn" href="security-defence-ch10-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s10"><div class="l-en"><h2>Chapter 11: Managing disasters</h2>
+<p>No question in the last ten papers was on this law alone, though floods, cyclones and earthquakes come from Geography. The 2025 change in the law makes it a likely topic.</p>
+<p><strong>Disaster Management Act, 2005</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Led by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>National Authority (NDMA)</strong></td>
+<td><strong>Prime Minister</strong></td>
+</tr>
+<tr>
+<td><strong>State Authority</strong></td>
+<td><strong>Chief Minister</strong></td>
+</tr>
+<tr>
+<td><strong>District Authority</strong></td>
+<td><strong>District Collector</strong>, with the elected head of the district council as co-chair</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The Act came after the <strong>tsunami of December 2004</strong>. <em>The Constitution does not list disaster management in any of the three lists.</em></li>
+</ul>
+<p><strong>What changed in 2025</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Point</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Urban authorities</strong></td>
+<td>For State capitals and big cities with a municipal corporation</td>
+</tr>
+<tr>
+<td>Plans</td>
+<td>NDMA and State authorities <strong>make the plans themselves</strong></td>
+</tr>
+<tr>
+<td><strong>National Crisis Management Committee</strong></td>
+<td>Now in law; led by the <strong>Cabinet Secretary</strong></td>
+</tr>
+<tr>
+<td>High-Level Committee</td>
+<td>Now in law; led by the Home Minister; approves money for States</td>
+</tr>
+<tr>
+<td>Databases</td>
+<td>National and State disaster databases</td>
+</tr>
+<tr>
+<td>State force</td>
+<td>States may raise their own response force</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The force and the funds: one short form, two things</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>NDRF</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>National Disaster Response <em>Force</em></strong></td>
+<td><strong>16 battalions</strong> drawn from the <strong>central armed police</strong>; trained only for rescue</td>
+</tr>
+<tr>
+<td><strong>National Disaster Response <em>Fund</em></strong></td>
+<td>Central money when the State fund is not enough</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The <strong>State Disaster Response Fund</strong> is the first money used. The Centre pays the larger part. <strong>Mitigation funds</strong> pay to lower future risk.</li>
+</ul>
+<p><strong>Which disasters count</strong></p>
+<ul>
+<li>The national list has <strong>12</strong>: cyclone, drought, earthquake, fire, flood, tsunami, hailstorm, landslide, avalanche, cloudburst, pest attack, and frost with cold wave.</li>
+<li><strong><em>Heatwave</em> and <em>lightning</em> are not on it</strong>; the <strong>16th Finance Commission</strong> advised adding both. States may use a small part of their fund for local disasters.</li>
+</ul>
+<p><strong>Who warns of what</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Danger</th>
+<th>Agency</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Cyclone, heavy rain, heatwave</strong></td>
+<td>India Meteorological Department</td>
+</tr>
+<tr>
+<td><strong>Tsunami</strong></td>
+<td><strong>INCOIS, Hyderabad</strong></td>
+</tr>
+<tr>
+<td><strong>Floods</strong></td>
+<td><strong>Central Water Commission</strong></td>
+</tr>
+<tr>
+<td>Landslides; avalanches</td>
+<td>Geological Survey of India; a DRDO laboratory</td>
+</tr>
+<tr>
+<td>Earthquakes</td>
+<td>National Centre for Seismology (<em>records them; no one can predict them</em>)</td>
+</tr>
+<tr>
+<td>Forest fires</td>
+<td>Forest Survey of India</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Colour of a weather warning</strong>: green, no action; yellow, watch; orange, be ready; <strong>red, act</strong>.</li>
+<li>Phones ring with a <strong>cell broadcast</strong> alert in the area in danger.</li>
+</ul>
+<p><strong>The world's plans</strong></p>
+<div class="flow"><span class="st">Yokohama Strategy, 1994</span><span class="ar" aria-hidden="true">›</span><span class="st">Hyogo Framework, 2005–2015</span><span class="ar" aria-hidden="true">›</span><span class="st">Sendai Framework, 2015–2030</span></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Sendai Framework</th>
+<th>Remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kind</td>
+<td><em>Voluntary, not binding</em></td>
+</tr>
+<tr>
+<td>Has</td>
+<td><strong>7 targets, 4 priorities</strong></td>
+</tr>
+<tr>
+<td>Aim</td>
+<td><strong>Lower the risk</strong> before a disaster, and "build back better" after it</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Coalition for Disaster Resilient Infrastructure (CDRI)</strong>: started by India in <strong>2019</strong>; office in New Delhi.</li>
+<li><strong>Aapda Mitra</strong>: trained local volunteers. <strong>Civil Defence</strong>: an Act of <strong>1968</strong>; a country-wide drill was held in May 2025.</li>
+</ul>
+<div class="callout"><div class="ct">How UPSC asks it</div><p>Not asked directly in the last ten papers. Likely forms: "the National Authority is led by the Home Minister" (wrong: the Prime Minister), "the 2025 change ended the National Authority" (wrong), "the Sendai Framework is binding" (wrong).</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 11: आपदा प्रबंधन</h2>
+<p>पिछले दस प्रश्नपत्रों में सिर्फ़ इस क़ानून पर कोई प्रश्न नहीं आया, हालाँकि बाढ़, चक्रवात और भूकंप भूगोल से आते हैं। 2025 के बदलाव से यह संभावित विषय बन गया है।</p>
+<p><strong>आपदा प्रबंधन अधिनियम, 2005</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>स्तर</th>
+<th>अध्यक्ष</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>राष्ट्रीय प्राधिकरण (NDMA)</strong></td>
+<td><strong>प्रधानमंत्री</strong></td>
+</tr>
+<tr>
+<td><strong>राज्य प्राधिकरण</strong></td>
+<td><strong>मुख्यमंत्री</strong></td>
+</tr>
+<tr>
+<td><strong>ज़िला प्राधिकरण</strong></td>
+<td><strong>ज़िला कलेक्टर</strong>; ज़िला परिषद के चुने हुए प्रमुख सह-अध्यक्ष</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>यह अधिनियम <strong>दिसंबर 2004 की सुनामी</strong> के बाद आया। <em>संविधान की तीनों सूचियों में से किसी में आपदा प्रबंधन नहीं लिखा है।</em></li>
+</ul>
+<p><strong>2025 में क्या बदला</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>बात</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>नगरीय प्राधिकरण</strong></td>
+<td>राज्यों की राजधानियों और नगर निगम वाले बड़े शहरों के लिए</td>
+</tr>
+<tr>
+<td>योजनाएँ</td>
+<td>NDMA और राज्य प्राधिकरण <strong>ख़ुद योजना बनाते हैं</strong></td>
+</tr>
+<tr>
+<td><strong>राष्ट्रीय संकट प्रबंधन समिति</strong></td>
+<td>अब क़ानून में; अध्यक्ष <strong>मंत्रिमंडल सचिव</strong></td>
+</tr>
+<tr>
+<td>उच्च स्तरीय समिति</td>
+<td>अब क़ानून में; अध्यक्ष गृह मंत्री; राज्यों के लिए पैसा मंज़ूर करती है</td>
+</tr>
+<tr>
+<td>डेटाबेस</td>
+<td>राष्ट्रीय और राज्य आपदा डेटाबेस</td>
+</tr>
+<tr>
+<td>राज्य का बल</td>
+<td>राज्य अपना मोचन बल बना सकते हैं</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>बल और कोष: एक ही संक्षेप, दो चीज़ें</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>NDRF</th>
+<th>क्या है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>राष्ट्रीय आपदा मोचन <em>बल</em> (Force)</strong></td>
+<td><strong>केंद्रीय सशस्त्र पुलिस</strong> से बनी <strong>16 बटालियन</strong>; सिर्फ़ बचाव के लिए प्रशिक्षित</td>
+</tr>
+<tr>
+<td><strong>राष्ट्रीय आपदा मोचन <em>कोष</em> (Fund)</strong></td>
+<td>राज्य का कोष कम पड़े तो केंद्र का पैसा</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>सबसे पहले <strong>राज्य आपदा मोचन कोष</strong> ख़र्च होता है। बड़ा हिस्सा केंद्र देता है। <strong>न्यूनीकरण (mitigation) कोष</strong> आगे का जोखिम घटाने के लिए है।</li>
+</ul>
+<p><strong>कौन-सी आपदाएँ गिनी जाती हैं</strong></p>
+<ul>
+<li>राष्ट्रीय सूची में <strong>12</strong> हैं: चक्रवात, सूखा, भूकंप, आग, बाढ़, सुनामी, ओलावृष्टि, भूस्खलन, हिमस्खलन, बादल फटना, कीटों का हमला, और पाला व शीत लहर।</li>
+<li><strong><em>लू (heatwave)</em> और <em>बिजली गिरना</em> इसमें नहीं हैं</strong>; <strong>16वें वित्त आयोग</strong> ने दोनों को जोड़ने की सलाह दी है। राज्य अपने कोष का छोटा हिस्सा स्थानीय आपदाओं पर ख़र्च कर सकते हैं।</li>
+</ul>
+<p><strong>किस ख़तरे की चेतावनी कौन देता है</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>ख़तरा</th>
+<th>एजेंसी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>चक्रवात, भारी वर्षा, लू</strong></td>
+<td>भारत मौसम विज्ञान विभाग</td>
+</tr>
+<tr>
+<td><strong>सुनामी</strong></td>
+<td><strong>INCOIS, हैदराबाद</strong></td>
+</tr>
+<tr>
+<td><strong>बाढ़</strong></td>
+<td><strong>केंद्रीय जल आयोग</strong></td>
+</tr>
+<tr>
+<td>भूस्खलन; हिमस्खलन</td>
+<td>भारतीय भूवैज्ञानिक सर्वेक्षण; DRDO की एक प्रयोगशाला</td>
+</tr>
+<tr>
+<td>भूकंप</td>
+<td>राष्ट्रीय भूकंप विज्ञान केंद्र (<em>दर्ज करता है; भविष्यवाणी कोई नहीं कर सकता</em>)</td>
+</tr>
+<tr>
+<td>वन की आग</td>
+<td>भारतीय वन सर्वेक्षण</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>मौसम चेतावनी का रंग</strong>: हरा, कुछ नहीं करना; पीला, नज़र रखें; नारंगी, तैयार रहें; <strong>लाल, कार्रवाई करें</strong>।</li>
+<li>ख़तरे वाले इलाक़े के फ़ोन <strong>सेल ब्रॉडकास्ट</strong> चेतावनी से बजते हैं।</li>
+</ul>
+<p><strong>दुनिया की योजनाएँ</strong></p>
+<div class="flow"><span class="st">योकोहामा रणनीति, 1994</span><span class="ar" aria-hidden="true">›</span><span class="st">ह्योगो रूपरेखा, 2005–2015</span><span class="ar" aria-hidden="true">›</span><span class="st">सेंदाई रूपरेखा, 2015–2030</span></div>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>सेंदाई रूपरेखा</th>
+<th>याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>प्रकार</td>
+<td><em>स्वैच्छिक, बाध्यकारी नहीं</em></td>
+</tr>
+<tr>
+<td>इसमें</td>
+<td><strong>7 लक्ष्य, 4 प्राथमिकताएँ</strong></td>
+</tr>
+<tr>
+<td>उद्देश्य</td>
+<td>आपदा से पहले <strong>जोखिम घटाना</strong>, और बाद में "पहले से बेहतर बनाना"</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>आपदा-रोधी ढाँचे का गठबंधन (CDRI)</strong>: भारत ने <strong>2019</strong> में शुरू किया; कार्यालय नई दिल्ली।</li>
+<li><strong>आपदा मित्र</strong>: प्रशिक्षित स्थानीय स्वयंसेवक। <strong>नागरिक सुरक्षा (Civil Defence)</strong>: <strong>1968</strong> का अधिनियम; मई 2025 में देशभर में अभ्यास हुआ।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC कैसे पूछता है</div><p>पिछले दस प्रश्नपत्रों में सीधे नहीं पूछा गया। संभावित रूप: "राष्ट्रीय प्राधिकरण के अध्यक्ष गृह मंत्री हैं" (ग़लत: प्रधानमंत्री), "2025 के बदलाव ने राष्ट्रीय प्राधिकरण ख़त्म किया" (ग़लत), "सेंदाई रूपरेखा बाध्यकारी है" (ग़लत)।</p></div></div></section><div class="qz noprint" data-rk="detail-security-defence#11"><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>

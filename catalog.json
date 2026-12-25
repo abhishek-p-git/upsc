@@ -1,14 +1,14 @@
 {
- "total": 5638,
- "hindi": 5638,
+ "total": 5688,
+ "hindi": 5688,
  "folders": [
   {
    "folder": "other-questions",
    "kind": "gs",
    "label": "GS Paper I: subject tests",
    "label_hi": "सामान्य अध्ययन I: विषयवार टेस्ट",
-   "blurb": "Static GS for every Prelims subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology.",
-   "blurb_hi": "प्रारंभिक परीक्षा के हर विषय का स्थैतिक सामान्य अध्ययन: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी।",
+   "blurb": "Static GS for every Prelims subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology, Security & Defence.",
+   "blurb_hi": "प्रारंभिक परीक्षा के हर विषय का स्थैतिक सामान्य अध्ययन: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी, सुरक्षा एवं रक्षा।",
    "tests": [
     {
      "id": "art-culture-01",
@@ -586,6 +586,63 @@
       ]
      ],
      "file": "other-questions/science-tech-01.html"
+    },
+    {
+     "id": "security-defence-01",
+     "title": "Security & Defence Test 01: Forces, Borders, Laws and Cyber Security",
+     "title_hi": "सुरक्षा और रक्षा टेस्ट 01: सेनाएँ, सीमाएँ, क़ानून और साइबर सुरक्षा",
+     "desc": "The defence set-up, commands and ranks, weapons made in India, exercises, wars and operations, border forces, internal security, security laws, cyber security, INTERPOL and the FATF, and disaster management.",
+     "desc_hi": "रक्षा का ढाँचा, कमान और पद, भारत में बने हथियार, अभ्यास, युद्ध और ऑपरेशन, सीमा के बल, आंतरिक सुरक्षा, सुरक्षा के क़ानून, साइबर सुरक्षा, इंटरपोल और FATF, और आपदा प्रबंधन।",
+     "n": 50,
+     "n_hi": 50,
+     "subject": "Security & Defence",
+     "topics": [
+      [
+       "Borders and their forces",
+       6
+      ],
+      [
+       "Threats inside the country",
+       6
+      ],
+      [
+       "Who runs defence",
+       5
+      ],
+      [
+       "Security laws",
+       5
+      ],
+      [
+       "The three services",
+       4
+      ],
+      [
+       "Making and buying weapons",
+       4
+      ],
+      [
+       "Exercises and the ocean",
+       4
+      ],
+      [
+       "Wars and operations",
+       4
+      ],
+      [
+       "Cyber security",
+       4
+      ],
+      [
+       "Crime across borders",
+       4
+      ],
+      [
+       "Disaster management",
+       4
+      ]
+     ],
+     "file": "other-questions/security-defence-01.html"
     }
    ],
    "months": []
@@ -5903,6 +5960,144 @@
      }
     ],
     "n_q": 138
+   }
+  },
+  {
+   "id": "security-defence",
+   "title": "Security and Defence: short notes and mind maps",
+   "title_hi": "सुरक्षा और रक्षा: संक्षिप्त नोट्स और माइंड मैप",
+   "desc": "The defence set-up, commands, made in India, exercises, operations, border forces, security laws, cyber security, INTERPOL and disaster management on one page.",
+   "desc_hi": "रक्षा का ढाँचा, कमान, भारत में बने हथियार, अभ्यास, ऑपरेशन, सीमा के बल, सुरक्षा क़ानून, साइबर सुरक्षा, इंटरपोल और आपदा प्रबंधन एक ही पृष्ठ पर।",
+   "group": "GS Paper I",
+   "file": "notes/security-defence.html",
+   "subject": "Security & Defence",
+   "parts": [
+    [
+     0,
+     718
+    ]
+   ],
+   "detail": {
+    "file": "detail/security-defence.html",
+    "title": "Security and Defence in detail: 11 chapters",
+    "title_hi": "सुरक्षा और रक्षा विस्तार से: 11 अध्याय",
+    "desc": "Who runs defence, commands and corps, weapons made in India, joint exercises, wars and operations, borders and their forces, threats inside the country, security laws, cyber security, INTERPOL and dirty money, and disaster management, with every UPSC question on them from 2017 to 2026 after its chapter.",
+    "desc_hi": "रक्षा कौन चलाता है, कमान और कोर, भारत में बने हथियार, संयुक्त अभ्यास, युद्ध और ऑपरेशन, सीमाएँ और उनके बल, भीतर के ख़तरे, सुरक्षा के क़ानून, साइबर सुरक्षा, इंटरपोल और काला धन, और आपदा प्रबंधन; 2017 से 2026 तक इन पर UPSC का हर प्रश्न अपने अध्याय के बाद।",
+    "short": "Security and Defence",
+    "short_hi": "सुरक्षा और रक्षा",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "Who runs India's defence",
+      "title_hi": "भारत की रक्षा कौन चलाता है",
+      "sec": 0,
+      "quiz": "detail/security-defence-ch01.html",
+      "qid": "security-defence-ch01",
+      "nq": 2,
+      "m": 10
+     },
+     {
+      "n": 2,
+      "title": "The Army, Navy and Air Force",
+      "title_hi": "थल सेना, नौसेना और वायु सेना",
+      "sec": 1,
+      "quiz": "detail/security-defence-ch02.html",
+      "qid": "security-defence-ch02",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 3,
+      "title": "Making and buying weapons",
+      "title_hi": "हथियार बनाना और ख़रीदना",
+      "sec": 2,
+      "quiz": "detail/security-defence-ch03.html",
+      "qid": "security-defence-ch03",
+      "nq": 2,
+      "m": 10
+     },
+     {
+      "n": 4,
+      "title": "Joint exercises and the Indian Ocean navies",
+      "title_hi": "संयुक्त अभ्यास और हिंद महासागर की नौसेनाएँ",
+      "sec": 3,
+      "quiz": "detail/security-defence-ch04.html",
+      "qid": "security-defence-ch04",
+      "nq": 2,
+      "m": 10
+     },
+     {
+      "n": 5,
+      "title": "Wars and operations",
+      "title_hi": "युद्ध और ऑपरेशन",
+      "sec": 4,
+      "quiz": "detail/security-defence-ch05.html",
+      "qid": "security-defence-ch05",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 6,
+      "title": "Borders, coast and the forces that guard them",
+      "title_hi": "सीमाएँ, तट और उनकी रक्षा करने वाले बल",
+      "sec": 5,
+      "quiz": "detail/security-defence-ch06.html",
+      "qid": "security-defence-ch06",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 7,
+      "title": "Threats inside the country",
+      "title_hi": "देश के भीतर के ख़तरे",
+      "sec": 6,
+      "quiz": "",
+      "qid": "",
+      "nq": 0,
+      "m": 10
+     },
+     {
+      "n": 8,
+      "title": "Security laws",
+      "title_hi": "सुरक्षा के क़ानून",
+      "sec": 7,
+      "quiz": "detail/security-defence-ch08.html",
+      "qid": "security-defence-ch08",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 9,
+      "title": "Cyber security",
+      "title_hi": "साइबर सुरक्षा",
+      "sec": 8,
+      "quiz": "detail/security-defence-ch09.html",
+      "qid": "security-defence-ch09",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 10,
+      "title": "Crime across borders",
+      "title_hi": "सीमा पार अपराध",
+      "sec": 9,
+      "quiz": "detail/security-defence-ch10.html",
+      "qid": "security-defence-ch10",
+      "nq": 1,
+      "m": 10
+     },
+     {
+      "n": 11,
+      "title": "Managing disasters",
+      "title_hi": "आपदा प्रबंधन",
+      "sec": 10,
+      "quiz": "",
+      "qid": "",
+      "nq": 0,
+      "m": 10
+     }
+    ],
+    "n_q": 12
    }
   },
   {
