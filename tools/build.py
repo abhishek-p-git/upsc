@@ -43,6 +43,7 @@ import json, re, sys, html, collections, pathlib, datetime
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import notes_md  # noqa: E402
 import flashcards  # noqa: E402
+import units  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / 'tools'
@@ -94,11 +95,13 @@ NAV = [('index.html', 'Home', 'मुख पृष्ठ', 'home'),
        ('notes/index.html', 'Notes', 'नोट्स', 'notes'),
        ('ncert/index.html', 'NCERT', 'NCERT', 'ncert'),
        ('pyq-papers/index.html', 'PYQs', 'PYQ', 'pyq'),
+       ('practice.html', 'By chapter', 'अध्याय अभ्यास', 'prac'),
        ('revision.html', 'Revision', 'दोहराव', 'rev'),
        ('hindu.html', 'The Hindu', 'द हिंदू', 'hindu'),
        ('search.html', 'Search', 'खोज', 'search')]
 
 BANK_KINDS = ('gs', 'ca', 'live', 'map', 'ncert', 'mock', 'pyq', 'csat')
+NOTE_CODE = {nid: c for c, nid in units.CODES.items()}   # one letter for each page of detailed notes
 MOCK_QUOTAS = {'Current Affairs': 17, 'Polity': 14, 'History': 10, 'Art & Culture': 4, 'Geography': 12,
                'Economy': 14, 'Environment': 12, 'Science & Technology': 11, 'Security & Defence': 3,
                'Society & Social Justice': 3}
@@ -609,6 +612,8 @@ def build():
     (ROOT / 'search.html').write_text(search_page(catalog), encoding='utf-8')
     (ROOT / 'hindu.html').write_text(hindu_page(), encoding='utf-8')
     (ROOT / 'revision.html').write_text(revision_page(test_kind), encoding='utf-8')
+    write_units(notes, bank)
+    (ROOT / 'practice.html').write_text(practice_page(), encoding='utf-8')
     (ROOT / 'flashcards.html').write_text(flashcards_page(notes), encoding='utf-8')
     (ROOT / 'plan.html').write_text(plan_page(catalog, note_list, ncert), encoding='utf-8')
     (ROOT / 'index.html').write_text(home_page(catalog, note_list, live_months, updates, stats, hi_stats, ncert), encoding='utf-8')
@@ -676,6 +681,7 @@ def build_detail(notes, sub_test, bank):
                 total += len(qs)
                 btn = (f'<a class="btn pri" href="{tid}.html" data-tid="{tid}">{bi(f"UPSC questions on this chapter ({len(qs)})", f"इस अध्याय पर UPSC के प्रश्न ({len(qs)})")}</a>'
                        f'<a class="btn" href="{tid}-pdf.html">{bi("Answers PDF", "उत्तर PDF")}</a>')
+            btn += f'<a class="btn" href="../practice.html#{NOTE_CODE[nid]}{units.b36(n)}">{bi("More practice on this chapter", "इस अध्याय पर और अभ्यास")}</a>'
             after.append(f'<div class="qz noprint" data-rk="detail-{nid}#{n}">{btn}<button class="btn rd" type="button">{bi("Mark chapter as read", "अध्याय पढ़ा हुआ चिह्नित करें")}</button><span class="best"></span></div>')
             chs.append({'n': n, 'title': m.group(2), 'title_hi': mh.group(2), 'sec': i, 'quiz': f'detail/{tid}.html' if qs else '', 'qid': tid if qs else '',
                         'nq': len(qs), 'm': max(10, round(len(md.split()) / 55 / 5) * 5)})
@@ -954,13 +960,73 @@ def revision_page(test_kind):
             '<h1><span class="l-en">Revision: your mistakes and bookmarks</span><span class="l-hi sub">दोहराव: आपकी गलतियाँ और बुकमार्क</span></h1>'
             '<p class="lede">' + bi('Every question you answer wrongly in any test lands here and returns the next day. Each time you get it right on the day it is due, it returns after a longer gap: 3 days, then 7, then 21. One more right answer and it leaves the list.',
                                     'किसी भी टेस्ट में गलत हुआ हर प्रश्न यहाँ आता है और अगले दिन लौटता है। नियत दिन पर सही करने पर वह हर बार लंबे अंतर के बाद लौटता है: 3 दिन, फिर 7, फिर 21। उसके बाद एक बार और सही करने पर वह सूची से हट जाता है।') + '</p>'
-            '<p><a class="btn" href="flashcards.html">' + bih('Flashcards from the notes', 'नोट्स से बने फ़्लैशकार्ड') + '</a></p>'
+            '<p><a class="btn" href="flashcards.html">' + bih('Flashcards from the notes', 'नोट्स से बने फ़्लैशकार्ड') + '</a> <a class="btn" href="practice.html">' + bih('Weakest chapters', 'सबसे कमज़ोर अध्याय') + '</a></p>'
             '<div class="filters" id="tabs"></div><div class="row" id="acts" style="margin:8px 0 4px"></div><div id="list"></div></main><div id="app"></div>')
     return shell('Revision', body, depth=0, active='rev',
                  scripts='<script>(function(){var K=' + js_data(test_kind) + ',need={};function g(k){try{return JSON.parse(localStorage.getItem(k))||{}}catch(e){return{}}}'
                          'function add(id){var k=K[id.replace(/-[0-9]+$/,"")];if(k)need[k]=1}'
                          'Object.keys(g("upsc-wrong")).concat(Object.keys(g("upsc-bm")),g("upsc:revision-due").qids||[],g("upsc:revision-wrong").qids||[],g("upsc:revision-bm").qids||[]).forEach(add);'
                          'Object.keys(need).forEach(function(k){document.write("<script src=\\"assets/bank-"+k+".js\\"><\\/script>")})})()</script><script>' + tool_js('engine.js') + '</script><script>' + tool_js('revision.js') + '</script>')
+
+
+def write_units(notes, bank):
+    """assets/units.js: the chapters of the detailed notes and, for every test, the chapter and the answer of each question
+    (two characters and one character per question, so the file stays small). Read by tools/practice.js."""
+    code = NOTE_CODE
+    texts, known, also, sets = {}, {}, {}, []
+    real = [q['id'] for q in bank if q['k'] == 'pyq']
+    # notes whose questions are filed under other subjects come last, so a question keeps its own subject's chapter first
+    pages = [(m['id'], *read_md_pair(ROOT / 'data' / 'detail' / f"{m['id']}.md")) for m, _, _ in notes if (ROOT / 'data' / 'detail' / f"{m['id']}.md").exists()]
+    for nid, meta, en, hi in sorted(pages, key=lambda x: bool(x[1].get('shared'))):
+        heads, hheads, asked = notes_md.sections(en), notes_md.sections(hi), collections.defaultdict(list)
+        for ln in (ROOT / 'data' / 'detail' / f'{nid}.pyq').read_text(encoding='utf-8').splitlines():
+            if ln.strip() and not ln.startswith('#'):
+                n, ids = ln.split(':')
+                asked[int(n)] = [f'pyq-20{x[:2]}-gs1-{x[3:]}' for x in ids.split()]
+        chs = []
+        for i, (t, md) in enumerate(heads):
+            name = t.split(': ', 1)[1]
+            texts[nid, i + 1] = f'{name} {name} {name} {md}'
+            for qid in asked[i + 1]:
+                if qid in known:
+                    also.setdefault(code[nid] + units.b36(i + 1), []).append(qid)
+                known.setdefault(qid, []).append((nid, i + 1))
+            chs.append([name, hheads[i][0].split(': ', 1)[1], len(asked[i + 1]), len({q[4:8] for q in asked[i + 1]})])
+        short = next(m for m, _, _ in notes if m['id'] == nid)
+        sets.append({'c': code[nid], 't': short['title'].split(':')[0], 'th': short['title_hi'].split(':')[0], 'f': f'detail/{nid}.html', 'ch': chs})
+    order = [m['id'] for m, _, _ in notes]
+    sets.sort(key=lambda x: order.index(units.CODES[x['c']]))
+    where = units.assign(texts, known, bank, ROOT / 'data' / 'units.txt')
+    tests, two = {}, {}
+    for q in bank:
+        if q['s'] == 'CSAT':
+            continue
+        t, n = q['id'].rsplit('-', 1)
+        x = tests.setdefault(t, [q['k'], [], []])
+        if int(n) != len(x[1]) + 1:
+            raise SystemExit(f'units: {q["id"]} is out of order')
+        u = where.get(q['id'])
+        x[1].append(code[u[0]] + units.b36(u[1]) if u else '--')
+        x[2].append('x' if q.get('x') else 'abcd'[q['a']])
+        if 'b' in q:
+            two[q['id']] = q['b']
+    data = {'sets': sets, 'tests': {t: [k, ''.join(u), ''.join(a)] for t, (k, u, a) in tests.items()}, 'also': also, 'two': two}
+    (ROOT / 'assets' / 'units.js').write_text('window.UNITS=' + js_data(data) + ';\n', encoding='utf-8')
+    total = sum(len(x[1]) for x in tests.values())
+    print(f'practice by chapter: {len(where)} of {total} questions in {len(texts)} chapters')
+
+
+def practice_page():
+    body = ('<main class="page" id="pr-top"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
+            f'<h1>{bih("Practise by chapter", "अध्याय से अभ्यास")}</h1>'
+            '<p class="lede">' + bi('Every question on this site, sorted by the chapters of the detailed notes. See which chapters cost you marks, read them, then practise only those.',
+                                    'इस साइट का हर प्रश्न, विस्तृत नोट्स के अध्यायों के अनुसार। देखें कि किन अध्यायों में आपके अंक कट रहे हैं, उन्हें पढ़ें, फिर केवल उन्हीं का अभ्यास करें।') + '</p>'
+            '<div id="pr"></div></main><p class="page" id="pr-wait" hidden role="status">' + bi('Loading the questions…', 'प्रश्न लोड हो रहे हैं…') + '</p><div id="app"></div>'
+            '<style>.pr-set{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:10px 0;padding:0 16px}.pr-set[open]{padding-bottom:16px}'
+            '.pr-set>summary{cursor:pointer;padding:14px 0;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.pr-set>summary::before{content:"+";font-weight:700;color:var(--brand);width:14px}'
+            '.pr-set[open]>summary::before{content:"\\2212"}.pr-set>summary::-webkit-details-marker{display:none}#pr .filters{margin:8px 0}</style>')
+    return shell('Practise by chapter', body, depth=0, active='prac',
+                 scripts='<script src="assets/units.js"></script><script>' + tool_js('engine.js') + '</script><script>' + tool_js('practice.js') + '</script>')
 
 
 def flashcards_page(notes):
@@ -1106,6 +1172,7 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
     <h2>{bih('Your progress', 'आपकी प्रगति')}</h2>
     <p class="sub">{bi('Accuracy by subject across every test you have submitted in this browser.', 'इस ब्राउज़र में जमा किए गए सभी टेस्ट में विषयवार सटीकता।')}</p>
     <div id="prog"></div>
+    <p style="margin-top:12px"><a class="btn" href="practice.html">{bih('Find and practise your weakest chapters', 'अपने सबसे कमज़ोर अध्याय देखें और अभ्यास करें')}</a></p>
   </div>
   <div>
     <h2>{bih('PYQs, NCERTs and updates', 'PYQ, NCERT और अपडेट')}</h2>

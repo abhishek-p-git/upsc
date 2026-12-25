@@ -1,0 +1,170 @@
+# Which chapter of the detailed notes a question belongs to (used by practice.html and the weak-chapter report).
+# tools/units.py matches every question by its words. This file helps it with the NCERT quizzes:
+#   <book-id> <chapter>: allowed note chapters, best word match wins; 0 = none (not a Prelims topic)
+# and corrects single questions:
+#   <question-id>: note chapter
+# P polity, E economy, V environment, G geography-physical, N geography-india, A history-ancient-medieval,
+# M history-modern, C art-culture, S science-tech, D security-defence, O society, R ca-revision
+
+pol-12-politics-since-independence 1: P3 M16
+pol-12-politics-since-independence 2: M16 P14
+pol-12-politics-since-independence 3: E1 P15
+pol-12-politics-since-independence 4: M16 R6 D5
+pol-12-politics-since-independence 5: M16 P14
+pol-12-politics-since-independence 6: P12 M16 P6
+pol-12-politics-since-independence 7: P3 D7 M16
+pol-12-politics-since-independence 8: P14 P4 P15 M16
+pol-9-democratic-politics-1 1: P16
+pol-9-democratic-politics-1 2: P2
+pol-9-democratic-politics-1 4: P7 P8 P9 P11 P4 P15
+pol-9-democratic-politics-1 5: P4 P5 P15 P16
+pol-10-democratic-politics-2 1: P12 P16
+pol-10-democratic-politics-2 3: O2 O6 O7 P4 P5
+pol-10-democratic-politics-2 5: P16
+pol-11-political-theory 1: P16
+pol-11-political-theory 2: P16 P4 P5
+pol-11-political-theory 3: P16 P4 O8
+pol-11-political-theory 4: P16 O8
+pol-11-political-theory 5: P16 P5 P6
+pol-11-political-theory 7: P16
+pol-11-political-theory 8: P16 P5
+pol-12-contemporary-world-politics 1: R2 R4 R5
+pol-12-contemporary-world-politics 2: R2 R3
+pol-12-contemporary-world-politics 3: R3 D5 E10
+pol-12-contemporary-world-politics 4: R1 E11
+pol-12-contemporary-world-politics 5: R6 D7 R5
+pol-12-contemporary-world-politics 6: V13 V11
+pol-12-contemporary-world-politics 7: E11 E1
+his-6-our-pasts-1 1: A1
+his-6-our-pasts-1 5: A3 A4
+his-6-our-pasts-1 8: A7 A4 A11
+his-6-our-pasts-1 11: C2 C3 C4 C6 A8 A9
+his-7-our-pasts-2 1: A10 A11 A12
+his-7-our-pasts-2 5: A13 A15 A11
+his-7-our-pasts-2 7: C4 C6 C8 C11
+his-8-our-pasts-3 1: M4 M6
+his-12-themes-indian-history-1 3: A4 A7 A8 A9
+his-12-themes-indian-history-1 4: A5 C1 C2
+his-12-themes-indian-history-3 9: M5 M7
+his-12-themes-indian-history-3 12: P2 M13 M14
+his-9-india-contemporary-world-1 1: 0
+his-9-india-contemporary-world-1 2: 0
+his-9-india-contemporary-world-1 3: 0
+his-9-india-contemporary-world-1 4: M7 M5
+his-9-india-contemporary-world-1 5: M7
+his-10-india-contemporary-world-2 1: 0
+his-10-india-contemporary-world-2 2: M7 M10 M11 M12
+his-10-india-contemporary-world-2 3: M5 M15 E11
+his-10-india-contemporary-world-2 4: M5 M15
+his-10-india-contemporary-world-2 5: M15 M4 M8
+his-11-themes-world-history 1: 0
+his-11-themes-world-history 2: 0
+his-11-themes-world-history 3: 0
+his-11-themes-world-history 4: 0
+his-11-themes-world-history 5: 0
+his-11-themes-world-history 6: 0
+his-11-themes-world-history 7: 0
+art-11-introduction-indian-art 3: C2 C3
+art-11-introduction-indian-art 4: C2 C3
+art-11-introduction-indian-art 5: C6
+geo-11-physical-geography 1: 0
+geo-11-physical-geography 5: G4
+geo-11-physical-geography 9: G6
+geo-11-physical-geography 10: G7
+geo-11-physical-geography 11: G7 V10 V11
+geo-11-physical-geography 14: V1 V2 V4 V5 V13
+geo-11-india-physical-environment 3: N4 N5
+geo-11-india-physical-environment 5: N8 V4
+geo-12-human-geography 1: G11
+geo-12-human-geography 2: G11
+geo-12-human-geography 4: G11 N9 G7
+geo-12-human-geography 5: G11 E14
+geo-12-human-geography 6: G11 E1
+geo-12-human-geography 7: G11 G9 G10
+geo-12-human-geography 8: G11 E11
+geo-12-india-people-economy 1: N11 O1
+geo-12-india-people-economy 2: N11 O1
+geo-12-india-people-economy 4: N6 N8 V9
+geo-12-india-people-economy 5: N10 N11
+geo-12-india-people-economy 6: N6 N8 O6
+geo-12-india-people-economy 8: N11 E10
+geo-12-india-people-economy 9: V8 V9 N8 O8
+geo-6-earth-our-habitat 1: G1 S2
+geo-6-earth-our-habitat 4: G1
+geo-6-earth-our-habitat 5: G2 G3 G5 G8
+geo-6-earth-our-habitat 6: N1 N2 N3
+geo-6-earth-our-habitat 7: N7 N8 V4
+geo-7-our-environment 1: V1
+geo-7-our-environment 2: G2 G4
+geo-7-our-environment 3: G3 G4
+geo-7-our-environment 4: G5 G6
+geo-7-our-environment 5: G8
+geo-7-our-environment 6: G7
+geo-7-our-environment 7: G7 N2
+geo-8-resources-development 1: G11
+geo-8-resources-development 2: N8 G7 V2
+geo-8-resources-development 3: G11 N9
+geo-8-resources-development 4: G11 N11
+geo-8-resources-development 5: G11 O1
+geo-8-resources-development 6: N10 N11 G11
+geo-9-contemporary-india-1 5: N8 V4 V5
+geo-9-contemporary-india-1 6: O1 N11
+geo-10-contemporary-india-2 1: N8
+geo-10-contemporary-india-2 2: V2 V3 V4 V5
+geo-10-contemporary-india-2 3: N6 N8
+geo-10-contemporary-india-2 6: N11
+geo-10-contemporary-india-2 7: N11
+eco-12-macroeconomics 1: E2
+eco-12-macroeconomics 4: E1
+eco-11-indian-economic-development 1: M5 E1
+eco-11-indian-economic-development 2: E1 E12 E14
+eco-11-indian-economic-development 3: E1 E11 E14
+eco-11-indian-economic-development 4: O5 E16
+eco-11-indian-economic-development 6: E14 O9
+eco-11-indian-economic-development 7: V1 V6 V10 V11
+eco-11-indian-economic-development 8: E16 E1
+eco-9-economics 1: E1 E12
+eco-9-economics 2: E16 O5 O9
+eco-9-economics 3: E16 O8
+eco-9-economics 4: E12 O3
+eco-10-understanding-economic-development 1: E16 O8
+eco-10-understanding-economic-development 3: E3 E4 E5
+eco-10-understanding-economic-development 4: E10 E11
+sci-12-biology-selected 3: S7 S9 O2 O4
+sci-12-biology-selected 8: S7 V9 V12
+sci-12-biology-selected 11: V1
+sci-12-biology-selected 12: V1
+sci-12-biology-selected 13: V2 V4 V5 V13
+sci-10-science 1: S4
+sci-10-science 5: S7 S8
+sci-10-science 6: S7 S8
+sci-10-science 7: S7 S8
+sci-10-science 8: S9
+sci-10-science 10: S3
+sci-10-science 11: S3
+sci-10-science 12: S3
+sci-10-science 13: V1 V8 V9
+sci-9-science 1: S3
+sci-9-science 3: S7 S8
+sci-9-science 4: S3
+sci-9-science 5: S4
+sci-9-science 6: S3
+sci-9-science 7: S3
+sci-9-science 8: S4 S5
+sci-9-science 9: S4
+sci-9-science 10: S3
+sci-9-science 11: S7 S8
+sci-9-science 12: S7 S8
+sci-9-science 13: G5 G6 V1 V10
+sci-9-science 14: V1 S3 S7 S10 E13
+sci-8-science 1: 0
+sci-8-science 3: S7 S10
+sci-8-science 4: S3
+sci-8-science 5: S3
+sci-8-science 7: S4
+sci-8-science 9: S4
+sci-8-science 10: S3
+sci-8-science 11: G1 S1 S2
+sci-8-science 12: V1
+sci-8-science 13: G2 G5 V1 V10
+sci-8-science 14: S3 S4 S7 S8 V4 V5 N9

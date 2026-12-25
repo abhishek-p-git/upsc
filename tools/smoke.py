@@ -5,7 +5,7 @@
   python3 tools/smoke.py path/to/page.html [--shots DIR]
 
 Test pages: start in EN+HI, answer 3 questions, submit, check the review renders.
-revision.html, flashcards.html: practise a due mistake; answer two cards.
+revision.html, practice.html, flashcards.html: practise a due mistake and a weak chapter; answer two cards.
 Other pages: load and check there are no JavaScript errors.
 Exit code 1 if anything fails.
 """
@@ -48,6 +48,11 @@ def check(b, path, shots=None):
         pg.reload(); pg.click('#rv-go'); pg.click('#go'); pg.click('.opt >> nth=0')
         pg.click('#sub'); pg.click('#yes'); pg.wait_for_selector('#rvl')
         info = 'due question practised'
+    elif path.name == 'practice.html':       # a weak chapter must be listed and practisable
+        pg.evaluate("localStorage.setItem('upsc-seen', JSON.stringify(Object.fromEntries([1,2,3,4,5,6].map(i => ['polity-01-00' + i, i > 4 ? 1 : 0]))))")
+        pg.reload(); pg.click('#pr [data-go] >> nth=0'); pg.wait_for_selector('#go'); pg.click('#go'); pg.click('.opt >> nth=0')
+        pg.click('#sub'); pg.click('#yes'); pg.wait_for_selector('#rvl')
+        info = 'weak chapter practised'
     elif path.name == 'flashcards.html':
         pg.click('#show'); pg.click('#yes'); pg.click('#show'); pg.click('#no')
         info = pg.inner_text('#cstat').split('\n')[0]

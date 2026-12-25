@@ -53,6 +53,7 @@ h3{font-size:1.05rem;margin:.8em 0 .4em}
 body.testing .site-h{display:none}
 @media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
 @media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
 .site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
 
 /* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
@@ -119,6 +120,7 @@ select,input[type=number],input[type=search],input[type=text]{max-width:100%;fon
 .hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
 .opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
 .hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
 .langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
 .langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
 .langbar button.on{background:var(--brand);color:#fff}

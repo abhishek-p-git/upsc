@@ -1,7 +1,7 @@
 /* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
    Usage: window.UPSC.start(TEST)
-   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mark,neg,qual,subject,questions:[{id,t,q,g,o:[4],a,ex,w:[4],h:{t,q,g,o,ex,w},s}]}   (g = figure as SVG, drawn at [fig] in q; see qtext.js)
-   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT). */
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mode,mark,neg,qual,subject,questions:[{id,t,q,g,o:[4],a,ex,w:[4],h:{t,q,g,o,ex,w},s}]}   (g = figure as SVG, drawn at [fig] in q; see qtext.js)
+   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT), mode = 'practice' to preselect it. */
 (function () {
   'use strict';
   var L = 'abcd';
@@ -46,6 +46,7 @@
     answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
     yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
     corr2: ['Correct', 'सही'], drop: ['Dropped by UPSC: not scored', 'UPSC द्वारा हटाया गया: अंक नहीं'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या'], home: ['Home', 'मुख पृष्ठ'],
+    weakl: ['Your weakest chapters across all tests →', 'सभी टेस्ट में आपके सबसे कमज़ोर अध्याय →'],
     qualT: ['Qualifying', 'अर्हक'], bm: ['Bookmark', 'बुकमार्क'], bmd: ['Bookmarked', 'बुकमार्क किया'],
     qualcut: ['CSAT is qualifying: you need at least 66.67 out of 200 (33%). Aim for 100+ in practice so a tough paper cannot catch you out.', 'CSAT अर्हक है: 200 में से कम से कम 66.67 (33%) अंक चाहिए। अभ्यास में 100+ का लक्ष्य रखें ताकि कठिन प्रश्नपत्र में भी जोखिम न रहे।']
   };
@@ -101,7 +102,7 @@
       '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + r2((n - T.questions.filter(function (q) { return q.x; }).length) * MK()) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div>' + (T.qual ? '<div class="stat"><b>' + T.qual + '</b>' + lb('qualT') + '</div>' : '') + '</div>' +
       '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
       '<h2>' + lb('settings') + '</h2>' +
-      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice">' + lb('prac') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice"' + (T.mode === 'practice' ? ' selected' : '') + '>' + lb('prac') + '</option></select></label>' +
       '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + ': +' + MK() + ' / −' + r2(PEN()) + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
       '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
       '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
@@ -231,15 +232,16 @@
   }
   function track(r) {
     try {
-      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, now = Date.now();
+      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, SN = ld('upsc-seen') || {}, now = Date.now();
       st.order.forEach(function (id) {
         var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
         if (q.x) return;
         if (a == null) { x.k++; return; }
+        SN[q.id] = isR(q, a) ? 1 : 0;   // last result of every question, read by practice.js
         if (isR(q, a)) { x.c++; if (W[q.id]) { var nw = SRS.right(W[q.id]); if (nw) W[q.id] = nw; else delete W[q.id]; } }
         else { x.w++; W[q.id] = SRS.wrong(W[q.id], T.id); }
       });
-      sv('upsc-wrong', W); sv('upsc-stats', S);
+      sv('upsc-wrong', W); sv('upsc-stats', S); sv('upsc-seen', SN);
       sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });
     } catch (e) {}
   }
@@ -271,7 +273,7 @@
       (r.dr ? '<p class="small muted">' + r.dr + ' × ' + lb('drop') + '</p>' : '') + '<p class="small muted">' + lb(T.qual ? 'qualcut' : 'cut') + '</p>' +
       '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
       Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
-      '</table><div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
+      '</table>' + (T.qual || !T.home ? '' : '<p class="small"><a href="' + esc(T.home.replace(/index\.html$/, 'practice.html')) + '">' + lb('weakl') + '</a></p>') + '<div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
       '<div class="card" style="margin-top:16px"><h2>' + lb('ae') + '</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
     app.innerHTML = h;
     wireLang(app);

@@ -130,6 +130,8 @@
       if (c.g) L.push({ id: 'dig:' + c.id, u: c.u.replace(/[^/]+$/, '') + c.g, t: 'Read the news digest: ' + c.t, th: 'समाचार सार पढ़ें: ' + (c.th || c.t), tag: 'CA', m: 10 });
       L.push({ id: 'test:' + c.id, test: c.id, u: c.u, t: 'Take the current-affairs set: ' + c.t, th: 'करेंट अफेयर्स सेट दें: ' + (c.th || c.t), tag: 'CA', m: 30 });
     } else if (S.sim && d.getDate() % 3 === 2) L.push({ id: 'live', u: 'ca-live/index.html', t: 'Read the digest and take the new current-affairs set', th: 'समाचार सार पढ़ें और नया करेंट अफेयर्स सेट दें', tag: 'CA', m: 40 });
+    // the chapters the reader gets wrong most, once some tests have been taken
+    if (toExam > 2 && Object.keys(S.taken).length && (ph === 'build' ? dow === 3 : dow === 2 || dow === 5)) L.push({ id: 'weak', u: 'practice.html', test: 'practice', t: 'Practise your weakest chapters (10 to 25 questions)', th: 'अपने सबसे कमज़ोर अध्यायों का अभ्यास करें (10 से 25 प्रश्न)', tag: 'Revise', m: 25 });
     // daily recall
     var due = S.sim ? 0 : SRS.dueIds(g('upsc-wrong')).length;
     if (due) L.push({ id: 'rev', u: 'revision.html', test: 'revision', t: 'Retest the mistakes due today (' + due + ')', th: 'आज की ग़लतियाँ दोबारा परखें (' + due + ')', tag: 'Revise', m: Math.min(60, Math.max(5, Math.round(due * 0.8))) });
@@ -152,7 +154,7 @@
     if (t.read) return !!R[t.read];
     if (!t.test) return false;
     var dl = g('upsc-day:' + TK) || [];
-    return dl.indexOf(t.test) >= 0 || (t.test === 'revision' && dl.some(function (x) { return x === 'revision-due' || x === 'revision-wrong'; }));
+    return dl.indexOf(t.test) >= 0 || (t.test === 'revision' && dl.some(function (x) { return x === 'revision-due' || x === 'revision-wrong'; })) || (t.test === 'practice' && dl.some(function (x) { return x.indexOf('practice-') === 0; }));
   }
   function hours(L) { var m = L.reduce(function (a, t) { return a + (t.m || 0); }, 0); return m < 60 ? [m + ' min', m + ' मिनट'] : [(Math.round(m / 30) / 2) + ' h', (Math.round(m / 30) / 2) + ' घंटे']; }
   function render() {
