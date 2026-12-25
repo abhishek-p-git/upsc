@@ -1,6 +1,6 @@
 {
- "total": 8508,
- "hindi": 8508,
+ "total": 8608,
+ "hindi": 8608,
  "folders": [
   {
    "folder": "other-questions",
@@ -7171,6 +7171,107 @@
       ]
      ],
      "file": "mock-tests/mock-16.html"
+    },
+    {
+     "id": "mock-17",
+     "title": "GS Mock 17: full-length paper, 2026 pattern",
+     "title_hi": "GS मॉक 17: पूर्ण-लंबाई प्रश्नपत्र, 2026 का ढाँचा",
+     "desc": "100 more new questions in 2 hours in the pattern of the real 2026 paper: real-life cases, findings and what follows from them, statements with one, two or three right, List I and List II, and \"not correct\" statements.",
+     "desc_hi": "2 घंटे में 100 और नए प्रश्न, असली 2026 प्रश्नपत्र के ढाँचे पर: असली जीवन की स्थितियाँ, निष्कर्ष और उनसे निकलने वाली बातें, एक, दो या तीनों सही कथनों वाले प्रश्न, सूची I और सूची II, तथा \"सही नहीं\" वाले कथन।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "India in 2026",
+       7
+      ],
+      [
+       "The world in 2026",
+       7
+      ],
+      [
+       "Money and banks",
+       7
+      ],
+      [
+       "Prices, trade and growth",
+       6
+      ],
+      [
+       "India",
+       5
+      ],
+      [
+       "Species and places",
+       5
+      ],
+      [
+       "Government and local bodies",
+       5
+      ],
+      [
+       "Buildings and pictures",
+       5
+      ],
+      [
+       "Freedom struggle",
+       5
+      ],
+      [
+       "The Earth",
+       5
+      ],
+      [
+       "Farms, fuel and firms",
+       5
+      ],
+      [
+       "Physics around us",
+       5
+      ],
+      [
+       "Parliament and Bills",
+       4
+      ],
+      [
+       "Pollution and waste",
+       4
+      ],
+      [
+       "Weapons and rules",
+       4
+      ],
+      [
+       "Ancient India",
+       4
+      ],
+      [
+       "Technology",
+       3
+      ],
+      [
+       "Medieval India",
+       3
+      ],
+      [
+       "Courts and rights",
+       3
+      ],
+      [
+       "Language, faith and dance",
+       3
+      ],
+      [
+       "Life and medicine",
+       3
+      ],
+      [
+       "Space",
+       2
+      ]
+     ],
+     "file": "mock-tests/mock-17.html"
     }
    ],
    "months": []

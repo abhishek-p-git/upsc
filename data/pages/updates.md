@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-26 (GS Mock 17)
+- GS Mock 17 is live: 100 new questions on the UPSC blueprint, in English and Hindi. / GS मॉक 17 लाइव है: UPSC के ढाँचे पर 100 नए प्रश्न, अंग्रेज़ी और हिन्दी में।
+
 ### 2026-12-26 (Harder to guess: statement questions rewritten)
 - In many older tests, almost every three-statement question had exactly two right statements, so the answer could be guessed. About 290 such questions in nine subject tests, the five current affairs tests, the December live sets and Mocks 14 and 15 now have one, two or three right statements, as in the real papers. Statements changed order, and many answers now read differently. If you took one of these tests before, take it again. In about a dozen mock questions, an unclear "it" or "they" was also replaced with the full name. / कई पुराने टेस्ट में तीन कथनों वाले लगभग हर प्रश्न में ठीक दो कथन सही थे, इसलिए उत्तर का अनुमान लग जाता था। अब नौ विषय टेस्ट, पाँच करेंट अफ़ेयर्स टेस्ट, दिसंबर के लाइव सेट और मॉक 14 व 15 के लगभग 290 ऐसे प्रश्नों में असली प्रश्नपत्रों की तरह एक, दो या तीनों कथन सही हैं। कथनों का क्रम बदला है और कई उत्तर अब अलग हैं। इनमें से कोई टेस्ट पहले दिया हो तो उसे फिर से दें। मॉक के लगभग एक दर्जन प्रश्नों में अस्पष्ट "यह" या "वे" की जगह पूरा नाम भी लिखा गया है।
 
