@@ -7,19 +7,19 @@
 T: National Income and Growth
 Q: Consider the following statements:
 1. Gross National Product equals Gross Domestic Product plus net factor income from abroad.
-2. Net National Product equals Gross National Product minus depreciation.
-3. National income (NNP at factor cost) equals NNP at market prices plus indirect taxes minus subsidies.
+2. National income (NNP at factor cost) equals NNP at market prices plus indirect taxes minus subsidies.
+3. Net National Product equals Gross National Product minus depreciation.
 Which of the statements given above is/are correct?
 a) 1 only
-b) 1 and 2 only
+b) 1 and 3 only
 c) 2 and 3 only
 d) 1, 2 and 3
 ANS: b
-EXP: GDP measures output produced within a country's borders; adding net factor income from abroad (income earned by residents abroad minus income earned by foreigners here) gives GNP. Subtracting depreciation (consumption of fixed capital) gives NNP. To move from market prices to factor cost you subtract indirect taxes and add subsidies, so statement 3 has the signs reversed.
-a= Wrong: 2 is also correct.
-b= Correct: 1 and 2.
+EXP: GDP measures output produced within a country's borders; adding net factor income from abroad (income earned by residents abroad minus income earned by foreigners here) gives GNP. Subtracting depreciation (consumption of fixed capital) gives NNP. To move from market prices to factor cost you subtract indirect taxes and add subsidies, so statement 2 has the signs reversed.
+a= Wrong: 3 is also right.
+b= Correct: only 1 and 3.
 c= Wrong: NNP at factor cost = NNP at market prices − indirect taxes + subsidies.
-d= Wrong: 3 is false.
+d= Wrong: 2 is wrong.
 
 Q: GDP at market prices is obtained from GVA at basic prices by:
 a) adding production taxes and production subsidies
@@ -35,19 +35,19 @@ d= Correct: add product taxes, subtract product subsidies.
 
 Q: Consider the following statements about the GDP deflator:
 1. It covers all domestically produced goods and services, including capital goods.
-2. Unlike the CPI, it does not include the prices of imported goods.
+2. Like the CPI, it includes the prices of imported goods.
 3. It is published every month.
 Which of the statements given above is/are correct?
-a) 1 only
-b) 1 and 2 only
-c) 2 and 3 only
+a) 2 only
+b) 1 only
+c) 1 and 2 only
 d) 1, 2 and 3
 ANS: b
-EXP: The GDP deflator is nominal GDP divided by real GDP, multiplied by 100. Because it is based on GDP, it covers everything produced domestically (consumption, investment and government goods) but excludes imports, which can enter a consumer basket. It is derived from GDP data, which in India is released quarterly, not monthly. CPI and WPI are monthly.
-a= Wrong: 2 is also correct.
-b= Correct: 1 and 2.
-c= Wrong: it is available quarterly.
-d= Wrong: 3 is false.
+EXP: The GDP deflator is nominal GDP divided by real GDP, multiplied by 100. Because it is based on GDP, it covers everything produced domestically (consumption, investment and government goods) but excludes imports, which can enter a consumer basket. It is derived from GDP data, which in India is released quarterly, not monthly. CPI and WPI are monthly. Statement 2 is wrong: it is based on GDP, so it leaves out imports.
+a= Wrong: it is based on GDP, so it leaves out imports.
+b= Correct: only 1.
+c= Wrong: it is based on GDP, so it leaves out imports.
+d= Wrong: 2 and 3 are wrong.
 
 Q: Which one of the following is included in the calculation of GDP?
 a) Purchase of shares in a company
@@ -86,20 +86,20 @@ c= Correct: services.
 d= Wrong: construction is a smaller part of industry.
 
 Q: Consider the following statements about the National Statistics Office (NSO):
-1. It was formed by merging the Central Statistics Office and the National Sample Survey Office.
-2. It releases India's official GDP estimates.
-3. It works under the Ministry of Finance.
+1. It works under the Ministry of Finance.
+2. It was formed by merging the Central Statistics Office and the National Sample Survey Office.
+3. It releases India's official GDP estimates.
 Which of the statements given above is/are correct?
 a) 1 only
-b) 1 and 2 only
-c) 2 and 3 only
+b) 2 and 3 only
+c) 2 only
 d) 1, 2 and 3
 ANS: b
 EXP: The NSO was created in 2019 under the Ministry of Statistics and Programme Implementation (MoSPI) by merging the CSO and NSSO. It publishes national accounts (GDP), the Consumer Price Index, the Index of Industrial Production and surveys such as the Periodic Labour Force Survey and the Household Consumption Expenditure Survey.
-a= Wrong: 2 is also correct.
-b= Correct: 1 and 2.
-c= Wrong: it is under MoSPI.
-d= Wrong: 3 is false.
+a= Wrong: it is under MoSPI.
+b= Correct: only 2 and 3.
+c= Wrong: 3 is also right.
+d= Wrong: 1 is wrong.
 
 Q: A lower incremental capital-output ratio (ICOR) in an economy indicates that:
 a) inflation is rising
@@ -139,20 +139,20 @@ d= Answer: poverty share is not part of the HDI.
 
 T: Inflation and Prices
 Q: Consider the following statements:
-1. The RBI's inflation target is defined in terms of the Consumer Price Index (CPI).
+1. The RBI's inflation target is defined in terms of the GDP deflator.
 2. The Wholesale Price Index (WPI) includes services.
 3. The WPI is compiled by the Office of the Economic Adviser in the Department for Promotion of Industry and Internal Trade.
 Which of the statements given above is/are correct?
 a) 1 only
-b) 1 and 3 only
+b) 3 only
 c) 2 and 3 only
 d) 1, 2 and 3
 ANS: b
-EXP: Since 2016, the RBI targets headline CPI (combined) inflation of 4% within a 2–6% band. The CPI is compiled by the NSO and includes goods and services consumed by households, with food having a large weight. The WPI, compiled by the Office of the Economic Adviser, covers only goods (primary articles, fuel and power, and manufactured products) at wholesale prices and does not include services.
-a= Wrong: 3 is also correct.
-b= Correct: 1 and 3.
+EXP: Since 2016, the RBI targets headline CPI (combined) inflation of 4% within a 2–6% band. The CPI is compiled by the NSO and includes goods and services consumed by households, with food having a large weight. The WPI, compiled by the Office of the Economic Adviser, covers only goods (primary articles, fuel and power, and manufactured products) at wholesale prices and does not include services. Statement 1 is wrong: it is defined in terms of the Consumer Price Index (CPI).
+a= Wrong: it is defined in terms of the Consumer Price Index (CPI).
+b= Correct: only 3.
 c= Wrong: WPI excludes services.
-d= Wrong: 2 is false.
+d= Wrong: 1 and 2 are wrong.
 
 Q: "Core inflation" usually refers to inflation measured after excluding:
 a) manufactured goods
@@ -221,51 +221,51 @@ d= Wrong: it need not be negative.
 Q: Consider the following statements about the effects of unanticipated inflation:
 1. It benefits borrowers who have taken loans at fixed nominal interest rates.
 2. It hurts people living on fixed pensions.
-3. It benefits lenders who have lent at fixed nominal interest rates.
+3. It reduces the real value of money that people keep as cash.
 Which of the statements given above is/are correct?
+a) 1 only
+b) 1, 2 and 3
+c) 2 only
+d) 2 and 3 only
+ANS: b
+EXP: Unexpected inflation reduces the real value of money. Borrowers repay loans with money that buys less, so the real burden of debt falls and they gain. Lenders and people on fixed incomes (pensioners, fixed-salary workers) lose purchasing power. This is why inflation is sometimes called a "hidden tax" on savers and fixed-income groups.
+a= Wrong: 2 and 3 are also right.
+b= Correct: all three are right.
+c= Wrong: 1 and 3 are also right.
+d= Wrong: 1 is also right.
+
+Q: Which of the following measures by the RBI would help reduce inflation?
+1. Reducing the cash reserve ratio
+2. Raising the repo rate
+3. Selling government securities through open market operations
+Select the correct answer using the code below:
 a) 1 only
 b) 1 and 2 only
 c) 2 and 3 only
 d) 1, 2 and 3
-ANS: b
-EXP: Unexpected inflation reduces the real value of money. Borrowers repay loans with money that buys less, so the real burden of debt falls and they gain. Lenders and people on fixed incomes (pensioners, fixed-salary workers) lose purchasing power. This is why inflation is sometimes called a "hidden tax" on savers and fixed-income groups.
-a= Wrong: 2 is also correct.
-b= Correct: 1 and 2.
-c= Wrong: lenders lose.
-d= Wrong: 3 is false.
-
-Q: Which of the following measures by the RBI would help reduce inflation?
-1. Raising the repo rate
-2. Selling government securities through open market operations
-3. Reducing the cash reserve ratio
-Select the correct answer using the code below:
-a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
-d) 1, 2 and 3
 ANS: c
 EXP: Raising the repo rate makes borrowing costlier and slows demand. Selling securities in the open market takes money out of the banking system, reducing liquidity. Cutting the CRR releases funds that banks can lend, increasing liquidity, which would add to inflationary pressure rather than reduce it.
-a= Wrong: 2 is also correct.
+a= Wrong: cutting the CRR increases liquidity.
 b= Wrong: cutting the CRR increases liquidity.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+c= Correct: only 2 and 3.
+d= Wrong: 1 is wrong.
 
 T: Money and Banking
 Q: Consider the following statements about money supply measures in India:
 1. M3 is known as broad money.
-2. M1 is the most liquid measure of money.
+2. M1 is a less liquid measure of money than M3.
 3. M3 excludes time deposits with banks.
 Which of the statements given above is/are correct?
-a) 1 only
-b) 1 and 2 only
+a) 2 only
+b) 1 only
 c) 2 and 3 only
 d) 1, 2 and 3
 ANS: b
-EXP: M1 (narrow money) is currency with the public plus demand deposits of banks plus "other" deposits with the RBI; it is the most liquid. M3 (broad money) is M1 plus time (fixed) deposits with banks, so statement 3 is wrong. M2 and M4 also include post office savings. Reserve money (M0, high-powered money) is currency in circulation plus bankers' deposits with the RBI plus other deposits with the RBI.
-a= Wrong: 2 is also correct.
-b= Correct: 1 and 2.
-c= Wrong: M3 includes time deposits.
-d= Wrong: 3 is false.
+EXP: M1 (narrow money) is currency with the public plus demand deposits of banks plus "other" deposits with the RBI; it is the most liquid. M3 (broad money) is M1 plus time (fixed) deposits with banks, so statement 3 is wrong. M2 and M4 also include post office savings. Reserve money (M0, high-powered money) is currency in circulation plus bankers' deposits with the RBI plus other deposits with the RBI. Statement 2 is wrong: M1 is the more liquid one, as it has only currency and demand deposits.
+a= Wrong: M1 is the more liquid one, as it has only currency and demand deposits.
+b= Correct: only 1.
+c= Wrong: 2 and 3 are wrong.
+d= Wrong: 2 and 3 are wrong.
 
 Q: Other things being equal, the money multiplier increases when the RBI:
 a) raises the repo rate
@@ -280,20 +280,20 @@ c= Wrong: that absorbs liquidity.
 d= Correct: reducing the CRR.
 
 Q: Consider the following statements about bank nationalisation in India:
-1. Fourteen major commercial banks were nationalised in 1969.
-2. Six more banks were nationalised in 1980.
+1. All the remaining private banks were nationalised in 1980.
+2. Fourteen major commercial banks were nationalised in 1969.
 3. The State Bank of India was created in 1955 by taking over the Punjab National Bank.
 Which of the statements given above is/are correct?
-a) 1 and 3 only
-b) 2 and 3 only
-c) 1 and 2 only
+a) 1 only
+b) 1 and 2 only
+c) 2 only
 d) 1, 2 and 3
 ANS: c
-EXP: Statement 3 is wrong: the SBI was formed from the Imperial Bank of India. In July 1969, the government nationalised 14 banks with deposits above ₹50 crore to expand banking into rural areas and priority sectors. Six more were nationalised in 1980. SBI was formed in 1955 on the recommendation of the A.D. Gorwala committee. After mergers in 2017–2020, India has 12 public sector banks.
-a= Wrong: 3 is not right.
-b= Wrong: 3 is not right.
-c= Correct: 1 and 2 are right.
-d= Wrong: 3 is not right.
+EXP: Statement 3 is wrong: the SBI was formed from the Imperial Bank of India. In July 1969, the government nationalised 14 banks with deposits above ₹50 crore to expand banking into rural areas and priority sectors. Six more were nationalised in 1980. SBI was formed in 1955 on the recommendation of the A.D. Gorwala committee. After mergers in 2017–2020, India has 12 public sector banks. Statement 1 is wrong: only six more banks were nationalised in 1980.
+a= Wrong: only six more banks were nationalised in 1980.
+b= Wrong: only six more banks were nationalised in 1980.
+c= Correct: only 2.
+d= Wrong: 1 and 3 are wrong.
 
 Q: Under RBI norms, a loan is classified as a non-performing asset (NPA) when interest or principal remains overdue for more than:
 a) 90 days
@@ -310,18 +310,18 @@ d= Wrong: that is too long.
 Q: Consider the following statements about the Insolvency and Bankruptcy Code, 2016:
 1. The National Company Law Tribunal (NCLT) is the adjudicating authority for corporate insolvency.
 2. The Insolvency and Bankruptcy Board of India (IBBI) regulates insolvency professionals.
-3. Debt Recovery Tribunals are the adjudicating authority for corporate insolvency.
+3. Debt Recovery Tribunals are the adjudicating authority for the insolvency of individuals and partnership firms.
 Which of the statements given above is/are correct?
-a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
-d) 1, 2 and 3
+a) 3 only
+b) 1 and 2 only
+c) 1, 2 and 3
+d) 1 and 3 only
 ANS: c
 EXP: The IBC provides a time-bound process (normally within 330 days including litigation) in which creditors take control and a resolution plan is approved by the committee of creditors; otherwise the company is liquidated. The NCLT handles companies and LLPs, while Debt Recovery Tribunals handle insolvency of individuals and partnership firms. The IBBI regulates the process and the professionals.
-a= Wrong: 2 is also correct.
-b= Wrong: DRTs deal with individuals and partnerships.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+a= Wrong: 1 and 2 are also right.
+b= Wrong: 3 is also right.
+c= Correct: all three are right.
+d= Wrong: 2 is also right.
 
 Q: Consider the following statements:
 1. Payments banks cannot give loans.
@@ -392,36 +392,36 @@ c= Wrong: that is the UNFCCC.
 d= Correct: capital adequacy of banks.
 
 Q: Consider the following statements about non-banking financial companies (NBFCs):
-1. NBFCs cannot accept demand deposits.
-2. Deposits with NBFCs are not covered by DICGC deposit insurance.
-3. NBFCs can issue cheques drawn on themselves.
+1. Deposits with NBFCs are covered by DICGC deposit insurance.
+2. NBFCs can issue cheques drawn on themselves.
+3. NBFCs cannot accept demand deposits.
 Which of the statements given above is/are correct?
 a) 1 only
-b) 1 and 2 only
-c) 2 and 3 only
+b) 3 only
+c) 1 and 2 only
 d) 1, 2 and 3
 ANS: b
-EXP: NBFCs lend and invest like banks but are not part of the payment and settlement system, so they cannot issue cheques drawn on themselves or accept demand deposits (only some can take term deposits). Their depositors do not get DICGC cover. The RBI regulates them under a scale-based framework with base, middle, upper and top layers.
-a= Wrong: 2 is also correct.
-b= Correct: 1 and 2.
-c= Wrong: NBFCs cannot issue cheques on themselves.
-d= Wrong: 3 is false.
+EXP: NBFCs lend and invest like banks but are not part of the payment and settlement system, so they cannot issue cheques drawn on themselves or accept demand deposits (only some can take term deposits). Their depositors do not get DICGC cover. The RBI regulates them under a scale-based framework with base, middle, upper and top layers. Statement 1 is wrong: DICGC covers deposits with banks, not with NBFCs.
+a= Wrong: DICGC covers deposits with banks, not with NBFCs.
+b= Correct: only 3.
+c= Wrong: 1 and 2 are wrong.
+d= Wrong: 1 and 2 are wrong.
 
 Q: Consider the following statements about the National Payments Corporation of India (NPCI):
-1. It is a not-for-profit company under Section 8 of the Companies Act.
-2. It operates UPI and RuPay.
-3. UPI is operated directly by the Reserve Bank of India.
+1. UPI is operated directly by the Reserve Bank of India.
+2. It is a not-for-profit company under Section 8 of the Companies Act.
+3. It operates UPI and RuPay.
 Which of the statements given above is/are correct?
-a) 1 only
-b) 1 and 2 only
-c) 2 and 3 only
+a) 3 only
+b) 2 and 3 only
+c) 1 and 2 only
 d) 1, 2 and 3
 ANS: b
 EXP: NPCI was set up in 2008 by the RBI and the Indian Banks' Association as an umbrella body for retail payments. It runs UPI (launched 2016), RuPay, IMPS, NACH, AePS, BHIM and the National Electronic Toll Collection (FASTag) system. The RBI regulates and oversees NPCI but does not operate UPI itself. UPI now handles most of India's digital payments by volume.
-a= Wrong: 2 is also correct.
-b= Correct: 1 and 2.
+a= Wrong: 2 is also right.
+b= Correct: only 2 and 3.
 c= Wrong: NPCI operates UPI.
-d= Wrong: 3 is false.
+d= Wrong: 1 is wrong.
 
 Q: Consider the following statements about the e-Rupee (Central Bank Digital Currency):
 1. It is a digital form of currency issued by the RBI.
@@ -457,68 +457,68 @@ d= Wrong: 2 and 3 are right; 1 is wrong.
 
 Q: Consider the following statements about India's capital markets:
 1. SEBI was given statutory powers in 1992.
-2. The Bombay Stock Exchange, established in 1875, is the oldest stock exchange in Asia.
+2. The National Stock Exchange is the oldest stock exchange in Asia.
 3. Indian equity markets follow a T+5 settlement cycle.
 Which of the statements given above is/are correct?
-a) 1 and 3 only
-b) 2 and 3 only
-c) 1 and 2 only
+a) 2 only
+b) 3 only
+c) 1 only
 d) 1, 2 and 3
 ANS: c
-EXP: Statement 3 is wrong: the cycle is T+1. SEBI was set up in 1988 and became a statutory regulator under the SEBI Act, 1992, after the Harshad Mehta securities scam. The National Stock Exchange (1992) introduced screen-based trading. India completed the move to T+1 settlement (trades settled the next working day) in January 2023, among the first major markets to do so. The Sensex has 30 stocks and the Nifty 50 has 50.
-a= Wrong: 3 is not right.
-b= Wrong: 3 is not right.
-c= Correct: 1 and 2 are right.
-d= Wrong: 3 is not right.
+EXP: Statement 3 is wrong: the cycle is T+1. SEBI was set up in 1988 and became a statutory regulator under the SEBI Act, 1992, after the Harshad Mehta securities scam. The National Stock Exchange (1992) introduced screen-based trading. India completed the move to T+1 settlement (trades settled the next working day) in January 2023, among the first major markets to do so. The Sensex has 30 stocks and the Nifty 50 has 50. Statement 2 is wrong: the Bombay Stock Exchange, set up in 1875, is the oldest.
+a= Wrong: the Bombay Stock Exchange, set up in 1875, is the oldest.
+b= Wrong: 3 is wrong.
+c= Correct: only 1.
+d= Wrong: 2 and 3 are wrong.
 
 T: RBI and Monetary Policy
 Q: Consider the following statements about the Reserve Bank of India:
 1. It was established on 1 April 1935.
-2. It was nationalised on 1 January 1949.
-3. Its headquarters were originally in Delhi.
+2. Its headquarters were originally in Delhi.
+3. It was nationalised on 1 January 1949.
 Which of the statements given above is/are correct?
-a) 1 and 2 only
-b) 2 and 3 only
-c) 1 and 3 only
+a) 1 and 3 only
+b) 1 only
+c) 2 only
 d) 1, 2 and 3
 ANS: a
-EXP: Statement 3 is wrong: its first headquarters were in Calcutta. The RBI was set up under the RBI Act, 1934, following the recommendations of the Hilton Young Commission, and moved its central office to Bombay in 1937. Its functions include monetary policy, issuing currency (except coins and ₹1 notes, which are issued by the government), regulating banks, managing foreign exchange and acting as banker to the government.
-a= Correct: 1 and 2 are right.
-b= Wrong: 3 is not right.
-c= Wrong: 3 is not right.
-d= Wrong: 3 is not right.
+EXP: Statement 2 is wrong: its first headquarters were in Calcutta. The RBI was set up under the RBI Act, 1934, following the recommendations of the Hilton Young Commission, and moved its central office to Bombay in 1937. Its functions include monetary policy, issuing currency (except coins and ₹1 notes, which are issued by the government), regulating banks, managing foreign exchange and acting as banker to the government.
+a= Correct: only 1 and 3.
+b= Wrong: 3 is also right.
+c= Wrong: 2 is wrong.
+d= Wrong: 2 is wrong.
 
 Q: Consider the following statements about the Monetary Policy Committee (MPC):
-1. It has six members.
-2. The RBI Governor has a casting vote in case of a tie.
+1. If the votes are equal, the matter goes to the Finance Minister.
+2. It has six members.
 3. Its external members are appointed by the RBI.
 Which of the statements given above is/are correct?
 a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
+b) 1 and 2 only
+c) 2 only
 d) 1, 2 and 3
 ANS: c
-EXP: Under the amended RBI Act (2016), the MPC has three RBI members (the Governor, a Deputy Governor and one officer) and three external members appointed by the central government for four years. It meets at least four times a year (usually six) and decides the policy repo rate by majority. The Governor has a casting vote.
-a= Wrong: 2 is also correct.
-b= Wrong: external members are appointed by the government.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+EXP: Under the amended RBI Act (2016), the MPC has three RBI members (the Governor, a Deputy Governor and one officer) and three external members appointed by the central government for four years. It meets at least four times a year (usually six) and decides the policy repo rate by majority. The Governor has a casting vote. Statement 1 is wrong: the RBI Governor has a casting vote in a tie.
+a= Wrong: the RBI Governor has a casting vote in a tie.
+b= Wrong: the RBI Governor has a casting vote in a tie.
+c= Correct: only 2.
+d= Wrong: 1 and 3 are wrong.
 
 Q: Consider the following statements about India's flexible inflation targeting framework:
-1. The inflation target is set by the central government in consultation with the RBI.
+1. The inflation target is set by the RBI alone.
 2. The RBI is considered to have failed if average inflation stays outside the tolerance band for three consecutive quarters.
 3. The target is defined in terms of the Wholesale Price Index.
 Which of the statements given above is/are correct?
 a) 1 only
-b) 1 and 2 only
-c) 2 and 3 only
+b) 2 only
+c) 1 and 2 only
 d) 1, 2 and 3
 ANS: b
-EXP: The target, set every five years, has been 4% CPI inflation with a band of 2% to 6%. If inflation stays above 6% or below 2% for three consecutive quarters, the RBI must send a report to the government explaining the reasons and the corrective steps. This happened for the first time in 2022. The target uses headline CPI, not WPI.
-a= Wrong: 2 is also correct.
-b= Correct: 1 and 2.
-c= Wrong: the target uses CPI.
-d= Wrong: 3 is false.
+EXP: The target, set every five years, has been 4% CPI inflation with a band of 2% to 6%. If inflation stays above 6% or below 2% for three consecutive quarters, the RBI must send a report to the government explaining the reasons and the corrective steps. This happened for the first time in 2022. The target uses headline CPI, not WPI. Statement 1 is wrong: the central government sets it in consultation with the RBI.
+a= Wrong: the central government sets it in consultation with the RBI.
+b= Correct: only 2.
+c= Wrong: the central government sets it in consultation with the RBI.
+d= Wrong: 1 and 3 are wrong.
 
 Q: Consider the following statements about the RBI's liquidity adjustment facility:
 1. The Standing Deposit Facility (SDF) forms the floor of the interest rate corridor.
@@ -643,36 +643,36 @@ c= Wrong: GST is tax revenue.
 d= Wrong: interest receipts are non-tax revenue.
 
 Q: Consider the following statements:
-1. Interest payments are revenue expenditure.
-2. Construction of national highways is capital expenditure.
-3. Salaries of defence personnel are capital expenditure.
+1. Construction of national highways is revenue expenditure.
+2. Salaries of defence personnel are capital expenditure.
+3. Interest payments are revenue expenditure.
 Which of the statements given above is/are correct?
 a) 1 only
-b) 1 and 2 only
-c) 2 and 3 only
+b) 3 only
+c) 1 and 3 only
 d) 1, 2 and 3
 ANS: b
-EXP: Capital expenditure creates assets or reduces liabilities: building roads, railways and other infrastructure, buying defence equipment and giving loans to states. Revenue expenditure covers the running of government: salaries (including defence salaries), pensions, interest payments, subsidies and most grants to states. Higher capital expenditure has a larger multiplier effect on growth.
-a= Wrong: 2 is also correct.
-b= Correct: 1 and 2.
-c= Wrong: salaries are revenue expenditure.
-d= Wrong: 3 is false.
+EXP: Capital expenditure creates assets or reduces liabilities: building roads, railways and other infrastructure, buying defence equipment and giving loans to states. Revenue expenditure covers the running of government: salaries (including defence salaries), pensions, interest payments, subsidies and most grants to states. Higher capital expenditure has a larger multiplier effect on growth. Statement 1 is wrong: it creates assets, so it is capital expenditure.
+a= Wrong: it creates assets, so it is capital expenditure.
+b= Correct: only 3.
+c= Wrong: it creates assets, so it is capital expenditure.
+d= Wrong: 1 and 2 are wrong.
 
 Q: Consider the following statements about the Fiscal Responsibility and Budget Management (FRBM) framework:
-1. The FRBM Act was enacted in 2003.
-2. The N.K. Singh committee recommended debt as the primary fiscal anchor.
-3. The FRBM Act contains no escape clause allowing deviation from targets.
+1. The FRBM Act contains no escape clause allowing deviation from targets.
+2. The FRBM Act was enacted in 2003.
+3. The N.K. Singh committee recommended debt as the primary fiscal anchor.
 Which of the statements given above is/are correct?
-a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
+a) 2 only
+b) 1 and 3 only
+c) 2 and 3 only
 d) 1, 2 and 3
 ANS: c
 EXP: The FRBM Act aimed to reduce the fiscal deficit to 3% of GDP and eliminate the revenue deficit. The N.K. Singh committee (2017) proposed a general government debt target of 60% of GDP (40% for the Centre). The Act, as amended in 2018, has an escape clause allowing deviation of up to 0.5% of GDP in situations such as national security threats, war, calamities or a sharp fall in output. The Centre now uses a debt-to-GDP path as its main fiscal anchor.
-a= Wrong: 2 is also correct.
+a= Wrong: 3 is also right.
 b= Wrong: there is an escape clause.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+c= Correct: only 2 and 3.
+d= Wrong: 1 is wrong.
 
 Q: Consider the following pairs of budget-related provisions and the Articles of the Constitution:
 1. Annual Financial Statement : Article 112
@@ -737,19 +737,19 @@ d= Wrong: allocations are based on need.
 
 Q: Consider the following statements about Treasury Bills:
 1. They are issued at a discount and redeemed at face value.
-2. They are issued with maturities of 91, 182 and 364 days.
+2. They are issued with maturities of 5 to 40 years.
 3. They are issued by state governments.
 Which of the statements given above is/are correct?
-a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
+a) 2 only
+b) 1 and 2 only
+c) 1 only
 d) 1, 2 and 3
 ANS: c
-EXP: T-bills are short-term money market instruments issued by the RBI on behalf of the central government. The difference between the issue price and the face value is the investor's return. State governments borrow mainly through State Development Loans (dated securities). Cash management bills are very short-term instruments issued by the Centre for temporary cash mismatches.
-a= Wrong: 2 is also correct.
-b= Wrong: T-bills are issued only for the Centre.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+EXP: T-bills are short-term money market instruments issued by the RBI on behalf of the central government. The difference between the issue price and the face value is the investor's return. State governments borrow mainly through State Development Loans (dated securities). Cash management bills are very short-term instruments issued by the Centre for temporary cash mismatches. Statement 2 is wrong: they run for 91, 182 or 364 days; long loans are raised through dated securities.
+a= Wrong: they run for 91, 182 or 364 days; long loans are raised through dated securities.
+b= Wrong: they run for 91, 182 or 364 days; long loans are raised through dated securities.
+c= Correct: only 1.
+d= Wrong: 2 and 3 are wrong.
 
 Q: The Laffer curve illustrates the relationship between:
 a) money supply and prices
@@ -919,19 +919,19 @@ d= Correct: responsiveness of tax revenue to GDP.
 T: External Sector and Trade
 Q: Consider the following statements about the balance of payments:
 1. Remittances from Indians working abroad are recorded in the current account.
-2. Foreign direct investment is recorded in the capital (financial) account.
-3. Exports of software services are recorded in the capital account.
+2. Exports of software services are recorded in the capital account.
+3. Foreign direct investment is recorded in the capital (financial) account.
 Which of the statements given above is/are correct?
-a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
+a) 2 only
+b) 1 and 2 only
+c) 1 and 3 only
 d) 1, 2 and 3
 ANS: c
 EXP: The current account records trade in goods (merchandise), trade in services (invisibles), primary income (interest, dividends, wages) and secondary income (transfers such as remittances). The capital and financial account records FDI, portfolio investment, external commercial borrowings, NRI deposits and changes in reserves. India usually runs a large merchandise trade deficit offset partly by a surplus in services (especially software) and remittances.
-a= Wrong: 2 is also correct.
+a= Wrong: services exports are in the current account.
 b= Wrong: services exports are in the current account.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+c= Correct: only 1 and 3.
+d= Wrong: 2 is wrong.
 
 Q: According to the World Bank, which country is the world's largest recipient of remittances?
 a) India
@@ -948,18 +948,18 @@ d= Wrong: the Philippines ranks below India.
 Q: Consider the following statements about rupee convertibility:
 1. The rupee was made fully convertible on the current account in 1994.
 2. The rupee is only partially convertible on the capital account.
-3. India has adopted full capital account convertibility.
+3. The Tarapore committees studied the road to full capital account convertibility.
 Which of the statements given above is/are correct?
-a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
-d) 1, 2 and 3
+a) 3 only
+b) 1 and 2 only
+c) 1, 2 and 3
+d) 2 and 3 only
 ANS: c
 EXP: In August 1994 India accepted the obligations of Article VIII of the IMF, allowing free conversion of the rupee for trade, travel, remittances and other current transactions. Capital account transactions (such as foreign investment and overseas borrowing) are liberalised but still regulated. The S.S. Tarapore committees (1997 and 2006) recommended a phased move towards fuller capital account convertibility, subject to preconditions.
-a= Wrong: 2 is also correct.
-b= Wrong: full capital account convertibility has not been adopted.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+a= Wrong: 1 and 2 are also right.
+b= Wrong: 3 is also right.
+c= Correct: all three are right.
+d= Wrong: 1 is also right.
 
 Q: Consider the following statements about the Foreign Exchange Management Act (FEMA), 1999:
 1. It replaced the Foreign Exchange Regulation Act (FERA), 1973.
@@ -1076,20 +1076,20 @@ c= Wrong: 2 is also correct.
 d= Correct: all three.
 
 Q: Consider the following statements about the World Trade Organization (WTO):
-1. Its headquarters are in Geneva.
-2. It replaced the General Agreement on Tariffs and Trade (GATT) as the main global trade body in 1995.
-3. Its Ministerial Conference meets every year.
+1. Its Ministerial Conference meets every year.
+2. Its headquarters are in Geneva.
+3. It replaced the General Agreement on Tariffs and Trade (GATT) as the main global trade body in 1995.
 Which of the statements given above is/are correct?
-a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
+a) 1 and 2 only
+b) 1 and 3 only
+c) 2 and 3 only
 d) 1, 2 and 3
 ANS: c
 EXP: The WTO was created by the Marrakesh Agreement after the Uruguay Round. Its top decision-making body, the Ministerial Conference, usually meets every two years: MC13 was held in Abu Dhabi in 2024 and MC14 in Yaoundé, Cameroon, in 2026. Its Appellate Body has been non-functional since 2019 because the USA blocked new appointments. India and the USA have been among the most active members in disputes.
-a= Wrong: 2 is also correct.
+a= Wrong: the conference meets every two years.
 b= Wrong: the conference meets every two years.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+c= Correct: only 2 and 3.
+d= Wrong: 1 is wrong.
 
 Q: Consider the following pairs of WTO "boxes" for agricultural subsidies and their meaning:
 1. Amber box : support causing minimal or no trade distortion
@@ -1170,20 +1170,20 @@ d= Wrong: statements 1 and 2 are correct.
 
 T: Agriculture and Rural Economy
 Q: Consider the following statements about Minimum Support Prices (MSP):
-1. MSPs are recommended by the Commission for Agricultural Costs and Prices (CACP).
+1. MSPs are recommended by the Food Corporation of India.
 2. Sugarcane has a Fair and Remunerative Price (FRP) instead of an MSP.
 3. MSP has statutory backing under an Act of Parliament.
 Which of the statements given above is/are correct?
-a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
+a) 3 only
+b) 1 and 3 only
+c) 2 only
 d) 1, 2 and 3
 ANS: c
-EXP: The CACP recommends MSPs for 22 mandated crops, and the Cabinet Committee on Economic Affairs announces them. Since 2018-19, MSPs have been fixed at least 1.5 times the cost of production (A2 + family labour). The FRP for sugarcane is fixed under the Sugarcane (Control) Order. MSP is an administrative decision without a legal guarantee, which has been a key demand of farmer groups.
-a= Wrong: 2 is also correct.
-b= Wrong: MSP has no statutory backing.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+EXP: The CACP recommends MSPs for 22 mandated crops, and the Cabinet Committee on Economic Affairs announces them. Since 2018-19, MSPs have been fixed at least 1.5 times the cost of production (A2 + family labour). The FRP for sugarcane is fixed under the Sugarcane (Control) Order. MSP is an administrative decision without a legal guarantee, which has been a key demand of farmer groups. Statement 1 is wrong: the Commission for Agricultural Costs and Prices recommends them; the Food Corporation buys and stores grain.
+a= Wrong: MSP has no statutory backing.
+b= Wrong: 1 and 3 are wrong.
+c= Correct: only 2.
+d= Wrong: 1 and 3 are wrong.
 
 Q: Under the PM-KISAN scheme, eligible farmer families receive:
 a) ₹6,000 per year in three equal instalments
@@ -1232,18 +1232,18 @@ d= Wrong: all three are correct.
 Q: Consider the following statements about the Kisan Credit Card (KCC) scheme:
 1. It was introduced in 1998.
 2. The Union Budget 2025-26 raised the loan limit under the modified interest subvention scheme from ₹3 lakh to ₹5 lakh.
-3. It is available only to farmers who own land.
+3. Tenant farmers and sharecroppers can also get it.
 Which of the statements given above is/are correct?
 a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
-d) 1, 2 and 3
+b) 2 only
+c) 1, 2 and 3
+d) 1 and 2 only
 ANS: c
 EXP: The KCC, designed by NABARD on the recommendation of the R.V. Gupta committee, gives farmers flexible short-term credit for crop production and other needs. Under interest subvention, farmers who repay on time get loans at an effective 4% interest. Tenant farmers, sharecroppers and self-help groups are eligible, and since 2018-19 the scheme also covers animal husbandry and fisheries.
-a= Wrong: 2 is also correct.
-b= Wrong: tenant farmers are also eligible.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+a= Wrong: 2 and 3 are also right.
+b= Wrong: 1 and 3 are also right.
+c= Correct: all three are right.
+d= Wrong: 3 is also right.
 
 Q: The National Bank for Agriculture and Rural Development (NABARD) was established in 1982 on the recommendation of the:
 a) Malhotra committee
@@ -1376,36 +1376,36 @@ c= Wrong: 3 is right; 1 and 2 are wrong.
 d= Wrong: 3 is right; 1 and 2 are wrong.
 
 Q: Consider the following statements about the National Multidimensional Poverty Index (MPI):
-1. It is published by NITI Aayog.
+1. It is published by the Reserve Bank of India.
 2. It covers three dimensions: health, education and standard of living.
 3. It measures poverty based only on household income.
 Which of the statements given above is/are correct?
-a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
+a) 1 and 2 only
+b) 1 and 3 only
+c) 2 only
 d) 1, 2 and 3
 ANS: c
-EXP: India's National MPI follows the global method of the UNDP and the Oxford Poverty and Human Development Initiative, using 12 indicators (the global MPI uses 10), including nutrition, child mortality, maternal health, schooling, cooking fuel, sanitation, drinking water, electricity, housing, assets and bank accounts. NITI Aayog estimated that about 24.8 crore people escaped multidimensional poverty between 2013-14 and 2022-23. It does not use income.
-a= Wrong: 2 is also correct.
-b= Wrong: it does not use income.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+EXP: India's National MPI follows the global method of the UNDP and the Oxford Poverty and Human Development Initiative, using 12 indicators (the global MPI uses 10), including nutrition, child mortality, maternal health, schooling, cooking fuel, sanitation, drinking water, electricity, housing, assets and bank accounts. NITI Aayog estimated that about 24.8 crore people escaped multidimensional poverty between 2013-14 and 2022-23. It does not use income. Statement 1 is wrong: NITI Aayog publishes it.
+a= Wrong: NITI Aayog publishes it.
+b= Wrong: 1 and 3 are wrong.
+c= Correct: only 2.
+d= Wrong: 1 and 3 are wrong.
 
 Q: Consider the following statements about the Periodic Labour Force Survey (PLFS):
-1. It is conducted by the National Statistics Office.
-2. The "current weekly status" is based on a person's activity during the seven days before the survey.
-3. It is conducted by the Labour Bureau.
+1. It is conducted by the Labour Bureau.
+2. The "current weekly status" is based on a person's activity during the 365 days before the survey.
+3. It is conducted by the National Statistics Office.
 Which of the statements given above is/are correct?
 a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
+b) 2 only
+c) 3 only
 d) 1, 2 and 3
 ANS: c
-EXP: The PLFS, started in 2017, measures the labour force participation rate, worker population ratio and unemployment rate. "Usual status" looks at the major activity over the previous 365 days, while "current weekly status" looks at the reference week. From 2025, the NSO began releasing monthly and quarterly estimates for both rural and urban areas. The Labour Bureau compiles other data, such as Consumer Price Indices for industrial and agricultural workers.
-a= Wrong: 2 is also correct.
-b= Wrong: the NSO conducts the PLFS.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+EXP: The PLFS, started in 2017, measures the labour force participation rate, worker population ratio and unemployment rate. "Usual status" looks at the major activity over the previous 365 days, while "current weekly status" looks at the reference week. From 2025, the NSO began releasing monthly and quarterly estimates for both rural and urban areas. The Labour Bureau compiles other data, such as Consumer Price Indices for industrial and agricultural workers. Statement 2 is wrong: it is based on the last seven days; the "usual status" looks at 365 days.
+a= Wrong: the NSO conducts the PLFS.
+b= Wrong: it is based on the last seven days; the "usual status" looks at 365 days.
+c= Correct: only 3.
+d= Wrong: 1 and 2 are wrong.
 
 Q: The Gini coefficient is a measure of:
 a) income or consumption inequality
@@ -1421,32 +1421,32 @@ d= Wrong: the fiscal deficit is a budget measure.
 
 Q: Consider the following statements about the Atal Pension Yojana (APY):
 1. It is open to Indian citizens between 18 and 40 years of age.
-2. It guarantees a monthly pension of ₹1,000 to ₹5,000 from the age of 60, depending on contributions.
-3. It is administered by the Employees' Provident Fund Organisation (EPFO).
+2. It is administered by the Employees' Provident Fund Organisation (EPFO).
+3. It guarantees a monthly pension of ₹1,000 to ₹5,000 from the age of 60, depending on contributions.
 Which of the statements given above is/are correct?
-a) 1 and 2 only
-b) 2 and 3 only
-c) 1 and 3 only
+a) 1 and 3 only
+b) 3 only
+c) 1 and 2 only
 d) 1, 2 and 3
 ANS: a
-EXP: Statement 3 is wrong: the PFRDA administers it. APY, launched in 2015, targets workers in the unorganised sector. Since October 2022, income taxpayers cannot join. On the subscriber's death, the spouse gets the same pension, and the accumulated corpus is returned to the nominee. Related schemes include the Pradhan Mantri Jeevan Jyoti Bima Yojana (life cover) and the Pradhan Mantri Suraksha Bima Yojana (accident cover).
-a= Correct: 1 and 2 are right.
-b= Wrong: 3 is not right.
-c= Wrong: 3 is not right.
-d= Wrong: 3 is not right.
+EXP: Statement 2 is wrong: the PFRDA administers it. APY, launched in 2015, targets workers in the unorganised sector. Since October 2022, income taxpayers cannot join. On the subscriber's death, the spouse gets the same pension, and the accumulated corpus is returned to the nominee. Related schemes include the Pradhan Mantri Jeevan Jyoti Bima Yojana (life cover) and the Pradhan Mantri Suraksha Bima Yojana (accident cover).
+a= Correct: only 1 and 3.
+b= Wrong: 1 is also right.
+c= Wrong: 2 is wrong.
+d= Wrong: 2 is wrong.
 
 Q: Consider the following statements about the Unified Pension Scheme (UPS):
-1. It came into effect on 1 April 2025.
-2. It offers an assured pension of 50% of the average basic pay of the last 12 months for employees with at least 25 years of service.
+1. It offers no assured pension, as the amount depends only on the market.
+2. It came into effect on 1 April 2025.
 3. It is compulsory for all private sector employees.
 Which of the statements given above is/are correct?
 a) 1 only
-b) 2 and 3 only
-c) 1 and 2 only
+b) 1 and 3 only
+c) 2 only
 d) 1, 2 and 3
 ANS: c
-EXP: UPS is an option for central government employees covered by the National Pension System. It provides an assured pension (proportionate for service between 10 and 25 years, with a minimum of ₹10,000 a month after 10 years), a family pension of 60% and a lump sum at retirement. It does not apply to private sector employees. It was introduced as a middle path between the old defined-benefit pension and the market-linked NPS.
-a= Wrong: 2 is also correct.
-b= Wrong: it is not for private sector employees.
-c= Correct: 1 and 2.
-d= Wrong: 3 is false.
+EXP: UPS is an option for central government employees covered by the National Pension System. It provides an assured pension (proportionate for service between 10 and 25 years, with a minimum of ₹10,000 a month after 10 years), a family pension of 60% and a lump sum at retirement. It does not apply to private sector employees. It was introduced as a middle path between the old defined-benefit pension and the market-linked NPS. Statement 1 is wrong: it assures 50% of the average basic pay of the last 12 months after 25 years of service.
+a= Wrong: it assures 50% of the average basic pay of the last 12 months after 25 years of service.
+b= Wrong: 1 and 3 are wrong.
+c= Correct: only 2.
+d= Wrong: 1 and 3 are wrong.
