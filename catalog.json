@@ -1,6 +1,6 @@
 {
- "total": 7963,
- "hindi": 7963,
+ "total": 8063,
+ "hindi": 8063,
  "folders": [
   {
    "folder": "other-questions",
@@ -6828,6 +6828,143 @@
       ]
      ],
      "file": "mock-tests/mock-14.html"
+    },
+    {
+     "id": "mock-15",
+     "title": "GS Mock 15: full-length paper, exam level",
+     "title_hi": "GS मॉक 15: पूर्ण-लंबाई प्रश्नपत्र, परीक्षा स्तर",
+     "desc": "100 new questions in 2 hours, written to come closer to the difficulty of the real GS Paper I: close options, exact facts and more reasoning.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जो असली सामान्य अध्ययन I की कठिनाई के और पास रखे गए हैं: मिलते-जुलते विकल्प, सटीक तथ्य और ज़्यादा तर्क।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "India",
+       6
+      ],
+      [
+       "The Earth and its air",
+       5
+      ],
+      [
+       "Computers and space",
+       5
+      ],
+      [
+       "Health and biology",
+       5
+      ],
+      [
+       "Courts and rights",
+       5
+      ],
+      [
+       "Growth, incomes and spending",
+       4
+      ],
+      [
+       "Freedom struggle",
+       4
+      ],
+      [
+       "Money, prices and rates",
+       4
+      ],
+      [
+       "Parliament and executive",
+       4
+      ],
+      [
+       "Art forms and scripts",
+       4
+      ],
+      [
+       "Physics and materials",
+       4
+      ],
+      [
+       "Industry, labour and transport",
+       4
+      ],
+      [
+       "Wildlife",
+       4
+      ],
+      [
+       "Company rule",
+       3
+      ],
+      [
+       "Ancient India",
+       3
+      ],
+      [
+       "Pollution and rules",
+       3
+      ],
+      [
+       "Laws and agreements",
+       3
+      ],
+      [
+       "Language, information and services",
+       3
+      ],
+      [
+       "Union, States and local bodies",
+       3
+      ],
+      [
+       "Food and the old",
+       2
+      ],
+      [
+       "Ecology",
+       2
+      ],
+      [
+       "World bodies",
+       2
+      ],
+      [
+       "Public finance",
+       2
+      ],
+      [
+       "Reports and Indian achievements",
+       2
+      ],
+      [
+       "Places and people",
+       2
+      ],
+      [
+       "Neighbours and groups",
+       2
+      ],
+      [
+       "Sports and science",
+       2
+      ],
+      [
+       "Banks, markets and payments",
+       2
+      ],
+      [
+       "The world",
+       2
+      ],
+      [
+       "Laws and forces",
+       2
+      ],
+      [
+       "Medieval India",
+       2
+      ]
+     ],
+     "file": "mock-tests/mock-15.html"
     }
    ],
    "months": []

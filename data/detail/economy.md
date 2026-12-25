@@ -1191,7 +1191,7 @@ Fourteen questions. They ask who regulates which fuel, and what a plan or a law 
 
 - **National Rail Plan**: enough capacity by **2030**; railways to carry **45% of freight**.
 - **Kavach**: an **Indian** system that stops a train by itself if the driver misses a signal; made by RDSO with Indian firms; reads **RFID tags on the track**.
-- **Dedicated Freight Corridors**: Eastern (Ludhiana–Sonnagar) and Western (Dadri–Jawaharlal Nehru Port).
+- **Dedicated Freight Corridors**: Eastern (Ludhiana–Sonnagar) and Western (Dadri–Jawaharlal Nehru Port), open over its full length since September 2026.
 - **PM Gati Shakti (2021)**: one digital map so that ministries plan roads, rails and pipes together.
 - **Bharatmala**: roads. **UDAN (2016)**: cheap flights to small airports.
 - **Greenfield airport**: on a **new site**, such as **Donyi Polo** (Itanagar) and **Kushinagar**. **Brownfield**: an old one made bigger, such as Vijayawada.

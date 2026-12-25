@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (GS Mock 15)
+- GS Mock 15 is live, which completes the set of 15: Mocks 13 to 15 are written to come closer to the difficulty of the real paper. The chapters on environment, economy and world affairs have new facts on cheetahs, the freight corridor and the caretaker head of the UN. / GS मॉक 15 लाइव है और 15 का सेट पूरा हुआ: मॉक 13 से 15 असली पेपर की कठिनाई के और पास लिखे गए हैं। पर्यावरण, अर्थव्यवस्था और विश्व के अध्यायों में चीतों, माल गलियारे और संयुक्त राष्ट्र की कार्यवाहक प्रमुख पर नए तथ्य जुड़े हैं।
+
 ### 2026-12-25 (GS Mock 14)
 - GS Mock 14 is live: 100 new questions that come closer to the difficulty of the real paper, in English and Hindi. / GS मॉक 14 लाइव है: 100 नए प्रश्न, जो असली पेपर की कठिनाई के और पास हैं, अंग्रेज़ी और हिन्दी में।
 

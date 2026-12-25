@@ -38,7 +38,7 @@ Six questions. UPSC asks which body sets up a committee, where an agency works, 
 
 **The Secretary-General**
 
-- **Article 97**: the **General Assembly appoints on the Security Council's recommendation**, so the veto applies. António Guterres's second term ends on **31 December 2026**; by 17 December the Council had failed to agree on a successor.
+- **Article 97**: the **General Assembly appoints on the Security Council's recommendation**, so the veto applies. António Guterres's second term ends on **31 December 2026**; the Council could not agree on a successor, so **Catherine Pollard** is caretaker from **1 January to 28 February 2027** (named by the Assembly on 23 December); she cannot be chosen for the full term.
 
 **The General Assembly: committees and observers**
 
