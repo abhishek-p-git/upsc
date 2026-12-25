@@ -1137,7 +1137,7 @@ STUDY_BLOCKS = [
     ('history-ancient-medieval', ['his-6-our-pasts-1', 'his-7-our-pasts-2', 'his-12-themes-indian-history-1',
                                   'his-12-themes-indian-history-2'], ['history-ancient-medieval-01']),
     ('art-culture', ['art-11-introduction-indian-art'], ['art-culture-01', 'art-culture-02']),
-    ('science-tech', ['sci-10-science'], ['science-tech-01']),
+    ('science-tech', ['sci-8-science', 'sci-9-science', 'sci-10-science'], ['science-tech-01']),
     ('security-defence', [], ['security-defence-01']),
     ('society', [], ['society-01']),
     ('ca-revision', [], []),

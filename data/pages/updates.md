@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (Class 9 Science added; all 33 NCERT books ready)
+- Chapter notes and 96 quiz questions for the new Class 9 Science book, *Exploration*, plus useful topics from the older edition. All 33 planned NCERT books are now ready, and both new science books are in the study plan. / कक्षा 9 विज्ञान की नई पुस्तक *अन्वेषण* के अध्यायवार नोट्स और 96 क्विज़ प्रश्न, साथ में पुराने संस्करण के उपयोगी विषय। अब सभी 33 नियोजित NCERT पुस्तकें तैयार हैं, और विज्ञान की दोनों नई पुस्तकें अध्ययन योजना में शामिल हैं।
+
 ### 2026-12-25 (Class 8 Science added)
 - NCERT notes and 79 chapter questions for Class 8 *Science* (*Curiosity*, the 2025 book): 13 chapters and the useful topics of the older book. / कक्षा 8 *विज्ञान* (*जिज्ञासा*, 2025 की पुस्तक) के NCERT नोट्स और 79 अध्याय प्रश्न: 13 अध्याय और पुरानी पुस्तक के उपयोगी विषय।
 

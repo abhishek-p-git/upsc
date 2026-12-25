@@ -68,7 +68,7 @@ Coaching PDFs sometimes carry typing errors or their own answer keys. When a que
 | Geography | Class 11 *Fundamentals of Physical Geography* and *India: Physical Environment* | Class 12 *Fundamentals of Human Geography* and *India: People and Economy*; Classes 6–10 geography |
 | Economy | Class 12 *Introductory Macroeconomics*; Class 11 *Indian Economic Development* | Class 9 and 10 economics |
 | Environment | Class 12 Biology ecology chapters (older editions also have *Environmental Issues*) | Class 11 Chemistry *Environmental Chemistry* in older editions |
-| Science | Classes 8–10 Science | Class 12 Biology chapters on human health, biotechnology and its applications |
+| Science | Class 8 *Curiosity*, Class 9 *Exploration*, Class 10 *Science* | Class 12 Biology chapters on human health, biotechnology and its applications |
 
 - Read the "Read first" column fully, twice. Then revise with the [NCERT chapter-wise notes](ncert/index.html), or make your own one-page summaries.
 - An atlas is not optional for geography: locate every place you read about.
