@@ -64,7 +64,7 @@
   }
   function wireLang(root) {
     (root || document).querySelectorAll('.langbar button').forEach(function (b) {
-      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); refresh(); };
+      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); var c = document.body.classList; c.remove('lang-en', 'lang-hi', 'lang-both'); c.add('lang-' + LANG); refresh(); };
     });
   }
   function crumb() {

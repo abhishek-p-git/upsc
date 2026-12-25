@@ -10,6 +10,10 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-26 (chapter quizzes and menu)
+- In 58 NCERT chapter quizzes one letter was the right answer half the time or more, which made guessing easy. The options of 108 questions were moved; the questions and facts are the same. / NCERT के 58 अध्याय-क्विज़ में आधे या उससे अधिक प्रश्नों का उत्तर एक ही अक्षर था, जिससे अनुमान लगाना आसान था। 108 प्रश्नों के विकल्पों का क्रम बदला गया; प्रश्न और तथ्य वही हैं।
+- On test pages the menu now changes language at once when you switch. / टेस्ट पृष्ठों पर भाषा बदलते ही मेनू भी तुरंत बदल जाता है।
+
 ### 2026-12-26
 - Added CA live set for 23–25 Dec 2026 (30 questions) and its news digest. / 23–25 दिसंबर 2026 का CA लाइव सेट (30 प्रश्न) और समाचार सार जोड़ा।
 
