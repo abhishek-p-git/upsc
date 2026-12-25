@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-26 (Security & Defence Test 02)
+- Security & Defence has a second test: 50 new questions in the style of the 2026 paper, on every chapter of the notes. It has real-life cases, findings and what follows from them, and matching lists. The study plan gives it after the first test. / सुरक्षा और रक्षा का दूसरा टेस्ट जुड़ा: 2026 के प्रश्नपत्र के ढंग के 50 नए प्रश्न, नोट्स के हर अध्याय पर। इसमें असल जीवन की स्थितियाँ, निष्कर्ष और उनसे निकलने वाले कदम, और मिलान सूचियाँ हैं। अध्ययन योजना में यह पहले टेस्ट के बाद आता है।
+
 ### 2026-12-26 (GS Mock 17)
 - GS Mock 17 is live: 100 new questions on the UPSC blueprint, in English and Hindi. / GS मॉक 17 लाइव है: UPSC के ढाँचे पर 100 नए प्रश्न, अंग्रेज़ी और हिन्दी में।
 

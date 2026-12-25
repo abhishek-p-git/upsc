@@ -1,6 +1,6 @@
 {
- "total": 8608,
- "hindi": 8608,
+ "total": 8658,
+ "hindi": 8658,
  "folders": [
   {
    "folder": "other-questions",
@@ -728,6 +728,63 @@
       ]
      ],
      "file": "other-questions/security-defence-01.html"
+    },
+    {
+     "id": "security-defence-02",
+     "title": "Security & Defence Test 02: Cases, Findings and Matching Lists",
+     "title_hi": "सुरक्षा और रक्षा टेस्ट 02: स्थितियाँ, निष्कर्ष और मिलान सूचियाँ",
+     "desc": "50 new questions in the style of the 2026 paper on every chapter: who decides, corps and commands, buying weapons, exercises, wars, borders, accords, security laws, cyber attacks, INTERPOL notices, dirty money and disasters.",
+     "desc_hi": "हर अध्याय पर 2026 के प्रश्नपत्र के ढंग के 50 नए प्रश्न: निर्णय कौन लेता है, कोर और कमान, हथियारों की ख़रीद, अभ्यास, युद्ध, सीमाएँ, समझौते, सुरक्षा के क़ानून, साइबर हमले, इंटरपोल के नोटिस, काला धन और आपदाएँ।",
+     "n": 50,
+     "n_hi": 50,
+     "subject": "Security & Defence",
+     "topics": [
+      [
+       "Borders and forces",
+       6
+      ],
+      [
+       "Security laws",
+       6
+      ],
+      [
+       "Who runs defence",
+       5
+      ],
+      [
+       "Making and buying weapons",
+       5
+      ],
+      [
+       "Disasters",
+       5
+      ],
+      [
+       "Army, Navy and Air Force",
+       4
+      ],
+      [
+       "Wars and operations",
+       4
+      ],
+      [
+       "Threats inside the country",
+       4
+      ],
+      [
+       "Cyber security",
+       4
+      ],
+      [
+       "Crime across borders",
+       4
+      ],
+      [
+       "Exercises and the ocean",
+       3
+      ]
+     ],
+     "file": "other-questions/security-defence-02.html"
     },
     {
      "id": "society-01",

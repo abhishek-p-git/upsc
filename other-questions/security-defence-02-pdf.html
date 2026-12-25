@@ -1,0 +1,930 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Security &amp; Defence Test 02: Cases, Findings and Matching Lists (answers)</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html" class=on aria-current=page><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page sheet-a" data-test="security-defence-02"><div class="crumb noprint"><a href="index.html"><span class="l-en">Back</span><span class="l-hi">वापस</span></a></div><h1><span class="l-en">Security &amp; Defence Test 02: Cases, Findings and Matching Lists</span><span class="l-hi sub">सुरक्षा और रक्षा टेस्ट 02: स्थितियाँ, निष्कर्ष और मिलान सूचियाँ</span></h1><p class="lede"><span class="l-en">Answer sheet with explanations: 50 questions, +2 for a correct answer, −0.67 for a wrong one. ✓ marks the right option; every option has a note on why it is right or wrong.</span><span class="l-hi sub">व्याख्या सहित उत्तर पत्रक: 50 प्रश्न, सही उत्तर पर +2, ग़लत पर −0.67। ✓ सही विकल्प दिखाता है; हर विकल्प के साथ नोट है कि वह सही या ग़लत क्यों है।</span></p><p id="yours" class="yours" hidden></p><div class="row noprint" style="margin-bottom:16px"><button class="btn pri" onclick="window.print()"><span class="l-en">Download PDF (Print → Save as PDF)</span><span class="l-hi">PDF डाउनलोड (प्रिंट → PDF के रूप में सहेजें)</span></button><a class="btn" href="security-defence-02.html"><span class="l-en">Take the test</span><span class="l-hi">टेस्ट दें</span></a></div><p class="sub noprint"><span class="l-en">Tip: choose EN, हिन्दी or EN + हिं at the top before saving; the PDF follows the language you see.</span><span class="l-hi sub">सुझाव: सहेजने से पहले ऊपर EN, हिन्दी या EN + हिं चुनें; PDF उसी भाषा में बनेगा जो आप देख रहे हैं।</span></p><article class="aq" data-q="security-defence-02-001" data-a="0"><div class="aq-h"><b>1.</b> <span class="tp"><span class="l-en">Who runs defence</span><span class="l-hi sub">रक्षा कौन चलाता है</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the post of Chief of Defence Staff:
+1. The idea of the post goes back to the review after the Kargil war.
+2. The holder has a rank above that of the chiefs of the three services.
+3. The holder leads the National Security Council.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ के पद के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. इस पद का विचार कारगिल युद्ध के बाद की समीक्षा तक जाता है।
+2. इस पद पर बैठे अधिकारी की रैंक तीनों सेना प्रमुखों से ऊपर होती है।
+3. इस पद पर बैठे अधिकारी राष्ट्रीय सुरक्षा परिषद की अध्यक्षता करते हैं।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Correct: 1.</span><span class="l-hi sub">सही: 1।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 2 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 2 सही नहीं है, जबकि 1 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: 2 and 3 are not correct.</span><span class="l-hi sub">गलत: 2 और 3 सही नहीं हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: the Kargil Review Committee and the ministers&#x27; group of 2001 spoke of it.
+Statement 2 is wrong: all four have the same rank of four stars.
+Statement 3 is wrong: the Prime Minister leads the Council.</div><div class="l-hi sub">कथन 1 सही है: कारगिल समीक्षा समिति और 2001 के मंत्री समूह ने इसकी बात की।
+कथन 2 गलत है: चारों की रैंक एक ही है, चार सितारे।
+कथन 3 गलत है: परिषद की अध्यक्षता प्रधानमंत्री करते हैं।</div></div></article><article class="aq" data-q="security-defence-02-002" data-a="3"><div class="aq-h"><b>2.</b> <span class="tp"><span class="l-en">Who runs defence</span><span class="l-hi sub">रक्षा कौन चलाता है</span></span><span class="ya"></span></div><div class="qtext l-en">A Captain of the Navy, a Captain of the Army and a Flight Lieutenant of the Air Force meet. Which one of the following is correct about their ranks?</div><div class="qtext l-hi sub">नौसेना के एक कैप्टन, थलसेना के एक कैप्टन और वायुसेना के एक फ़्लाइट लेफ़्टिनेंट मिलते हैं। उनकी रैंक के बारे में निम्नलिखित में से कौन-सा सही है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">All three are equal.</span><span class="l-hi sub">तीनों बराबर हैं।</span><div class="nt"><span class="l-en">Wrong: only the Army Captain and the Flight Lieutenant are equal.</span><span class="l-hi sub">गलत: केवल थलसेना के कैप्टन और फ़्लाइट लेफ़्टिनेंट बराबर हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">The Captain of the Army is the most senior.</span><span class="l-hi sub">थलसेना के कैप्टन सबसे वरिष्ठ हैं।</span><div class="nt"><span class="l-en">Wrong: this rank is three steps below that of a naval Captain.</span><span class="l-hi sub">गलत: यह रैंक नौसेना के कैप्टन से तीन सीढ़ी नीचे है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">The Flight Lieutenant is the most senior.</span><span class="l-hi sub">फ़्लाइट लेफ़्टिनेंट सबसे वरिष्ठ हैं।</span><div class="nt"><span class="l-en">Wrong: this rank is equal to an Army Captain.</span><span class="l-hi sub">गलत: यह रैंक थलसेना के कैप्टन के बराबर है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">The Captain of the Navy is the most senior, and the other two are equal.</span><span class="l-hi sub">नौसेना के कैप्टन सबसे वरिष्ठ हैं, और बाकी दोनों बराबर हैं।</span><div class="nt"><span class="l-en">Correct: a naval Captain is equal to a Colonel.</span><span class="l-hi sub">सही: नौसेना का कैप्टन कर्नल के बराबर होता है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">The word &quot;Captain&quot; means two different ranks. A Captain of the Navy is equal to a Colonel of the Army and a Group Captain of the Air Force. A Captain of the Army is equal to a Lieutenant of the Navy and a Flight Lieutenant of the Air Force.</div><div class="l-hi sub">&quot;कैप्टन&quot; शब्द दो अलग रैंक के लिए आता है। नौसेना का कैप्टन थलसेना के कर्नल और वायुसेना के ग्रुप कैप्टन के बराबर है। थलसेना का कैप्टन नौसेना के लेफ़्टिनेंट और वायुसेना के फ़्लाइट लेफ़्टिनेंट के बराबर है।</div></div></article><article class="aq" data-q="security-defence-02-003" data-a="3"><div class="aq-h"><b>3.</b> <span class="tp"><span class="l-en">Who runs defence</span><span class="l-hi sub">रक्षा कौन चलाता है</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the bodies that take decisions on defence:
+1. The Defence Acquisition Council is led by the Chief of Defence Staff.
+2. The Cabinet Committee on Security is led by the Prime Minister.
+3. The President is the Supreme Commander of the armed forces.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">रक्षा पर निर्णय लेने वाले निकायों के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. रक्षा अधिग्रहण परिषद की अध्यक्षता चीफ़ ऑफ़ डिफ़ेंस स्टाफ़ करते हैं।
+2. सुरक्षा संबंधी मंत्रिमंडलीय समिति की अध्यक्षता प्रधानमंत्री करते हैं।
+3. राष्ट्रपति सशस्त्र बलों के सर्वोच्च कमांडर हैं।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 1 is not correct, but 2 and 3 are correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है, जबकि 2 और 3 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: 1 is not correct, but 3 is correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है, जबकि 3 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 1 is not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है, जबकि 2 सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Correct: 2 and 3.</span><span class="l-hi sub">सही: 2 और 3।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">Statement 1 is wrong: the Defence Minister leads it.
+Statement 2 is correct: the Defence, Home, External Affairs and Finance Ministers are in it.
+Statement 3 is correct: Article 53 says so.</div><div class="l-hi sub">कथन 1 गलत है: इसकी अध्यक्षता रक्षा मंत्री करते हैं।
+कथन 2 सही है: इसमें रक्षा, गृह, विदेश और वित्त मंत्री होते हैं।
+कथन 3 सही है: यह अनुच्छेद 53 में है।</div></div></article><article class="aq" data-q="security-defence-02-004" data-a="3"><div class="aq-h"><b>4.</b> <span class="tp"><span class="l-en">Who runs defence</span><span class="l-hi sub">रक्षा कौन चलाता है</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about units with members of all three services:
+1. The Andaman and Nicobar Command was the first of them.
+2. The Strategic Forces Command looks after nuclear weapons.
+3. A law of 2023 lets the head of a joint body discipline the staff of all three services.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">तीनों सेनाओं के सदस्यों वाली इकाइयों के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. अंडमान और निकोबार कमान इनमें पहली थी।
+2. सामरिक बल कमान परमाणु हथियारों की देखरेख करती है।
+3. 2023 का एक क़ानून संयुक्त निकाय के प्रमुख को तीनों सेनाओं के कर्मियों पर अनुशासन की शक्ति देता है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 2 and 3 are also correct.</span><span class="l-hi sub">गलत: 2 और 3 भी सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 1 and 3 are also correct.</span><span class="l-hi sub">गलत: 1 और 3 भी सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 1 and 2 are also correct.</span><span class="l-hi sub">गलत: 1 और 2 भी सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Correct: 1, 2 and 3.</span><span class="l-hi sub">सही: 1, 2 और 3।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: it was set up in 2001.
+Statement 2 is correct: it was set up in 2003.
+Statement 3 is correct: before it, each service used only its own Act.</div><div class="l-hi sub">कथन 1 सही है: यह 2001 में बनी।
+कथन 2 सही है: यह 2003 में बनी।
+कथन 3 सही है: इससे पहले हर सेना केवल अपना अधिनियम लगाती थी।</div></div></article><article class="aq" data-q="security-defence-02-005" data-a="1"><div class="aq-h"><b>5.</b> <span class="tp"><span class="l-en">Who runs defence</span><span class="l-hi sub">रक्षा कौन चलाता है</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about women in the armed forces:
+1. The Supreme Court upheld permanent commission for women officers of the Army in 2020.
+2. The first women cadets passed out of the National Defence Academy in May 2025.
+3. Women are not allowed to fly fighter aircraft.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">सशस्त्र बलों में महिलाओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. सर्वोच्च न्यायालय ने 2020 में थलसेना की महिला अधिकारियों के स्थायी कमीशन को सही ठहराया।
+2. राष्ट्रीय रक्षा अकादमी से महिला कैडेटों का पहला दल मई 2025 में निकला।
+3. महिलाओं को लड़ाकू विमान उड़ाने की अनुमति नहीं है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 and 2 are correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 और 2 सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: 1 and 2.</span><span class="l-hi sub">सही: 1 और 2।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 2 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: they can now serve till they retire.
+Statement 2 is correct: they had joined in 2022.
+Statement 3 is wrong: they have flown them since 2016.</div><div class="l-hi sub">कथन 1 सही है: अब वे सेवानिवृत्ति तक सेवा कर सकती हैं।
+कथन 2 सही है: वे 2022 में आई थीं।
+कथन 3 गलत है: वे 2016 से उन्हें उड़ा रही हैं।</div></div></article><article class="aq" data-q="security-defence-02-006" data-a="2"><div class="aq-h"><b>6.</b> <span class="tp"><span class="l-en">Army, Navy and Air Force</span><span class="l-hi sub">थलसेना, नौसेना और वायुसेना</span></span><span class="ya"></span></div><div class="qtext l-en">Match List I with List II and select the correct answer using the code given below the Lists:
+List I (Command of the Air Force)
+A. Western
+B. Southern
+C. Training
+D. Maintenance
+List II (Headquarters)
+1. Nagpur
+2. Bengaluru
+3. Delhi
+4. Thiruvananthapuram</div><div class="qtext l-hi sub">सूची I को सूची II से सुमेलित कीजिए और सूचियों के नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:
+सूची I (वायुसेना की कमान)
+A. पश्चिमी
+B. दक्षिणी
+C. प्रशिक्षण
+D. अनुरक्षण
+सूची II (मुख्यालय)
+1. नागपुर
+2. बेंगलुरु
+3. दिल्ली
+4. तिरुवनंतपुरम</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">A-3, B-4, C-1, D-2</span><span class="l-hi sub">A-3, B-4, C-1, D-2</span><div class="nt"><span class="l-en">Wrong: C and D are matched wrongly.</span><span class="l-hi sub">गलत: C और D का मिलान गलत है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">A-4, B-2, C-3, D-1</span><span class="l-hi sub">A-4, B-2, C-3, D-1</span><div class="nt"><span class="l-en">Wrong: A, B and C are matched wrongly.</span><span class="l-hi sub">गलत: A, B और C का मिलान गलत है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">A-3, B-4, C-2, D-1</span><span class="l-hi sub">A-3, B-4, C-2, D-1</span><div class="nt"><span class="l-en">Correct: all four are matched correctly.</span><span class="l-hi sub">सही: चारों का मिलान सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">A-2, B-4, C-3, D-1</span><span class="l-hi sub">A-2, B-4, C-3, D-1</span><div class="nt"><span class="l-en">Wrong: A and C are matched wrongly.</span><span class="l-hi sub">गलत: A और C का मिलान गलत है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">A-3: it is the largest of the seven.
+B-4: it looks towards the Indian Ocean.
+C-2: the Air Force academies come under it.
+D-1: it repairs aircraft and keeps stores.</div><div class="l-hi sub">A-3: यह सातों में सबसे बड़ी है।
+B-4: इसकी नज़र हिंद महासागर पर रहती है।
+C-2: वायुसेना की अकादमियाँ इसके अंतर्गत हैं।
+D-1: यह विमानों की मरम्मत करती है और भंडार रखती है।</div></div></article><article class="aq" data-q="security-defence-02-007" data-a="0"><div class="aq-h"><b>7.</b> <span class="tp"><span class="l-en">Army, Navy and Air Force</span><span class="l-hi sub">थलसेना, नौसेना और वायुसेना</span></span><span class="ya"></span></div><div class="qtext l-en">Which of the following pairs of a command and its headquarters are correct?
+1. Eastern Command of the Navy: Visakhapatnam
+2. Eastern Command of the Air Force: Kolkata
+3. South Western Command of the Army: Jaipur
+4. Central Command of the Army: Prayagraj
+Select the correct answer using the code given below:</div><div class="qtext l-hi sub">कमान और उसके मुख्यालय के निम्नलिखित में से कौन-से जोड़े सही हैं?
+1. नौसेना की पूर्वी कमान: विशाखापत्तनम
+2. वायुसेना की पूर्वी कमान: कोलकाता
+3. थलसेना की दक्षिण पश्चिमी कमान: जयपुर
+4. थलसेना की मध्य कमान: प्रयागराज
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: 1 and 3.</span><span class="l-hi sub">सही: 1 और 3।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">3 and 4 only</span><span class="l-hi sub">केवल 3 और 4</span><div class="nt"><span class="l-en">Wrong: 4 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 4 सही नहीं है, जबकि 1 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1, 2 and 4 only</span><span class="l-hi sub">केवल 1, 2 और 4</span><div class="nt"><span class="l-en">Wrong: 2 and 4 are not correct, but 3 is correct.</span><span class="l-hi sub">गलत: 2 और 4 सही नहीं हैं, जबकि 3 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2, 3 and 4 only</span><span class="l-hi sub">केवल 2, 3 और 4</span><div class="nt"><span class="l-en">Wrong: 2 and 4 are not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 2 और 4 सही नहीं हैं, जबकि 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">1 is correct: the Western is at Mumbai and the Southern at Kochi.
+2 is wrong: it is at <em>Shillong</em>; the Eastern Command of the <em>Army</em> is at Kolkata.
+3 is correct: it is the newest of the commands in the field.
+4 is wrong: it is at <em>Lucknow</em>; the Central Command of the <em>Air Force</em> is at Prayagraj.</div><div class="l-hi sub">1 सही है: पश्चिमी कमान मुंबई में और दक्षिणी कोच्चि में है।
+2 गलत है: यह <em>शिलांग</em> में है; <em>थलसेना</em> की पूर्वी कमान कोलकाता में है।
+3 सही है: मैदान की कमानों में यह सबसे नई है।
+4 गलत है: यह <em>लखनऊ</em> में है; <em>वायुसेना</em> की मध्य कमान प्रयागराज में है।</div></div></article><article class="aq" data-q="security-defence-02-008" data-a="1"><div class="aq-h"><b>8.</b> <span class="tp"><span class="l-en">Army, Navy and Air Force</span><span class="l-hi sub">थलसेना, नौसेना और वायुसेना</span></span><span class="ya"></span></div><div class="qtext l-en">A soldier shows the highest courage in peacetime, while saving people from terrorists in a city. Which is the highest award that can be given for it?</div><div class="qtext l-hi sub">एक सैनिक शांतिकाल में, एक नगर में लोगों को आतंकवादियों से बचाते हुए सबसे ऊँचा साहस दिखाता है। इसके लिए कौन-सा सर्वोच्च पुरस्कार दिया जा सकता है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Param Vir Chakra</span><span class="l-hi sub">परमवीर चक्र</span><div class="nt"><span class="l-en">Wrong: it is for courage in the face of the enemy.</span><span class="l-hi sub">गलत: यह शत्रु के सामने साहस के लिए है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">Ashoka Chakra</span><span class="l-hi sub">अशोक चक्र</span><div class="nt"><span class="l-en">Correct: it is the highest award of peacetime.</span><span class="l-hi sub">सही: यह शांतिकाल का सर्वोच्च पुरस्कार है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Vir Chakra</span><span class="l-hi sub">वीर चक्र</span><div class="nt"><span class="l-en">Wrong: it is the third award for war.</span><span class="l-hi sub">गलत: यह युद्ध का तीसरा पुरस्कार है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Shaurya Chakra</span><span class="l-hi sub">शौर्य चक्र</span><div class="nt"><span class="l-en">Wrong: it is the third award for peacetime.</span><span class="l-hi sub">गलत: यह शांतिकाल का तीसरा पुरस्कार है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">There are two rows of bravery awards. The Param Vir, Maha Vir and Vir Chakra are for courage in the face of the enemy. The Ashoka, Kirti and Shaurya Chakra are for courage away from the battlefield.</div><div class="l-hi sub">वीरता पुरस्कारों की दो कतारें हैं। परमवीर, महावीर और वीर चक्र शत्रु के सामने साहस के लिए हैं। अशोक, कीर्ति और शौर्य चक्र युद्धभूमि से अलग साहस के लिए हैं।</div></div></article><article class="aq" data-q="security-defence-02-009" data-a="2"><div class="aq-h"><b>9.</b> <span class="tp"><span class="l-en">Army, Navy and Air Force</span><span class="l-hi sub">थलसेना, नौसेना और वायुसेना</span></span><span class="ya"></span></div><div class="qtext l-en">Match List I with List II and select the correct answer using the code given below the Lists:
+List I (Day)
+A. Army Day, 15 January
+B. Navy Day, 4 December
+C. 26 July
+D. 16 December
+List II (What it recalls)
+1. The heights of Kargil were won back
+2. K.M. Cariappa took charge of the Army
+3. The attack on Karachi
+4. Pakistan&#x27;s forces gave up at Dhaka</div><div class="qtext l-hi sub">सूची I को सूची II से सुमेलित कीजिए और सूचियों के नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:
+सूची I (दिन)
+A. थलसेना दिवस, 15 जनवरी
+B. नौसेना दिवस, 4 दिसंबर
+C. 26 जुलाई
+D. 16 दिसंबर
+सूची II (किसकी याद में)
+1. कारगिल की चोटियाँ वापस जीती गईं
+2. के.एम. करिअप्पा ने थलसेना की कमान सँभाली
+3. कराची पर हमला
+4. ढाका में पाकिस्तान की सेना ने आत्मसमर्पण किया</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">A-4, B-3, C-1, D-2</span><span class="l-hi sub">A-4, B-3, C-1, D-2</span><div class="nt"><span class="l-en">Wrong: A and D are matched wrongly.</span><span class="l-hi sub">गलत: A और D का मिलान गलत है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">A-3, B-2, C-1, D-4</span><span class="l-hi sub">A-3, B-2, C-1, D-4</span><div class="nt"><span class="l-en">Wrong: A and B are matched wrongly.</span><span class="l-hi sub">गलत: A और B का मिलान गलत है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">A-2, B-3, C-1, D-4</span><span class="l-hi sub">A-2, B-3, C-1, D-4</span><div class="nt"><span class="l-en">Correct: all four are matched correctly.</span><span class="l-hi sub">सही: चारों का मिलान सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">A-4, B-3, C-2, D-1</span><span class="l-hi sub">A-4, B-3, C-2, D-1</span><div class="nt"><span class="l-en">Wrong: A, C and D are matched wrongly.</span><span class="l-hi sub">गलत: A, C और D का मिलान गलत है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">A-2: this was in 1949.
+B-3: this was in 1971.
+C-1: this was in 1999.
+D-4: this was in 1971.</div><div class="l-hi sub">A-2: यह 1949 में हुआ।
+B-3: यह 1971 में हुआ।
+C-1: यह 1999 में हुआ।
+D-4: यह 1971 में हुआ।</div></div></article><article class="aq" data-q="security-defence-02-010" data-a="2"><div class="aq-h"><b>10.</b> <span class="tp"><span class="l-en">Making and buying weapons</span><span class="l-hi sub">हथियार बनाना और ख़रीदना</span></span><span class="ya"></span></div><div class="qtext l-en">The government puts a certain gun on a &quot;positive indigenisation list&quot; with the date of December 2027. What follows?</div><div class="qtext l-hi sub">सरकार एक तोप को दिसंबर 2027 की तारीख़ के साथ &quot;सकारात्मक स्वदेशीकरण सूची&quot; में रखती है। इसका क्या परिणाम है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">After that date, India may not sell it to other countries.</span><span class="l-hi sub">उस तारीख़ के बाद भारत इसे दूसरे देशों को नहीं बेच सकता।</span><div class="nt"><span class="l-en">Wrong: the lists are about imports, not exports.</span><span class="l-hi sub">गलत: सूचियाँ आयात के बारे में हैं, निर्यात के नहीं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">After that date, only companies of the government may make it.</span><span class="l-hi sub">उस तारीख़ के बाद इसे केवल सरकारी कंपनियाँ बना सकती हैं।</span><div class="nt"><span class="l-en">Wrong: private companies can make it too.</span><span class="l-hi sub">गलत: निजी कंपनियाँ भी इसे बना सकती हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">After that date, the services must buy it from makers in India.</span><span class="l-hi sub">उस तारीख़ के बाद सेनाओं को इसे भारत के निर्माताओं से ख़रीदना होगा।</span><div class="nt"><span class="l-en">Correct: this is the purpose of the lists.</span><span class="l-hi sub">सही: सूचियों का यही उद्देश्य है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">After that date, the gun goes out of service.</span><span class="l-hi sub">उस तारीख़ के बाद यह तोप सेवा से हट जाती है।</span><div class="nt"><span class="l-en">Wrong: the list does not retire any weapon.</span><span class="l-hi sub">गलत: सूची किसी हथियार को सेवा से नहीं हटाती।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">After the date on the list, the services must get the item from makers in India and cannot import it. The date gives companies time to get ready. The list says nothing about selling abroad.</div><div class="l-hi sub">सूची की तारीख़ के बाद सेनाओं को वह वस्तु भारत के निर्माताओं से लेनी होती है और वे उसका आयात नहीं कर सकतीं। तारीख़ से कंपनियों को तैयारी का समय मिलता है। सूची विदेश में बिक्री के बारे में कुछ नहीं कहती।</div></div></article><article class="aq" data-q="security-defence-02-011" data-a="3"><div class="aq-h"><b>11.</b> <span class="tp"><span class="l-en">Making and buying weapons</span><span class="l-hi sub">हथियार बनाना और ख़रीदना</span></span><span class="ya"></span></div><div class="qtext l-en">Which of the following are true of Mission Sudarshan Chakra?
+1. It joins ways to find an attack with ways to stop it.
+2. It is planned to cover public places as well as military ones.
+3. It is the name of a treaty with Russia.
+Select the correct answer using the code given below:</div><div class="qtext l-hi sub">मिशन सुदर्शन चक्र के बारे में निम्नलिखित में से क्या सही है?
+1. यह हमले का पता लगाने और उसे रोकने के साधनों को जोड़ता है।
+2. इसमें सैन्य स्थानों के साथ सार्वजनिक स्थानों को भी बचाने की योजना है।
+3. यह रूस के साथ एक संधि का नाम है।
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 2 is also correct.</span><span class="l-hi sub">गलत: 2 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 1 is also correct.</span><span class="l-hi sub">गलत: 1 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 and 2 are correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 और 2 सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: 1 and 2.</span><span class="l-hi sub">सही: 1 और 2।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">1 is correct: drones, aircraft and missiles are its targets.
+2 is correct: the aim is to do so by 2035.
+3 is wrong: it is an Indian mission; the Russian S-400 in Indian service has the same name.</div><div class="l-hi sub">1 सही है: ड्रोन, विमान और मिसाइलें इसके निशाने हैं।
+2 सही है: लक्ष्य 2035 तक का है।
+3 गलत है: यह भारतीय मिशन है; भारत की सेवा में रूसी S-400 का नाम भी यही है।</div></div></article><article class="aq" data-q="security-defence-02-012" data-a="3"><div class="aq-h"><b>12.</b> <span class="tp"><span class="l-en">Making and buying weapons</span><span class="l-hi sub">हथियार बनाना और ख़रीदना</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about foreign money in Indian companies that make weapons:
+1. No foreign money is allowed.
+2. Up to 74% can come without asking the government first.
+3. More than 74% needs approval.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">हथियार बनाने वाली भारतीय कंपनियों में विदेशी पैसे के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. विदेशी पैसे की अनुमति बिल्कुल नहीं है।
+2. 74% तक पैसा सरकार से पहले पूछे बिना आ सकता है।
+3. 74% से ज़्यादा के लिए मंज़ूरी चाहिए।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 1 is not correct, but 2 and 3 are correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है, जबकि 2 और 3 सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 3 is also correct.</span><span class="l-hi sub">गलत: 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 1 is not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है, जबकि 2 सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Correct: 2 and 3.</span><span class="l-hi sub">सही: 2 और 3।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">Statement 1 is wrong: it has been allowed for many years.
+Statement 2 is correct: this is called the automatic route.
+Statement 3 is correct: it can go up to 100%.</div><div class="l-hi sub">कथन 1 गलत है: इसकी अनुमति कई वर्षों से है।
+कथन 2 सही है: इसे स्वचालित मार्ग कहते हैं।
+कथन 3 सही है: यह 100% तक जा सकता है।</div></div></article><article class="aq" data-q="security-defence-02-013" data-a="0"><div class="aq-h"><b>13.</b> <span class="tp"><span class="l-en">Making and buying weapons</span><span class="l-hi sub">हथियार बनाना और ख़रीदना</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the old Ordnance Factory Board:
+1. It was split into seven companies in 2021.
+2. The seven companies were sold to private owners.
+3. Its work was given to DRDO.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">पुराने आयुध निर्माणी बोर्ड के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. 2021 में इसे सात कंपनियों में बाँट दिया गया।
+2. सातों कंपनियाँ निजी मालिकों को बेच दी गईं।
+3. इसका काम DRDO को दे दिया गया।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Correct: 1.</span><span class="l-hi sub">सही: 1।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: 2 is not correct.</span><span class="l-hi sub">गलत: 2 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 2 and 3 are not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 2 और 3 सही नहीं हैं, जबकि 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: they make guns, tanks and ammunition.
+Statement 2 is wrong: the government owns all seven.
+Statement 3 is wrong: DRDO does research and design.</div><div class="l-hi sub">कथन 1 सही है: वे तोपें, टैंक और गोला-बारूद बनाती हैं।
+कथन 2 गलत है: सातों की मालिक सरकार है।
+कथन 3 गलत है: DRDO अनुसंधान और डिज़ाइन करता है।</div></div></article><article class="aq" data-q="security-defence-02-014" data-a="0"><div class="aq-h"><b>14.</b> <span class="tp"><span class="l-en">Making and buying weapons</span><span class="l-hi sub">हथियार बनाना और ख़रीदना</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements:
+Statement I: India has two &quot;defence corridors&quot;, in Uttar Pradesh and Tamil Nadu.
+Statement II: Many makers of parts near each other save time and money.
+Which one of the following is correct in respect of the above statements?</div><div class="qtext l-hi sub">निम्नलिखित कथनों पर विचार कीजिए:
+कथन I: भारत में दो &quot;रक्षा गलियारे&quot; हैं, उत्तर प्रदेश और तमिलनाडु में।
+कथन II: पुर्ज़े बनाने वाले पास-पास हों तो समय और पैसा बचता है।
+उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">Both Statement I and Statement II are correct and Statement II explains Statement I</span><span class="l-hi sub">कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की व्याख्या करता है</span><div class="nt"><span class="l-en">Correct: II explains I.</span><span class="l-hi sub">सही: II, I की व्याख्या करता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Both Statement I and Statement II are correct but Statement II does not explain Statement I</span><span class="l-hi sub">कथन I और कथन II दोनों सही हैं, किन्तु कथन II, कथन I की व्याख्या नहीं करता है</span><div class="nt"><span class="l-en">Wrong: II explains I.</span><span class="l-hi sub">गलत: II, I की व्याख्या करता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Statement I is correct but Statement II is not correct</span><span class="l-hi sub">कथन I सही है, किन्तु कथन II सही नहीं है</span><div class="nt"><span class="l-en">Wrong: II explains I.</span><span class="l-hi sub">गलत: II, I की व्याख्या करता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Statement I is not correct but Statement II is correct</span><span class="l-hi sub">कथन I सही नहीं है, किन्तु कथन II सही है</span><div class="nt"><span class="l-en">Wrong: II explains I.</span><span class="l-hi sub">गलत: II, I की व्याख्या करता है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">Statement I is correct: they were announced in 2018.
+Statement II is correct: this is why the makers are brought together in a corridor.</div><div class="l-hi sub">कथन I सही है: इनकी घोषणा 2018 में हुई।
+कथन II सही है: इसीलिए निर्माताओं को एक गलियारे में लाया जाता है।</div></div></article><article class="aq" data-q="security-defence-02-015" data-a="1"><div class="aq-h"><b>15.</b> <span class="tp"><span class="l-en">Exercises and the ocean</span><span class="l-hi sub">अभ्यास और महासागर</span></span><span class="ya"></span></div><div class="qtext l-en">Match List I with List II and select the correct answer using the code given below the Lists:
+List I (Exercise)
+A. Garuda
+B. Garuda Shakti
+C. Surya Kiran
+D. Nomadic Elephant
+List II (Partner of India)
+1. Indonesia
+2. France
+3. Mongolia
+4. Nepal</div><div class="qtext l-hi sub">सूची I को सूची II से सुमेलित कीजिए और सूचियों के नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:
+सूची I (अभ्यास)
+A. गरुड़
+B. गरुड़ शक्ति
+C. सूर्य किरण
+D. नोमैडिक एलिफ़ेंट
+सूची II (भारत का साझेदार)
+1. इंडोनेशिया
+2. फ़्रांस
+3. मंगोलिया
+4. नेपाल</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">A-3, B-2, C-4, D-1</span><span class="l-hi sub">A-3, B-2, C-4, D-1</span><div class="nt"><span class="l-en">Wrong: A, B and D are matched wrongly.</span><span class="l-hi sub">गलत: A, B और D का मिलान गलत है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">A-2, B-1, C-4, D-3</span><span class="l-hi sub">A-2, B-1, C-4, D-3</span><div class="nt"><span class="l-en">Correct: all four are matched correctly.</span><span class="l-hi sub">सही: चारों का मिलान सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">A-2, B-4, C-3, D-1</span><span class="l-hi sub">A-2, B-4, C-3, D-1</span><div class="nt"><span class="l-en">Wrong: B, C and D are matched wrongly.</span><span class="l-hi sub">गलत: B, C और D का मिलान गलत है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">A-2, B-1, C-3, D-4</span><span class="l-hi sub">A-2, B-1, C-3, D-4</span><div class="nt"><span class="l-en">Wrong: C and D are matched wrongly.</span><span class="l-hi sub">गलत: C और D का मिलान गलत है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">A-2: it is for the air forces.
+B-1: it is for the armies.
+C-4: it is for the armies.
+D-3: it is for the armies.</div><div class="l-hi sub">A-2: यह वायुसेनाओं का अभ्यास है।
+B-1: यह थलसेनाओं का अभ्यास है।
+C-4: यह थलसेनाओं का अभ्यास है।
+D-3: यह थलसेनाओं का अभ्यास है।</div></div></article><article class="aq" data-q="security-defence-02-016" data-a="3"><div class="aq-h"><b>16.</b> <span class="tp"><span class="l-en">Exercises and the ocean</span><span class="l-hi sub">अभ्यास और महासागर</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the Indian Ocean Rim Association:
+1. It is a group of governments, not of navies.
+2. Its office is in Mauritius.
+3. India leads it for 2025–27.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">हिंद महासागर रिम संघ (IORA) के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. यह सरकारों का समूह है, नौसेनाओं का नहीं।
+2. इसका कार्यालय मॉरीशस में है।
+3. 2025–27 के लिए इसकी अध्यक्षता भारत के पास है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 2 and 3 are also correct.</span><span class="l-hi sub">गलत: 2 और 3 भी सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 1 and 3 are also correct.</span><span class="l-hi sub">गलत: 1 और 3 भी सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 1 and 2 are also correct.</span><span class="l-hi sub">गलत: 1 और 2 भी सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Correct: 1, 2 and 3.</span><span class="l-hi sub">सही: 1, 2 और 3।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: the group of navies is the Indian Ocean Naval Symposium.
+Statement 2 is correct: it was set up in 1997.
+Statement 3 is correct: the chair changes every two years.</div><div class="l-hi sub">कथन 1 सही है: नौसेनाओं का समूह हिंद महासागर नौसैनिक संगोष्ठी है।
+कथन 2 सही है: यह 1997 में बना।
+कथन 3 सही है: अध्यक्षता हर दो वर्ष में बदलती है।</div></div></article><article class="aq" data-q="security-defence-02-017" data-a="0"><div class="aq-h"><b>17.</b> <span class="tp"><span class="l-en">Exercises and the ocean</span><span class="l-hi sub">अभ्यास और महासागर</span></span><span class="ya"></span></div><div class="qtext l-en">A ship with a strange route is seen in the Indian Ocean. Which Indian body is meant to share such news with friendly countries?</div><div class="qtext l-hi sub">हिंद महासागर में एक जहाज़ अजीब रास्ते पर दिखता है। ऐसी सूचना मित्र देशों के साथ साझा करने के लिए कौन-सा भारतीय निकाय है?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">The Information Fusion Centre at Gurugram</span><span class="l-hi sub">गुरुग्राम का सूचना संलयन केंद्र</span><div class="nt"><span class="l-en">Correct: it deals with ships and safety at sea.</span><span class="l-hi sub">सही: यह जहाज़ों और समुद्री सुरक्षा का काम करता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">INCOIS at Hyderabad</span><span class="l-hi sub">हैदराबाद का INCOIS</span><div class="nt"><span class="l-en">Wrong: it warns of tsunamis and studies the ocean.</span><span class="l-hi sub">गलत: यह सुनामी की चेतावनी देता है और महासागर का अध्ययन करता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">The Indian Ocean Rim Association</span><span class="l-hi sub">हिंद महासागर रिम संघ</span><div class="nt"><span class="l-en">Wrong: it is a group of <em>governments</em> with its office in Mauritius.</span><span class="l-hi sub">गलत: यह <em>सरकारों</em> का समूह है, जिसका कार्यालय मॉरीशस में है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">The Land Ports Authority</span><span class="l-hi sub">भूमि पत्तन प्राधिकरण</span><div class="nt"><span class="l-en">Wrong: it runs border posts on land.</span><span class="l-hi sub">गलत: यह ज़मीनी सीमा की चौकियाँ चलाता है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">The Information Fusion Centre for the Indian Ocean Region was opened at Gurugram in 2018. The Navy runs it, and officers of partner countries work there. It collects and shares news about ships.</div><div class="l-hi sub">हिंद महासागर क्षेत्र का सूचना संलयन केंद्र 2018 में गुरुग्राम में खुला। इसे नौसेना चलाती है, और साझेदार देशों के अधिकारी वहाँ काम करते हैं। यह जहाज़ों की सूचनाएँ जुटाता और साझा करता है।</div></div></article><article class="aq" data-q="security-defence-02-018" data-a="1"><div class="aq-h"><b>18.</b> <span class="tp"><span class="l-en">Wars and operations</span><span class="l-hi sub">युद्ध और ऑपरेशन</span></span><span class="ya"></span></div><div class="qtext l-en">Match List I with List II and select the correct answer using the code given below the Lists:
+List I (Operation)
+A. Trident
+B. Safed Sagar
+C. Gibraltar
+D. Vijay, 1961
+List II (What it was)
+1. Pakistan&#x27;s plan to send fighters into Kashmir
+2. The Navy&#x27;s attack on Karachi
+3. Goa was freed from Portugal
+4. The Air Force&#x27;s part in the Kargil war</div><div class="qtext l-hi sub">सूची I को सूची II से सुमेलित कीजिए और सूचियों के नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:
+सूची I (ऑपरेशन)
+A. ट्राइडेंट
+B. सफ़ेद सागर
+C. जिब्राल्टर
+D. विजय, 1961
+सूची II (वह क्या था)
+1. कश्मीर में लड़ाके भेजने की पाकिस्तान की योजना
+2. कराची पर नौसेना का हमला
+3. गोवा पुर्तगाल से मुक्त हुआ
+4. कारगिल युद्ध में वायुसेना की भूमिका</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">A-2, B-3, C-4, D-1</span><span class="l-hi sub">A-2, B-3, C-4, D-1</span><div class="nt"><span class="l-en">Wrong: B, C and D are matched wrongly.</span><span class="l-hi sub">गलत: B, C और D का मिलान गलत है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">A-2, B-4, C-1, D-3</span><span class="l-hi sub">A-2, B-4, C-1, D-3</span><div class="nt"><span class="l-en">Correct: all four are matched correctly.</span><span class="l-hi sub">सही: चारों का मिलान सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">A-3, B-4, C-2, D-1</span><span class="l-hi sub">A-3, B-4, C-2, D-1</span><div class="nt"><span class="l-en">Wrong: A, C and D are matched wrongly.</span><span class="l-hi sub">गलत: A, C और D का मिलान गलत है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">A-1, B-4, C-3, D-2</span><span class="l-hi sub">A-1, B-4, C-3, D-2</span><div class="nt"><span class="l-en">Wrong: A, C and D are matched wrongly.</span><span class="l-hi sub">गलत: A, C और D का मिलान गलत है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">A-2: 1971.
+B-4: 1999.
+C-1: 1965; it led to the war of that year.
+D-3: the Army&#x27;s operation at Kargil in 1999 had the same name.</div><div class="l-hi sub">A-2: 1971।
+B-4: 1999।
+C-1: 1965; इससे उस वर्ष का युद्ध हुआ।
+D-3: 1999 में कारगिल में थलसेना के ऑपरेशन का नाम भी यही था।</div></div></article><article class="aq" data-q="security-defence-02-019" data-a="0"><div class="aq-h"><b>19.</b> <span class="tp"><span class="l-en">Wars and operations</span><span class="l-hi sub">युद्ध और ऑपरेशन</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about agreements after wars:
+1. The Simla Agreement of 1972 gave the Line of Control its name.
+2. The Tashkent Declaration ended the war of 1971.
+3. India and China signed a peace treaty in 1962.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">युद्धों के बाद हुए समझौतों के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. नियंत्रण रेखा को यह नाम 1972 के शिमला समझौते से मिला।
+2. ताशकंद घोषणा से 1971 का युद्ध समाप्त हुआ।
+3. भारत और चीन ने 1962 में शांति संधि पर हस्ताक्षर किए।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Correct: 1.</span><span class="l-hi sub">सही: 1।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 2 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 2 सही नहीं है, जबकि 1 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 2 and 3 are not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 2 और 3 सही नहीं हैं, जबकि 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: before it, there was the ceasefire line of 1949.
+Statement 2 is wrong: it came after the war of <em>1965</em>.
+Statement 3 is wrong: China stopped the fighting on its own; no treaty followed.</div><div class="l-hi sub">कथन 1 सही है: इससे पहले 1949 की युद्धविराम रेखा थी।
+कथन 2 गलत है: यह <em>1965</em> के युद्ध के बाद आई।
+कथन 3 गलत है: चीन ने ख़ुद लड़ाई रोकी; उसके बाद कोई संधि नहीं हुई।</div></div></article><article class="aq" data-q="security-defence-02-020" data-a="2"><div class="aq-h"><b>20.</b> <span class="tp"><span class="l-en">Wars and operations</span><span class="l-hi sub">युद्ध और ऑपरेशन</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following findings about the Kargil war:
+I. Different agencies had pieces of news about the enemy, but nobody put them together.
+II. Several forces guarded the same border.
+III. The three services had no single adviser to the government.
+Which of the following steps answer these findings?
+1. One force for each border
+2. A Chief of Defence Staff
+3. An agency for defence intelligence
+4. An end to the Border Security Force
+Select the correct answer using the code given below:</div><div class="qtext l-hi sub">कारगिल युद्ध के बारे में इन निष्कर्षों पर विचार कीजिए:
+I. अलग-अलग एजेंसियों के पास शत्रु की टुकड़ों में सूचनाएँ थीं, पर किसी ने उन्हें जोड़ा नहीं।
+II. एक ही सीमा पर कई बल पहरा देते थे।
+III. सरकार के लिए तीनों सेनाओं का कोई एक सलाहकार नहीं था।
+निम्नलिखित में से कौन-से कदम इन निष्कर्षों का उत्तर हैं?
+1. हर सीमा के लिए एक बल
+2. चीफ़ ऑफ़ डिफ़ेंस स्टाफ़
+3. रक्षा आसूचना की एक एजेंसी
+4. सीमा सुरक्षा बल की समाप्ति
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 2 is also correct.</span><span class="l-hi sub">गलत: 2 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 4 only</span><span class="l-hi sub">केवल 2 और 4</span><div class="nt"><span class="l-en">Wrong: 4 is not correct, but 1 and 3 are correct.</span><span class="l-hi sub">गलत: 4 सही नहीं है, जबकि 1 और 3 सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">1, 2 and 3 only</span><span class="l-hi sub">केवल 1, 2 और 3</span><div class="nt"><span class="l-en">Correct: 1, 2 and 3.</span><span class="l-hi sub">सही: 1, 2 और 3।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 4 only</span><span class="l-hi sub">केवल 1, 2 और 4</span><div class="nt"><span class="l-en">Wrong: 4 is not correct, but 3 is correct.</span><span class="l-hi sub">गलत: 4 सही नहीं है, जबकि 3 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">1 is correct: it answers finding II.
+2 is correct: it answers finding III.
+3 is correct: it answers finding I.
+4 is wrong: nobody advised this; the force got a clearer duty.</div><div class="l-hi sub">1 सही है: यह निष्कर्ष II का उत्तर है।
+2 सही है: यह निष्कर्ष III का उत्तर है।
+3 सही है: यह निष्कर्ष I का उत्तर है।
+4 गलत है: यह सलाह किसी ने नहीं दी; बल को साफ ज़िम्मेदारी मिली।</div></div></article><article class="aq" data-q="security-defence-02-021" data-a="2"><div class="aq-h"><b>21.</b> <span class="tp"><span class="l-en">Wars and operations</span><span class="l-hi sub">युद्ध और ऑपरेशन</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about Operation Sindoor of May 2025:
+1. It came after the killing of 26 people at Pahalgam.
+2. It struck nine terror sites.
+3. It was carried out only by the Army.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">मई 2025 के ऑपरेशन सिंदूर के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. यह पहलगाम में 26 लोगों की हत्या के बाद हुआ।
+2. इसमें आतंक के नौ ठिकानों पर वार हुआ।
+3. इसे केवल थलसेना ने किया।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 2 is also correct.</span><span class="l-hi sub">गलत: 2 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 and 2 are correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 और 2 सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: 1 and 2.</span><span class="l-hi sub">सही: 1 और 2।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: the attack was on 22 April 2025.
+Statement 2 is correct: they were in Pakistan and in Pakistan-occupied Kashmir.
+Statement 3 is wrong: aircraft and missiles of the <em>Air Force</em> had a large part, and the Navy was ready at sea.</div><div class="l-hi sub">कथन 1 सही है: वह हमला 22 अप्रैल 2025 को हुआ।
+कथन 2 सही है: वे पाकिस्तान और पाकिस्तान के क़ब्ज़े वाले कश्मीर में थे।
+कथन 3 गलत है: <em>वायुसेना</em> के विमानों और मिसाइलों की बड़ी भूमिका थी, और नौसेना समुद्र में तैयार थी।</div></div></article><article class="aq" data-q="security-defence-02-022" data-a="1"><div class="aq-h"><b>22.</b> <span class="tp"><span class="l-en">Borders and forces</span><span class="l-hi sub">सीमाएँ और बल</span></span><span class="ya"></span></div><div class="qtext l-en">People who live close to a certain border of India could long cross it without a visa. Since the end of 2024 this holds only within 10 km and with a border pass. Which border is it?</div><div class="qtext l-hi sub">भारत की एक सीमा के पास रहने वाले लोग लंबे समय तक बिना वीज़ा उसे पार कर सकते थे। 2024 के अंत से यह केवल 10 किमी के भीतर और सीमा पास के साथ हो सकता है। यह कौन-सी सीमा है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Nepal</span><span class="l-hi sub">नेपाल</span><div class="nt"><span class="l-en">Wrong: this border is open to all people of the two countries.</span><span class="l-hi sub">गलत: यह सीमा दोनों देशों के सभी लोगों के लिए खुली है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">Myanmar</span><span class="l-hi sub">म्यांमार</span><div class="nt"><span class="l-en">Correct: the Assam Rifles guard this border.</span><span class="l-hi sub">सही: इस सीमा पर असम राइफ़ल्स का पहरा है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Bangladesh</span><span class="l-hi sub">बांग्लादेश</span><div class="nt"><span class="l-en">Wrong: people need a visa there.</span><span class="l-hi sub">गलत: वहाँ लोगों को वीज़ा चाहिए।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">China</span><span class="l-hi sub">चीन</span><div class="nt"><span class="l-en">Wrong: trade goes on only at a few passes.</span><span class="l-hi sub">गलत: वहाँ व्यापार केवल कुछ दर्रों पर होता है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">This is the free movement arrangement with Myanmar. Families of the same tribes live on both sides in Arunachal Pradesh, Nagaland, Manipur and Mizoram. The limit was 16 km before.</div><div class="l-hi sub">यह म्यांमार के साथ मुक्त आवागमन की व्यवस्था है। अरुणाचल प्रदेश, नागालैंड, मणिपुर और मिज़ोरम में एक ही जनजातियों के परिवार दोनों ओर रहते हैं। पहले सीमा 16 किमी थी।</div></div></article><article class="aq" data-q="security-defence-02-023" data-a="2"><div class="aq-h"><b>23.</b> <span class="tp"><span class="l-en">Borders and forces</span><span class="l-hi sub">सीमाएँ और बल</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the land borders of India:
+1. The longest is with Bangladesh.
+2. Nagaland touches Bangladesh.
+3. Mizoram touches both Bangladesh and Myanmar.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">भारत की ज़मीनी सीमाओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. सबसे लंबी सीमा बांग्लादेश के साथ है।
+2. नागालैंड की सीमा बांग्लादेश से लगती है।
+3. मिज़ोरम की सीमा बांग्लादेश और म्यांमार, दोनों से लगती है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 3 is also correct.</span><span class="l-hi sub">गलत: 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 2 is not correct, but 1 and 3 are correct.</span><span class="l-hi sub">गलत: 2 सही नहीं है, जबकि 1 और 3 सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: 1 and 3.</span><span class="l-hi sub">सही: 1 और 3।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 2 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 2 सही नहीं है, जबकि 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: it is 4,096 km.
+Statement 2 is wrong: Nagaland touches Myanmar.
+Statement 3 is correct: it lies between the two.</div><div class="l-hi sub">कथन 1 सही है: यह 4,096 किमी है।
+कथन 2 गलत है: नागालैंड की सीमा म्यांमार से लगती है।
+कथन 3 सही है: यह दोनों के बीच में है।</div></div></article><article class="aq" data-q="security-defence-02-024" data-a="3"><div class="aq-h"><b>24.</b> <span class="tp"><span class="l-en">Borders and forces</span><span class="l-hi sub">सीमाएँ और बल</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about Home Guards:
+1. They are raised under one Act of Parliament.
+2. Their members are volunteers.
+3. Some border States have a Border Wing of Home Guards.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">होम गार्ड के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. इन्हें संसद के एक अधिनियम के अंतर्गत खड़ा किया जाता है।
+2. इनके सदस्य स्वयंसेवक होते हैं।
+3. कुछ सीमावर्ती राज्यों में होम गार्ड का बॉर्डर विंग है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 3 is also correct.</span><span class="l-hi sub">गलत: 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: 1 is not correct, but 3 is correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है, जबकि 3 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 1 is not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है, जबकि 2 सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Correct: 2 and 3.</span><span class="l-hi sub">सही: 2 और 3।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">Statement 1 is wrong: they are raised under Acts and rules of the <em>States</em>.
+Statement 2 is correct: they help the police and work in fires and floods.
+Statement 3 is correct: it helps to stop people from entering without leave.</div><div class="l-hi sub">कथन 1 गलत है: इन्हें <em>राज्यों</em> के अधिनियमों और नियमों के अंतर्गत खड़ा किया जाता है।
+कथन 2 सही है: वे पुलिस की मदद करते हैं और आग तथा बाढ़ में काम करते हैं।
+कथन 3 सही है: यह बिना अनुमति घुसने वालों को रोकने में मदद करता है।</div></div></article><article class="aq" data-q="security-defence-02-025" data-a="1"><div class="aq-h"><b>25.</b> <span class="tp"><span class="l-en">Borders and forces</span><span class="l-hi sub">सीमाएँ और बल</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about security on the coast:
+1. The Coast Guard works under the Ministry of Home Affairs.
+2. The Navy has had overall charge of security at sea since the attack of 2008.
+3. The marine police of a State work out to 200 nautical miles.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">तट की सुरक्षा के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. तटरक्षक बल गृह मंत्रालय के अधीन काम करता है।
+2. 2008 के हमले के बाद से समुद्री सुरक्षा की पूरी ज़िम्मेदारी नौसेना के पास है।
+3. राज्य की समुद्री पुलिस 200 समुद्री मील तक काम करती है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 1 is not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है, जबकि 2 सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Correct: 2.</span><span class="l-hi sub">सही: 2।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 1 and 3 are not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 1 और 3 सही नहीं हैं, जबकि 2 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">Statement 1 is wrong: it works under the Ministry of <em>Defence</em>.
+Statement 2 is correct: the attack on Mumbai showed the gaps.
+Statement 3 is wrong: they work near the shore, up to 12 nautical miles.</div><div class="l-hi sub">कथन 1 गलत है: यह <em>रक्षा</em> मंत्रालय के अधीन काम करता है।
+कथन 2 सही है: मुंबई के हमले ने कमियाँ दिखाईं।
+कथन 3 गलत है: वह तट के पास, 12 समुद्री मील तक काम करती है।</div></div></article><article class="aq" data-q="security-defence-02-026" data-a="0"><div class="aq-h"><b>26.</b> <span class="tp"><span class="l-en">Borders and forces</span><span class="l-hi sub">सीमाएँ और बल</span></span><span class="ya"></span></div><div class="qtext l-en">Why is Sir Creek, a strip of water in the marshes of the Rann of Kutch, important to India and Pakistan?</div><div class="qtext l-hi sub">कच्छ के रण के दलदल में पानी की पट्टी सर क्रीक भारत और पाकिस्तान के लिए क्यों महत्वपूर्ण है?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">The line there decides where the border in the sea starts.</span><span class="l-hi sub">वहाँ की रेखा तय करती है कि समुद्र की सीमा कहाँ से शुरू हो।</span><div class="nt"><span class="l-en">Correct: a small shift on land changes a large area of sea.</span><span class="l-hi sub">सही: ज़मीन पर छोटा बदलाव समुद्र का बड़ा क्षेत्र बदल देता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">It is the only port of the area.</span><span class="l-hi sub">यह इस क्षेत्र का एकमात्र बंदरगाह है।</span><div class="nt"><span class="l-en">Wrong: there is no large port in the creek.</span><span class="l-hi sub">गलत: क्रीक में कोई बड़ा बंदरगाह नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">It is the source of drinking water for Karachi.</span><span class="l-hi sub">कराची को पीने का पानी यहीं से मिलता है।</span><div class="nt"><span class="l-en">Wrong: its water is salty.</span><span class="l-hi sub">गलत: इसका पानी खारा है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">It has the highest point of the border.</span><span class="l-hi sub">सीमा का सबसे ऊँचा स्थान यहीं है।</span><div class="nt"><span class="l-en">Wrong: it is flat, marshy land.</span><span class="l-hi sub">गलत: यह समतल, दलदली भूमि है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">The two countries do not agree on where the border runs in the creek. The end of that line on the coast is the point from which the border in the sea starts. So it decides who owns a large area of sea with fish and perhaps oil and gas.</div><div class="l-hi sub">दोनों देश इस पर सहमत नहीं हैं कि क्रीक में सीमा कहाँ से जाती है। तट पर इस रेखा का सिरा वह बिंदु है जहाँ से समुद्र की सीमा शुरू होती है। इसलिए इससे तय होता है कि मछली और शायद तेल तथा गैस वाला समुद्र का बड़ा क्षेत्र किसका है।</div></div></article><article class="aq" data-q="security-defence-02-027" data-a="0"><div class="aq-h"><b>27.</b> <span class="tp"><span class="l-en">Borders and forces</span><span class="l-hi sub">सीमाएँ और बल</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the law of 2026 on central armed police forces:
+1. All posts of Director General in them go to officers of the Indian Police Service.
+2. It covers the CRPF and the BSF.
+3. It covers the Assam Rifles.
+Which of the statements given above is/are <em>not</em> correct?</div><div class="qtext l-hi sub">केंद्रीय सशस्त्र पुलिस बलों पर 2026 के क़ानून के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. इनमें महानिदेशक के सभी पद भारतीय पुलिस सेवा के अधिकारियों को मिलते हैं।
+2. यह CRPF और BSF पर लागू है।
+3. यह असम राइफ़ल्स पर लागू है।
+उपर्युक्त में से कौन-सा/से कथन सही <em>नहीं</em> है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Correct: 3 is not correct.</span><span class="l-hi sub">सही: 3 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: 1 and 2 are correct, but 3 is not correct.</span><span class="l-hi sub">गलत: 1 और 2 सही हैं, जबकि 3 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 1 is correct.</span><span class="l-hi sub">गलत: 1 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 2 is correct.</span><span class="l-hi sub">गलत: 2 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: half of the posts of Inspector General do so too.
+Statement 2 is correct: it also covers the CISF, the ITBP and the SSB.
+Statement 3 is wrong: this force is led by the <em>Army</em> and is outside it.</div><div class="l-hi sub">कथन 1 सही है: महानिरीक्षक के आधे पद भी उन्हें मिलते हैं।
+कथन 2 सही है: यह CISF, ITBP और SSB पर भी लागू है।
+कथन 3 गलत है: इस बल का नेतृत्व <em>थलसेना</em> करती है और यह क़ानून से बाहर है।</div></div></article><article class="aq" data-q="security-defence-02-028" data-a="3"><div class="aq-h"><b>28.</b> <span class="tp"><span class="l-en">Threats inside the country</span><span class="l-hi sub">देश के भीतर के ख़तरे</span></span><span class="ya"></span></div><div class="qtext l-en">Match List I with List II and select the correct answer using the code given below the Lists:
+List I (Accord)
+A. Mizo Accord
+B. Assam Accord
+C. Naga framework agreement
+D. Bodo Accord
+List II (Year)
+1. 2020
+2. 2015
+3. 1985
+4. 1986</div><div class="qtext l-hi sub">सूची I को सूची II से सुमेलित कीजिए और सूचियों के नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:
+सूची I (समझौता)
+A. मिज़ो समझौता
+B. असम समझौता
+C. नागा रूपरेखा समझौता
+D. बोडो समझौता
+सूची II (वर्ष)
+1. 2020
+2. 2015
+3. 1985
+4. 1986</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">A-4, B-1, C-2, D-3</span><span class="l-hi sub">A-4, B-1, C-2, D-3</span><div class="nt"><span class="l-en">Wrong: B and D are matched wrongly.</span><span class="l-hi sub">गलत: B और D का मिलान गलत है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">A-4, B-1, C-3, D-2</span><span class="l-hi sub">A-4, B-1, C-3, D-2</span><div class="nt"><span class="l-en">Wrong: B, C and D are matched wrongly.</span><span class="l-hi sub">गलत: B, C और D का मिलान गलत है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">A-4, B-2, C-3, D-1</span><span class="l-hi sub">A-4, B-2, C-3, D-1</span><div class="nt"><span class="l-en">Wrong: B and C are matched wrongly.</span><span class="l-hi sub">गलत: B और C का मिलान गलत है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">A-4, B-3, C-2, D-1</span><span class="l-hi sub">A-4, B-3, C-2, D-1</span><div class="nt"><span class="l-en">Correct: all four are matched correctly.</span><span class="l-hi sub">सही: चारों का मिलान सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">A-4: Mizoram became a State in 1987.
+B-3: its cut-off date for migrants is 25 March 1971.
+C-2: the final accord is not yet signed.
+D-1: it made the Bodoland Territorial Region.</div><div class="l-hi sub">A-4: मिज़ोरम 1987 में राज्य बना।
+B-3: प्रवासियों के लिए इसकी अंतिम तारीख़ 25 मार्च 1971 है।
+C-2: अंतिम समझौते पर अभी हस्ताक्षर नहीं हुए हैं।
+D-1: इससे बोडोलैंड प्रादेशिक क्षेत्र बना।</div></div></article><article class="aq" data-q="security-defence-02-029" data-a="3"><div class="aq-h"><b>29.</b> <span class="tp"><span class="l-en">Threats inside the country</span><span class="l-hi sub">देश के भीतर के ख़तरे</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about disturbed areas in the north-east:
+1. The Governor can declare an area disturbed.
+2. In such an area, the forces can arrest a person without a warrant.
+3. The Justice Jeevan Reddy Committee advised that the Act be repealed.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">पूर्वोत्तर के अशांत क्षेत्रों के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. राज्यपाल किसी क्षेत्र को अशांत घोषित कर सकते हैं।
+2. ऐसे क्षेत्र में बल किसी व्यक्ति को बिना वारंट गिरफ़्तार कर सकते हैं।
+3. न्यायमूर्ति जीवन रेड्डी समिति ने अधिनियम को निरस्त करने की सलाह दी।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: 3 is also correct.</span><span class="l-hi sub">गलत: 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 2 is also correct.</span><span class="l-hi sub">गलत: 2 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 1 is also correct.</span><span class="l-hi sub">गलत: 1 भी सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Correct: 1, 2 and 3.</span><span class="l-hi sub">सही: 1, 2 और 3।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: so can the Centre.
+Statement 2 is correct: section 4 of the Act of 1958 gives this power.
+Statement 3 is correct: it gave its report in 2005.</div><div class="l-hi sub">कथन 1 सही है: केंद्र भी ऐसा कर सकता है।
+कथन 2 सही है: यह शक्ति 1958 के अधिनियम की धारा 4 देती है।
+कथन 3 सही है: उसने 2005 में रिपोर्ट दी।</div></div></article><article class="aq" data-q="security-defence-02-030" data-a="1"><div class="aq-h"><b>30.</b> <span class="tp"><span class="l-en">Threats inside the country</span><span class="l-hi sub">देश के भीतर के ख़तरे</span></span><span class="ya"></span></div><div class="qtext l-en">A bomb goes off in one State, and the group behind it has members in three others. Which agency can take over the inquiry in all of them?</div><div class="qtext l-hi sub">एक राज्य में बम फटता है, और उसके पीछे के समूह के सदस्य तीन और राज्यों में हैं। इन सभी में जाँच कौन-सी एजेंसी अपने हाथ में ले सकती है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Intelligence Bureau</span><span class="l-hi sub">आसूचना ब्यूरो</span><div class="nt"><span class="l-en">Wrong: it collects information inside the country and does not bring cases.</span><span class="l-hi sub">गलत: यह देश के भीतर सूचना जुटाता है और मुक़दमे नहीं चलाता।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">National Investigation Agency</span><span class="l-hi sub">राष्ट्रीय अन्वेषण अभिकरण</span><div class="nt"><span class="l-en">Correct: its Act lets the Centre give it such a case.</span><span class="l-hi sub">सही: इसका अधिनियम केंद्र को ऐसा मामला इसे सौंपने देता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Research and Analysis Wing</span><span class="l-hi sub">अनुसंधान और विश्लेषण विंग</span><div class="nt"><span class="l-en">Wrong: it works <em>outside</em> the country.</span><span class="l-hi sub">गलत: यह देश के <em>बाहर</em> काम करता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">National Technical Research Organisation</span><span class="l-hi sub">राष्ट्रीय तकनीकी अनुसंधान संगठन</span><div class="nt"><span class="l-en">Wrong: it collects technical intelligence.</span><span class="l-hi sub">गलत: यह तकनीकी आसूचना जुटाता है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">The National Investigation Agency was set up after the attack on Mumbai in 2008. It can look into listed crimes in any State. The Intelligence Bureau collects information but does not take cases to court.</div><div class="l-hi sub">राष्ट्रीय अन्वेषण अभिकरण 2008 में मुंबई पर हमले के बाद बना। यह सूची में दिए अपराधों की जाँच किसी भी राज्य में कर सकता है। आसूचना ब्यूरो सूचना जुटाता है, पर मामले न्यायालय में नहीं ले जाता।</div></div></article><article class="aq" data-q="security-defence-02-031" data-a="0"><div class="aq-h"><b>31.</b> <span class="tp"><span class="l-en">Threats inside the country</span><span class="l-hi sub">देश के भीतर के ख़तरे</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the fight against left-wing extremism:
+1. The Greyhounds are a force of the police of Andhra Pradesh and Telangana.
+2. COBRA is a force of the State of Chhattisgarh.
+3. The movement takes its name from a village in Odisha.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">वामपंथी उग्रवाद से लड़ाई के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. ग्रेहाउंड्स आंध्र प्रदेश और तेलंगाना की पुलिस का बल है।
+2. कोबरा छत्तीसगढ़ राज्य का बल है।
+3. इस आंदोलन का नाम ओडिशा के एक गाँव से आया है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Correct: 1.</span><span class="l-hi sub">सही: 1।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: 2 is not correct.</span><span class="l-hi sub">गलत: 2 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 2 and 3 are not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 2 और 3 सही नहीं हैं, जबकि 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: they are trained for the jungle.
+Statement 2 is wrong: it is a part of the CRPF.
+Statement 3 is wrong: Naxalbari is in <em>West Bengal</em>.</div><div class="l-hi sub">कथन 1 सही है: इसे जंगल के लिए प्रशिक्षण मिलता है।
+कथन 2 गलत है: यह CRPF का भाग है।
+कथन 3 गलत है: नक्सलबाड़ी <em>पश्चिम बंगाल</em> में है।</div></div></article><article class="aq" data-q="security-defence-02-032" data-a="1"><div class="aq-h"><b>32.</b> <span class="tp"><span class="l-en">Security laws</span><span class="l-hi sub">सुरक्षा के क़ानून</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the Unlawful Activities (Prevention) Act after the change of 2019:
+1. It can be used only against groups.
+2. The police can get up to 180 days to file the charge sheet.
+3. A person held under it must get bail after a week.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">2019 के बदलाव के बाद विधिविरुद्ध क्रियाकलाप (निवारण) अधिनियम के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. इसका उपयोग केवल समूहों के विरुद्ध हो सकता है।
+2. आरोप-पत्र दाख़िल करने के लिए पुलिस को 180 दिन तक मिल सकते हैं।
+3. इसमें पकड़े गए व्यक्ति को एक सप्ताह बाद ज़मानत मिलनी ही चाहिए।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 1 is not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है, जबकि 2 सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Correct: 2.</span><span class="l-hi sub">सही: 2।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 2 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: 1 and 3 are not correct.</span><span class="l-hi sub">गलत: 1 और 3 सही नहीं हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">Statement 1 is wrong: since 2019, a single person can be named as a terrorist too.
+Statement 2 is correct: the court must agree to more than 90 days.
+Statement 3 is wrong: bail is very hard to get.</div><div class="l-hi sub">कथन 1 गलत है: 2019 से अकेले व्यक्ति को भी आतंकवादी घोषित किया जा सकता है।
+कथन 2 सही है: 90 दिन से ज़्यादा के लिए न्यायालय की सहमति चाहिए।
+कथन 3 गलत है: ज़मानत बहुत मुश्किल से मिलती है।</div></div></article><article class="aq" data-q="security-defence-02-033" data-a="2"><div class="aq-h"><b>33.</b> <span class="tp"><span class="l-en">Security laws</span><span class="l-hi sub">सुरक्षा के क़ानून</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about preventive detention:
+1. It can go beyond three months only if an advisory board agrees.
+2. The person must be brought before a magistrate within 24 hours.
+3. The National Security Act allows it for up to 12 months.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">निवारक निरोध के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. यह तीन महीने से आगे तभी जा सकता है जब सलाहकार बोर्ड सहमत हो।
+2. व्यक्ति को 24 घंटे के भीतर मजिस्ट्रेट के सामने लाना ज़रूरी है।
+3. राष्ट्रीय सुरक्षा अधिनियम इसे 12 महीने तक की अनुमति देता है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 3 is also correct.</span><span class="l-hi sub">गलत: 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 2 is not correct, but 1 and 3 are correct.</span><span class="l-hi sub">गलत: 2 सही नहीं है, जबकि 1 और 3 सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Correct: 1 and 3.</span><span class="l-hi sub">सही: 1 और 3।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 2 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 2 सही नहीं है, जबकि 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: Article 22 says so.
+Statement 2 is wrong: this rule does not hold for preventive detention.
+Statement 3 is correct: the Act is of 1980.</div><div class="l-hi sub">कथन 1 सही है: यह अनुच्छेद 22 में है।
+कथन 2 गलत है: यह नियम निवारक निरोध पर लागू नहीं होता।
+कथन 3 सही है: यह अधिनियम 1980 का है।</div></div></article><article class="aq" data-q="security-defence-02-034" data-a="0"><div class="aq-h"><b>34.</b> <span class="tp"><span class="l-en">Security laws</span><span class="l-hi sub">सुरक्षा के क़ानून</span></span><span class="ya"></span></div><div class="qtext l-en">Which of the following pairs of an act and the law on it are correct?
+1. Firing a gun at a wedding: Arms (Amendment) Act, 2019
+2. Entering a prohibited place in a police uniform without right: Official Secrets Act, 1923
+3. Taking a plane by force: Maritime Anti-Piracy Act, 2022
+4. Fleeing abroad after a large fraud: National Security Act, 1980
+Select the correct answer using the code given below:</div><div class="qtext l-hi sub">काम और उस पर लागू क़ानून के निम्नलिखित में से कौन-से जोड़े सही हैं?
+1. शादी में बंदूक चलाना: आयुध (संशोधन) अधिनियम, 2019
+2. बिना अधिकार पुलिस की वर्दी में निषिद्ध स्थान में घुसना: शासकीय गुप्त बात अधिनियम, 1923
+3. विमान पर ज़बरदस्ती क़ब्ज़ा करना: समुद्री जलदस्युता रोधी अधिनियम, 2022
+4. बड़ी धोखाधड़ी के बाद विदेश भागना: राष्ट्रीय सुरक्षा अधिनियम, 1980
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: 1 and 2.</span><span class="l-hi sub">सही: 1 और 2।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 4 only</span><span class="l-hi sub">केवल 2 और 4</span><div class="nt"><span class="l-en">Wrong: 4 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 4 सही नहीं है, जबकि 1 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1, 3 and 4 only</span><span class="l-hi sub">केवल 1, 3 और 4</span><div class="nt"><span class="l-en">Wrong: 3 and 4 are not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 3 और 4 सही नहीं हैं, जबकि 2 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2, 3 and 4 only</span><span class="l-hi sub">केवल 2, 3 और 4</span><div class="nt"><span class="l-en">Wrong: 3 and 4 are not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 3 और 4 सही नहीं हैं, जबकि 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">1 is correct: it calls this &quot;celebratory gunfire&quot;.
+2 is correct: section 6 covers it.
+3 is wrong: it is the <em>Anti-Hijacking Act, 2016</em>.
+4 is wrong: it is the <em>Fugitive Economic Offenders Act, 2018</em>.</div><div class="l-hi sub">1 सही है: इसमें इसे &quot;हर्ष फ़ायरिंग&quot; कहा गया है।
+2 सही है: यह धारा 6 में है।
+3 गलत है: इसके लिए <em>यान-हरण निवारण अधिनियम, 2016</em> है।
+4 गलत है: इसके लिए <em>भगोड़ा आर्थिक अपराधी अधिनियम, 2018</em> है।</div></div></article><article class="aq" data-q="security-defence-02-035" data-a="2"><div class="aq-h"><b>35.</b> <span class="tp"><span class="l-en">Security laws</span><span class="l-hi sub">सुरक्षा के क़ानून</span></span><span class="ya"></span></div><div class="qtext l-en">A woman is robbed on a train and goes to the nearest police station in another State. The officer says that the crime did not happen in their area. What does the new criminal law say?</div><div class="qtext l-hi sub">एक महिला को रेलगाड़ी में लूट लिया जाता है और वे दूसरे राज्य के सबसे पास के थाने में जाती हैं। अधिकारी कहते हैं कि अपराध उनके क्षेत्र में नहीं हुआ। नया आपराधिक क़ानून क्या कहता है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">The woman must go back to the place of the crime.</span><span class="l-hi sub">महिला को अपराध की जगह लौटना होगा।</span><div class="nt"><span class="l-en">Wrong: the law was changed to end this trouble.</span><span class="l-hi sub">गलत: क़ानून इसी परेशानी को ख़त्म करने के लिए बदला गया।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Only the Railway Protection Force can record it.</span><span class="l-hi sub">इसे केवल रेलवे सुरक्षा बल दर्ज कर सकता है।</span><div class="nt"><span class="l-en">Wrong: any police station must do so.</span><span class="l-hi sub">गलत: किसी भी थाने को ऐसा करना होगा।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">The station must record the crime and then send it to the right one.</span><span class="l-hi sub">थाने को अपराध दर्ज करना होगा और फिर उसे सही थाने को भेजना होगा।</span><div class="nt"><span class="l-en">Correct: such a record is called a Zero FIR.</span><span class="l-hi sub">सही: ऐसे रिकॉर्ड को ज़ीरो FIR कहते हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">The woman must first ask a court.</span><span class="l-hi sub">महिला को पहले न्यायालय से पूछना होगा।</span><div class="nt"><span class="l-en">Wrong: no order of a court is needed.</span><span class="l-hi sub">गलत: न्यायालय के आदेश की ज़रूरत नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">This is a &quot;Zero FIR&quot;. The Bharatiya Nagarik Suraksha Sanhita says that any police station must record a serious crime, wherever it took place. It is then sent to the right station.</div><div class="l-hi sub">यह &quot;ज़ीरो FIR&quot; है। भारतीय नागरिक सुरक्षा संहिता कहती है कि कोई भी थाना गंभीर अपराध दर्ज करेगा, चाहे वह कहीं भी हुआ हो। फिर उसे सही थाने को भेजा जाता है।</div></div></article><article class="aq" data-q="security-defence-02-036" data-a="3"><div class="aq-h"><b>36.</b> <span class="tp"><span class="l-en">Security laws</span><span class="l-hi sub">सुरक्षा के क़ानून</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about how the Constitution deals with security:
+1. The Union must protect every State against disorder inside it.
+2. Parliament can limit the Fundamental Rights of members of the forces.
+3. Police is a subject of the State List.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">संविधान सुरक्षा के बारे में क्या कहता है, इस पर निम्नलिखित कथनों पर विचार कीजिए:
+1. संघ को हर राज्य को उसके भीतर की अशांति से बचाना होगा।
+2. संसद बलों के सदस्यों के मूल अधिकार सीमित कर सकती है।
+3. पुलिस राज्य सूची का विषय है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 2 and 3 are also correct.</span><span class="l-hi sub">गलत: 2 और 3 भी सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 1 and 3 are also correct.</span><span class="l-hi sub">गलत: 1 और 3 भी सही हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 1 and 2 are also correct.</span><span class="l-hi sub">गलत: 1 और 2 भी सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Correct: 1, 2 and 3.</span><span class="l-hi sub">सही: 1, 2 और 3।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: Article 355 says so.
+Statement 2 is correct: Article 33 allows it.
+Statement 3 is correct: so is public order.</div><div class="l-hi sub">कथन 1 सही है: यह अनुच्छेद 355 में है।
+कथन 2 सही है: अनुच्छेद 33 इसकी अनुमति देता है।
+कथन 3 सही है: लोक व्यवस्था भी इसी सूची में है।</div></div></article><article class="aq" data-q="security-defence-02-037" data-a="2"><div class="aq-h"><b>37.</b> <span class="tp"><span class="l-en">Security laws</span><span class="l-hi sub">सुरक्षा के क़ानून</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements:
+Statement I: A breach of the foreign exchange law of 1999 leads to a fine and not directly to jail.
+Statement II: The law on money laundering is also a civil law.
+Which one of the following is correct in respect of the above statements?</div><div class="qtext l-hi sub">निम्नलिखित कथनों पर विचार कीजिए:
+कथन I: 1999 के विदेशी मुद्रा क़ानून को तोड़ने पर जुर्माना होता है, सीधे जेल नहीं।
+कथन II: काले धन को सफ़ेद बनाने पर बना क़ानून भी सिविल क़ानून है।
+उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Both Statement I and Statement II are correct and Statement II explains Statement I</span><span class="l-hi sub">कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की व्याख्या करता है</span><div class="nt"><span class="l-en">Wrong: Statement II is wrong.</span><span class="l-hi sub">गलत: कथन II गलत है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Both Statement I and Statement II are correct but Statement II does not explain Statement I</span><span class="l-hi sub">कथन I और कथन II दोनों सही हैं, किन्तु कथन II, कथन I की व्याख्या नहीं करता है</span><div class="nt"><span class="l-en">Wrong: Statement II is wrong.</span><span class="l-hi sub">गलत: कथन II गलत है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">Statement I is correct but Statement II is not correct</span><span class="l-hi sub">कथन I सही है, किन्तु कथन II सही नहीं है</span><div class="nt"><span class="l-en">Correct: Statement II is wrong.</span><span class="l-hi sub">सही: कथन II गलत है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Statement I is not correct but Statement II is correct</span><span class="l-hi sub">कथन I सही नहीं है, किन्तु कथन II सही है</span><div class="nt"><span class="l-en">Wrong: Statement II is wrong.</span><span class="l-hi sub">गलत: कथन II गलत है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">Statement I is correct: it is a <em>civil</em> law.
+Statement II is wrong: it is a <em>criminal</em> law with jail.</div><div class="l-hi sub">कथन I सही है: यह <em>सिविल</em> क़ानून है।
+कथन II गलत है: यह जेल वाला <em>आपराधिक</em> क़ानून है।</div></div></article><article class="aq" data-q="security-defence-02-038" data-a="2"><div class="aq-h"><b>38.</b> <span class="tp"><span class="l-en">Cyber security</span><span class="l-hi sub">साइबर सुरक्षा</span></span><span class="ya"></span></div><div class="qtext l-en">The computers of a hospital are locked. A note on the screen asks for money to open them. What is this attack called?</div><div class="qtext l-hi sub">एक अस्पताल के कंप्यूटर बंद हो जाते हैं। स्क्रीन पर एक संदेश उन्हें खोलने के लिए पैसा माँगता है। इस हमले को क्या कहते हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Phishing</span><span class="l-hi sub">फ़िशिंग</span><div class="nt"><span class="l-en">Wrong: it tricks people into giving their passwords.</span><span class="l-hi sub">गलत: इसमें लोगों से धोखे से पासवर्ड लिए जाते हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Denial of service</span><span class="l-hi sub">सेवा से वंचित करना (डिनायल ऑफ़ सर्विस)</span><div class="nt"><span class="l-en">Wrong: it floods a site with requests until it stops.</span><span class="l-hi sub">गलत: इसमें साइट पर इतने अनुरोध भेजे जाते हैं कि वह रुक जाए।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">Ransomware</span><span class="l-hi sub">रैनसमवेयर</span><div class="nt"><span class="l-en">Correct: it holds files for ransom.</span><span class="l-hi sub">सही: यह फ़ाइलों को फिरौती के लिए रोक लेता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Spyware</span><span class="l-hi sub">स्पाइवेयर</span><div class="nt"><span class="l-en">Wrong: it watches the user in secret.</span><span class="l-hi sub">गलत: यह चुपके से उपयोगकर्ता पर नज़र रखता है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">Ransomware locks files with a secret code and asks for money for the key. Experts advise backups that are kept apart from the network. In India such an attack must be reported to CERT-In within six hours.</div><div class="l-hi sub">रैनसमवेयर फ़ाइलों को गुप्त कोड से बंद कर देता है और कुंजी के लिए पैसा माँगता है। विशेषज्ञ नेटवर्क से अलग रखे बैकअप की सलाह देते हैं। भारत में ऐसे हमले की सूचना छह घंटे के भीतर CERT-In को देनी होती है।</div></div></article><article class="aq" data-q="security-defence-02-039" data-a="1"><div class="aq-h"><b>39.</b> <span class="tp"><span class="l-en">Cyber security</span><span class="l-hi sub">साइबर सुरक्षा</span></span><span class="ya"></span></div><div class="qtext l-en">Match List I with List II and select the correct answer using the code given below the Lists:
+List I (Body)
+A. CERT-In
+B. NCIIPC
+C. I4C
+D. Data Protection Board
+List II (Work)
+1. Guards critical systems such as power and banks
+2. Looks into breaches of personal data
+3. Helps the police against cyber crime
+4. National agency for cyber incidents</div><div class="qtext l-hi sub">सूची I को सूची II से सुमेलित कीजिए और सूचियों के नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:
+सूची I (निकाय)
+A. CERT-In
+B. NCIIPC
+C. I4C
+D. डेटा संरक्षण बोर्ड
+सूची II (काम)
+1. बिजली और बैंक जैसी अति महत्वपूर्ण प्रणालियों की रक्षा
+2. निजी डेटा के उल्लंघन की जाँच
+3. साइबर अपराध के विरुद्ध पुलिस की मदद
+4. साइबर घटनाओं की राष्ट्रीय एजेंसी</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">A-2, B-1, C-3, D-4</span><span class="l-hi sub">A-2, B-1, C-3, D-4</span><div class="nt"><span class="l-en">Wrong: A and D are matched wrongly.</span><span class="l-hi sub">गलत: A और D का मिलान गलत है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">A-4, B-1, C-3, D-2</span><span class="l-hi sub">A-4, B-1, C-3, D-2</span><div class="nt"><span class="l-en">Correct: all four are matched correctly.</span><span class="l-hi sub">सही: चारों का मिलान सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">A-4, B-1, C-2, D-3</span><span class="l-hi sub">A-4, B-1, C-2, D-3</span><div class="nt"><span class="l-en">Wrong: C and D are matched wrongly.</span><span class="l-hi sub">गलत: C और D का मिलान गलत है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">A-4, B-3, C-2, D-1</span><span class="l-hi sub">A-4, B-3, C-2, D-1</span><div class="nt"><span class="l-en">Wrong: B, C and D are matched wrongly.</span><span class="l-hi sub">गलत: B, C और D का मिलान गलत है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">A-4: it is under the IT Ministry.
+B-1: it is under the NTRO.
+C-3: it is under the Home Ministry.
+D-2: it comes from the Act of 2023.</div><div class="l-hi sub">A-4: यह सूचना प्रौद्योगिकी मंत्रालय के अधीन है।
+B-1: यह NTRO के अधीन है।
+C-3: यह गृह मंत्रालय के अधीन है।
+D-2: यह 2023 के अधिनियम से आता है।</div></div></article><article class="aq" data-q="security-defence-02-040" data-a="2"><div class="aq-h"><b>40.</b> <span class="tp"><span class="l-en">Cyber security</span><span class="l-hi sub">साइबर सुरक्षा</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the Information Technology Act, 2000:
+1. Section 66A, on offensive messages, is still in force.
+2. The Centre can block a website under it.
+3. A platform is safe from blame for what users post if it follows the rules.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">सूचना प्रौद्योगिकी अधिनियम, 2000 के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. आपत्तिजनक संदेशों पर धारा 66A अब भी लागू है।
+2. केंद्र इसके अंतर्गत किसी वेबसाइट को बंद करा सकता है।
+3. मंच नियमों का पालन करे तो उपयोगकर्ताओं की पोस्ट के लिए वह दोषी नहीं होता।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: 1 is not correct, but 3 is correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है, जबकि 3 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 1 is not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है, जबकि 2 सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Correct: 2 and 3.</span><span class="l-hi sub">सही: 2 और 3।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: 1 is not correct.</span><span class="l-hi sub">गलत: 1 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">Statement 1 is wrong: the Supreme Court struck it down in 2015.
+Statement 2 is correct: section 69A gives this power.
+Statement 3 is correct: section 79 says so.</div><div class="l-hi sub">कथन 1 गलत है: सर्वोच्च न्यायालय ने 2015 में इसे रद्द कर दिया।
+कथन 2 सही है: यह शक्ति धारा 69A देती है।
+कथन 3 सही है: यह धारा 79 में है।</div></div></article><article class="aq" data-q="security-defence-02-041" data-a="3"><div class="aq-h"><b>41.</b> <span class="tp"><span class="l-en">Cyber security</span><span class="l-hi sub">साइबर सुरक्षा</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the words of cyber security:
+1. A worm spreads from one computer to another by itself.
+2. A botnet is a group of infected devices under the control of one person.
+3. A deepfake is a fault in a program that its maker does not know yet.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">साइबर सुरक्षा के शब्दों के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. वर्म एक कंप्यूटर से दूसरे में अपने-आप फैलता है।
+2. बॉटनेट एक व्यक्ति के नियंत्रण में संक्रमित उपकरणों का समूह है।
+3. डीपफ़ेक प्रोग्राम की वह कमी है जिसे उसका निर्माता अभी नहीं जानता।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 2 is also correct.</span><span class="l-hi sub">गलत: 2 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 1 is also correct.</span><span class="l-hi sub">गलत: 1 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 and 2 are correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 और 2 सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: 1 and 2.</span><span class="l-hi sub">सही: 1 और 2।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: a virus needs a user to open a file.
+Statement 2 is correct: it is often used to flood a site.
+Statement 3 is wrong: that is a <em>zero-day</em> fault; a deepfake is a false video or voice.</div><div class="l-hi sub">कथन 1 सही है: वायरस को फैलने के लिए चाहिए कि कोई फ़ाइल खोले।
+कथन 2 सही है: इसका उपयोग प्रायः किसी साइट को ठप करने में होता है।
+कथन 3 गलत है: वह <em>ज़ीरो-डे</em> कमी है; डीपफ़ेक नक़ली वीडियो या आवाज़ है।</div></div></article><article class="aq" data-q="security-defence-02-042" data-a="1"><div class="aq-h"><b>42.</b> <span class="tp"><span class="l-en">Crime across borders</span><span class="l-hi sub">सीमा पार अपराध</span></span><span class="ya"></span></div><div class="qtext l-en">Match List I with List II and select the correct answer using the code given below the Lists:
+List I (INTERPOL notice)
+A. Red
+B. Blue
+C. Yellow
+D. Silver
+List II (Use)
+1. Get more information about a person
+2. Trace property made from crime
+3. Find a missing person
+4. Find and hold a wanted person</div><div class="qtext l-hi sub">सूची I को सूची II से सुमेलित कीजिए और सूचियों के नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:
+सूची I (इंटरपोल का नोटिस)
+A. रेड
+B. ब्लू
+C. येलो
+D. सिल्वर
+सूची II (उपयोग)
+1. किसी व्यक्ति के बारे में और जानकारी लेना
+2. अपराध से बनी संपत्ति का पता लगाना
+3. लापता व्यक्ति को ढूँढ़ना
+4. वांछित व्यक्ति को ढूँढ़ना और रोकना</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">A-3, B-4, C-1, D-2</span><span class="l-hi sub">A-3, B-4, C-1, D-2</span><div class="nt"><span class="l-en">Wrong: A, B and C are matched wrongly.</span><span class="l-hi sub">गलत: A, B और C का मिलान गलत है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">A-4, B-1, C-3, D-2</span><span class="l-hi sub">A-4, B-1, C-3, D-2</span><div class="nt"><span class="l-en">Correct: all four are matched correctly.</span><span class="l-hi sub">सही: चारों का मिलान सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">A-1, B-3, C-4, D-2</span><span class="l-hi sub">A-1, B-3, C-4, D-2</span><div class="nt"><span class="l-en">Wrong: A, B and C are matched wrongly.</span><span class="l-hi sub">गलत: A, B और C का मिलान गलत है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">A-1, B-2, C-3, D-4</span><span class="l-hi sub">A-1, B-2, C-3, D-4</span><div class="nt"><span class="l-en">Wrong: A, B and D are matched wrongly.</span><span class="l-hi sub">गलत: A, B और D का मिलान गलत है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">A-4: it is not itself a warrant.
+B-1: it asks for identity, place and activities.
+C-3: often a child.
+D-2: it began as a trial in January 2025.</div><div class="l-hi sub">A-4: यह अपने-आप में वारंट नहीं है।
+B-1: इसमें पहचान, स्थान और गतिविधियाँ पूछी जाती हैं।
+C-3: प्रायः बच्चे को।
+D-2: यह जनवरी 2025 में परीक्षण के रूप में शुरू हुआ।</div></div></article><article class="aq" data-q="security-defence-02-043" data-a="0"><div class="aq-h"><b>43.</b> <span class="tp"><span class="l-en">Crime across borders</span><span class="l-hi sub">सीमा पार अपराध</span></span><span class="ya"></span></div><div class="qtext l-en">A trader sells drugs for cash. Which of the following steps are parts of &quot;layering&quot;?
+1. Putting the cash into a bank in small amounts
+2. Moving the money through many accounts in different countries
+3. Buying a hotel at the end with the money, now clean
+4. Buying and selling shares through companies that exist only on paper
+Select the correct answer using the code given below:</div><div class="qtext l-hi sub">एक व्यापारी नक़द लेकर मादक पदार्थ बेचता है। निम्नलिखित में से कौन-से कदम &quot;लेयरिंग&quot; के भाग हैं?
+1. नक़द को थोड़ा-थोड़ा करके बैंक में डालना
+2. पैसे को अलग-अलग देशों के कई खातों से घुमाना
+3. अंत में साफ दिखने वाले पैसे से होटल ख़रीदना
+4. केवल काग़ज़ पर मौजूद कंपनियों के ज़रिए शेयर ख़रीदना और बेचना
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">2 and 4 only</span><span class="l-hi sub">केवल 2 और 4</span><div class="nt"><span class="l-en">Correct: 2 and 4.</span><span class="l-hi sub">सही: 2 और 4।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1, 2 and 3 only</span><span class="l-hi sub">केवल 1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: 1 and 3 are not correct, but 4 is correct.</span><span class="l-hi sub">गलत: 1 और 3 सही नहीं हैं, जबकि 4 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1, 3 and 4 only</span><span class="l-hi sub">केवल 1, 3 और 4</span><div class="nt"><span class="l-en">Wrong: 1 and 3 are not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 1 और 3 सही नहीं हैं, जबकि 2 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2, 3 and 4 only</span><span class="l-hi sub">केवल 2, 3 और 4</span><div class="nt"><span class="l-en">Wrong: 3 is not correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">1 is wrong: this is <em>placement</em>, the first step.
+2 is correct: this hides where it came from.
+3 is wrong: this is <em>integration</em>, the last step.
+4 is correct: this makes the trail longer.</div><div class="l-hi sub">1 गलत है: यह पहला कदम, <em>प्लेसमेंट</em>, है।
+2 सही है: इससे छिप जाता है कि वह कहाँ से आया।
+3 गलत है: यह आख़िरी कदम, <em>इंटीग्रेशन</em>, है।
+4 सही है: इससे पैसे का रास्ता लंबा हो जाता है।</div></div></article><article class="aq" data-q="security-defence-02-044" data-a="0"><div class="aq-h"><b>44.</b> <span class="tp"><span class="l-en">Crime across borders</span><span class="l-hi sub">सीमा पार अपराध</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about sending a wanted person to another country for trial:
+1. It is called extradition and needs a treaty or an arrangement between the two countries.
+2. India has no law on it.
+3. A Red Notice of INTERPOL forces a country to hand the person over.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">वांछित व्यक्ति को मुक़दमे के लिए दूसरे देश भेजने के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. इसे प्रत्यर्पण कहते हैं और इसके लिए दोनों देशों के बीच संधि या व्यवस्था चाहिए।
+2. भारत में इस पर कोई क़ानून नहीं है।
+3. इंटरपोल का रेड नोटिस किसी देश को व्यक्ति सौंपने के लिए बाध्य करता है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Correct: 1.</span><span class="l-hi sub">सही: 1।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 2 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 2 सही नहीं है, जबकि 1 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: 2 and 3 are not correct.</span><span class="l-hi sub">गलत: 2 और 3 सही नहीं हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: India has both kinds.
+Statement 2 is wrong: there is the Extradition Act of 1962.
+Statement 3 is wrong: each country decides for itself what weight to give to it.</div><div class="l-hi sub">कथन 1 सही है: भारत के पास दोनों प्रकार हैं।
+कथन 2 गलत है: 1962 का प्रत्यर्पण अधिनियम है।
+कथन 3 गलत है: हर देश ख़ुद तय करता है कि वह इसे कितना महत्व दे।</div></div></article><article class="aq" data-q="security-defence-02-045" data-a="1"><div class="aq-h"><b>45.</b> <span class="tp"><span class="l-en">Crime across borders</span><span class="l-hi sub">सीमा पार अपराध</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements:
+Statement I: India lies between two large areas that grow opium.
+Statement II: Afghanistan and Myanmar are in the two areas.
+Which one of the following is correct in respect of the above statements?</div><div class="qtext l-hi sub">निम्नलिखित कथनों पर विचार कीजिए:
+कथन I: भारत अफ़ीम उगाने वाले दो बड़े क्षेत्रों के बीच में है।
+कथन II: अफ़ग़ानिस्तान और म्यांमार इन दो क्षेत्रों में हैं।
+उपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Both Statement I and Statement II are correct and Statement II explains Statement I</span><span class="l-hi sub">कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की व्याख्या करता है</span><div class="nt"><span class="l-en">Wrong: II is true but is not the reason for I.</span><span class="l-hi sub">गलत: II सही है, पर I का कारण नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">Both Statement I and Statement II are correct but Statement II does not explain Statement I</span><span class="l-hi sub">कथन I और कथन II दोनों सही हैं, किन्तु कथन II, कथन I की व्याख्या नहीं करता है</span><div class="nt"><span class="l-en">Correct: II is true but is not the reason for I.</span><span class="l-hi sub">सही: II सही है, पर I का कारण नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Statement I is correct but Statement II is not correct</span><span class="l-hi sub">कथन I सही है, किन्तु कथन II सही नहीं है</span><div class="nt"><span class="l-en">Wrong: II is true but is not the reason for I.</span><span class="l-hi sub">गलत: II सही है, पर I का कारण नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Statement I is not correct but Statement II is correct</span><span class="l-hi sub">कथन I सही नहीं है, किन्तु कथन II सही है</span><div class="nt"><span class="l-en">Wrong: II is true but is not the reason for I.</span><span class="l-hi sub">गलत: II सही है, पर I का कारण नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">Statement I is correct: they are the Golden Crescent and the Golden Triangle.
+Statement II is correct: the first is in the Crescent, and the second is in the Triangle.</div><div class="l-hi sub">कथन I सही है: ये गोल्डन क्रेसेंट और गोल्डन ट्रायंगल हैं।
+कथन II सही है: पहला क्रेसेंट में है और दूसरा ट्रायंगल में।</div></div></article><article class="aq" data-q="security-defence-02-046" data-a="3"><div class="aq-h"><b>46.</b> <span class="tp"><span class="l-en">Disasters</span><span class="l-hi sub">आपदाएँ</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the change of 2025 in the law on disasters:
+1. Big cities can have an authority of their own.
+2. The National Crisis Management Committee got a place in law.
+3. The National Disaster Management Authority was ended.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">आपदा क़ानून में 2025 के बदलाव के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. बड़े नगरों का अपना प्राधिकरण हो सकता है।
+2. राष्ट्रीय संकट प्रबंधन समिति को क़ानून में जगह मिली।
+3. राष्ट्रीय आपदा प्रबंधन प्राधिकरण समाप्त कर दिया गया।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 2 is also correct.</span><span class="l-hi sub">गलत: 2 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 1 is also correct.</span><span class="l-hi sub">गलत: 1 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 and 2 are correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 और 2 सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Correct: 1 and 2.</span><span class="l-hi sub">सही: 1 और 2।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: it is for State capitals and cities with a municipal corporation.
+Statement 2 is correct: the Cabinet Secretary leads it.
+Statement 3 is wrong: it goes on, and the Prime Minister leads it.</div><div class="l-hi sub">कथन 1 सही है: यह राज्यों की राजधानियों और नगर निगम वाले नगरों के लिए है।
+कथन 2 सही है: इसकी अध्यक्षता कैबिनेट सचिव करते हैं।
+कथन 3 गलत है: वह बना हुआ है, और उसकी अध्यक्षता प्रधानमंत्री करते हैं।</div></div></article><article class="aq" data-q="security-defence-02-047" data-a="0"><div class="aq-h"><b>47.</b> <span class="tp"><span class="l-en">Disasters</span><span class="l-hi sub">आपदाएँ</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about money for relief:
+1. The State Disaster Response Fund is used first.
+2. A heatwave is on the national list of disasters.
+3. The National Disaster Response <em>Force</em> gives money to the States.
+Which of the statements given above is/are correct?</div><div class="qtext l-hi sub">राहत के पैसे के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. सबसे पहले राज्य आपदा मोचन निधि का उपयोग होता है।
+2. लू आपदाओं की राष्ट्रीय सूची में है।
+3. राष्ट्रीय आपदा मोचन <em>बल</em> राज्यों को पैसा देता है।
+उपर्युक्त में से कौन-सा/से कथन सही है/हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Correct: 1.</span><span class="l-hi sub">सही: 1।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: 2 is not correct.</span><span class="l-hi sub">गलत: 2 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 2 and 3 are not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 2 और 3 सही नहीं हैं, जबकि 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: the Centre pays the larger part of it.
+Statement 2 is wrong: it is not; the 16th Finance Commission advised adding it.
+Statement 3 is wrong: the <em>Fund</em> of the same short name does so.</div><div class="l-hi sub">कथन 1 सही है: इसका बड़ा भाग केंद्र देता है।
+कथन 2 गलत है: वह इसमें नहीं है; 16वें वित्त आयोग ने उसे जोड़ने की सलाह दी।
+कथन 3 गलत है: यह काम उसी संक्षिप्त नाम वाली <em>निधि</em> करती है।</div></div></article><article class="aq" data-q="security-defence-02-048" data-a="1"><div class="aq-h"><b>48.</b> <span class="tp"><span class="l-en">Disasters</span><span class="l-hi sub">आपदाएँ</span></span><span class="ya"></span></div><div class="qtext l-en">Which of the following are on the national list of disasters for which relief money can be used?
+1. Cloudburst
+2. Attack of pests
+3. Lightning
+4. Cold wave
+Select the correct answer using the code given below:</div><div class="qtext l-hi sub">निम्नलिखित में से कौन-सी आपदाएँ उस राष्ट्रीय सूची में हैं जिनके लिए राहत का पैसा खर्च हो सकता है?
+1. बादल फटना
+2. कीटों का हमला
+3. बिजली गिरना
+4. शीतलहर
+नीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 and 4 are correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 और 4 सही हैं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">1, 2 and 4 only</span><span class="l-hi sub">केवल 1, 2 और 4</span><div class="nt"><span class="l-en">Correct: 1, 2 and 4.</span><span class="l-hi sub">सही: 1, 2 और 4।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1, 3 and 4 only</span><span class="l-hi sub">केवल 1, 3 और 4</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 2 is correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 2 सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">2, 3 and 4 only</span><span class="l-hi sub">केवल 2, 3 और 4</span><div class="nt"><span class="l-en">Wrong: 3 is not correct, but 1 is correct.</span><span class="l-hi sub">गलत: 3 सही नहीं है, जबकि 1 सही है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">1 is correct: the list has twelve kinds of disaster.
+2 is correct: locusts are an example.
+3 is wrong: it is <em>not</em> on the list; States can use a small part of their fund for it.
+4 is correct: it is on the list together with frost.</div><div class="l-hi sub">1 सही है: सूची में बारह प्रकार की आपदाएँ हैं।
+2 सही है: टिड्डियाँ इसका उदाहरण हैं।
+3 गलत है: यह सूची में <em>नहीं</em> है; राज्य अपनी निधि का छोटा भाग इस पर लगा सकते हैं।
+4 सही है: यह पाले के साथ सूची में है।</div></div></article><article class="aq" data-q="security-defence-02-049" data-a="2"><div class="aq-h"><b>49.</b> <span class="tp"><span class="l-en">Disasters</span><span class="l-hi sub">आपदाएँ</span></span><span class="ya"></span></div><div class="qtext l-en">The weather office gives a &quot;red&quot; warning for a district. What does the colour mean?</div><div class="qtext l-hi sub">मौसम कार्यालय एक ज़िले के लिए &quot;लाल&quot; चेतावनी देता है। इस रंग का क्या अर्थ है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">Be ready</span><span class="l-hi sub">तैयार रहें</span><div class="nt"><span class="l-en">Wrong: this is orange.</span><span class="l-hi sub">गलत: यह नारंगी है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">Keep watch</span><span class="l-hi sub">नज़र रखें</span><div class="nt"><span class="l-en">Wrong: this is yellow.</span><span class="l-hi sub">गलत: यह पीला है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">Take action now</span><span class="l-hi sub">अभी कार्रवाई करें</span><div class="nt"><span class="l-en">Correct: it is the highest level.</span><span class="l-hi sub">सही: यह सबसे ऊँचा स्तर है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">No action is needed</span><span class="l-hi sub">कुछ करने की ज़रूरत नहीं</span><div class="nt"><span class="l-en">Wrong: this is green.</span><span class="l-hi sub">गलत: यह हरा है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">Green means no action, yellow means watch, orange means be ready, and red means act. A red warning is given when very heavy rain or another severe event is likely.</div><div class="l-hi sub">हरे का अर्थ है कुछ नहीं करना, पीले का नज़र रखना, नारंगी का तैयार रहना, और लाल का कार्रवाई करना। लाल चेतावनी तब दी जाती है जब बहुत भारी वर्षा या कोई और गंभीर घटना होने की संभावना हो।</div></div></article><article class="aq" data-q="security-defence-02-050" data-a="1"><div class="aq-h"><b>50.</b> <span class="tp"><span class="l-en">Disasters</span><span class="l-hi sub">आपदाएँ</span></span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements about the Sendai Framework:
+1. It runs from 2015 to 2030.
+2. Countries that miss its targets must pay a fine.
+3. One of its ideas is to &quot;build back better&quot; after a disaster.
+Which of the statements given above is/are <em>not</em> correct?</div><div class="qtext l-hi sub">सेंडाइ रूपरेखा के बारे में निम्नलिखित कथनों पर विचार कीजिए:
+1. यह 2015 से 2030 तक चलती है।
+2. जो देश इसके लक्ष्य पूरे नहीं करते, उन्हें जुर्माना देना होता है।
+3. इसका एक विचार आपदा के बाद &quot;पहले से बेहतर बनाना&quot; है।
+उपर्युक्त में से कौन-सा/से कथन सही <em>नहीं</em> है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 1 is correct, but 2 is not correct.</span><span class="l-hi sub">गलत: 1 सही है, जबकि 2 सही नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Correct: 2 is not correct.</span><span class="l-hi sub">सही: 2 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">3 only</span><span class="l-hi sub">केवल 3</span><div class="nt"><span class="l-en">Wrong: 3 is correct, but 2 is not correct.</span><span class="l-hi sub">गलत: 3 सही है, जबकि 2 सही नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Wrong: 1 and 3 are correct.</span><span class="l-hi sub">गलत: 1 और 3 सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: it came after the Hyogo Framework.
+Statement 2 is wrong: it is <em>voluntary</em>.
+Statement 3 is correct: new buildings should be safer than the old ones.</div><div class="l-hi sub">कथन 1 सही है: यह ह्योगो रूपरेखा के बाद आई।
+कथन 2 गलत है: यह <em>स्वैच्छिक</em> है।
+कथन 3 सही है: नए भवन पुराने से ज़्यादा सुरक्षित होने चाहिए।</div></div></article></main><script>(function(){var p=document.querySelector('[data-test]');if(!p)return;var id=p.getAttribute('data-test'),L='abcd',r=null;
+try{r=JSON.parse(localStorage.getItem('upsc-lastans:'+id))}catch(e){}
+if(r&&r.a){var c=0,w=0,k=0;document.querySelectorAll('.aq').forEach(function(q){if(q.getAttribute('data-a')==='-1')return;var a=+q.getAttribute('data-a'),a2=q.getAttribute('data-b'),y=r.a[q.getAttribute('data-q')],o=q.querySelectorAll('.aopts li'),b=q.querySelector('.ya');
+if(y==null){k++;b.innerHTML='<span class="l-en">Your answer: skipped</span><span class="l-hi inl">आपका उत्तर: छोड़ा</span>';b.className='ya sk';return;}
+o[y].classList.add('you');if(y===a||String(y)===a2){c++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): right</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): सही</span>';b.className='ya ok';}
+else{w++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): wrong</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): ग़लत</span>';b.className='ya no';}});
+var d=new Date(r.d),el=document.getElementById('yours');el.innerHTML='<span class="l-en">Your last attempt on this device ('+d.toLocaleDateString()+'): '+c+' right, '+w+' wrong, '+k+' skipped.</span><span class="l-hi sub">इस डिवाइस पर आपका पिछला प्रयास ('+d.toLocaleDateString()+'): '+c+' सही, '+w+' ग़लत, '+k+' छोड़े।</span>';el.hidden=false;}
+if(/[?&]print=1/.test(location.search))setTimeout(function(){window.print()},600);})();</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
