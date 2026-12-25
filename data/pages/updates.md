@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-26 (What ten years of UPSC papers show)
+- New page on all 1,000 GS questions of 2017 to 2026: questions by subject, the 20 chapters UPSC asks from most, what is rising and fading, question types by year, words that signal a trap, UPSC's official cut-offs, and how many questions to attempt. The practice target in the PYQ guide is now 110 marks. / 2017 से 2026 के सभी 1,000 GS प्रश्नों पर नया पृष्ठ: विषयवार प्रश्न, 20 अध्याय जिनसे UPSC सबसे अधिक पूछता है, क्या बढ़ और क्या घट रहा है, वर्षवार प्रश्नों के प्रकार, जाल वाले शब्द, UPSC के आधिकारिक कट-ऑफ़, और कितने प्रश्न हल करें। PYQ मार्गदर्शिका में अभ्यास का लक्ष्य अब 110 अंक है।
+
 ### 2026-12-26 (Practise by chapter)
 - New page: practise by chapter. More than 6,800 questions are now sorted by the 155 chapters of the detailed notes. The page shows your weakest chapters from the tests you have taken, how often UPSC asked from each chapter, and gives you 10, 25 or 50 questions from any chapter: real UPSC questions, subject tests, NCERT or current affairs. The daily task board now has a weekly weak-chapter session. / नया पृष्ठ: अध्याय से अभ्यास। 6,800 से अधिक प्रश्न अब विस्तृत नोट्स के 155 अध्यायों में बँटे हैं। पृष्ठ आपके दिए टेस्ट से आपके सबसे कमज़ोर अध्याय और हर अध्याय से UPSC ने कितनी बार पूछा, यह दिखाता है, और किसी भी अध्याय से 10, 25 या 50 प्रश्न देता है: UPSC के असली प्रश्न, विषय टेस्ट, NCERT या करेंट अफेयर्स। रोज़ के काम की सूची में अब हर सप्ताह कमज़ोर अध्यायों का एक अभ्यास है।
 

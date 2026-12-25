@@ -419,6 +419,7 @@ def folder_index(f, tests, notes_by_subject, months=None, live_note=''):
             f'<h1>{bih(f["label"], f["label_hi"])}</h1><p class="lede">{bi(f["blurb"], f["blurb_hi"])}</p>'
             f'<p class="small muted"><span class="l-en">{len(tests)} test{"" if len(tests) == 1 else "s"}, {total} questions</span><span class="l-hi">{len(tests)} टेस्ट, {total} प्रश्न</span></p>'
             + (f'<p>{bi("How UPSC sets the paper, year by year, and which NCERTs to read:", "UPSC प्रश्नपत्र कैसे बनाता है, वर्षवार, और कौन-सी NCERT पढ़ें:")} '
+               f'<a href="../trends.html">{bi("What ten years of papers show", "दस साल के प्रश्नपत्र क्या बताते हैं")}</a> · '
                f'<a href="../pyq-ncert.html">{bi("PYQ and NCERT guide", "PYQ और NCERT मार्गदर्शिका")}</a></p>' if f['kind'] == 'pyq' else '')
             + f'{listing}</main>')
     return shell(f['label'], body, depth=1, active=f['nav'], scripts=STATUS_JS)
@@ -595,7 +596,7 @@ def build():
     pdir = ROOT / 'data' / 'pages'
     pdir.mkdir(parents=True, exist_ok=True)
     updates = []
-    for name, active in (('pyq-ncert', 'pyq'), ('updates', '')):
+    for name, active in (('pyq-ncert', 'pyq'), ('trends', 'pyq'), ('updates', '')):
         p = pdir / f'{name}.md'
         if p.exists():
             meta, en, hi = read_md_pair(p)
@@ -993,6 +994,8 @@ def write_units(notes, bank):
                 known.setdefault(qid, []).append((nid, i + 1))
             chs.append([name, hheads[i][0].split(': ', 1)[1], len(asked[i + 1]), len({q[4:8] for q in asked[i + 1]})])
         short = next(m for m, _, _ in notes if m['id'] == nid)
+        if nid == 'ca-revision':   # its detailed chapters cover world affairs; the short notes have another name
+            short = {'title': meta['title'].split(' in detail')[0], 'title_hi': meta['title_hi'].split(' विस्तार से')[0]}
         sets.append({'c': code[nid], 't': short['title'].split(':')[0], 'th': short['title_hi'].split(':')[0], 'f': f'detail/{nid}.html', 'ch': chs})
     order = [m['id'] for m, _, _ in notes]
     sets.sort(key=lambda x: order.index(units.CODES[x['c']]))
@@ -1179,6 +1182,7 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
     <p class="sub">{bi('Official UPSC papers, what UPSC asked year by year, and the NCERT reading list for each subject.', 'UPSC के आधिकारिक प्रश्नपत्र, वर्षवार UPSC ने क्या पूछा, और हर विषय की NCERT सूची।')}</p>
     <div class="tl">
       <div class="tr"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="pyq-ncert.html">{bih('PYQ and NCERT guide', 'PYQ और NCERT मार्गदर्शिका')}</a><div class="ds">{bi('Year-wise papers, subject weightage, recurring themes, NCERT list', 'वर्षवार प्रश्नपत्र, विषयवार भार, बार-बार आने वाले विषय, NCERT सूची')}</div></div><div class="acts"><a class="btn" href="pyq-ncert.html"><span class="l-en">Open</span><span class="l-hi">खोलें</span></a></div></div>
+      <div class="tr"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="trends.html">{bih('What ten years of UPSC papers show', 'UPSC के दस साल के प्रश्नपत्र क्या बताते हैं')}</a><div class="ds">{bi('Most-asked chapters, question types, trap words, official cut-offs, how many to attempt', 'सबसे अधिक पूछे गए अध्याय, प्रश्नों के प्रकार, जाल वाले शब्द, आधिकारिक कट-ऑफ़, कितने प्रश्न हल करें')}</div></div></div>
       <div class="tr"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="updates.html">{bih('Updates and fact-check log', 'अपडेट और तथ्य-जाँच लॉग')}</a><div class="ds">{bi('What changed, and which dated facts were re-checked each week', 'क्या बदला, और हर सप्ताह कौन-से दिनांकित तथ्य दोबारा जाँचे गए')}</div></div><div class="acts"><a class="btn" href="updates.html"><span class="l-en">Open</span><span class="l-hi">खोलें</span></a></div></div>
     </div>
     <ul class="small muted" style="margin-top:10px">{upd}</ul>

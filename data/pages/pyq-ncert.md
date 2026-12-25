@@ -42,7 +42,8 @@ Coaching PDFs sometimes carry typing errors or their own answer keys. When a que
 
 - Counts are from coaching analyses (NextIAS for 2025, InsightsIAS for 2026); other institutes classify some questions differently, so read them as a rough guide, not exact figures.
 - Trends that matter for 2027: the 2026 paper was long and current-affairs heavy, with many three- and four-statement questions and more match-the-pairs. Since 2023 UPSC has used "How many of the above are correct?" questions, which make elimination harder, and paired "Statement I / Statement II" questions. Modern history has shrunk while international relations and security have grown.
-- The general-category cut-off for Paper I has moved roughly between 75 marks (2023) and 105 marks (2017) over the last decade. A safe target in practice tests is 100 or more.
+- The general-category cut-off for Paper I has moved roughly between 75 marks (2023) and 105 marks (2017) over the last decade. A safe target in practice tests is 110 or more.
+- Year-by-year counts, the most-asked chapters and all official cut-offs are on the page [what ten years of UPSC papers show](trends.html).
 
 ## Themes UPSC keeps returning to
 

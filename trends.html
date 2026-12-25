@@ -1,0 +1,1835 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>What ten years of UPSC papers show</title><meta name="description" content="Every GS Paper I question from 2017 to 2026, counted: subjects, question types, the chapters UPSC returns to, words that signal a trap, official cut-offs and how many questions to attempt."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="pyq-papers/index.html" class=on aria-current=page><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div><h1><span class="l-en">What ten years of UPSC papers show</span><span class="l-hi sub">UPSC के दस साल के प्रश्नपत्र क्या बताते हैं</span></h1><p class="lede"><span class="l-en">Every GS Paper I question from 2017 to 2026, counted: subjects, question types, the chapters UPSC returns to, words that signal a trap, official cut-offs and how many questions to attempt.</span><span class="l-hi sub">2017 से 2026 तक के GS प्रश्नपत्र I के हर प्रश्न की गिनती: विषय, प्रश्नों के प्रकार, UPSC के पसंदीदा अध्याय, जाल की ओर इशारा करने वाले शब्द, आधिकारिक कट-ऑफ़ और कितने प्रश्न हल करें।</span></p><div class="row noprint" style="margin-bottom:14px"><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">The short version</span><span class="l-hi">संक्षेप में</span></a></li><li><a href="#s1"><span class="l-en">Questions by subject</span><span class="l-hi">विषयवार प्रश्न</span></a></li><li><a href="#s2"><span class="l-en">The 20 chapters UPSC asks from most</span><span class="l-hi">20 अध्याय जिनसे UPSC सबसे अधिक पूछता है</span></a></li><li><a href="#s3"><span class="l-en">What is rising and what is fading</span><span class="l-hi">क्या बढ़ रहा है और क्या घट रहा है</span></a></li><li><a href="#s4"><span class="l-en">How the questions are asked</span><span class="l-hi">प्रश्न कैसे पूछे जाते हैं</span></a></li><li><a href="#s5"><span class="l-en">Words that signal a trap</span><span class="l-hi">जाल की ओर इशारा करने वाले शब्द</span></a></li><li><a href="#s6"><span class="l-en">Official cut-offs</span><span class="l-hi">आधिकारिक कट-ऑफ़</span></a></li><li><a href="#s7"><span class="l-en">How many questions to attempt</span><span class="l-hi">कितने प्रश्न हल करें</span></a></li><li><a href="#s8"><span class="l-en">Your next step</span><span class="l-hi">आपका अगला कदम</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>The short version</h2>
+<ul>
+<li><strong>40 of the 155 chapters</strong> in the detailed notes gave about half of all the questions. Read those first. The top 20 are listed below.</li>
+<li><strong>2026 brought back the old format.</strong> 70 of its 100 questions gave statements and asked which are correct. Only one asked "how many are correct", against 47 in 2023.</li>
+<li><strong>The highest general cut-off since 2020 is 92.66 out of 200.</strong> Aim for 110 in practice, so that a bad day still passes.</li>
+<li><strong>A blind guess gains nothing on average.</strong> Once you can rule out one option, guessing pays a little; with two ruled out, it pays well.</li>
+</ul>
+<p>These figures come from the 1,000 questions in the <a href="pyq-papers/index.html">solved papers</a> on this site. Each question is filed under one main subject, so other sites' counts will differ a little.</p></div><div class="l-hi" lang="hi"><h2>संक्षेप में</h2>
+<ul>
+<li>विस्तृत नोट्स के <strong>155 में से 40 अध्यायों</strong> से लगभग आधे प्रश्न आए। इन्हें पहले पढ़ें। सबसे ऊपर के 20 नीचे दिए हैं।</li>
+<li><strong>2026 में पुराना प्रारूप लौट आया।</strong> 100 में से 70 प्रश्नों में कथन देकर पूछा गया कि कौन-से सही हैं। "कितने सही हैं" केवल एक बार पूछा गया, जबकि 2023 में 47 बार।</li>
+<li><strong>2020 के बाद सामान्य वर्ग का सबसे ऊँचा कट-ऑफ़ 200 में से 92.66 है।</strong> अभ्यास में 110 का लक्ष्य रखें, ताकि ख़राब दिन पर भी आप पास हों।</li>
+<li><strong>बिना सोचे अनुमान से औसतन कुछ नहीं मिलता।</strong> एक विकल्प हटा सकें तो अनुमान से थोड़ा लाभ है; दो हटा सकें तो अच्छा लाभ।</li>
+</ul>
+<p>ये आँकड़े इस साइट के <a href="pyq-papers/index.html">हल किए प्रश्नपत्रों</a> के 1,000 प्रश्नों से हैं। हर प्रश्न एक ही मुख्य विषय में गिना गया है, इसलिए दूसरी साइटों की गिनती थोड़ी अलग होगी।</p></div></section><section class="pair" id="s1"><div class="l-en"><h2>Questions by subject</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Subject</th>
+<th>’17</th>
+<th>’18</th>
+<th>’19</th>
+<th>’20</th>
+<th>’21</th>
+<th>’22</th>
+<th>’23</th>
+<th>’24</th>
+<th>’25</th>
+<th>’26</th>
+<th>Total</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Economy</td>
+<td>24</td>
+<td>23</td>
+<td>25</td>
+<td>23</td>
+<td>18</td>
+<td>19</td>
+<td>18</td>
+<td>13</td>
+<td>21</td>
+<td>18</td>
+<td><strong>202</strong></td>
+</tr>
+<tr>
+<td>Polity</td>
+<td>22</td>
+<td>15</td>
+<td>15</td>
+<td>16</td>
+<td>18</td>
+<td>12</td>
+<td>15</td>
+<td>20</td>
+<td>13</td>
+<td>12</td>
+<td><strong>158</strong></td>
+</tr>
+<tr>
+<td>Science and technology</td>
+<td>8</td>
+<td>13</td>
+<td>15</td>
+<td>13</td>
+<td>14</td>
+<td>17</td>
+<td>15</td>
+<td>15</td>
+<td>15</td>
+<td>13</td>
+<td><strong>138</strong></td>
+</tr>
+<tr>
+<td>Environment</td>
+<td>13</td>
+<td>12</td>
+<td>20</td>
+<td>16</td>
+<td>13</td>
+<td>15</td>
+<td>12</td>
+<td>12</td>
+<td>11</td>
+<td>9</td>
+<td><strong>133</strong></td>
+</tr>
+<tr>
+<td>History</td>
+<td>10</td>
+<td>15</td>
+<td>12</td>
+<td>14</td>
+<td>16</td>
+<td>15</td>
+<td>10</td>
+<td>8</td>
+<td>14</td>
+<td>12</td>
+<td><strong>126</strong></td>
+</tr>
+<tr>
+<td>Geography</td>
+<td>8</td>
+<td>9</td>
+<td>7</td>
+<td>9</td>
+<td>9</td>
+<td>11</td>
+<td>14</td>
+<td>19</td>
+<td>14</td>
+<td>10</td>
+<td><strong>110</strong></td>
+</tr>
+<tr>
+<td>World affairs and awards</td>
+<td>9</td>
+<td>6</td>
+<td>2</td>
+<td>4</td>
+<td>8</td>
+<td>10</td>
+<td>12</td>
+<td>7</td>
+<td>10</td>
+<td>14</td>
+<td><strong>82</strong></td>
+</tr>
+<tr>
+<td>Art and culture</td>
+<td>4</td>
+<td>7</td>
+<td>4</td>
+<td>5</td>
+<td>4</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>8</td>
+<td><strong>39</strong></td>
+</tr>
+<tr>
+<td>Security</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>4</td>
+<td>0</td>
+<td>4</td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Economy, polity, science and environment</strong> together give about 63 questions in an average year.</li>
+<li><strong>Geography rose</strong> from about 8 questions a year in 2017–21 to about 14 in 2022–26.</li>
+<li><strong>Art and culture came back in 2026</strong> with 8 questions, after 1 or 2 a year from 2022 to 2025.</li>
+<li><strong>World affairs</strong> reached 14 in 2026, the most in ten years.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>विषयवार प्रश्न</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>विषय</th>
+<th>’17</th>
+<th>’18</th>
+<th>’19</th>
+<th>’20</th>
+<th>’21</th>
+<th>’22</th>
+<th>’23</th>
+<th>’24</th>
+<th>’25</th>
+<th>’26</th>
+<th>कुल</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>अर्थव्यवस्था</td>
+<td>24</td>
+<td>23</td>
+<td>25</td>
+<td>23</td>
+<td>18</td>
+<td>19</td>
+<td>18</td>
+<td>13</td>
+<td>21</td>
+<td>18</td>
+<td><strong>202</strong></td>
+</tr>
+<tr>
+<td>राजव्यवस्था</td>
+<td>22</td>
+<td>15</td>
+<td>15</td>
+<td>16</td>
+<td>18</td>
+<td>12</td>
+<td>15</td>
+<td>20</td>
+<td>13</td>
+<td>12</td>
+<td><strong>158</strong></td>
+</tr>
+<tr>
+<td>विज्ञान और तकनीक</td>
+<td>8</td>
+<td>13</td>
+<td>15</td>
+<td>13</td>
+<td>14</td>
+<td>17</td>
+<td>15</td>
+<td>15</td>
+<td>15</td>
+<td>13</td>
+<td><strong>138</strong></td>
+</tr>
+<tr>
+<td>पर्यावरण</td>
+<td>13</td>
+<td>12</td>
+<td>20</td>
+<td>16</td>
+<td>13</td>
+<td>15</td>
+<td>12</td>
+<td>12</td>
+<td>11</td>
+<td>9</td>
+<td><strong>133</strong></td>
+</tr>
+<tr>
+<td>इतिहास</td>
+<td>10</td>
+<td>15</td>
+<td>12</td>
+<td>14</td>
+<td>16</td>
+<td>15</td>
+<td>10</td>
+<td>8</td>
+<td>14</td>
+<td>12</td>
+<td><strong>126</strong></td>
+</tr>
+<tr>
+<td>भूगोल</td>
+<td>8</td>
+<td>9</td>
+<td>7</td>
+<td>9</td>
+<td>9</td>
+<td>11</td>
+<td>14</td>
+<td>19</td>
+<td>14</td>
+<td>10</td>
+<td><strong>110</strong></td>
+</tr>
+<tr>
+<td>विश्व और पुरस्कार</td>
+<td>9</td>
+<td>6</td>
+<td>2</td>
+<td>4</td>
+<td>8</td>
+<td>10</td>
+<td>12</td>
+<td>7</td>
+<td>10</td>
+<td>14</td>
+<td><strong>82</strong></td>
+</tr>
+<tr>
+<td>कला और संस्कृति</td>
+<td>4</td>
+<td>7</td>
+<td>4</td>
+<td>5</td>
+<td>4</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>8</td>
+<td><strong>39</strong></td>
+</tr>
+<tr>
+<td>सुरक्षा</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>4</td>
+<td>0</td>
+<td>4</td>
+<td><strong>12</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>अर्थव्यवस्था, राजव्यवस्था, विज्ञान और पर्यावरण</strong> से मिलकर औसतन हर साल लगभग 63 प्रश्न आते हैं।</li>
+<li><strong>भूगोल बढ़ा है:</strong> 2017–21 में साल के लगभग 8 प्रश्न, 2022–26 में लगभग 14।</li>
+<li><strong>कला और संस्कृति 2026 में लौटी:</strong> 8 प्रश्न, जबकि 2022 से 2025 तक साल में 1 या 2 ही थे।</li>
+<li><strong>विश्व घटनाओं</strong> से 2026 में 14 प्रश्न आए, दस साल में सबसे अधिक।</li>
+</ul></div></section><section class="pair" id="s2"><div class="l-en"><h2>The 20 chapters UPSC asks from most</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>Subject</th>
+<th>Questions</th>
+<th>Years (of 10)</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="detail/polity.html#s15">Political ideas, governance and rights laws</a></td>
+<td>Polity</td>
+<td>25</td>
+<td>9</td>
+<td><a href="practice.html#Pg">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/environment.html#s2">Animals and plants UPSC asks about</a></td>
+<td>Environment</td>
+<td>20</td>
+<td>9</td>
+<td><a href="practice.html#V3">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s4">Digital payments, online trade and small loans</a></td>
+<td>Economy</td>
+<td>20</td>
+<td>8</td>
+<td><a href="practice.html#E5">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/polity.html#s5">Directive Principles, Duties, amendment and the basic structure</a></td>
+<td>Polity</td>
+<td>17</td>
+<td>8</td>
+<td><a href="practice.html#P6">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/geography-physical.html#s8">World map I: seas, straits, Europe and Asia</a></td>
+<td>World geography</td>
+<td>16</td>
+<td>9</td>
+<td><a href="practice.html#G9">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/environment.html#s8">Water, waste, plastics and chemicals</a></td>
+<td>Environment</td>
+<td>16</td>
+<td>8</td>
+<td><a href="practice.html#V9">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s10">World trade and money bodies</a></td>
+<td>Economy</td>
+<td>16</td>
+<td>7</td>
+<td><a href="practice.html#Eb">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s13">Industry, labour, skills and quality marks</a></td>
+<td>Economy</td>
+<td>15</td>
+<td>9</td>
+<td><a href="practice.html#Ee">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s3">Banks, loans and bad debts</a></td>
+<td>Economy</td>
+<td>15</td>
+<td>8</td>
+<td><a href="practice.html#E4">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s6">Shares, funds, insurance and pensions</a></td>
+<td>Economy</td>
+<td>15</td>
+<td>8</td>
+<td><a href="practice.html#E7">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/science-tech.html#s8">Genes and gene technology</a></td>
+<td>Science</td>
+<td>15</td>
+<td>8</td>
+<td><a href="practice.html#S9">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s2">Money, the RBI and monetary policy</a></td>
+<td>Economy</td>
+<td>14</td>
+<td>8</td>
+<td><a href="practice.html#E3">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s14">Energy, minerals, ports and transport</a></td>
+<td>Economy</td>
+<td>14</td>
+<td>8</td>
+<td><a href="practice.html#Ef">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/environment.html#s10">Climate agreements and climate groups</a></td>
+<td>Environment</td>
+<td>14</td>
+<td>7</td>
+<td><a href="practice.html#Vb">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s11">Farm prices, food and credit</a></td>
+<td>Economy</td>
+<td>14</td>
+<td>5</td>
+<td><a href="practice.html#Ec">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s7">The Budget, deficits and government debt</a></td>
+<td>Economy</td>
+<td>13</td>
+<td>8</td>
+<td><a href="practice.html#E8">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/science-tech.html#s5">Clean energy, hydrogen, batteries and vehicles</a></td>
+<td>Science</td>
+<td>13</td>
+<td>8</td>
+<td><a href="practice.html#S6">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/ca-revision.html#s4">Conflicts and places in the news</a></td>
+<td>World affairs and awards</td>
+<td>13</td>
+<td>4</td>
+<td><a href="practice.html#R5">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/polity.html#s1">Making of the Constitution, Preamble, Parts and Schedules</a></td>
+<td>Polity</td>
+<td>12</td>
+<td>8</td>
+<td><a href="practice.html#P2">Practise</a></td>
+</tr>
+<tr>
+<td><a href="detail/polity.html#s4">Fundamental Rights II: liberty, religion, minorities and writs</a></td>
+<td>Polity</td>
+<td>12</td>
+<td>8</td>
+<td><a href="practice.html#P5">Practise</a></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>A few questions belong to two chapters and are counted in both.</li>
+<li>Twenty-nine chapters gave two questions or fewer in ten years. Read them once and move on.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>20 अध्याय जिनसे UPSC सबसे अधिक पूछता है</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>अध्याय</th>
+<th>विषय</th>
+<th>प्रश्न</th>
+<th>वर्ष (10 में से)</th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="detail/polity.html#s15">राजनीतिक विचार, शासन और अधिकारों के क़ानून</a></td>
+<td>राजव्यवस्था</td>
+<td>25</td>
+<td>9</td>
+<td><a href="practice.html#Pg">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/environment.html#s2">वे जानवर और पौधे जिन पर UPSC पूछता है</a></td>
+<td>पर्यावरण</td>
+<td>20</td>
+<td>9</td>
+<td><a href="practice.html#V3">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s4">डिजिटल भुगतान, ऑनलाइन व्यापार और छोटे ऋण</a></td>
+<td>अर्थव्यवस्था</td>
+<td>20</td>
+<td>8</td>
+<td><a href="practice.html#E5">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/polity.html#s5">नीति निदेशक तत्त्व, कर्तव्य, संशोधन और मूल ढाँचा</a></td>
+<td>राजव्यवस्था</td>
+<td>17</td>
+<td>8</td>
+<td><a href="practice.html#P6">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/geography-physical.html#s8">विश्व मानचित्र I: समुद्र, जलडमरूमध्य, यूरोप और एशिया</a></td>
+<td>विश्व भूगोल</td>
+<td>16</td>
+<td>9</td>
+<td><a href="practice.html#G9">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/environment.html#s8">पानी, कचरा, प्लास्टिक और रसायन</a></td>
+<td>पर्यावरण</td>
+<td>16</td>
+<td>8</td>
+<td><a href="practice.html#V9">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s10">विश्व व्यापार और मुद्रा की संस्थाएँ</a></td>
+<td>अर्थव्यवस्था</td>
+<td>16</td>
+<td>7</td>
+<td><a href="practice.html#Eb">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s13">उद्योग, श्रम, कौशल और गुणवत्ता चिह्न</a></td>
+<td>अर्थव्यवस्था</td>
+<td>15</td>
+<td>9</td>
+<td><a href="practice.html#Ee">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s3">बैंक, ऋण और डूबते क़र्ज़</a></td>
+<td>अर्थव्यवस्था</td>
+<td>15</td>
+<td>8</td>
+<td><a href="practice.html#E4">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s6">शेयर, फ़ंड, बीमा और पेंशन</a></td>
+<td>अर्थव्यवस्था</td>
+<td>15</td>
+<td>8</td>
+<td><a href="practice.html#E7">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/science-tech.html#s8">जीन और जीन प्रौद्योगिकी</a></td>
+<td>विज्ञान</td>
+<td>15</td>
+<td>8</td>
+<td><a href="practice.html#S9">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s2">मुद्रा, RBI और मौद्रिक नीति</a></td>
+<td>अर्थव्यवस्था</td>
+<td>14</td>
+<td>8</td>
+<td><a href="practice.html#E3">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s14">ऊर्जा, खनिज, बंदरगाह और परिवहन</a></td>
+<td>अर्थव्यवस्था</td>
+<td>14</td>
+<td>8</td>
+<td><a href="practice.html#Ef">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/environment.html#s10">जलवायु समझौते और जलवायु समूह</a></td>
+<td>पर्यावरण</td>
+<td>14</td>
+<td>7</td>
+<td><a href="practice.html#Vb">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s11">कृषि कीमतें, खाद्य और ऋण</a></td>
+<td>अर्थव्यवस्था</td>
+<td>14</td>
+<td>5</td>
+<td><a href="practice.html#Ec">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s7">बजट, घाटे और सरकारी ऋण</a></td>
+<td>अर्थव्यवस्था</td>
+<td>13</td>
+<td>8</td>
+<td><a href="practice.html#E8">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/science-tech.html#s5">स्वच्छ ऊर्जा, हाइड्रोजन, बैटरी और वाहन</a></td>
+<td>विज्ञान</td>
+<td>13</td>
+<td>8</td>
+<td><a href="practice.html#S6">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/ca-revision.html#s4">संघर्ष और चर्चित स्थान</a></td>
+<td>विश्व और पुरस्कार</td>
+<td>13</td>
+<td>4</td>
+<td><a href="practice.html#R5">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/polity.html#s1">संविधान निर्माण, उद्देशिका, भाग और अनुसूचियाँ</a></td>
+<td>राजव्यवस्था</td>
+<td>12</td>
+<td>8</td>
+<td><a href="practice.html#P2">अभ्यास</a></td>
+</tr>
+<tr>
+<td><a href="detail/polity.html#s4">मूल अधिकार II: दैहिक स्वतंत्रता, धर्म, अल्पसंख्यक और रिट</a></td>
+<td>राजव्यवस्था</td>
+<td>12</td>
+<td>8</td>
+<td><a href="practice.html#P5">अभ्यास</a></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>कुछ प्रश्न दो अध्यायों के हैं और दोनों में गिने गए हैं।</li>
+<li>उनतीस अध्यायों से दस साल में दो या उससे कम प्रश्न आए। इन्हें एक बार पढ़कर आगे बढ़ें।</li>
+</ul></div></section><section class="pair" id="s3"><div class="l-en"><h2>What is rising and what is fading</h2>
+<p>Questions asked in each five-year half. The numbers are small, so treat them as a hint, not a rule.</p>
+<p><strong>Asked more often now</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>2017–21</th>
+<th>2022–26</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="detail/ca-revision.html#s4">Conflicts and places in the news</a></td>
+<td>2</td>
+<td>11</td>
+</tr>
+<tr>
+<td><a href="detail/geography-physical.html#s4">The atmosphere and its heat</a></td>
+<td>1</td>
+<td>10</td>
+</tr>
+<tr>
+<td><a href="detail/science-tech.html#s13">Defence technology</a></td>
+<td>1</td>
+<td>9</td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s6">Shares, funds, insurance and pensions</a></td>
+<td>4</td>
+<td>11</td>
+</tr>
+<tr>
+<td><a href="detail/science-tech.html#s5">Clean energy, hydrogen, batteries and vehicles</a></td>
+<td>3</td>
+<td>10</td>
+</tr>
+<tr>
+<td><a href="detail/environment.html#s2">Animals and plants UPSC asks about</a></td>
+<td>7</td>
+<td>13</td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s4">Digital payments, online trade and small loans</a></td>
+<td>7</td>
+<td>13</td>
+</tr>
+<tr>
+<td><a href="detail/geography-physical.html#s10">World resources, population and economy</a></td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="detail/science-tech.html#s10">Computers, artificial intelligence, chips and quantum</a></td>
+<td>2</td>
+<td>7</td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s7">The Budget, deficits and government debt</a></td>
+<td>4</td>
+<td>9</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Asked less often now</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Chapter</th>
+<th>2017–21</th>
+<th>2022–26</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="detail/economy.html#s11">Farm prices, food and credit</a></td>
+<td>12</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="detail/environment.html#s3">Protected areas and rescue projects</a></td>
+<td>11</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="detail/history-modern.html#s14">Workers, women, press and people</a></td>
+<td>8</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s9">India's money and trade with the world</a></td>
+<td>9</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s3">Banks, loans and bad debts</a></td>
+<td>11</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="detail/polity.html#s5">Directive Principles, Duties, amendment and the basic structure</a></td>
+<td>12</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">What to do with this</div><p>Do not drop a fading chapter. UPSC can bring back a topic, as it did with art and culture in 2026. Use the list to decide what to revise a third time.</p></div></div><div class="l-hi" lang="hi"><h2>क्या बढ़ रहा है और क्या घट रहा है</h2>
+<p>पाँच-पाँच साल के दो हिस्सों में पूछे गए प्रश्न। संख्याएँ छोटी हैं, इसलिए इन्हें संकेत मानें, नियम नहीं।</p>
+<p><strong>अब अधिक पूछे जाते हैं</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>अध्याय</th>
+<th>2017–21</th>
+<th>2022–26</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="detail/ca-revision.html#s4">संघर्ष और चर्चित स्थान</a></td>
+<td>2</td>
+<td>11</td>
+</tr>
+<tr>
+<td><a href="detail/geography-physical.html#s4">वायुमंडल और उसकी ऊष्मा</a></td>
+<td>1</td>
+<td>10</td>
+</tr>
+<tr>
+<td><a href="detail/science-tech.html#s13">रक्षा प्रौद्योगिकी</a></td>
+<td>1</td>
+<td>9</td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s6">शेयर, फ़ंड, बीमा और पेंशन</a></td>
+<td>4</td>
+<td>11</td>
+</tr>
+<tr>
+<td><a href="detail/science-tech.html#s5">स्वच्छ ऊर्जा, हाइड्रोजन, बैटरी और वाहन</a></td>
+<td>3</td>
+<td>10</td>
+</tr>
+<tr>
+<td><a href="detail/environment.html#s2">वे जानवर और पौधे जिन पर UPSC पूछता है</a></td>
+<td>7</td>
+<td>13</td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s4">डिजिटल भुगतान, ऑनलाइन व्यापार और छोटे ऋण</a></td>
+<td>7</td>
+<td>13</td>
+</tr>
+<tr>
+<td><a href="detail/geography-physical.html#s10">विश्व संसाधन, जनसंख्या और अर्थव्यवस्था</a></td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td><a href="detail/science-tech.html#s10">कंप्यूटर, कृत्रिम बुद्धिमत्ता, चिप और क्वांटम</a></td>
+<td>2</td>
+<td>7</td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s7">बजट, घाटे और सरकारी ऋण</a></td>
+<td>4</td>
+<td>9</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>अब कम पूछे जाते हैं</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>अध्याय</th>
+<th>2017–21</th>
+<th>2022–26</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="detail/economy.html#s11">कृषि कीमतें, खाद्य और ऋण</a></td>
+<td>12</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="detail/environment.html#s3">संरक्षित क्षेत्र और बचाव परियोजनाएँ</a></td>
+<td>11</td>
+<td>1</td>
+</tr>
+<tr>
+<td><a href="detail/history-modern.html#s14">मज़दूर, महिलाएँ, प्रेस और व्यक्ति</a></td>
+<td>8</td>
+<td>0</td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s9">विश्व के साथ भारत का धन और व्यापार</a></td>
+<td>9</td>
+<td>2</td>
+</tr>
+<tr>
+<td><a href="detail/economy.html#s3">बैंक, ऋण और डूबते क़र्ज़</a></td>
+<td>11</td>
+<td>4</td>
+</tr>
+<tr>
+<td><a href="detail/polity.html#s5">नीति निदेशक तत्त्व, कर्तव्य, संशोधन और मूल ढाँचा</a></td>
+<td>12</td>
+<td>5</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">इसका उपयोग कैसे करें</div><p>घटते अध्याय को छोड़ें नहीं। UPSC किसी विषय को वापस ला सकता है, जैसे 2026 में कला और संस्कृति को लाया। इस सूची से तय करें कि तीसरी बार क्या दोहराना है।</p></div></div></section><section class="pair" id="s4"><div class="l-en"><h2>How the questions are asked</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Year</th>
+<th>Statements with a code</th>
+<th>"How many are correct?"</th>
+<th>Pairs and lists to match</th>
+<th>Statement I and II</th>
+<th>Direct</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2017</td>
+<td>55</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>42</td>
+</tr>
+<tr>
+<td>2018</td>
+<td>53</td>
+<td>0</td>
+<td>6</td>
+<td>0</td>
+<td>41</td>
+</tr>
+<tr>
+<td>2019</td>
+<td>46</td>
+<td>0</td>
+<td>6</td>
+<td>0</td>
+<td>48</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>59</td>
+<td>0</td>
+<td>5</td>
+<td>0</td>
+<td>36</td>
+</tr>
+<tr>
+<td>2021</td>
+<td>57</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>41</td>
+</tr>
+<tr>
+<td>2022</td>
+<td>63</td>
+<td>8</td>
+<td>1</td>
+<td>0</td>
+<td>28</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>7</td>
+<td>47</td>
+<td>0</td>
+<td>18</td>
+<td>28</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>42</td>
+<td>17</td>
+<td>2</td>
+<td>13</td>
+<td>26</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>42</td>
+<td>27</td>
+<td>0</td>
+<td>14</td>
+<td>17</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>70</td>
+<td>1</td>
+<td>9</td>
+<td>0</td>
+<td>20</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>"How many" questions</strong> give no help from the options: you must be sure of every statement. They were 47 of 100 in 2023 and have fallen since, but UPSC can use them again. "How many pairs are correct" is counted here too.</li>
+<li><strong>"Not correct" questions</strong> rose to 6 in 2026. Circle the word "not" before you read the options.</li>
+<li><strong>Dropped questions:</strong> UPSC dropped 9 questions in these ten papers. If a question looks broken, move on; do not lose five minutes to it.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>प्रश्न कैसे पूछे जाते हैं</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>वर्ष</th>
+<th>कथन और कूट</th>
+<th>"कितने सही हैं?"</th>
+<th>युग्म और सूची मिलान</th>
+<th>कथन I और II</th>
+<th>सीधे प्रश्न</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2017</td>
+<td>55</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>42</td>
+</tr>
+<tr>
+<td>2018</td>
+<td>53</td>
+<td>0</td>
+<td>6</td>
+<td>0</td>
+<td>41</td>
+</tr>
+<tr>
+<td>2019</td>
+<td>46</td>
+<td>0</td>
+<td>6</td>
+<td>0</td>
+<td>48</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>59</td>
+<td>0</td>
+<td>5</td>
+<td>0</td>
+<td>36</td>
+</tr>
+<tr>
+<td>2021</td>
+<td>57</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+<td>41</td>
+</tr>
+<tr>
+<td>2022</td>
+<td>63</td>
+<td>8</td>
+<td>1</td>
+<td>0</td>
+<td>28</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>7</td>
+<td>47</td>
+<td>0</td>
+<td>18</td>
+<td>28</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>42</td>
+<td>17</td>
+<td>2</td>
+<td>13</td>
+<td>26</td>
+</tr>
+<tr>
+<td>2025</td>
+<td>42</td>
+<td>27</td>
+<td>0</td>
+<td>14</td>
+<td>17</td>
+</tr>
+<tr>
+<td>2026</td>
+<td>70</td>
+<td>1</td>
+<td>9</td>
+<td>0</td>
+<td>20</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>"कितने" वाले प्रश्नों</strong> में विकल्पों से मदद नहीं मिलती: हर कथन पर पक्का होना पड़ता है। 2023 में ये 100 में से 47 थे और तब से घटे हैं, पर UPSC इन्हें फिर ला सकता है। "कितने युग्म सही हैं" भी इसी में गिना गया है।</li>
+<li><strong>"सही नहीं है" वाले प्रश्न</strong> 2026 में बढ़कर 6 हो गए। विकल्प पढ़ने से पहले "नहीं" शब्द पर घेरा लगाएँ।</li>
+<li><strong>हटाए गए प्रश्न:</strong> इन दस प्रश्नपत्रों में UPSC ने 9 प्रश्न हटाए। कोई प्रश्न गड़बड़ लगे तो आगे बढ़ें, उस पर पाँच मिनट न गँवाएँ।</li>
+</ul></div></section><section class="pair" id="s5"><div class="l-en"><h2>Words that signal a trap</h2>
+<p>We checked 1,522 statements in UPSC's own questions against its answer keys. 61% were right and 39% were wrong.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Word in the statement</th>
+<th>Times used</th>
+<th>Statement was right</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“only”</td>
+<td>36</td>
+<td>10 (28%)</td>
+</tr>
+<tr>
+<td>“cannot”</td>
+<td>17</td>
+<td>5 (29%)</td>
+</tr>
+<tr>
+<td>“all”</td>
+<td>37</td>
+<td>19 (51%)</td>
+</tr>
+<tr>
+<td>“no”</td>
+<td>25</td>
+<td>15 (60%)</td>
+</tr>
+<tr>
+<td>“can”</td>
+<td>98</td>
+<td>72 (73%)</td>
+</tr>
+<tr>
+<td>“may”</td>
+<td>11</td>
+<td>8 (73%)</td>
+</tr>
+<tr>
+<td>“some”</td>
+<td>21</td>
+<td>19 (90%)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>"Only" is the word to stop at.</strong> Fewer than 3 in 10 statements with "only" were right. Ask yourself: is there any other case?</li>
+<li><strong>"Can", "may" and "some" are usually safe</strong>, because one example makes them true.</li>
+<li><strong>"All" tells you nothing.</strong> Half of those statements were right.</li>
+<li><strong>The options hide no pattern.</strong> "1, 2 and 3" was the answer in 29% of the questions that offered it, "Both 1 and 2" in 29% and "Neither" in 23%. That is close to the 25% you would expect by chance, so never pick an option for its shape.</li>
+</ul>
+<div class="callout"><div class="ct">Use this last</div><p>These are odds, not rules, and some rest on under 25 statements. Use them only when you have used up what you know and are stuck between two options.</p></div></div><div class="l-hi" lang="hi"><h2>जाल की ओर इशारा करने वाले शब्द</h2>
+<p>हमने UPSC के प्रश्नों के 1,522 कथन उसकी उत्तर कुंजी से मिलाए। 61% सही थे और 39% गलत।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>कथन में शब्द</th>
+<th>कितनी बार आया</th>
+<th>कथन सही निकला</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>“only” (केवल)</td>
+<td>36</td>
+<td>10 (28%)</td>
+</tr>
+<tr>
+<td>“cannot” (नहीं कर सकता)</td>
+<td>17</td>
+<td>5 (29%)</td>
+</tr>
+<tr>
+<td>“all” (सभी)</td>
+<td>37</td>
+<td>19 (51%)</td>
+</tr>
+<tr>
+<td>“no” (कोई नहीं)</td>
+<td>25</td>
+<td>15 (60%)</td>
+</tr>
+<tr>
+<td>“can” (कर सकता है)</td>
+<td>98</td>
+<td>72 (73%)</td>
+</tr>
+<tr>
+<td>“may” (हो सकता है)</td>
+<td>11</td>
+<td>8 (73%)</td>
+</tr>
+<tr>
+<td>“some” (कुछ)</td>
+<td>21</td>
+<td>19 (90%)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>"केवल" पर रुकें।</strong> "केवल" वाले 10 में से 3 से भी कम कथन सही थे। ख़ुद से पूछें: क्या कोई और स्थिति भी है?</li>
+<li><strong>"कर सकता है", "हो सकता है" और "कुछ" प्रायः सुरक्षित हैं</strong>, क्योंकि एक उदाहरण से ही ये सही हो जाते हैं।</li>
+<li><strong>"सभी" से कुछ पता नहीं चलता।</strong> ऐसे आधे कथन सही थे।</li>
+<li><strong>विकल्पों में कोई पैटर्न नहीं है।</strong> जहाँ "1, 2 और 3" विकल्प था, वहाँ वह 29% बार उत्तर था; "1 और 2 दोनों" 29% और "न तो 1, न ही 2" 23% बार। संयोग से 25% की ही उम्मीद होती है, इसलिए किसी विकल्प को उसकी शक्ल देखकर न चुनें।</li>
+</ul>
+<div class="callout"><div class="ct">इसे सबसे अंत में अपनाएँ</div><p>ये संभावनाएँ हैं, नियम नहीं, और कुछ तो 25 से कम कथनों पर टिकी हैं। इन्हें तभी अपनाएँ जब अपना ज्ञान लगा चुके हों और दो विकल्पों के बीच अटके हों।</p></div></div></section><section class="pair" id="s6"><div class="l-en"><h2>Official cut-offs</h2>
+<p>Marks out of 200 in GS Paper I, from UPSC's own cut-off lists. CSAT is separate: it only needs 33%, which is 66.67 marks.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Prelims of</th>
+<th>General</th>
+<th>EWS</th>
+<th>OBC</th>
+<th>SC</th>
+<th>ST</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025</td>
+<td>92.66</td>
+<td>89.34</td>
+<td>92.00</td>
+<td>84.00</td>
+<td>82.66</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>87.98</td>
+<td>85.92</td>
+<td>87.28</td>
+<td>79.03</td>
+<td>74.23</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>75.41</td>
+<td>68.02</td>
+<td>74.75</td>
+<td>59.25</td>
+<td>47.82</td>
+</tr>
+<tr>
+<td>2022</td>
+<td>88.22</td>
+<td>82.83</td>
+<td>87.54</td>
+<td>74.08</td>
+<td>69.35</td>
+</tr>
+<tr>
+<td>2021</td>
+<td>87.54</td>
+<td>80.14</td>
+<td>84.85</td>
+<td>75.41</td>
+<td>70.71</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>92.51</td>
+<td>77.55</td>
+<td>89.12</td>
+<td>74.84</td>
+<td>68.71</td>
+</tr>
+<tr>
+<td>2019</td>
+<td>98.00</td>
+<td>90.00</td>
+<td>95.34</td>
+<td>82.00</td>
+<td>77.34</td>
+</tr>
+<tr>
+<td>2018</td>
+<td>98.00</td>
+<td>–</td>
+<td>96.66</td>
+<td>84.00</td>
+<td>83.34</td>
+</tr>
+<tr>
+<td>2017</td>
+<td>105.34</td>
+<td>–</td>
+<td>102.66</td>
+<td>88.66</td>
+<td>88.66</td>
+</tr>
+<tr>
+<td>2016</td>
+<td>116.00</td>
+<td>–</td>
+<td>110.66</td>
+<td>99.34</td>
+<td>96.00</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>The cut-off fell when the paper was hard: 2023 had 65 "how many" and "Statement I and II" questions and the lowest cut-off of the ten years.</li>
+<li>It has risen every year since: 75.41, then 87.98, then 92.66. UPSC publishes the 2026 figure only after the final result.</li>
+<li>Sources: UPSC's cut-off PDFs, all listed on its <a href="https://upsc.gov.in/archived-exam-documents/cut-off-marks/">cut-off marks page</a>.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>आधिकारिक कट-ऑफ़</h2>
+<p>GS प्रश्नपत्र I में 200 में से अंक, UPSC की अपनी कट-ऑफ़ सूचियों से। CSAT अलग है: उसमें केवल 33% यानी 66.67 अंक चाहिए।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>किस वर्ष की परीक्षा</th>
+<th>सामान्य</th>
+<th>EWS</th>
+<th>OBC</th>
+<th>SC</th>
+<th>ST</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2025</td>
+<td>92.66</td>
+<td>89.34</td>
+<td>92.00</td>
+<td>84.00</td>
+<td>82.66</td>
+</tr>
+<tr>
+<td>2024</td>
+<td>87.98</td>
+<td>85.92</td>
+<td>87.28</td>
+<td>79.03</td>
+<td>74.23</td>
+</tr>
+<tr>
+<td>2023</td>
+<td>75.41</td>
+<td>68.02</td>
+<td>74.75</td>
+<td>59.25</td>
+<td>47.82</td>
+</tr>
+<tr>
+<td>2022</td>
+<td>88.22</td>
+<td>82.83</td>
+<td>87.54</td>
+<td>74.08</td>
+<td>69.35</td>
+</tr>
+<tr>
+<td>2021</td>
+<td>87.54</td>
+<td>80.14</td>
+<td>84.85</td>
+<td>75.41</td>
+<td>70.71</td>
+</tr>
+<tr>
+<td>2020</td>
+<td>92.51</td>
+<td>77.55</td>
+<td>89.12</td>
+<td>74.84</td>
+<td>68.71</td>
+</tr>
+<tr>
+<td>2019</td>
+<td>98.00</td>
+<td>90.00</td>
+<td>95.34</td>
+<td>82.00</td>
+<td>77.34</td>
+</tr>
+<tr>
+<td>2018</td>
+<td>98.00</td>
+<td>–</td>
+<td>96.66</td>
+<td>84.00</td>
+<td>83.34</td>
+</tr>
+<tr>
+<td>2017</td>
+<td>105.34</td>
+<td>–</td>
+<td>102.66</td>
+<td>88.66</td>
+<td>88.66</td>
+</tr>
+<tr>
+<td>2016</td>
+<td>116.00</td>
+<td>–</td>
+<td>110.66</td>
+<td>99.34</td>
+<td>96.00</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>पेपर कठिन होने पर कट-ऑफ़ गिरा: 2023 में "कितने" और "कथन I और II" वाले 65 प्रश्न थे और कट-ऑफ़ दस साल में सबसे कम रहा।</li>
+<li>तब से यह हर साल बढ़ा है: 75.41, फिर 87.98, फिर 92.66। 2026 का आँकड़ा UPSC अंतिम परिणाम के बाद ही जारी करेगा।</li>
+<li>स्रोत: UPSC के कट-ऑफ़ PDF, जिनकी सूची उसके <a href="https://upsc.gov.in/archived-exam-documents/cut-off-marks/">कट-ऑफ़ पृष्ठ</a> पर है।</li>
+</ul></div></section><section class="pair" id="s7"><div class="l-en"><h2>How many questions to attempt</h2>
+<p>A right answer earns 2 marks and a wrong one costs 0.67. This is your net score:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Questions attempted</th>
+<th>60% right</th>
+<th>70% right</th>
+<th>80% right</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60</td>
+<td>56</td>
+<td>72</td>
+<td>88</td>
+</tr>
+<tr>
+<td>70</td>
+<td>65</td>
+<td>84</td>
+<td>103</td>
+</tr>
+<tr>
+<td>80</td>
+<td>75</td>
+<td>96</td>
+<td>117</td>
+</tr>
+<tr>
+<td>90</td>
+<td>84</td>
+<td>108</td>
+<td>132</td>
+</tr>
+<tr>
+<td>100</td>
+<td>93</td>
+<td>120</td>
+<td>147</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Accuracy matters more than attempts.</strong> 70 questions at 80% beat 90 questions at 60%.</li>
+<li><strong>When to guess:</strong></li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Options you can rule out</th>
+<th>Average gain from guessing</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>None</td>
+<td>0</td>
+</tr>
+<tr>
+<td>One</td>
+<td>+0.22</td>
+</tr>
+<tr>
+<td>Two</td>
+<td>+0.67</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>A plan for the hall:</strong> first go through the whole paper and answer what you know. In the second round, answer those where you can rule out two options. In the third, take those with one ruled out only if you still have time. Leave the rest.</li>
+<li>Find your own numbers in the <a href="mock-tests/index.html">mocks</a>: write down how many you attempted and what share was right, and see which row of the table you are in.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>कितने प्रश्न हल करें</h2>
+<p>सही उत्तर पर 2 अंक मिलते हैं और गलत पर 0.67 कटते हैं। आपके शुद्ध अंक इतने होंगे:</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>हल किए प्रश्न</th>
+<th>60% सही</th>
+<th>70% सही</th>
+<th>80% सही</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>60</td>
+<td>56</td>
+<td>72</td>
+<td>88</td>
+</tr>
+<tr>
+<td>70</td>
+<td>65</td>
+<td>84</td>
+<td>103</td>
+</tr>
+<tr>
+<td>80</td>
+<td>75</td>
+<td>96</td>
+<td>117</td>
+</tr>
+<tr>
+<td>90</td>
+<td>84</td>
+<td>108</td>
+<td>132</td>
+</tr>
+<tr>
+<td>100</td>
+<td>93</td>
+<td>120</td>
+<td>147</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>प्रश्नों की संख्या से ज़्यादा सटीकता मायने रखती है।</strong> 80% सटीकता से 70 प्रश्न, 60% सटीकता से 90 प्रश्नों से बेहतर हैं।</li>
+<li><strong>अनुमान कब लगाएँ:</strong></li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>जितने विकल्प हटा सकें</th>
+<th>अनुमान से औसत लाभ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>एक भी नहीं</td>
+<td>0</td>
+</tr>
+<tr>
+<td>एक</td>
+<td>+0.22</td>
+</tr>
+<tr>
+<td>दो</td>
+<td>+0.67</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>परीक्षा कक्ष की योजना:</strong> पहले पूरा पेपर देखें और जो आता है वह हल करें। दूसरे दौर में वे प्रश्न लें जिनमें दो विकल्प हटा सकें। तीसरे दौर में, समय बचे तभी, वे लें जिनमें एक विकल्प हटे। बाकी छोड़ दें।</li>
+<li>अपने आँकड़े <a href="mock-tests/index.html">मॉक</a> से निकालें: कितने प्रश्न किए और कितने प्रतिशत सही हुए, यह लिखें और देखें कि आप तालिका की किस पंक्ति में हैं।</li>
+</ul></div></section><section class="pair" id="s8"><div class="l-en"><h2>Your next step</h2>
+<ul>
+<li>See <a href="practice.html">which chapters cost you marks</a> and practise only those.</li>
+<li>Take the <a href="pyq-papers/pyq-2026-gs1.html">2026 paper</a> in Exam mode if you have not yet: it is the best guide to the format for 2027.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>आपका अगला कदम</h2>
+<ul>
+<li>देखें कि <a href="practice.html">किन अध्यायों में आपके अंक कट रहे हैं</a> और केवल उन्हीं का अभ्यास करें।</li>
+<li><a href="pyq-papers/pyq-2026-gs1.html">2026 का प्रश्नपत्र</a> अभी तक न दिया हो तो परीक्षा मोड में दें: 2027 के प्रारूप का यही सबसे अच्छा संकेत है।</li>
+</ul></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
