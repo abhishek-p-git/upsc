@@ -1,6 +1,6 @@
 {
- "total": 6938,
- "hindi": 6938,
+ "total": 7038,
+ "hindi": 7038,
  "folders": [
   {
    "folder": "other-questions",
@@ -70,6 +70,91 @@
       ]
      ],
      "file": "other-questions/art-culture-01.html"
+    },
+    {
+     "id": "art-culture-02",
+     "title": "Art & Culture Test 02: Temples, Paintings, Performing Arts, Thought and Heritage",
+     "title_hi": "कला एवं संस्कृति टेस्ट 02: मंदिर, चित्रकला, प्रदर्शन कलाएँ, दर्शन और विरासत",
+     "desc": "100 more questions: temple styles and sites, Buddhist and Jain places, Sultanate, Mughal and modern buildings, schools of painting and modern artists, music, dance, theatre, languages and books, schools of thought, festivals, crafts, UNESCO lists and heritage laws.",
+     "desc_hi": "100 और प्रश्न: मंदिर शैलियाँ और स्थल, बौद्ध और जैन स्थल, सल्तनत, मुग़ल और आधुनिक भवन, चित्रकला की शैलियाँ और आधुनिक कलाकार, संगीत, नृत्य, रंगमंच, भाषाएँ और पुस्तकें, दर्शन, त्योहार, शिल्प, यूनेस्को सूचियाँ और विरासत के क़ानून।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Art & Culture",
+     "topics": [
+      [
+       "Temples",
+       11
+      ],
+      [
+       "Languages and books",
+       10
+      ],
+      [
+       "Sultanate, Mughal and other buildings",
+       9
+      ],
+      [
+       "Buddhist and Jain places",
+       8
+      ],
+      [
+       "Music",
+       8
+      ],
+      [
+       "Painting: old and court schools",
+       7
+      ],
+      [
+       "Dance",
+       6
+      ],
+      [
+       "Crafts and cloth",
+       5
+      ],
+      [
+       "Saints and faiths",
+       5
+      ],
+      [
+       "Laws and bodies",
+       4
+      ],
+      [
+       "Schools of thought",
+       4
+      ],
+      [
+       "Theatre and puppets",
+       4
+      ],
+      [
+       "UNESCO",
+       4
+      ],
+      [
+       "Festivals",
+       4
+      ],
+      [
+       "Painting: modern",
+       4
+      ],
+      [
+       "Signs of the nation",
+       3
+      ],
+      [
+       "Colonial and modern buildings",
+       2
+      ],
+      [
+       "Painting: folk",
+       2
+      ]
+     ],
+     "file": "other-questions/art-culture-02.html"
     },
     {
      "id": "economy-01",

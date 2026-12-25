@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (Art & Culture Test 02)
+- A second 100-question Art and Culture test is live: temples, paintings, music, dance, theatre, languages and thought, crafts, UNESCO lists and heritage laws. Every GS subject except the two small ones now has about 300 or more questions. / कला एवं संस्कृति का दूसरा 100 प्रश्नों का टेस्ट लाइव है: मंदिर, चित्रकला, संगीत, नृत्य, रंगमंच, भाषाएँ और दर्शन, शिल्प, यूनेस्को सूचियाँ और विरासत के क़ानून। दो छोटे विषयों को छोड़ हर GS विषय में अब लगभग 300 या ज़्यादा प्रश्न हैं।
+
 ### 2026-12-25 (GS Mock 12)
 - GS Mock 12 is live: 100 new questions on the UPSC blueprint, in English and Hindi. / GS मॉक 12 लाइव है: UPSC के ढाँचे पर 100 नए प्रश्न, अंग्रेज़ी और हिन्दी में।
 
