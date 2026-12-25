@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (GS Mock 14)
+- GS Mock 14 is live: 100 new questions that come closer to the difficulty of the real paper, in English and Hindi. / GS मॉक 14 लाइव है: 100 नए प्रश्न, जो असली पेपर की कठिनाई के और पास हैं, अंग्रेज़ी और हिन्दी में।
+
 ### 2026-12-25 (GS Mock 13)
 - GS Mock 13 is live: 100 new questions that come closer to the difficulty of the real paper, in English and Hindi. Mocks 01 to 12 are now marked as easier papers that test the basics. / GS मॉक 13 लाइव है: 100 नए प्रश्न, जो असली पेपर की कठिनाई के और पास हैं, अंग्रेज़ी और हिन्दी में। मॉक 01 से 12 पर अब लिखा है कि वे आसान हैं और बुनियाद की जाँच करते हैं।
 
