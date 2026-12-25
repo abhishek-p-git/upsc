@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Society and Social Justice: short notes and mind maps</title><meta name="description" content="Population and the Census, women, children, health, education, SCs, STs and backward classes, disability, minorities, poverty, work and self-help groups on one page."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div><h1><span class="l-en">Society and Social Justice: short notes and mind maps</span><span class="l-hi sub">समाज और सामाजिक न्याय: संक्षिप्त नोट्स और माइंड मैप</span></h1><p class="lede"><span class="l-en">Population and the Census, women, children, health, education, SCs, STs and backward classes, disability, minorities, poverty, work and self-help groups on one page.</span><span class="l-hi sub">जनसंख्या और जनगणना, महिलाएँ, बच्चे, स्वास्थ्य, शिक्षा, SC, ST और पिछड़ा वर्ग, दिव्यांगता, अल्पसंख्यक, ग़रीबी, काम और स्वयं सहायता समूह एक ही पृष्ठ पर।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn pri" href="../detail/society.html"><span class="l-en">Read it in detail</span><span class="l-hi sub">विस्तार से पढ़ें</span></a><a class="btn pri" href="../other-questions/society-01.html"><span class="l-en">Practise: Society &amp; Social Justice Test 01</span><span class="l-hi sub">अभ्यास: समाज और सामाजिक न्याय टेस्ट 01</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">People and the Census</span><span class="l-hi">लोग और जनगणना</span></a></li><li><a href="#s1"><span class="l-en">Women and children</span><span class="l-hi">महिलाएँ और बच्चे</span></a></li><li><a href="#s2"><span class="l-en">Health and education</span><span class="l-hi">स्वास्थ्य और शिक्षा</span></a></li><li><a href="#s3"><span class="l-en">Groups and their rights</span><span class="l-hi">समूह और उनके अधिकार</span></a></li><li><a href="#s4"><span class="l-en">Poverty, work and self-help</span><span class="l-hi">ग़रीबी, काम और स्वयं सहायता</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>People and the Census</h2>
+<ul>
+<li><strong>Total fertility rate</strong>: average number of live births a woman would have by the end of her child-bearing years. Replacement level: about <strong>2.1</strong>. India: 1.9 (SRS 2024).</li>
+<li><strong>Infant mortality rate</strong>: deaths before the first birthday per 1,000 live births. <strong>Maternal mortality ratio</strong>: deaths of mothers per 1,00,000 live births.</li>
+<li><strong>Census 2027</strong>: 16th Census, first digital, counts every caste. People are counted from 25 January to 28 February 2027; reference date 1 March 2027.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Source</th>
+<th>Made by</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Census, SRS</td>
+<td>Registrar General, Home Ministry</td>
+</tr>
+<tr>
+<td>NFHS</td>
+<td>IIPS Mumbai, for the Health Ministry</td>
+</tr>
+<tr>
+<td>PLFS</td>
+<td>National Statistics Office</td>
+</tr>
+<tr>
+<td>Strikes, closures and layoffs</td>
+<td>Labour Bureau</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>लोग और जनगणना</h2>
+<ul>
+<li><strong>कुल प्रजनन दर</strong>: एक महिला के प्रजनन काल के अंत तक औसत जीवित जन्म। प्रतिस्थापन स्तर: लगभग <strong>2.1</strong>। भारत: 1.9 (SRS 2024)।</li>
+<li><strong>शिशु मृत्यु दर</strong>: प्रति 1,000 जीवित जन्म पर पहले जन्मदिन से पहले की मौतें। <strong>मातृ मृत्यु अनुपात</strong>: प्रति 1,00,000 जीवित जन्म पर माताओं की मौतें।</li>
+<li><strong>जनगणना 2027</strong>: 16वीं जनगणना, पहली डिजिटल, हर जाति की गिनती। लोगों की गिनती 25 जनवरी से 28 फ़रवरी 2027; संदर्भ तिथि 1 मार्च 2027।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>स्रोत</th>
+<th>कौन बनाता है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>जनगणना, SRS</td>
+<td>महापंजीयक, गृह मंत्रालय</td>
+</tr>
+<tr>
+<td>NFHS</td>
+<td>स्वास्थ्य मंत्रालय के लिए IIPS मुंबई</td>
+</tr>
+<tr>
+<td>PLFS</td>
+<td>राष्ट्रीय सांख्यिकी कार्यालय</td>
+</tr>
+<tr>
+<td>हड़ताल, तालाबंदी और छँटनी</td>
+<td>श्रम ब्यूरो</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s1"><div class="l-en"><h2>Women and children</h2>
+<ul>
+<li><strong>Women's reservation</strong> (106th Amendment, 2023): one-third of seats in the Lok Sabha, State Assemblies and the Delhi Assembly, for 15 years, after the new delimitation.</li>
+<li><strong>Maternity leave</strong>: 26 weeks; 12 weeks after two surviving children; four crèche visits a day.</li>
+<li><strong>Gender Gap Index</strong>: World Economic Forum. <strong>Gender Inequality Index</strong>: UNDP.</li>
+<li><strong>Right against Exploitation</strong>: Articles 23 and 24. <strong>ILO Conventions 138 and 182</strong>: child labour.</li>
+<li><strong>Food Security Act</strong>: 75% rural, 50% urban; eldest woman aged 18 or more heads the household; 600 calories for pregnant and nursing women.</li>
+<li><strong>Anaemia Mukt Bharat</strong>: iron and folic acid, deworming, late cord clamping. <em>No calcium.</em></li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>Compares</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Stunted</td>
+<td>Height for age</td>
+</tr>
+<tr>
+<td>Wasted</td>
+<td>Weight for height</td>
+</tr>
+<tr>
+<td>Underweight</td>
+<td>Weight for age</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>महिलाएँ और बच्चे</h2>
+<ul>
+<li><strong>महिला आरक्षण</strong> (106वाँ संशोधन, 2023): लोक सभा, राज्य विधान सभाओं और दिल्ली विधान सभा की एक तिहाई सीटें, 15 वर्ष के लिए, नए परिसीमन के बाद।</li>
+<li><strong>मातृत्व अवकाश</strong>: 26 सप्ताह; दो जीवित बच्चों के बाद 12 सप्ताह; दिन में चार बार शिशुगृह जाने की छूट।</li>
+<li><strong>जेंडर गैप सूचकांक</strong>: विश्व आर्थिक मंच। <strong>लैंगिक असमानता सूचकांक</strong>: UNDP।</li>
+<li><strong>शोषण के विरुद्ध अधिकार</strong>: अनुच्छेद 23 और 24। <strong>ILO अभिसमय 138 और 182</strong>: बाल श्रम।</li>
+<li><strong>खाद्य सुरक्षा अधिनियम</strong>: 75% ग्रामीण, 50% शहरी; 18 या अधिक आयु की सबसे बड़ी महिला मुखिया; गर्भवती और दूध पिलाने वाली महिलाओं को 600 कैलोरी।</li>
+<li><strong>एनीमिया मुक्त भारत</strong>: आयरन और फ़ोलिक एसिड, पेट के कीड़ों की दवा, गर्भनाल देर से बाँधना। <em>कैल्शियम नहीं।</em></li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>शब्द</th>
+<th>किसकी तुलना</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ठिगनापन</td>
+<td>आयु के हिसाब से लंबाई</td>
+</tr>
+<tr>
+<td>दुबलापन</td>
+<td>लंबाई के हिसाब से वज़न</td>
+</tr>
+<tr>
+<td>कम वज़न</td>
+<td>आयु के हिसाब से वज़न</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s2"><div class="l-en"><h2>Health and education</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Scheme</th>
+<th>Point</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Janani Suraksha Yojana</td>
+<td>Cash for birth in a health centre; paid by the Centre</td>
+</tr>
+<tr>
+<td>Janani Shishu Suraksha Karyakram</td>
+<td>Free delivery; care of sick infants</td>
+</tr>
+<tr>
+<td>PM Surakshit Matritva Abhiyan</td>
+<td>Check-up on the 9th of each month, months 4 to 9</td>
+</tr>
+<tr>
+<td>Ayushman Bharat Digital Mission</td>
+<td>ABHA number; voluntary</td>
+</tr>
+<tr>
+<td>PM-JAY</td>
+<td>₹5 lakh a family; everyone aged 70 or more</td>
+</tr>
+<tr>
+<td>Vidyanjali</td>
+<td>Volunteers in government schools</td>
+</tr>
+<tr>
+<td>Unnat Bharat Abhiyan</td>
+<td>Colleges work with villages</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>86th Amendment, 2002</strong>: Articles 21A, 45 and 51A(k). <strong>RTE Act</strong>: ages 6 to 14; 25% seats in private schools.</li>
+<li><strong>NCTE</strong> sets the minimum qualification of teachers. <strong>NEP 2020</strong>: 5+3+3+4; 6% of GDP.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>स्वास्थ्य और शिक्षा</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>योजना</th>
+<th>मुख्य बात</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>जननी सुरक्षा योजना</td>
+<td>स्वास्थ्य केंद्र में प्रसव पर नक़द; पैसा केंद्र का</td>
+</tr>
+<tr>
+<td>जननी शिशु सुरक्षा कार्यक्रम</td>
+<td>मुफ़्त प्रसव; बीमार शिशुओं की देखभाल</td>
+</tr>
+<tr>
+<td>पीएम सुरक्षित मातृत्व अभियान</td>
+<td>चौथे से 9वें महीने में हर महीने की 9 तारीख़ को जाँच</td>
+</tr>
+<tr>
+<td>आयुष्मान भारत डिजिटल मिशन</td>
+<td>ABHA संख्या; स्वैच्छिक</td>
+</tr>
+<tr>
+<td>PM-JAY</td>
+<td>प्रति परिवार ₹5 लाख; 70 या अधिक आयु के सब लोग</td>
+</tr>
+<tr>
+<td>विद्यांजलि</td>
+<td>सरकारी स्कूलों में स्वयंसेवक</td>
+</tr>
+<tr>
+<td>उन्नत भारत अभियान</td>
+<td>कॉलेज गाँवों के साथ काम करते हैं</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>86वाँ संशोधन, 2002</strong>: अनुच्छेद 21A, 45 और 51A(k)। <strong>RTE अधिनियम</strong>: आयु 6 से 14; निजी स्कूलों में 25% सीटें।</li>
+<li>शिक्षकों की न्यूनतम योग्यता <strong>NCTE</strong> तय करती है। <strong>NEP 2020</strong>: 5+3+3+4; GDP का 6%।</li>
+</ul></div></section><section class="pair" id="s3"><div class="l-en"><h2>Groups and their rights</h2>
+<ul>
+<li><strong>President</strong> makes the first list of SCs (341) and STs (342), State by State; only <strong>Parliament</strong> can change it.</li>
+<li><strong>PVTGs</strong>: 75 groups, 18 States and the Andaman and Nicobar Islands. <strong>Forest Rights Act, 2006</strong>: Ministry of Tribal Affairs.</li>
+<li><strong>SC and ST Welfare Committee</strong>: 20 from the Lok Sabha, 10 from the Rajya Sabha; one year; no ministers.</li>
+<li><strong>Disabilities Act</strong>: <strong>2016</strong>; 21 kinds; 4% of posts, 5% of seats. <em>Sugamya Bharat</em>: buildings, transport, information.</li>
+<li><strong>Minorities</strong>: six notified communities; Jains since 2014. Article 30: religious and linguistic minorities.</li>
+<li><strong>Free legal aid</strong>: women, children, SCs, STs, persons with disabilities; others below an income limit.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>समूह और उनके अधिकार</h2>
+<ul>
+<li>SC (341) और ST (342) की पहली सूची <strong>राष्ट्रपति</strong> राज्य के हिसाब से बनाते हैं; बदल केवल <strong>संसद</strong> सकती है।</li>
+<li><strong>PVTG</strong>: 75 समूह, 18 राज्य और अंडमान और निकोबार द्वीपसमूह। <strong>वन अधिकार अधिनियम, 2006</strong>: जनजातीय कार्य मंत्रालय।</li>
+<li><strong>SC और ST कल्याण समिति</strong>: 20 लोक सभा से, 10 राज्य सभा से; एक वर्ष; कोई मंत्री नहीं।</li>
+<li><strong>दिव्यांगजन अधिनियम</strong>: <strong>2016</strong>; 21 प्रकार; 4% पद, 5% सीटें। <em>सुगम्य भारत</em>: भवन, परिवहन, सूचना।</li>
+<li><strong>अल्पसंख्यक</strong>: छह अधिसूचित समुदाय; जैन 2014 से। अनुच्छेद 30: धार्मिक और भाषाई अल्पसंख्यक।</li>
+<li><strong>मुफ़्त क़ानूनी सहायता</strong>: महिलाएँ, बच्चे, SC, ST, दिव्यांगजन; बाक़ी आय सीमा से नीचे।</li>
+</ul></div></section><section class="pair" id="s4"><div class="l-en"><h2>Poverty, work and self-help</h2>
+<ul>
+<li><strong>Multidimensional Poverty Index</strong>: Alkire–Foster method. Global: 10 indicators. NITI Aayog: 12, with <strong>maternal health and bank account</strong> added.</li>
+<li><strong>Social capital</strong>: trust and harmony. <strong>Human capital</strong>: skills and health.</li>
+<li><strong>PM Shram Yogi Maan-dhan</strong>: age 18–40; ₹3,000 a month from 60; only the spouse gets family pension.</li>
+<li><strong>Self-help groups</strong>: linked to banks by <strong>NABARD</strong> in 1992; the whole group stands behind a loan.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Name</th>
+<th>Behind it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>WaterCredit</td>
+<td>Water.org, non-profit</td>
+</tr>
+<tr>
+<td>World Toilet Organization</td>
+<td>Non-profit, Singapore; not a UN agency</td>
+</tr>
+<tr>
+<td>India Sanitation Coalition</td>
+<td>FICCI</td>
+</tr>
+</tbody>
+</table></div>
+<div class="mm" role="tree"><span class="node root">Society and social justice</span><ul><li><span class="node d1">People</span><ul><li><span class="node d2">TFR: births per woman; replacement 2.1</span></li><li><span class="node d2">Census 2027: digital, counts caste</span></li></ul></li><li><span class="node d1">Women and children</span><ul><li><span class="node d2">One-third of seats, 15 years</span></li><li><span class="node d2">Maternity leave: 26 weeks</span></li><li><span class="node d2">Child labour: ILO 138 and 182</span></li></ul></li><li><span class="node d1">Health and education</span><ul><li><span class="node d2">Digital Mission: voluntary</span></li><li><span class="node d2">RTE: ages 6 to 14</span></li><li><span class="node d2">Teachers: NCTE rules</span></li></ul></li><li><span class="node d1">Groups</span><ul><li><span class="node d2">President lists SCs and STs</span></li><li><span class="node d2">PVTGs: 75</span></li><li><span class="node d2">Disabilities Act, 2016</span></li></ul></li><li><span class="node d1">Poverty and work</span><ul><li><span class="node d2">MPI: 12 indicators in India's</span></li><li><span class="node d2">Labour Bureau: strikes and layoffs</span></li><li><span class="node d2">SHGs: NABARD, 1992</span></li></ul></li></ul></div></div><div class="l-hi" lang="hi"><h2>ग़रीबी, काम और स्वयं सहायता</h2>
+<ul>
+<li><strong>बहुआयामी ग़रीबी सूचकांक</strong>: अल्काइर–फ़ोस्टर पद्धति। वैश्विक: 10 संकेतक। नीति आयोग: 12, जिनमें <strong>मातृ स्वास्थ्य और बैंक खाता</strong> जोड़े गए।</li>
+<li><strong>सामाजिक पूँजी</strong>: भरोसा और सद्भाव। <strong>मानव पूँजी</strong>: कौशल और स्वास्थ्य।</li>
+<li><strong>पीएम श्रम योगी मानधन</strong>: आयु 18–40; 60 से ₹3,000 महीना; पारिवारिक पेंशन केवल पति या पत्नी को।</li>
+<li><strong>स्वयं सहायता समूह</strong>: <strong>NABARD</strong> ने 1992 में बैंकों से जोड़े; ऋण के पीछे पूरा समूह।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>नाम</th>
+<th>पीछे कौन</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>वॉटरक्रेडिट</td>
+<td>Water.org, बिना लाभ की संस्था</td>
+</tr>
+<tr>
+<td>वर्ल्ड टॉयलेट ऑर्गनाइज़ेशन</td>
+<td>बिना लाभ की संस्था, सिंगापुर; UN एजेंसी नहीं</td>
+</tr>
+<tr>
+<td>इंडिया सैनिटेशन कोएलिशन</td>
+<td>FICCI</td>
+</tr>
+</tbody>
+</table></div>
+<div class="mm" role="tree"><span class="node root">समाज और सामाजिक न्याय</span><ul><li><span class="node d1">लोग</span><ul><li><span class="node d2">TFR: प्रति महिला जन्म; प्रतिस्थापन 2.1</span></li><li><span class="node d2">जनगणना 2027: डिजिटल, जाति की गिनती</span></li></ul></li><li><span class="node d1">महिलाएँ और बच्चे</span><ul><li><span class="node d2">एक तिहाई सीटें, 15 वर्ष</span></li><li><span class="node d2">मातृत्व अवकाश: 26 सप्ताह</span></li><li><span class="node d2">बाल श्रम: ILO 138 और 182</span></li></ul></li><li><span class="node d1">स्वास्थ्य और शिक्षा</span><ul><li><span class="node d2">डिजिटल मिशन: स्वैच्छिक</span></li><li><span class="node d2">RTE: आयु 6 से 14</span></li><li><span class="node d2">शिक्षक: NCTE के नियम</span></li></ul></li><li><span class="node d1">समूह</span><ul><li><span class="node d2">SC और ST की सूची: राष्ट्रपति</span></li><li><span class="node d2">PVTG: 75</span></li><li><span class="node d2">दिव्यांगजन अधिनियम, 2016</span></li></ul></li><li><span class="node d1">ग़रीबी और काम</span><ul><li><span class="node d2">MPI: भारत के सूचकांक में 12 संकेतक</span></li><li><span class="node d2">श्रम ब्यूरो: हड़ताल और छँटनी</span></li><li><span class="node d2">SHG: NABARD, 1992</span></li></ul></li></ul></div></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>

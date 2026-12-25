@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (Society and Social Justice)
+- A new subject: ten detailed chapters on population and the Census, women, children, health, education, SCs, STs and backward classes, disability and minorities, poverty, work and pensions, and self-help groups, with 35 UPSC questions after the chapters, short notes with a mind map, and a 50-question test / नया विषय: जनसंख्या और जनगणना, महिलाएँ, बच्चे, स्वास्थ्य, शिक्षा, SC, ST और पिछड़ा वर्ग, दिव्यांगता और अल्पसंख्यक, ग़रीबी, काम और पेंशन, और स्वयं सहायता समूह पर दस विस्तृत अध्याय, अध्यायों के बाद 35 UPSC प्रश्न, माइंड मैप के साथ संक्षिप्त नोट्स, और 50 प्रश्नों का टेस्ट
+
 ### 2026-12-25 (Security and Defence: a new subject)
 - New subject: Security and Defence. It has a short notes page, 11 detailed chapters (who runs defence, commands and corps, weapons made in India, exercises, wars and operations, borders, threats inside the country, security laws, cyber security, INTERPOL and dirty money, disaster management), the 12 real UPSC questions on it from 2017 to 2026, and a new test of 50 questions. The random mock now draws 3 questions from it. / नया विषय: सुरक्षा और रक्षा। इसमें संक्षिप्त नोट्स, 11 विस्तृत अध्याय (रक्षा कौन चलाता है, कमान और कोर, भारत में बने हथियार, अभ्यास, युद्ध और ऑपरेशन, सीमाएँ, भीतर के ख़तरे, सुरक्षा के क़ानून, साइबर सुरक्षा, इंटरपोल और काला धन, आपदा प्रबंधन), 2017 से 2026 तक इस पर UPSC के 12 असली प्रश्न, और 50 प्रश्नों का नया टेस्ट है। यादृच्छिक मॉक अब इससे 3 प्रश्न लेता है।
 

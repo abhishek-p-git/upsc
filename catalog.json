@@ -1,14 +1,14 @@
 {
- "total": 5688,
- "hindi": 5688,
+ "total": 5738,
+ "hindi": 5738,
  "folders": [
   {
    "folder": "other-questions",
    "kind": "gs",
    "label": "GS Paper I: subject tests",
    "label_hi": "सामान्य अध्ययन I: विषयवार टेस्ट",
-   "blurb": "Static GS for every Prelims subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology, Security & Defence.",
-   "blurb_hi": "प्रारंभिक परीक्षा के हर विषय का स्थैतिक सामान्य अध्ययन: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी, सुरक्षा एवं रक्षा।",
+   "blurb": "Static GS for every Prelims subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology, Security & Defence, Society & Social Justice.",
+   "blurb_hi": "प्रारंभिक परीक्षा के हर विषय का स्थैतिक सामान्य अध्ययन: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी, सुरक्षा एवं रक्षा, समाज एवं सामाजिक न्याय।",
    "tests": [
     {
      "id": "art-culture-01",
@@ -643,6 +643,59 @@
       ]
      ],
      "file": "other-questions/security-defence-01.html"
+    },
+    {
+     "id": "society-01",
+     "title": "Society & Social Justice Test 01: People, Rights, Health, Education and Work",
+     "title_hi": "समाज और सामाजिक न्याय टेस्ट 01: लोग, अधिकार, स्वास्थ्य, शिक्षा और काम",
+     "desc": "Population and the Census, women, children and nutrition, health, education, SCs, STs and backward classes, disability, old age and minorities, poverty and its measures, work and pensions, and self-help groups.",
+     "desc_hi": "जनसंख्या और जनगणना, महिलाएँ, बच्चे और पोषण, स्वास्थ्य, शिक्षा, SC, ST और पिछड़ा वर्ग, दिव्यांगता, बुढ़ापा और अल्पसंख्यक, ग़रीबी और उसका माप, काम और पेंशन, और स्वयं सहायता समूह।",
+     "n": 50,
+     "n_hi": 50,
+     "subject": "Society & Social Justice",
+     "topics": [
+      [
+       "Population and the Census",
+       5
+      ],
+      [
+       "Women",
+       5
+      ],
+      [
+       "Children, food and nutrition",
+       5
+      ],
+      [
+       "Health",
+       5
+      ],
+      [
+       "Education",
+       5
+      ],
+      [
+       "Scheduled Castes, Scheduled Tribes and Backward Classes",
+       5
+      ],
+      [
+       "Disability, old age and minorities",
+       5
+      ],
+      [
+       "Poverty, inequality and their measures",
+       5
+      ],
+      [
+       "Work, skills and social security",
+       5
+      ],
+      [
+       "Self-help groups and people's organisations",
+       5
+      ]
+     ],
+     "file": "other-questions/society-01.html"
     }
    ],
    "months": []
@@ -6098,6 +6151,134 @@
      }
     ],
     "n_q": 12
+   }
+  },
+  {
+   "id": "society",
+   "title": "Society and Social Justice: short notes and mind maps",
+   "title_hi": "समाज और सामाजिक न्याय: संक्षिप्त नोट्स और माइंड मैप",
+   "desc": "Population and the Census, women, children, health, education, SCs, STs and backward classes, disability, minorities, poverty, work and self-help groups on one page.",
+   "desc_hi": "जनसंख्या और जनगणना, महिलाएँ, बच्चे, स्वास्थ्य, शिक्षा, SC, ST और पिछड़ा वर्ग, दिव्यांगता, अल्पसंख्यक, ग़रीबी, काम और स्वयं सहायता समूह एक ही पृष्ठ पर।",
+   "group": "GS Paper I",
+   "file": "notes/society.html",
+   "subject": "Society & Social Justice",
+   "parts": [
+    [
+     0,
+     684
+    ]
+   ],
+   "detail": {
+    "file": "detail/society.html",
+    "title": "Society and Social Justice in detail: 10 chapters",
+    "title_hi": "समाज और सामाजिक न्याय विस्तार से: 10 अध्याय",
+    "desc": "Population and the Census, women, children and nutrition, health, education, SCs, STs and backward classes, disability, old age and minorities, poverty and its measures, work and pensions, and water, toilets and self-help groups, with 35 UPSC questions from 2017 to 2026 after the chapters.",
+    "desc_hi": "जनसंख्या और जनगणना, महिलाएँ, बच्चे और पोषण, स्वास्थ्य, शिक्षा, SC, ST और पिछड़ा वर्ग, दिव्यांगता, बुढ़ापा और अल्पसंख्यक, ग़रीबी और उसका माप, काम और पेंशन, और पानी, शौचालय और स्वयं सहायता समूह; 2017 से 2026 के 35 UPSC प्रश्न अध्यायों के बाद।",
+    "short": "Society and Social Justice",
+    "short_hi": "समाज और सामाजिक न्याय",
+    "chapters": [
+     {
+      "n": 1,
+      "title": "Population and the Census",
+      "title_hi": "जनसंख्या और जनगणना",
+      "sec": 0,
+      "quiz": "detail/society-ch01.html",
+      "qid": "society-ch01",
+      "nq": 1,
+      "m": 15
+     },
+     {
+      "n": 2,
+      "title": "Women: rights, laws and schemes",
+      "title_hi": "महिलाएँ: अधिकार, क़ानून और योजनाएँ",
+      "sec": 1,
+      "quiz": "detail/society-ch02.html",
+      "qid": "society-ch02",
+      "nq": 3,
+      "m": 15
+     },
+     {
+      "n": 3,
+      "title": "Children, food and nutrition",
+      "title_hi": "बच्चे, भोजन और पोषण",
+      "sec": 2,
+      "quiz": "detail/society-ch03.html",
+      "qid": "society-ch03",
+      "nq": 5,
+      "m": 15
+     },
+     {
+      "n": 4,
+      "title": "Health",
+      "title_hi": "स्वास्थ्य",
+      "sec": 3,
+      "quiz": "detail/society-ch04.html",
+      "qid": "society-ch04",
+      "nq": 4,
+      "m": 15
+     },
+     {
+      "n": 5,
+      "title": "Education",
+      "title_hi": "शिक्षा",
+      "sec": 4,
+      "quiz": "detail/society-ch05.html",
+      "qid": "society-ch05",
+      "nq": 3,
+      "m": 15
+     },
+     {
+      "n": 6,
+      "title": "Scheduled Castes, Scheduled Tribes and Backward Classes",
+      "title_hi": "अनुसूचित जाति, अनुसूचित जनजाति और पिछड़ा वर्ग",
+      "sec": 5,
+      "quiz": "detail/society-ch06.html",
+      "qid": "society-ch06",
+      "nq": 5,
+      "m": 15
+     },
+     {
+      "n": 7,
+      "title": "Disability, old age, gender identity, minorities and legal aid",
+      "title_hi": "दिव्यांगता, बुढ़ापा, लैंगिक पहचान, अल्पसंख्यक और क़ानूनी सहायता",
+      "sec": 6,
+      "quiz": "detail/society-ch07.html",
+      "qid": "society-ch07",
+      "nq": 2,
+      "m": 10
+     },
+     {
+      "n": 8,
+      "title": "Poverty, inequality and how they are measured",
+      "title_hi": "ग़रीबी, असमानता और इनका माप",
+      "sec": 7,
+      "quiz": "detail/society-ch08.html",
+      "qid": "society-ch08",
+      "nq": 3,
+      "m": 10
+     },
+     {
+      "n": 9,
+      "title": "Work, skills and social security",
+      "title_hi": "काम, कौशल और सामाजिक सुरक्षा",
+      "sec": 8,
+      "quiz": "detail/society-ch09.html",
+      "qid": "society-ch09",
+      "nq": 5,
+      "m": 10
+     },
+     {
+      "n": 10,
+      "title": "Water, toilets, self-help groups and people's organisations",
+      "title_hi": "पानी, शौचालय, स्वयं सहायता समूह और लोगों के संगठन",
+      "sec": 9,
+      "quiz": "detail/society-ch10.html",
+      "qid": "society-ch10",
+      "nq": 4,
+      "m": 15
+     }
+    ],
+    "n_q": 35
    }
   },
   {

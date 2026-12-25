@@ -55,8 +55,8 @@ MILESTONES = [('2027-01-13', 'UPSC notification', 'UPSC अधिसूचना
 FOLDERS = [
     dict(src='other', out='other-questions', kind='gs', nav='gs',
          label='GS Paper I: subject tests', label_hi='सामान्य अध्ययन I: विषयवार टेस्ट',
-         blurb='Static GS for every Prelims subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology, Security & Defence.',
-         blurb_hi='प्रारंभिक परीक्षा के हर विषय का स्थैतिक सामान्य अध्ययन: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी, सुरक्षा एवं रक्षा।'),
+         blurb='Static GS for every Prelims subject: Polity, History, Art & Culture, Geography, Economy, Environment, Science & Technology, Security & Defence, Society & Social Justice.',
+         blurb_hi='प्रारंभिक परीक्षा के हर विषय का स्थैतिक सामान्य अध्ययन: राजव्यवस्था, इतिहास, कला एवं संस्कृति, भूगोल, अर्थव्यवस्था, पर्यावरण, विज्ञान एवं प्रौद्योगिकी, सुरक्षा एवं रक्षा, समाज एवं सामाजिक न्याय।'),
     dict(src='pyq', out='pyq-papers', kind='pyq', nav='pyq',
          label='Previous papers, solved', label_hi='पिछले वर्षों के प्रश्नपत्र, हल सहित',
          blurb='Real UPSC Prelims papers as timed tests, with the official key, a full explanation and a note on every option. Newest first.',
@@ -93,8 +93,9 @@ NAV = [('index.html', 'Home', 'मुख पृष्ठ', 'home'),
        ('hindu.html', 'The Hindu', 'द हिंदू', 'hindu'),
        ('search.html', 'Search', 'खोज', 'search')]
 
-MOCK_QUOTAS = {'Current Affairs': 18, 'Polity': 14, 'History': 10, 'Art & Culture': 5, 'Geography': 13,
-               'Economy': 14, 'Environment': 12, 'Science & Technology': 11, 'Security & Defence': 3}
+MOCK_QUOTAS = {'Current Affairs': 17, 'Polity': 14, 'History': 10, 'Art & Culture': 4, 'Geography': 12,
+               'Economy': 14, 'Environment': 12, 'Science & Technology': 11, 'Security & Defence': 3,
+               'Society & Social Justice': 3}
 
 OPT = re.compile(r'^([a-d])\)\s+(.*)$')
 NOTE = re.compile(r'^([a-d])=\s*(.*)$')
@@ -629,6 +630,7 @@ def build_detail(notes, sub_test, bank):
         out.mkdir(exist_ok=True)
         meta, en, hi = read_md_pair(p)
         heads, hheads = notes_md.sections(en), notes_md.sections(hi)
+        shared = meta.get('shared')  # a subject whose questions are filed under other subjects: they may appear in two places
         pick = {}
         for ln in (src / f'{nid}.pyq').read_text(encoding='utf-8').splitlines():
             if ln.strip() and not ln.startswith('#'):
@@ -641,9 +643,10 @@ def build_detail(notes, sub_test, bank):
                 raise SystemExit(f'{p}: section {i + 1} must be "## Chapter {i + 1}: ..." and "## अध्याय {i + 1}: ..."')
             n, qs = i + 1, []
             for qid in pick.pop(n, []):
-                if qid not in real or qid in used or real[qid]['s'] != subject:
+                if qid not in real or (not shared and (qid in used or real[qid]['s'] != subject)):
                     raise SystemExit(f'data/detail/{nid}.pyq: {qid} is ' + (f'already under {used[qid]}' if qid in used else f'not a {subject} question'))
-                used[qid] = f'{nid} chapter {n}'
+                if not shared:
+                    used[qid] = f'{nid} chapter {n}'
                 q = dict(real[qid], y=qid[4:8])
                 for k in 'skf':
                     q.pop(k, None)
@@ -852,8 +855,8 @@ def notes_index(note_list):
     cards = detail_cards(note_list, '../')
     if cards:
         body = (f'<section class="sec"><h2>{bih("Detailed chapters", "विस्तृत अध्याय")}</h2><p class="sub">'
-                + bi('Learn the subject here first. After each chapter, answer the real UPSC questions on it. More subjects are being added one by one.',
-                     'विषय पहले यहाँ सीखें। हर अध्याय के बाद उस पर UPSC के असली प्रश्न हल करें। बाकी विषय एक-एक करके जोड़े जा रहे हैं।') + f'</p>{cards}</section>') + body
+                + bi('Learn the subject here first. After each chapter, answer the real UPSC questions on it.',
+                     'विषय पहले यहाँ सीखें। हर अध्याय के बाद उस पर UPSC के असली प्रश्न हल करें।') + f'</p>{cards}</section>') + body
     html_ = ('<main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
              '<h1><span class="l-en">Notes and mind maps</span><span class="l-hi sub">नोट्स और माइंड मैप</span></h1>'
              '<p class="lede"><span class="l-en">Detailed chapters to learn a subject, and one short page per subject to revise it: the facts UPSC keeps returning to, tables to compare, and mind maps to recall a topic at a glance. Each page links to its practice test.</span>'
@@ -1116,6 +1119,7 @@ STUDY_BLOCKS = [
     ('art-culture', ['art-11-introduction-indian-art'], ['art-culture-01']),
     ('science-tech', ['sci-10-science'], ['science-tech-01']),
     ('security-defence', [], ['security-defence-01']),
+    ('society', [], ['society-01']),
     ('ca-revision', [], []),
 ]
 

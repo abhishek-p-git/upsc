@@ -1,0 +1,687 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Society &amp; Social Justice Test 01: People, Rights, Health, Education and Work</title><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html" class=on aria-current=page><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"society-01","title":"Society & Social Justice Test 01: People, Rights, Health, Education and Work","title_hi":"समाज और सामाजिक न्याय टेस्ट 01: लोग, अधिकार, स्वास्थ्य, शिक्षा और काम","desc":"Population and the Census, women, children and nutrition, health, education, SCs, STs and backward classes, disability, old age and minorities, poverty and its measures, work and pensions, and self-help groups.","desc_hi":"जनसंख्या और जनगणना, महिलाएँ, बच्चे और पोषण, स्वास्थ्य, शिक्षा, SC, ST और पिछड़ा वर्ग, दिव्यांगता, बुढ़ापा और अल्पसंख्यक, ग़रीबी और उसका माप, काम और पेंशन, और स्वयं सहायता समूह।","subject":"Society & Social Justice","back":"index.html","home":"../index.html","minutes":60,"questions":[{"t":"Population and the Census","q":"With reference to Census 2027, consider the following statements:\n1. It is the first Census since 1931 meant to count every caste.\n2. It is carried out by the National Statistics Office.\n3. Census is a subject in the Union List.\nWhich of the statements given above is/are correct?","o":["2 only","3 only","1 and 2 only","1 and 3 only"],"a":3,"ex":"Statement 1 is correct: later counts listed only Scheduled Castes and Scheduled Tribes by name.\nStatement 2 is wrong: the Registrar General and Census Commissioner, under the Home Ministry, runs it.\nStatement 3 is correct: it is entry 69, and the law is the Census Act, 1948.","w":["Wrong: 2 is not correct, but 1 and 3 are correct.","Wrong: 1 is also correct.","Wrong: 2 is not correct, but 3 is correct.","Correct: 1 and 3."],"id":"society-01-001","h":{"t":"जनसंख्या और जनगणना","q":"जनगणना 2027 के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. यह 1931 के बाद पहली जनगणना है जिसमें हर जाति की गिनती होनी है।\n2. इसे राष्ट्रीय सांख्यिकी कार्यालय कराता है।\n3. जनगणना संघ सूची का विषय है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 2","केवल 3","केवल 1 और 2","केवल 1 और 3"],"ex":"कथन 1 सही है: बाद की गणनाओं में नाम से केवल अनुसूचित जातियाँ और जनजातियाँ दर्ज होती थीं।\nकथन 2 गलत है: इसे गृह मंत्रालय के अधीन महापंजीयक और जनगणना आयुक्त कराते हैं।\nकथन 3 सही है: यह प्रविष्टि 69 है, और क़ानून जनगणना अधिनियम, 1948 है।","w":["गलत: 2 सही नहीं है, जबकि 1 और 3 सही हैं।","गलत: 1 भी सही है।","गलत: 2 सही नहीं है, जबकि 3 सही है।","सही: 1 और 3।"]}},{"t":"Population and the Census","q":"Consider the following pairs of a measure and what it is counted against:\n1. Infant mortality rate : 1,000 live births\n2. Maternal mortality ratio : 1,000 women aged 15 to 49\n3. Birth rate : 1,000 people\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":1,"ex":"Pair 1 is correct: it counts deaths before the first birthday.\nPair 2 is wrong: it is counted for 1,00,000 live births.\nPair 3 is correct: all people are counted, men and children too.","w":["Wrong: 1 and 3 are right.","Correct: 1 and 3 are right.","Wrong: 1 and 3 are right.","Wrong: 1 and 3 are right."],"id":"society-01-002","h":{"t":"जनसंख्या और जनगणना","q":"माप और वह किसके मुक़ाबले गिना जाता है, इनके निम्नलिखित युग्मों पर विचार कीजिए:\n1. शिशु मृत्यु दर : 1,000 जीवित जन्म\n2. मातृ मृत्यु अनुपात : 15 से 49 आयु की 1,000 महिलाएँ\n3. जन्म दर : 1,000 लोग\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"युग्म 1 सही है: इसमें पहले जन्मदिन से पहले की मौतें गिनी जाती हैं।\nयुग्म 2 गलत है: यह 1,00,000 जीवित जन्म पर गिना जाता है।\nयुग्म 3 सही है: सब लोग गिने जाते हैं, पुरुष और बच्चे भी।","w":["गलत: 1 और 3 सही हैं।","सही: 1 और 3 सही हैं।","गलत: 1 और 3 सही हैं।","गलत: 1 और 3 सही हैं।"]}},{"t":"Population and the Census","q":"A country's total fertility rate has fallen below the replacement level, but its population goes on growing for some decades. The main reason is:","o":["its death rate has begun to rise","more people leave the country than enter it","its sex ratio has become equal","a large share of its people are still in the young, child-bearing ages"],"a":3,"ex":"This is called population momentum. When fertility was high, many children were born. They are now in their child-bearing years, so total births stay above deaths for a time even though each woman has fewer children. India is an example.","w":["Wrong: a rising death rate would slow growth, not keep it going.","Wrong: this would reduce the population.","Wrong: an equal sex ratio alone does not cause growth.","Correct: many young parents mean many births, even with small families."],"id":"society-01-003","h":{"t":"जनसंख्या और जनगणना","q":"किसी देश की कुल प्रजनन दर प्रतिस्थापन स्तर से नीचे आ गई है, फिर भी उसकी जनसंख्या कुछ दशकों तक बढ़ती रहती है। इसका मुख्य कारण है:","o":["उसकी मृत्यु दर बढ़ने लगी है","देश में आने वालों से ज़्यादा लोग बाहर जाते हैं","उसका लिंगानुपात बराबर हो गया है","उसके लोगों का बड़ा हिस्सा अब भी युवा, प्रजनन आयु में है"],"ex":"इसे जनसंख्या संवेग (population momentum) कहते हैं। जब प्रजनन दर ऊँची थी, तब बहुत बच्चे जन्मे। वे अब माता-पिता बनने की आयु में हैं, इसलिए हर महिला के कम बच्चे होने पर भी कुल जन्म कुछ समय तक मौतों से ज़्यादा रहते हैं। भारत इसका उदाहरण है।","w":["गलत: मृत्यु दर बढ़ने से वृद्धि घटती है, चलती नहीं रहती।","गलत: इससे जनसंख्या घटेगी।","गलत: केवल बराबर लिंगानुपात से वृद्धि नहीं होती।","सही: युवा माता-पिता बहुत हों तो छोटे परिवारों में भी जन्म बहुत होते हैं।"]}},{"t":"Population and the Census","q":"Consider the following statements:\n1. The Sample Registration System counts every person in India once in ten years.\n2. The National Family Health Survey is carried out for the Ministry of Health and Family Welfare.\n3. The Census Act, 1948 keeps a person's answers secret.\nWhich of the statements given above is/are correct?","o":["3 only","1 and 2 only","1 and 3 only","2 and 3 only"],"a":3,"ex":"Statement 1 is wrong: that is the Census; this system is a yearly sample.\nStatement 2 is correct: the International Institute for Population Sciences, Mumbai, does the work.\nStatement 3 is correct: they cannot be used as evidence or given out under the RTI Act.","w":["Wrong: 2 is also correct.","Wrong: 1 is not correct, but 3 is correct.","Wrong: 1 is not correct, but 2 is correct.","Correct: 2 and 3."],"id":"society-01-004","h":{"t":"जनसंख्या और जनगणना","q":"निम्नलिखित कथनों पर विचार कीजिए:\n1. नमूना पंजीकरण प्रणाली दस साल में एक बार भारत के हर व्यक्ति को गिनती है।\n2. राष्ट्रीय परिवार स्वास्थ्य सर्वेक्षण स्वास्थ्य और परिवार कल्याण मंत्रालय के लिए कराया जाता है।\n3. जनगणना अधिनियम, 1948 व्यक्ति के उत्तरों को गुप्त रखता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 3","केवल 1 और 2","केवल 1 और 3","केवल 2 और 3"],"ex":"कथन 1 गलत है: वह जनगणना है; यह प्रणाली हर साल का नमूना है।\nकथन 2 सही है: काम अंतरराष्ट्रीय जनसंख्या विज्ञान संस्थान, मुंबई करता है।\nकथन 3 सही है: वे न सबूत बन सकते हैं, न RTI अधिनियम से दिए जा सकते हैं।","w":["गलत: 2 भी सही है।","गलत: 1 सही नहीं है, जबकि 3 सही है।","गलत: 1 सही नहीं है, जबकि 2 सही है।","सही: 2 और 3।"]}},{"t":"Population and the Census","q":"Consider the following statements:\nStatement I: India's demographic dividend will not last for ever.\nStatement II: As fertility falls and people live longer, the share of older people goes up and the working-age share later shrinks.\nWhich one of the following is correct in respect of the above statements?","o":["Both Statement I and Statement II are correct and Statement II explains Statement I","Both Statement I and Statement II are correct but Statement II does not explain Statement I","Statement I is correct but Statement II is not correct","Statement I is not correct but Statement II is correct"],"a":0,"ex":"Statement I is correct: the share of old people is rising: from about 10% in 2021 to about 15% by 2036.\nStatement II is correct: this is the last stage of the demographic transition.","w":["Correct: II explains I.","Wrong: II explains I.","Wrong: II explains I.","Wrong: II explains I."],"id":"society-01-005","h":{"t":"जनसंख्या और जनगणना","q":"निम्नलिखित कथनों पर विचार कीजिए:\nकथन I: भारत का जनसांख्यिकीय लाभांश हमेशा नहीं रहेगा।\nकथन II: प्रजनन दर घटने और आयु बढ़ने से बूढ़े लोगों का हिस्सा बढ़ता है और बाद में काम की उम्र वालों का हिस्सा घटता है।\nउपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?","o":["कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की व्याख्या करता है","कथन I और कथन II दोनों सही हैं, किन्तु कथन II, कथन I की व्याख्या नहीं करता है","कथन I सही है, किन्तु कथन II सही नहीं है","कथन I सही नहीं है, किन्तु कथन II सही है"],"ex":"कथन I सही है: बूढ़े लोगों का हिस्सा बढ़ रहा है: 2021 में लगभग 10% से 2036 तक लगभग 15%।\nकथन II सही है: यह जनसांख्यिकीय संक्रमण का आख़िरी चरण है।","w":["सही: II, I की व्याख्या करता है।","गलत: II, I की व्याख्या करता है।","गलत: II, I की व्याख्या करता है।","गलत: II, I की व्याख्या करता है।"]}},{"t":"Women","q":"With reference to the Constitution (One Hundred and Sixth Amendment) Act, 2023, consider the following statements:\n1. It reserves one-third of the seats in the Rajya Sabha for women.\n2. It also reserves one-third of the seats already kept for Scheduled Castes and Scheduled Tribes for women of these groups.\n3. It sets aside separate seats for women of the Other Backward Classes.\nWhich of the statements given above is/are correct?","o":["1 only","2 only","3 only","1, 2 and 3"],"a":1,"ex":"Statement 1 is wrong: it covers the Lok Sabha, State Assemblies and the Delhi Assembly only.\nStatement 2 is correct: the share is within the reserved seats.\nStatement 3 is wrong: the Act has no such share.","w":["Wrong: 1 is not correct, but 2 is correct.","Correct: 2.","Wrong: 3 is not correct, but 2 is correct.","Wrong: 1 and 3 are not correct."],"id":"society-01-006","h":{"t":"महिलाएँ","q":"संविधान (एक सौ छठा संशोधन) अधिनियम, 2023 के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. यह राज्य सभा की एक तिहाई सीटें महिलाओं के लिए आरक्षित करता है।\n2. यह अनुसूचित जातियों और जनजातियों के लिए पहले से आरक्षित सीटों में से भी एक तिहाई इन्हीं समूहों की महिलाओं को देता है।\n3. यह अन्य पिछड़ा वर्ग की महिलाओं के लिए अलग सीटें रखता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 2","केवल 3","1, 2 और 3"],"ex":"कथन 1 गलत है: इसमें केवल लोक सभा, राज्य विधान सभाएँ और दिल्ली विधान सभा आती हैं।\nकथन 2 सही है: यह हिस्सा आरक्षित सीटों के भीतर है।\nकथन 3 गलत है: अधिनियम में ऐसा कोई हिस्सा नहीं है।","w":["गलत: 1 सही नहीं है, जबकि 2 सही है।","सही: 2।","गलत: 3 सही नहीं है, जबकि 2 सही है।","गलत: 1 और 3 सही नहीं हैं।"]}},{"t":"Women","q":"Under the law on maternity benefit in India, a woman who already has two surviving children is entitled to paid leave of:","o":["26 weeks","18 weeks","12 weeks","6 weeks"],"a":2,"ex":"The usual leave is 26 weeks. For a woman with two or more surviving children it is 12 weeks, of which not more than six may be before the birth. The rule came with the 2017 change and is now in the Code on Social Security, 2020.","w":["Wrong: this is for the first two children.","Wrong: the law has no such period.","Correct: this is the reduced leave after two surviving children.","Wrong: this is the leave after a miscarriage."],"id":"society-01-007","h":{"t":"महिलाएँ","q":"भारत के मातृत्व लाभ क़ानून में, जिस महिला के दो जीवित बच्चे पहले से हैं, उसे कितने सप्ताह का सवेतन अवकाश मिलता है?","o":["26 सप्ताह","18 सप्ताह","12 सप्ताह","6 सप्ताह"],"ex":"सामान्य अवकाश 26 सप्ताह है। दो या अधिक जीवित बच्चों वाली महिला के लिए यह 12 सप्ताह है, जिनमें जन्म से पहले छह से ज़्यादा नहीं हो सकते। यह नियम 2017 के बदलाव से आया और अब सामाजिक सुरक्षा संहिता, 2020 में है।","w":["गलत: यह पहले दो बच्चों के लिए है।","गलत: क़ानून में ऐसी कोई अवधि नहीं है।","सही: दो जीवित बच्चों के बाद का घटा हुआ अवकाश यही है।","गलत: यह गर्भपात के बाद का अवकाश है।"]}},{"t":"Women","q":"Consider the following pairs of a law and its main subject:\n1. PCPNDT Act, 1994 : Rules for surrogacy\n2. Domestic Violence Act, 2005 : Civil relief such as protection and residence orders\n3. POSH Act, 2013 : Ban on instant triple talaq\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":0,"ex":"Pair 1 is wrong: it bans finding out or telling the sex of an unborn child.\nPair 2 is correct: it also covers sisters, mothers and live-in partners.\nPair 3 is wrong: it deals with sexual harassment at the workplace; the talaq law is of 2019.","w":["Correct: 2 is right.","Wrong: 2 is right.","Wrong: 2 is right.","Wrong: 2 is right."],"id":"society-01-008","h":{"t":"महिलाएँ","q":"क़ानून और उसके मुख्य विषय के निम्नलिखित युग्मों पर विचार कीजिए:\n1. PCPNDT अधिनियम, 1994 : सरोगेसी के नियम\n2. घरेलू हिंसा अधिनियम, 2005 : संरक्षण और निवास के आदेश जैसी दीवानी राहत\n3. POSH अधिनियम, 2013 : एक साथ तीन तलाक़ पर रोक\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"युग्म 1 गलत है: यह गर्भ में बच्चे का लिंग जाँचने या बताने पर रोक लगाता है।\nयुग्म 2 सही है: इसमें बहनें, माँएँ और लिव-इन साथी भी आते हैं।\nयुग्म 3 गलत है: यह कार्यस्थल पर यौन उत्पीड़न का क़ानून है; तलाक़ वाला क़ानून 2019 का है।","w":["सही: 2 सही है।","गलत: 2 सही है।","गलत: 2 सही है।","गलत: 2 सही है।"]}},{"t":"Women","q":"Which of the following are measured in the Global Gender Gap Index?\n1. Economic participation and opportunity\n2. Educational attainment\n3. Maternal deaths and teenage births\n4. Political empowerment\nSelect the correct answer using the code given below:","o":["1 and 3 only","3 and 4 only","1, 2 and 3 only","1, 2 and 4 only"],"a":3,"ex":"1 is correct: it is one of the four areas.\n2 is correct: it is one of the four areas.\n3 is wrong: these belong to UNDP's Gender Inequality Index.\n4 is correct: it is one of the four areas; the fourth is health and survival.","w":["Wrong: 3 is not correct, but 2 and 4 are correct.","Wrong: 3 is not correct, but 1 and 2 are correct.","Wrong: 3 is not correct, but 4 is correct.","Correct: 1, 2 and 4."],"id":"society-01-009","h":{"t":"महिलाएँ","q":"वैश्विक जेंडर गैप सूचकांक में निम्नलिखित में से क्या-क्या मापा जाता है?\n1. आर्थिक भागीदारी और अवसर\n2. शैक्षिक उपलब्धि\n3. मातृ मृत्यु और किशोर उम्र में जन्म\n4. राजनीतिक सशक्तीकरण\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:","o":["केवल 1 और 3","केवल 3 और 4","केवल 1, 2 और 3","केवल 1, 2 और 4"],"ex":"1 सही है: यह चार क्षेत्रों में से एक है।\n2 सही है: यह चार क्षेत्रों में से एक है।\n3 गलत है: ये UNDP के लैंगिक असमानता सूचकांक में हैं।\n4 सही है: यह चार क्षेत्रों में से एक है; चौथा स्वास्थ्य और जीवन है।","w":["गलत: 3 सही नहीं है, जबकि 2 और 4 सही हैं।","गलत: 3 सही नहीं है, जबकि 1 और 2 सही हैं।","गलत: 3 सही नहीं है, जबकि 4 सही है।","सही: 1, 2 और 4।"]}},{"t":"Women","q":"With reference to Mission Shakti, consider the following statements:\n1. One Stop Centres and the Women Helpline are in its part called Sambal.\n2. PM Matru Vandana Yojana is in its part called Samarthya.\n3. It is run by the Ministry of Home Affairs.\nWhich of the statements given above is/are correct?","o":["2 only","3 only","1 and 2 only","1 and 3 only"],"a":2,"ex":"Statement 1 is correct: Sambal is about safety.\nStatement 2 is correct: Samarthya is about economic strength.\nStatement 3 is wrong: the Ministry of Women and Child Development runs it.","w":["Wrong: 1 is also correct.","Wrong: 3 is not correct, but 1 and 2 are correct.","Correct: 1 and 2.","Wrong: 3 is not correct, but 2 is correct."],"id":"society-01-010","h":{"t":"महिलाएँ","q":"मिशन शक्ति के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. वन स्टॉप सेंटर और महिला हेल्पलाइन इसके संबल नाम के भाग में हैं।\n2. पीएम मातृ वंदना योजना इसके सामर्थ्य नाम के भाग में है।\n3. इसे गृह मंत्रालय चलाता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 2","केवल 3","केवल 1 और 2","केवल 1 और 3"],"ex":"कथन 1 सही है: संबल सुरक्षा के बारे में है।\nकथन 2 सही है: सामर्थ्य आर्थिक मज़बूती के बारे में है।\nकथन 3 गलत है: इसे महिला एवं बाल विकास मंत्रालय चलाता है।","w":["गलत: 1 भी सही है।","गलत: 3 सही नहीं है, जबकि 1 और 2 सही हैं।","सही: 1 और 2।","गलत: 3 सही नहीं है, जबकि 2 सही है।"]}},{"t":"Children, food and nutrition","q":"A child has a normal weight for height but is much too short for their age. This child is said to be:","o":["wasted","anaemic","obese","stunted"],"a":3,"ex":"Short height for age is called stunting. It shows hunger or illness over a long time, often from before birth. Low weight for height is called wasting and shows recent, sharp hunger. Low weight for age is called underweight.","w":["Wrong: this means low weight for height, which is normal here.","Wrong: this is about iron and haemoglobin in the blood, not height.","Wrong: this means too much weight for height.","Correct: height for age is low."],"id":"society-01-011","h":{"t":"बच्चे, भोजन और पोषण","q":"एक बच्चे का वज़न उसकी लंबाई के हिसाब से ठीक है, पर वह अपनी आयु के हिसाब से बहुत छोटे क़द का है। यह बच्चा कहलाएगा:","o":["दुबला (wasted)","एनीमिया से पीड़ित","मोटापे से ग्रस्त","ठिगना (stunted)"],"ex":"आयु के हिसाब से कम लंबाई को ठिगनापन (stunting) कहते हैं। यह लंबे समय की भूख या बीमारी दिखाता है, जो अक्सर जन्म से पहले शुरू हो जाती है। लंबाई के हिसाब से कम वज़न दुबलापन (wasting) है और हाल की, तीखी भूख दिखाता है। आयु के हिसाब से कम वज़न को कम वज़न (underweight) कहते हैं।","w":["गलत: इसका अर्थ है लंबाई के हिसाब से कम वज़न, जो यहाँ ठीक है।","गलत: इसका संबंध ख़ून में आयरन और हीमोग्लोबिन से है, लंबाई से नहीं।","गलत: इसका अर्थ है लंबाई के हिसाब से बहुत ज़्यादा वज़न।","सही: आयु के हिसाब से लंबाई कम है।"]}},{"t":"Children, food and nutrition","q":"Which of the following are provided under the National Food Security Act, 2013?\n1. A maternity benefit of at least ₹6,000\n2. A food security allowance from the State if the grain is not supplied\n3. Grain only for families on the list of those below the poverty line\n4. The eldest woman aged 18 or more as head of the household for the ration card\nSelect the correct answer using the code given below:","o":["1 and 3 only","1, 2 and 3 only","1, 2 and 4 only","2, 3 and 4 only"],"a":2,"ex":"1 is correct: it is given to pregnant women and nursing mothers.\n2 is correct: the State Government pays it.\n3 is wrong: the Act covers up to 75% of rural and 50% of urban people and does not use that list.\n4 is correct: if there is none, the eldest man until she turns 18.","w":["Wrong: 3 is not correct, but 2 and 4 are correct.","Wrong: 3 is not correct, but 4 is correct.","Correct: 1, 2 and 4.","Wrong: 3 is not correct, but 1 is correct."],"id":"society-01-012","h":{"t":"बच्चे, भोजन और पोषण","q":"राष्ट्रीय खाद्य सुरक्षा अधिनियम, 2013 में निम्नलिखित में से क्या-क्या दिया गया है?\n1. कम से कम ₹6,000 का मातृत्व लाभ\n2. अनाज न मिलने पर राज्य की ओर से खाद्य सुरक्षा भत्ता\n3. केवल ग़रीबी रेखा से नीचे की सूची वाले परिवारों को अनाज\n4. राशन कार्ड के लिए 18 या अधिक आयु की सबसे बड़ी महिला परिवार की मुखिया\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:","o":["केवल 1 और 3","केवल 1, 2 और 3","केवल 1, 2 और 4","केवल 2, 3 और 4"],"ex":"1 सही है: यह गर्भवती और दूध पिलाने वाली महिलाओं को मिलता है।\n2 सही है: इसे राज्य सरकार देती है।\n3 गलत है: अधिनियम 75% तक ग्रामीण और 50% तक शहरी लोगों के लिए है और उस सूची का उपयोग नहीं करता।\n4 सही है: ऐसी महिला न हो तो सबसे बड़ा पुरुष, जब तक वह 18 की न हो जाए।","w":["गलत: 3 सही नहीं है, जबकि 2 और 4 सही हैं।","गलत: 3 सही नहीं है, जबकि 4 सही है।","सही: 1, 2 और 4।","गलत: 3 सही नहीं है, जबकि 1 सही है।"]}},{"t":"Children, food and nutrition","q":"With reference to child labour in India, consider the following statements:\n1. A child below 14 may help the family after school hours in work that is not dangerous.\n2. The law allows a child of 16 to work in a mine.\n3. India has ratified both ILO Convention 138 and ILO Convention 182.\nWhich of the statements given above is/are correct?","o":["2 only","3 only","1 and 2 only","1 and 3 only"],"a":3,"ex":"Statement 1 is correct: the 2016 change allows this and work as a child artist.\nStatement 2 is wrong: those aged 14 to 18 cannot do dangerous work, and mines are on that list.\nStatement 3 is correct: it did so in June 2017.","w":["Wrong: 2 is not correct, but 1 and 3 are correct.","Wrong: 1 is also correct.","Wrong: 2 is not correct, but 3 is correct.","Correct: 1 and 3."],"id":"society-01-013","h":{"t":"बच्चे, भोजन और पोषण","q":"भारत में बाल श्रम के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. 14 से कम उम्र का बच्चा स्कूल के बाद परिवार के ऐसे काम में मदद कर सकता है जो ख़तरनाक न हो।\n2. क़ानून 16 वर्ष के बच्चे को खान में काम करने देता है।\n3. भारत ने ILO अभिसमय 138 और ILO अभिसमय 182 दोनों का अनुसमर्थन किया है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 2","केवल 3","केवल 1 और 2","केवल 1 और 3"],"ex":"कथन 1 सही है: 2016 का बदलाव इसकी और बाल कलाकार के काम की छूट देता है।\nकथन 2 गलत है: 14 से 18 वर्ष वाले ख़तरनाक काम नहीं कर सकते, और खानें उस सूची में हैं।\nकथन 3 सही है: यह जून 2017 में हुआ।","w":["गलत: 2 सही नहीं है, जबकि 1 और 3 सही हैं।","गलत: 1 भी सही है।","गलत: 2 सही नहीं है, जबकि 3 सही है।","सही: 1 और 3।"]}},{"t":"Children, food and nutrition","q":"With reference to the Anaemia Mukt Bharat strategy, consider the following statements:\n1. It gives iron and folic acid tablets.\n2. It includes regular deworming.\n3. It asks for the umbilical cord to be clamped late at birth.\n4. It gives calcium tablets to schoolchildren.\nHow many of the statements given above are correct?","o":["Only one","Only two","Only three","All four"],"a":2,"ex":"Statement 1 is correct: the doses differ by age group.\nStatement 2 is correct: worms cause loss of blood and iron.\nStatement 3 is correct: the newborn gets more blood and iron.\nStatement 4 is wrong: calcium is not a part of this strategy.","w":["Wrong: 1, 2 and 3 are right.","Wrong: 1, 2 and 3 are right.","Correct: 1, 2 and 3 are right.","Wrong: 1, 2 and 3 are right."],"id":"society-01-014","h":{"t":"बच्चे, भोजन और पोषण","q":"एनीमिया मुक्त भारत रणनीति के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. इसमें आयरन और फ़ोलिक एसिड की गोलियाँ दी जाती हैं।\n2. इसमें पेट के कीड़ों की दवा नियमित रूप से दी जाती है।\n3. इसमें जन्म के समय गर्भनाल देर से बाँधने को कहा जाता है।\n4. इसमें स्कूली बच्चों को कैल्शियम की गोलियाँ दी जाती हैं।\nउपर्युक्त में से कितने कथन सही हैं?","o":["केवल एक","केवल दो","केवल तीन","सभी चार"],"ex":"कथन 1 सही है: मात्रा आयु समूह के हिसाब से अलग है।\nकथन 2 सही है: कीड़ों से ख़ून और आयरन की कमी होती है।\nकथन 3 सही है: इससे नवजात को ज़्यादा ख़ून और आयरन मिलता है।\nकथन 4 गलत है: कैल्शियम इस रणनीति का हिस्सा नहीं है।","w":["गलत: 1, 2 और 3 सही हैं।","गलत: 1, 2 और 3 सही हैं।","सही: 1, 2 और 3 सही हैं।","गलत: 1, 2 और 3 सही हैं।"]}},{"t":"Children, food and nutrition","q":"With reference to the Juvenile Justice (Care and Protection of Children) Act, 2015, consider the following statements:\n1. A child of 16 to 18 may be tried as an adult for a heinous crime after an assessment.\n2. Adoption orders can be passed only by the Supreme Court.\n3. It treats a person as a child up to the age of 21.\nWhich of the statements given above is/are correct?","o":["1 only","2 only","3 only","1, 2 and 3"],"a":0,"ex":"Statement 1 is correct: the Juvenile Justice Board makes the first assessment.\nStatement 2 is wrong: since the change of 2021 the District Magistrate passes them.\nStatement 3 is wrong: a child is a person below 18.","w":["Correct: 1.","Wrong: 2 is not correct, but 1 is correct.","Wrong: 3 is not correct, but 1 is correct.","Wrong: 2 and 3 are not correct."],"id":"society-01-015","h":{"t":"बच्चे, भोजन और पोषण","q":"किशोर न्याय (बालकों की देखरेख और संरक्षण) अधिनियम, 2015 के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. जघन्य अपराध में 16 से 18 वर्ष के बच्चे पर जाँच के बाद वयस्क की तरह मुक़दमा चल सकता है।\n2. गोद लेने का आदेश केवल सर्वोच्च न्यायालय दे सकता है।\n3. यह 21 वर्ष की आयु तक व्यक्ति को बच्चा मानता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 2","केवल 3","1, 2 और 3"],"ex":"कथन 1 सही है: पहली जाँच किशोर न्याय बोर्ड करता है।\nकथन 2 गलत है: 2021 के बदलाव के बाद ये आदेश ज़िला मजिस्ट्रेट देते हैं।\nकथन 3 गलत है: बच्चा वह है जो 18 से कम का हो।","w":["सही: 1।","गलत: 2 सही नहीं है, जबकि 1 सही है।","गलत: 3 सही नहीं है, जबकि 1 सही है।","गलत: 2 और 3 सही नहीं हैं।"]}},{"t":"Health","q":"With reference to the Ayushman Bharat Digital Mission, consider the following statements:\n1. Every hospital in the country must join it by law.\n2. A person's health records are shared only with that person's consent.\n3. It is carried out by the National Health Authority.\nWhich of the statements given above is/are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":2,"ex":"Statement 1 is wrong: joining is voluntary for hospitals and for people.\nStatement 2 is correct: the person controls access through the ABHA account.\nStatement 3 is correct: the same body runs PM-JAY.","w":["Wrong: 1 is not correct, but 3 is correct.","Wrong: 1 is not correct, but 2 is correct.","Correct: 2 and 3.","Wrong: 1 is not correct."],"id":"society-01-016","h":{"t":"स्वास्थ्य","q":"आयुष्मान भारत डिजिटल मिशन के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. क़ानून से देश के हर अस्पताल का इसमें जुड़ना ज़रूरी है।\n2. व्यक्ति के स्वास्थ्य रिकॉर्ड केवल उसकी सहमति से साझा होते हैं।\n3. इसे राष्ट्रीय स्वास्थ्य प्राधिकरण लागू करता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"कथन 1 गलत है: जुड़ना अस्पतालों और लोगों दोनों के लिए स्वैच्छिक है।\nकथन 2 सही है: पहुँच पर नियंत्रण ABHA खाते से व्यक्ति के पास रहता है।\nकथन 3 सही है: यही संस्था PM-JAY भी चलाती है।","w":["गलत: 1 सही नहीं है, जबकि 3 सही है।","गलत: 1 सही नहीं है, जबकि 2 सही है।","सही: 2 और 3।","गलत: 1 सही नहीं है।"]}},{"t":"Health","q":"Consider the following pairs of a scheme and what it gives:\n1. Janani Suraksha Yojana : Cash for giving birth in a health facility\n2. PM Surakshit Matritva Abhiyan : Free check-up on the 9th of every month\n3. LaQshya : Cash for lost wages during pregnancy\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":1,"ex":"Pair 1 is correct: it began in 2005 and is fully paid by the Centre.\nPair 2 is correct: it is for the second and third trimesters.\nPair 3 is wrong: it improves the quality of labour rooms; the cash comes under PM Matru Vandana Yojana.","w":["Wrong: 1 and 2 are right.","Correct: 1 and 2 are right.","Wrong: 1 and 2 are right.","Wrong: 1 and 2 are right."],"id":"society-01-017","h":{"t":"स्वास्थ्य","q":"योजना और वह क्या देती है, इनके निम्नलिखित युग्मों पर विचार कीजिए:\n1. जननी सुरक्षा योजना : स्वास्थ्य केंद्र में प्रसव पर नक़द\n2. पीएम सुरक्षित मातृत्व अभियान : हर महीने की 9 तारीख़ को मुफ़्त जाँच\n3. लक्ष्य : गर्भावस्था में छूटी मज़दूरी के बदले नक़द\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"युग्म 1 सही है: यह 2005 में शुरू हुई और पूरा पैसा केंद्र देता है।\nयुग्म 2 सही है: यह दूसरी और तीसरी तिमाही के लिए है।\nयुग्म 3 गलत है: यह प्रसव कक्षों की गुणवत्ता सुधारता है; नक़द पीएम मातृ वंदना योजना में मिलता है।","w":["गलत: 1 और 2 सही हैं।","सही: 1 और 2 सही हैं।","गलत: 1 और 2 सही हैं।","गलत: 1 और 2 सही हैं।"]}},{"t":"Health","q":"Consider the following statements:\nStatement I: States are mainly responsible for running public hospitals in India.\nStatement II: Health is mentioned nowhere in the Directive Principles.\nWhich one of the following is correct in respect of the above statements?","o":["Both Statement I and Statement II are correct and Statement II explains Statement I","Both Statement I and Statement II are correct but Statement II does not explain Statement I","Statement I is correct but Statement II is not correct","Statement I is not correct but Statement II is correct"],"a":2,"ex":"Statement I is correct: \"public health and sanitation; hospitals and dispensaries\" is in the State List.\nStatement II is wrong: Article 47 makes better nutrition and public health a duty of the State.","w":["Wrong: Statement II is wrong.","Wrong: Statement II is wrong.","Correct: Statement II is wrong.","Wrong: Statement II is wrong."],"id":"society-01-018","h":{"t":"स्वास्थ्य","q":"निम्नलिखित कथनों पर विचार कीजिए:\nकथन I: भारत में सरकारी अस्पताल चलाने की मुख्य ज़िम्मेदारी राज्यों की है।\nकथन II: राज्य के नीति निदेशक तत्वों में स्वास्थ्य का कहीं ज़िक्र नहीं है।\nउपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?","o":["कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की व्याख्या करता है","कथन I और कथन II दोनों सही हैं, किन्तु कथन II, कथन I की व्याख्या नहीं करता है","कथन I सही है, किन्तु कथन II सही नहीं है","कथन I सही नहीं है, किन्तु कथन II सही है"],"ex":"कथन I सही है: \"लोक स्वास्थ्य और स्वच्छता; अस्पताल और औषधालय\" राज्य सूची में हैं।\nकथन II गलत है: अनुच्छेद 47 बेहतर पोषण और लोक स्वास्थ्य को राज्य का कर्तव्य बताता है।","w":["गलत: कथन II गलत है।","गलत: कथन II गलत है।","सही: कथन II गलत है।","गलत: कथन II गलत है।"]}},{"t":"Health","q":"Who among the following can get hospital cover under Ayushman Bharat PM-JAY without any test of income?","o":["Any person who pays income tax","Any person who has had one stay in a hospital","Any person aged 60 years or more","Any person aged 70 years or more"],"a":3,"ex":"Since October 2024 every person aged 70 or more is covered under PM-JAY, whatever the income, through the Ayushman Vay Vandana card. Other families are chosen by their deprivation in the census of 2011 or by their occupation, and by State lists.","w":["Wrong: paying tax does not give cover.","Wrong: there is no such rule.","Wrong: the age for cover without an income test is 70.","Correct: this group was added in October 2024."],"id":"society-01-019","h":{"t":"स्वास्थ्य","q":"निम्नलिखित में से कौन आय की किसी जाँच के बिना आयुष्मान भारत PM-JAY में अस्पताल का लाभ पा सकता है?","o":["आयकर देने वाला कोई भी व्यक्ति","जो कभी एक बार अस्पताल में भर्ती रह चुका हो","60 वर्ष या अधिक आयु का कोई भी व्यक्ति","70 वर्ष या अधिक आयु का कोई भी व्यक्ति"],"ex":"अक्टूबर 2024 से 70 या अधिक आयु का हर व्यक्ति, आय कुछ भी हो, आयुष्मान वय वंदना कार्ड से PM-JAY में शामिल है। बाक़ी परिवार 2011 की गणना में अभाव, पेशे और राज्यों की सूचियों से चुने जाते हैं।","w":["गलत: कर देने से यह लाभ नहीं मिलता।","गलत: ऐसा कोई नियम नहीं है।","गलत: आय की जाँच के बिना लाभ की आयु 70 है।","सही: यह समूह अक्टूबर 2024 में जोड़ा गया।"]}},{"t":"Health","q":"Consider the following statements about diseases in India:\n1. India has been validated by the WHO for ending trachoma as a public health problem.\n2. Kala-azar is spread by the bite of a mosquito.\n3. Under Ni-kshay Poshan Yojana, tuberculosis patients get money for food.\nWhich of the statements given above is/are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":1,"ex":"Statement 1 is correct: this came in October 2024.\nStatement 2 is wrong: the sandfly spreads it.\nStatement 3 is correct: it is ₹1,000 a month during treatment.","w":["Wrong: 2 is not correct, but 3 is correct.","Correct: 1 and 3.","Wrong: 2 is not correct, but 1 is correct.","Wrong: 2 is not correct."],"id":"society-01-020","h":{"t":"स्वास्थ्य","q":"भारत में बीमारियों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. WHO ने माना है कि भारत ने जन-स्वास्थ्य समस्या के रूप में ट्रेकोमा को ख़त्म कर दिया है।\n2. काला-अज़ार मच्छर के काटने से फैलता है।\n3. नि-क्षय पोषण योजना में तपेदिक के मरीज़ों को भोजन के लिए पैसा मिलता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"कथन 1 सही है: यह अक्टूबर 2024 में हुआ।\nकथन 2 गलत है: इसे बालू मक्खी फैलाती है।\nकथन 3 सही है: इलाज के दौरान यह ₹1,000 महीना है।","w":["गलत: 2 सही नहीं है, जबकि 3 सही है।","सही: 1 और 3।","गलत: 2 सही नहीं है, जबकि 1 सही है।","गलत: 2 सही नहीं है।"]}},{"t":"Education","q":"Which of the following were added to the Constitution by the 86th Amendment, 2002?\n1. A fundamental right to education for children aged 6 to 14\n2. A duty of parents to provide chances for education\n3. The right of minorities to run their own schools\n4. The shift of education to the Concurrent List\nSelect the correct answer using the code given below:","o":["1 and 2 only","2 and 4 only","3 and 4 only","1, 2, 3 and 4"],"a":0,"ex":"1 is correct: this is Article 21A.\n2 is correct: this is Article 51A(k).\n3 is wrong: Article 30 has been there from the start.\n4 is wrong: the 42nd Amendment, 1976, did this.","w":["Correct: 1 and 2.","Wrong: 4 is not correct, but 1 is correct.","Wrong: 3 and 4 are not correct, but 1 and 2 are correct.","Wrong: 3 and 4 are not correct."],"id":"society-01-021","h":{"t":"शिक्षा","q":"86वें संशोधन, 2002, ने संविधान में निम्नलिखित में से क्या-क्या जोड़ा?\n1. 6 से 14 वर्ष के बच्चों के लिए शिक्षा का मौलिक अधिकार\n2. शिक्षा के अवसर देने का माता-पिता का कर्तव्य\n3. अल्पसंख्यकों का अपने स्कूल चलाने का अधिकार\n4. शिक्षा का समवर्ती सूची में जाना\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:","o":["केवल 1 और 2","केवल 2 और 4","केवल 3 और 4","1, 2, 3 और 4"],"ex":"1 सही है: यह अनुच्छेद 21A है।\n2 सही है: यह अनुच्छेद 51A(k) है।\n3 गलत है: अनुच्छेद 30 शुरू से है।\n4 गलत है: यह 42वें संशोधन, 1976, ने किया।","w":["सही: 1 और 2।","गलत: 4 सही नहीं है, जबकि 1 सही है।","गलत: 3 और 4 सही नहीं हैं, जबकि 1 और 2 सही हैं।","गलत: 3 और 4 सही नहीं हैं।"]}},{"t":"Education","q":"With reference to the Right to Education Act, 2009, consider the following statements:\n1. It applies to children from 3 to 18 years.\n2. Private schools without aid must keep 25% of the seats in the entry class for weaker sections.\n3. It does not apply to minority schools.\nWhich of the statements given above is/are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":2,"ex":"Statement 1 is wrong: it covers ages 6 to 14.\nStatement 2 is correct: the State pays the school back.\nStatement 3 is correct: the Supreme Court held this in the *Pramati* case, 2014.","w":["Wrong: 1 is not correct, but 3 is correct.","Wrong: 1 is not correct, but 2 is correct.","Correct: 2 and 3.","Wrong: 1 is not correct."],"id":"society-01-022","h":{"t":"शिक्षा","q":"शिक्षा का अधिकार अधिनियम, 2009 के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. यह 3 से 18 वर्ष के बच्चों पर लागू है।\n2. बिना सहायता वाले निजी स्कूलों को प्रवेश कक्षा की 25% सीटें कमज़ोर वर्गों के लिए रखनी होती हैं।\n3. यह अल्पसंख्यक स्कूलों पर लागू नहीं होता।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"कथन 1 गलत है: यह 6 से 14 वर्ष के लिए है।\nकथन 2 सही है: राज्य स्कूल को पैसा लौटाता है।\nकथन 3 सही है: सर्वोच्च न्यायालय ने *प्रमति* मामले, 2014, में यह कहा।","w":["गलत: 1 सही नहीं है, जबकि 3 सही है।","गलत: 1 सही नहीं है, जबकि 2 सही है।","सही: 2 और 3।","गलत: 1 सही नहीं है।"]}},{"t":"Education","q":"In the 5+3+3+4 design of the National Education Policy, 2020, the first five years are called the:","o":["Preparatory stage","Elementary stage","Foundational stage","Middle stage"],"a":2,"ex":"The policy has four stages: Foundational (five years, ages 3 to 8), Preparatory (three years, ages 8 to 11), Middle (three years, ages 11 to 14) and Secondary (four years, ages 14 to 18). The first stage joins three years of pre-school with Classes 1 and 2.","w":["Wrong: this is the second stage, Classes 3 to 5.","Wrong: the policy does not use this name for a stage.","Correct: it runs from age 3 to 8.","Wrong: this is the third stage, Classes 6 to 8."],"id":"society-01-023","h":{"t":"शिक्षा","q":"राष्ट्रीय शिक्षा नीति, 2020 के 5+3+3+4 ढाँचे में पहले पाँच वर्षों को क्या कहा जाता है?","o":["प्रारंभिक चरण (Preparatory)","प्राथमिक चरण (Elementary)","बुनियादी चरण (Foundational)","मध्य चरण (Middle)"],"ex":"नीति में चार चरण हैं: बुनियादी (पाँच वर्ष, आयु 3 से 8), प्रारंभिक (तीन वर्ष, आयु 8 से 11), मध्य (तीन वर्ष, आयु 11 से 14) और माध्यमिक (चार वर्ष, आयु 14 से 18)। पहला चरण स्कूल-पूर्व के तीन वर्षों को कक्षा 1 और 2 से जोड़ता है।","w":["गलत: यह दूसरा चरण है, कक्षा 3 से 5।","गलत: नीति किसी चरण के लिए यह नाम नहीं लाती।","सही: यह 3 से 8 वर्ष की आयु तक है।","गलत: यह तीसरा चरण है, कक्षा 6 से 8।"]}},{"t":"Education","q":"Consider the following pairs of a programme and its work:\n1. Vidyanjali : Education loans without a guarantor\n2. ULLAS : Literacy for people aged 15 or more\n3. Unnat Bharat Abhiyan : Model schools chosen in each block\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":0,"ex":"Pair 1 is wrong: volunteers help in government schools; the loans are PM Vidyalaxmi.\nPair 2 is correct: it is also called the New India Literacy Programme.\nPair 3 is wrong: colleges work with villages; the model schools are PM SHRI.","w":["Correct: 2 is right.","Wrong: 2 is right.","Wrong: 2 is right.","Wrong: 2 is right."],"id":"society-01-024","h":{"t":"शिक्षा","q":"कार्यक्रम और उसके काम के निम्नलिखित युग्मों पर विचार कीजिए:\n1. विद्यांजलि : बिना गारंटर के शिक्षा ऋण\n2. उल्लास : 15 या अधिक आयु के लोगों की साक्षरता\n3. उन्नत भारत अभियान : हर ब्लॉक में चुने गए आदर्श स्कूल\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"युग्म 1 गलत है: इसमें स्वयंसेवक सरकारी स्कूलों में मदद करते हैं; ऋण पीएम विद्यालक्ष्मी में हैं।\nयुग्म 2 सही है: इसे नव भारत साक्षरता कार्यक्रम भी कहते हैं।\nयुग्म 3 गलत है: इसमें कॉलेज गाँवों के साथ काम करते हैं; आदर्श स्कूल पीएम श्री हैं।","w":["सही: 2 सही है।","गलत: 2 सही है।","गलत: 2 सही है।","गलत: 2 सही है।"]}},{"t":"Education","q":"Consider the following statements:\n1. The All India Survey on Higher Education is done by the Ministry of Education.\n2. The Annual Status of Education Report (ASER) is published by NCERT.\n3. The minimum qualification for school teachers is laid down by the National Council for Teacher Education.\nWhich of the statements given above is/are correct?","o":["2 only","3 only","1 and 2 only","1 and 3 only"],"a":3,"ex":"Statement 1 is correct: it collects data from colleges and universities.\nStatement 2 is wrong: the NGO Pratham brings it out.\nStatement 3 is correct: it is the authority named under the RTE Act.","w":["Wrong: 2 is not correct, but 1 and 3 are correct.","Wrong: 1 is also correct.","Wrong: 2 is not correct, but 3 is correct.","Correct: 1 and 3."],"id":"society-01-025","h":{"t":"शिक्षा","q":"निम्नलिखित कथनों पर विचार कीजिए:\n1. अखिल भारतीय उच्च शिक्षा सर्वेक्षण शिक्षा मंत्रालय कराता है।\n2. शिक्षा की वार्षिक स्थिति रिपोर्ट (ASER) NCERT प्रकाशित करता है।\n3. स्कूल शिक्षकों की न्यूनतम योग्यता राष्ट्रीय अध्यापक शिक्षा परिषद तय करती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 2","केवल 3","केवल 1 और 2","केवल 1 और 3"],"ex":"कथन 1 सही है: यह कॉलेजों और विश्वविद्यालयों से आँकड़े लेता है।\nकथन 2 गलत है: इसे NGO प्रथम निकालता है।\nकथन 3 सही है: RTE अधिनियम के तहत यही प्राधिकरण है।","w":["गलत: 2 सही नहीं है, जबकि 1 और 3 सही हैं।","गलत: 1 भी सही है।","गलत: 2 सही नहीं है, जबकि 3 सही है।","सही: 1 और 3।"]}},{"t":"Scheduled Castes, Scheduled Tribes and Backward Classes","q":"With reference to the lists of Scheduled Castes and Scheduled Tribes, consider the following statements:\n1. A community may be a Scheduled Tribe in one State and not in the State next to it.\n2. After the first list, the President can remove a community by a new order.\n3. A person must be a Hindu to be a member of a Scheduled Tribe.\nWhich of the statements given above is/are correct?","o":["1 only","1 and 2 only","1 and 3 only","2 and 3 only"],"a":0,"ex":"Statement 1 is correct: lists are made State by State.\nStatement 2 is wrong: only Parliament can add or remove one by law.\nStatement 3 is wrong: tribe status does not depend on religion; the religion rule is for Scheduled Castes.","w":["Correct: 1.","Wrong: 2 is not correct.","Wrong: 3 is not correct.","Wrong: 2 and 3 are not correct, but 1 is correct."],"id":"society-01-026","h":{"t":"अनुसूचित जाति, अनुसूचित जनजाति और पिछड़ा वर्ग","q":"अनुसूचित जातियों और जनजातियों की सूचियाँ के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. कोई समुदाय एक राज्य में अनुसूचित जनजाति हो सकता है और पड़ोसी राज्य में नहीं।\n2. पहली सूची के बाद राष्ट्रपति नए आदेश से किसी समुदाय को हटा सकते हैं।\n3. अनुसूचित जनजाति का सदस्य होने के लिए हिंदू होना ज़रूरी है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 1 और 2","केवल 1 और 3","केवल 2 और 3"],"ex":"कथन 1 सही है: सूचियाँ राज्य के हिसाब से बनती हैं।\nकथन 2 गलत है: जोड़ना या हटाना केवल संसद क़ानून से कर सकती है।\nकथन 3 गलत है: जनजाति का दर्जा धर्म पर निर्भर नहीं; धर्म वाला नियम अनुसूचित जातियों के लिए है।","w":["सही: 1।","गलत: 2 सही नहीं है।","गलत: 3 सही नहीं है।","गलत: 2 और 3 सही नहीं हैं, जबकि 1 सही है।"]}},{"t":"Scheduled Castes, Scheduled Tribes and Backward Classes","q":"Consider the following pairs of a constitutional amendment and its result:\n1. 77th Amendment : 10% reservation for economically weaker sections\n2. 102nd Amendment : Constitutional status for the National Commission for Backward Classes\n3. 105th Amendment : Power of States to keep their own lists of backward classes\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":1,"ex":"Pair 1 is wrong: it allowed reservation in promotion for SCs and STs; the 10% came with the 103rd.\nPair 2 is correct: it added Article 338B in 2018.\nPair 3 is correct: it came in 2021.","w":["Wrong: 2 and 3 are right.","Correct: 2 and 3 are right.","Wrong: 2 and 3 are right.","Wrong: 2 and 3 are right."],"id":"society-01-027","h":{"t":"अनुसूचित जाति, अनुसूचित जनजाति और पिछड़ा वर्ग","q":"संविधान संशोधन और उसके परिणाम के निम्नलिखित युग्मों पर विचार कीजिए:\n1. 77वाँ संशोधन : आर्थिक रूप से कमज़ोर वर्गों को 10% आरक्षण\n2. 102वाँ संशोधन : राष्ट्रीय पिछड़ा वर्ग आयोग को संवैधानिक दर्जा\n3. 105वाँ संशोधन : पिछड़े वर्गों की अपनी सूची रखने की राज्यों की शक्ति\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"युग्म 1 गलत है: इसने SC और ST को पदोन्नति में आरक्षण दिया; 10% वाला 103वें से आया।\nयुग्म 2 सही है: इसने 2018 में अनुच्छेद 338B जोड़ा।\nयुग्म 3 सही है: यह 2021 में आया।","w":["गलत: 2 और 3 सही हैं।","सही: 2 और 3 सही हैं।","गलत: 2 और 3 सही हैं।","गलत: 2 और 3 सही हैं।"]}},{"t":"Scheduled Castes, Scheduled Tribes and Backward Classes","q":"In State of Punjab v. Davinder Singh (2024), the Supreme Court held that:","o":["States may add new castes to the list of Scheduled Castes","States may divide Scheduled Castes into groups for the purpose of reservation","total reservation can never go above 50%","reservation in promotion is not allowed for Scheduled Castes"],"a":1,"ex":"A bench of seven judges held, by six to one, that a State may divide Scheduled Castes into smaller groups so that the most backward among them get a fair share of reservation. It overruled the E.V. Chinnaiah ruling of 2004. The State must have data to support the division.","w":["Wrong: only Parliament can do this under Article 341.","Correct: the earlier ruling of 2004 was set aside.","Wrong: this limit comes from the Indra Sawhney ruling and was not the question here.","Wrong: Article 16(4A) allows it."],"id":"society-01-028","h":{"t":"अनुसूचित जाति, अनुसूचित जनजाति और पिछड़ा वर्ग","q":"पंजाब राज्य बनाम दविंदर सिंह (2024) में सर्वोच्च न्यायालय ने क्या कहा?","o":["राज्य अनुसूचित जातियों की सूची में नई जातियाँ जोड़ सकते हैं","राज्य आरक्षण के लिए अनुसूचित जातियों को समूहों में बाँट सकते हैं","कुल आरक्षण कभी 50% से ऊपर नहीं जा सकता","अनुसूचित जातियों को पदोन्नति में आरक्षण नहीं मिल सकता"],"ex":"सात न्यायाधीशों की पीठ ने छह-एक से कहा कि राज्य अनुसूचित जातियों को छोटे समूहों में बाँट सकता है, ताकि उनमें सबसे पिछड़ों को आरक्षण का उचित हिस्सा मिले। इसने 2004 का ई.वी. चिन्नैया फ़ैसला पलट दिया। बँटवारे के पक्ष में राज्य के पास आँकड़े होने चाहिए।","w":["गलत: अनुच्छेद 341 में यह केवल संसद कर सकती है।","सही: 2004 का पुराना फ़ैसला पलट दिया गया।","गलत: यह सीमा इंद्रा साहनी फ़ैसले की है और यहाँ प्रश्न यह नहीं था।","गलत: अनुच्छेद 16(4A) इसकी अनुमति देता है।"]}},{"t":"Scheduled Castes, Scheduled Tribes and Backward Classes","q":"With reference to the Particularly Vulnerable Tribal Groups, consider the following statements:\n1. There are 75 such groups in the country.\n2. A population that is still or falling is one of the signs used to identify them.\n3. They are found only in the States under the Sixth Schedule.\nWhich of the statements given above is/are correct?","o":["1 only","2 only","3 only","1 and 2 only"],"a":3,"ex":"Statement 1 is correct: Odisha has the most.\nStatement 2 is correct: the others are very old farming methods, low literacy and a bare living.\nStatement 3 is wrong: they live in 18 States and the Andaman and Nicobar Islands.","w":["Wrong: 2 is also correct.","Wrong: 1 is also correct.","Wrong: 3 is not correct, but 1 and 2 are correct.","Correct: 1 and 2."],"id":"society-01-029","h":{"t":"अनुसूचित जाति, अनुसूचित जनजाति और पिछड़ा वर्ग","q":"विशेष रूप से कमज़ोर जनजातीय समूह (PVTG) के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. देश में ऐसे 75 समूह हैं।\n2. रुकी या घटती जनसंख्या इनकी पहचान का एक आधार है।\n3. ये केवल छठी अनुसूची वाले राज्यों में मिलते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 2","केवल 3","केवल 1 और 2"],"ex":"कथन 1 सही है: सबसे ज़्यादा ओडिशा में हैं।\nकथन 2 सही है: बाक़ी हैं खेती के बहुत पुराने तरीक़े, कम साक्षरता और बस गुज़ारे भर की आजीविका।\nकथन 3 गलत है: ये 18 राज्यों और अंडमान और निकोबार द्वीपसमूह में रहते हैं।","w":["गलत: 2 भी सही है।","गलत: 1 भी सही है।","गलत: 3 सही नहीं है, जबकि 1 और 2 सही हैं।","सही: 1 और 2।"]}},{"t":"Scheduled Castes, Scheduled Tribes and Backward Classes","q":"With reference to the Forest Rights Act, 2006, consider the following statements:\n1. Its nodal ministry is the Ministry of Tribal Affairs.\n2. The Gram Sabha starts the process of deciding claims.\n3. Only members of Scheduled Tribes can get rights under it.\nHow many of the statements given above are correct?","o":["Only one","Only two","All three","None"],"a":1,"ex":"Statement 1 is correct: not the Ministry of Environment.\nStatement 2 is correct: sub-divisional and district committees follow.\nStatement 3 is wrong: other families that have lived in forests for three generations can too.","w":["Wrong: 1 and 2 are right.","Correct: 1 and 2 are right.","Wrong: 1 and 2 are right.","Wrong: 1 and 2 are right."],"id":"society-01-030","h":{"t":"अनुसूचित जाति, अनुसूचित जनजाति और पिछड़ा वर्ग","q":"वन अधिकार अधिनियम, 2006 के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका नोडल मंत्रालय जनजातीय कार्य मंत्रालय है।\n2. दावे तय करने की शुरुआत ग्राम सभा करती है।\n3. इसमें अधिकार केवल अनुसूचित जनजाति के लोगों को मिल सकते हैं।\nउपर्युक्त में से कितने कथन सही हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"कथन 1 सही है: पर्यावरण मंत्रालय नहीं।\nकथन 2 सही है: इसके बाद उपखंड और ज़िला समितियाँ आती हैं।\nकथन 3 गलत है: तीन पीढ़ियों से वनों में रह रहे दूसरे परिवारों को भी मिल सकते हैं।","w":["गलत: 1 और 2 सही हैं।","सही: 1 और 2 सही हैं।","गलत: 1 और 2 सही हैं।","गलत: 1 और 2 सही हैं।"]}},{"t":"Disability, old age and minorities","q":"With reference to the Rights of Persons with Disabilities Act, 2016, consider the following statements:\n1. It lists 21 kinds of disability.\n2. It reserves 10% of government posts for persons with benchmark disability.\n3. Benchmark disability means at least 40% of a listed disability.\nWhich of the statements given above is/are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":1,"ex":"Statement 1 is correct: the 1995 law had seven.\nStatement 2 is wrong: it is at least 4%.\nStatement 3 is correct: a medical authority certifies it.","w":["Wrong: 2 is not correct, but 3 is correct.","Correct: 1 and 3.","Wrong: 2 is not correct, but 1 is correct.","Wrong: 2 is not correct."],"id":"society-01-031","h":{"t":"दिव्यांगता, बुढ़ापा और अल्पसंख्यक","q":"दिव्यांगजन अधिकार अधिनियम, 2016 के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. इसमें 21 प्रकार की दिव्यांगताएँ हैं।\n2. यह बेंचमार्क दिव्यांगता वालों के लिए 10% सरकारी पद आरक्षित करता है।\n3. बेंचमार्क दिव्यांगता का अर्थ है सूची की किसी दिव्यांगता का कम से कम 40%।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"कथन 1 सही है: 1995 के क़ानून में सात थीं।\nकथन 2 गलत है: यह कम से कम 4% है।\nकथन 3 सही है: चिकित्सा प्राधिकारी इसका प्रमाणपत्र देता है।","w":["गलत: 2 सही नहीं है, जबकि 3 सही है।","सही: 1 और 3।","गलत: 2 सही नहीं है, जबकि 1 सही है।","गलत: 2 सही नहीं है।"]}},{"t":"Disability, old age and minorities","q":"Which one of the following communities was the last to be notified as a minority community by the Central Government?","o":["Buddhists","Parsis","Jains","Sikhs"],"a":2,"ex":"Muslims, Christians, Sikhs, Buddhists and Parsis were notified in 1993 under the law of 1992. Jains were added in January 2014. The Constitution uses the word minority but does not define it.","w":["Wrong: they were in the first notification of 1993.","Wrong: they were in the first notification of 1993.","Correct: they were notified in 2014.","Wrong: they were in the first notification of 1993."],"id":"society-01-032","h":{"t":"दिव्यांगता, बुढ़ापा और अल्पसंख्यक","q":"निम्नलिखित में से किस समुदाय को केंद्र सरकार ने सबसे बाद में अल्पसंख्यक समुदाय अधिसूचित किया?","o":["बौद्ध","पारसी","जैन","सिख"],"ex":"1992 के क़ानून के तहत 1993 में मुस्लिम, ईसाई, सिख, बौद्ध और पारसी अधिसूचित हुए। जैन जनवरी 2014 में जोड़े गए। संविधान में अल्पसंख्यक शब्द है, पर उसकी परिभाषा नहीं है।","w":["गलत: ये 1993 की पहली अधिसूचना में थे।","गलत: ये 1993 की पहली अधिसूचना में थे।","सही: ये 2014 में अधिसूचित हुए।","गलत: ये 1993 की पहली अधिसूचना में थे।"]}},{"t":"Disability, old age and minorities","q":"With reference to the Maintenance and Welfare of Parents and Senior Citizens Act, 2007, consider the following statements:\n1. A senior citizen under it is a person aged 60 or more.\n2. It makes only sons responsible for their parents.\n3. A tribunal decides claims for maintenance.\nWhich of the statements given above is/are correct?","o":["2 only","1 and 2 only","1 and 3 only","2 and 3 only"],"a":2,"ex":"Statement 1 is correct: the age is the same for men and women.\nStatement 2 is wrong: all adult children, daughters included, and some relatives are responsible.\nStatement 3 is correct: it is meant to be quick and cheap.","w":["Wrong: 2 is not correct, but 1 and 3 are correct.","Wrong: 2 is not correct, but 3 is correct.","Correct: 1 and 3.","Wrong: 2 is not correct, but 1 is correct."],"id":"society-01-033","h":{"t":"दिव्यांगता, बुढ़ापा और अल्पसंख्यक","q":"माता-पिता और वरिष्ठ नागरिकों का भरण-पोषण और कल्याण अधिनियम, 2007 के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. इसमें वरिष्ठ नागरिक वह है जिसकी आयु 60 या अधिक हो।\n2. यह माता-पिता की ज़िम्मेदारी केवल बेटों पर डालता है।\n3. भरण-पोषण के दावे अधिकरण तय करता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 2","केवल 1 और 2","केवल 1 और 3","केवल 2 और 3"],"ex":"कथन 1 सही है: आयु महिला और पुरुष के लिए एक ही है।\nकथन 2 गलत है: सब वयस्क बच्चे, बेटियाँ भी, और कुछ रिश्तेदार ज़िम्मेदार हैं।\nकथन 3 सही है: यह जल्दी और कम ख़र्च में होने के लिए है।","w":["गलत: 2 सही नहीं है, जबकि 1 और 3 सही हैं।","गलत: 2 सही नहीं है, जबकि 3 सही है।","सही: 1 और 3।","गलत: 2 सही नहीं है, जबकि 1 सही है।"]}},{"t":"Disability, old age and minorities","q":"Which of the following can get free legal aid under the Legal Services Authorities Act, 1987, whatever their income?\n1. A woman\n2. A person in custody\n3. Any member of the Other Backward Classes\n4. An industrial worker\nSelect the correct answer using the code given below:","o":["1 and 3 only","1, 2 and 4 only","1, 3 and 4 only","2, 3 and 4 only"],"a":1,"ex":"1 is correct: all women are covered.\n2 is correct: being held is itself the ground.\n3 is wrong: the central Act does not name this group.\n4 is correct: the Act names them.","w":["Wrong: 3 is not correct, but 2 and 4 are correct.","Correct: 1, 2 and 4.","Wrong: 3 is not correct, but 2 is correct.","Wrong: 3 is not correct, but 1 is correct."],"id":"society-01-034","h":{"t":"दिव्यांगता, बुढ़ापा और अल्पसंख्यक","q":"विधिक सेवा प्राधिकरण अधिनियम, 1987 में, आय कुछ भी हो, निम्नलिखित में से किसे मुफ़्त क़ानूनी सहायता मिल सकती है?\n1. महिला को\n2. हिरासत में रखे गए व्यक्ति को\n3. अन्य पिछड़ा वर्ग के किसी भी सदस्य को\n4. औद्योगिक कामगार को\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:","o":["केवल 1 और 3","केवल 1, 2 और 4","केवल 1, 3 और 4","केवल 2, 3 और 4"],"ex":"1 सही है: सब महिलाएँ इसमें आती हैं।\n2 सही है: हिरासत में होना ही आधार है।\n3 गलत है: केंद्रीय अधिनियम में इस समूह का नाम नहीं है।\n4 सही है: अधिनियम में इनका नाम है।","w":["गलत: 3 सही नहीं है, जबकि 2 और 4 सही हैं।","सही: 1, 2 और 4।","गलत: 3 सही नहीं है, जबकि 2 सही है।","गलत: 3 सही नहीं है, जबकि 1 सही है।"]}},{"t":"Disability, old age and minorities","q":"Consider the following pairs of a constitutional provision and its subject:\n1. Article 29 : Protection of the language, script and culture of any group of citizens\n2. Article 30 : Right of minorities to set up and run schools and colleges\n3. Article 338A : Special Officer for linguistic minorities\n4. Article 46 : Promotion of the educational and economic interests of weaker sections\nWhich of the pairs given above are correctly matched?","o":["1 and 3 only","1 and 4 only","2 and 3 only","1, 2 and 4 only"],"a":3,"ex":"Pair 1 is correct: it is not limited to minorities.\nPair 2 is correct: it covers religious and linguistic minorities.\nPair 3 is wrong: that is Article 350B; 338A is the National Commission for Scheduled Tribes.\nPair 4 is correct: it is a Directive Principle.","w":["Wrong: 3 is not correct, but 2 and 4 are correct.","Wrong: 2 is also correct.","Wrong: 3 is not correct, but 1 and 4 are correct.","Correct: 1, 2 and 4."],"id":"society-01-035","h":{"t":"दिव्यांगता, बुढ़ापा और अल्पसंख्यक","q":"संवैधानिक प्रावधान और उसके विषय के निम्नलिखित युग्मों पर विचार कीजिए:\n1. अनुच्छेद 29 : नागरिकों के किसी भी समूह की भाषा, लिपि और संस्कृति का संरक्षण\n2. अनुच्छेद 30 : अल्पसंख्यकों का स्कूल-कॉलेज खोलने और चलाने का अधिकार\n3. अनुच्छेद 338A : भाषाई अल्पसंख्यकों के लिए विशेष अधिकारी\n4. अनुच्छेद 46 : कमज़ोर वर्गों के शैक्षिक और आर्थिक हितों को बढ़ावा\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?","o":["केवल 1 और 3","केवल 1 और 4","केवल 2 और 3","केवल 1, 2 और 4"],"ex":"युग्म 1 सही है: यह केवल अल्पसंख्यकों तक सीमित नहीं है।\nयुग्म 2 सही है: इसमें धार्मिक और भाषाई अल्पसंख्यक आते हैं।\nयुग्म 3 गलत है: वह अनुच्छेद 350B है; 338A राष्ट्रीय अनुसूचित जनजाति आयोग है।\nयुग्म 4 सही है: यह एक नीति निदेशक तत्व है।","w":["गलत: 3 सही नहीं है, जबकि 2 और 4 सही हैं।","गलत: 2 भी सही है।","गलत: 3 सही नहीं है, जबकि 1 और 4 सही हैं।","सही: 1, 2 और 4।"]}},{"t":"Poverty, inequality and their measures","q":"\"It shows what share of people are poor and also how many things a poor person lacks on average.\" This best describes the:","o":["Multidimensional Poverty Index","Gini coefficient","head-count ratio","Human Development Index"],"a":0,"ex":"The Multidimensional Poverty Index is the share of poor people multiplied by the average share of things they lack. It uses the Alkire–Foster method. UNDP and Oxford make the world index with 10 indicators; NITI Aayog makes India's with 12.","w":["Correct: it joins the number of poor people with the depth of their poverty.","Wrong: it measures how unequally income is shared.","Wrong: it gives only the share of poor people, not how much they lack.","Wrong: it is about average health, schooling and income."],"id":"society-01-036","h":{"t":"ग़रीबी, असमानता और इनका माप","q":"\"यह दिखाता है कि कितने प्रतिशत लोग ग़रीब हैं और यह भी कि ग़रीब व्यक्ति के पास औसतन कितनी चीज़ों की कमी है।\" यह वर्णन किस पर सबसे ठीक बैठता है?","o":["बहुआयामी ग़रीबी सूचकांक","गिनी गुणांक","हेड-काउंट अनुपात","मानव विकास सूचकांक"],"ex":"बहुआयामी ग़रीबी सूचकांक ग़रीब लोगों के हिस्से को उनकी औसत कमी से गुणा करने पर मिलता है। इसमें अल्काइर–फ़ोस्टर पद्धति लगती है। UNDP और ऑक्सफ़ोर्ड 10 संकेतकों वाला विश्व सूचकांक बनाते हैं; नीति आयोग भारत का 12 वाला।","w":["सही: यह ग़रीबों की संख्या को ग़रीबी की गहराई से जोड़ता है।","गलत: यह मापता है कि आय कितनी असमान बँटी है।","गलत: यह केवल ग़रीबों का हिस्सा बताता है, कमी कितनी है यह नहीं।","गलत: यह औसत स्वास्थ्य, पढ़ाई और आय के बारे में है।"]}},{"t":"Poverty, inequality and their measures","q":"Consider the following statements:\n1. A Gini coefficient of 1 means that everyone has the same income.\n2. The Lorenz curve moves away from the line of equality as inequality grows.\n3. The Tendulkar method gave different poverty lines for different States.\nWhich of the statements given above is/are correct?","o":["2 only","1 and 2 only","1 and 3 only","2 and 3 only"],"a":3,"ex":"Statement 1 is wrong: that is 0; 1 means one person has everything.\nStatement 2 is correct: the area between them gives the Gini coefficient.\nStatement 3 is correct: prices differ between States.","w":["Wrong: 3 is also correct.","Wrong: 1 is not correct, but 3 is correct.","Wrong: 1 is not correct, but 2 is correct.","Correct: 2 and 3."],"id":"society-01-037","h":{"t":"ग़रीबी, असमानता और इनका माप","q":"निम्नलिखित कथनों पर विचार कीजिए:\n1. गिनी गुणांक 1 होने का अर्थ है कि सबकी आय बराबर है।\n2. असमानता बढ़ने पर लॉरेंज वक्र समानता की रेखा से दूर जाता है।\n3. तेंदुलकर पद्धति ने अलग-अलग राज्यों के लिए अलग ग़रीबी रेखाएँ दीं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 2","केवल 1 और 2","केवल 1 और 3","केवल 2 और 3"],"ex":"कथन 1 गलत है: वह 0 है; 1 का अर्थ है सब कुछ एक व्यक्ति के पास।\nकथन 2 सही है: दोनों के बीच के क्षेत्र से गिनी गुणांक निकलता है।\nकथन 3 सही है: राज्यों में क़ीमतें अलग हैं।","w":["गलत: 3 भी सही है।","गलत: 1 सही नहीं है, जबकि 3 सही है।","गलत: 1 सही नहीं है, जबकि 2 सही है।","सही: 2 और 3।"]}},{"t":"Poverty, inequality and their measures","q":"Consider the following pairs of a report and its publisher:\n1. World Happiness Report : World Bank\n2. World Inequality Report : International Labour Organization\n3. SDG India Index : NITI Aayog\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":0,"ex":"Pair 1 is wrong: the Wellbeing Research Centre at Oxford brings it out with partners.\nPair 2 is wrong: the World Inequality Lab in Paris makes it.\nPair 3 is correct: it ranks States and Union Territories.","w":["Correct: 3 is right.","Wrong: 3 is right.","Wrong: 3 is right.","Wrong: 3 is right."],"id":"society-01-038","h":{"t":"ग़रीबी, असमानता और इनका माप","q":"रिपोर्ट और उसके प्रकाशक के निम्नलिखित युग्मों पर विचार कीजिए:\n1. विश्व प्रसन्नता रिपोर्ट : विश्व बैंक\n2. विश्व असमानता रिपोर्ट : अंतरराष्ट्रीय श्रम संगठन\n3. SDG इंडिया इंडेक्स : नीति आयोग\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"युग्म 1 गलत है: इसे ऑक्सफ़ोर्ड का वेलबीइंग रिसर्च सेंटर साझेदारों के साथ निकालता है।\nयुग्म 2 गलत है: इसे पेरिस की वर्ल्ड इनइक्वैलिटी लैब बनाती है।\nयुग्म 3 सही है: यह राज्यों और केंद्र शासित प्रदेशों को क्रम देता है।","w":["सही: 3 सही है।","गलत: 3 सही है।","गलत: 3 सही है।","गलत: 3 सही है।"]}},{"t":"Poverty, inequality and their measures","q":"Which one of the following is the best example of social capital?","o":["A road joining the village to the market","Neighbours who trust one another and share the work of a village tank","A trained nurse living in the village","Money saved by a family in a bank"],"a":1,"ex":"Social capital is the trust, shared rules and networks that help people to work together. Roads and machines are physical capital. Skills and good health are human capital. Money and shares are financial capital.","w":["Wrong: this is physical capital.","Correct: trust and working together are social capital.","Wrong: the nurse's skill is human capital.","Wrong: this is financial capital."],"id":"society-01-039","h":{"t":"ग़रीबी, असमानता और इनका माप","q":"निम्नलिखित में से कौन-सा सामाजिक पूँजी का सबसे अच्छा उदाहरण है?","o":["गाँव को बाज़ार से जोड़ने वाली सड़क","पड़ोसी जो एक-दूसरे पर भरोसा करते हैं और गाँव के तालाब का काम बाँटते हैं","गाँव में रहने वाली प्रशिक्षित नर्स","बैंक में परिवार की बचत"],"ex":"सामाजिक पूँजी वह भरोसा, साझा नियम और संबंध हैं जिनसे लोग मिलकर काम कर पाते हैं। सड़कें और मशीनें भौतिक पूँजी हैं। कौशल और अच्छा स्वास्थ्य मानव पूँजी हैं। पैसा और शेयर वित्तीय पूँजी हैं।","w":["गलत: यह भौतिक पूँजी है।","सही: भरोसा और साथ काम करना सामाजिक पूँजी है।","गलत: नर्स का कौशल मानव पूँजी है।","गलत: यह वित्तीय पूँजी है।"]}},{"t":"Poverty, inequality and their measures","q":"Consider the following statements:\nStatement I: India's Multidimensional Poverty Index has more indicators than the global one.\nStatement II: NITI Aayog added maternal health and bank account to the list.\nWhich one of the following is correct in respect of the above statements?","o":["Both Statement I and Statement II are correct and Statement II explains Statement I","Both Statement I and Statement II are correct but Statement II does not explain Statement I","Statement I is correct but Statement II is not correct","Statement I is not correct but Statement II is correct"],"a":0,"ex":"Statement I is correct: it has 12 against 10.\nStatement II is correct: these two are only in the Indian index.","w":["Correct: II explains I.","Wrong: II explains I.","Wrong: II explains I.","Wrong: II explains I."],"id":"society-01-040","h":{"t":"ग़रीबी, असमानता और इनका माप","q":"निम्नलिखित कथनों पर विचार कीजिए:\nकथन I: भारत के बहुआयामी ग़रीबी सूचकांक में वैश्विक सूचकांक से ज़्यादा संकेतक हैं।\nकथन II: नीति आयोग ने सूची में मातृ स्वास्थ्य और बैंक खाता जोड़े।\nउपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?","o":["कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की व्याख्या करता है","कथन I और कथन II दोनों सही हैं, किन्तु कथन II, कथन I की व्याख्या नहीं करता है","कथन I सही है, किन्तु कथन II सही नहीं है","कथन I सही नहीं है, किन्तु कथन II सही है"],"ex":"कथन I सही है: इसमें 12 हैं, उसमें 10।\nकथन II सही है: ये दो केवल भारतीय सूचकांक में हैं।","w":["सही: II, I की व्याख्या करता है।","गलत: II, I की व्याख्या करता है।","गलत: II, I की व्याख्या करता है।","गलत: II, I की व्याख्या करता है।"]}},{"t":"Work, skills and social security","q":"With reference to the PM Shram Yogi Maan-dhan scheme, consider the following statements:\n1. The government pays the same amount as the worker into the pension account.\n2. A worker can join up to the age of 50.\n3. After the subscriber's death, unmarried daughters get the family pension.\nWhich of the statements given above is/are correct?","o":["1 only","3 only","1 and 2 only","2 and 3 only"],"a":0,"ex":"Statement 1 is correct: the worker pays ₹55 to ₹200 a month.\nStatement 2 is wrong: the entry age is 18 to 40.\nStatement 3 is wrong: only the spouse gets it, at half the amount.","w":["Correct: 1.","Wrong: 3 is not correct, but 1 is correct.","Wrong: 2 is not correct.","Wrong: 2 and 3 are not correct, but 1 is correct."],"id":"society-01-041","h":{"t":"काम, कौशल और सामाजिक सुरक्षा","q":"पीएम श्रम योगी मानधन योजना के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. पेंशन खाते में सरकार कामगार के बराबर राशि डालती है।\n2. कामगार 50 वर्ष की आयु तक जुड़ सकता है।\n3. सदस्य की मृत्यु के बाद अविवाहित बेटियों को पारिवारिक पेंशन मिलती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 3","केवल 1 और 2","केवल 2 और 3"],"ex":"कथन 1 सही है: कामगार ₹55 से ₹200 महीना देता है।\nकथन 2 गलत है: प्रवेश की आयु 18 से 40 है।\nकथन 3 गलत है: यह केवल पति या पत्नी को, आधी राशि में, मिलती है।","w":["सही: 1।","गलत: 3 सही नहीं है, जबकि 1 सही है।","गलत: 2 सही नहीं है।","गलत: 2 और 3 सही नहीं हैं, जबकि 1 सही है।"]}},{"t":"Work, skills and social security","q":"Consider the following statements about the labour codes in force since November 2025:\n1. The Centre fixes a floor wage, and no State can fix a lower minimum wage.\n2. Gig and platform workers are defined in the Code on Social Security, 2020.\n3. Women are not allowed to work at night.\nWhich of the statements given above is/are correct?","o":["2 only","3 only","1 and 2 only","1 and 3 only"],"a":2,"ex":"Statement 1 is correct: this is in the Code on Wages, 2019.\nStatement 2 is correct: it was the first central law to do so.\nStatement 3 is wrong: they may do so with their consent and with safety measures.","w":["Wrong: 1 is also correct.","Wrong: 3 is not correct, but 1 and 2 are correct.","Correct: 1 and 2.","Wrong: 3 is not correct, but 2 is correct."],"id":"society-01-042","h":{"t":"काम, कौशल और सामाजिक सुरक्षा","q":"नवंबर 2025 से लागू श्रम संहिताओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. केंद्र न्यूनतम आधार वेतन (floor wage) तय करता है, और कोई राज्य इससे कम न्यूनतम मज़दूरी तय नहीं कर सकता।\n2. गिग और प्लेटफ़ॉर्म कामगारों की परिभाषा सामाजिक सुरक्षा संहिता, 2020 में है।\n3. महिलाओं को रात में काम करने की अनुमति नहीं है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 2","केवल 3","केवल 1 और 2","केवल 1 और 3"],"ex":"कथन 1 सही है: यह वेतन संहिता, 2019 में है।\nकथन 2 सही है: ऐसा करने वाला यह पहला केंद्रीय क़ानून था।\nकथन 3 गलत है: वे अपनी सहमति से और सुरक्षा के उपायों के साथ कर सकती हैं।","w":["गलत: 1 भी सही है।","गलत: 3 सही नहीं है, जबकि 1 और 2 सही हैं।","सही: 1 और 2।","गलत: 3 सही नहीं है, जबकि 2 सही है।"]}},{"t":"Work, skills and social security","q":"Consider the following pairs of a scheme and the ministry that runs it:\n1. PM Kaushal Vikas Yojana : Ministry of Labour and Employment\n2. Deen Dayal Upadhyaya Grameen Kaushalya Yojana : Ministry of Rural Development\n3. Atal Pension Yojana : Ministry of Rural Development\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":0,"ex":"Pair 1 is wrong: the Ministry of Skill Development and Entrepreneurship runs it.\nPair 2 is correct: it trains rural youth.\nPair 3 is wrong: it is under the Finance Ministry, through the pension regulator PFRDA.","w":["Correct: 2 is right.","Wrong: 2 is right.","Wrong: 2 is right.","Wrong: 2 is right."],"id":"society-01-043","h":{"t":"काम, कौशल और सामाजिक सुरक्षा","q":"योजना और उसे चलाने वाले मंत्रालय के निम्नलिखित युग्मों पर विचार कीजिए:\n1. पीएम कौशल विकास योजना : श्रम और रोज़गार मंत्रालय\n2. दीनदयाल उपाध्याय ग्रामीण कौशल्य योजना : ग्रामीण विकास मंत्रालय\n3. अटल पेंशन योजना : ग्रामीण विकास मंत्रालय\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"युग्म 1 गलत है: इसे कौशल विकास और उद्यमिता मंत्रालय चलाता है।\nयुग्म 2 सही है: यह ग्रामीण युवाओं को प्रशिक्षण देती है।\nयुग्म 3 गलत है: यह वित्त मंत्रालय के अधीन, पेंशन नियामक PFRDA के ज़रिए चलती है।","w":["सही: 2 सही है।","गलत: 2 सही है।","गलत: 2 सही है।","गलत: 2 सही है।"]}},{"t":"Work, skills and social security","q":"The unemployment rate is the share of people without work in the:","o":["total population","population aged 15 to 59","labour force","number of people at work"],"a":2,"ex":"The unemployment rate counts people who want work, are looking for it or are ready for it, but have none, as a share of the labour force. The labour force is people at work plus people looking for work. Students and others who do not want work are outside it.","w":["Wrong: children and old people are not counted here.","Wrong: many of them do not look for work.","Correct: only people who work or look for work are counted.","Wrong: this would leave the unemployed out of the base."],"id":"society-01-044","h":{"t":"काम, कौशल और सामाजिक सुरक्षा","q":"बेरोज़गारी दर किसमें बिना काम वाले लोगों का हिस्सा है?","o":["कुल जनसंख्या में","15 से 59 आयु की जनसंख्या में","श्रम बल में","काम पर लगे लोगों की संख्या में"],"ex":"बेरोज़गारी दर उन लोगों को गिनती है जो काम चाहते हैं, ढूँढ़ रहे हैं या उसके लिए तैयार हैं, पर काम नहीं है, और उन्हें श्रम बल के हिस्से के रूप में दिखाती है। श्रम बल यानी काम करने वाले और काम ढूँढ़ने वाले लोग। विद्यार्थी और जो काम नहीं चाहते, वे इससे बाहर हैं।","w":["गलत: बच्चे और बूढ़े यहाँ नहीं गिने जाते।","गलत: इनमें बहुत लोग काम नहीं ढूँढ़ते।","सही: केवल काम करने या ढूँढ़ने वाले गिने जाते हैं।","गलत: इससे बेरोज़गार लोग आधार से ही बाहर रह जाएँगे।"]}},{"t":"Work, skills and social security","q":"With reference to the National Skills Qualification Framework, consider the following statements:\n1. A certificate under it needs regular classroom study.\n2. It places skill courses and general education on one ladder of levels.\n3. It is based on what a person can do, not on how long they have studied.\nWhich of the statements given above is/are correct?","o":["3 only","1 and 2 only","1 and 3 only","2 and 3 only"],"a":3,"ex":"Statement 1 is wrong: skills learnt at work also count, through Recognition of Prior Learning.\nStatement 2 is correct: a person can move between the two.\nStatement 3 is correct: it is an outcome-based framework.","w":["Wrong: 2 is also correct.","Wrong: 1 is not correct, but 3 is correct.","Wrong: 1 is not correct, but 2 is correct.","Correct: 2 and 3."],"id":"society-01-045","h":{"t":"काम, कौशल और सामाजिक सुरक्षा","q":"राष्ट्रीय कौशल योग्यता ढाँचा (NSQF) के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. इसमें प्रमाणपत्र के लिए नियमित कक्षा की पढ़ाई ज़रूरी है।\n2. यह कौशल पाठ्यक्रमों और सामान्य शिक्षा को स्तरों की एक सीढ़ी पर रखता है।\n3. इसका आधार यह है कि व्यक्ति क्या कर सकता है, यह नहीं कि उसने कितने समय पढ़ा।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 3","केवल 1 और 2","केवल 1 और 3","केवल 2 और 3"],"ex":"कथन 1 गलत है: काम से सीखे कौशल भी पूर्व शिक्षण की मान्यता से गिने जाते हैं।\nकथन 2 सही है: व्यक्ति दोनों के बीच आ-जा सकता है।\nकथन 3 सही है: यह परिणाम पर आधारित ढाँचा है।","w":["गलत: 2 भी सही है।","गलत: 1 सही नहीं है, जबकि 3 सही है।","गलत: 1 सही नहीं है, जबकि 2 सही है।","सही: 2 और 3।"]}},{"t":"Self-help groups and people's organisations","q":"With reference to self-help groups in India, consider the following statements:\n1. The State Bank of India began linking them with banks in 1970.\n2. All members stand behind the loan taken by one of them.\n3. Regional rural banks may lend to them.\nWhich of the statements given above is/are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":2,"ex":"Statement 1 is wrong: NABARD began the link in 1992.\nStatement 2 is correct: group pressure takes the place of security.\nStatement 3 is correct: commercial and cooperative banks do too.","w":["Wrong: 1 is not correct, but 3 is correct.","Wrong: 1 is not correct, but 2 is correct.","Correct: 2 and 3.","Wrong: 1 is not correct."],"id":"society-01-046","h":{"t":"स्वयं सहायता समूह और लोगों के संगठन","q":"भारत के स्वयं सहायता समूह के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. भारतीय स्टेट बैंक ने 1970 में इन्हें बैंकों से जोड़ना शुरू किया।\n2. किसी एक सदस्य के ऋण के पीछे सब सदस्य खड़े रहते हैं।\n3. क्षेत्रीय ग्रामीण बैंक इन्हें ऋण दे सकते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"कथन 1 गलत है: यह जुड़ाव NABARD ने 1992 में शुरू किया।\nकथन 2 सही है: गारंटी की जगह समूह का दबाव काम करता है।\nकथन 3 सही है: वाणिज्यिक और सहकारी बैंक भी देते हैं।","w":["गलत: 1 सही नहीं है, जबकि 3 सही है।","गलत: 1 सही नहीं है, जबकि 2 सही है।","सही: 2 और 3।","गलत: 1 सही नहीं है।"]}},{"t":"Self-help groups and people's organisations","q":"Consider the following pairs of an organisation and its nature:\n1. Water.org : Non-profit group that runs WaterCredit\n2. World Toilet Organization : Specialised agency of the United Nations\n3. India Sanitation Coalition : Platform of the industry body FICCI\n4. National Institute of Urban Affairs : Autonomous research society\nWhich of the pairs given above are correctly matched?","o":["1 and 2 only","1, 3 and 4 only","2, 3 and 4 only","1, 2, 3 and 4"],"a":1,"ex":"Pair 1 is correct: it gives access to small loans for taps and toilets.\nPair 2 is wrong: it is a non-profit body started in Singapore in 2001.\nPair 3 is correct: it was set up in 2015.\nPair 4 is correct: it dates from 1976.","w":["Wrong: 2 is not correct, but 3 and 4 are correct.","Correct: 1, 3 and 4.","Wrong: 2 is not correct, but 1 is correct.","Wrong: 2 is not correct."],"id":"society-01-047","h":{"t":"स्वयं सहायता समूह और लोगों के संगठन","q":"संगठन और उसके स्वरूप के निम्नलिखित युग्मों पर विचार कीजिए:\n1. Water.org : वॉटरक्रेडिट चलाने वाली बिना लाभ की संस्था\n2. वर्ल्ड टॉयलेट ऑर्गनाइज़ेशन : संयुक्त राष्ट्र की विशेष एजेंसी\n3. इंडिया सैनिटेशन कोएलिशन : उद्योग संगठन FICCI का मंच\n4. राष्ट्रीय नगर कार्य संस्थान : स्वायत्त शोध सोसाइटी\nउपर्युक्त में से कौन-से युग्म सही सुमेलित हैं?","o":["केवल 1 और 2","केवल 1, 3 और 4","केवल 2, 3 और 4","1, 2, 3 और 4"],"ex":"युग्म 1 सही है: यह नल और शौचालय के लिए छोटे ऋण तक पहुँच देती है।\nयुग्म 2 गलत है: यह 2001 में सिंगापुर में बनी बिना लाभ की संस्था है।\nयुग्म 3 सही है: यह 2015 में बना।\nयुग्म 4 सही है: यह 1976 से है।","w":["गलत: 2 सही नहीं है, जबकि 3 और 4 सही हैं।","सही: 1, 3 और 4।","गलत: 2 सही नहीं है, जबकि 1 सही है।","गलत: 2 सही नहीं है।"]}},{"t":"Self-help groups and people's organisations","q":"With reference to foreign money for non-profit groups in India, consider the following statements:\n1. It is regulated by the Ministry of External Affairs.\n2. It must first come into an account at one branch of the State Bank of India in New Delhi.\n3. Candidates for election may accept it.\nWhich of the statements given above is/are correct?","o":["2 only","1 and 2 only","1 and 3 only","2 and 3 only"],"a":0,"ex":"Statement 1 is wrong: the Home Ministry regulates it under the FCRA, 2010.\nStatement 2 is correct: the 2020 change brought this rule.\nStatement 3 is wrong: the Act bars candidates, political parties, judges and government servants, among others.","w":["Correct: 2.","Wrong: 1 is not correct.","Wrong: 1 and 3 are not correct, but 2 is correct.","Wrong: 3 is not correct."],"id":"society-01-048","h":{"t":"स्वयं सहायता समूह और लोगों के संगठन","q":"भारत की बिना लाभ वाली संस्थाओं को मिलने वाला विदेशी पैसा के संदर्भ में, निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका नियमन विदेश मंत्रालय करता है।\n2. यह पहले भारतीय स्टेट बैंक की नई दिल्ली की एक शाखा के खाते में आना चाहिए।\n3. चुनाव के उम्मीदवार इसे ले सकते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 2","केवल 1 और 2","केवल 1 और 3","केवल 2 और 3"],"ex":"कथन 1 गलत है: FCRA, 2010 के तहत नियमन गृह मंत्रालय करता है।\nकथन 2 सही है: यह नियम 2020 के बदलाव से आया।\nकथन 3 गलत है: अधिनियम उम्मीदवारों, राजनीतिक दलों, न्यायाधीशों और सरकारी सेवकों सहित कई लोगों को इससे रोकता है।","w":["सही: 2।","गलत: 1 सही नहीं है।","गलत: 1 और 3 सही नहीं हैं, जबकि 2 सही है।","गलत: 3 सही नहीं है।"]}},{"t":"Self-help groups and people's organisations","q":"The term \"sanskritisation\", used by the sociologist M.N. Srinivas, means:","o":["a lower caste taking up the customs of a higher caste to gain a higher place","the spread of the Sanskrit language in schools","the end of caste through marriages between castes","the influence of Western ways on Indian life"],"a":0,"ex":"M.N. Srinivas used the word for a lower caste or a tribe taking up the customs, rituals and way of life of a higher caste to claim a higher place in society. It changes the place of a group within the system, not the system itself.","w":["Correct: this is how Srinivas described it after his study of the Coorgs.","Wrong: the word is about customs, not language teaching.","Wrong: the caste system itself stays in this process.","Wrong: Srinivas called this westernisation."],"id":"society-01-049","h":{"t":"स्वयं सहायता समूह और लोगों के संगठन","q":"समाजशास्त्री एम.एन. श्रीनिवास के \"संस्कृतिकरण\" शब्द का अर्थ है:","o":["निचली जाति का ऊँचा स्थान पाने के लिए ऊँची जाति के रिवाज अपनाना","स्कूलों में संस्कृत भाषा का प्रसार","जातियों के बीच विवाह से जाति का अंत","भारतीय जीवन पर पश्चिमी तौर-तरीक़ों का असर"],"ex":"एम.एन. श्रीनिवास ने यह शब्द तब के लिए दिया जब कोई निचली जाति या जनजाति समाज में ऊँचे स्थान का दावा करने के लिए ऊँची जाति के रिवाज, कर्मकांड और रहन-सहन अपनाती है। इससे व्यवस्था के भीतर समूह का स्थान बदलता है, ख़ुद व्यवस्था नहीं।","w":["सही: कूर्ग लोगों के अध्ययन के बाद श्रीनिवास ने यही बताया।","गलत: शब्द रिवाजों के बारे में है, भाषा पढ़ाने के बारे में नहीं।","गलत: इस प्रक्रिया में जाति व्यवस्था बनी रहती है।","गलत: इसे श्रीनिवास ने पश्चिमीकरण कहा।"]}},{"t":"Self-help groups and people's organisations","q":"Consider the following pairs of a women's movement or programme and its State:\n1. Kudumbashree : Kerala\n2. SEWA : Bihar\n3. Jeevika : Bihar\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":1,"ex":"Pair 1 is correct: it began in 1998 to end poverty through women's groups.\nPair 2 is wrong: Ela Bhatt founded it in Ahmedabad, Gujarat, in 1972.\nPair 3 is correct: it is the State's livelihood programme for rural women.","w":["Wrong: 1 and 3 are right.","Correct: 1 and 3 are right.","Wrong: 1 and 3 are right.","Wrong: 1 and 3 are right."],"id":"society-01-050","h":{"t":"स्वयं सहायता समूह और लोगों के संगठन","q":"महिलाओं के आंदोलन या कार्यक्रम और उसके राज्य के निम्नलिखित युग्मों पर विचार कीजिए:\n1. कुदुंबश्री : केरल\n2. सेवा (SEWA) : बिहार\n3. जीविका : बिहार\nउपर्युक्त में से कितने युग्म सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई भी नहीं"],"ex":"युग्म 1 सही है: यह महिला समूहों से ग़रीबी मिटाने के लिए 1998 में शुरू हुआ।\nयुग्म 2 गलत है: इला भट्ट ने इसे 1972 में अहमदाबाद, गुजरात में बनाया।\nयुग्म 3 सही है: यह ग्रामीण महिलाओं के लिए राज्य का आजीविका कार्यक्रम है।","w":["गलत: 1 और 3 सही हैं।","सही: 1 और 3 सही हैं।","गलत: 1 और 3 सही हैं।","गलत: 1 और 3 सही हैं।"]}}]};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
+   it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
+window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function put(s, svg) { return esc(s).replace(/\s*\[fig\]\s*/, function () { return svg ? '<span class="fig">' + svg + '</span>' : '\n(चित्र ऊपर दिया गया है)\n'; }); }
+  var h = q.h || {};
+  if (lang === 'hi' && h.q) return put(h.q, h.g || q.g);
+  var en = put(q.q, q.g);
+  return lang === 'en' || !h.q ? en : en + '<div class="' + hiClass + '">' + put(h.q, '') + '</div>';
+};
+/* Spaced repetition, shared by the tests, Revision, Flashcards, the home page and the task board.
+   A wrong answer comes back after 1 day. Each time it is answered right when due, the gap grows to
+   3, 7 and then 21 days; one more right answer and it leaves the list.
+   List entry: {n: times wrong, d: last wrong (ms), t: test id, b: step 0-3, due: day it returns (ms, local midnight)}. */
+var SRS = window.SRS = (function () {
+  'use strict';
+  var GAPS = [1, 3, 7, 21], CARD_GAPS = [1, 3, 7, 21, 45];
+  function day(add, from) { var d = from == null ? new Date() : new Date(from); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + (add || 0)).getTime(); }
+  function due(w) { return w.due != null ? w.due : day(GAPS[0], w.d); }   // entries saved before this feature have no date
+  function isDue(w) { return due(w) <= Date.now(); }
+  function wrong(w, test) { return { n: ((w && w.n) || 0) + 1, d: Date.now(), t: test, b: 0, due: day(GAPS[0]) }; }
+  /* returns the updated entry, or null when the question has been learnt; answering early changes nothing */
+  function right(w) {
+    if (!isDue(w)) return w;
+    var b = (w.b || 0) + 1;
+    return b >= GAPS.length ? null : { n: w.n, d: w.d, t: w.t, b: b, due: day(GAPS[b]) };
+  }
+  function card(c, knew) { var b = knew ? Math.min((c ? c.b : 0) + 1, CARD_GAPS.length - 1) : 0; return { b: b, due: day(CARD_GAPS[b]) }; }
+  function dueIds(o) { return Object.keys(o || {}).filter(function (id) { return isDue(o[id]); }).sort(function (a, b) { return due(o[a]) - due(o[b]) || (o[b].n || 0) - (o[a].n || 0); }); }
+  function daysTo(w) { return Math.round((due(w) - day(0)) / 864e5); }
+  return { GAPS: GAPS, day: day, due: due, isDue: isDue, wrong: wrong, right: right, card: card, dueIds: dueIds, daysTo: daysTo };
+})();
+/* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
+   Usage: window.UPSC.start(TEST)
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mark,neg,qual,subject,questions:[{id,t,q,g,o:[4],a,ex,w:[4],h:{t,q,g,o,ex,w},s}]}   (g = figure as SVG, drawn at [fig] in q; see qtext.js)
+   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT). */
+(function () {
+  'use strict';
+  var L = 'abcd';
+  var app, T, st, tick, view = 'home', lastR = null, lastF = 'all';
+  var LANG = 'both';
+  function sv(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function ld(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function rm(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function fmt(sec) { sec = Math.max(0, Math.round(sec)); var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return (h ? h + ':' : '') + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function MK() { return T.mark || 2; }
+  function PEN() { return MK() * (T.neg != null ? T.neg : 1 / 3); }
+  function KEY() { return 'upsc:' + T.id; }
+  function HKEY() { return 'upsc-hist:' + T.id; }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function Q(i) { return T.questions[st.order[i]]; }
+  function save() { if (st && !st.done) { st.elapsed = elapsed(); sv(KEY(), st); } }
+  function elapsed() { return st.elapsed0 + (Date.now() - st.t0) / 1000; }
+
+  /* ---------- i18n ---------- */
+  var UI = {
+    all: ['← All tests', '← सभी टेस्ट'], chap: ['← The chapter', '← अध्याय'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
+    exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
+    mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
+    time: ['Time limit (minutes)', 'समय सीमा (मिनट)'], notimer: ['0 = no timer', '0 = कोई टाइमर नहीं'], order: ['Question order', 'प्रश्न क्रम'],
+    asset: ['As set', 'निर्धारित क्रम'], shuf: ['Shuffled', 'मिश्रित क्रम'], lang: ['Language', 'भाषा'], start: ['Start test', 'टेस्ट शुरू करें'],
+    resume: ['Resume saved attempt', 'सहेजा गया प्रयास जारी रखें'], answered: ['answered', 'उत्तरित'],
+    keys: ['Keys while testing: 1–4 or A–D to choose · → / N next · ← / P previous · M mark for review', 'कुंजियाँ: 1–4 या A–D उत्तर चुनें · → / N अगला · ← / P पिछला · M समीक्षा हेतु चिह्नित'],
+    prev: ['Your previous attempts', 'आपके पिछले प्रयास'], date: ['Date', 'तिथि'], score: ['Score', 'अंक'], correct: ['Correct', 'सही'], wrong: ['Wrong', 'गलत'],
+    skipped: ['Skipped', 'छोड़े'], timeT: ['Time', 'समय'], submit: ['Submit', 'जमा करें'], question: ['Question', 'प्रश्न'], of: ['of', '/'],
+    back: ['← Previous', '← पिछला'], clear: ['Clear', 'हटाएँ'], mfr: ['Mark for review', 'समीक्षा हेतु चिह्नित करें'], unmark: ['Unmark', 'चिह्न हटाएँ'],
+    next: ['Save & next →', 'सहेजें और आगे →'], saveL: ['Save', 'सहेजें'], pal: ['Question palette', 'प्रश्न पैलेट'], ans: ['Answered', 'उत्तरित'],
+    notans: ['Not answered', 'अनुत्तरित'], marked: ['Marked', 'चिह्नित'], notvis: ['Not visited', 'नहीं देखा'], subtest: ['Submit test', 'टेस्ट जमा करें'],
+    confirm: ['Submit the test?', 'क्या टेस्ट जमा करना है?'], after: ['After submission you will see your score and a full explanation for every option.', 'जमा करने के बाद आपको अंक और हर विकल्प की पूरी व्याख्या दिखेगी।'],
+    keep: ['Keep going', 'जारी रखें'], result: ['Result', 'परिणाम'], net: ['net score', 'शुद्ध अंक'], acc: ['accuracy', 'सटीकता'], taken: ['time taken', 'लिया गया समय'],
+    na: ['not attempted', 'अनुत्तरित'],
+    cut: ['For reference, the UPSC Prelims GS Paper I general-category cut-off has usually fallen between roughly 75 and 100 out of 200 in recent years. Aim for a net score of 110+ in practice to be safe.', 'संदर्भ के लिए: हाल के वर्षों में UPSC प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I का सामान्य वर्ग कट-ऑफ लगभग 75 से 100 (200 में से) के बीच रहा है। सुरक्षित रहने के लिए अभ्यास में 110+ शुद्ध अंक का लक्ष्य रखें।'],
+    tperf: ['Topic-wise performance', 'विषयवार प्रदर्शन'], topic: ['Topic', 'विषय'], qn: ['Qs', 'प्रश्न'], retake: ['Retake test', 'टेस्ट दोबारा दें'],
+    redo: ['Retake only wrong + skipped', 'केवल गलत + छोड़े गए दोबारा'], ae: ['Answers and explanations', 'उत्तर और व्याख्या'], allf: ['All', 'सभी'],
+    answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
+    yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
+    corr2: ['Correct', 'सही'], drop: ['Dropped by UPSC: not scored', 'UPSC द्वारा हटाया गया: अंक नहीं'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या'], home: ['Home', 'मुख पृष्ठ'],
+    qualT: ['Qualifying', 'अर्हक'], bm: ['Bookmark', 'बुकमार्क'], bmd: ['Bookmarked', 'बुकमार्क किया'],
+    qualcut: ['CSAT is qualifying: you need at least 66.67 out of 200 (33%). Aim for 100+ in practice so a tough paper cannot catch you out.', 'CSAT अर्हक है: 200 में से कम से कम 66.67 (33%) अंक चाहिए। अभ्यास में 100+ का लक्ष्य रखें ताकि कठिन प्रश्नपत्र में भी जोखिम न रहे।']
+  };
+  function lb(k) { var v = UI[k]; if (!v) return k; return LANG === 'en' ? v[0] : LANG === 'hi' ? v[1] : v[0] + ' / ' + v[1]; }
+  function hasHi(q) { return !!(q && q.h); }
+  /* bilingual text: en string, hi string; block=true puts Hindi on its own line */
+  function bi(en, hi, block) {
+    if (LANG === 'hi') return esc(hi || en);
+    if (LANG === 'en' || !hi) return esc(en);
+    return esc(en) + (block ? '<div class="hi">' + esc(hi) + '</div>' : ' <span class="hi-in">/ ' + esc(hi) + '</span>');
+  }
+  function H(q, f, i) { if (!q.h) return ''; return i == null ? q.h[f] : (q.h[f] || [])[i]; }
+  function langBar() {
+    return '<div class="langbar" role="group" aria-label="Language">' + [['en', 'EN'], ['hi', 'हिन्दी'], ['both', 'EN + हिं']].map(function (p) {
+      return '<button data-lang="' + p[0] + '"' + (LANG === p[0] ? ' class="on"' : '') + '>' + p[1] + '</button>'; }).join('') + '</div>';
+  }
+  function wireLang(root) {
+    (root || document).querySelectorAll('.langbar button').forEach(function (b) {
+      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); refresh(); };
+    });
+  }
+  function crumb() {
+    var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb(T.chapter ? 'chap' : 'all') + '</a>';
+    return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
+  }
+  function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
+  function bmGet() { return ld('upsc-bm') || {}; }
+  function bmBtn(q) { var on = !!bmGet()[q.id]; return '<button class="btn bmk' + (on ? ' on' : '') + '" data-bm="' + esc(q.id) + '" aria-pressed="' + on + '">' + (on ? '★ ' + lb('bmd') : '☆ ' + lb('bm')) + '</button>'; }
+  function wireBm(root) {
+    (root || document).querySelectorAll('[data-bm]').forEach(function (b) {
+      b.onclick = function () { var B = bmGet(), id = b.getAttribute('data-bm'); if (B[id]) delete B[id]; else B[id] = Date.now(); sv('upsc-bm', B); var on = !!B[id]; b.className = 'btn bmk' + (on ? ' on' : ''); b.setAttribute('aria-pressed', on); b.innerHTML = on ? '★ ' + lb('bmd') : '☆ ' + lb('bm'); };
+    });
+  }
+  function refresh() {
+    if (view === 'home') home();
+    else if (view === 'test') { renderTop(); renderQ(); renderPal(); }
+    else if (view === 'results') results(lastR, lastF);
+  }
+
+  /* ---------- home ---------- */
+  function home() {
+    setView('home'); clearInterval(tick); document.onkeydown = null;
+    var saved = ld(KEY()), hist = ld(HKEY()) || [];
+    // a saved attempt stores question positions, so it only fits the same list of questions
+    if (saved && saved.qids && saved.qids.join() !== T.questions.map(function (q) { return q.id; }).join()) saved = null;
+    var n = T.questions.length, topics = {}, topicsHi = {};
+    T.questions.forEach(function (q) { var g = grp(q); topics[g] = (topics[g] || 0) + 1; topicsHi[g] = grpHi(q) || topicsHi[g]; });
+    var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
+    var mins = T.minutes || Math.round(n * 1.2);
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + bi(T.title, T.title_hi, true) + '</h1>' + (T.desc ? '<p class="muted">' + bi(T.desc, T.desc_hi, true) + '</p>' : '') +
+      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + r2((n - T.questions.filter(function (q) { return q.x; }).length) * MK()) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div>' + (T.qual ? '<div class="stat"><b>' + T.qual + '</b>' + lb('qualT') + '</div>' : '') + '</div>' +
+      '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
+      '<h2>' + lb('settings') + '</h2>' +
+      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice">' + lb('prac') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + ': +' + MK() + ' / −' + r2(PEN()) + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
+      '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
+      '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">' + lb('start') + '</button>' + (saved && !saved.done ? '<button class="btn" id="resume">' + lb('resume') + ' (' + Object.keys(saved.ans).length + ' ' + lb('answered') + ')</button>' : '') + '</div>' +
+      '<p class="kbd" style="margin-top:14px">' + lb('keys') + '</p></div>';
+    if (hist.length) {
+      h += '<div class="card" style="margin-top:16px"><h2>' + lb('prev') + '</h2><table class="hist"><tr><th>' + lb('date') + '</th><th class="n">' + lb('score') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th class="n">' + lb('timeT') + '</th></tr>' +
+        hist.slice(-10).reverse().map(function (x) { return '<tr><td>' + esc(x.d) + '</td><td class="n"><b>' + x.s + '</b>/' + x.m + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td class="n">' + fmt(x.t) + '</td></tr>'; }).join('') + '</table></div>';
+    }
+    app.innerHTML = h + '</div>';
+    wireLang(app);
+    document.getElementById('go').onclick = function () {
+      var order = T.questions.map(function (_, i) { return i; });
+      if (document.getElementById('shuf').value === '1') shuffle(order);
+      st = { u: location.href, ti: T.title, th: T.title_hi, qids: T.questions.map(function (q) { return q.id; }), order: order, ans: {}, mk: {}, vis: {}, cur: 0, mode: document.getElementById('mode').value, neg: document.getElementById('neg').value === '1', limit: (+document.getElementById('mins').value || 0) * 60, elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var r = document.getElementById('resume');
+    if (r) r.onclick = function () { st = saved; st.elapsed0 = saved.elapsed || 0; st.t0 = Date.now(); test(); };
+    window.scrollTo(0, 0);
+  }
+
+  function counts() {
+    var a = 0, m = 0;
+    for (var i = 0; i < st.order.length; i++) { var id = st.order[i]; if (st.ans[id] != null) a++; if (st.mk[id]) m++; }
+    return { a: a, m: m, u: st.order.length - a };
+  }
+
+  /* ---------- test ---------- */
+  function test() {
+    setView('test'); clearInterval(tick);
+    app.innerHTML = '<div class="topbar" id="tb"></div><div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
+    renderTop(); renderQ(); renderPal(); upTimer();
+    tick = setInterval(function () { upTimer(); if (Math.round(elapsed()) % 5 === 0) save(); }, 1000);
+    document.onkeydown = onKey;
+  }
+  function renderTop() {
+    var tb = document.getElementById('tb'); if (!tb) return;
+    tb.innerHTML = '<div class="wrap"><div class="ttl">' + bi(T.title, T.title_hi) + '</div>' + langBar() + '<div class="timer" id="tm"></div><button class="btn danger" id="sub">' + lb('submit') + '</button></div>';
+    wireLang(tb); document.getElementById('sub').onclick = confirmSubmit; upTimer();
+  }
+  function upTimer() {
+    var el = document.getElementById('tm'); if (!el || !st) return;
+    var e = elapsed();
+    if (st.limit) { var left = st.limit - e; el.textContent = '⏱ ' + fmt(left); el.className = 'timer' + (left < 300 ? ' low' : ''); if (left <= 0) { submit(); } }
+    else el.textContent = '⏱ ' + fmt(e);
+  }
+  function renderQ() {
+    var i = st.cur, q = Q(i), id = st.order[i];
+    st.vis[id] = 1;
+    var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></div>' +
+      '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+    q.o.forEach(function (o, k) {
+      var cls = 'opt';
+      if (locked) { if (isR(q, k)) cls += ' right'; else if (k === chosen) cls += q.x ? ' sel' : ' wrong'; }
+      else if (k === chosen) cls += ' sel';
+      h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></button>';
+    });
+    if (locked) h += explain(q, chosen);
+    h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>' + lb('back') + '</button>' +
+      '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>' + lb('clear') + '</button></div>' +
+      '<div class="row">' + bmBtn(q) + '<button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
+      '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? lb('saveL') : lb('next')) + '</button></div></div>';
+    var qp = document.getElementById('qp'); qp.innerHTML = h;
+    qp.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { choose(+b.getAttribute('data-k')); }; });
+    wireBm(qp);
+    document.getElementById('pv').onclick = function () { go(st.cur - 1); };
+    document.getElementById('nx').onclick = function () { if (st.cur < st.order.length - 1) go(st.cur + 1); else { save(); renderPal(); } };
+    document.getElementById('cl').onclick = function () { delete st.ans[id]; save(); renderQ(); renderPal(); };
+    document.getElementById('mkb').onclick = function () { if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); };
+  }
+  function choose(k) {
+    var id = st.order[st.cur];
+    if (st.mode === 'practice' && st.locked[id]) return;
+    st.ans[id] = k;
+    if (st.mode === 'practice') st.locked[id] = 1;
+    save(); renderQ(); renderPal();
+  }
+  function go(i) { if (i < 0 || i >= st.order.length) return; st.cur = i; save(); renderQ(); renderPal(); window.scrollTo(0, 0); }
+  function renderPal() {
+    var c = counts(), h = '<h2>' + lb('pal') + '</h2><div class="small muted">' + lb('ans') + ' ' + c.a + ' · ' + lb('notans') + ' ' + c.u + ' · ' + lb('marked') + ' ' + c.m + '</div><div class="pal">';
+    st.order.forEach(function (id, i) {
+      var cls = st.ans[id] != null ? (st.mk[id] ? 'am' : 'an') : (st.mk[id] ? 'mk' : (st.vis[id] ? 'nv' : ''));
+      if (i === st.cur) cls += ' cur';
+      h += '<button class="' + cls + '" data-i="' + i + '">' + (i + 1) + '</button>';
+    });
+    h += '</div><div class="legend"><span><i style="background:var(--okbg);border-color:var(--ok)"></i>' + lb('ans') + '</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>' + lb('notans') + '</span><span><i style="background:var(--mkbg);border-color:var(--mk)"></i>' + lb('marked') + '</span><span><i></i>' + lb('notvis') + '</span></div>' +
+      '<button class="btn danger" style="width:100%;margin-top:14px" id="sub2">' + lb('subtest') + '</button>';
+    var pp = document.getElementById('pp'); pp.innerHTML = h;
+    pp.querySelectorAll('.pal button').forEach(function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
+    document.getElementById('sub2').onclick = confirmSubmit;
+  }
+  function onKey(e) {
+    if (!st || st.done || document.querySelector('.modal')) return;
+    if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    var k = (e.key || '').toLowerCase();
+    if (k.length === 1 && '1234'.indexOf(k) >= 0) choose(+k - 1);
+    else if (k.length === 1 && 'abcd'.indexOf(k) >= 0) choose(L.indexOf(k));
+    else if (k === 'arrowright' || k === 'n') go(st.cur + 1);
+    else if (k === 'arrowleft' || k === 'p') go(st.cur - 1);
+    else if (k === 'm') { var id = st.order[st.cur]; if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); }
+  }
+  function confirmSubmit() {
+    var c = counts(), d = document.createElement('div'); d.className = 'modal';
+    d.innerHTML = '<div class="card"><h2>' + lb('confirm') + '</h2><p>' + lb('ans') + ' <b>' + c.a + '</b> · ' + lb('notans') + ' <b>' + c.u + '</b> · ' + lb('marked') + ' <b>' + c.m + '</b></p><p class="small muted">' + lb('after') + '</p><div class="row" style="justify-content:flex-end"><button class="btn" id="no">' + lb('keep') + '</button><button class="btn danger" id="yes">' + lb('submit') + '</button></div></div>';
+    document.body.appendChild(d);
+    d.querySelector('#no').onclick = function () { d.remove(); };
+    d.querySelector('#yes').onclick = function () { d.remove(); submit(); };
+  }
+  function submit() {
+    if (st.done) return;
+    clearInterval(tick); document.onkeydown = null;
+    st.elapsed = elapsed(); st.done = true;
+    var r = score();
+    var hist = ld(HKEY()) || [];
+    hist.push({ d: new Date().toLocaleString(), s: r.net, m: r.max, c: r.c, w: r.w, k: r.k, t: Math.round(st.elapsed) });
+    sv(HKEY(), hist.slice(-30)); rm(KEY());
+    try {
+      var la = {}; st.order.forEach(function (id) { if (st.ans[id] != null) la[T.questions[id].id] = st.ans[id]; });
+      sv('upsc-lastans:' + T.id, { d: Date.now(), a: la });
+      var dt = new Date(), dk = 'upsc-day:' + dt.getFullYear() + '-' + String(dt.getMonth() + 1).padStart(2, '0') + '-' + String(dt.getDate()).padStart(2, '0');
+      var dl = ld(dk) || []; if (dl.indexOf(T.id) < 0) dl.push(T.id); sv(dk, dl);
+    } catch (e) {}
+    track(r);
+    results(r, 'all');
+  }
+  function track(r) {
+    try {
+      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, now = Date.now();
+      st.order.forEach(function (id) {
+        var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
+        if (q.x) return;
+        if (a == null) { x.k++; return; }
+        if (isR(q, a)) { x.c++; if (W[q.id]) { var nw = SRS.right(W[q.id]); if (nw) W[q.id] = nw; else delete W[q.id]; } }
+        else { x.w++; W[q.id] = SRS.wrong(W[q.id], T.id); }
+      });
+      sv('upsc-wrong', W); sv('upsc-stats', S);
+      sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });
+    } catch (e) {}
+  }
+  // Papers that mix subjects (previous papers, mocks) are reported by subject; single-subject tests by topic.
+  var SUB_HI = { 'Polity': 'राजव्यवस्था', 'History': 'इतिहास', 'Art & Culture': 'कला एवं संस्कृति', 'Geography': 'भूगोल', 'Economy': 'अर्थव्यवस्था', 'Environment': 'पर्यावरण', 'Science & Technology': 'विज्ञान एवं प्रौद्योगिकी', 'Security & Defence': 'सुरक्षा एवं रक्षा', 'Society & Social Justice': 'समाज एवं सामाजिक न्याय', 'Current Affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT' };
+  function YR(q) { return q.y ? ' · UPSC ' + q.y : ''; }   // year of a real question shown outside its paper
+  function grp(q) { return q.s || q.t; }
+  function grpHi(q) { return q.s ? SUB_HI[q.s] : q.h && q.h.t; }
+  function score() {
+    var c = 0, w = 0, k = 0, dr = 0, by = {}, byHi = {};
+    st.order.forEach(function (id) {
+      if (T.questions[id].x) { dr++; return; }
+      var q = T.questions[id], a = st.ans[id], g = grp(q), t = by[g] || (by[g] = { n: 0, c: 0, w: 0, k: 0 });
+      byHi[g] = grpHi(q) || byHi[g];
+      t.n++;
+      if (a == null) { k++; t.k++; } else if (isR(q, a)) { c++; t.c++; } else { w++; t.w++; }
+    });
+    var pen = st.neg ? PEN() : 0;
+    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * MK() - w * pen), max: r2((st.order.length - dr) * MK()), neg: r2(w * pen), dr: dr };
+  }
+
+  /* ---------- results ---------- */
+  function results(r, f) {
+    setView('results'); lastR = r; lastF = f || 'all';
+    var n = st.order.length, att = r.c + r.w;
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + lb('result') + ': ' + bi(T.title, T.title_hi) + '</h1>' +
+      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + r2(r.c * MK()) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
+      (r.dr ? '<p class="small muted">' + r.dr + ' × ' + lb('drop') + '</p>' : '') + '<p class="small muted">' + lb(T.qual ? 'qualcut' : 'cut') + '</p>' +
+      '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
+      Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
+      '</table><div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
+      '<div class="card" style="margin-top:16px"><h2>' + lb('ae') + '</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
+    app.innerHTML = h;
+    wireLang(app);
+    document.getElementById('again').onclick = home;
+    var rd = document.getElementById('redo');
+    if (rd) rd.onclick = function () {
+      var ids = st.order.filter(function (id) { return !T.questions[id].x && !isR(T.questions[id], st.ans[id]); });
+      st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * ((T.minutes || 120) * 60 / Math.max(1, T.questions.length))), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var F = [['all', lb('allf') + ' (' + n + ')'], ['wrong', lb('wrong') + ' (' + r.w + ')'], ['skip', lb('na') + ' (' + r.k + ')'], ['right', lb('correct') + ' (' + r.c + ')'], ['mk', lb('marked') + ' (' + Object.keys(st.mk).length + ')']];
+    var fl = document.getElementById('flt');
+    fl.innerHTML = F.map(function (x) { return '<button data-f="' + x[0] + '"' + (x[0] === lastF ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('');
+    fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
+    review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
+  }
+  // q.b is a second option that UPSC also accepted as correct (rare; written "ANS: c/d")
+  function isR(q, k) { return k != null && (k === q.a || k === q.b); }
+  function ansL(q) { return '(' + L[q.a] + ')' + (q.b != null ? ' / (' + L[q.b] + ')' : ''); }
+  function explain(q, chosen) {
+    var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
+    var h = '<div class="expl">';
+    if (q.x) h += '<b>' + lb('drop') + '</b>\n' + bi(q.ex, hiEx, true);
+    else if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(q.o[q.a])) + '</b>\n' + esc(q.ex);
+    if (!q.x && LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(hiOpt)) + '</b>\n' + esc(hiEx) + '</div>';
+    h += '</div>';
+    if (q.w && q.w.length) {
+      h += '<div class="why"><div class="whyh">' + lb('why') + '</div>';
+      q.w.forEach(function (w, k) {
+        if (!w) return;
+        var tag = (q.x ? '' : isR(q, k) ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
+        h += '<div class="' + (isR(q, k) ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
+      });
+      h += '</div>';
+    }
+    return h;
+  }
+  function review(f) {
+    var out = '';
+    st.order.forEach(function (id, i) {
+      var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
+      if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
+      var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+      q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
+    });
+    var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
+  }
+
+  window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('upsc-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };
+})();
+</script><script>UPSC.start(window.TEST);</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script></body></html>
