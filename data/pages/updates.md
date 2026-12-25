@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (GS Mock 03)
+- GS Mock 03 is live: 100 new questions on the UPSC blueprint, in English and Hindi. / GS मॉक 03 लाइव है: UPSC के ढाँचे पर 100 नए प्रश्न, अंग्रेज़ी और हिन्दी में।
+
 ### 2026-12-25 (GS Mock 02)
 - Mock 02 is ready: another 100 new questions. In both mocks the number of true statements now varies as in the real papers, so the answer cannot be guessed from a pattern. / मॉक 02 तैयार है: और 100 नए प्रश्न। दोनों मॉक में सही कथनों की संख्या अब असली प्रश्नपत्रों की तरह बदलती रहती है, इसलिए ढर्रे से उत्तर का अनुमान नहीं लगाया जा सकता।
 

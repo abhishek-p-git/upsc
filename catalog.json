@@ -1,6 +1,6 @@
 {
- "total": 5938,
- "hindi": 5938,
+ "total": 6038,
+ "hindi": 6038,
  "folders": [
   {
    "folder": "other-questions",
@@ -4115,6 +4115,203 @@
       ]
      ],
      "file": "mock-tests/mock-02.html"
+    },
+    {
+     "id": "mock-03",
+     "title": "GS Mock 03: full-length paper",
+     "title_hi": "GS मॉक 03: पूर्ण-लंबाई प्रश्नपत्र",
+     "desc": "100 new questions in 2 hours, with the subject shares and question formats of the real GS Paper I.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, जिनमें विषयों का हिस्सा और प्रश्नों के प्रकार असली सामान्य अध्ययन I जैसे हैं।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "Geography of India",
+       7
+      ],
+      [
+       "Money and banking",
+       4
+      ],
+      [
+       "Physical geography",
+       4
+      ],
+      [
+       "Biodiversity and protected areas",
+       4
+      ],
+      [
+       "Parliament",
+       4
+      ],
+      [
+       "Biology and health",
+       4
+      ],
+      [
+       "Ancient India",
+       4
+      ],
+      [
+       "Everyday physics and chemistry",
+       4
+      ],
+      [
+       "Information technology",
+       3
+      ],
+      [
+       "National movement",
+       3
+      ],
+      [
+       "National income and prices",
+       3
+      ],
+      [
+       "External sector",
+       3
+      ],
+      [
+       "Citizenship and rights",
+       3
+      ],
+      [
+       "Laws and bodies",
+       2
+      ],
+      [
+       "Materials and energy",
+       2
+      ],
+      [
+       "Growth and planning",
+       2
+      ],
+      [
+       "Agriculture and food",
+       2
+      ],
+      [
+       "Judiciary and tribunals",
+       2
+      ],
+      [
+       "Performing arts",
+       2
+      ],
+      [
+       "Public finance",
+       2
+      ],
+      [
+       "Industry, infrastructure and markets",
+       2
+      ],
+      [
+       "Medieval India",
+       2
+      ],
+      [
+       "World leaders and bodies",
+       2
+      ],
+      [
+       "Climate change",
+       2
+      ],
+      [
+       "Pollution",
+       2
+      ],
+      [
+       "Ecology",
+       2
+      ],
+      [
+       "Constitutional and other bodies",
+       2
+      ],
+      [
+       "Groupings",
+       2
+      ],
+      [
+       "President and Governor",
+       2
+      ],
+      [
+       "World geography",
+       2
+      ],
+      [
+       "Peasants and workers",
+       1
+      ],
+      [
+       "Official language",
+       1
+      ],
+      [
+       "Population",
+       1
+      ],
+      [
+       "Days and years",
+       1
+      ],
+      [
+       "Revolts",
+       1
+      ],
+      [
+       "Awards",
+       1
+      ],
+      [
+       "British rule and its effects",
+       1
+      ],
+      [
+       "Sports",
+       1
+      ],
+      [
+       "Defence production",
+       1
+      ],
+      [
+       "Bodies and rights",
+       1
+      ],
+      [
+       "Special areas",
+       1
+      ],
+      [
+       "Forces",
+       1
+      ],
+      [
+       "Architecture",
+       1
+      ],
+      [
+       "Agreements and summits",
+       1
+      ],
+      [
+       "Space",
+       1
+      ],
+      [
+       "Buddhist and Jain heritage",
+       1
+      ]
+     ],
+     "file": "mock-tests/mock-03.html"
     }
    ],
    "months": []
