@@ -588,7 +588,7 @@ Thirteen questions, two of them simple sums. Learn the four deficits and which r
 | Non-tax revenue | 10 | Centrally sponsored schemes | 8 |
 | Excise 6, customs 4, other capital receipts 2 | 12 | Finance Commission grants 7, others 7, major subsidies 6, civil pensions 2 | 22 |
 
-- Total spending ₹53.5 lakh crore; capital spending ₹12.2 lakh crore. The new Budget comes on **1 February 2027**, before your exam: revise it from that.
+- Total spending ₹53.5 lakh crore; capital spending ₹12.2 lakh crore. The new Budget is expected on **1 February 2027** (date not yet announced), before your exam: revise it from that.
 
 **The documents**
 
