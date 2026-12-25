@@ -1,0 +1,1214 @@
+# id: csat-05
+# title: CSAT Test 05: Full-length Paper II
+# subject: CSAT
+# desc: 80 questions in the UPSC pattern: 26 on 13 short passages and 54 on numeracy, reasoning, data sufficiency and data interpretation, with full working.
+# minutes: 120
+# mark: 2.5
+# neg: 0.3333
+# qual: 66.67
+
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"A public library is often defended as a store of books, and then someone asks why it is needed when every book is on a phone. The question misses most of what goes on inside. A student from a one-room house finds a table, a light and two hours of silence. A retired clerk reads the newspaper and talks to the watchman. A girl who cannot say at home what she wants to become finds a shelf that takes her seriously. The books are the reason people give for coming. The room is the reason they can stay."
+Which one of the following statements best reflects the crux of the passage?
+a) Phones have made reading easier, so libraries should lend phones.
+b) People visit libraries less often now because all books are on phones.
+c) Libraries should be used only by students who have no space at home.
+d) A library matters as a shared place, not only as a store of books.
+ANS: d
+EXP: Each example is about space, quiet and company, not about owning books. The last two lines make this the main point.
+a= Wrong: nothing of the kind is suggested.
+b= Wrong: the passage does not say that visits have fallen.
+c= Wrong: the clerk and the girl are welcome too.
+d= Correct: the table, the light and the company are the examples given.
+
+Q: Read the following passage and answer the question that follows.
+"A public library is often defended as a store of books, and then someone asks why it is needed when every book is on a phone. The question misses most of what goes on inside. A student from a one-room house finds a table, a light and two hours of silence. A retired clerk reads the newspaper and talks to the watchman. A girl who cannot say at home what she wants to become finds a shelf that takes her seriously. The books are the reason people give for coming. The room is the reason they can stay."
+With reference to the passage, the following inferences have been made:
+I. The number of books lent is a complete measure of a library's work.
+II. A person may use a library well without borrowing any book.
+Which of the inferences given above is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: b
+EXP: Inference I is not valid: much of what the passage values has no link with lending.
+Inference II is valid: the student uses the table and the silence, the clerk a newspaper.
+a= Wrong: I is not valid and II is valid.
+b= Correct: only inference II holds.
+c= Wrong: I is not valid.
+d= Wrong: II is valid.
+
+Q: Read the following passage and answer the question that follows.
+"One woman with two litres of milk has nothing to bargain with. The buyer names a price, and by evening the milk will be sour. A thousand such women, with a can that is tested in front of them and a chilling tank down the road, can sell when they choose and to whom they choose. The milk is the same; what has changed is time. A cooperative does not make its members richer by asking for pity on their behalf. It does so by taking away the hurry that made them poor bargainers."
+According to the passage, what gives the members of a cooperative a better price?
+a) They are no longer forced to sell at once.
+b) They produce milk of a much better quality than other sellers do.
+c) The government fixes the price at which the milk must be bought.
+d) Buyers feel sympathy for them.
+ANS: a
+EXP: "What has changed is time": the chilling tank and the large joint supply let members wait and choose the buyer.
+a= Correct: the chilling tank removes the hurry.
+b= Wrong: "the milk is the same".
+c= Wrong: no fixed price is mentioned.
+d= Wrong: the author says that it is not a matter of pity.
+
+Q: Read the following passage and answer the question that follows.
+"One woman with two litres of milk has nothing to bargain with. The buyer names a price, and by evening the milk will be sour. A thousand such women, with a can that is tested in front of them and a chilling tank down the road, can sell when they choose and to whom they choose. The milk is the same; what has changed is time. A cooperative does not make its members richer by asking for pity on their behalf. It does so by taking away the hurry that made them poor bargainers."
+Which one of the following statements is the most logical corollary to the passage?
+a) Growers of vegetables that spoil quickly may gain from shared cold storage.
+b) Milk should be sold only through cooperatives in all parts of the country.
+c) Traders who name a low price should be punished by law.
+d) Women who keep only one cow should give up selling milk.
+ANS: a
+EXP: If the need to sell at once weakens a seller, then storage or joint selling should help sellers of other goods that spoil.
+a= Correct: they too are weakened by the hurry to sell.
+b= Wrong: the passage shows a benefit; it does not ask for a monopoly.
+c= Wrong: punishment is not discussed.
+d= Wrong: they gain by joining together.
+
+T: Number System
+Q: What is the smallest natural number which, when divided by 4, 6 and 9, leaves remainders 3, 5 and 8 respectively?
+a) 35
+b) 36
+c) 37
+d) 71
+ANS: a
+EXP: Each remainder is 1 less than its divisor. So the number is 1 less than a common multiple.
+The LCM of 4, 6 and 9 is 36. The smallest number is 36 − 1 = 35.
+Tip: when "divisor − remainder" is the same each time, use LCM minus that gap.
+a= Correct: 35.
+b= Wrong: this leaves remainder 0 each time.
+c= Wrong: this leaves remainder 1 each time.
+d= Wrong: this works, but it is not the smallest.
+
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the remainder when the natural number N is divided by 6?
+Statement I: N + 2 is divisible by 6.
+Statement II: N leaves remainder 10 when divided by 18.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: b
+EXP: Statement I alone fixes the answer: 4.
+Statement II alone fixes the answer: 4.
+a= Wrong: I alone is enough, II alone is enough.
+b= Correct: I alone is enough, II alone is enough.
+c= Wrong: I alone is enough, II alone is enough.
+d= Wrong: I alone is enough, II alone is enough.
+
+T: Sequences and Series
+Q: What is X in the sequence 9, 11, 15, X, 29, 39, 51?
+a) 20
+b) 21
+c) 22
+d) 23
+ANS: b
+EXP: The rule: the differences are 2, 4, 6, 8, 10, 12; they rise by 2.
+So X = 21, and the terms on both sides fit.
+a= Wrong: the working gives 21.
+b= Correct: 21.
+c= Wrong: the steps are not equal, so the middle value does not fit.
+d= Wrong: the working gives 21.
+
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the two-digit number N, neither digit of which is zero?
+Statement I: When the digits are interchanged, the number becomes greater by 72.
+Statement II: The product of its digits is 9.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: a
+EXP: Statement I alone fixes the answer: 19.
+Statement II alone is not enough: the answer can be 19 or 33, among others.
+a= Correct: I alone is enough, II alone is not enough.
+b= Wrong: I alone is enough, II alone is not enough.
+c= Wrong: I alone is enough, II alone is not enough.
+d= Wrong: I alone is enough, II alone is not enough.
+
+T: Number System
+Q: Consider the following statements:
+I. The product of two numbers is always greater than each of them.
+II. The sum of two prime numbers is always even.
+Which of the statements given above is/are correct?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: d
+EXP: Statement I is not correct: 5 × 1/2 = 5/2, which is less than 5.
+Statement II is not correct: 2 + 3 = 5 is odd.
+a= Wrong: I is not correct; II is not correct.
+b= Wrong: I is not correct; II is not correct.
+c= Wrong: I is not correct; II is not correct.
+d= Correct: I is not correct; II is not correct.
+
+T: Percentage, Ratio and Average
+Q: The length of a rectangle is increased by 50% and its breadth is decreased by 30%. What happens to its area?
+a) Increases by 95%
+b) Decreases by 5%
+c) Increases by 5%
+d) Increases by 20%
+ANS: c
+EXP: Take both sides as 100: area 10000. New area = 150 × 70 = 10500.
+The change is 500 on 10000, that is 5% up.
+a= Wrong: the breadth falls; it does not rise.
+b= Wrong: the direction is wrong.
+c= Correct: Increases by 5%.
+d= Wrong: the two percentages cannot simply be subtracted.
+
+T: Logical Reasoning
+Q: One of Q, P and R took a book.
+Q says: "R did not take the book."
+P says: "I took the book."
+R says: "I did not take the book."
+Exactly one of the statements is false. Who took the book?
+a) P
+b) It cannot be decided
+c) R
+d) Q
+ANS: d
+EXP: Suppose each person in turn took the book and count the true statements: Q: 2; P: 3; R: 0.
+Only Q gives exactly 2 true statements.
+a= Wrong: if P had taken it, 3 of the statements would be true.
+b= Wrong: only the case of Q fits.
+c= Wrong: if R had taken it, 0 of the statements would be true.
+d= Correct: Q.
+
+T: Sequences and Series
+Q: What is X in the sequence 4, 5, X, 39, 160, 805, 4836?
+a) 10
+b) 12
+c) 14
+d) 16
+ANS: b
+EXP: The rule: multiply by 1 and add 1, multiply by 2 and add 2, and so on.
+So X = 12.
+a= Wrong: the working gives 12.
+b= Correct: 12.
+c= Wrong: the working gives 12.
+d= Wrong: the working gives 12.
+
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Every exemption in a tax law was added for a good reason: to help a small trade, to reward saving, to ease a hard year. Together they make a law that only an expert can read. The large firm hires the expert and pays less than the rate; the small shopkeeper, for whom the exemption was meant, does not know that it exists. A plain law with a low rate and few exceptions looks less kind. It may well be fairer, because everyone can see what everyone else is paying."
+Which one of the following statements best reflects the crux of the passage?
+a) Small shopkeepers should be taught to read the tax law by experts.
+b) A tax rate that is low will always bring the government more money.
+c) A simple tax law may be fairer than one full of well-meant exemptions.
+d) Tax exemptions are always added with the aim of helping large firms.
+ANS: c
+EXP: Good exemptions add up to a law that helps those who can hire experts. The author's point is that simplicity can serve fairness better.
+a= Wrong: the remedy suggested is a plain law.
+b= Wrong: the amount collected is not discussed.
+c= Correct: it holds both halves of the argument.
+d= Wrong: each was added "for a good reason", often for small traders.
+
+Q: Read the following passage and answer the question that follows.
+"Every exemption in a tax law was added for a good reason: to help a small trade, to reward saving, to ease a hard year. Together they make a law that only an expert can read. The large firm hires the expert and pays less than the rate; the small shopkeeper, for whom the exemption was meant, does not know that it exists. A plain law with a low rate and few exceptions looks less kind. It may well be fairer, because everyone can see what everyone else is paying."
+With reference to the passage, the following assumptions have been made:
+I. Those who gain from a rule must first know that it exists.
+II. Being able to see what others pay is a part of fairness in tax.
+Which of the assumptions given above is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: c
+EXP: Assumption I is valid: the shopkeeper misses the exemption for this reason.
+Assumption II is valid: the plain law is called fairer "because everyone can see".
+a= Wrong: II is valid.
+b= Wrong: I is valid.
+c= Correct: both hold.
+d= Wrong: I is valid and II is valid.
+
+Q: Read the following passage and answer the question that follows.
+"A shrub with bright flowers was brought from another continent to decorate gardens. It escaped, and today it covers the floor of many Indian forests. Deer do not eat it, grass cannot grow under it, and the deer that needed the grass move into the fields outside. Workers cut it down each year, and each year it returns from the roots, stronger. Where it was pulled out whole and the ground sown at once with native grasses, it did not come back. The empty place, it seems, was always half of the problem."
+What does the author mean by saying that "the empty place was always half of the problem"?
+a) Forests should be made denser by planting more trees of every kind.
+b) Deer should be brought back so that they can eat the shrub.
+c) The shrub grows only in places that people have left empty.
+d) Removing the shrub works only if something else takes its place.
+ANS: d
+EXP: Cutting leaves bare ground and living roots, and the shrub takes the ground again. Success came where the roots were removed and the space was filled at once.
+a= Wrong: native grass is what was sown, not trees of every kind.
+b= Wrong: deer do not eat it.
+c= Wrong: it covers the floor of existing forests.
+d= Correct: the native grasses kept it from returning.
+
+Q: Read the following passage and answer the question that follows.
+"A shrub with bright flowers was brought from another continent to decorate gardens. It escaped, and today it covers the floor of many Indian forests. Deer do not eat it, grass cannot grow under it, and the deer that needed the grass move into the fields outside. Workers cut it down each year, and each year it returns from the roots, stronger. Where it was pulled out whole and the ground sown at once with native grasses, it did not come back. The empty place, it seems, was always half of the problem."
+With reference to the passage, the following inferences have been made:
+I. A plant brought in for one purpose can cause harm in quite another place.
+II. Damage to crops near forests is caused by an increase in the number of deer.
+Which of the inferences given above is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: a
+EXP: Inference I is valid: a garden plant has spread over forest floors.
+Inference II is not valid: the deer move out because their grass is gone, not because they have grown in number.
+a= Correct: only inference I holds.
+b= Wrong: I is valid and II is not valid.
+c= Wrong: II is not valid.
+d= Wrong: I is valid.
+
+T: Profit, Loss and Interest
+Q: A shop offers "Buy 3, get 2 free". What single discount is this equal to?
+a) 35%
+b) 40%
+c) 45%
+d) 66 2/3%
+ANS: b
+EXP: The buyer pays for 3 but gets 5.
+Discount = 2/5 × 100 = 40%.
+a= Wrong: the working gives 40%.
+b= Correct: 40%.
+c= Wrong: the working gives 40%.
+d= Wrong: the discount is measured on all the items received.
+
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the price of one pen, if all pens cost the same and all pencils cost the same?
+Statement I: 2 pens and 3 pencils cost ₹61.
+Statement II: 6 pens and 9 pencils cost ₹183.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: d
+EXP: Statement I alone is not enough: the answer can be ₹0.5 or ₹2, among others.
+Statement II alone is not enough: the answer can be ₹0.5 or ₹2, among others.
+Both together are not enough: the answer can be ₹0.5 or ₹2, among others.
+Tip: two equations help only when one is not a multiple of the other.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+c= Wrong: I alone is not enough, II alone is not enough, and both together are not enough.
+d= Correct: I alone is not enough, II alone is not enough, and both together are not enough.
+
+T: Time, Work and Speed
+Q: Without stops a bus averages 75 km/h. With stops it averages 60 km/h. For how many minutes in each hour does the bus stop, on average?
+a) 6 minutes
+b) 8 minutes
+c) 10 minutes
+d) 12 minutes
+ANS: d
+EXP: In one hour the bus loses 75 − 60 = 15 km because of stops.
+At 75 km/h it would cover 15 km in 15/75 × 60 = 12 minutes.
+a= Wrong: the working gives 12 minutes.
+b= Wrong: the working gives 12 minutes.
+c= Wrong: the working gives 12 minutes.
+d= Correct: 12 minutes.
+
+T: Number System
+Q: The natural numbers are written one after another: 1234567891011121314… What is the 419th digit?
+a) 1
+b) 3
+c) 6
+d) 7
+ANS: d
+EXP: 1 to 9 use 9 digits and 10 to 99 use 180, which is 189 digits.
+419 − 189 = 230. Each number from 100 uses 3 digits: 230 = 3 × 76 + 2.
+So the digit is number 2 of the three digits of 176, which is 7.
+a= Wrong: the working gives 7.
+b= Wrong: the working gives 7.
+c= Wrong: the working gives 7.
+d= Correct: 7.
+
+T: Coding and Decoding
+Q: Three of the four letter groups NSX, GLQ, EJO and FLQ follow the same pattern. Which one does not?
+a) NSX
+b) EJO
+c) FLQ
+d) GLQ
+ANS: c
+EXP: Write the steps between the letters. Three groups move +5 and +5.
+FLQ moves +6 and +5, so it is different.
+a= Wrong: it follows the pattern +5, +5.
+b= Wrong: it follows the pattern +5, +5.
+c= Correct: FLQ.
+d= Wrong: it follows the pattern +5, +5.
+
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: Is the natural number n divisible by 6?
+Statement I: n is divisible by both 4 and 9.
+Statement II: n² is divisible by 36.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: b
+EXP: Statement I alone fixes the answer: a number divisible by 4 and 9 is divisible by 36, and so by 6. Yes.
+Statement II alone fixes the answer: if n² is divisible by 36, then n is divisible by both 2 and 3. Yes.
+a= Wrong: I alone is enough, II alone is enough.
+b= Correct: I alone is enough, II alone is enough.
+c= Wrong: I alone is enough, II alone is enough.
+d= Wrong: I alone is enough, II alone is enough.
+
+T: Counting and Probability
+Q: In how many ways can 4 people stand in a row if two particular people must always stand next to each other?
+a) 6
+b) 12
+c) 16
+d) 24
+ANS: b
+EXP: Treat the two people as one block: 3! = 6 orders, and the two can change places: × 2 = 12.
+a= Wrong: the two people can change places, so this must be doubled.
+b= Correct: 12.
+c= Wrong: the working gives 12.
+d= Wrong: the condition was not used.
+
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"When scientists change their advice, some people conclude that they never knew anything. The opposite is nearer the truth. Early in an epidemic little is known, and the advice given must rest on the best guess of that week. As evidence arrives, the honest course is to say that the guess was wrong and to change it. A person who has never revised an opinion has not been right all along; such a person has simply stopped looking. What scientists can fairly be blamed for is hiding their doubt at the start, so that the later change looks like a betrayal."
+Which one of the following statements best reflects the most logical and practical message conveyed by the passage?
+a) Experts should give no advice until all the evidence has come in.
+b) Experts should state their doubts openly from the start.
+c) Advice in an epidemic should come from doctors and not from scientists.
+d) People should trust only those experts who never change their views.
+ANS: b
+EXP: The author defends changes of advice and faults hidden doubt. The practical message is to state uncertainty from the beginning.
+a= Wrong: advice early on "must rest on the best guess".
+b= Correct: it answers the one fault that is named.
+c= Wrong: no such division is made.
+d= Wrong: such a person "has simply stopped looking".
+
+Q: Read the following passage and answer the question that follows.
+"When scientists change their advice, some people conclude that they never knew anything. The opposite is nearer the truth. Early in an epidemic little is known, and the advice given must rest on the best guess of that week. As evidence arrives, the honest course is to say that the guess was wrong and to change it. A person who has never revised an opinion has not been right all along; such a person has simply stopped looking. What scientists can fairly be blamed for is hiding their doubt at the start, so that the later change looks like a betrayal."
+With reference to the passage, the following inferences have been made:
+I. A change in scientific advice shows that the first advice was careless.
+II. Trust in science suffers only when scientists make mistakes.
+Which of the inferences given above is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: d
+EXP: Inference I is not valid: early advice rests on the best guess of that week.
+Inference II is not valid: trust also suffers when doubt is hidden, even if the change is honest.
+a= Wrong: I is not valid.
+b= Wrong: II is not valid.
+c= Wrong: I is not valid and II is not valid.
+d= Correct: neither holds.
+
+Q: Read the following passage and answer the question that follows.
+"A mason who moves from one state to another for eight months of the year is a full citizen in both and is treated as one in neither. The ration card belongs to the village, the school place to the child who stays, and the vote to a booth two days away by train. None of these rights has been taken from the mason; they have only been tied to an address. When the ration became payable in any state on the same card, no new right was created. An old one was untied."
+Which one of the following statements best reflects the crux of the passage?
+a) Migrant workers should be given more rights than other citizens.
+b) Workers should find jobs in their own states and not move so far.
+c) States refuse to give rations to people who come from other states.
+d) Rights tied to an address are lost in practice to those who move.
+ANS: d
+EXP: The mason has the rights on paper but cannot use them away from home. The ration example shows the cure: let the right move with the person.
+a= Wrong: the author asks for the use of old rights, not for extra ones.
+b= Wrong: the passage does not object to moving.
+c= Wrong: the ration is now said to be payable in any state.
+d= Correct: it explains why the mason is "treated as one in neither".
+
+Q: Read the following passage and answer the question that follows.
+"A mason who moves from one state to another for eight months of the year is a full citizen in both and is treated as one in neither. The ration card belongs to the village, the school place to the child who stays, and the vote to a booth two days away by train. None of these rights has been taken from the mason; they have only been tied to an address. When the ration became payable in any state on the same card, no new right was created. An old one was untied."
+Which one of the following statements is the most logical corollary to the passage?
+a) The ration card should be replaced by a payment in cash for all.
+b) A family should always move together so that no child is left behind.
+c) Each state should count its migrant workers once in every year.
+d) A way to vote and to study away from home would restore other old rights.
+ANS: d
+EXP: If untying the ration restored an old right, the same step can be taken with the vote and the school place.
+a= Wrong: the form of help is not the issue.
+b= Wrong: families are not told what to do.
+c= Wrong: a count alone would not untie any right.
+d= Correct: these are the rights still tied to the address.
+
+T: Time, Work and Speed
+Q: A works 3 times as fast as B. Working together, they finish a job in 12 days. In how many days can A alone finish it?
+a) 16 days
+b) 19 days
+c) 36 days
+d) 48 days
+ANS: a
+EXP: If B does 1 part a day, A does 3 parts, and together 4 parts. The job is 12 × 4 = 48 parts.
+A alone needs 48 ÷ 3 = 16 days.
+a= Correct: 16 days.
+b= Wrong: the working gives 16 days.
+c= Wrong: the shares of work are 1 and the multiple, so the total is one more part.
+d= Wrong: this is the time for B alone.
+
+T: Algebra and Inequalities
+Q: If each child gets 7 sweets, 7 sweets are left over. If each child gets 8, there are 25 sweets too few. How many children are there?
+a) 30
+b) 32
+c) 34
+d) 231
+ANS: b
+EXP: Giving 1 more to each child uses the 7 left over and 25 more: 7 + 25 = 32.
+Children = 32 ÷ 1 = 32. Sweets = 7 × 32 + 7 = 231.
+a= Wrong: the working gives 32.
+b= Correct: 32.
+c= Wrong: the working gives 32.
+d= Wrong: this is the number of sweets.
+
+T: Percentage, Ratio and Average
+Q: In the 12th match a batter scores 72 runs, and the average rises by 2. The batter was out in every match. What is the average after this match?
+a) 46
+b) 48
+c) 50
+d) 53
+ANS: c
+EXP: Let the old average be A. Then 11A + 72 = 12(A + 2).
+So A = 72 − 24 = 48, and the new average is 48 + 2 = 50.
+a= Wrong: the working gives 50.
+b= Wrong: this is the average before the match.
+c= Correct: 50.
+d= Wrong: the working gives 50.
+
+T: Geometry and Mensuration
+Q: A metal cube of side 10 cm is melted and made into small cubes of side 5 cm. How many small cubes are made, if no metal is lost?
+a) 2
+b) 8
+c) 10
+d) 14
+ANS: b
+EXP: Along each side there are 10 ÷ 5 = 2 small cubes.
+Number = 2³ = 8.
+a= Wrong: this is the number along one side.
+b= Correct: 8.
+c= Wrong: the working gives 8.
+d= Wrong: the working gives 8.
+
+T: Clocks and Calendars
+Q: A wall clock without numbers is seen in a mirror and appears to show 5:25. What is the real time?
+a) 7:35
+b) 11:25
+c) 5:35
+d) 6:35
+ANS: d
+EXP: The real time and the mirror time add up to 12 hours (11:60).
+11:60 − 5:25 = 6:35.
+a= Wrong: the hour is one too many.
+b= Wrong: this is the clock turned upside down, not a mirror image.
+c= Wrong: the hour is one too few.
+d= Correct: 6:35.
+
+T: Algebra and Inequalities
+Q: 5 pens and 2 notebooks cost ₹117. 2 pens and 5 notebooks cost ₹72. What is the total cost of 1 pen and 1 notebook?
+a) ₹6
+b) ₹21
+c) ₹25
+d) ₹27
+ANS: d
+EXP: Add the two: 7 pens + 7 notebooks = ₹189.
+Divide by 7: 1 pen + 1 notebook = ₹27.
+Tip: when the numbers are swapped, add the equations; there is no need to find each price.
+a= Wrong: this is the cost of the notebook alone.
+b= Wrong: this is the cost of the pen alone.
+c= Wrong: the working gives ₹27.
+d= Correct: ₹27.
+
+T: Time, Work and Speed
+Q: In a race of 500 m, A beats B by 50 m. In another race of 500 m, B beats C by 100 m. If everyone keeps the same speed, by how many metres will A beat C in a race of 500 m?
+a) 120 m
+b) 130 m
+c) 140 m
+d) 150 m
+ANS: c
+EXP: When A runs 500 m, B runs 450 m. When B runs 500 m, C runs 400 m.
+So when B runs 450 m, C runs 450 × 400/500 = 360 m.
+A beats C by 500 − 360 = 140 m.
+a= Wrong: the working gives 140 m.
+b= Wrong: the working gives 140 m.
+c= Correct: 140 m.
+d= Wrong: the two leads cannot simply be added, because C also runs less while B runs less.
+
+T: Logical Reasoning
+Q: A coin is in one of three boxes, A, B and C. The labels on them read:
+Box A: "The coin is not in box B."
+Box B: "The coin is in this box."
+Box C: "The coin is not in this box."
+Only one of the three labels is true. Where is the coin?
+a) It cannot be decided
+b) Box B
+c) Box C
+d) Box A
+ANS: c
+EXP: Test each box and count the true labels: A: 2; B: 2; C: 1.
+Only box C gives exactly 1.
+a= Wrong: only box C fits.
+b= Wrong: then 2 labels would be true.
+c= Correct: Box C.
+d= Wrong: then 2 labels would be true.
+
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Much of the fruit grown in the country never reaches a plate. It is bruised in open trucks, softened by the sun and thrown away at the mandi gate. We usually meet a shortage by asking for more: more land, more water, more fertiliser. Yet every crate that rots has already used its land, its water and its fertiliser. To save it needs only a shed, a box and a cooler lorry. A country that halved its losses would, without planting one more tree, find a new orchard in its old ones."
+Which one of the following statements best reflects the crux of the passage?
+a) Cutting waste after harvest is as good as growing more.
+b) Traders throw fruit away at the mandi in order to raise its price.
+c) Farmers should plant new fruit trees between the rows of the old ones.
+d) Fruit is grown on land that would be better used for food grains.
+ANS: a
+EXP: Reducing loss gives more fruit to eat from the same land and water. The "new orchard" is the fruit that is now thrown away.
+a= Correct: it states the meaning of the new orchard.
+b= Wrong: the fruit is thrown away because it is spoilt.
+c= Wrong: the new orchard is a figure of speech.
+d= Wrong: no such comparison is made.
+
+Q: Read the following passage and answer the question that follows.
+"Much of the fruit grown in the country never reaches a plate. It is bruised in open trucks, softened by the sun and thrown away at the mandi gate. We usually meet a shortage by asking for more: more land, more water, more fertiliser. Yet every crate that rots has already used its land, its water and its fertiliser. To save it needs only a shed, a box and a cooler lorry. A country that halved its losses would, without planting one more tree, find a new orchard in its old ones."
+With reference to the passage, the following assumptions have been made:
+I. The means of saving fruit cost less land and water than growing it does.
+II. Fruit kept in cold storage is healthier than fresh fruit.
+Which of the assumptions given above is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: a
+EXP: Assumption I is valid: the shed, the box and the lorry are set against land, water and fertiliser.
+Assumption II is not valid: the health value of stored fruit is not discussed.
+a= Correct: only assumption I holds.
+b= Wrong: I is valid and II is not valid.
+c= Wrong: II is not valid.
+d= Wrong: I is valid.
+
+Q: Read the following passage and answer the question that follows.
+"Ten people sit in a tea stall, and the richest man in the state walks in. The average income of the stall is now in crores, and nobody has a rupee more. Averages are useful where people are much alike, as with the height of soldiers. Where a few have a great deal and many have little, the average describes someone who does not exist. It would be more honest to line everyone up and ask what the person in the middle earns. That figure hardly moves when the rich man enters, and hardly moves when he leaves."
+Which one of the following is the most logical inference that can be made from the passage?
+a) An average should never be used to describe any group of people.
+b) Rich people should be left out when incomes are counted in a survey.
+c) The income of the person in the middle is always higher than the average.
+d) Average income can rise while most people earn no more.
+ANS: d
+EXP: The average jumps to crores though nobody has gained. So a rise in average income need not mean that most people are better off.
+a= Wrong: it is useful where people are much alike.
+b= Wrong: the author changes the measure, not the people counted.
+c= Wrong: in the stall it is far lower than the average.
+d= Correct: the tea stall shows exactly this.
+
+Q: Read the following passage and answer the question that follows.
+"Ten people sit in a tea stall, and the richest man in the state walks in. The average income of the stall is now in crores, and nobody has a rupee more. Averages are useful where people are much alike, as with the height of soldiers. Where a few have a great deal and many have little, the average describes someone who does not exist. It would be more honest to line everyone up and ask what the person in the middle earns. That figure hardly moves when the rich man enters, and hardly moves when he leaves."
+Which one of the following groups would the average describe best, according to the reasoning in the passage?
+a) The numbers of people living in all the towns and cities of a country.
+b) The amounts of land owned by all the families in a district.
+c) The weights of eggs sorted by size in one tray.
+d) Money spent by shops on advertising.
+ANS: c
+EXP: The average works where members of the group are much alike. Of the four, only the weights of eggs of one size vary little.
+a= Wrong: a few very large cities pull the average up.
+b= Wrong: a few own much and many own little.
+c= Correct: sorted eggs are much alike.
+d= Wrong: large stores spend far more than small shops.
+
+T: Blood Relations
+Q: G is the wife of A. A is the father of H. H is the sister of D. How is G related to D?
+a) Mother
+b) Daughter
+c) Father
+d) Sister-in-law
+ANS: a
+EXP: Join the links one by one: G is the mother of H; so G is the mother of D.
+Answer: mother.
+a= Correct: Mother.
+b= Wrong: this is the relation the other way round.
+c= Wrong: G is female.
+d= Wrong: the steps do not lead to this relation.
+
+T: Number System
+Q: In how many ways can 30 be written as the product of three natural numbers, if the order does not matter and a number may be repeated?
+a) 1
+b) 5
+c) 6
+d) 8
+ANS: b
+EXP: List them with the smallest number first: 1 × 1 × 30; 1 × 2 × 15; 1 × 3 × 10; 1 × 5 × 6; 2 × 3 × 5.
+That is 5 ways.
+a= Wrong: ways that use 1 were left out.
+b= Correct: 5.
+c= Wrong: the working gives 5.
+d= Wrong: this is the number of factors of 30.
+
+Q: A number is divided by 4 and the quotient is then divided by 5, and that quotient by 6. The remainders are 2, 2 and 4 in that order, and the last quotient is 0. What is the number?
+a) 76
+b) 84
+c) 90
+d) 94
+ANS: c
+EXP: Work backwards. Before the last division: 6 × 0 + 4 = 4. Before that: 5 × 4 + 2 = 22. The number: 4 × 22 + 2 = 90.
+a= Wrong: the steps were worked in the wrong order.
+b= Wrong: the second remainder must be multiplied by the first divisor.
+c= Correct: 90.
+d= Wrong: the working gives 90.
+
+T: Clocks and Calendars
+Q: A month of 31 days begins on a Tuesday. Which days of the week will come five times in that month?
+a) Monday, Tuesday and Wednesday
+b) Wednesday, Thursday and Friday
+c) Tuesday, Wednesday and Thursday
+d) Thursday, Friday and Saturday
+ANS: c
+EXP: 28 days hold each day exactly four times. The 3 extra days are the first 3 of the month again.
+So Tuesday, Wednesday and Thursday come five times.
+a= Wrong: the extra days are the first ones of the month.
+b= Wrong: the extra days are the first ones of the month.
+c= Correct: Tuesday, Wednesday and Thursday.
+d= Wrong: the extra days are the first ones of the month.
+
+T: Coding and Decoding
+Q: In a certain code, TRAIN is written as GIZRM. How is SUGAR written in that code?
+a) IZTFH
+b) HFTZI
+c) IGUAJ
+d) GESYH
+ANS: b
+EXP: Each letter is replaced by the letter at the same place from the other end of the alphabet (A ↔ Z, B ↔ Y). The two places always add up to 27.
+SUGAR → HFTZI.
+a= Wrong: at least one letter does not follow the rule.
+b= Correct: HFTZI.
+c= Wrong: at least one letter does not follow the rule.
+d= Wrong: at least one letter does not follow the rule.
+
+T: Number System
+Q: How many of the first 250 natural numbers are divisible by neither 2 nor 7?
+a) 107
+b) 109
+c) 113
+d) 143
+ANS: a
+EXP: Divisible by 2: 125. Divisible by 7: 35. Divisible by both, that is by 14: 17.
+Divisible by at least one = 125 + 35 − 17 = 143.
+Divisible by neither = 250 − 143 = 107.
+a= Correct: 107.
+b= Wrong: the working gives 107.
+c= Wrong: the working gives 107.
+d= Wrong: this counts the numbers that are divisible by at least one of them.
+
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the present age of P, in whole years?
+Statement I: 4 years from now, the sum of their ages will be 46 years.
+Statement II: P and Q are now in the age ratio 15 : 4.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: c
+EXP: Statement I alone is not enough: the answer can be 5 years or 6 years, among others.
+Statement II alone is not enough: the answer can be 30 years or 45 years, among others.
+Both together fix the answer: 30 years.
+a= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+b= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+c= Correct: I alone is not enough, II alone is not enough, and both together are enough.
+d= Wrong: I alone is not enough, II alone is not enough, and both together are enough.
+
+T: Time, Work and Speed
+Q: A can do a piece of work in 12 days and B in 16 days. They work on alternate days, and A works on the first day. In how many days will the work be finished?
+a) 6 6/7 days
+b) 11 2/3 days
+c) 12 2/3 days
+d) 13 2/3 days
+ANS: d
+EXP: In every 2 days they do 1/12 + 1/16 = 7/48 of the work. In 12 days: 7/8.
+Left: 1/8. A does 1/12 on the next day, and B does the last 1/24 in 2/3 day. Total = 13 2/3 days.
+a= Wrong: this is the time if both work together every day.
+b= Wrong: the working gives 13 2/3 days.
+c= Wrong: the working gives 13 2/3 days.
+d= Correct: 13 2/3 days.
+
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"An umpire is respected not because every decision is right, but because both teams believe that no decision was made to please one of them. The bodies that hold elections, audit accounts and measure prices are umpires of a kind. Their work is seldom noticed when it is done well. A government that places a loyal friend in such a chair gains a little ease. It also loses something it may need one day, for when it wins fairly, the losers will no longer believe the count."
+Which one of the following statements best reflects the crux of the passage?
+a) Elections are more important to a country than audits and price data.
+b) Umpires who make mistakes should be removed from their posts at once.
+c) Neutral institutions serve everyone, even the government of the day.
+d) The public takes no interest in the work of official bodies.
+ANS: c
+EXP: The author says that neutrality is what gives such bodies respect and that even the government in power gains from it.
+a= Wrong: the three are named together as umpires.
+b= Wrong: respect does not depend on every decision being right.
+c= Correct: the government too needs its victories to be believed.
+d= Wrong: good work goes unnoticed; interest is not denied.
+
+Q: Read the following passage and answer the question that follows.
+"An umpire is respected not because every decision is right, but because both teams believe that no decision was made to please one of them. The bodies that hold elections, audit accounts and measure prices are umpires of a kind. Their work is seldom noticed when it is done well. A government that places a loyal friend in such a chair gains a little ease. It also loses something it may need one day, for when it wins fairly, the losers will no longer believe the count."
+With reference to the passage, the following inferences have been made:
+I. A body may make mistakes and still keep the trust of the public.
+II. A short-term gain for a government can cost it something later.
+Which of the inferences given above is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: c
+EXP: Inference I is valid: an umpire is respected without being always right.
+Inference II is valid: ease now is set against disbelief later.
+a= Wrong: II is valid.
+b= Wrong: I is valid.
+c= Correct: both hold.
+d= Wrong: I is valid and II is valid.
+
+Q: Read the following passage and answer the question that follows.
+"We cannot say when the next great earthquake will strike the hills, but we can say fairly well which buildings will fall. The heavy roof on thin pillars, the open ground floor kept for cars, the extra storey added without a permit: every engineer knows them on sight. Strengthening a school costs a small part of building a new one. Still the money is found only after a disaster, when it is spent on tents. It is not knowledge that is missing. It is the will to spend on something that, if it succeeds, will look as though nothing had happened."
+Why, according to the passage, is money for strengthening buildings hard to find?
+a) Nobody can foretell an earthquake.
+b) Strengthening old buildings costs more than putting up new ones.
+c) The success of prevention cannot be seen.
+d) Engineers do not agree on which buildings are likely to fall.
+ANS: c
+EXP: The last sentence gives the reason: when prevention works, nothing is seen to have happened, so nobody gets credit for it.
+a= Wrong: this is true, but the passage says that the will to spend is what is missing.
+b= Wrong: it costs "a small part" of a new building.
+c= Correct: success "will look as though nothing had happened".
+d= Wrong: every engineer knows them on sight.
+
+Q: Read the following passage and answer the question that follows.
+"We cannot say when the next great earthquake will strike the hills, but we can say fairly well which buildings will fall. The heavy roof on thin pillars, the open ground floor kept for cars, the extra storey added without a permit: every engineer knows them on sight. Strengthening a school costs a small part of building a new one. Still the money is found only after a disaster, when it is spent on tents. It is not knowledge that is missing. It is the will to spend on something that, if it succeeds, will look as though nothing had happened."
+With reference to the passage, the following assumptions have been made:
+I. Tents are of no use to people after an earthquake.
+II. A strengthened building is less likely to fall in an earthquake.
+Which of the assumptions given above is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: b
+EXP: Assumption I is not valid: the complaint is that money comes only then, not that tents are useless.
+Assumption II is valid: without this there would be no reason to spend on it.
+a= Wrong: I is not valid and II is valid.
+b= Correct: only assumption II holds.
+c= Wrong: I is not valid.
+d= Wrong: II is valid.
+
+T: Coding and Decoding
+Q: In a certain code, MONKEY is written as OMKNYE. How is FOREST written in that code?
+a) OFERTS
+b) TSEROF
+c) ESTFOR
+d) ROFTSE
+ANS: a
+EXP: No letter is new; only the places change: the letters of each pair change places.
+FOREST → OFERTS.
+a= Correct: OFERTS.
+b= Wrong: this changes the places of the letters in another way.
+c= Wrong: this changes the places of the letters in another way.
+d= Wrong: this changes the places of the letters in another way.
+
+T: Direction Sense
+Q: B is 4 km east of A. C is 3 km north of B. D is 5 km east of C. In which direction is A from D?
+a) South-West
+b) North-West
+c) South-East
+d) North-East
+ANS: a
+EXP: From A to D the net movement is 9 km east and 3 km north, so D is north-east of A.
+A is therefore south-west of D.
+a= Correct: South-West.
+b= Wrong: the working gives South-West.
+c= Wrong: the working gives South-West.
+d= Wrong: this is the direction of D from A.
+
+T: Number System
+Q: What are the last two digits of 3³⁶?
+a) 07
+b) 21
+c) 31
+d) 63
+ANS: b
+EXP: Multiply step by step and keep only the last two digits. 3²⁰ ends in 01, so the endings repeat every 20 powers.
+36 = 20 × 1 + 16, so the ending is that of 3¹⁶: 21.
+a= Wrong: this is for the power before.
+b= Correct: 21.
+c= Wrong: the working gives 21.
+d= Wrong: this is for the next power.
+
+T: Coding and Decoding
+Q: In a certain code, MANGO is written as PDQJR. How is LIGHT written in that code?
+a) OLJKW
+b) OLJWK
+c) IFDEQ
+d) PMKLX
+ANS: a
+EXP: Compare the letters one by one: each letter moves 3 steps forward.
+LIGHT → OLJKW.
+a= Correct: OLJKW.
+b= Wrong: at least one letter does not follow the rule.
+c= Wrong: at least one letter does not follow the rule.
+d= Wrong: at least one letter does not follow the rule.
+
+T: Number System
+Q: What is the remainder when 4¹²⁷ is divided by 7?
+a) 1
+b) 2
+c) 4
+d) 5
+ANS: c
+EXP: Find the remainders of 4¹, 4², … on division by 7: 4, 2, 1. After 3 steps they repeat.
+127 = 3 × 42 + 1, so the remainder is the same as for 4¹: 4.
+Tip: look for the power that leaves remainder 1.
+a= Wrong: the working gives 4.
+b= Wrong: the working gives 4.
+c= Correct: 4.
+d= Wrong: the working gives 4.
+
+Q: What is the largest value of n for which 3ⁿ divides 80! (the product of all natural numbers from 1 to 80)?
+a) 36
+b) 37
+c) 38
+d) 40
+ANS: a
+EXP: Divide 80 again and again by 3 and add the whole parts: 26 + 8 + 2 = 36.
+These count the multiples of 3, 9 and so on, each of which adds one more factor of 3.
+a= Correct: 36.
+b= Wrong: the working gives 36.
+c= Wrong: the working gives 36.
+d= Wrong: the working gives 36.
+
+Q: For how many natural numbers n is (9n + 18)/n also a natural number?
+a) 3
+b) 4
+c) 5
+d) 6
+ANS: d
+EXP: (9n + 18)/n = 9 + 18/n. This is a natural number when n divides 18.
+The factors of 18 are 1, 2, 3, 6, 9 and 18: 6 values.
+a= Wrong: the working gives 6.
+b= Wrong: n = 1 and n = 18 also work.
+c= Wrong: n = 18 (or n = 1) also works.
+d= Correct: 6.
+
+T: Percentage, Ratio and Average
+Q: The price of an article is first raised by 20% and then cut by 10%. What is the net change in the price?
+a) 13% increase
+b) 10% increase
+c) 8% decrease
+d) 8% increase
+ANS: d
+EXP: Take the price as 100. After the rise it is 120. The cut is 10% of 120 = 12, so the price is 108.
+Net change = 8% increase.
+a= Wrong: the working gives 8% increase.
+b= Wrong: the second change is on the new price, so the two cannot be simply subtracted.
+c= Wrong: the direction is wrong.
+d= Correct: 8% increase.
+
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Parents who fill a child's evening with classes mean well. They see an hour of play as an hour in which nothing is learnt. Watch the game more closely. Eight children with one bat must decide who goes first, what counts as out when a wall is in the way, and what to do when the owner of the bat sulks. No adult settles it. By dusk they have argued, bargained, given way and begun again. These are the lessons that offices later spend large sums trying to teach to grown men and women in two-day workshops."
+Which one of the following statements best reflects the crux of the passage?
+a) Offices should replace their workshops with games of cricket.
+b) Adults should watch over children closely while they play outside.
+c) Classes in the evening do not teach children anything of value.
+d) Children learn to deal with others through free play.
+ANS: d
+EXP: The game teaches children to argue, bargain and give way. So free play is itself a kind of learning.
+a= Wrong: the workshop only shows the value of the lesson.
+b= Wrong: the children learn because no adult settles it.
+c= Wrong: the author questions full evenings, not all classes.
+d= Correct: arguing, bargaining and giving way are the lessons named.
+
+Q: Read the following passage and answer the question that follows.
+"Parents who fill a child's evening with classes mean well. They see an hour of play as an hour in which nothing is learnt. Watch the game more closely. Eight children with one bat must decide who goes first, what counts as out when a wall is in the way, and what to do when the owner of the bat sulks. No adult settles it. By dusk they have argued, bargained, given way and begun again. These are the lessons that offices later spend large sums trying to teach to grown men and women in two-day workshops."
+Which one of the following, if true, would most weaken the argument in the passage?
+a) Many children enjoy their evening classes as much as they enjoy games.
+b) In most games today adults make the rules and settle all disputes.
+c) Some children quarrel during a game and go home before it is over.
+d) Workshops in offices have become shorter and cheaper than they once were.
+ANS: b
+EXP: The argument depends on children settling matters among themselves. If adults set the rules and settle every quarrel in most games today, the game no longer teaches that.
+a= Wrong: enjoyment does not show what is learnt.
+b= Correct: then the children get no practice in settling them.
+c= Wrong: quarrels are part of the lesson.
+d= Wrong: their length and cost do not touch the claim.
+
+Q: Read the following passage and answer the question that follows.
+"A phone that stops working after three years is often sound in every part but one. The battery is glued in, the screws need a tool that is not sold, and the repairer in the market is told that opening the case will end the warranty. So a good machine becomes waste for want of a small part. Makers say that sealed phones are thinner and keep out water, and this is true. But the buyer was never asked whether a slightly thicker phone that lasts twice as long would do as well."
+With reference to the passage, the following inferences have been made:
+I. Makers seal phones only in order to sell more of them.
+II. Part of the waste from phones could be avoided by a change in design.
+Which of the inferences given above is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: b
+EXP: Inference I is not valid: the author accepts that sealed phones are thinner and keep out water.
+Inference II is valid: phones are thrown away for want of one small part.
+a= Wrong: I is not valid and II is valid.
+b= Correct: only inference II holds.
+c= Wrong: I is not valid.
+d= Wrong: II is valid.
+
+Q: Read the following passage and answer the question that follows.
+"A phone that stops working after three years is often sound in every part but one. The battery is glued in, the screws need a tool that is not sold, and the repairer in the market is told that opening the case will end the warranty. So a good machine becomes waste for want of a small part. Makers say that sealed phones are thinner and keep out water, and this is true. But the buyer was never asked whether a slightly thicker phone that lasts twice as long would do as well."
+Which one of the following statements best reflects the most logical and practical message conveyed by the passage?
+a) Phones should be made so that they can be repaired, and buyers given that choice.
+b) People should stop buying thin phones and use older models instead.
+c) Phones should be collected and recycled at the shop where they were sold.
+d) Makers should give a longer warranty on batteries than on other parts.
+ANS: a
+EXP: The fault lies in design and rules that stop repair, and the buyer had no say. The practical message is to make repair possible and give the buyer that choice.
+a= Correct: it answers both the sealed design and the question never asked.
+b= Wrong: the author asks for choice, not for a boycott.
+c= Wrong: recycling is not the point; longer use is.
+d= Wrong: warranty length is not discussed.
+
+T: Number System
+Q: How many two-digit numbers become greater by 45 when their digits are interchanged? (Neither digit is zero.)
+a) 1
+b) 2
+c) 3
+d) 4
+ANS: d
+EXP: Interchanging the digits changes the number by 9 × (difference of the digits). So the difference is 45 ÷ 9 = 5, and the unit digit is larger.
+The numbers are 16, 27, 38 and 49: 4 in all.
+a= Wrong: one example is not enough; several numbers fit.
+b= Wrong: the working gives 4.
+c= Wrong: the working gives 4.
+d= Correct: 4.
+
+T: Sequences and Series
+Q: Which letter comes next in the series B, D, G, K, P, …?
+a) W
+b) U
+c) V
+d) T
+ANS: c
+EXP: Use the places of the letters: 2, 4, 7, 11, 16. Here the steps between the letters are 2, 3, 4, 5, 6.
+The next place is 22, which is V.
+a= Wrong: the working gives V.
+b= Wrong: the working gives V.
+c= Correct: V.
+d= Wrong: the working gives V.
+
+T: Algebra and Inequalities
+Q: If 8 ≤ x ≤ 9 and 1 ≤ y ≤ 2, what is the ratio of the greatest value of (x + y) to the least value of (x − y)?
+a) 11 : 8
+b) 3 : 2
+c) 11 : 6
+d) 17 : 6
+ANS: c
+EXP: Greatest (x + y) = 9 + 2 = 11. Least (x − y) = smallest x − largest y = 8 − 2 = 6.
+Ratio = 11 : 6.
+a= Wrong: this uses the greatest value of (x − y).
+b= Wrong: this uses the least value of (x + y).
+c= Correct: 11 : 6.
+d= Wrong: the working gives 11 : 6.
+
+Q: A square has a side of 15 cm. A rectangle has the same perimeter as the square, but its sides are not equal.
+Value-I = the area of the square
+Value-II = the area of the rectangle
+Which one of the following is correct?
+a) Value-I is greater than Value-II.
+b) Value-I is less than Value-II.
+c) Value-I is equal to Value-II.
+d) The two values cannot be compared from the given data.
+ANS: a
+EXP: For the same perimeter, the square has the largest area of all rectangles.
+For example, sides 17 and 13 give 221, which is less than 225.
+a= Correct: Value-I = 225, Value-II = 221.
+b= Wrong: Value-I = 225, Value-II = 221.
+c= Wrong: Value-I = 225, Value-II = 221.
+d= Wrong: Value-I = 225, Value-II = 221.
+
+T: Number System
+Q: How many two-digit numbers have digits that add up to 14?
+a) 2
+b) 4
+c) 5
+d) 6
+ANS: c
+EXP: The numbers run from 59 to 95 in steps of 9: 59, 68, 77, 86 and 95.
+That is 5 numbers.
+a= Wrong: the working gives 5.
+b= Wrong: the working gives 5.
+c= Correct: 5.
+d= Wrong: the working gives 5.
+
+T: Data Sufficiency
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What is the average of the first 15 odd natural numbers?
+Statement I: The first number is 1.
+Statement II: The last number is 29.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question can be answered even without using any of the Statements.
+ANS: d
+EXP: The sum of the first 15 odd numbers is 15² = 225, so the average is 15.
+The question itself fixes the answer: 15. No statement is needed.
+a= Wrong: the question can be answered without the statements.
+b= Wrong: the question can be answered without the statements.
+c= Wrong: the question can be answered without the statements.
+d= Correct: the question can be answered without the statements.
+
+Q: A question is given followed by two Statements I and II. Consider the Question and the Statements and mark the correct option.
+Question: What day of the week is today?
+Statement I: Exactly 3 days ago it was Tuesday.
+Statement II: The day after tomorrow will be Sunday.
+Which one of the following is correct in respect of the above Question and the Statements?
+a) The Question can be answered by using one of the Statements alone, but cannot be answered using the other Statement alone.
+b) The Question can be answered by using either Statement alone.
+c) The Question can be answered by using both the Statements together, but cannot be answered using either Statement alone.
+d) The Question cannot be answered even by using both the Statements together.
+ANS: b
+EXP: Statement I alone fixes the answer: Friday.
+Statement II alone fixes the answer: Friday.
+a= Wrong: I alone is enough, II alone is enough.
+b= Correct: I alone is enough, II alone is enough.
+c= Wrong: I alone is enough, II alone is enough.
+d= Wrong: I alone is enough, II alone is enough.
+
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"To save children from dirty pond water, villages across a river delta were given tube wells, and deaths from stomach disease fell. Years later many people developed sores on their hands. The water, clear and free of germs, carried arsenic from the deep mud. Nobody had tested for it, because nobody had thought to ask. The wells were then tested and painted, green for safe and red for unsafe, and families walked a little farther to a green one. The first project had been right about the danger it knew. It had been too sure that it knew them all."
+Which one of the following statements best reflects the most logical and practical message conveyed by the passage?
+a) Villages should go back to using water from ponds.
+b) Deep wells are more dangerous to health than any other source of water.
+c) Even a successful remedy should be checked for harms nobody expected.
+d) Water that looks clear is always safe for people to drink.
+ANS: c
+EXP: The project solved a known danger and missed an unknown one. The practical lesson is to keep testing a solution after it has been put in place.
+a= Wrong: pond water was causing deaths from stomach disease.
+b= Wrong: the green wells were safe.
+c= Correct: the first project was "too sure that it knew them all".
+d= Wrong: the clear water carried arsenic.
+
+Q: Read the following passage and answer the question that follows.
+"To save children from dirty pond water, villages across a river delta were given tube wells, and deaths from stomach disease fell. Years later many people developed sores on their hands. The water, clear and free of germs, carried arsenic from the deep mud. Nobody had tested for it, because nobody had thought to ask. The wells were then tested and painted, green for safe and red for unsafe, and families walked a little farther to a green one. The first project had been right about the danger it knew. It had been too sure that it knew them all."
+With reference to the passage, the following inferences have been made:
+I. The tube wells did more harm than good to the villages.
+II. Simple information, clearly shown, can change what people do.
+Which of the inferences given above is/are valid?
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: b
+EXP: Inference I is not valid: deaths fell, and the two effects are not weighed against each other.
+Inference II is valid: the red and green paint led families to walk to safe wells.
+a= Wrong: I is not valid and II is valid.
+b= Correct: only inference II holds.
+c= Wrong: I is not valid.
+d= Wrong: II is valid.
+
+T: Logical Reasoning
+Q: P, Q, R, S and T live on five different floors of a building. The lowest floor is floor 1 and the highest is floor 5. R does not live on floor 5. Q lives just above T. Exactly 2 persons live between S and R. R lives above T. Who lives on floor 2?
+a) T
+b) Q
+c) P
+d) R
+ANS: a
+EXP: Only one arrangement fits all the clues. From floor 1 up to floor 5: S, T, Q, R, P.
+So floor 2 has T.
+a= Correct: T.
+b= Wrong: Q lives on floor 3.
+c= Wrong: P lives on floor 5.
+d= Wrong: R lives on floor 4.
+
+Q: A bag has 8 red, 9 blue and 5 green balls. Balls are taken out one by one without looking. What is the smallest number of balls that must be taken out to be sure of getting at least 2 balls of the same colour?
+a) 2
+b) 4
+c) 6
+d) 7
+ANS: b
+EXP: To be sure, plan for the worst luck. The worst case is 1 of each colour: 3 × 1 = 3. One more ball makes 2 of one colour.
+Answer: 4.
+a= Wrong: these could all be of different colours or mixed.
+b= Correct: 4.
+c= Wrong: the working gives 4.
+d= Wrong: the working gives 4.
+
+T: Percentage, Ratio and Average
+Q: In a class, 30 boys scored an average of 54 marks and 20 girls scored an average of 60. What is the average of the whole class?
+a) 56.4
+b) 57
+c) 57.6
+d) 58.4
+ANS: a
+EXP: Total marks = 30 × 54 + 20 × 60 = 1620 + 1200 = 2820.
+Average = 2820 ÷ 50 = 56.4.
+a= Correct: 56.4.
+b= Wrong: the groups are not of equal size, so the two averages cannot simply be averaged.
+c= Wrong: the two averages were given to the wrong groups.
+d= Wrong: the working gives 56.4.
+
+T: Counting and Probability
+Q: There are 10 points in a plane. 4 of them lie on one straight line, and no other three points lie on a line. How many different triangles can be formed by joining these points?
+a) 113
+b) 116
+c) 118
+d) 120
+ANS: b
+EXP: All choices of 3 points: C(10, 3) = 120. The 4 points on a line give no triangle: C(4, 3) = 4.
+Triangles = 120 − 4 = 116.
+a= Wrong: the working gives 116.
+b= Correct: 116.
+c= Wrong: the working gives 116.
+d= Wrong: the 4 points on one line were treated like the others.
+
+T: Number System
+Q: What is the smallest natural number that has exactly 9 factors?
+a) 33
+b) 34
+c) 35
+d) 36
+ANS: d
+EXP: Number of factors = product of (power + 1). The cheapest way to get 9 is 2² × 3² = 36.
+Its factors are 1, 2, 3, 4, 6, 9, 12, 18 and 36.
+a= Wrong: the working gives 36.
+b= Wrong: the working gives 36.
+c= Wrong: the working gives 36.
+d= Correct: 36.
+
+T: Percentage, Ratio and Average
+Q: 28 litres of a mixture contain milk and water in the ratio 5 : 2. How much water must be added to make the ratio 5 : 4?
+a) 8 litres
+b) 10 litres
+c) 12 litres
+d) 16 litres
+ANS: a
+EXP: Milk = 28 × 5/7 = 20 litres; water = 8 litres. The milk does not change.
+New water = 20 × 4/5 = 16 litres. So 16 − 8 = 8 litres must be added.
+a= Correct: 8 litres.
+b= Wrong: the working gives 8 litres.
+c= Wrong: the working gives 8 litres.
+d= Wrong: this is the total water needed, not the water to be added.
+
+T: Number System
+Q: How many times is the digit 8 written when all the numbers from 1 to 300 are written?
+a) 30
+b) 57
+c) 60
+d) 61
+ANS: c
+EXP: In every block of 100 numbers, 8 comes 10 times in the units place and 10 times in the tens place: 20 times.
+There are 3 such blocks, and no number up to 300 has 8 in the hundreds place. So the count is 3 × 20 = 60.
+a= Wrong: only one of the two places (units or tens) was counted.
+b= Wrong: numbers like 88 contain the digit twice.
+c= Correct: 60.
+d= Wrong: the working gives 60.
+
+T: Geometry and Mensuration
+Q: Poles are to be put up along the boundary of a rectangular field 120 m long and 75 m wide, 15 m apart, with one at each corner. How many poles are needed?
+a) 26
+b) 27
+c) 28
+d) 30
+ANS: a
+EXP: Boundary = 2 × (120 + 75) = 390 m.
+Poles on a closed boundary = 390 ÷ 15 = 26.
+a= Correct: 26.
+b= Wrong: on a closed boundary the last pole is the first one, so 1 is not added.
+c= Wrong: the working gives 26.
+d= Wrong: the corner poles were counted twice.

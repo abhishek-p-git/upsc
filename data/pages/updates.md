@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-25 (Six new full-length CSAT papers)
+- CSAT Tests 03 to 08: 480 new questions with full working. Each paper has 80 questions, 26 on 13 short passages and 54 on numeracy, reasoning and data sufficiency. The study plan now gives a full CSAT paper every Saturday until the exam. / CSAT टेस्ट 03 से 08: पूरे हल के साथ 480 नए प्रश्न। हर प्रश्नपत्र में 80 प्रश्न हैं, 13 छोटे परिच्छेदों पर 26, और संख्यात्मक योग्यता, तर्क और आँकड़ों की पर्याप्तता पर 54। अध्ययन योजना में अब परीक्षा तक हर शनिवार एक पूरा CSAT प्रश्नपत्र है।
+
 ### 2026-12-25 (CSAT topic drills)
 - Added ten CSAT topic drills (245 new questions, each with full working): number system, percentages, time and work, algebra, coding and sequences, data sufficiency, logic, clocks and geometry, counting and data. The study plan now gives a drill every Friday and a full CSAT paper every Saturday. / CSAT के दस विषयवार अभ्यास जोड़े गए (245 नए प्रश्न, हर एक का पूरा हल): संख्या पद्धति, प्रतिशत, समय और कार्य, बीजगणित, कूट और अनुक्रम, आँकड़ों की पर्याप्तता, तर्क, घड़ी और ज्यामिति, गणना और आँकड़े। अध्ययन योजना में अब हर शुक्रवार एक अभ्यास और हर शनिवार एक पूरा CSAT प्रश्नपत्र है।
 
