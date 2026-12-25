@@ -1,6 +1,6 @@
 {
- "total": 8063,
- "hindi": 8063,
+ "total": 8143,
+ "hindi": 8143,
  "folders": [
   {
    "folder": "other-questions",
@@ -3530,6 +3530,83 @@
       ]
      ],
      "file": "pyq-papers/pyq-2025-gs1.html"
+    },
+    {
+     "id": "pyq-2026-csat",
+     "title": "UPSC Prelims 2026: CSAT (Paper II)",
+     "title_hi": "UPSC प्रारंभिक परीक्षा 2026: CSAT (प्रश्नपत्र II)",
+     "desc": "The real paper of 24 May 2026, Set A. Answers follow UPSC's provisional key of 27 May 2026, because the final key comes only after the final result. No question was dropped. This paper is qualifying: you need 33%, which is 66 out of 200.",
+     "desc_hi": "24 मई 2026 का असली प्रश्नपत्र, सेट A। उत्तर UPSC की 27 मई 2026 की अनंतिम कुंजी के अनुसार हैं, क्योंकि अंतिम कुंजी अंतिम परिणाम के बाद ही आती है। कोई प्रश्न नहीं हटाया गया। यह प्रश्नपत्र केवल अर्हक है: 33%, यानी 200 में से 66 अंक चाहिए।",
+     "n": 80,
+     "n_hi": 80,
+     "subject": "Previous papers",
+     "topics": [
+      [
+       "Reading Comprehension",
+       23
+      ],
+      [
+       "Number System",
+       11
+      ],
+      [
+       "Logical Reasoning",
+       8
+      ],
+      [
+       "Algebra and Inequalities",
+       6
+      ],
+      [
+       "Communication Skills",
+       6
+      ],
+      [
+       "Data Sufficiency",
+       5
+      ],
+      [
+       "Time, Work and Speed",
+       5
+      ],
+      [
+       "Percentage, Ratio and Average",
+       5
+      ],
+      [
+       "Counting and Probability",
+       2
+      ],
+      [
+       "Geometry and Mensuration",
+       2
+      ],
+      [
+       "Sequences and Series",
+       2
+      ],
+      [
+       "Blood Relations",
+       1
+      ],
+      [
+       "Direction Sense",
+       1
+      ],
+      [
+       "Coding and Decoding",
+       1
+      ],
+      [
+       "Data Interpretation",
+       1
+      ],
+      [
+       "Profit, Loss and Interest",
+       1
+      ]
+     ],
+     "file": "pyq-papers/pyq-2026-csat.html"
     },
     {
      "id": "pyq-2026-gs1",
@@ -9436,7 +9513,7 @@
       "quiz": "detail/economy-ch04.html",
       "qid": "economy-ch04",
       "nq": 15,
-      "m": 15
+      "m": 20
      },
      {
       "n": 5,

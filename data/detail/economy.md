@@ -299,6 +299,7 @@ Fifteen questions. They ask how kinds of banks differ, what a bank's assets are,
 - **Capital Adequacy Ratio** = the bank's own capital ÷ its risk-weighted loans. It absorbs losses. The **RBI** fixes it, using the **Basel** rules (written at the Bank for International Settlements, Switzerland). Basel III asks for 8%, RBI for 9%, or **11.5%** with the extra buffer.
 - **Too big to fail**: State Bank of India, HDFC Bank and ICICI Bank are **domestic systemically important banks** and must keep more capital.
 - **Deposit insurance**: up to **₹5 lakh** for each depositor in each bank, by DICGC, an RBI subsidiary. The **bank** pays the premium.
+- **RBI Ombudsman**: a free way to settle a customer's complaint when the bank has not settled it in 30 days. The **Integrated Ombudsman Scheme, 2026** (from 1 July 2026, in place of the 2021 scheme) covers banks, larger NBFCs, payment firms and credit information companies. It can award up to **₹30 lakh** for a loss, and up to ₹3 lakh for time and harassment.
 
 **When loans go bad**
 

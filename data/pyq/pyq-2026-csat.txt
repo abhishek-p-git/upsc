@@ -1,0 +1,1613 @@
+# id: pyq-2026-csat
+# title: UPSC Prelims 2026: CSAT (Paper II)
+# subject: Previous papers
+# desc: The real paper of 24 May 2026, Set A. Answers follow UPSC's provisional key of 27 May 2026, because the final key comes only after the final result. No question was dropped. This paper is qualifying: you need 33%, which is 66 out of 200.
+# minutes: 120
+# mark: 2.5
+# neg: 0.3333
+# qual: 66.67
+
+S: CSAT
+T: Data Sufficiency
+Q: A Question is given, followed by two Statements. Can the Question be answered with their help?
+Question: X receives three coins of different denominations: 1, 2, 5, 10 and 20. If the total amount received by X is m, does X receive a coin of denomination 5?
+Statement I: m is not a prime number.
+Statement II: The sum of the digits of m is greater than 5.
+a) The Question can be answered using one of these Statements alone, but cannot be answered using the other Statement
+b) The Question can be answered using either Statement alone
+c) The Question can be answered using both the Statements together, but cannot be answered using either Statement alone
+d) The Question cannot be answered even using any of the Statements
+ANS: a
+EXP: There are only ten ways to pick three coins. The totals with a 5 are 8, 16, 17, 26, 27 and 35. The totals without a 5 are 13, 23, 31 and 32.
+Statement I: 8, 16, 26, 27, 32 and 35 are not prime. The total 32 has no 5, but the others have it. So Statement I is not enough.
+Statement II: the digit sums of 13, 23, 31 and 32 are 4, 5, 4 and 5, so none is above 5. All six totals with a 5 have a digit sum above 5. So the answer is a clear "yes".
+Tip: when the cases are few, write all of them down.
+a= Correct: Statement II alone is enough; Statement I alone is not, because of 32.
+b= Wrong: Statement I fails: 32 = 2 + 10 + 20 is not prime and has no 5.
+c= Wrong: there is no need to join them; Statement II is enough by itself.
+d= Wrong: Statement II gives a clear answer.
+
+S: CSAT
+T: Data Sufficiency
+Q: A Question is given, followed by two Statements. Can the Question be answered with their help?
+Question: For two distinct real numbers x and y, which of them is bigger?
+Statement I: x² < y < 1
+Statement II: y < √x < 1
+a) The Question can be answered using one of these Statements alone, but cannot be answered using the other Statement
+b) The Question can be answered using either Statement alone
+c) The Question can be answered using both the Statements together, but cannot be answered using either Statement alone
+d) The Question cannot be answered even using any of the Statements
+ANS: d
+EXP: Take x = 0.5. Then x² = 0.25 and √x is about 0.71.
+Statement I allows any y from 0.25 to 1, so y can be 0.3 (smaller than x) or 0.9 (bigger than x).
+Statement II allows any y below 0.71, so y can be 0.3 or 0.6.
+With both, y lies between 0.25 and 0.71. Both 0.3 and 0.6 still fit, so we cannot say which number is bigger.
+Tip: for a number between 0 and 1, x² < x < √x. The two limits lie on the two sides of x.
+a= Wrong: neither Statement is enough by itself.
+b= Wrong: neither Statement is enough by itself.
+c= Wrong: even together, y can be 0.3 or 0.6 when x = 0.5.
+d= Correct: both Statements together still allow x > y and x < y.
+
+S: CSAT
+T: Data Sufficiency
+Q: A Question is given, followed by two Statements. Can the Question be answered with their help?
+Question: If x and y are integers, then is x even?
+Statement I: x²y² is even.
+Statement II: 1 + x² + y² is odd.
+a) The Question can be answered using one of these Statements alone, but cannot be answered using the other Statement
+b) The Question can be answered using either Statement alone
+c) The Question can be answered using both the Statements together, but cannot be answered using either Statement alone
+d) The Question cannot be answered even using any of the Statements
+ANS: c
+EXP: The square of a number is even only when the number is even.
+Statement I: at least one of x and y is even. It may be y alone, so this is not enough.
+Statement II: x² + y² is even, so x and y are both even or both odd. This is not enough.
+Together: they cannot both be odd, as one of them is even. So both are even, and x is even.
+a= Wrong: x = 1, y = 2 fits Statement I, and x = 1, y = 1 fits Statement II; in both cases x is odd.
+b= Wrong: neither Statement is enough by itself.
+c= Correct: one of them is even, and both are of the same kind, so both are even.
+d= Wrong: the two Statements together give a clear "yes".
+
+S: CSAT
+T: Data Sufficiency
+Q: A Question is given, followed by two Statements. Can the Question be answered with their help?
+Question: X is a collection of certain odd numbers whereas Y is a collection of certain even numbers. T consists of the numbers all of which are either from X or from Y. Is every number of T from Y?
+Statement I: The sum of any two numbers belonging to T is even.
+Statement II: If both p and q are picked from T, then (p − 1)q is even.
+a) The Question can be answered using one of these Statements alone, but cannot be answered using the other Statement
+b) The Question can be answered using either Statement alone
+c) The Question can be answered using both the Statements together, but cannot be answered using either Statement alone
+d) The Question cannot be answered even using any of the Statements
+ANS: d
+EXP: The question asks if all numbers of T are even.
+Statement I: the sum of two numbers is even when both are even or both are odd. So T is all even or all odd.
+Statement II: if p is even and q is odd, then (p − 1)q is odd × odd = odd. So T cannot have both kinds. Again T is all even or all odd.
+Both Statements say the same thing, so joining them does not help.
+Test: T = {1, 3} and T = {2, 4} fit both Statements, but the answers are "no" and "yes".
+a= Wrong: neither Statement can tell all-odd from all-even.
+b= Wrong: neither Statement can tell all-odd from all-even.
+c= Wrong: the two Statements carry the same information.
+d= Correct: {1, 3} and {2, 4} both fit, and the answers differ.
+
+S: CSAT
+T: Data Sufficiency
+Q: A Question is given, followed by two Statements. Can the Question be answered with their help?
+Question: If x, y and z are integers, each greater than 1, then is x a prime number?
+Statement I: xy² = 116
+Statement II: xz = 261
+a) The Question can be answered using one of these Statements alone, but cannot be answered using the other Statement
+b) The Question can be answered using either Statement alone
+c) The Question can be answered using both the Statements together, but cannot be answered using either Statement alone
+d) The Question cannot be answered even using any of the Statements
+ANS: a
+EXP: Break the numbers into prime factors.
+Statement I: 116 = 2² × 29. The only square above 1 that divides it is 4, so y = 2 and x = 29, which is prime. This is enough.
+Statement II: 261 = 3² × 29. So x can be 3, 9, 29 or 87. Of these, 9 and 87 are not prime. This is not enough.
+a= Correct: Statement I gives x = 29; Statement II leaves four values.
+b= Wrong: Statement II allows x = 9, which is not prime.
+c= Wrong: Statement I is enough by itself.
+d= Wrong: Statement I gives a clear "yes".
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"'Kalagram', the cultural village set up at the Maha Kumbh Mela, unfolded as a mosaic of India's diverse regions, each represented by seven meticulously crafted 'Sanskriti Angans'—stepping through the grand portal was like entering another world. These thematic zones, inspired by iconic temples like the Dakshineshwar Kali Temple and the Brahma Mandir, were treasure troves of regional artistry. Bengal's Pattachitra paintings, Assam's bamboo crafts, Tamil Nadu's Thanjavur paintings, and Madhya Pradesh's tribal sculpture—all were showcased in these living galleries where 230 master artisans breathed life into them using age-old techniques, their hands shaping India's ancient history into creations to behold."
+Which of the following conclusions are valid?
+1. Seven Sanskriti Angans, representing different regions of India, had been showcased in Kalagram.
+2. Regional artistry was recognised via the inspiration drawn from iconic temples.
+3. India's ancient history had been crafted by the contemporary craftsmanship of 230 artisans into creations to behold.
+4. Art forms from all regions of India had been showcased in these living galleries.
+Select the answer using the code given below.
+a) 1 and 2 only
+b) 2, 3 and 4
+c) 1, 2 and 4
+d) 1 and 3
+ANS: a
+EXP: Conclusion 1 is valid: the passage speaks of seven Angans for India's diverse regions.
+Conclusion 2 is valid: the zones were inspired by temples and were "treasure troves of regional artistry".
+Conclusion 3 is not valid: the artisans used "age-old techniques", not contemporary craftsmanship.
+Conclusion 4 is not valid: the passage names a few examples and speaks of "diverse regions". It does not say "all regions".
+Tip: watch for one changed word, such as "contemporary" or "all".
+a= Correct: 1 and 2 follow from the passage; 3 and 4 each change it.
+b= Wrong: 3 and 4 are both wrong.
+c= Wrong: "all regions" in 4 goes beyond the passage.
+d= Wrong: 3 replaces "age-old" with "contemporary".
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"'Kalagram', the cultural village set up at the Maha Kumbh Mela, unfolded as a mosaic of India's diverse regions, each represented by seven meticulously crafted 'Sanskriti Angans'—stepping through the grand portal was like entering another world. These thematic zones, inspired by iconic temples like the Dakshineshwar Kali Temple and the Brahma Mandir, were treasure troves of regional artistry. Bengal's Pattachitra paintings, Assam's bamboo crafts, Tamil Nadu's Thanjavur paintings, and Madhya Pradesh's tribal sculpture—all were showcased in these living galleries where 230 master artisans breathed life into them using age-old techniques, their hands shaping India's ancient history into creations to behold."
+Which one of the following statements is not correct?
+a) Paintings from four States of India have been mentioned.
+b) Stepping into Kalagram is likened to stepping into another world.
+c) The Angans have been described as living galleries.
+d) Kalagram is divided into thematic zones, inspired by well-known temples of India.
+ANS: a
+EXP: Four States are named, but only two of them for paintings: Pattachitra of Bengal and Thanjavur of Tamil Nadu. Assam is named for bamboo crafts and Madhya Pradesh for tribal sculpture.
+Tip: the question asks for the statement that is not correct, so three of the options will match the passage.
+a= Correct: only two kinds of paintings are named; this is the incorrect statement asked for.
+b= Wrong: the passage says so: "like entering another world".
+c= Wrong: the passage calls them "these living galleries".
+d= Wrong: the passage says that the thematic zones were inspired by iconic temples.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: The weight of X, in kg, is denoted by X. The weights of A, B, C, D, P, Q, R and S are measured. Given:
+A + B + C + D = 17
+A + C = 6
+P + Q + S + D = 15
+P + Q + R + B = 17
+P = R and Q = S
+Which one of the following statements is correct?
+a) B and D together weigh less than the total weight of P and Q.
+b) P and Q together weigh more than the total weight of A and C.
+c) P weighs more than Q.
+d) Q weighs more than P.
+ANS: b
+EXP: From the first two lines, B + D = 17 − 6 = 11.
+Put S = Q and R = P in the next two: P + 2Q + D = 15 and 2P + Q + B = 17.
+Add them: 3P + 3Q + (B + D) = 32. So 3(P + Q) = 21 and P + Q = 7.
+Now compare: P + Q = 7 is more than A + C = 6.
+Subtracting the two gives only P − Q + B − D = 2, so P and Q cannot be compared.
+a= Wrong: B + D = 11, which is more than P + Q = 7.
+b= Correct: P + Q = 7 and A + C = 6.
+c= Wrong: the data do not fix which of P and Q is heavier.
+d= Wrong: the data do not fix which of P and Q is heavier.
+
+S: CSAT
+T: Counting and Probability
+Q: How many words can one form by shuffling the letters of the word QUEUE, if Q is always followed by U? The words thus formed need not necessarily have any meaning.
+a) 6
+b) 8
+c) 10
+d) 12
+ANS: d
+EXP: Tie Q and U together as one block "QU". Now there are four things to arrange: QU, E, U, E.
+E comes twice, so the number of words = 4!/2! = 24/2 = 12.
+Tip: "always followed by" means one fixed block in one fixed order.
+a= Wrong: 4!/2! is 12, not 6.
+b= Wrong: 4!/2! is 12, not 8.
+c= Wrong: 4!/2! is 12, not 10.
+d= Correct: four things with two E's alike give 12 words.
+
+S: CSAT
+T: Number System
+Q: X, Y and Z jump forward 4′, 6′ and 5′, respectively. At 8 AM, they all land on mark 199′. How many times will they all land on the same mark (need not be at the same moment) between mark 195′ and 1000′, if all of them cross mark 1000′ by 9 AM?
+a) 11
+b) 12
+c) 13
+d) 14
+ANS: d
+EXP: After 199′, the marks they share come after every LCM of 4, 6 and 5, which is 60.
+The shared marks are 199, 259, 319 and so on, up to 1000.
+1000 − 199 = 801, and 801 ÷ 60 = 13 and something left. So there are 13 marks after 199, the last being 979.
+The mark 199′ itself is also between 195′ and 1000′. Total = 13 + 1 = 14.
+Tip: the range starts at 195 and not at 199, so that the first landing is counted.
+a= Wrong: there are 14 shared marks from 199 to 979.
+b= Wrong: there are 14 shared marks from 199 to 979.
+c= Wrong: this leaves out the first mark, 199′.
+d= Correct: 13 marks after 199′, and 199′ itself.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Sport is not just about winning medals or getting jobs through a sports quota. Today's generation is struggling with issues like depression and anxiety. Parents often say that their children are inactive and rarely leave the house. Sport can help tackle these problems. From sport you can learn time management, fitness, teamwork, coordination, and so much more. We need to develop a culture in which sport is seen as a way of life—a path to building a healthier, happier society."
+Which of the following conclusions are valid?
+1. Sport is more than just games; it is a way of life.
+2. Sport can help mitigate the problems of seclusion among the young.
+3. Earning laurels in sport can help one secure a job on the basis of an assigned quota.
+4. Standard corporate sector skills cannot be learnt through sport.
+Select the answer using the code given below.
+a) 1 and 3 only
+b) 2 and 4 only
+c) 1, 2 and 4
+d) 1, 2 and 3
+ANS: d
+EXP: Conclusion 1 is valid: the author wants sport to be "seen as a way of life".
+Conclusion 2 is valid: children "rarely leave the house", and sport can help with this.
+Conclusion 3 is valid: the first line speaks of jobs through a sports quota.
+Conclusion 4 is not valid: sport teaches time management, teamwork and coordination, which offices also need.
+a= Wrong: 2 is also valid.
+b= Wrong: 4 goes against the passage.
+c= Wrong: 4 goes against the passage, and 3 is left out.
+d= Correct: all three follow from the passage.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Sport is not just about winning medals or getting jobs through a sports quota. Today's generation is struggling with issues like depression and anxiety. Parents often say that their children are inactive and rarely leave the house. Sport can help tackle these problems. From sport you can learn time management, fitness, teamwork, coordination, and so much more. We need to develop a culture in which sport is seen as a way of life—a path to building a healthier, happier society."
+Which of the following statements is/are correct?
+1. Parents are not encouraging enough when it comes to children playing sport.
+2. Participation in sporting activities can help develop life skills.
+3. Sport as a way of life can help evolve the very nature of society itself.
+Select the answer using the code given below.
+a) 1 and 3
+b) 2 and 3
+c) 2 only
+d) 3 only
+ANS: b
+EXP: Statement 1 is not correct: parents say that their children are inactive. The passage does not say that parents fail to encourage them.
+Statement 2 is correct: time management, teamwork and coordination are life skills.
+Statement 3 is correct: the last line links a culture of sport with "a healthier, happier society".
+a= Wrong: 1 blames parents, which the passage does not do.
+b= Correct: life skills and a better society are both in the passage.
+c= Wrong: 3 is also correct.
+d= Wrong: 2 is also correct.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: A toy T jumps forward or backward. In each forward jump, it moves 5′ forward whereas in each backward jump, it moves 2′ backward. If in 31 jumps, T moves exactly 15′ forward, then what is the difference of the number of forward and backward jumps?
+a) 6
+b) 7
+c) 8
+d) 9
+ANS: d
+EXP: Let there be f forward and b backward jumps. Then f + b = 31 and 5f − 2b = 15.
+Double the first: 2f + 2b = 62. Add the second: 7f = 77, so f = 11 and b = 20.
+Difference = 20 − 11 = 9.
+Check: 5 × 11 − 2 × 20 = 55 − 40 = 15.
+a= Wrong: f = 11 and b = 20 differ by 9.
+b= Wrong: f = 11 and b = 20 differ by 9.
+c= Wrong: f = 11 and b = 20 differ by 9.
+d= Correct: 20 backward and 11 forward jumps.
+
+S: CSAT
+T: Logical Reasoning
+Q: Eight persons P, Q, R, S, T, U, V and W sit around a round table in eight different seats placed with equal distance between any two consecutive seats. Both P and R are adjacent to Q. Both T and R are adjacent to S. Both U and W are adjacent to V. S and W are on opposite chairs. If while going in the clockwise direction around the table from P, one meets R before T, then how many persons shall Q cross while moving in the clockwise direction around the table before meeting W?
+a) 5
+b) 4
+c) 2
+d) 1
+ANS: a
+EXP: Q sits between P and R, and S sits between R and T. Going clockwise from P, R comes before T, so the order is P, Q, R, S, T.
+Three seats are left for U, V and W, with V in the middle.
+S is on seat 4. The opposite seat is 4 + 4 = 8, so W is on seat 8. Then V is on 7 and U on 6.
+The full order is P, Q, R, S, T, U, V, W. From Q to W, one crosses R, S, T, U and V, which is 5 persons.
+a= Correct: R, S, T, U and V are crossed.
+b= Wrong: five persons sit between Q and W on this side.
+c= Wrong: five persons sit between Q and W on this side.
+d= Wrong: only P sits between them, but that is in the anticlockwise direction.
+
+S: CSAT
+T: Geometry and Mensuration
+Q: The top of a table is rectangular and its dimensions are 6′ × 10′. Two rectangular portions of the table top are painted in blue colour; both these portions have dimensions 2.5′ × 8′ and each of them has exactly two sides common with two edges of the table top. If the table is fixed to the ground and the remaining portion of the table top is painted in white, how many different patterns are possible when observed from above?
+a) 2
+b) 4
+c) 6
+d) 8
+ANS: b
+EXP: The side of 8′ cannot lie along the 6′ edge, so it lies along the 10′ edge.
+A strip that shares exactly two sides with the edges must sit in a corner.
+Two strips cannot be on the same long edge, as 8 + 8 = 16 is more than 10. So one strip is on each long edge; 2.5 + 2.5 = 5 is less than 6, so they fit.
+On each long edge, the strip can be at the left end or at the right end. Total = 2 × 2 = 4.
+The table is fixed, so turning it round does not make two patterns the same.
+a= Wrong: each strip has two places, so the total is 2 × 2.
+b= Correct: two choices for each of the two strips.
+c= Wrong: each strip has two places, so the total is 2 × 2.
+d= Wrong: the strips are alike, so changing one for the other gives nothing new.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"How is deflation done? Most countries use a method called 'double deflation', where input and output prices are deflated separately. Consider a manufacturer importing oil for use in production. If oil prices fall, output prices do not and quantities remain the same, real value added should not change. But if the same deflator is used for inputs and outputs, as in India, it would look as if the manufacturer had become more productive."
+Which of the following statements is/are correct?
+1. Real value should not change in the instance of static output cost and unchanged quantities against falling oil prices.
+2. Deflators are to be used separately for inputs and outputs, and this is a practice universally adopted by all economies.
+Select the answer using the code given below.
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: d
+EXP: Statement 2 is clearly not correct: "most countries" do this, and India uses the same deflator for both.
+Statement 1 is close to the passage but changes its terms. The passage says that real value added should not change when output prices do not fall. The statement speaks of "real value" and "output cost". UPSC's provisional key treats this as not correct.
+Tip: this is a close call. When a statement looks almost the same as the passage, check each key term.
+a= Wrong: UPSC does not accept 1: it swaps "real value added" for "real value" and "prices" for "cost".
+b= Wrong: India is an exception, so the practice is not universal.
+c= Wrong: 2 is clearly against the passage.
+d= Correct: 1 changes the terms of the passage and 2 is too broad.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"How is deflation done? Most countries use a method called 'double deflation', where input and output prices are deflated separately. Consider a manufacturer importing oil for use in production. If oil prices fall, output prices do not and quantities remain the same, real value added should not change. But if the same deflator is used for inputs and outputs, as in India, it would look as if the manufacturer had become more productive."
+Which of the following assumptions is/are valid?
+1. Deflation strategies can be used to make manufacturers appear to be doing better than they actually are.
+2. When input and output prices are both deflated against a single input price, it is referred to as 'double deflation'.
+Select the answer using the code given below.
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: a
+EXP: Assumption 1 is valid: with one deflator for both, "it would look as if the manufacturer had become more productive".
+Assumption 2 is not valid: in double deflation, input and output prices are deflated separately.
+a= Correct: the last line of the passage supports 1.
+b= Wrong: 2 gives a wrong meaning of double deflation.
+c= Wrong: 2 gives a wrong meaning of double deflation.
+d= Wrong: 1 follows from the last line.
+
+S: CSAT
+T: Sequences and Series
+Q: A pattern formed by two characters a and b is repeated more than once in the following string:
+× b × a × a × × a × a × b a b
+What is × × in the 7th and 8th positions from the left in the above string?
+a) aa
+b) ab
+c) ba
+d) bb
+ANS: d
+EXP: The string has 15 places, so the pattern can have 3 or 5 letters.
+With 3 letters, places 2 and 11 must be the same, but they are b and a. So the pattern has 5 letters.
+Cut the string in three: × b × a × | a × × a × | a × b a b.
+Join what is known: place 1 is a, place 2 is b, place 3 is b, place 4 is a, place 5 is b. The pattern is abbab.
+The 7th and 8th places are places 2 and 3 of the second part: b and b.
+a= Wrong: the 7th place matches the 2nd, which is b.
+b= Wrong: the 7th place matches the 2nd, which is b.
+c= Wrong: the 8th place matches the 13th, which is b.
+d= Correct: the pattern is abbab, repeated three times.
+
+S: CSAT
+T: Number System
+Q: If 10^m × 1000 × n = 75²⁵ × 25³² × 32⁷⁵, where n is not divisible by 10, then the value of m is
+a) 101
+b) 111
+c) 121
+d) 131
+ANS: b
+EXP: Each zero at the end needs one 2 and one 5.
+Fives: 75 = 3 × 5², so 75²⁵ has 50 fives. 25³² has 64 fives. Total = 114.
+Twos: 32 = 2⁵, so 32⁷⁵ has 375 twos. There are more than enough.
+So the number ends in 114 zeros. On the left side there are m + 3 zeros, so m = 114 − 3 = 111.
+a= Wrong: the number has 114 zeros, so m = 111.
+b= Correct: 114 zeros, less the 3 zeros of 1000.
+c= Wrong: the number has 114 zeros, so m = 111.
+d= Wrong: the number has 114 zeros, so m = 111.
+
+S: CSAT
+T: Time, Work and Speed
+Q: The speed of a train T is 100 km per hour and the speed of a person P is 4 km per hour. T crosses P in 15 seconds, if P travels along the direction of motion of T. If P travels along the opposite direction of T, then in how much time does T cross P, in seconds, approximately?
+a) 13.51
+b) 13.65
+c) 13.85
+d) 14.05
+ANS: c
+EXP: The length of the train is the same in both cases, so relative speed × time is the same.
+Same direction: 100 − 4 = 96 km per hour. Opposite direction: 100 + 4 = 104 km per hour.
+Time = 15 × 96 / 104 = 13.85 seconds, nearly.
+There is no need to change the units, as they cancel out.
+a= Wrong: 15 × 96 / 104 is about 13.85.
+b= Wrong: 15 × 96 / 104 is about 13.85.
+c= Correct: time falls in the ratio 96 : 104.
+d= Wrong: 15 × 96 / 104 is about 13.85.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: For 1/3 < x < y < 2, which of the following statements is/are always correct?
+I. x + 1/x < y + 1/y
+II. √(1 + y²)/y < √(1 + x²)/x
+Select the answer using the code given below.
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: b
+EXP: Statement I: try x = 1/2 and y = 1. Then x + 1/x = 2.5 and y + 1/y = 2. So it is not always correct.
+Statement II: √(1 + y²)/y is the same as √(1 + 1/y²). As y is bigger than x, 1/y² is smaller than 1/x². So the left side is always smaller.
+Tip: for "always correct", one example is enough to reject, but a proof is needed to accept.
+a= Wrong: x = 1/2 and y = 1 break Statement I.
+b= Correct: √(1 + 1/y²) gets smaller as y gets bigger.
+c= Wrong: Statement I fails for x = 1/2 and y = 1.
+d= Wrong: Statement II is always correct.
+
+S: CSAT
+T: Number System
+Q: What is the minimum number of times one needs to measure to get 298 litres of water from a tank, if the measuring cylinders have capacities 1 litre, 6 litres, 25 litres and 100 litres?
+a) 4
+b) 5
+c) 9
+d) 13
+ANS: b
+EXP: Water can also be measured out and put back.
+Take 100 litres three times to get 300 litres. Then take away 1 litre two times. That makes 298 litres in 3 + 2 = 5 measures.
+If one only adds, it takes 2 × 100 + 3 × 25 + 3 × 6 + 5 × 1, which is 13 measures.
+Four measures are not enough: no way of adding and taking away four of these gives 298.
+a= Wrong: no four measures give 298.
+b= Correct: three times 100 litres, less two times 1 litre.
+c= Wrong: five measures are enough.
+d= Wrong: this is the count if one only adds and never takes away.
+
+S: CSAT
+T: Counting and Probability
+Q: There are four types of weights, namely 1 kg, 2 kg, 5 kg and 10 kg. What is the maximum number of different ways one can measure 20 kg, if at least eight but not more than eleven weights of 1 kg are to be used while measuring?
+a) 7
+b) 8
+c) 9
+d) 10
+ANS: b
+EXP: Fix the number of 1 kg weights and make the rest from 2, 5 and 10.
+With 8 of them, 12 kg are left: 10 + 2, or 5 + 5 + 2, or six 2s. That is 3 ways.
+With 9 of them, 11 kg are left: 5 + three 2s. That is 1 way.
+With 10 of them, 10 kg are left: 10, or 5 + 5, or five 2s. That is 3 ways.
+With 11 of them, 9 kg are left: 5 + 2 + 2. That is 1 way.
+Total = 3 + 1 + 3 + 1 = 8.
+a= Wrong: the four cases give 3 + 1 + 3 + 1 = 8.
+b= Correct: the four cases give 3, 1, 3 and 1 ways.
+c= Wrong: the four cases give 3 + 1 + 3 + 1 = 8.
+d= Wrong: the four cases give 3 + 1 + 3 + 1 = 8.
+
+S: CSAT
+T: Geometry and Mensuration
+Q: A cut on a solid object divides the object into two parts where the new surfaces thus produced are plane. On the other hand, one single cut can be used to cut more than one object at a time. In an experiment, the total number of pieces produced by applying n cuts is denoted by xₙ. The experiment is performed on a solid cube where pieces remain unmoved after each cut. In this experiment, if after the third cut, the pieces are identical, then which of the following is not a possible value for x₄?
+a) 16
+b) 12
+c) 8
+d) 5
+ANS: a
+EXP: After three cuts, identical pieces can be 4 (three parallel cuts), 6 (two parallel and one across) or 8 (one in each of three directions).
+Fourth cut: 4 slabs with one more parallel cut give 5. Four slabs cut across give 8. Six pieces cut in the third direction give 12.
+To get 16, the fourth cut must pass through all 8 pieces. One flat cut cannot do this: four flat cuts can make at most 15 pieces of a solid.
+a= Correct: four flat cuts make at most 15 pieces.
+b= Wrong: 3 × 2 × 2 = 12 is possible.
+c= Wrong: 4 × 2 = 8 is possible.
+d= Wrong: four parallel cuts give 5 slabs.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: The class average x in a test increases by 4 when the score of a student is rectified, whose corrected score is 100 instead of 0. Later, the score of another student was found to have been recorded as 81 in place of 56. If there are no other corrections and the final corrected average is y, then y − x is
+a) 2
+b) 3
+c) 5
+d) 6
+ANS: b
+EXP: The total goes up by 100 and the average by 4. So the number of students = 100/4 = 25.
+In the second correction, the total falls by 81 − 56 = 25, so the average falls by 25/25 = 1.
+y − x = 4 − 1 = 3.
+a= Wrong: the change is +4 and then −1.
+b= Correct: up by 4 and down by 1.
+c= Wrong: the second correction lowers the average.
+d= Wrong: the second correction lowers the average by 1.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"When SARS-CoV-2 was first detected in 2019, it was a truly novel virus for the world. At that time, no one in the world had been exposed to SARS-CoV-2 or had specific immunity against it. In contrast, people across the world have been exposed to HMPV for decades and the virus is well-studied. HMPV and SARS-CoV-2 belong to two very different virus families with fundamentally different characteristics and epidemiology, with strong seasonality seen in HMPV, unlike SARS-CoV-2. Both viruses cause different severity of symptoms, particularly over the long term, and the affected population segments do not fully overlap. In general, HMPV causes milder illness with deaths being very rare and with no long-term post-viral symptoms."
+Which of the following conclusions is/are valid?
+1. Though SARS-CoV-2 and HMPV are similar viruses with somewhat different epidemiology, the former became a pandemic because it was novel and people had not been exposed to it in the past.
+2. The two viruses have fundamentally different impacts on human populations and should not therefore be dealt with in a similar manner.
+Select the answer using the code given below.
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: b
+EXP: Conclusion 1 is not valid: the passage calls them "two very different virus families", not similar viruses, and their epidemiology is "fundamentally" different, not somewhat.
+Conclusion 2 is valid: the two differ in how severe they are, in long-term effects and in the people they affect. So one method will not suit both.
+a= Wrong: "similar viruses" goes against the passage.
+b= Correct: the differences in effect support a different approach.
+c= Wrong: 1 is wrong in calling the viruses similar.
+d= Wrong: 2 follows from the differences listed.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"When SARS-CoV-2 was first detected in 2019, it was a truly novel virus for the world. At that time, no one in the world had been exposed to SARS-CoV-2 or had specific immunity against it. In contrast, people across the world have been exposed to HMPV for decades and the virus is well-studied. HMPV and SARS-CoV-2 belong to two very different virus families with fundamentally different characteristics and epidemiology, with strong seasonality seen in HMPV, unlike SARS-CoV-2. Both viruses cause different severity of symptoms, particularly over the long term, and the affected population segments do not fully overlap. In general, HMPV causes milder illness with deaths being very rare and with no long-term post-viral symptoms."
+Which of the following reflect the intent of the writer in the above passage?
+1. To evolve methodologies for objective analysis of the two viruses
+2. To establish the epidemiological similarities and differences between the two viruses
+3. To offer a better understanding of the remedies of HMPV when analysed in conjunction with SARS-CoV-2
+Select the answer using the code given below.
+a) 1 and 2
+b) 2 and 3
+c) 1 and 3
+d) None of the above
+ANS: d
+EXP: Point 1 is not the intent: no method of analysis is given.
+Point 3 is not the intent: no remedy is discussed.
+Point 2 is nearer, but the writer only shows how the two viruses differ, and similarities are not set out. Also, no option has 2 alone.
+Every pair in (a), (b) and (c) has 1 or 3, so all three fall.
+Tip: reject the surely wrong points first. Here, that alone gives the answer.
+a= Wrong: 1 is not discussed in the passage.
+b= Wrong: 3 is not discussed in the passage.
+c= Wrong: neither 1 nor 3 is discussed.
+d= Correct: each of the pairs offered has a wrong point.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"When SARS-CoV-2 was first detected in 2019, it was a truly novel virus for the world. At that time, no one in the world had been exposed to SARS-CoV-2 or had specific immunity against it. In contrast, people across the world have been exposed to HMPV for decades and the virus is well-studied. HMPV and SARS-CoV-2 belong to two very different virus families with fundamentally different characteristics and epidemiology, with strong seasonality seen in HMPV, unlike SARS-CoV-2. Both viruses cause different severity of symptoms, particularly over the long term, and the affected population segments do not fully overlap. In general, HMPV causes milder illness with deaths being very rare and with no long-term post-viral symptoms."
+Which of the following statements reflect the logical and rational inferences that can be drawn from the passage?
+1. HMPV has, historically, had longer documentation of studies when compared with SARS-CoV-2.
+2. The two viruses are different from each other and this results in markedly different outcomes amongst those affected.
+3. Long-term impacts of the two viruses are dissimilar and this is an important differentiator between them.
+4. One of the common factors between the two viruses is seasonal specificity.
+Select the answer using the code given below.
+a) 1 and 2 only
+b) 1, 2 and 3
+c) 3 and 4
+d) 1 and 3 only
+ANS: b
+EXP: Statement 1 is correct: HMPV has been around "for decades" and is "well-studied", while SARS-CoV-2 was found only in 2019.
+Statement 2 is correct: HMPV is milder and deaths are very rare.
+Statement 3 is correct: symptoms differ "particularly over the long term".
+Statement 4 is not correct: strong seasonality is seen in HMPV, "unlike SARS-CoV-2".
+a= Wrong: 3 is also correct.
+b= Correct: all three follow from the passage; 4 goes against it.
+c= Wrong: 4 goes against the passage.
+d= Wrong: 2 is also correct.
+
+S: CSAT
+T: Number System
+Q: Three variables x, y and z take values 2, 3, 4 or 5 such that their values are always distinct. If M and N denote the largest possible value and the smallest possible value, respectively, for the expression {(x × y) + z}; then M − N is
+a) 11
+b) 12
+c) 13
+d) 14
+ANS: c
+EXP: The product matters most. For the largest value, multiply the two biggest: 5 × 4 + 3 = 23.
+For the smallest value, multiply the two smallest: 2 × 3 + 4 = 10.
+M − N = 23 − 10 = 13.
+Note that z must be different, so it is 3 in the first case and 4 in the second.
+a= Wrong: M = 23 and N = 10.
+b= Wrong: M = 23 and N = 10.
+c= Correct: 23 − 10 = 13.
+d= Wrong: M = 23 and N = 10.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: Suppose x, y and z are variables taking positive real numbers as their possible values. It is given that y is directly proportional to x² and x is inversely proportional to z. For z = 7/25, the values of x and y are 5 and 50, respectively. If y = 98, what is z equal to?
+a) 1/7
+b) 1/5
+c) 5/7
+d) 1
+ANS: b
+EXP: y = k × x². From 50 = k × 25, k = 2.
+For y = 98: x² = 49, so x = 7.
+x × z is fixed: 5 × 7/25 = 7/5. So z = (7/5) ÷ 7 = 1/5.
+a= Wrong: z = (7/5) ÷ 7 = 1/5.
+b= Correct: x = 7 and x × z = 7/5.
+c= Wrong: z = (7/5) ÷ 7 = 1/5.
+d= Wrong: z = (7/5) ÷ 7 = 1/5.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"India is starting to deploy AI for critical use cases such as weather forecasting, pest detection and control, and crop yield optimisation. However, penetration is limited to a small subset of tech-savvy farmers. In the US and in Europe, generative AI tools have started offering precision farming at scale, integrating large datasets to provide real-time agronomic insights. For at-scale integration and accessibility of AI tools in India, it would be helpful to develop Indian languages-based AI tools for smallholder farmers, partner with AgTechs to create affordable AI solutions, and disseminate AI-based advisory services through government programmes."
+Which of the following assumptions is/are valid?
+1. Agricultural productivity has marched ahead in the West because of the economies of scale facilitated by the adoption of AI tools.
+2. Affordable AI tools rendered available in local languages can help AI-based solutions reach more and more small farmers.
+3. Though penetration is as yet low, critical application areas deploying AI tools are already in use in India.
+Select the answer using the code given below.
+a) 1, 2 and 3
+b) 2 only
+c) 1 and 3 only
+d) 2 and 3 only
+ANS: d
+EXP: Assumption 1 is not valid: the tools "have started offering" precision farming at scale. Nothing is said about higher productivity because of them.
+Assumption 2 is valid: the advice to make cheap tools in Indian languages rests on it.
+Assumption 3 is valid: India is starting to use AI for weather, pests and crop yield, though only a few farmers use it.
+a= Wrong: 1 goes beyond the passage.
+b= Wrong: 3 is also valid.
+c= Wrong: 1 goes beyond the passage, and 2 is left out.
+d= Correct: both rest on what the passage says about India.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"India is starting to deploy AI for critical use cases such as weather forecasting, pest detection and control, and crop yield optimisation. However, penetration is limited to a small subset of tech-savvy farmers. In the US and in Europe, generative AI tools have started offering precision farming at scale, integrating large datasets to provide real-time agronomic insights. For at-scale integration and accessibility of AI tools in India, it would be helpful to develop Indian languages-based AI tools for smallholder farmers, partner with AgTechs to create affordable AI solutions, and disseminate AI-based advisory services through government programmes."
+Which of the following statements is/are not correct?
+1. Tech-savvy farmers will drive the AgTech companies of the future.
+2. The development of advisory services by the government programmes for the use of AI tools in agriculture would be helpful.
+3. In the US and Europe, AI tools have replaced traditional agricultural practices.
+4. The integration of large datasets for use in real-time agronomic analysis is already a reality.
+Select the answer using the code given below.
+a) 1 and 3 only
+b) 1, 3 and 4
+c) 2 and 4
+d) 3 only
+ANS: a
+EXP: We need the statements that are not correct.
+Statement 1 is not correct: tech-savvy farmers are named only as the few who use AI now.
+Statement 2 is correct: the last line says so.
+Statement 3 is not correct: the tools "have started offering" precision farming. They have not replaced old practices.
+Statement 4 is correct: this is already done in the US and Europe.
+a= Correct: 1 and 3 have no support in the passage.
+b= Wrong: 4 is correct as per the passage, so it does not belong here.
+c= Wrong: 2 and 4 are both correct as per the passage.
+d= Wrong: 1 also has no support.
+
+S: CSAT
+T: Logical Reasoning
+Q: P, Q, R, S and T are ranked 1 to 5 (not necessarily in that order). The rank of P is 4, the rank of Q is not 5, the rank of R is 1, the rank of S is not 2, the rank of T is not 3. Then which of the following is/are correct?
+I. If the rank of S is 3, then that of T is 2.
+II. If the rank of Q is 3, then that of T is 5.
+Select the answer using the code given below.
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: d
+EXP: P is 4 and R is 1. Ranks 2, 3 and 5 are left for Q, S and T.
+Q can be 2 or 3. S can be 3 or 5. T can be 2 or 5.
+If S is 3, Q must be 2, so T is 5 and not 2. Statement I is not correct.
+If Q is 3, S must be 5, so T is 2 and not 5. Statement II is not correct.
+a= Wrong: if S is 3, T is 5.
+b= Wrong: if Q is 3, T is 2.
+c= Wrong: both statements give T the wrong rank.
+d= Correct: T is 5 in the first case and 2 in the second.
+
+S: CSAT
+T: Logical Reasoning
+Q: Two identical straight rods are painted in five distinct colours so that each of them gets divided into five equal parts along the length. In one of them, the portions are marked P1, P2, P3, P4 and P5 (not necessarily in that order) whereas in the other, they are marked Q1, Q2, Q3, Q4 and Q5 (not necessarily in that order). When the rods are kept parallel to each other side by side, P1 and Q3 match, P4 matches Q1 or Q2, and Q4 matches P3 or P5. If Q3 and Q5 are adjacent, which of the following is/are possible?
+I. Q3 is marked at the middle portion of the straight rod.
+II. P2 is marked at one of the extreme portions of the straight rod.
+Select the answer using the code given below.
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: c
+EXP: The question asks what is possible, so one example that fits is enough.
+Take the second rod in this order: Q1, Q5, Q3, Q4, Q2.
+Take the first rod in this order: P2, P5, P1, P3, P4.
+Check: P1 is beside Q3. P4 is beside Q2. Q4 is beside P3. Q3 and Q5 are next to each other. All conditions hold.
+Here Q3 is in the middle and P2 is at one end. So both are possible.
+Tip: for "possible", try to build one case. For "must be", look for a case that breaks it.
+a= Wrong: P2 can also be at an end, as the example shows.
+b= Wrong: Q3 can also be in the middle, as the example shows.
+c= Correct: one arrangement shows both at the same time.
+d= Wrong: the example shows that both are possible.
+
+S: CSAT
+T: Logical Reasoning
+Q: Seven persons A, B, C, D, E, F and G travel by three cars X, Y, Z. A and another two of them travel by X. Only E travels with G. C travels by Z, but B does not travel by Y. Besides, A and B do not travel by the same car. Then which of the following are correct?
+I. No one travels alone.
+II. Only D travels with F.
+III. Only C travels with B.
+Select the answer using the code given below.
+a) I and II only
+b) I and III only
+c) II and III only
+d) All the three
+ANS: b
+EXP: E and G are together with no one else. C is in Z, so E and G cannot be in Z. Car X has three persons, so they cannot be in X. So E and G are in Y.
+B is not in Y and not in X (as A is there). So B is in Z with C.
+D and F are left, and X needs two more. So X has A, D and F.
+Statement I is correct: the cars have 3, 2 and 2 persons.
+Statement II is not correct: A also travels with F.
+Statement III is correct: only B and C are in Z.
+a= Wrong: II is wrong, as A is also in the car with D and F.
+b= Correct: the cars are X: A, D, F; Y: E, G; Z: B, C.
+c= Wrong: II is wrong, as A is also in the car with D and F.
+d= Wrong: II is wrong, as A is also in the car with D and F.
+
+S: CSAT
+T: Logical Reasoning
+Q: There are four statements X, Y, Z and W. Their relations are as follows:
+If X is incorrect, then so is Z; if Y is incorrect, then W is correct; if W is correct, then X is incorrect.
+Which of the following is/are correct?
+I. If X is correct, then so is Y.
+II. If Z is correct, then it is not necessary that Y is correct.
+Select the answer using the code given below.
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: a
+EXP: Turn each rule round. "If X is incorrect, Z is incorrect" also means "if Z is correct, X is correct".
+Join the other two: if Y is incorrect, W is correct, and so X is incorrect. Turned round: if X is correct, Y is correct. So Statement I is correct.
+If Z is correct, X is correct, and so Y is correct. So Y is necessary, and Statement II is not correct.
+Tip: "if A then B" is the same as "if not B then not A".
+a= Correct: X correct leads to Y correct, but II is wrong.
+b= Wrong: Z correct makes Y correct for sure.
+c= Wrong: Z correct makes Y correct for sure, so II is wrong.
+d= Wrong: Statement I follows from the last two rules.
+
+S: CSAT
+T: Time, Work and Speed
+Q: X and Y are two runners who run for the same duration of time on the same circular track. They started running at the same time in the same direction with uniform speeds. When X completed 7 rounds, Y did exactly 5. After completing 5 rounds, Y changed his direction and started running in the opposite direction with speed which is double of his earlier speed. On the other hand, X continued to run with the same speed. They stopped running when X completed exactly 21 rounds. How many times did X and Y meet after they had started and before they finally stopped?
+a) 35
+b) 34
+c) 31
+d) 29
+ANS: a
+EXP: Same direction: X gains 7 − 5 = 2 full rounds on Y, so they meet 2 times. The second meeting is at the starting point, when Y turns back.
+Opposite directions: X runs 14 more rounds. In this time Y, at double speed, runs 20 rounds. Together they cover 14 + 20 = 34 rounds, so they meet 34 times.
+The last of these meetings is at the very moment they stop, so it is not "before they finally stopped".
+Total = 2 + 34 − 1 = 35.
+Tip: same direction, subtract the rounds; opposite directions, add them.
+a= Correct: 2 + 34, less the one at the moment of stopping.
+b= Wrong: this leaves out one meeting from the first part.
+c= Wrong: the total is 2 + 34 − 1 = 35.
+d= Wrong: the total is 2 + 34 − 1 = 35.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: In an objective type question paper, 5 marks are awarded for a correct answer and 2 marks are deducted for a wrong answer. A student attempted all the questions and got a score of 69. Had he been awarded 4 marks for a correct answer and 1 mark deducted for a wrong answer, he would have scored 84. How many questions were there in the question paper?
+a) 99
+b) 81
+c) 84
+d) 79
+ANS: b
+EXP: Let there be c correct and w wrong answers. Then 5c − 2w = 69 and 4c − w = 84.
+From the second, w = 4c − 84. Put this in the first: 5c − 8c + 168 = 69, so 3c = 99 and c = 33.
+w = 4 × 33 − 84 = 48. Total = 33 + 48 = 81.
+Check: 5 × 33 − 2 × 48 = 165 − 96 = 69.
+a= Wrong: 99 is 3c, not the number of questions.
+b= Correct: 33 correct and 48 wrong.
+c= Wrong: 84 is the second score.
+d= Wrong: the total is 33 + 48 = 81.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The Juvenile Justice (Care and Protection of Children) Act, or the JJ Act, 2015 allows for the possibility for trying adolescents above 16 as adults if they are accused of committing a heinous offence. A heinous offence is one with a minimum punishment of seven years. Offences such as culpable homicide and causing death by negligence, which are common in drunken driving cases, are not heinous offences because they do not have a prescribed minimum punishment. The JJ Act, amended in 2021, now categorises an offence that has no minimum sentence, but has a maximum sentence of seven years or more as a serious offence which nonetheless, in the opinion of activists, does not merit the transfer of a case to the adult criminal justice system."
+Which of the following conclusions is/are valid?
+1. Only a serious offence as categorised by the revised JJ Act, justifies the transfer of a case to the adult judicial system.
+2. The JJ Act, 2021, categorises an offence as a serious offence based on the maximum sentence it carries, rather than on the minimum sentence.
+Select the answer using the code given below.
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: b
+EXP: Conclusion 1 is not valid: it is a heinous offence that can lead to a trial as an adult. Activists say that a serious offence does not merit it.
+Conclusion 2 is valid: a serious offence has no minimum sentence, but a maximum of seven years or more.
+Tip: keep the two terms apart. "Heinous" goes with the minimum sentence and "serious" with the maximum.
+a= Wrong: it mixes up "serious" with "heinous".
+b= Correct: the maximum sentence decides if an offence is serious.
+c= Wrong: 1 mixes up "serious" with "heinous".
+d= Wrong: 2 follows from the passage.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The Juvenile Justice (Care and Protection of Children) Act, or the JJ Act, 2015 allows for the possibility for trying adolescents above 16 as adults if they are accused of committing a heinous offence. A heinous offence is one with a minimum punishment of seven years. Offences such as culpable homicide and causing death by negligence, which are common in drunken driving cases, are not heinous offences because they do not have a prescribed minimum punishment. The JJ Act, amended in 2021, now categorises an offence that has no minimum sentence, but has a maximum sentence of seven years or more as a serious offence which nonetheless, in the opinion of activists, does not merit the transfer of a case to the adult criminal justice system."
+Which of the following statements is/are correct?
+1. If an offence has no minimum prescribed punishment, it cannot be considered heinous as per the JJ Act, 2015.
+2. As per the JJ Act, 2021, an offence for which there is a provision for a maximum sentence of seven years or more, but no minimum sentence, is to be considered a serious offence.
+Select the answer using the code given below.
+a) 1 only
+b) 2 only
+c) Both 1 and 2
+d) Neither 1 nor 2
+ANS: c
+EXP: Statement 1 is correct: such offences "are not heinous offences because they do not have a prescribed minimum punishment".
+Statement 2 is correct: the passage gives just this meaning of a serious offence.
+a= Wrong: 2 is also correct.
+b= Wrong: 1 is also correct.
+c= Correct: the passage says both almost word for word.
+d= Wrong: both are in the passage.
+
+S: CSAT
+T: Time, Work and Speed
+Q: An explosion takes place at a certain distance from an army camp. As soon as the sensor in the camp receives the sound of the explosion, a drone starts flying towards the spot of explosion. The drone clicks a picture from the spot and the camp receives it at the same time. Immediately another drone starts flying to the spot and it also sends a picture as soon as it reaches the spot. The two pictures were received at 5:02 PM and 5:05 PM, respectively. If the speed of the drones is 30 m/s, at what time did the explosion take place? Assume that the speed of sound is 300 m/s.
+a) 4:59:00 PM
+b) 4:59:02 PM
+c) 4:58:42 PM
+d) 4:56:32 PM
+ANS: c
+EXP: The second drone left at 5:02 and reached at 5:05, so one flight takes 3 minutes = 180 seconds.
+The first drone also took 3 minutes, so it left at 4:59:00. That is when the sound reached the camp.
+Sound is 10 times as fast as the drone (300 ÷ 30), so it took 180 ÷ 10 = 18 seconds.
+The explosion took place 18 seconds before 4:59:00, at 4:58:42 PM.
+a= Wrong: this is when the sound reached the camp, not when the explosion took place.
+b= Wrong: the explosion came before the sound was heard at 4:59:00.
+c= Correct: 4:59:00 less 18 seconds.
+d= Wrong: the sound took only 18 seconds.
+
+S: CSAT
+T: Number System
+Q: The digit in the unit place of the number 6¹²⁹ × 7³⁰⁷ is
+a) 2
+b) 4
+c) 8
+d) 6
+ANS: c
+EXP: Every power of 6 ends in 6.
+The powers of 7 end in 7, 9, 3, 1 and then repeat after every 4. As 307 = 4 × 76 + 3, the third one applies, so 7³⁰⁷ ends in 3.
+6 × 3 = 18, so the last digit is 8.
+a= Wrong: the last digits are 6 and 3, and 6 × 3 ends in 8.
+b= Wrong: the last digits are 6 and 3, and 6 × 3 ends in 8.
+c= Correct: 6 × 3 = 18.
+d= Wrong: this would need the power of 7 to end in 1.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: A person saves 10% of his salary every month. If his salary increases by 12% and the expenditure increases by 10%, then what will be the change in his saving per month?
+a) 20% increase
+b) 30% increase
+c) 03% decrease
+d) 02% decrease
+ANS: b
+EXP: Let the salary be 100. The saving is 10 and the expenditure is 90.
+New salary = 112. New expenditure = 90 + 9 = 99. New saving = 112 − 99 = 13.
+The saving goes from 10 to 13, which is a rise of 3 on 10, or 30%.
+a= Wrong: the saving goes from 10 to 13, not to 12.
+b= Correct: a rise of 3 on 10.
+c= Wrong: the saving goes up, not down.
+d= Wrong: the saving goes up, not down.
+
+S: CSAT
+T: Blood Relations
+Q: P has a son and a daughter. S is the mother of T. S is R's spouse. Q and R are children of P. Then how is Q related to S?
+a) Q is a sister of S
+b) Q is a daughter of S
+c) Q is the mother of S
+d) Q is a sister of the husband of S
+ANS: d
+EXP: S is a mother, so S is a woman and her spouse R is a man.
+Q and R are the two children of P, one son and one daughter. R is the son, so Q is the daughter.
+So Q is the sister of R, who is the husband of S.
+a= Wrong: Q is the sister of R, not of S.
+b= Wrong: Q is the daughter of P.
+c= Wrong: Q belongs to the same generation as S.
+d= Correct: R is the husband of S, and Q is his sister.
+
+S: CSAT
+T: Number System
+Q: How many three-digit numbers can be expressed as an integral power of 2?
+a) 1
+b) 2
+c) 3
+d) 4
+ANS: c
+EXP: The powers of 2 go 64, 128, 256, 512, 1024.
+Those with three digits are 128 (2⁷), 256 (2⁸) and 512 (2⁹). That is 3 numbers.
+a= Wrong: 128, 256 and 512 make three.
+b= Wrong: 128, 256 and 512 make three.
+c= Correct: 128, 256 and 512.
+d= Wrong: 64 has two digits and 1024 has four.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The key source of the battle for clean skies and clear lungs is the fuel we burn—from household Chulhas to the thermal power plants. In most cases, it is biomass or coal. The Supreme Court banned the use of pet coke—the dirtiest of such fuels. The Delhi Government banned the use of coal, which was later extended to the entire National Capital Region. It was also agreed that the thermal power plants would clean up or shut down. Action on this has been patchy to say the least. The lesson from the transition to CNG is that people need alternatives for a ban to be effective. When diesel buses were stopped, CNG supply had to be assured. It also had to be feasible in terms of cost. The Supreme Court agreed that fiscal measures were needed to keep clean fuel cheaper than dirty fuel. Now even as coal is banned, the price of natural gas makes industry uncompetitive."
+Which of the following inferences is/are correct?
+1. The source of the energy we consume is the key to the battle for cleaner air.
+2. Bans are effective where the will is strong and the people are convinced that such bans are for the greater good of society.
+3. There is judicial approval for a policy that intervenes fiscally to facilitate benevolent pricing for cleaner fuel.
+Select the answer using the code given below.
+a) 1 and 2
+b) 2 and 3
+c) 1 and 3
+d) 1 only
+ANS: c
+EXP: Inference 1 is correct: the first line says that the key is "the fuel we burn".
+Inference 2 is not correct: the passage says that a ban works when people have alternatives at a cost they can bear. It does not speak of will or of being convinced.
+Inference 3 is correct: the Supreme Court agreed that fiscal measures were needed to keep clean fuel cheaper.
+a= Wrong: 2 gives a reason that is not in the passage.
+b= Wrong: 2 gives a reason that is not in the passage.
+c= Correct: both follow from the passage.
+d= Wrong: 3 is also correct.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The key source of the battle for clean skies and clear lungs is the fuel we burn—from household Chulhas to the thermal power plants. In most cases, it is biomass or coal. The Supreme Court banned the use of pet coke—the dirtiest of such fuels. The Delhi Government banned the use of coal, which was later extended to the entire National Capital Region. It was also agreed that the thermal power plants would clean up or shut down. Action on this has been patchy to say the least. The lesson from the transition to CNG is that people need alternatives for a ban to be effective. When diesel buses were stopped, CNG supply had to be assured. It also had to be feasible in terms of cost. The Supreme Court agreed that fiscal measures were needed to keep clean fuel cheaper than dirty fuel. Now even as coal is banned, the price of natural gas makes industry uncompetitive."
+Which of the following statements is/are correct?
+1. Thermal power stations in Delhi were required to summarily shut down.
+2. CNG supplies had to be assured once diesel vehicles were prohibited from plying.
+3. The Supreme Court banned the use of coal across the National Capital Region.
+Select the answer using the code given below.
+a) 1 and 2
+b) 3 only
+c) 2 only
+d) 2 and 3
+ANS: c
+EXP: Statement 1 is not correct: the plants had a choice, to "clean up or shut down".
+Statement 2 is correct: "When diesel buses were stopped, CNG supply had to be assured."
+Statement 3 is not correct: the Supreme Court banned pet coke. The Delhi Government banned coal, and this was later extended to the region.
+Tip: note who did what. The question swaps the two authorities.
+a= Wrong: 1 leaves out the choice of cleaning up.
+b= Wrong: the coal ban did not come from the Supreme Court.
+c= Correct: only 2 matches the passage.
+d= Wrong: the coal ban did not come from the Supreme Court.
+
+S: CSAT
+T: Logical Reasoning
+Q: Consider the following statements:
+Every red is blue. Every blue is green. Every green is yellow.
+Which of the following statements denoted by P, Q and R are correct?
+P. Every blue is yellow.
+Q. Every red is green.
+R. Every red is yellow.
+Select the answer using the code given below.
+a) P and Q only
+b) Q and R only
+c) P and R only
+d) P, Q and R
+ANS: d
+EXP: Draw four circles, one inside the other: red inside blue, blue inside green, green inside yellow.
+Every inner circle is fully inside every outer one.
+So blue is in yellow (P), red is in green (Q) and red is in yellow (R). All three are correct.
+a= Wrong: R is also correct.
+b= Wrong: P is also correct.
+c= Wrong: Q is also correct.
+d= Correct: each one follows from the chain.
+
+S: CSAT
+T: Number System
+Q: How many times does 5 appear in all two-digit positive integers?
+a) 18
+b) 19
+c) 20
+d) 21
+ANS: b
+EXP: In the tens place, 5 appears in 50 to 59, which is 10 times.
+In the units place, 5 appears in 15, 25, 35 and so on up to 95, which is 9 times.
+Total = 10 + 9 = 19. The number 55 is counted twice, which is right, as 5 appears twice in it.
+a= Wrong: this counts the numbers that have a 5, with 55 counted only once.
+b= Correct: 10 in the tens place and 9 in the units place.
+c= Wrong: this also counts the number 5, which has one digit.
+d= Wrong: the total is 10 + 9 = 19.
+
+S: CSAT
+T: Time, Work and Speed
+Q: X travels 6 km on a bicycle with average speeds of 5 km per hour, 10 km per hour and 4 km per hour during the first 1 km, the next 2 km and the remaining 3 km, respectively. Y travels the same distances with average speeds of 4 km per hour, 10 km per hour and 5 km per hour, respectively. How many minutes early will Y complete the journey if both X and Y start at the same time?
+a) 3
+b) 4
+c) 5
+d) 6
+ANS: d
+EXP: Time in minutes = distance ÷ speed × 60.
+X: 1 km at 5 takes 12, 2 km at 10 takes 12, 3 km at 4 takes 45. Total = 69 minutes.
+Y: 1 km at 4 takes 15, 2 km at 10 takes 12, 3 km at 5 takes 36. Total = 63 minutes.
+Y is early by 69 − 63 = 6 minutes.
+Tip: the middle 2 km is the same for both, so it can be left out.
+a= Wrong: the totals are 69 and 63 minutes.
+b= Wrong: the totals are 69 and 63 minutes.
+c= Wrong: the totals are 69 and 63 minutes.
+d= Correct: 69 − 63 = 6.
+
+S: CSAT
+T: Logical Reasoning
+Q: Seven cubes are identical in shape. Out of these, the weight of each of the six cubes is equal and the weight of the remaining cube is less than the weight of any other cube. A balance is used to identify the lightest cube. What is the minimum number of attempts required to distinguish the odd cube with certainty?
+a) 2
+b) 3
+c) 4
+d) 1
+ANS: a
+EXP: First attempt: put 3 cubes on each pan and keep 1 aside. If the pans are equal, the one kept aside is the lightest.
+If one side goes up, the light cube is among those 3. Second attempt: put 1 against 1. The lighter one goes up; if they are equal, it is the third cube.
+So 2 attempts are always enough. One attempt has only three results, so it cannot decide among 7 cubes.
+Tip: with one light cube, n attempts can handle up to 3ⁿ cubes, so 2 attempts can handle 9.
+a= Correct: 3 against 3, and then 1 against 1.
+b= Wrong: two attempts are enough.
+c= Wrong: two attempts are enough.
+d= Wrong: one attempt settles it only by luck, not with certainty.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Previous waves of customer-service technology, including email and those pesky voice menus, stoked concerns of job losses, only for them to fail to materialise. AI could yet prove different. And if it does, its effects may be salutary. Human agents could be freed up to spend more time on creative and rewarding tasks, like using feedback to make products and services better—and thereby spend less time listening to irate customers!"
+Which one among the following statements most appropriately reflects the point of view of the given passage?
+a) If AI were to take over customer service, there would be no work left for human subjects to do.
+b) Irritating voice menus and email could not achieve human redundancy to the extent that AI might.
+c) The value of human intervention in the workplace affected by AI might be enhanced through redirection towards more fulfilling tasks.
+d) Unlike previous waves in customer-service technology, AI has raised the alarm of worker replacement.
+ANS: c
+EXP: The passage accepts that AI may change jobs, but says that the effects "may be salutary", which means good. People could spend more time on creative and rewarding tasks.
+Option (c) says just this. The other options pick up a side point or go against the passage.
+a= Wrong: the passage says that people would move to better tasks.
+b= Wrong: this is only a side point; the main point is the good effect on human work.
+c= Correct: "creative and rewarding tasks" is the heart of the passage.
+d= Wrong: earlier waves had also raised fears of job losses.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Previous waves of customer-service technology, including email and those pesky voice menus, stoked concerns of job losses, only for them to fail to materialise. AI could yet prove different. And if it does, its effects may be salutary. Human agents could be freed up to spend more time on creative and rewarding tasks, like using feedback to make products and services better—and thereby spend less time listening to irate customers!"
+Which of the following conclusions, made on the basis of the given passage, is/are correct?
+1. The advent of new customer-service technology had invariably sparked fears about job losses.
+2. Often it is found that instead of job losses, alternative channels for employee engagement are discovered while certain tasks are replaced by technology.
+3. The advent of technology inevitably leads to stressful outcomes.
+Select the answer using the code given below.
+a) 1 and 3
+b) 2 only
+c) 3 only
+d) 1 and 2
+ANS: d
+EXP: Conclusion 1 is correct: earlier waves "stoked concerns of job losses".
+Conclusion 2 is correct as per UPSC's key: the job losses did not come, and people can move to other tasks. The word "often" is a little stronger than the passage, so this is a close call.
+Conclusion 3 is not correct: the passage says that the effects may be good.
+Conclusion 3 has the extreme word "inevitably". Dropping it leaves only (b) and (d), and 1 has clear support.
+a= Wrong: 3 goes against the hopeful tone of the passage.
+b= Wrong: 1 is also correct.
+c= Wrong: 3 goes against the hopeful tone of the passage.
+d= Correct: both rest on the passage.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Cattle from the nearby villages came to the common ground to graze, and there was still a cool freshness in the air. Hori took several deep breaths and thought of sitting down for a while, since he'd be dying of heat in the scorching 'loo' wind the rest of the day. A number of farmers were eager to lease this bit of land and had offered a good price, but Rai Sahib—God bless him—had plainly told them it was reserved for grazing and would not be relinquished for any price. If he'd been one of those selfish Zamindars, he'd have said the cattle could go to hell, that there was no reason for him to miss the chance to make a little money. But the Rai Sahib still held to the old values, feeling that any landlord who didn't look after his tenants was less than human."
+Which of the following conclusions is/are correct?
+1. All landlords essentially have some goodness trapped within them.
+2. The common grazing grounds of a village are intended for use by the cattle of that village.
+3. Landlords who believe in tradition tend to be more concerned about their tenants.
+4. Winds later in the day tend to be cooler post the hot winds of the morning.
+Select the answer using the code given below.
+a) 1 and 3
+b) 2 and 4
+c) 3 only
+d) 2 only
+ANS: c
+EXP: Conclusion 1 is not correct: the passage speaks of "selfish Zamindars" too.
+Conclusion 2 is not correct: cattle "from the nearby villages" came to graze, not from one village only.
+Conclusion 3 is correct: Rai Sahib "held to the old values" and cared for his tenants.
+Conclusion 4 is not correct: the morning was cool, and the hot "loo" would blow later.
+a= Wrong: 1 says "all landlords", which the passage does not support.
+b= Wrong: 2 and 4 both go against the passage.
+c= Correct: the last line links old values with care for tenants.
+d= Wrong: cattle of several villages used the ground.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Cattle from the nearby villages came to the common ground to graze, and there was still a cool freshness in the air. Hori took several deep breaths and thought of sitting down for a while, since he'd be dying of heat in the scorching 'loo' wind the rest of the day. A number of farmers were eager to lease this bit of land and had offered a good price, but Rai Sahib—God bless him—had plainly told them it was reserved for grazing and would not be relinquished for any price. If he'd been one of those selfish Zamindars, he'd have said the cattle could go to hell, that there was no reason for him to miss the chance to make a little money. But the Rai Sahib still held to the old values, feeling that any landlord who didn't look after his tenants was less than human."
+Which of the following statements are not correct?
+1. The landholdings of Rai Sahib were currently not being used for farming.
+2. Temperamentally, Rai Sahib was as greedy as other landlords.
+3. It cannot be ascertained that Rai Sahib could have made some money by leasing out the grazing land.
+4. It may be asserted that Rai Sahib valued his tenants and wanted to protect their livelihood.
+Select the answer using the code given below.
+a) 1 and 2 only
+b) 1 and 3 only
+c) 3 and 4
+d) 1, 2 and 3
+ANS: d
+EXP: We need the statements that are not correct.
+Statement 1 is not correct: only "this bit of land" was kept for grazing. Nothing is said about all his land.
+Statement 2 is not correct: he refused the money, unlike the selfish ones.
+Statement 3 is not correct: farmers "had offered a good price", so he could surely have made money.
+Statement 4 is correct: he believed that a landlord must look after his tenants.
+a= Wrong: 3 is also not correct.
+b= Wrong: 2 is also not correct.
+c= Wrong: 4 is correct as per the passage, so it does not belong here.
+d= Correct: all three go against the passage or beyond it.
+
+S: CSAT
+T: Direction Sense
+Q: A person facing the East travels 4 km straight and then turns right and travels 3 km, then further turns left and travels 2 km and finally turns left and travels 3 km. The minimum distance between the final point and the initial point, and the direction in which the person is facing at the final point are, respectively
+a) 12 km, East
+b) 6 km, East
+c) 8 km, North
+d) 6 km, North
+ANS: d
+EXP: 4 km East. A right turn from East is South: 3 km South. A left turn from South is East: 2 km East. A left turn from East is North: 3 km North.
+South 3 and North 3 cancel out. East 4 + 2 = 6 km is left.
+So the person is 6 km from the start and faces North.
+a= Wrong: 12 km is the whole path, not the shortest distance.
+b= Wrong: the last turn makes the person face North.
+c= Wrong: the distance is 4 + 2 = 6 km.
+d= Correct: 6 km East of the start, facing North.
+
+S: CSAT
+T: Sequences and Series
+Q: In a sequence of numbers, each number other than the first two is the sum of the two immediately preceding numbers from it. If the first two numbers in the sequence are 4 and 7, then the sixth number is
+a) 29
+b) 37
+c) 43
+d) 47
+ANS: d
+EXP: Add the last two each time: 4, 7, 11, 18, 29, 47.
+The sixth number is 47.
+a= Wrong: 29 is the fifth number.
+b= Wrong: the sixth number is 18 + 29 = 47.
+c= Wrong: the sixth number is 18 + 29 = 47.
+d= Correct: 18 + 29 = 47.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: The ratio of male to female workers in two companies A and B is 13 : 10 and 7 : 5, respectively. If both the companies have the same number of female workers, then what is the ratio of the total number of workers in A to those in B?
+a) 24 : 23
+b) 23 : 24
+c) 18 : 17
+d) 27 : 18
+ANS: b
+EXP: Make the female share the same in both. A is 13 : 10. B is 7 : 5, which is the same as 14 : 10.
+Now A has 13 + 10 = 23 parts and B has 14 + 10 = 24 parts.
+The ratio is 23 : 24.
+a= Wrong: this is the ratio of B to A.
+b= Correct: 23 parts in A and 24 parts in B.
+c= Wrong: the parts are 23 and 24.
+d= Wrong: the parts are 23 and 24.
+
+S: CSAT
+T: Number System
+Q: If the product of the HCF and LCM of two distinct numbers is the cube of one of the numbers, then which of the following statements is/are correct?
+I. The difference of the numbers is an even number.
+II. One of the numbers is a perfect square.
+Select the answer using the code given below.
+a) I only
+b) II only
+c) Both I and II
+d) Neither I nor II
+ANS: c
+EXP: HCF × LCM is always equal to the product of the two numbers.
+Let the numbers be p and q, with p × q = p³. Then q = p².
+Statement I: the difference is p² − p = p(p − 1). This is a product of two numbers in a row, so one of them is even. The difference is always even.
+Statement II: q = p² is a perfect square.
+a= Wrong: II is also correct, as q = p².
+b= Wrong: I is also correct, as p(p − 1) is even.
+c= Correct: both follow from q = p².
+d= Wrong: both follow from q = p².
+
+S: CSAT
+T: Number System
+Q: If x and y are two digits and the number 4x5y790 is divisible by 11, then what is the remainder, if x + y is divided by 11?
+a) 1
+b) 3
+c) 5
+d) 7
+ANS: d
+EXP: For 11, take the digits in turn with + and −.
+4 − x + 5 − y + 7 − 9 + 0 = 7 − (x + y). This must be a multiple of 11.
+So x + y = 7 or x + y = 18. When divided by 11, both leave the remainder 7.
+Tip: x + y can be at most 18, so only these two values are possible.
+a= Wrong: x + y is 7 or 18, and both leave 7.
+b= Wrong: x + y is 7 or 18, and both leave 7.
+c= Wrong: x + y is 7 or 18, and both leave 7.
+d= Correct: 7 leaves 7, and 18 − 11 = 7.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Was it the sun-dappled ambience, the strawberries and cream, the frustration of Flavio Cobolli's unforced errors against Serbian Novak Djokovic on Centre Court or simply the crushing weight of being a 64-year-old man in the third act of a very public life? Whatever the reason, Hugh Grant, the actor, deserves empathy. There he was, in the Royal Box at Wimbledon, flanked by Britain's well-dressed and well-rested spectators, watching the men's singles quarterfinals, when the actor did something quietly radical: head at a tilt, eyes closed, utterly unbothered, he took a nap. So praise be to Grant for serving up an unexpected ace. In that small, delicious moment, he didn't merely catch forty winks, he made an elegant case for surrender. Not to laziness, but to limits. To the body's quiet wisdom over society's relentless performance metrics. Wimbledon had its tennis. The perpetually sleep-deprived discovered a leading man, not of action, but of rest."
+Which of the following statements is/are correct?
+1. Radical action can also be attributed to mild surrender where one acts against societal expectations.
+2. Submitting to one's limitations, given the effect of age and other factors, ought not to be conflated with laziness.
+3. 'Leading man' usually refers to one who plays the lead role in a movie; in this instance the implication is that Hugh Grant is performing the role of not an action hero, but that of a resting one!
+Select the answer using the code given below.
+a) 1 and 2 only
+b) 2 and 3 only
+c) 1, 2 and 3
+d) 3 only
+ANS: c
+EXP: Statement 1 is correct: a nap in public is called "something quietly radical" and "an elegant case for surrender".
+Statement 2 is correct: the surrender is "not to laziness, but to limits".
+Statement 3 is correct: "a leading man, not of action, but of rest" plays on the word used for film heroes.
+a= Wrong: 3 is also correct.
+b= Wrong: 1 is also correct.
+c= Correct: each one rests on a phrase in the passage.
+d= Wrong: 1 and 2 are also correct.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"Was it the sun-dappled ambience, the strawberries and cream, the frustration of Flavio Cobolli's unforced errors against Serbian Novak Djokovic on Centre Court or simply the crushing weight of being a 64-year-old man in the third act of a very public life? Whatever the reason, Hugh Grant, the actor, deserves empathy. There he was, in the Royal Box at Wimbledon, flanked by Britain's well-dressed and well-rested spectators, watching the men's singles quarterfinals, when the actor did something quietly radical: head at a tilt, eyes closed, utterly unbothered, he took a nap. So praise be to Grant for serving up an unexpected ace. In that small, delicious moment, he didn't merely catch forty winks, he made an elegant case for surrender. Not to laziness, but to limits. To the body's quiet wisdom over society's relentless performance metrics. Wimbledon had its tennis. The perpetually sleep-deprived discovered a leading man, not of action, but of rest."
+Which of the following statements is/are correct?
+1. Hugh Grant was watching, from the Royal Box, the men's semifinal match on Centre Court between Flavio Cobolli and Novak Djokovic.
+2. The phrase 'unexpected ace' in the context uses a term from the game of tennis to highlight Hugh Grant's somewhat uncharacteristic act of catching 'forty winks'; an act that is viewed with opprobrium.
+3. Grant subjects the demands of society to the wisdom of his body.
+Select the answer using the code given below.
+a) 1 and 2
+b) 3 only
+c) 2 and 3
+d) 2 only
+ANS: b
+EXP: Statement 1 is not correct: it was the quarterfinals, not the semifinal.
+Statement 2 is not correct: "opprobrium" means strong public blame. The writer praises the nap.
+Statement 3 is correct: he puts "the body's quiet wisdom over society's relentless performance metrics".
+Tip: long statements often go wrong at the end. Read them to the last word.
+a= Wrong: both have an error: "semifinal" in 1 and "opprobrium" in 2.
+b= Correct: only 3 matches the passage.
+c= Wrong: 2 ends with a wrong word, "opprobrium".
+d= Wrong: 2 ends with a wrong word, "opprobrium".
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The process by which countries close their labour-productivity gap with the technology leader is based on convergence theory. The convergence model divides economic eras into three phases: the breakaway, the catch-up, and the fine-tuning phase. It also divides economic entities into two categories: the technology leaders and the technology followers. The process begins with the development of a new technology, such as scavenging three million years ago (MYA), hunting—one MYA, farming—12 thousand years ago, and industrial technology—a little more than 200 years ago. During the breakaway phase, the per capita income of the technology leaders (e.g., Western Europe and North America in the industrial era) rises, but is unchanged for the technology followers. In the catch-up phase, the followers adopt the new technology and close their per capita income gap with the technology leaders. In the fine-tuning phase, where participants try to extract the remaining benefits from an increasingly exhausted technology, leaders and followers have similar per capita incomes."
+Which of the following conclusions are correct?
+1. In the breakaway phase, economic progress is slow for the technology followers.
+2. In the catch-up phase, leaders stagnate and followers, therefore, close the gap between them and the leaders.
+3. In the fine-tuning phase, technology is exhausted, as it were, and both leaders and followers attempt to extract leftover benefits, leading to more or less similar per capita income levels.
+4. Industrial technology followed scavenging, which preceded hunting, which itself was followed by farming.
+Select the answer using the code given below.
+a) 3 and 4 only
+b) 1, 2, 3 and 4
+c) 1 and 2 only
+d) 2, 3 and 4 only
+ANS: a
+EXP: Conclusion 1 is not correct: the income of the followers is "unchanged". That is no progress, not slow progress.
+Conclusion 2 is not correct: the gap closes because the followers adopt the new technology. Nothing is said about leaders standing still.
+Conclusion 3 is correct: it matches the last line.
+Conclusion 4 is correct: the order is scavenging, hunting, farming, industrial technology.
+a= Correct: both match the passage.
+b= Wrong: 1 and 2 are not supported.
+c= Wrong: 1 and 2 are not supported.
+d= Wrong: 2 gives a wrong reason for the catch-up.
+
+S: CSAT
+T: Reading Comprehension
+Q: Read the following passage and answer the question that follows.
+"The process by which countries close their labour-productivity gap with the technology leader is based on convergence theory. The convergence model divides economic eras into three phases: the breakaway, the catch-up, and the fine-tuning phase. It also divides economic entities into two categories: the technology leaders and the technology followers. The process begins with the development of a new technology, such as scavenging three million years ago (MYA), hunting—one MYA, farming—12 thousand years ago, and industrial technology—a little more than 200 years ago. During the breakaway phase, the per capita income of the technology leaders (e.g., Western Europe and North America in the industrial era) rises, but is unchanged for the technology followers. In the catch-up phase, the followers adopt the new technology and close their per capita income gap with the technology leaders. In the fine-tuning phase, where participants try to extract the remaining benefits from an increasingly exhausted technology, leaders and followers have similar per capita incomes."
+Which of the following statements is/are correct?
+1. The convergence model divides nations into three phases of economic progress.
+2. At the heart of the convergence theory is the closing of the gap between labour and productivity.
+3. Technology leaders typically have arrived earlier at different economic eras.
+4. The time period covered by the convergence theory presented herein encompasses, as mentioned, 4012200 years.
+Select the answer using the code given below.
+a) 2 and 4
+b) 2 and 3
+c) 3 only
+d) 1, 3 and 4
+ANS: b
+EXP: Statement 1 is not correct: the model divides economic eras into three phases, and countries into two groups.
+Statement 3 is correct: the leaders use the new technology first, and the followers adopt it later.
+Statement 4 is not correct: it adds up 3 million, 1 million, 12 thousand and 200. These are dates before today, not periods to be added.
+Statement 2 is loosely worded. The passage speaks of the gap in labour productivity between a country and the leader, not of a gap between labour and productivity. UPSC's provisional key accepts it, so the answer is (b).
+This is a close call between (b) and (c).
+a= Wrong: 4 adds up dates that must not be added.
+b= Correct: UPSC accepts 2 and 3.
+c= Wrong: UPSC also accepts 2, though its wording is loose.
+d= Wrong: 1 and 4 are both wrong.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: An alloy P contains 20% copper and 80% zinc by weight. Another alloy Q contains 60% copper and 40% zinc by weight. A third alloy R is to be prepared from P and Q so that it contains equal amount of copper and zinc. In what ratio, amounts of P and Q be mixed in order to get R?
+a) 1 : 3
+b) 3 : 1
+c) 2 : 3
+d) 3 : 2
+ANS: a
+EXP: R must have 50% copper.
+P is 30 below this (50 − 20) and Q is 10 above it (60 − 50).
+The amounts go the other way round: P : Q = 10 : 30 = 1 : 3.
+Check: 1 kg of P and 3 kg of Q give 0.2 + 1.8 = 2 kg of copper in 4 kg.
+a= Correct: P : Q = 10 : 30.
+b= Wrong: this is the ratio of Q to P.
+c= Wrong: it gives 44% copper, not 50%.
+d= Wrong: it gives 36% copper, not 50%.
+
+S: CSAT
+T: Number System
+Q: A is a 2-digit number with different digits. B is also a 2-digit number and is obtained by reversing the digits of A. If A − B is a multiple of 27, where A > B, how many such different A's are possible?
+a) 6
+b) 9
+c) 12
+d) 18
+ANS: b
+EXP: If the digits of A are a and b, then A − B = 9 × (a − b). For a multiple of 27, a − b must be a multiple of 3.
+b cannot be 0, as B must have two digits.
+Difference 3: 41, 52, 63, 74, 85, 96, which is 6 numbers.
+Difference 6: 71, 82, 93, which is 3 numbers.
+Difference 9 needs 90, but then B is 09, which is not a 2-digit number.
+Total = 6 + 3 = 9.
+a= Wrong: this leaves out 71, 82 and 93.
+b= Correct: six with difference 3 and three with difference 6.
+c= Wrong: numbers that end in 0, such as 30, 60 and 90, cannot be counted.
+d= Wrong: A > B, so each pair is counted only once.
+
+S: CSAT
+T: Coding and Decoding
+Q: If ZERO is encoded as ADSN, then how do you encode STOP?
+a) SPOT
+b) TSPO
+c) TSOP
+d) POST
+ANS: b
+EXP: Compare letter by letter: Z → A (one forward), E → D (one back), R → S (one forward), O → N (one back).
+Do the same with STOP: S → T, T → S, O → P, P → O.
+The code is TSPO.
+Tip: after Z, the letters begin again from A.
+a= Wrong: the first letter S must move forward to T.
+b= Correct: forward, back, forward, back.
+c= Wrong: the third letter O moves forward to P.
+d= Wrong: the first letter S must move forward to T.
+
+S: CSAT
+T: Number System
+Q: There are three types of rectangular tiles: 3′ × 3′, 3′ × 7′ and 3′ × 11′. An area of rectangular shape of dimensions 3′ × 100′ is to be covered using these tiles without breaking them. If x and y are the maximum and minimum numbers of tiles of various sizes, respectively, that can be used to cover the area exactly, then x − y is
+a) 20
+b) 12
+c) 10
+d) 7
+ANS: a
+EXP: The width is 3′ everywhere, so only the lengths matter: 3, 7 and 11 must add up to 100.
+Most tiles: use as many 3s as possible. 100 is not a multiple of 3, but 100 − 7 = 93 = 31 × 3. So x = 31 + 1 = 32.
+Fewest tiles: use as many 11s as possible. 9 × 11 = 99 leaves 1, which cannot be filled. 8 × 11 = 88 leaves 12 = 4 × 3. So the count is 8 + 4 = 12. Fewer 11s do not give a smaller count, so y = 12.
+x − y = 32 − 12 = 20.
+a= Correct: 32 − 12 = 20.
+b= Wrong: 12 is the fewest tiles, not the difference.
+c= Wrong: the difference is 32 − 12 = 20.
+d= Wrong: the difference is 32 − 12 = 20.
+
+S: CSAT
+T: Time, Work and Speed
+Q: A train has to complete a journey of 800 km. If it meets a minor accident, its speed becomes half of the existing speed. If there is a mechanical defect, the speed becomes one-fourth of the existing speed. On its way, the train meets with a minor accident after 200 km; and 400 km thereafter, it develops a mechanical defect. Had the train developed the mechanical defect after 200 km and met the minor accident 400 km thereafter, it would have taken 4 more hours to reach its destination. What was the original speed of the train in km per hour?
+a) 200
+b) 190
+c) 150
+d) 100
+ANS: a
+EXP: Let the original speed be v.
+The first 200 km takes the same time in both cases. In the last 200 km the speed is v/8 in both cases, as half of one-fourth and one-fourth of half are the same.
+Only the middle 400 km differs. At v/2 it takes 800/v hours. At v/4 it takes 1600/v hours.
+The gap is 800/v = 4, so v = 200 km per hour.
+a= Correct: 800/v = 4 gives v = 200.
+b= Wrong: 800/v = 4 gives v = 200.
+c= Wrong: 800/v = 4 gives v = 200.
+d= Wrong: at this speed the gap would be 8 hours.
+
+S: CSAT
+T: Data Interpretation
+Q: In a recruitment process, the selection of candidates is based on their performance in three components. The weightages of the components 1, 2 and 3 are 0.2, 0.3 and 0.5, respectively. Use the data given below and find the cutoff score if exactly three candidates are to be selected:
+Scores in components 1, 2 and 3, in that order:
+Candidate 1: 5, 4, 6
+Candidate 2: 4, 6, 5
+Candidate 3: 3, 2, 8
+Candidate 4: 9, 4, 3
+Candidate 5: 8, 8, 2
+a) 5.1
+b) 5.2
+c) 5.3
+d) 5.4
+ANS: a
+EXP: Multiply each score by its weightage and add.
+Candidate 1: 1.0 + 1.2 + 3.0 = 5.2
+Candidate 2: 0.8 + 1.8 + 2.5 = 5.1
+Candidate 3: 0.6 + 0.6 + 4.0 = 5.2
+Candidate 4: 1.8 + 1.2 + 1.5 = 4.5
+Candidate 5: 1.6 + 2.4 + 1.0 = 5.0
+The top three are 5.2, 5.2 and 5.1. So the cutoff is the third best score, 5.1.
+a= Correct: with this cutoff, Candidates 1, 2 and 3 are selected.
+b= Wrong: only two candidates have 5.2.
+c= Wrong: no candidate has reached 5.3.
+d= Wrong: no candidate has reached 5.4.
+
+S: CSAT
+T: Logical Reasoning
+Q: Consider the following three statements, namely S1, S2 and S3:
+S1. Protecting the environment is an existential exigency for humans, given the impact of environmental degradation on climate change.
+S2. Scientific consensus has not been achieved with regard to the extent of the contribution of human intervention to climate change.
+S3. Environmental activism includes climate alarmism and other extremist points of view that often become the focus of climate change deniers.
+Which of the following relationships based on the statements given above is/are correct?
+1. S3 is a counterpoint to S1
+2. S3 is unconnected to S1 and S2
+3. S2 could be the reason for S3
+Select the answer using the code given below.
+a) 2 and 3 only
+b) 1, 2 and 3
+c) 1 and 2 only
+d) 3 only
+ANS: d
+EXP: This question is about how the statements are linked, not about whether they are true.
+Relationship 1 is not correct: S3 describes activism and its critics. It does not argue against the need to protect the environment.
+Relationship 2 is not correct: all three are about the climate debate.
+Relationship 3 is correct: when the extent of the human share is said to be unsettled, there is room for extreme views and for deniers. So S2 could be a reason for S3.
+a= Wrong: S3 is linked to the others through the climate debate.
+b= Wrong: only the third relationship holds.
+c= Wrong: neither of these two holds.
+d= Correct: doubt about the extent leaves room for extreme views.
+
+S: CSAT
+T: Communication Skills
+Q: Match List I with List II and select the answer using the code given below the Lists:
+List I (Relationship category)
+A. Between cricket captain and team members
+B. Between judge and lawyers in court
+C. Between Vice Chancellor and Deputy Registrar
+D. Between peers and coworkers
+List II (Communication type)
+1. Informal and firm
+2. Informal and open-ended
+3. Formal and open-ended
+4. Formal and firm
+a) A-1, B-3, C-4, D-2
+b) A-1, B-4, C-3, D-2
+c) A-2, B-4, C-3, D-1
+d) A-2, B-3, C-4, D-1
+ANS: b
+EXP: A captain knows the team well, but the orders must be followed: informal and firm.
+In a court, the judge speaks by rule and the word is final: formal and firm.
+A Vice Chancellor and a Deputy Registrar work in an office, but they can discuss matters: formal and open-ended.
+Peers and coworkers talk freely: informal and open-ended.
+Tip: start with the surest pair. Judge and lawyers is formal and firm, which leaves only (b) and (c).
+a= Wrong: a court is firm, so B goes with 4.
+b= Correct: informal-firm, formal-firm, formal-open, informal-open.
+c= Wrong: peers do not give each other firm orders, so D goes with 2.
+d= Wrong: a court is firm, so B goes with 4.
+
+S: CSAT
+T: Communication Skills
+Q: Match List I with List II and select the answer using the code given below the Lists:
+List I (Tool of communication)
+A. Memorandum
+B. Flyer
+C. Bcc
+D. Minutes
+List II (Purpose)
+1. To record decisions
+2. To inform confidentially
+3. To intimate a directive
+4. To disseminate non-targeted information
+a) A-1, B-4, C-2, D-3
+b) A-1, B-2, C-4, D-3
+c) A-3, B-4, C-2, D-1
+d) A-3, B-2, C-4, D-1
+ANS: c
+EXP: A memorandum is a note inside an office that passes on an instruction.
+A flyer is a sheet given out to anyone, so it carries non-targeted information.
+Bcc means "blind carbon copy". The other people who get the email cannot see that this person has also got it.
+Minutes are the written record of what a meeting decided.
+a= Wrong: Minutes record decisions; a memorandum does not.
+b= Wrong: a flyer is for everyone, so it cannot be confidential.
+c= Correct: directive, open information, confidential copy, record of decisions.
+d= Wrong: a flyer is for everyone, so it cannot be confidential.
+
+S: CSAT
+T: Communication Skills
+Q: Which among the following actions would constitute the most appropriate directive(s) in resolving interpersonal conflict in an office with culturally diverse personnel?
+1. Direct personnel to practise activities that are the cultural markers of diverse groups
+2. Allow conflicts to resolve naturally over time to set an appropriate precedent of leadership
+3. Encourage personnel to seek each other's perspectives
+Select the answer using the code given below.
+a) 1 and 3
+b) 2 only
+c) 3 only
+d) 2 and 3
+ANS: c
+EXP: Action 1 is not appropriate: culture cannot be forced by an order, and this may cause more trouble.
+Action 2 is not appropriate: doing nothing is not leadership, and a conflict can grow with time.
+Action 3 is appropriate: when people understand how others see things, the conflict can be settled.
+a= Wrong: forcing cultural activities does not solve a conflict.
+b= Wrong: waiting is not a way of resolving a conflict.
+c= Correct: seeking each other's views deals with the cause.
+d= Wrong: waiting is not a way of resolving a conflict.
+
+S: CSAT
+T: Communication Skills
+Q: Match List I with List II and select the answer using the code given below the Lists:
+List I (Barrier to communication)
+A. Semantic
+B. Cognitive
+C. Organisational
+D. Affective
+List II (Example)
+1. Lack of feedback
+2. Misunderstanding the meaning of a word
+3. Fear of social stigma
+4. Information overload
+a) A-3, B-1, C-4, D-2
+b) A-3, B-4, C-1, D-2
+c) A-2, B-1, C-4, D-3
+d) A-2, B-4, C-1, D-3
+ANS: d
+EXP: Semantic means about the meaning of words, so it goes with 2.
+Cognitive means about thinking. The mind cannot handle too much information, so it goes with 4.
+Organisational means about how an office is run. Lack of feedback is a fault of that system, so it goes with 1.
+Affective means about feelings. Fear is a feeling, so it goes with 3.
+a= Wrong: semantic is about the meaning of words, not fear.
+b= Wrong: semantic is about the meaning of words, not fear.
+c= Wrong: information overload is a limit of the mind, so B goes with 4.
+d= Correct: meaning, mind, system, feeling.
+
+S: CSAT
+T: Communication Skills
+Q: You are required to design a 'questionnaire' to be filled on-location by visitors, based on the following objective while writing a report:
+'To determine the feasibility of setting up a family-oriented vacation resort in the vicinity of a lake destination in the mountains'
+Which of the following heads would you include in the questionnaire to make it most appropriate for your purpose?
+1. Size of family
+2. Budget
+3. Number of earners in the family
+4. Food allergies and dietary restrictions
+Select the answer using the code given below.
+a) 1 and 3
+b) 1, 2 and 4
+c) 1 and 2 only
+d) 2 and 3
+ANS: c
+EXP: The purpose is to find out if such a resort can work at all.
+Size of family tells how many rooms and what kind of rooms are needed.
+Budget tells how much the visitors can pay.
+The number of earners is a personal detail, and the budget already covers what is needed.
+Food allergies matter when the resort is running, not when one is deciding whether to build it.
+a= Wrong: the number of earners is not needed when the budget is asked.
+b= Wrong: food needs come after the resort is set up.
+c= Correct: demand and paying power decide if the resort can work.
+d= Wrong: size of family is left out, and the number of earners is not needed.
+
+S: CSAT
+T: Communication Skills
+Q: With reference to 'circular letters', which of the following statements is/are correct?
+1. Circular letters are usually addressed to a group of people.
+2. Non-standard and customized content is typical of circular letters.
+3. Circular letters are used to intimate appraisals and increments of employees within organisations.
+4. Circular letters are less cost-effective than personalised and specific recipient-directed letters.
+Select the answer using the code given below.
+a) 1 and 2
+b) 2 and 4
+c) 1, 3 and 4
+d) 1 only
+ANS: d
+EXP: A circular letter is one letter with the same text sent to many people.
+Statement 1 is correct: it goes to a group.
+Statement 2 is not correct: the text is standard and the same for all.
+Statement 3 is not correct: an appraisal or increment is private to one employee, so it needs a separate letter.
+Statement 4 is not correct: one text for all costs less than many separate letters.
+a= Wrong: the content is standard, not customised.
+b= Wrong: both go against the idea of one letter for many.
+c= Wrong: 3 needs a private letter, and 4 gets the cost the wrong way round.
+d= Correct: only 1 describes a circular letter.
+
+S: CSAT
+T: Profit, Loss and Interest
+Q: Three partners A, B and C entered into a business. A invested one-third of the capital for one-third duration. B invested one-fourth of the capital for one-fourth duration. C invested the remaining capital for the whole duration. Out of a profit of ₹17,000, how much profit will C get?
+a) ₹12,000
+b) ₹10,000
+c) ₹12,500
+d) ₹10,750
+ANS: a
+EXP: Profit is shared by capital × time.
+Take the capital as 12 and the duration as 12. A: 4 × 4 = 16. B: 3 × 3 = 9. C: the rest of the capital is 12 − 4 − 3 = 5, so 5 × 12 = 60.
+Total = 16 + 9 + 60 = 85.
+C gets 60/85 of ₹17,000. One part is ₹200, so C gets 60 × 200 = ₹12,000.
+a= Correct: 60 parts of ₹200 each.
+b= Wrong: C has 60 of the 85 parts.
+c= Wrong: C has 60 of the 85 parts.
+d= Wrong: C has 60 of the 85 parts.
+
+S: CSAT
+T: Percentage, Ratio and Average
+Q: There are two chemicals which do not react with each other. A container contains 10 litres of the chemical A. One litre of this chemical is removed from it and one litre of the chemical B is poured. Then one litre of the mixture is removed from the container and one litre of B is poured. If this process of replacing one litre of the mixture by one litre of B is performed once more, then what is the volume of B that is present in the container approximately (in percentage)?
+a) 25
+b) 27
+c) 29
+d) 31
+ANS: b
+EXP: Each time, one-tenth of what is in the container goes out, so 0.9 of A stays.
+This is done 3 times: 0.9 × 0.9 × 0.9 = 0.729. So A is 72.9%.
+B = 100 − 72.9 = 27.1%, which is about 27%.
+Tip: follow the liquid that is never added back, which is A here.
+a= Wrong: B is 100 − 72.9 = 27.1%.
+b= Correct: 100 − 72.9 = 27.1.
+c= Wrong: B is 100 − 72.9 = 27.1%.
+d= Wrong: B is 100 − 72.9 = 27.1%.
+
+S: CSAT
+T: Algebra and Inequalities
+Q: A shopkeeper employs a delivery boy and gives him a motorcycle for home delivery. For every delivery, the boy is given ₹5. At the end of the day, he also gets ₹2 for every kilometre of the distance covered in the day. The boy wants to earn more than ₹500 a day, but does not want to travel more than 100 km. Which of the following numbers of deliveries would definitely meet his target?
+a) 80
+b) 85
+c) 90
+d) The question cannot be answered due to insufficient data
+ANS: d
+EXP: The earning is 5 × deliveries + 2 × km. The km are not given; we only know that they are at most 100.
+80 deliveries give ₹400, so more than 50 km are needed. 85 give ₹425, so more than 37.5 km are needed. 90 give ₹450, so more than 25 km are needed.
+In each case the boy may travel less than that, for example 20 km, and then miss the target.
+The word "definitely" needs a number that works for every distance. None of the three does.
+a= Wrong: it works only if the distance is more than 50 km.
+b= Wrong: it works only if the distance is more than 37.5 km.
+c= Wrong: it works only if the distance is more than 25 km.
+d= Correct: the distance is not known, so no number is certain.
+
+# id: pyq-2026-csat
+# title: UPSC Prelims 2026: CSAT (Paper II)
+# subject: Previous papers
+# desc: The real paper of 24 May 2026, Set A. Answers follow UPSC's provisional key of 27 May 2026, because the final key comes only after the final result. No question was dropped. This paper is qualifying: you need 33%, which is 66 out of 200.
+# minutes: 120
+# mark: 2.5
+# neg: 0.3333
+# qual: 66.67
