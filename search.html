@@ -329,7 +329,7 @@ try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchE
 window.SITE_LANG=function(){return L};})();</script><script>window.BANKS=["assets/bank-gs.js", "assets/bank-ca.js", "assets/bank-live.js", "assets/bank-map.js", "assets/bank-ncert.js", "assets/bank-mock.js", "assets/bank-pyq.js", "assets/bank-csat.js"]</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
    it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
 window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
-  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
   function put(s, svg) { return esc(s).replace(/\s*\[fig\]\s*/, function () { return svg ? '<span class="fig">' + svg + '</span>' : '\n(चित्र ऊपर दिया गया है)\n'; }); }
   var h = q.h || {};
   if (lang === 'hi' && h.q) return put(h.q, h.g || q.g);
@@ -344,7 +344,7 @@ window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
   var res = document.getElementById('res'), cnt = document.getElementById('cnt'), pg = document.getElementById('pg');
   var L = 'abcd';
   function lang() { return (window.SITE_LANG && window.SITE_LANG()) || 'both'; }
-  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
   function tx(en, hi, block) {
     var l = lang();
     if (l === 'hi' && hi) return esc(hi);

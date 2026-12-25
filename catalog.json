@@ -1,6 +1,6 @@
 {
- "total": 8408,
- "hindi": 8408,
+ "total": 8508,
+ "hindi": 8508,
  "folders": [
   {
    "folder": "other-questions",
@@ -3881,8 +3881,8 @@
    "kind": "mock",
    "label": "Full-length GS mocks",
    "label_hi": "पूर्ण-लंबाई GS मॉक",
-   "blurb": "Fixed 100-question papers built like the real GS Paper I: the same share of each subject and the same question formats as the UPSC papers of 2017 to 2026. Every question is new, so take each paper in one sitting, in Exam mode. Mocks 01 to 12 test the basics and are easier than the real paper; from Mock 13 the questions come closer to its difficulty.",
-   "blurb_hi": "असली सामान्य अध्ययन I जैसे बने 100 प्रश्नों के तय प्रश्नपत्र: हर विषय का हिस्सा और प्रश्नों के प्रकार 2017 से 2026 के UPSC प्रश्नपत्रों जैसे। हर प्रश्न नया है, इसलिए हर पेपर एक बैठक में, परीक्षा मोड में दें। मॉक 01 से 12 बुनियाद की जाँच करते हैं और असली पेपर से आसान हैं; मॉक 13 से प्रश्न उसकी कठिनाई के और पास हैं।",
+   "blurb": "Fixed 100-question papers built like the real GS Paper I: the same share of each subject and the same question formats as the UPSC papers of 2017 to 2026. Every question is new, so take each paper in one sitting, in Exam mode. Mocks 01 to 12 test the basics and are easier than the real paper; from Mock 13 the questions come closer to its difficulty, and Mock 16 follows the pattern of the 2026 paper.",
+   "blurb_hi": "असली सामान्य अध्ययन I जैसे बने 100 प्रश्नों के तय प्रश्नपत्र: हर विषय का हिस्सा और प्रश्नों के प्रकार 2017 से 2026 के UPSC प्रश्नपत्रों जैसे। हर प्रश्न नया है, इसलिए हर पेपर एक बैठक में, परीक्षा मोड में दें। मॉक 01 से 12 बुनियाद की जाँच करते हैं और असली पेपर से आसान हैं; मॉक 13 से प्रश्न उसकी कठिनाई के और पास हैं, और मॉक 16 साल 2026 के पेपर के ढाँचे पर है।",
    "tests": [
     {
      "id": "mock-01",
@@ -7042,6 +7042,135 @@
       ]
      ],
      "file": "mock-tests/mock-15.html"
+    },
+    {
+     "id": "mock-16",
+     "title": "GS Mock 16: full-length paper, 2026 pattern",
+     "title_hi": "GS मॉक 16: पूर्ण-लंबाई प्रश्नपत्र, 2026 का ढाँचा",
+     "desc": "100 new questions in 2 hours in the pattern of the real 2026 paper: fewer \"how many\" questions and more on findings and what follows from them, real-life cases, List I and List II, and \"not correct\" statements.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, असली 2026 प्रश्नपत्र के ढाँचे पर: \"कितने\" वाले प्रश्न कम, और निष्कर्षों से क्या निकलता है, असली जीवन की स्थितियाँ, सूची I और सूची II, तथा \"सही नहीं\" वाले कथन ज़्यादा।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "Parliament and offices",
+       6
+      ],
+      [
+       "Modern India",
+       5
+      ],
+      [
+       "Union and States",
+       5
+      ],
+      [
+       "Artificial intelligence, awards and sport",
+       4
+      ],
+      [
+       "Climate and oceans",
+       4
+      ],
+      [
+       "Money and banks",
+       4
+      ],
+      [
+       "Health and biology",
+       4
+      ],
+      [
+       "Trade and the rupee",
+       4
+      ],
+      [
+       "Space and light",
+       4
+      ],
+      [
+       "Land and rivers",
+       4
+      ],
+      [
+       "Industry and taxes",
+       4
+      ],
+      [
+       "Laws and climate",
+       4
+      ],
+      [
+       "Energy and materials",
+       4
+      ],
+      [
+       "Medieval India",
+       4
+      ],
+      [
+       "Agencies and weapons",
+       3
+      ],
+      [
+       "Animals and places",
+       3
+      ],
+      [
+       "Crafts and living heritage",
+       3
+      ],
+      [
+       "Budget and borrowing",
+       3
+      ],
+      [
+       "World map and resources",
+       3
+      ],
+      [
+       "Neighbours and the sea",
+       3
+      ],
+      [
+       "How nature works",
+       3
+      ],
+      [
+       "Farming and income",
+       3
+      ],
+      [
+       "Ancient India",
+       3
+      ],
+      [
+       "Groups and summits",
+       3
+      ],
+      [
+       "Computers",
+       2
+      ],
+      [
+       "Rights and people",
+       2
+      ],
+      [
+       "Temples and images",
+       2
+      ],
+      [
+       "Reports and conventions",
+       2
+      ],
+      [
+       "Rights and the basic structure",
+       2
+      ]
+     ],
+     "file": "mock-tests/mock-16.html"
     }
    ],
    "months": []

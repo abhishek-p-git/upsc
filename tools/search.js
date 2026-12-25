@@ -6,7 +6,7 @@
   var res = document.getElementById('res'), cnt = document.getElementById('cnt'), pg = document.getElementById('pg');
   var L = 'abcd';
   function lang() { return (window.SITE_LANG && window.SITE_LANG()) || 'both'; }
-  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
   function tx(en, hi, block) {
     var l = lang();
     if (l === 'hi' && hi) return esc(hi);

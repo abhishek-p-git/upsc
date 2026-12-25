@@ -8,7 +8,7 @@
   function g(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
   function s(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
   function lang() { return (window.SITE_LANG && window.SITE_LANG()) || 'both'; }
-  function esc(x) { return String(x == null ? '' : x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function esc(x) { return String(x == null ? '' : x).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
   function tx(en, hi, block) {
     var l = lang();
     if (l === 'hi' && hi) return esc(hi);

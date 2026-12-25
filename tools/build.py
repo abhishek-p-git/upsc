@@ -63,8 +63,8 @@ FOLDERS = [
          blurb_hi='UPSC प्रारंभिक परीक्षा के असली प्रश्नपत्र टाइमर वाले टेस्ट के रूप में: आधिकारिक कुंजी, पूरी व्याख्या और हर विकल्प पर टिप्पणी। नवीनतम पहले।'),
     dict(src='mock', out='mock-tests', kind='mock', nav='mock',
          label='Full-length GS mocks', label_hi='पूर्ण-लंबाई GS मॉक',
-         blurb='Fixed 100-question papers built like the real GS Paper I: the same share of each subject and the same question formats as the UPSC papers of 2017 to 2026. Every question is new, so take each paper in one sitting, in Exam mode. Mocks 01 to 12 test the basics and are easier than the real paper; from Mock 13 the questions come closer to its difficulty.',
-         blurb_hi='असली सामान्य अध्ययन I जैसे बने 100 प्रश्नों के तय प्रश्नपत्र: हर विषय का हिस्सा और प्रश्नों के प्रकार 2017 से 2026 के UPSC प्रश्नपत्रों जैसे। हर प्रश्न नया है, इसलिए हर पेपर एक बैठक में, परीक्षा मोड में दें। मॉक 01 से 12 बुनियाद की जाँच करते हैं और असली पेपर से आसान हैं; मॉक 13 से प्रश्न उसकी कठिनाई के और पास हैं।'),
+         blurb='Fixed 100-question papers built like the real GS Paper I: the same share of each subject and the same question formats as the UPSC papers of 2017 to 2026. Every question is new, so take each paper in one sitting, in Exam mode. Mocks 01 to 12 test the basics and are easier than the real paper; from Mock 13 the questions come closer to its difficulty, and Mock 16 follows the pattern of the 2026 paper.',
+         blurb_hi='असली सामान्य अध्ययन I जैसे बने 100 प्रश्नों के तय प्रश्नपत्र: हर विषय का हिस्सा और प्रश्नों के प्रकार 2017 से 2026 के UPSC प्रश्नपत्रों जैसे। हर प्रश्न नया है, इसलिए हर पेपर एक बैठक में, परीक्षा मोड में दें। मॉक 01 से 12 बुनियाद की जाँच करते हैं और असली पेपर से आसान हैं; मॉक 13 से प्रश्न उसकी कठिनाई के और पास हैं, और मॉक 16 साल 2026 के पेपर के ढाँचे पर है।'),
     dict(src='current-affairs', out='current-affairs-questions', kind='ca', nav='ca',
          label='Current affairs: Dec 2024 to Dec 2026', label_hi='करेंट अफेयर्स: दिसंबर 2024 से दिसंबर 2026',
          blurb='Two years of news framed the way UPSC asks it: the event plus the static concept behind it.',
@@ -320,10 +320,15 @@ def ans_letters(q):
     return f'({"abcd"[q["a"]]})' + (f' / ({"abcd"[q["b"]]})' if 'b' in q else '')
 
 
+def EM(text):
+    """Escaped question text in which *word* is shown in italics (the same rule as esc() in engine.js)."""
+    return re.sub(r'\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}', r'<em>\1</em>', E(text))
+
+
 def qtext(text, fig='', hindi=False):
     """Question text for a static page, with its figure at [fig]. Shown in both languages, the figure is drawn once."""
     pic = f'<span class="fig{" only-hi" if hindi else ""}">{fig}</span>' + ('<span class="only-both">\n(चित्र ऊपर दिया गया है)\n</span>' if hindi else '')
-    return re.sub(r'\s*\[fig\]\s*', lambda m: pic, E(text))
+    return re.sub(r'\s*\[fig\]\s*', lambda m: pic, EM(text))
 
 
 def answer_page(test, depth=1, active=''):
@@ -338,8 +343,8 @@ def answer_page(test, depth=1, active=''):
             hi_o = (h.get('o') or [''] * 4)[j] if h else ''
             hi_w = (h.get('w') or [''] * 4)[j] if h else ''
             opts += (f'<li class="{"ok" if ok else ""}"><span class="mk" aria-hidden="true">{"✓" if ok else "–" if q.get("x") else "✗"}</span><div><b>({"abcd"[j]})</b> '
-                     f'<span class="l-en">{E(q["o"][j])}</span>' + (f'<span class="l-hi sub">{E(hi_o)}</span>' if hi_o else '') +
-                     f'<div class="nt"><span class="l-en">{E(q["w"][j])}</span>' + (f'<span class="l-hi sub">{E(hi_w)}</span>' if hi_w else '') + '</div></div></li>')
+                     f'<span class="l-en">{EM(q["o"][j])}</span>' + (f'<span class="l-hi sub">{EM(hi_o)}</span>' if hi_o else '') +
+                     f'<div class="nt"><span class="l-en">{EM(q["w"][j])}</span>' + (f'<span class="l-hi sub">{EM(hi_w)}</span>' if hi_w else '') + '</div></div></li>')
         tp = q.get('t', '')
         yr = f' · UPSC {q["y"]}' if q.get('y') else ''
         parts.append(
@@ -349,7 +354,7 @@ def answer_page(test, depth=1, active=''):
             f'<ol class="aopts">{opts}</ol>'
             f'<div class="aex"><b>' + ('<span class="l-en">Dropped by UPSC. Explanation</span><span class="l-hi inl">UPSC द्वारा हटाया गया। व्याख्या</span>' if q.get('x') else
                                        f'<span class="l-en">Answer {ans_letters(q)}. Explanation</span><span class="l-hi inl">उत्तर {ans_letters(q)}। व्याख्या</span>') + '</b>'
-            f'<div class="l-en">{E(q["ex"])}</div>' + (f'<div class="l-hi sub">{E(h["ex"])}</div>' if h.get('ex') else '') + '</div></article>')
+            f'<div class="l-en">{EM(q["ex"])}</div>' + (f'<div class="l-hi sub">{EM(h["ex"])}</div>' if h.get('ex') else '') + '</div></article>')
     mark = test.get('mark', 2)
     neg = round(mark * test.get('neg', 1 / 3), 2)
     lede = bi(f'Answer sheet with explanations: {len(qs)} questions, +{mark:g} for a correct answer, −{neg:g} for a wrong one. ✓ marks the right option; every option has a note on why it is right or wrong.',
