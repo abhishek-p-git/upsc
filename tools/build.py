@@ -45,6 +45,7 @@ import notes_md  # noqa: E402
 import flashcards  # noqa: E402
 import units  # noqa: E402
 import atlas  # noqa: E402
+import truefalse  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / 'tools'
@@ -283,7 +284,7 @@ def js_data(obj):
 
 def tool_js(name):
     src = (TOOLS / name).read_text(encoding='utf-8')
-    if name in ('engine.js', 'home.js', 'plan.js', 'cards.js'):   # these use the spaced-repetition scheduler
+    if name in ('engine.js', 'home.js', 'plan.js', 'cards.js', 'truefalse.js'):   # these use the spaced-repetition scheduler
         src = (TOOLS / 'srs.js').read_text(encoding='utf-8') + src
     if name in ('engine.js', 'search.js'):   # these print questions
         src = (TOOLS / 'qtext.js').read_text(encoding='utf-8') + src
@@ -622,7 +623,8 @@ def build():
     (ROOT / 'search.html').write_text(search_page(catalog), encoding='utf-8')
     (ROOT / 'hindu.html').write_text(hindu_page(), encoding='utf-8')
     (ROOT / 'revision.html').write_text(revision_page(test_kind), encoding='utf-8')
-    write_units(notes, bank)
+    where = write_units(notes, bank)
+    (ROOT / 'truefalse.html').write_text(truefalse_page(bank, where), encoding='utf-8')
     (ROOT / 'practice.html').write_text(practice_page(), encoding='utf-8')
     (ROOT / 'atlas.html').write_text(atlas_page(), encoding='utf-8')
     (ROOT / 'flashcards.html').write_text(flashcards_page(notes), encoding='utf-8')
@@ -1097,6 +1099,34 @@ def write_units(notes, bank):
     (ROOT / 'assets' / 'units.js').write_text('window.UNITS=' + js_data(data) + ';\n', encoding='utf-8')
     total = sum(len(x[1]) for x in tests.values())
     print(f'practice by chapter: {len(where)} of {total} questions in {len(texts)} chapters')
+    return where
+
+
+def truefalse_page(bank, where):
+    """truefalse.html, assets/tf.js and one assets/tf-<letter>.js per subject (see tools/truefalse.py)"""
+    files, index, left = truefalse.make(bank, {k: NOTE_CODE[u[0]] + units.b36(u[1]) for k, u in where.items() if u})
+    for x in left.pop('DISAGREE', []):
+        print('WARNING: answer and explanation disagree about a statement:', x)
+    for c, qs in files.items():
+        (ROOT / 'assets' / f'tf-{c}.js').write_text(f'(window.TFD=window.TFD||{{}}).{c}=' + js_data(qs) + ';\n', encoding='utf-8')
+    (ROOT / 'assets' / 'tf.js').write_text('window.TF=' + js_data(index) + ';\n', encoding='utf-8')
+    n = sum(len(q['t']) for qs in files.values() for q in qs)
+    print('true-or-false statements', n, 'left out', {k: len(v) for k, v in left.items() if k != 'no list'})
+    n = n // 100 * 100
+    body = ('<main class="page"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> '
+            '<a href="practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a></div>'
+            f'<h1>{bih("Right or wrong?", "सही या गलत?")}</h1>'
+            '<p class="lede">' + bi(f'Most UPSC questions are lists of statements, so one doubtful statement can cost the whole question. Here you judge {n:,} statements from this site one at a time. Those you get wrong come back after 1, 3, 7 and 21 days.',
+                                    f'UPSC के अधिकतर प्रश्न कथनों की सूची होते हैं, इसलिए एक संदिग्ध कथन पूरे प्रश्न के अंक ले सकता है। यहाँ आप इस साइट के {n:,} कथनों को एक-एक करके जाँचते हैं। जो गलत हों वे 1, 3, 7 और 21 दिन बाद फिर आते हैं।') + '</p>'
+            '<div id="tf" aria-live="polite"></div>'
+            '<p class="kbd noprint">' + bi('Keys: 1 = right, 2 = wrong, Enter = next.', 'कुंजियाँ: 1 = सही, 2 = गलत, Enter = अगला।') + '</p></main>'
+            '<style>.tf-on .lede{display:none}#tf .filters{margin:8px 0}#tf .pgbar{height:8px;background:var(--line);border-radius:99px;overflow:hidden}#tf .pgbar i{display:block;height:100%;background:var(--brand)}'
+            '.tf-c{padding:18px 20px;max-width:820px}.tf-s{color:var(--muted);margin:6px 0;max-width:72ch}.tf-x{font-size:1.18rem;font-weight:600;line-height:1.5;margin:8px 0 12px}.tf-q{margin:12px 0 8px}'
+            '.tf-b{display:flex;flex-wrap:wrap;gap:10px;margin-top:12px}.tf-b [data-a]{min-width:130px;min-height:48px;font-size:1.05rem}'
+            '.tf-r{border-radius:var(--rs);padding:12px 14px;background:var(--badbg)}.tf-r.ok{background:var(--okbg)}.tf-r p{margin:6px 0 0}'
+            '#tf details ul,.tf-l{padding-left:18px}#tf details li,.tf-l li{margin:10px 0}</style>')
+    return shell('Right or wrong?', body, depth=0, active='prac',
+                 scripts='<script src="assets/units.js"></script><script src="assets/tf.js"></script><script>' + tool_js('truefalse.js') + '</script>')
 
 
 def practice_page():
@@ -1104,6 +1134,7 @@ def practice_page():
             f'<h1>{bih("Practise by chapter", "अध्याय से अभ्यास")}</h1>'
             '<p class="lede">' + bi('Every question on this site, sorted by the chapters of the detailed notes. See which chapters cost you marks, read them, then practise only those.',
                                     'इस साइट का हर प्रश्न, विस्तृत नोट्स के अध्यायों के अनुसार। देखें कि किन अध्यायों में आपके अंक कट रहे हैं, उन्हें पढ़ें, फिर केवल उन्हीं का अभ्यास करें।') + '</p>'
+            '<p><a class="btn" href="truefalse.html">' + bih('Right or wrong? One statement at a time', 'सही या गलत? एक-एक कथन') + '</a></p>'
             '<div id="pr"></div></main><p class="page" id="pr-wait" hidden role="status">' + bi('Loading the questions…', 'प्रश्न लोड हो रहे हैं…') + '</p><div id="app"></div>'
             '<style>.pr-set{border:1px solid var(--line);border-radius:12px;background:var(--card);margin:10px 0;padding:0 16px}.pr-set[open]{padding-bottom:16px}'
             '.pr-set>summary{cursor:pointer;padding:14px 0;display:flex;flex-wrap:wrap;gap:4px 14px;align-items:baseline}.pr-set>summary::before{content:"+";font-weight:700;color:var(--brand);width:14px}'
@@ -1285,7 +1316,7 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
     <h2>{bih('Your progress', 'आपकी प्रगति')}</h2>
     <p class="sub">{bi('Accuracy by subject across every test you have submitted in this browser.', 'इस ब्राउज़र में जमा किए गए सभी टेस्ट में विषयवार सटीकता।')}</p>
     <div id="prog"></div>
-    <p style="margin-top:12px"><a class="btn" href="practice.html">{bih('Find and practise your weakest chapters', 'अपने सबसे कमज़ोर अध्याय देखें और अभ्यास करें')}</a> <a class="btn" href="app.html">{bih('Back up your progress', 'अपनी प्रगति का बैकअप लें')}</a></p>
+    <p style="margin-top:12px"><a class="btn" href="practice.html">{bih('Find and practise your weakest chapters', 'अपने सबसे कमज़ोर अध्याय देखें और अभ्यास करें')}</a> <a class="btn" href="truefalse.html">{bih('Right or wrong? One statement at a time', 'सही या गलत? एक-एक कथन')}</a> <a class="btn" href="app.html">{bih('Back up your progress', 'अपनी प्रगति का बैकअप लें')}</a></p>
   </div>
   <div>
     <h2>{bih('PYQs, NCERTs and updates', 'PYQ, NCERT और अपडेट')}</h2>

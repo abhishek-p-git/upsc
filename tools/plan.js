@@ -143,6 +143,8 @@
       var a = MAPS[(((21 - Math.floor(toExam / 7)) * 2 + (dow === 4 ? 1 : 0)) % MAPS.length + MAPS.length) % MAPS.length];
       L.push({ id: 'map', u: 'atlas.html#' + a[0] + '/learn', t: 'Map atlas: learn and find ' + a[1], th: 'मानचित्र एटलस: सीखें और ढूँढें: ' + a[2], tag: 'Map', m: 12 });
     }
+    // single statements, three times a week: most UPSC questions are lists of statements
+    if (toExam > 2 && (dow === 2 || dow === 5 || dow === 0)) L.push({ id: 'tf', u: 'truefalse.html', test: 'truefalse', t: 'Right or wrong? Judge 20 statements', th: 'सही या गलत? 20 कथन जाँचें', tag: 'Revise', m: 8 });
     // daily recall
     var due = S.sim ? 0 : SRS.dueIds(g('upsc-wrong')).length;
     if (due) L.push({ id: 'rev', u: 'revision.html', test: 'revision', t: 'Retest the mistakes due today (' + due + ')', th: 'आज की ग़लतियाँ दोबारा परखें (' + due + ')', tag: 'Revise', m: Math.min(60, Math.max(5, Math.round(due * 0.8))) });

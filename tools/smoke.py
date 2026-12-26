@@ -53,6 +53,20 @@ def check(b, path, shots=None):
         pg.reload(); pg.click('#pr [data-go] >> nth=0'); pg.wait_for_selector('#go'); pg.click('#go'); pg.click('.opt >> nth=0')
         pg.click('#sub'); pg.click('#yes'); pg.wait_for_selector('#rvl')
         info = 'weak chapter practised'
+    elif path.name == 'truefalse.html':      # judge a round of ten of each kind of source, right and wrong answers mixed
+        pg.click('#tf [data-o=n] >> nth=0')
+        for k in range(5):
+            pg.click(f'#tf [data-o=src] >> nth={k}'); pg.click('#tf-go')
+            for i in range(10):
+                pg.click(f'#tf [data-a] >> nth={i % 2}'); pg.wait_for_selector('#tf-res'); pg.click('#tf-next')
+            pg.wait_for_selector('#tf-end')
+            if k == 0:
+                info = pg.inner_text('#tf-end').split('/')[0].strip()
+            pg.click('#tf-more')
+        c = pg.evaluate("JSON.parse(localStorage.getItem('upsc-tf')).c")
+        if c[1] + c[3] != 50:
+            errs.append('truefalse: 50 answers were given, %s were kept' % (c[1] + c[3]))
+        info += ', 50 statements judged'
     elif path.name == 'flashcards.html':
         pg.click('#show'); pg.click('#yes'); pg.click('#show'); pg.click('#no')
         info = pg.inner_text('#cstat').split('\n')[0]

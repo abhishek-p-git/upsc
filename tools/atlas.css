@@ -1,7 +1,7 @@
 .at{--sea:#DCE9F3;--land:#FBF8F0;--near:#ECE8DD;--edge:#A79F8C;--river:#6FA3CF;--mark:#B3401F;--pick:#F2B705;--good:#1F8A4C;--wrong:#C62828;--mapink:#23262E;--halo:#FBF8F0;max-width:1240px}
 @media (prefers-color-scheme:dark){.at{--sea:#16222F;--land:#2C303A;--near:#22252D;--edge:#5F6677;--river:#4F86B8;--mark:#FF8F66;--pick:#FFD24A;--good:#4CC27E;--wrong:#FF7A70;--mapink:#F1F2F5;--halo:#1B1E26}}
 .at-top{display:flex;flex-wrap:wrap;gap:0 26px}.at .filters{margin:6px 0}
-.at [hidden]{display:none!important}.at .filters button.on .hi-in{color:inherit;opacity:.85}
+.at [hidden]{display:none!important}
 .at-c{font-size:.78em;opacity:.72;font-variant-numeric:tabular-nums}
 .at-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:14px;align-items:start;margin:10px 0}
 .at-box{position:relative;border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;background:var(--sea)}
