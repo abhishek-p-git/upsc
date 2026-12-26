@@ -145,6 +145,11 @@
     }
     // single statements, three times a week: most UPSC questions are lists of statements
     if (toExam > 2 && (dow === 2 || dow === 5 || dow === 0)) L.push({ id: 'tf', u: 'truefalse.html', test: 'truefalse', t: 'Right or wrong? Judge 20 statements', th: 'सही या गलत? 20 कथन जाँचें', tag: 'Revise', m: 8 });
+    // government schemes: one topic every Saturday, so that all eleven come round before the exam
+    if (toExam > 2 && dow === 6) {
+      var sc = D.sch[(((21 - Math.floor(toExam / 7)) % D.sch.length) + D.sch.length) % D.sch.length];
+      L.push({ id: 'sch', u: 'schemes.html#' + sc[0], t: 'Government schemes: read and take the quiz: ' + sc[1], th: 'सरकारी योजनाएँ: पढ़ें और क्विज़ दें: ' + sc[2], tag: 'Revise', m: 20 });
+    }
     // daily recall
     var due = S.sim ? 0 : SRS.dueIds(g('upsc-wrong')).length;
     if (due) L.push({ id: 'rev', u: 'revision.html', test: 'revision', t: 'Retest the mistakes due today (' + due + ')', th: 'आज की ग़लतियाँ दोबारा परखें (' + due + ')', tag: 'Revise', m: Math.min(60, Math.max(5, Math.round(due * 0.8))) });

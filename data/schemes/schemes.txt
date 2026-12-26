@@ -1,0 +1,1361 @@
+# Government schemes for schemes.html (built by schemes_page() in tools/build.py). Both languages stand in one file.
+# = id | name | Hindi name          one scheme
+# in: group   by: ministry key   on: year   pay: all (Centre pays all) or shared (Centre and States share)
+# also: other ministries that take part (keys, or * for many), so that the quiz never offers one of them as a wrong answer
+# gives / for / trap / new: English | Hindi      "trap" and "new" may be left out; "new" is for what changed in 2026
+# group: key | English | Hindi      ministry: key | English | Hindi
+# checked: 2026-12-26
+
+group: farm | Farming and fisheries | खेती और मछली पालन
+group: health | Food, health and water | भोजन, स्वास्थ्य और पानी
+group: women | Women and children | महिलाएँ और बच्चे
+group: social | Social justice and tribes | सामाजिक न्याय और जनजातियाँ
+group: place | Housing, villages and cities | आवास, गाँव और शहर
+group: jobs | Jobs, skills and small business | रोज़गार, कौशल और छोटे उद्यम
+group: industry | Industry and trade | उद्योग और व्यापार
+group: money | Banking, insurance and pensions | बैंक, बीमा और पेंशन
+group: energy | Energy and environment | ऊर्जा और पर्यावरण
+group: learn | Education, science, culture and sport | शिक्षा, विज्ञान, संस्कृति और खेल
+group: govt | Transport, digital and governance | परिवहन, डिजिटल और शासन
+
+ministry: agri | Agriculture and Farmers Welfare | कृषि एवं किसान कल्याण
+ministry: animal | Fisheries, Animal Husbandry and Dairying | मत्स्यपालन, पशुपालन एवं डेयरी
+ministry: coop | Cooperation | सहकारिता
+ministry: food | Consumer Affairs, Food and Public Distribution | उपभोक्ता मामले, खाद्य एवं सार्वजनिक वितरण
+ministry: fpi | Food Processing Industries | खाद्य प्रसंस्करण उद्योग
+ministry: rural | Rural Development | ग्रामीण विकास
+ministry: panch | Panchayati Raj | पंचायती राज
+ministry: jal | Jal Shakti | जल शक्ति
+ministry: hua | Housing and Urban Affairs | आवासन एवं शहरी कार्य
+ministry: health | Health and Family Welfare | स्वास्थ्य एवं परिवार कल्याण
+ministry: wcd | Women and Child Development | महिला एवं बाल विकास
+ministry: edu | Education | शिक्षा
+ministry: skill | Skill Development and Entrepreneurship | कौशल विकास एवं उद्यमशीलता
+ministry: labour | Labour and Employment | श्रम एवं रोज़गार
+ministry: msme | Micro, Small and Medium Enterprises | सूक्ष्म, लघु एवं मध्यम उद्यम
+ministry: fin | Finance | वित्त
+ministry: com | Commerce and Industry | वाणिज्य एवं उद्योग
+ministry: hi | Heavy Industries | भारी उद्योग
+ministry: meity | Electronics and Information Technology | इलेक्ट्रॉनिकी एवं सूचना प्रौद्योगिकी
+ministry: petro | Petroleum and Natural Gas | पेट्रोलियम एवं प्राकृतिक गैस
+ministry: power | Power | विद्युत
+ministry: mnre | New and Renewable Energy | नवीन एवं नवीकरणीय ऊर्जा
+ministry: mines | Mines | खान
+ministry: coal | Coal | कोयला
+ministry: env | Environment, Forest and Climate Change | पर्यावरण, वन एवं जलवायु परिवर्तन
+ministry: st | Science and Technology | विज्ञान एवं प्रौद्योगिकी
+ministry: sje | Social Justice and Empowerment | सामाजिक न्याय एवं अधिकारिता
+ministry: tribal | Tribal Affairs | जनजातीय कार्य
+ministry: minor | Minority Affairs | अल्पसंख्यक कार्य
+ministry: ports | Ports, Shipping and Waterways | पत्तन, पोत परिवहन एवं जलमार्ग
+ministry: civil | Civil Aviation | नागर विमानन
+ministry: road | Road Transport and Highways | सड़क परिवहन एवं राजमार्ग
+ministry: rail | Railways | रेल
+ministry: dot | Communications | संचार
+ministry: home | Home Affairs | गृह
+ministry: law | Law and Justice | विधि एवं न्याय
+ministry: stats | Statistics and Programme Implementation | सांख्यिकी एवं कार्यक्रम कार्यान्वयन
+ministry: ner | Development of North Eastern Region | उत्तर पूर्वी क्षेत्र विकास
+ministry: culture | Culture | संस्कृति
+ministry: tourism | Tourism | पर्यटन
+ministry: sports | Youth Affairs and Sports | युवा कार्यक्रम एवं खेल
+ministry: chem | Chemicals and Fertilizers | रसायन एवं उर्वरक
+ministry: mca | Corporate Affairs | कॉर्पोरेट कार्य
+ministry: dopt | Personnel, Public Grievances and Pensions | कार्मिक, लोक शिकायत एवं पेंशन
+ministry: niti | NITI Aayog (not a ministry) | नीति आयोग (मंत्रालय नहीं)
+
+= pmkisan | PM-KISAN | पीएम-किसान
+in: farm
+by: agri
+on: 2019
+pay: all
+gives: ₹6,000 a year in three equal instalments, sent straight to the bank account | साल में ₹6,000, तीन बराबर किस्तों में, सीधे बैंक खाते में
+for: farmer families who own farmland | खेती की ज़मीन के मालिक किसान परिवार
+trap: A tenant with no land in their own name gets nothing, and income-tax payers are left out. | जिस बटाईदार के नाम ज़मीन नहीं, उसे कुछ नहीं मिलता; आयकर देने वाले भी बाहर हैं।
+new: Continued up to 2030-31 (Cabinet, July 2026). | 2030-31 तक जारी (मंत्रिमंडल, जुलाई 2026)।
+
+= pmfby | PM Fasal Bima Yojana | पीएम फसल बीमा योजना
+in: farm
+by: agri
+on: 2016
+gives: crop insurance from before sowing to after harvest; the farmer pays 2% (kharif), 1.5% (rabi) or 5% (commercial and horticultural crops) | बुआई से पहले से कटाई के बाद तक फसल का बीमा; किसान 2% (ख़रीफ़), 1.5% (रबी) या 5% (वाणिज्यिक और बागवानी फसलें) देता है
+for: farmers growing the notified crops, tenants and sharecroppers too | अधिसूचित फसलें उगाने वाले किसान, बटाईदार भी
+trap: It is voluntary for States and for farmers, even for those with a crop loan (since kharif 2020). | यह राज्यों और किसानों, दोनों के लिए स्वैच्छिक है, फसली कर्ज़ लेने वालों के लिए भी (ख़रीफ़ 2020 से)।
+new: From kharif 2026 a State may add cover for damage by wild animals, at its own cost. | ख़रीफ़ 2026 से राज्य अपने खर्च पर जंगली जानवरों से नुकसान का बीमा जोड़ सकता है।
+
+= pmksy | PM Krishi Sinchayee Yojana | पीएम कृषि सिंचाई योजना
+in: farm
+by: jal
+also: agri rural
+on: 2015
+pay: shared
+gives: irrigation works, water for every field and watershed development | सिंचाई के काम, हर खेत को पानी और जलसंभर विकास
+for: farms that depend on rain | वर्षा पर निर्भर खेत
+trap: The Jal Shakti Ministry leads, but the watershed part is with the Department of Land Resources (Rural Development). | नेतृत्व जल शक्ति मंत्रालय का है, पर जलसंभर वाला हिस्सा भूमि संसाधन विभाग (ग्रामीण विकास) के पास है।
+
+= pmkusum | PM-KUSUM | पीएम-कुसुम
+in: farm
+by: mnre
+on: 2019
+gives: solar plants on farmland, stand-alone solar pumps and solar power for pumps already on the grid | खेत की ज़मीन पर सौर संयंत्र, अलग से चलने वाले सौर पंप और ग्रिड वाले पंपों के लिए सौर बिजली
+for: farmers, cooperatives and panchayats | किसान, सहकारी समितियाँ और पंचायतें
+trap: The New and Renewable Energy Ministry runs it, not Agriculture. | इसे नवीन एवं नवीकरणीय ऊर्जा मंत्रालय चलाता है, कृषि मंत्रालय नहीं।
+
+= dhandhaanya | PM Dhan-Dhaanya Krishi Yojana | पीएम धन-धान्य कृषि योजना
+in: farm
+by: agri
+also: niti
+on: 2025
+gives: 36 existing schemes of 11 departments brought together in 100 districts, for six years | 11 विभागों की 36 मौजूदा योजनाओं को 100 ज़िलों में एक साथ लाना, छह साल तक
+for: districts with low crop yield, few crops a year and little farm credit | कम उपज, साल में कम फसलें और कम कृषि ऋण वाले ज़िले
+trap: It follows the Aspirational Districts model. It is not a new cash payment to farmers. | यह आकांक्षी ज़िला कार्यक्रम के नमूने पर है। यह किसानों को नया नकद भुगतान नहीं है।
+
+= pulses | Mission for Aatmanirbharta in Pulses | दलहन आत्मनिर्भरता मिशन
+in: farm
+by: agri
+on: 2025
+pay: shared
+gives: better seed and processing units; NAFED and NCCF buy all the tur, urad and masoor that registered farmers offer, for four years | अच्छे बीज और प्रसंस्करण इकाइयाँ; नेफेड और एनसीसीएफ चार साल तक पंजीकृत किसानों की पूरी अरहर, उड़द और मसूर ख़रीदेंगे
+for: pulse growers; the aim is 350 lakh tonnes by 2030-31 | दलहन उगाने वाले किसान; लक्ष्य 2030-31 तक 350 लाख टन
+trap: The promise to buy covers three pulses, not gram and moong. | ख़रीद का वादा तीन दालों पर है, चना और मूँग पर नहीं।
+
+= oils | National Mission on Edible Oils | राष्ट्रीय खाद्य तेल मिशन
+in: farm
+by: agri
+on: 2021
+pay: shared
+gives: help to grow oil palm (2021) and, in a second part, oilseeds (2024) | ऑयल पाम (2021) और दूसरे हिस्से में तिलहन (2024) उगाने में मदद
+for: growers; the oil palm part gives special weight to the North-East and the Andaman and Nicobar Islands | किसान; ऑयल पाम वाले हिस्से में पूर्वोत्तर और अंडमान-निकोबार पर खास ज़ोर
+trap: Palm oil comes from a tree crop that needs a lot of water. It is not an oilseed like mustard. | पाम तेल एक पेड़ से मिलता है जिसे बहुत पानी चाहिए। यह सरसों जैसा तिलहन नहीं है।
+
+= nmnf | National Mission on Natural Farming | राष्ट्रीय प्राकृतिक खेती मिशन
+in: farm
+by: agri
+on: 2024
+pay: shared
+gives: clusters of villages, bio-input centres and trained local guides (Krishi Sakhis) | गाँवों के समूह, जैव-सामग्री केंद्र और प्रशिक्षित स्थानीय मार्गदर्शक (कृषि सखी)
+for: farmers who want to farm without chemicals | बिना रसायन के खेती करने के इच्छुक किसान
+trap: Natural farming uses what the farm itself has, such as cow dung. Organic farming may buy its inputs from outside. | प्राकृतिक खेती में खेत की अपनी चीज़ें लगती हैं, जैसे गोबर। जैविक खेती में सामग्री बाहर से भी ख़रीदी जा सकती है।
+
+= digagri | Digital Agriculture Mission | डिजिटल कृषि मिशन
+in: farm
+by: agri
+on: 2024
+gives: AgriStack (farmer ID, village maps, register of crops sown), a decision support system and soil maps | एग्रीस्टैक (किसान पहचान, गाँव के नक्शे, बोई फसल का रजिस्टर), निर्णय सहायता प्रणाली और मिट्टी के नक्शे
+for: farmers and State farm departments | किसान और राज्यों के कृषि विभाग
+trap: The farmer ID is linked to land records; it is not a new land title. | किसान पहचान भूमि अभिलेखों से जुड़ी है; यह ज़मीन का नया मालिकाना काग़ज़ नहीं है।
+
+= aif | Agriculture Infrastructure Fund | कृषि अवसंरचना कोष
+in: farm
+by: agri
+on: 2020
+gives: bank loans for stores, cold chains and sorting units, with a 3% cut in interest on loans up to ₹2 crore | भंडार, शीत शृंखला और छँटाई इकाइयों के लिए बैंक ऋण; ₹2 करोड़ तक के ऋण पर ब्याज में 3% की छूट
+for: farmers, producer organisations, cooperatives, self-help groups, start-ups | किसान, उत्पादक संगठन, सहकारी समितियाँ, स्वयं सहायता समूह, स्टार्टअप
+trap: It lends through banks. It is not a grant. | यह बैंकों के ज़रिए ऋण देता है। यह अनुदान नहीं है।
+new: Loan target doubled from ₹1 lakh crore to ₹2 lakh crore (February 2026). | ऋण का लक्ष्य ₹1 लाख करोड़ से बढ़ाकर ₹2 लाख करोड़ (फ़रवरी 2026)।
+
+= enam | e-NAM | ई-नाम
+in: farm
+by: agri
+on: 2016
+pay: all
+gives: one online trading platform that joins the regulated markets (mandis) | विनियमित मंडियों को जोड़ने वाला एक ऑनलाइन व्यापार मंच
+for: farmers and traders | किसान और व्यापारी
+trap: It links the APMC mandis; it does not replace them. The Small Farmers' Agribusiness Consortium runs it. | यह एपीएमसी मंडियों को जोड़ता है, उनकी जगह नहीं लेता। इसे लघु कृषक कृषि व्यापार संघ चलाता है।
+
+= kcc | Kisan Credit Card | किसान क्रेडिट कार्ड
+in: farm
+by: agri
+also: fin
+on: 1998
+gives: a running loan for crops and farm needs, with lower interest for those who repay on time | फसल और खेती की ज़रूरतों के लिए चलता ऋण; समय पर लौटाने पर कम ब्याज
+for: farmers, tenants, and also those who raise animals or fish | किसान, बटाईदार, और पशु या मछली पालने वाले भी
+trap: Animal husbandry and fisheries were added in 2018-19; it is not for crops alone. | पशुपालन और मछली पालन 2018-19 में जुड़े; यह केवल फसलों के लिए नहीं है।
+
+= shc | Soil Health Card | मृदा स्वास्थ्य कार्ड
+in: farm
+by: agri
+on: 2015
+gives: a report on 12 soil measures with advice on fertiliser for each crop | मिट्टी के 12 मापों की रिपोर्ट और हर फसल के लिए खाद की सलाह
+for: every farm holding | हर जोत
+trap: It advises; it gives no free fertiliser. | यह सलाह देता है; मुफ़्त खाद नहीं देता।
+
+= pkvy | Paramparagat Krishi Vikas Yojana | परंपरागत कृषि विकास योजना
+in: farm
+by: agri
+on: 2015
+pay: shared
+gives: organic farming in clusters, with certification by the farmers' own groups (PGS) | समूहों में जैविक खेती, किसानों के अपने समूहों से प्रमाणन (पीजीएस)
+for: all States except the North-East, which has its own scheme (MOVCDNER) | पूर्वोत्तर को छोड़ सभी राज्य; पूर्वोत्तर की अपनी योजना है (MOVCDNER)
+
+= pmkmy | PM Kisan Maandhan Yojana | पीएम किसान मानधन योजना
+in: farm
+by: agri
+also: fin
+on: 2019
+pay: all
+gives: ₹3,000 a month from the age of 60; the Centre adds as much as the farmer saves | 60 वर्ष की आयु से ₹3,000 महीना; किसान जितना जमा करे उतना ही केंद्र जोड़ता है
+for: farmers aged 18 to 40 with up to 2 hectares | 18 से 40 वर्ष के किसान जिनके पास 2 हेक्टेयर तक ज़मीन है
+trap: LIC manages the pension fund, not PFRDA. | पेंशन कोष एलआईसी सँभालता है, पीएफआरडीए नहीं।
+
+= cotton | Mission for Cotton Productivity | कपास उत्पादकता मिशन
+in: farm
+by: agri
+on: 2026
+gives: ₹5,659 crore up to 2030-31 for better seed, closer planting, extra-long-staple cotton and cleaner ginning | 2030-31 तक ₹5,659 करोड़: बेहतर बीज, घनी रोपाई, अतिरिक्त लंबे रेशे वाली कपास और साफ ओटाई
+for: cotton growers and ginning units | कपास किसान और ओटाई इकाइयाँ
+trap: The 5F idea is Farm to Fibre to Factory to Fashion to Foreign. The Textiles Ministry works with Agriculture on it. | 5F का अर्थ है: खेत, रेशा, कारखाना, फ़ैशन, विदेश। इसमें वस्त्र मंत्रालय कृषि मंत्रालय के साथ काम करता है।
+new: Approved in May 2026. | मई 2026 में मंज़ूर।
+
+= dronedidi | Namo Drone Didi | नमो ड्रोन दीदी
+in: farm
+by: agri
+on: 2023
+pay: all
+gives: 80% of the cost of a drone, up to ₹8 lakh, and pilot training, so that a group can rent out spraying | ड्रोन की लागत का 80%, अधिकतम ₹8 लाख, और पायलट प्रशिक्षण, ताकि समूह किराए पर छिड़काव कर सके
+for: women's self-help groups | महिला स्वयं सहायता समूह
+trap: The help goes to the group, not to one woman, and the Agriculture Ministry runs it. | मदद समूह को मिलती है, किसी एक महिला को नहीं; इसे कृषि मंत्रालय चलाता है।
+
+= gokul | Rashtriya Gokul Mission | राष्ट्रीय गोकुल मिशन
+in: farm
+by: animal
+also: agri
+on: 2014
+gives: better breeding of Indian cattle and buffaloes: artificial insemination, IVF, sorted semen | भारतीय गाय-भैंसों की बेहतर नस्ल: कृत्रिम गर्भाधान, आईवीएफ, लिंग-चयनित वीर्य
+for: milk producers | दूध उत्पादक
+
+= pmmsy | PM Matsya Sampada Yojana | पीएम मत्स्य संपदा योजना
+in: farm
+by: animal
+on: 2020
+gives: more fish, less loss after the catch, safer boats and a "Blue Revolution" | ज़्यादा मछली, पकड़ के बाद कम नुकसान, सुरक्षित नावें और "नीली क्रांति"
+for: fishers, fish farmers and fish workers | मछुआरे, मछली पालक और मछली उद्योग के श्रमिक
+trap: Fisheries has had its own ministry (with animal husbandry) since 2019. It is not under Agriculture. | 2019 से मत्स्यपालन का (पशुपालन के साथ) अपना मंत्रालय है। यह कृषि मंत्रालय में नहीं है।
+
+= white2 | White Revolution 2.0 | श्वेत क्रांति 2.0
+in: farm
+by: coop
+on: 2024
+gives: new dairy cooperatives, so that they collect half as much milk again within five years | नई डेयरी सहकारी समितियाँ, ताकि पाँच साल में वे डेढ़ गुना दूध जुटाएँ
+for: milk producers, women above all | दूध उत्पादक, सबसे पहले महिलाएँ
+trap: The first White Revolution was Operation Flood (1970) under the NDDB. | पहली श्वेत क्रांति एनडीडीबी का ऑपरेशन फ़्लड (1970) थी।
+
+= sampada | PM Kisan SAMPADA Yojana | पीएम किसान संपदा योजना
+in: farm
+by: fpi
+on: 2017
+pay: all
+gives: mega food parks, cold chains, food processing units and testing labs | मेगा फ़ूड पार्क, शीत शृंखला, खाद्य प्रसंस्करण इकाइयाँ और जाँच प्रयोगशालाएँ
+for: food businesses and the farmers who supply them | खाद्य व्यवसाय और उन्हें माल देने वाले किसान
+trap: Do not mix it up with PM Matsya Sampada, which is for fisheries. | इसे पीएम मत्स्य संपदा से न मिलाएँ, जो मछली पालन के लिए है।
+
+= pmfme | PMFME (micro food units) | पीएमएफएमई (सूक्ष्म खाद्य इकाइयाँ)
+in: farm
+by: fpi
+also: agri
+on: 2020
+pay: shared
+gives: a subsidy of 35% of the project cost, up to ₹10 lakh, tied to a bank loan | परियोजना लागत का 35%, अधिकतम ₹10 लाख, बैंक ऋण से जुड़ी सब्सिडी
+for: tiny food units; it follows "One District One Product" | बहुत छोटी खाद्य इकाइयाँ; यह "एक ज़िला एक उत्पाद" पर चलती है
+
+= pmgkay | Free grain (NFSA and PMGKAY) | मुफ़्त अनाज (एनएफएसए और पीएमजीकेएवाई)
+in: health
+by: food
+on: 2013
+gives: 5 kg of grain a person a month, or 35 kg a family for the poorest (Antyodaya), free for five years from January 2024 | हर व्यक्ति को महीने में 5 किलो अनाज, या सबसे ग़रीब परिवार (अंत्योदय) को 35 किलो; जनवरी 2024 से पाँच साल तक मुफ़्त
+for: up to 75% of rural and 50% of urban people: about 81 crore | गाँवों के 75% और शहरों के 50% तक लोग: क़रीब 81 करोड़
+trap: The food security law is of 2013. The free-grain scheme began in 2020, during COVID-19. | खाद्य सुरक्षा क़ानून 2013 का है। मुफ़्त अनाज की योजना 2020 में, कोविड-19 के समय शुरू हुई।
+
+= sarthak | SARTHAK-PDS | सार्थक-पीडीएस
+in: health
+by: food
+on: 2026
+gives: ₹25,530 crore up to March 2031 to help States move grain, pay ration dealers and run the system by computer | मार्च 2031 तक ₹25,530 करोड़: राज्यों को अनाज ढुलाई, राशन डीलरों के कमीशन और कंप्यूटर व्यवस्था में मदद
+for: the ration system in all States | सभी राज्यों की राशन व्यवस्था
+trap: It pays for running the system. It does not change how much grain a person gets. | यह व्यवस्था चलाने का खर्च देता है। इससे किसी को मिलने वाले अनाज की मात्रा नहीं बदलती।
+new: Approved in May 2026; it merged two older schemes. | मई 2026 में मंज़ूर; इसमें दो पुरानी योजनाएँ मिला दी गईं।
+
+= onorc | One Nation One Ration Card | एक राष्ट्र एक राशन कार्ड
+in: health
+by: food
+on: 2019
+gives: a family can take its grain from any ration shop in India, or in parts from two places | परिवार देश की किसी भी राशन दुकान से अनाज ले सकता है, या दो जगह से हिस्सों में
+for: ration card holders, above all migrant workers | राशन कार्ड धारक, सबसे पहले प्रवासी श्रमिक
+trap: No new card is needed: the old card works with Aadhaar. | नए कार्ड की ज़रूरत नहीं: पुराना कार्ड ही आधार के साथ चलता है।
+
+= poshan2 | Saksham Anganwadi and Poshan 2.0 | सक्षम आंगनवाड़ी और पोषण 2.0
+in: health
+by: wcd
+on: 2021
+pay: shared
+gives: extra food, growth checks, early learning and better anganwadi centres | पूरक भोजन, बढ़त की जाँच, प्रारंभिक शिक्षा और बेहतर आंगनवाड़ी केंद्र
+for: children under 6, pregnant and nursing mothers; also girls of 14 to 18 in the Aspirational Districts and the North-East | 6 वर्ष से छोटे बच्चे, गर्भवती और दूध पिलाने वाली माताएँ; आकांक्षी ज़िलों और पूर्वोत्तर में 14 से 18 वर्ष की लड़कियाँ भी
+
+= pmposhan | PM POSHAN | पीएम पोषण
+in: health
+by: edu
+on: 2021
+pay: shared
+gives: one hot cooked meal on every school day | हर स्कूल दिवस पर एक गर्म पका भोजन
+for: children from pre-school to Class 8 in government and aided schools | सरकारी और सहायता प्राप्त स्कूलों में पूर्व-प्राथमिक से कक्षा 8 तक के बच्चे
+trap: The Education Ministry runs it, not Women and Child Development. It was the Mid-Day Meal Scheme (1995). | इसे शिक्षा मंत्रालय चलाता है, महिला एवं बाल विकास नहीं। इसका पुराना नाम मध्याह्न भोजन योजना (1995) था।
+
+= pmjay | Ayushman Bharat PM-JAY | आयुष्मान भारत पीएम-जय
+in: health
+by: health
+on: 2018
+pay: shared
+gives: hospital treatment up to ₹5 lakh a family a year, without cash | साल में प्रति परिवार ₹5 लाख तक अस्पताल में बिना नकद इलाज
+for: poor and at-risk families; since October 2024 everyone aged 70 or more, whatever the income | ग़रीब और जोखिम वाले परिवार; अक्टूबर 2024 से 70 वर्ष या अधिक के सभी लोग, आय चाहे जो हो
+trap: It is for hospital stays, not for ordinary visits to a doctor. There is no limit on family size. | यह अस्पताल में भर्ती के लिए है, डॉक्टर को सामान्य दिखाने के लिए नहीं। परिवार के आकार की कोई सीमा नहीं है।
+
+= aam | Ayushman Arogya Mandir | आयुष्मान आरोग्य मंदिर
+in: health
+by: health
+on: 2018
+pay: shared
+gives: free basic care, tests and medicines close to home | घर के पास मुफ़्त बुनियादी इलाज, जाँच और दवाएँ
+for: everyone | सभी लोग
+trap: These are the old Health and Wellness Centres, renamed in 2023. They are one part of Ayushman Bharat; PM-JAY is another. | ये पुराने स्वास्थ्य एवं कल्याण केंद्र हैं, 2023 में नया नाम मिला। ये आयुष्मान भारत का एक हिस्सा हैं; पीएम-जय दूसरा हिस्सा है।
+
+= abdm | Ayushman Bharat Digital Mission | आयुष्मान भारत डिजिटल मिशन
+in: health
+by: health
+on: 2021
+pay: all
+gives: a 14-digit health account number (ABHA) that links a person's records, if they agree | 14 अंकों का स्वास्थ्य खाता नंबर (आभा), जो सहमति से व्यक्ति के रिकॉर्ड जोड़ता है
+for: anyone who wants it | जो भी चाहे
+trap: An ABHA number is not insurance and is not compulsory. Many mix it up with the PM-JAY card. | आभा नंबर बीमा नहीं है और अनिवार्य भी नहीं। कई लोग इसे पीएम-जय कार्ड समझ लेते हैं।
+
+= abhim | PM-ABHIM | पीएम-एबीएचआईएम
+in: health
+by: health
+on: 2021
+gives: critical care blocks, public health labs in every district and better watch over outbreaks | गंभीर देखभाल खंड, हर ज़िले में सार्वजनिक स्वास्थ्य प्रयोगशाला और बीमारियों पर बेहतर निगरानी
+for: district hospitals and public health systems | ज़िला अस्पताल और सार्वजनिक स्वास्थ्य व्यवस्था
+trap: It builds hospitals and labs. It does not pay a patient's bill. | यह अस्पताल और प्रयोगशालाएँ बनाता है। मरीज़ का बिल नहीं भरता।
+
+= janaushadhi | PM Bhartiya Janaushadhi Pariyojana | पीएम भारतीय जनऔषधि परियोजना
+in: health
+by: chem
+on: 2008
+gives: generic medicines at low prices through Janaushadhi Kendras | जनऔषधि केंद्रों से कम दाम पर जेनेरिक दवाएँ
+for: everyone | सभी लोग
+trap: The Department of Pharmaceuticals (Chemicals and Fertilizers) runs it, not the Health Ministry. | इसे औषध विभाग (रसायन एवं उर्वरक) चलाता है, स्वास्थ्य मंत्रालय नहीं।
+
+= pmrahat | PM RAHAT | पीएम राहत
+in: health
+by: road
+also: health
+on: 2026
+gives: treatment without cash up to ₹1.5 lakh for seven days after a road accident; dial 112 | सड़क दुर्घटना के बाद सात दिन तक ₹1.5 लाख तक बिना नकद इलाज; 112 डायल करें
+for: anyone hurt by a motor vehicle on any road | किसी भी सड़क पर मोटर वाहन से घायल कोई भी व्यक्ति
+trap: The Road Transport Ministry runs it, under the Motor Vehicles Act. The Health Ministry does not. | इसे सड़क परिवहन मंत्रालय मोटर वाहन अधिनियम के तहत चलाता है, स्वास्थ्य मंत्रालय नहीं।
+new: Launched on 13 February 2026. | 13 फ़रवरी 2026 को शुरू।
+
+= indradhanush | Mission Indradhanush | मिशन इंद्रधनुष
+in: health
+by: health
+on: 2014
+gives: extra vaccination rounds in places with low coverage | कम टीकाकरण वाले इलाकों में अतिरिक्त टीकाकरण दौर
+for: children and pregnant women whom routine vaccination missed | वे बच्चे और गर्भवती महिलाएँ जो नियमित टीकाकरण से छूट गए
+trap: It fills gaps in the Universal Immunisation Programme (1985). It did not replace it. | यह सार्वभौमिक टीकाकरण कार्यक्रम (1985) की कमी भरता है, उसकी जगह नहीं लेता।
+
+= tb | PM TB Mukt Bharat Abhiyaan | पीएम टीबी मुक्त भारत अभियान
+in: health
+by: health
+on: 2022
+gives: food baskets and other help from Ni-kshay Mitras (donors) | निक्षय मित्रों (दानदाताओं) से भोजन की टोकरी और दूसरी मदद
+for: people under treatment for tuberculosis | टीबी का इलाज करा रहे लोग
+trap: The Government's own money help of ₹1,000 a month is a different scheme: Ni-kshay Poshan Yojana (2018). | सरकार की अपनी ₹1,000 महीने की मदद अलग योजना है: निक्षय पोषण योजना (2018)।
+
+= jjm | Jal Jeevan Mission | जल जीवन मिशन
+in: health
+by: jal
+on: 2019
+pay: shared
+gives: a working tap in every rural home, with at least 55 litres a person a day | हर ग्रामीण घर में चालू नल, प्रति व्यक्ति प्रतिदिन कम से कम 55 लीटर
+for: rural households, schools and anganwadis | ग्रामीण परिवार, स्कूल और आंगनवाड़ी
+trap: Clean water from a tap, not wells or pumps on the street. Cities are under AMRUT 2.0. | नल से साफ पानी, गली के हैंडपंप नहीं। शहर अमृत 2.0 में आते हैं।
+new: JJM 2.0: extended to December 2028, outlay raised to ₹8.69 lakh crore; about 82% of homes had a tap by May 2026. | जेजेएम 2.0: दिसंबर 2028 तक बढ़ा, कुल राशि ₹8.69 लाख करोड़; मई 2026 तक क़रीब 82% घरों में नल।
+
+= sbm | Swachh Bharat Mission | स्वच्छ भारत मिशन
+in: health
+by: jal
+also: hua
+on: 2014
+pay: shared
+gives: household toilets, then waste treatment and clean villages and towns | घरों में शौचालय, फिर कचरे का निपटान और साफ गाँव-शहर
+for: rural and urban areas | गाँव और शहर
+trap: The Jal Shakti Ministry runs the rural part, Housing and Urban Affairs the urban part. ODF++ also needs safe treatment of toilet sludge. | गाँव वाला हिस्सा जल शक्ति मंत्रालय चलाता है, शहर वाला आवासन एवं शहरी कार्य। ODF++ के लिए शौचालय के गाद का सुरक्षित निपटान भी चाहिए।
+
+= atalbhujal | Atal Bhujal Yojana | अटल भूजल योजना
+in: health
+by: jal
+on: 2019
+pay: all
+gives: villages plan and save their own groundwater, with money for good results | गाँव अपने भूजल की योजना बनाते और बचत करते हैं; अच्छे नतीजे पर धन
+for: water-short areas of seven States, from Haryana to Karnataka | हरियाणा से कर्नाटक तक सात राज्यों के पानी की कमी वाले इलाके
+trap: The World Bank shares the cost. It covers seven States, not the whole country. | विश्व बैंक खर्च में हिस्सा देता है। यह सात राज्यों में है, पूरे देश में नहीं।
+
+= gange | Namami Gange | नमामि गंगे
+in: health
+by: jal
+on: 2014
+pay: all
+gives: sewage plants, clean ghats and care for river life | सीवेज संयंत्र, साफ घाट और नदी के जीवों की देखभाल
+for: the Ganga and the rivers that join it | गंगा और उसमें मिलने वाली नदियाँ
+trap: The National Mission for Clean Ganga carries it out. The National Ganga Council is chaired by the Prime Minister. | इसे राष्ट्रीय स्वच्छ गंगा मिशन लागू करता है। राष्ट्रीय गंगा परिषद के अध्यक्ष प्रधानमंत्री हैं।
+
+= shakti | Mission Shakti | मिशन शक्ति
+in: women
+by: wcd
+on: 2021
+pay: shared
+gives: Sambal (safety: One Stop Centres, helpline 181, Beti Bachao, Nari Adalat) and Samarthya (support: PMMVY, creches, hostels, Shakti Sadan) | संबल (सुरक्षा: वन स्टॉप सेंटर, हेल्पलाइन 181, बेटी बचाओ, नारी अदालत) और सामर्थ्य (सहारा: पीएमएमवीवाई, पालना, छात्रावास, शक्ति सदन)
+for: women in need of safety, help or work support | सुरक्षा, मदद या काम में सहारे की ज़रूरत वाली महिलाएँ
+trap: UPSC may swap the two halves: Sambal is safety, Samarthya is empowerment. | UPSC दोनों हिस्से बदल सकता है: संबल सुरक्षा है, सामर्थ्य सशक्तीकरण।
+
+= pmmvy | PM Matru Vandana Yojana | पीएम मातृ वंदना योजना
+in: women
+by: wcd
+on: 2017
+pay: shared
+gives: ₹5,000 for the first child; ₹6,000 for the second, if it is a girl | पहले बच्चे पर ₹5,000; दूसरे पर ₹6,000, यदि वह लड़की हो
+for: pregnant and nursing mothers | गर्भवती और दूध पिलाने वाली माताएँ
+trap: For the second child the money comes only for a girl. Women in regular government jobs are left out. | दूसरे बच्चे पर धन केवल लड़की होने पर मिलता है। नियमित सरकारी नौकरी वाली महिलाएँ बाहर हैं।
+
+= bbbp | Beti Bachao Beti Padhao | बेटी बचाओ बेटी पढ़ाओ
+in: women
+by: wcd
+also: health edu
+on: 2015
+gives: campaigns and local action to stop sex selection and keep girls in school | लिंग चयन रोकने और लड़कियों को स्कूल में बनाए रखने के अभियान
+for: all districts | सभी ज़िले
+trap: It gives no money to girls. Three ministries work on it: Women and Child Development, Health and Education. Launched at Panipat. | यह लड़कियों को पैसा नहीं देता। इसमें तीन मंत्रालय हैं: महिला एवं बाल विकास, स्वास्थ्य और शिक्षा। शुरुआत पानीपत से हुई।
+
+= vatsalya | Mission Vatsalya | मिशन वात्सल्य
+in: women
+by: wcd
+on: 2021
+pay: shared
+gives: child care homes, foster care, adoption help and Childline 1098 | बाल देखभाल गृह, पालन-पोषण देखभाल, गोद लेने में मदद और चाइल्डलाइन 1098
+for: children in trouble, or in conflict with the law | मुश्किल में पड़े या क़ानून से टकराव में आए बच्चे
+trap: NPS Vatsalya is a savings plan of the Finance Ministry. It has nothing to do with this mission. | एनपीएस वात्सल्य वित्त मंत्रालय की बचत योजना है। इसका इस मिशन से कोई संबंध नहीं।
+
+= sukanya | Sukanya Samriddhi Yojana | सुकन्या समृद्धि योजना
+in: women
+by: fin
+also: dot
+on: 2015
+gives: a savings account with a good rate of interest and tax benefits, open for 21 years | अच्छे ब्याज और कर लाभ वाला बचत खाता, 21 साल का
+for: girls below 10; normally two girls in a family | 10 वर्ष से छोटी लड़कियाँ; सामान्यतः एक परिवार में दो
+trap: The family pays in for 15 years; the account ends 21 years after it was opened, not when the girl turns 21. | परिवार 15 साल जमा करता है; खाता खुलने के 21 साल बाद पूरा होता है, लड़की के 21 की होने पर नहीं।
+
+= ujjwala | PM Ujjwala Yojana | पीएम उज्ज्वला योजना
+in: women
+by: petro
+on: 2016
+pay: all
+gives: an LPG connection without deposit, and help with refills | बिना जमा राशि के एलपीजी कनेक्शन, और दोबारा भरवाने में मदद
+for: adult women of poor homes with no LPG connection | बिना एलपीजी कनेक्शन वाले ग़रीब घरों की वयस्क महिलाएँ
+trap: The connection is in the woman's name. "Ujjawala" (with an extra a) was an anti-trafficking scheme, now in Shakti Sadan. | कनेक्शन महिला के नाम होता है। "उज्जवला" नाम की दूसरी योजना मानव तस्करी के विरुद्ध थी, जो अब शक्ति सदन में है।
+
+= nrlm | DAY-NRLM and Lakhpati Didi | डीएवाई-एनआरएलएम और लखपति दीदी
+in: women
+by: rural
+also: wcd
+on: 2011
+pay: shared
+gives: self-help groups, low-interest bank loans and help to start small work | स्वयं सहायता समूह, कम ब्याज पर बैंक ऋण और छोटा काम शुरू करने में मदद
+for: poor rural women; over 10 crore are in groups | ग़रीब ग्रामीण महिलाएँ; 10 करोड़ से अधिक समूहों में हैं
+trap: A Lakhpati Didi is a member whose household earns ₹1 lakh or more a year. It is not ₹1 lakh in the bank, nor a grant. | लखपति दीदी वह सदस्य है जिसका परिवार साल में ₹1 लाख या अधिक कमाता है। यह बैंक में ₹1 लाख या अनुदान नहीं है।
+new: Target doubled to 6 crore Lakhpati Didis by March 2029; 3.76 crore by June 2026. | लक्ष्य दोगुना: मार्च 2029 तक 6 करोड़ लखपति दीदी; जून 2026 तक 3.76 करोड़।
+
+= samajik | PM Samajik Sahayata Yojana | पीएम सामाजिक सहायता योजना
+in: social
+by: rural
+on: 1995
+pay: all
+gives: monthly pensions for the old, widows and persons with disabilities, and one payment when the earner dies | बुज़ुर्गों, विधवाओं और दिव्यांगजनों को मासिक पेंशन, और कमाने वाले की मृत्यु पर एक बार की मदद
+for: poor families | ग़रीब परिवार
+trap: This is the old National Social Assistance Programme (NSAP) of 1995 under a new name. Its base is Article 41, a Directive Principle. | यह 1995 का राष्ट्रीय सामाजिक सहायता कार्यक्रम (एनएसएपी) ही है, नए नाम से। इसका आधार अनुच्छेद 41 है, जो नीति निदेशक तत्व है।
+new: Renamed in October 2026. Disability pension now starts at 40% disability (it was 80%), from birth: ₹375 a month, or ₹625 from the age of 80. | अक्टूबर 2026 में नया नाम। दिव्यांग पेंशन अब 40% दिव्यांगता पर (पहले 80%), जन्म से ही: ₹375 महीना, 80 वर्ष से ₹625।
+
+= janman | PM-JANMAN | पीएम-जनमन
+in: social
+by: tribal
+also: sje
+on: 2023
+gives: homes, roads, water, power, mobile clinics and hostels: 11 kinds of work by 9 ministries | घर, सड़क, पानी, बिजली, चलते-फिरते दवाखाने और छात्रावास: 9 मंत्रालयों के 11 काम
+for: the 75 Particularly Vulnerable Tribal Groups (PVTGs) | 75 विशेष रूप से कमज़ोर जनजातीय समूह (पीवीटीजी)
+trap: It is only for PVTGs. Dharti Aaba covers all tribal-majority villages. | यह केवल पीवीटीजी के लिए है। धरती आबा सभी जनजाति-बहुल गाँवों के लिए है।
+new: Extended to March 2027. | मार्च 2027 तक बढ़ाया गया।
+
+= dhartiaaba | Dharti Aaba Janjatiya Gram Utkarsh Abhiyan | धरती आबा जनजातीय ग्राम उत्कर्ष अभियान
+in: social
+by: tribal
+also: sje
+on: 2024
+gives: 25 kinds of work by 17 ministries in about 63,800 villages | क़रीब 63,800 गाँवों में 17 मंत्रालयों के 25 काम
+for: villages where tribal people are the majority, and tribal villages in Aspirational Districts | जनजाति-बहुल गाँव, और आकांक्षी ज़िलों के जनजातीय गाँव
+trap: "Dharti Aaba" is Birsa Munda. It was launched at Hazaribagh, Jharkhand, on 2 October 2024. | "धरती आबा" बिरसा मुंडा हैं। शुरुआत 2 अक्टूबर 2024 को हज़ारीबाग, झारखंड से हुई।
+
+= emrs | Eklavya Model Residential Schools | एकलव्य मॉडल आवासीय विद्यालय
+in: social
+by: tribal
+also: edu
+on: 1997
+pay: all
+gives: free boarding schools from Class 6 to 12 | कक्षा 6 से 12 तक मुफ़्त आवासीय स्कूल
+for: Scheduled Tribe children | अनुसूचित जनजाति के बच्चे
+trap: The Tribal Affairs Ministry runs them, not Education. Navodaya schools are under Education. | इन्हें जनजातीय कार्य मंत्रालय चलाता है, शिक्षा नहीं। नवोदय विद्यालय शिक्षा मंत्रालय में हैं।
+
+= vandhan | PM Van Dhan Yojana | पीएम वन धन योजना
+in: social
+by: tribal
+also: env
+on: 2018
+gives: centres where gatherers clean, process and sell forest produce | केंद्र, जहाँ वन उपज को साफ करके, तैयार करके बेचा जाता है
+for: tribal people who gather minor forest produce | लघु वनोपज जुटाने वाले जनजातीय लोग
+trap: TRIFED carries it out. Do not mix it up with Jan Dhan, which is about bank accounts. | इसे ट्राइफ़ेड लागू करता है। इसे जन धन से न मिलाएँ, जो बैंक खातों के लिए है।
+
+= pmajay | PM-AJAY | पीएम-अजय
+in: social
+by: sje
+on: 2021
+pay: all
+gives: better Scheduled Caste villages (Adarsh Gram), money for livelihood projects and hostels | अनुसूचित जाति के बेहतर गाँव (आदर्श ग्राम), आजीविका परियोजनाओं के लिए धन और छात्रावास
+for: Scheduled Castes | अनुसूचित जातियाँ
+trap: It joined three older schemes for Scheduled Castes. PM-JANMAN is for tribes. | इसमें अनुसूचित जातियों की तीन पुरानी योजनाएँ मिलीं। पीएम-जनमन जनजातियों के लिए है।
+
+= yasasvi | PM-YASASVI | पीएम-यशस्वी
+in: social
+by: sje
+also: edu
+on: 2021
+gives: scholarships before and after Class 10, and places in top schools and colleges | कक्षा 10 से पहले और बाद की छात्रवृत्ति, और अच्छे स्कूल-कॉलेजों में पढ़ाई
+for: students of Other Backward Classes, Economically Backward Classes and denotified tribes | अन्य पिछड़ा वर्ग, आर्थिक रूप से पिछड़ा वर्ग और विमुक्त जनजातियों के विद्यार्थी
+trap: Scheduled Castes and Tribes have their own scholarships; this one is not for them. | अनुसूचित जाति और जनजाति की अपनी छात्रवृत्तियाँ हैं; यह उनके लिए नहीं है।
+
+= seed | SEED (denotified tribes) | सीड (विमुक्त जनजातियाँ)
+in: social
+by: sje
+also: tribal
+on: 2022
+gives: coaching, health cover, livelihood help and money for a house | कोचिंग, स्वास्थ्य बीमा, आजीविका में मदद और घर के लिए धन
+for: denotified, nomadic and semi-nomadic communities | विमुक्त, घुमंतू और अर्ध-घुमंतू समुदाय
+trap: "Denotified" means freed in 1952 from the colonial Criminal Tribes Act. Many are in no reserved list. | "विमुक्त" यानी 1952 में औपनिवेशिक आपराधिक जनजाति अधिनियम से मुक्त। इनमें से कई किसी आरक्षित सूची में नहीं हैं।
+
+= smile | SMILE | स्माइल
+in: social
+by: sje
+on: 2022
+pay: all
+gives: scholarships, skills, health care and shelter homes (Garima Greh) | छात्रवृत्ति, कौशल, इलाज और आश्रय गृह (गरिमा गृह)
+for: transgender persons, and people who live by begging | ट्रांसजेंडर व्यक्ति, और भीख पर जीने वाले लोग
+trap: It has two parts and one name. Both are under Social Justice. | इसके दो हिस्से और एक नाम है। दोनों सामाजिक न्याय मंत्रालय में हैं।
+
+= namaste | NAMASTE | नमस्ते
+in: social
+by: sje
+also: hua
+on: 2023
+pay: all
+gives: safety gear, health cover, training and loans for cleaning machines | सुरक्षा उपकरण, स्वास्थ्य बीमा, प्रशिक्षण और सफ़ाई मशीनों के लिए ऋण
+for: sewer and septic tank workers; waste pickers were added later | सीवर और सेप्टिक टैंक के श्रमिक; कचरा बीनने वाले बाद में जुड़े
+trap: Social Justice runs it together with Housing and Urban Affairs. Manual scavenging has been banned by the Act of 2013. | इसे सामाजिक न्याय मंत्रालय आवासन एवं शहरी कार्य के साथ चलाता है। हाथ से मैला ढोना 2013 के अधिनियम से प्रतिबंधित है।
+
+= nashamukt | Nasha Mukt Bharat Abhiyaan | नशा मुक्त भारत अभियान
+in: social
+by: sje
+also: home health
+on: 2020
+gives: awareness, counselling and links to treatment centres; helpline 14446 | जागरूकता, परामर्श और उपचार केंद्रों से जोड़ना; हेल्पलाइन 14446
+for: young people and families hit by drug use | नशे से प्रभावित युवा और परिवार
+trap: Social Justice handles the demand for drugs; the Home Ministry's Narcotics Control Bureau handles the supply. | नशे की माँग घटाना सामाजिक न्याय मंत्रालय का काम है; आपूर्ति रोकना गृह मंत्रालय के स्वापक नियंत्रण ब्यूरो का।
+
+= avyay | Atal Vayo Abhyuday Yojana | अटल वयो अभ्युदय योजना
+in: social
+by: sje
+on: 2021
+pay: all
+gives: homes for the old, free aids such as hearing machines (Rashtriya Vayoshri) and Elderline 14567 | वृद्धाश्रम, सुनने की मशीन जैसे मुफ़्त उपकरण (राष्ट्रीय वयोश्री) और एल्डरलाइन 14567
+for: people aged 60 or more | 60 वर्ष या अधिक के लोग
+trap: The old-age pension is not part of it. That is PM Samajik Sahayata, under Rural Development. | वृद्धावस्था पेंशन इसका हिस्सा नहीं है। वह ग्रामीण विकास की पीएम सामाजिक सहायता में है।
+
+= sugamya | Sugamya Bharat (Accessible India) | सुगम्य भारत
+in: social
+by: sje
+on: 2015
+gives: buildings, transport and websites that persons with disabilities can use | ऐसे भवन, परिवहन और वेबसाइट जिनका उपयोग दिव्यांगजन कर सकें
+for: persons with disabilities | दिव्यांगजन
+trap: The 2016 Act lists 21 disabilities. The disability department is in Social Justice, not Health. | 2016 के अधिनियम में 21 दिव्यांगताएँ हैं। दिव्यांगजन विभाग सामाजिक न्याय में है, स्वास्थ्य में नहीं।
+
+= pmvikas | PM VIKAS | पीएम विकास
+in: social
+by: minor
+on: 2025
+pay: all
+gives: skills, craft support, women's leadership and a second chance for school dropouts | कौशल, शिल्प को सहारा, महिला नेतृत्व और स्कूल छोड़ चुके लोगों को दूसरा मौका
+for: the six notified minorities: Muslims, Christians, Sikhs, Buddhists, Jains, Parsis | छह अधिसूचित अल्पसंख्यक: मुस्लिम, ईसाई, सिख, बौद्ध, जैन, पारसी
+trap: It joined five schemes, among them USTTAD, Nai Manzil and Seekho aur Kamao. | इसमें पाँच योजनाएँ मिलीं, जैसे उस्ताद, नई मंज़िल और सीखो और कमाओ।
+
+= pmjvk | PM Jan Vikas Karyakram | पीएम जन विकास कार्यक्रम
+in: social
+by: minor
+on: 2018
+pay: shared
+gives: schools, hostels, health centres and other shared buildings | स्कूल, छात्रावास, स्वास्थ्य केंद्र और दूसरे साझा भवन
+for: areas where many people of the minorities live and services are poor | वे इलाके जहाँ अल्पसंख्यक आबादी ज़्यादा और सुविधाएँ कम हैं
+trap: It builds for the whole area, so everyone there may use it. | यह पूरे इलाके के लिए बनाता है, इसलिए वहाँ का हर व्यक्ति उपयोग कर सकता है।
+
+= pmayg | PM Awas Yojana (Gramin) | पीएम आवास योजना (ग्रामीण)
+in: place
+by: rural
+on: 2016
+pay: shared
+gives: ₹1.20 lakh for a house (₹1.30 lakh in hills and the North-East), at least 25 square metres | घर के लिए ₹1.20 लाख (पहाड़ों और पूर्वोत्तर में ₹1.30 लाख), कम से कम 25 वर्ग मीटर
+for: rural families without a proper house; the aim is 4.95 crore houses by March 2029 | बिना पक्के घर वाले ग्रामीण परिवार; लक्ष्य मार्च 2029 तक 4.95 करोड़ घर
+trap: It replaced the Indira Awas Yojana. The family builds the house itself; no contractor is allowed. | इसने इंदिरा आवास योजना की जगह ली। घर परिवार ख़ुद बनाता है; ठेकेदार की अनुमति नहीं।
+
+= pmayu | PM Awas Yojana (Urban) 2.0 | पीएम आवास योजना (शहरी) 2.0
+in: place
+by: hua
+on: 2024
+pay: shared
+gives: up to ₹2.5 lakh to build or buy, cheap rental homes, or an interest subsidy on a home loan | बनाने या ख़रीदने के लिए ₹2.5 लाख तक, सस्ते किराए के घर, या गृह ऋण के ब्याज पर सब्सिडी
+for: 1 crore urban poor and middle-class families, by 2029 | 2029 तक शहरों के 1 करोड़ ग़रीब और मध्यवर्गीय परिवार
+trap: Four parts: build on own land, buy in partnership projects, rent, and interest subsidy. Rent is part of it. | चार हिस्से: अपनी ज़मीन पर निर्माण, साझेदारी वाली परियोजना में घर, किराया, और ब्याज सब्सिडी। किराया भी इसमें है।
+
+= pmgsy | PM Gram Sadak Yojana | पीएम ग्राम सड़क योजना
+in: place
+by: rural
+on: 2000
+pay: shared
+gives: all-weather roads to villages that have none; phase IV (2024) is for 25,000 habitations | जिन गाँवों में सड़क नहीं, वहाँ हर मौसम की सड़क; चौथा चरण (2024) 25,000 बसावटों के लिए
+for: rural habitations | ग्रामीण बसावटें
+trap: Rural Development runs it, not the Road Transport Ministry. | इसे ग्रामीण विकास मंत्रालय चलाता है, सड़क परिवहन नहीं।
+new: Phase III extended to March 2028 (hill bridges to March 2029). | तीसरा चरण मार्च 2028 तक बढ़ा (पहाड़ी पुल मार्च 2029 तक)।
+
+= vbgramg | VB-G RAM G | वीबी-जी राम जी
+in: place
+by: rural
+on: 2025
+pay: shared
+gives: a legal right to 125 days of paid work a year for a rural household | ग्रामीण परिवार को साल में 125 दिन के काम का क़ानूनी अधिकार
+for: rural households whose adults ask for unskilled work | वे ग्रामीण परिवार जिनके वयस्क अकुशल काम माँगें
+trap: It is an Act, not only a scheme. It took the place of MGNREGA (100 days) on 1 July 2026. No work under it for 60 days of sowing and harvest. | यह केवल योजना नहीं, अधिनियम है। 1 जुलाई 2026 को इसने मनरेगा (100 दिन) की जगह ली। बुआई-कटाई के 60 दिन इसमें काम नहीं होता।
+new: In force since 1 July 2026. The Centre pays 60% in most States and 90% in the North-East and the Himalayan States. | 1 जुलाई 2026 से लागू। केंद्र अधिकतर राज्यों में 60% और पूर्वोत्तर व हिमालयी राज्यों में 90% देता है।
+
+= svamitva | SVAMITVA | स्वामित्व
+in: place
+by: panch
+also: rural
+on: 2020
+pay: all
+gives: drone maps of the lived-in part of villages and a property card for each house owner | गाँव के आबादी वाले हिस्से का ड्रोन नक्शा और हर घर के मालिक को संपत्ति कार्ड
+for: people who own houses in villages | गाँवों में घर के मालिक
+trap: It covers homes, not farmland. The Survey of India does the mapping. | यह घरों के लिए है, खेतों के लिए नहीं। नक्शा भारतीय सर्वेक्षण विभाग बनाता है।
+
+= vgsy | PM Viksit Gram Swaraj Yojana | पीएम विकसित ग्राम स्वराज योजना
+in: place
+by: panch
+also: rural
+on: 2026
+pay: shared
+gives: training for panchayat members and better village plans, ₹7,395.55 crore up to 2030-31 | पंचायत सदस्यों का प्रशिक्षण और बेहतर ग्राम योजनाएँ, 2030-31 तक ₹7,395.55 करोड़
+for: about 32 lakh elected members of panchayats | पंचायतों के क़रीब 32 लाख निर्वाचित सदस्य
+trap: It trains and plans. It is not the Finance Commission's grant to panchayats. | यह प्रशिक्षण और योजना के लिए है। यह पंचायतों को वित्त आयोग का अनुदान नहीं है।
+new: Approved in October 2026. | अक्टूबर 2026 में मंज़ूर।
+
+= amrut | AMRUT 2.0 | अमृत 2.0
+in: place
+by: hua
+on: 2021
+pay: shared
+gives: tap water in all towns, sewers in the 500 AMRUT cities, lakes brought back to life | सभी नगरों में नल का पानी, 500 अमृत शहरों में सीवर, झीलों का पुनर्जीवन
+for: towns and cities | नगर और शहर
+trap: AMRUT is for water in cities; Jal Jeevan is for villages. | अमृत शहरों के पानी के लिए है; जल जीवन गाँवों के लिए।
+
+= svanidhi | PM SVANidhi | पीएम स्वनिधि
+in: place
+by: hua
+on: 2020
+pay: all
+gives: loans without security: ₹15,000, then ₹25,000, then ₹50,000, with an interest subsidy | बिना गारंटी ऋण: ₹15,000, फिर ₹25,000, फिर ₹50,000, ब्याज सब्सिडी के साथ
+for: street vendors | रेहड़ी-पटरी वाले
+trap: The old steps were ₹10,000, ₹20,000 and ₹50,000. They changed in August 2025. | पुराने चरण ₹10,000, ₹20,000 और ₹50,000 थे। अगस्त 2025 में बदले।
+new: A credit card for those who have repaid the second loan began on 23 January 2026. | दूसरा ऋण चुका देने वालों के लिए क्रेडिट कार्ड 23 जनवरी 2026 से शुरू।
+
+= ebus | PM e-Bus Sewa | पीएम ई-बस सेवा
+in: place
+by: hua
+also: hi
+on: 2023
+gives: 10,000 electric city buses run by private operators, with the Centre's help | केंद्र की मदद से निजी संचालकों की 10,000 इलेक्ट्रिक सिटी बसें
+for: cities, first of all those with no organised bus service | शहर, सबसे पहले वे जहाँ संगठित बस सेवा नहीं है
+trap: City buses are with Housing and Urban Affairs. PM E-DRIVE is with Heavy Industries. | सिटी बसें आवासन एवं शहरी कार्य के पास हैं। पीएम ई-ड्राइव भारी उद्योग के पास है।
+
+= ucf | Urban Challenge Fund | शहरी चुनौती कोष
+in: place
+by: hua
+on: 2026
+gives: ₹1 lakh crore for city projects; the Centre pays 25% if at least half comes from the market | शहरी परियोजनाओं के लिए ₹1 लाख करोड़; कम से कम आधा धन बाज़ार से आए तो केंद्र 25% देता है
+for: cities that win in a contest of proposals | प्रस्तावों की प्रतियोगिता में चुने गए शहर
+trap: "Market" means bonds, bank loans and private partners, not State grants. | "बाज़ार" यानी बॉन्ड, बैंक ऋण और निजी साझेदार, राज्य का अनुदान नहीं।
+new: Approved in February 2026. | फ़रवरी 2026 में मंज़ूर।
+
+= aspirational | Aspirational Districts Programme | आकांक्षी ज़िला कार्यक्रम
+in: place
+by: niti
+also: *
+on: 2018
+gives: no new money: it joins existing schemes, ranks districts and makes them compete | नया धन नहीं: मौजूदा योजनाओं को जोड़ता है, ज़िलों की रैंकिंग करता है और उनमें होड़ कराता है
+for: 112 less developed districts; 500 blocks were added in 2023 | 112 कम विकसित ज़िले; 2023 में 500 ब्लॉक जुड़े
+trap: Five themes: health and nutrition; education; farming and water; money and skills; basic infrastructure. | पाँच विषय: स्वास्थ्य-पोषण; शिक्षा; खेती-पानी; वित्त-कौशल; बुनियादी ढाँचा।
+
+= vibrant | Vibrant Villages Programme | जीवंत ग्राम कार्यक्रम
+in: place
+by: home
+also: rural
+on: 2023
+gives: roads, homes, power and work, so that people do not leave the border | सड़क, घर, बिजली और काम, ताकि लोग सीमा न छोड़ें
+for: border villages: the first part on the northern border, the second (approved 2025) on the other land borders | सीमावर्ती गाँव: पहला भाग उत्तरी सीमा पर, दूसरा (2025 में मंज़ूर) बाकी भूमि सीमाओं पर
+trap: The Home Ministry runs it. The Centre pays all of part II, but shares part I with the States. | इसे गृह मंत्रालय चलाता है। दूसरे भाग का पूरा खर्च केंद्र का है, पहले भाग का राज्यों के साथ साझा।
+new: Part II was launched in Cachar district, Assam, on 20 February 2026. | दूसरा भाग 20 फ़रवरी 2026 को असम के कछार ज़िले से शुरू।
+
+= devine | PM-DevINE 2.0 | पीएम-डिवाइन 2.0
+in: place
+by: ner
+also: home
+on: 2026
+pay: all
+gives: ₹20,000 crore, and perhaps ₹10,000 crore more, for roads and other works up to 2030-31 | 2030-31 तक सड़कों और दूसरे कामों के लिए ₹20,000 करोड़, और शायद ₹10,000 करोड़ और
+for: the eight North-Eastern States, Sikkim too | पूर्वोत्तर के आठ राज्य, सिक्किम भी
+trap: It joined PM-DevINE (2022) with the two NESIDS schemes. The North Eastern Council's schemes go on separately. | इसमें पीएम-डिवाइन (2022) और दो नेसिड्स योजनाएँ मिलीं। उत्तर पूर्वी परिषद की योजनाएँ अलग चलती रहेंगी।
+new: Approved in December 2026. | दिसंबर 2026 में मंज़ूर।
+
+= vbry | PM Viksit Bharat Rozgar Yojana | पीएम विकसित भारत रोज़गार योजना
+in: jobs
+by: labour
+also: fin
+on: 2025
+pay: all
+gives: up to ₹15,000 to a first-time worker, and up to ₹3,000 a month to the employer for each new job | पहली बार नौकरी करने वाले को ₹15,000 तक, और हर नई नौकरी पर नियोक्ता को ₹3,000 महीना तक
+for: workers paid up to ₹1 lakh a month, in jobs created from August 2025 to July 2027 | ₹1 लाख महीना तक वेतन वाले श्रमिक, अगस्त 2025 से जुलाई 2027 के बीच बनी नौकरियों में
+trap: This is the Employment Linked Incentive scheme under a new name. It works through EPFO records. | यह रोज़गार से जुड़ी प्रोत्साहन योजना ही है, नए नाम से। यह ईपीएफ़ओ के रिकॉर्ड से चलती है।
+
+= pmkvy | Skill India: PMKVY, apprentices, Jan Shikshan Sansthan | स्किल इंडिया: पीएमकेवीवाई, अप्रेंटिस, जन शिक्षण संस्थान
+in: jobs
+by: skill
+on: 2015
+pay: all
+gives: short training with a certificate; for an apprentice the Centre pays 25% of the stipend, up to ₹1,500 a month | प्रमाणपत्र वाला छोटा प्रशिक्षण; अप्रेंटिस के वज़ीफ़े का 25%, ₹1,500 महीना तक, केंद्र देता है
+for: young people; Jan Shikshan Sansthans teach people with little schooling | युवा; जन शिक्षण संस्थान कम पढ़े-लिखे लोगों को सिखाते हैं
+trap: The three were joined into one scheme in 2025. DDU-GKY is separate, under Rural Development. | 2025 में तीनों को एक योजना बना दिया गया। डीडीयू-जीकेवाई अलग है, ग्रामीण विकास में।
+
+= pmsetu | PM-SETU | पीएम-सेतु
+in: jobs
+by: skill
+on: 2025
+pay: shared
+gives: ₹60,000 crore to renew 1,000 government ITIs: 200 hubs with 800 spokes | 1,000 सरकारी आईटीआई को नया करने के लिए ₹60,000 करोड़: 200 हब और 800 स्पोक
+for: ITI trainees and industry | आईटीआई प्रशिक्षु और उद्योग
+trap: The money: Centre ₹30,000 crore, States ₹20,000 crore, industry ₹10,000 crore. | धन: केंद्र ₹30,000 करोड़, राज्य ₹20,000 करोड़, उद्योग ₹10,000 करोड़।
+
+= pmis | PM Internship Scheme | पीएम इंटर्नशिप योजना
+in: jobs
+by: mca
+on: 2024
+gives: paid work experience in the top 500 companies; ₹9,000 a month in 2026 and ₹6,000 once on joining | शीर्ष 500 कंपनियों में भत्ते के साथ काम का अनुभव; 2026 में ₹9,000 महीना और शुरू में एक बार ₹6,000
+for: young people aged 18 to 25 | 18 से 25 वर्ष के युवा
+trap: Corporate Affairs runs it, not Labour or Skill Development. An internship is not a promise of a job. | इसे कॉर्पोरेट कार्य मंत्रालय चलाता है, श्रम या कौशल नहीं। इंटर्नशिप नौकरी का वादा नहीं है।
+new: Final-year students may apply; the first rounds were for ages 21 to 24 and paid ₹5,000. | अंतिम वर्ष के विद्यार्थी भी आवेदन कर सकते हैं; पहले दौर 21 से 24 वर्ष के लिए थे और ₹5,000 देते थे।
+
+= mudra | PM MUDRA Yojana | पीएम मुद्रा योजना
+in: jobs
+by: fin
+on: 2015
+gives: loans without security: Shishu up to ₹50,000, Kishore to ₹5 lakh, Tarun to ₹10 lakh, Tarun Plus to ₹20 lakh | बिना गारंटी ऋण: शिशु ₹50,000 तक, किशोर ₹5 लाख तक, तरुण ₹10 लाख तक, तरुण प्लस ₹20 लाख तक
+for: small non-farm businesses | छोटे गैर-कृषि व्यवसाय
+trap: MUDRA does not lend to people. Banks and other lenders do; MUDRA refinances them. Tarun Plus is only for those who repaid a Tarun loan. | मुद्रा सीधे लोगों को ऋण नहीं देती। ऋण बैंक आदि देते हैं; मुद्रा उन्हें पुनर्वित्त देती है। तरुण प्लस केवल तरुण ऋण चुकाने वालों के लिए है।
+
+= pmegp | PMEGP | पीएमईजीपी
+in: jobs
+by: msme
+on: 2008
+pay: all
+gives: a subsidy of 15% to 35% of the cost of a new unit, tied to a bank loan | नई इकाई की लागत का 15% से 35% सब्सिडी, बैंक ऋण के साथ
+for: anyone above 18 who starts a new small unit | 18 वर्ष से बड़ा कोई भी व्यक्ति जो नई छोटी इकाई शुरू करे
+trap: The Khadi and Village Industries Commission leads it. A MUDRA loan carries no such subsidy. | इसका नेतृत्व खादी और ग्रामोद्योग आयोग करता है। मुद्रा ऋण में ऐसी सब्सिडी नहीं मिलती।
+
+= vishwakarma | PM Vishwakarma | पीएम विश्वकर्मा
+in: jobs
+by: msme
+on: 2023
+pay: all
+gives: a certificate, training at ₹500 a day, ₹15,000 for tools, and loans of ₹1 lakh and then ₹2 lakh at 5% | प्रमाणपत्र, ₹500 प्रतिदिन के साथ प्रशिक्षण, औज़ार के लिए ₹15,000, और 5% ब्याज पर ₹1 लाख, फिर ₹2 लाख का ऋण
+for: craft workers of 18 trades who work with hands and tools | हाथ और औज़ार से काम करने वाले 18 व्यवसायों के कारीगर
+trap: It is open to 18 trades, not to a caste, and only to one member of a family. | यह 18 व्यवसायों के लिए है, किसी जाति के लिए नहीं, और परिवार के एक ही सदस्य के लिए।
+
+= startup | Startup India and Fund of Funds 2.0 | स्टार्टअप इंडिया और फंड ऑफ़ फंड्स 2.0
+in: jobs
+by: com
+also: fin
+on: 2016
+gives: easier rules, tax breaks and a government fund that invests through private funds | आसान नियम, कर में छूट और एक सरकारी कोष जो निजी कोषों के ज़रिए निवेश करता है
+for: young companies with a new idea | नए विचार वाली नई कंपनियाँ
+trap: A "fund of funds" puts money into investment funds, which then choose the start-ups. SIDBI manages the first one. | "फंड ऑफ़ फंड्स" निवेश कोषों में धन लगाता है, फिर वे कोष स्टार्टअप चुनते हैं। पहला कोष सिडबी चलाता है।
+new: A second fund of ₹10,000 crore was approved in February 2026. | फ़रवरी 2026 में ₹10,000 करोड़ का दूसरा कोष मंज़ूर।
+
+= smefund | SME Growth Fund | एसएमई विकास कोष
+in: jobs
+by: msme
+also: fin
+on: 2026
+gives: ₹10,000 crore from the Government to buy shares in growing firms | बढ़ती फ़र्मों में हिस्सेदारी के लिए सरकार से ₹10,000 करोड़
+for: small and medium enterprises that can become large | बड़े बन सकने वाले लघु और मध्यम उद्यम
+trap: It gives equity (a share in the firm), not a loan. | यह इक्विटी (फ़र्म में हिस्सेदारी) देता है, ऋण नहीं।
+new: Approved in October 2026. | अक्टूबर 2026 में मंज़ूर।
+
+= eclgs | Emergency Credit Line Guarantee Scheme | आपातकालीन ऋण गारंटी योजना
+in: jobs
+by: fin
+also: msme
+on: 2020
+gives: the Government stands guarantee for extra bank loans in a crisis | संकट में अतिरिक्त बैंक ऋण की गारंटी सरकार लेती है
+for: small firms, and sectors that were hit | छोटी फ़र्में और प्रभावित क्षेत्र
+trap: The guarantee protects the bank, not the borrower. The borrower must still repay. | गारंटी बैंक को बचाती है, कर्ज़ लेने वाले को नहीं। उसे ऋण चुकाना ही होगा।
+new: ECLGS 5.0 (May 2026) answers the West Asia crisis: 100% guarantee for MSMEs, 90% for others and airlines. | ईसीएलजीएस 5.0 (मई 2026) पश्चिम एशिया संकट के लिए: एमएसएमई को 100%, बाकी और एयरलाइनों को 90% गारंटी।
+
+= eshram | e-Shram | ई-श्रम
+in: jobs
+by: labour
+on: 2021
+gives: one national list of informal workers, each with a 12-digit number | असंगठित श्रमिकों की एक राष्ट्रीय सूची, हर एक का 12 अंकों का नंबर
+for: workers of 16 to 59 outside EPFO and ESIC; gig workers can join | 16 से 59 वर्ष के श्रमिक जो ईपीएफ़ओ और ईएसआईसी से बाहर हैं; गिग श्रमिक भी जुड़ सकते हैं
+trap: It is a register, not a pension or an insurance by itself. | यह एक रजिस्टर है, अपने आप में पेंशन या बीमा नहीं।
+
+= pmsym | PM Shram Yogi Maandhan | पीएम श्रम योगी मानधन
+in: jobs
+by: labour
+also: fin
+on: 2019
+pay: all
+gives: ₹3,000 a month from the age of 60; the Centre adds as much as the worker saves | 60 वर्ष की आयु से ₹3,000 महीना; श्रमिक जितना जमा करे उतना ही केंद्र जोड़ता है
+for: informal workers aged 18 to 40 who earn up to ₹15,000 a month | 18 से 40 वर्ष के असंगठित श्रमिक, आय ₹15,000 महीना तक
+trap: The Atal Pension Yojana has no such income limit and gives ₹1,000 to ₹5,000. | अटल पेंशन योजना में ऐसी आय सीमा नहीं है और वह ₹1,000 से ₹5,000 देती है।
+
+= ddugky | DDU-GKY | डीडीयू-जीकेवाई
+in: jobs
+by: rural
+on: 2014
+pay: shared
+gives: job training where at least 70% of trainees must be placed | ऐसा प्रशिक्षण जिसमें कम से कम 70% प्रशिक्षुओं को काम मिलना ज़रूरी है
+for: poor rural youth aged 15 to 35 | 15 से 35 वर्ष के ग़रीब ग्रामीण युवा
+trap: It is part of DAY-NRLM, so Rural Development runs it, not Skill Development. | यह डीएवाई-एनआरएलएम का हिस्सा है, इसलिए इसे ग्रामीण विकास चलाता है, कौशल विकास नहीं।
+
+= pli | Production Linked Incentive (PLI) | उत्पादन आधारित प्रोत्साहन (पीएलआई)
+in: industry
+by: com
+also: *
+on: 2020
+gives: a payment of a few per cent on extra sales of goods made in India | भारत में बने माल की बढ़ी हुई बिक्री पर कुछ प्रतिशत भुगतान
+for: makers in 14 fields, such as medicines, telecom gear, textiles, steel, drones and solar modules | 14 क्षेत्रों के निर्माता, जैसे दवा, दूरसंचार उपकरण, कपड़ा, इस्पात, ड्रोन और सौर मॉड्यूल
+trap: The money comes after the sale, so it rewards output, not investment. Each field has its own ministry; DPIIT (Commerce and Industry) coordinates. | धन बिक्री के बाद मिलता है, यानी उत्पादन पर, निवेश पर नहीं। हर क्षेत्र का अपना मंत्रालय है; समन्वय डीपीआईआईटी (वाणिज्य एवं उद्योग) करता है।
+
+= semicon | Semicon 2.0 | सेमीकॉन 2.0
+in: industry
+by: meity
+also: com
+on: 2026
+gives: ₹1,27,500 crore for chips on six pillars: design, machines and materials, factories, packaging, research, training | चिप के लिए ₹1,27,500 करोड़, छह स्तंभ: डिज़ाइन, मशीन और सामग्री, कारखाने, पैकेजिंग, शोध, प्रशिक्षण
+for: chip makers, designers and suppliers | चिप निर्माता, डिज़ाइनर और आपूर्तिकर्ता
+trap: Under the first round (2021) 12 units were approved, most of them for packaging. The first chip fab should start in 2028. | पहले दौर (2021) में 12 इकाइयाँ मंज़ूर हुईं, ज़्यादातर पैकेजिंग की। पहला चिप कारखाना 2028 में शुरू होना है।
+new: Approved in July 2026. | जुलाई 2026 में मंज़ूर।
+
+= mpms | Mobile Phone Manufacturing Scheme | मोबाइल फ़ोन विनिर्माण योजना
+in: industry
+by: meity
+also: com
+on: 2026
+gives: 2.25% to 5% of sales, and more for parts bought in India and for Indian brands | बिक्री का 2.25% से 5%, और भारत में ख़रीदे पुर्ज़ों और भारतीय ब्रांड पर अतिरिक्त
+for: makers of mobile phones, 2026-27 to 2030-31 | मोबाइल फ़ोन निर्माता, 2026-27 से 2030-31
+trap: It rewards Indian design and brands too; the earlier PLI looked at sales alone. | यह भारतीय डिज़ाइन और ब्रांड को भी इनाम देती है; पहले की पीएलआई केवल बिक्री देखती थी।
+new: Approved in July 2026 with ₹62,500 crore. | जुलाई 2026 में ₹62,500 करोड़ के साथ मंज़ूर।
+
+= ecms | Electronics Component Manufacturing Scheme | इलेक्ट्रॉनिक्स घटक विनिर्माण योजना
+in: industry
+by: meity
+also: hi
+on: 2025
+gives: incentives to make the parts: circuit boards, camera and display modules, battery cells | पुर्ज़े बनाने पर प्रोत्साहन: सर्किट बोर्ड, कैमरा और डिस्प्ले मॉड्यूल, बैटरी सेल
+for: component makers | पुर्ज़ों के निर्माता
+trap: It is for parts, not chips. Chips come under Semicon. | यह पुर्ज़ों के लिए है, चिप के लिए नहीं। चिप सेमीकॉन में आते हैं।
+new: Budget 2026-27 raised the outlay from ₹22,919 crore to ₹40,000 crore. | बजट 2026-27 ने राशि ₹22,919 करोड़ से ₹40,000 करोड़ की।
+
+= bhavya | BHAVYA industrial parks | भव्य औद्योगिक पार्क
+in: industry
+by: com
+on: 2026
+gives: ₹33,660 crore for 100 ready-to-use ("plug and play") industrial parks | 100 तैयार ("प्लग एंड प्ले") औद्योगिक पार्कों के लिए ₹33,660 करोड़
+for: States and developers chosen in a contest; parks of 100 to 1,000 acres | प्रतियोगिता में चुने गए राज्य और विकासकर्ता; 100 से 1,000 एकड़ के पार्क
+trap: BHAVYA-Rasayan is a second scheme: three chemical parks, ₹3,030 crore, July 2026. | भव्य-रसायन दूसरी योजना है: तीन रसायन पार्क, ₹3,030 करोड़, जुलाई 2026।
+new: Approved in March 2026. | मार्च 2026 में मंज़ूर।
+
+= repm | Rare Earth Magnet Scheme | दुर्लभ मृदा चुंबक योजना
+in: industry
+by: hi
+also: mines
+on: 2025
+gives: ₹7,280 crore to make 6,000 tonnes a year of sintered rare earth permanent magnets | हर साल 6,000 टन सिंटर्ड दुर्लभ मृदा स्थायी चुंबक बनाने के लिए ₹7,280 करोड़
+for: up to five makers chosen by global bidding | वैश्विक बोली से चुने गए अधिकतम पाँच निर्माता
+trap: Heavy Industries runs it, not Mines. The magnets go into electric cars, wind turbines and defence gear. | इसे भारी उद्योग चलाता है, खान मंत्रालय नहीं। ये चुंबक इलेक्ट्रिक कार, पवन टरबाइन और रक्षा उपकरण में लगते हैं।
+
+= ncmm | National Critical Mineral Mission | राष्ट्रीय महत्वपूर्ण खनिज मिशन
+in: industry
+by: mines
+on: 2025
+gives: search, mining, processing and recycling of minerals such as lithium, cobalt and nickel | लिथियम, कोबाल्ट और निकल जैसे खनिजों की खोज, खनन, प्रसंस्करण और पुनर्चक्रण
+for: public and private miners, and start-ups | सरकारी और निजी खनन कंपनियाँ, और स्टार्टअप
+trap: It runs for seven years up to 2030-31. KABIL, a joint company of three PSUs, looks for such minerals abroad. | यह सात साल, 2030-31 तक है। विदेश में ऐसे खनिज तीन सरकारी कंपनियों की संयुक्त कंपनी काबिल खोजती है।
+new: ₹2,814 crore for plants that process lithium and nickel (November 2026). | लिथियम और निकल के प्रसंस्करण संयंत्रों के लिए ₹2,814 करोड़ (नवंबर 2026)।
+
+= cie | Construction Equipment Scheme (CIE) | निर्माण उपकरण योजना (सीआईई)
+in: industry
+by: hi
+also: com
+on: 2026
+gives: ₹11,000 crore over eight years to make construction machines and their parts in India | निर्माण मशीनें और उनके पुर्ज़े भारत में बनाने के लिए आठ साल में ₹11,000 करोड़
+for: makers of excavators, cranes, tunnel machines and the like | ख़ुदाई मशीन, क्रेन, सुरंग मशीन आदि के निर्माता
+new: Approved in November 2026. | नवंबर 2026 में मंज़ूर।
+
+= epm | Export Promotion Mission | निर्यात संवर्धन मिशन
+in: industry
+by: com
+also: fin msme
+on: 2025
+pay: all
+gives: Niryat Protsahan (cheaper finance) and Niryat Disha (quality, branding, fairs, transport), ₹25,060 crore up to 2030-31 | निर्यात प्रोत्साहन (सस्ता धन) और निर्यात दिशा (गुणवत्ता, ब्रांड, मेले, ढुलाई), 2030-31 तक ₹25,060 करोड़
+for: exporters, first of all small firms and labour-heavy trades | निर्यातक, सबसे पहले छोटी फ़र्में और श्रम-प्रधान उद्योग
+trap: Protsahan is finance; Disha is everything else. The DGFT carries it out. | प्रोत्साहन यानी वित्त; दिशा यानी बाकी सब। इसे डीजीएफ़टी लागू करता है।
+
+= rodtep | RoDTEP | आरओडीटीईपी
+in: industry
+by: com
+also: fin
+on: 2021
+gives: exporters get back taxes that no other rule returns, such as State tax on fuel and electricity duty | निर्यातकों को वे कर लौटते हैं जो किसी और नियम से नहीं लौटते, जैसे ईंधन पर राज्य का कर और बिजली शुल्क
+for: exporters of goods | माल के निर्यातक
+trap: It returns tax already paid, so it fits WTO rules. It took the place of MEIS, which the WTO panel had ruled against. | यह चुकाया हुआ कर लौटाता है, इसलिए डब्ल्यूटीओ के नियमों में है। इसने एमईआईएस की जगह ली, जिसके विरुद्ध डब्ल्यूटीओ पैनल ने फ़ैसला दिया था।
+
+= container | Container Manufacturing Promotion Scheme | कंटेनर विनिर्माण संवर्धन योजना
+in: industry
+by: ports
+on: 2026
+gives: ₹10,000 crore up to 2039-40 to make shipping containers in India | जहाज़ी कंटेनर भारत में बनाने के लिए 2039-40 तक ₹10,000 करोड़
+for: container makers | कंटेनर निर्माता
+trap: The size unit is the TEU: a box 20 feet long. | माप की इकाई टीईयू है: 20 फ़ुट लंबा डिब्बा।
+new: Approved in October 2026. | अक्टूबर 2026 में मंज़ूर।
+
+= gem | GeM (Government e-Marketplace) | जेम (सरकारी ई-बाज़ार)
+in: industry
+by: com
+also: fin
+on: 2016
+gives: one website where government offices buy goods and services | एक वेबसाइट जहाँ सरकारी दफ़्तर सामान और सेवाएँ ख़रीदते हैं
+for: government buyers; any registered seller, self-help groups too | सरकारी ख़रीदार; कोई भी पंजीकृत विक्रेता, स्वयं सहायता समूह भी
+trap: Only government bodies can buy there. ONDC is the open network for everyone. | वहाँ केवल सरकारी संस्थाएँ ख़रीद सकती हैं। ओएनडीसी सबके लिए खुला नेटवर्क है।
+
+= nipu | NIPU-2026 (urea policy) | एनआईपीयू-2026 (यूरिया नीति)
+in: industry
+by: chem
+also: agri
+on: 2026
+gives: a fair return, 12% to 16% on equity, for those who build new urea plants | नए यूरिया कारखाने लगाने वालों को इक्विटी पर 12% से 16% का लाभ
+for: investors in urea plants | यूरिया कारखानों के निवेशक
+trap: Urea has a fixed price for farmers. Other fertilisers come under the Nutrient Based Subsidy. | किसानों के लिए यूरिया का दाम तय है। बाकी खाद पोषक तत्व आधारित सब्सिडी में आती है।
+new: Approved in July 2026. | जुलाई 2026 में मंज़ूर।
+
+= jandhan | PM Jan Dhan Yojana | पीएम जन धन योजना
+in: money
+by: fin
+on: 2014
+gives: a basic bank account with no minimum balance, a RuPay card with ₹2 lakh accident cover and an overdraft up to ₹10,000 | बिना न्यूनतम राशि का बैंक खाता, ₹2 लाख दुर्घटना बीमा वाला रुपे कार्ड और ₹10,000 तक ओवरड्राफ़्ट
+for: people without a bank account | जिनका बैंक खाता नहीं है
+trap: The ₹2 lakh accident cover comes with the RuPay card for accounts opened after 28 August 2018 (₹1 lakh before). | ₹2 लाख का दुर्घटना बीमा रुपे कार्ड के साथ है, 28 अगस्त 2018 के बाद खुले खातों में (पहले ₹1 लाख)।
+
+= jjby | PM Jeevan Jyoti Bima Yojana | पीएम जीवन ज्योति बीमा योजना
+in: money
+by: fin
+also: dot
+on: 2015
+gives: ₹2 lakh to the family on death from any cause, for ₹436 a year | किसी भी कारण से मृत्यु पर परिवार को ₹2 लाख, ₹436 सालाना में
+for: bank or post office account holders aged 18 to 50 | 18 से 50 वर्ष के बैंक या डाकघर खाताधारक
+trap: Jyoti is life cover; Suraksha is accident cover. UPSC may swap them. | ज्योति जीवन बीमा है; सुरक्षा दुर्घटना बीमा। UPSC इन्हें बदल सकता है।
+
+= sby | PM Suraksha Bima Yojana | पीएम सुरक्षा बीमा योजना
+in: money
+by: fin
+on: 2015
+gives: ₹2 lakh for death or full disability by accident, ₹1 lakh for part disability, for ₹20 a year | दुर्घटना से मृत्यु या पूर्ण दिव्यांगता पर ₹2 लाख, आंशिक पर ₹1 लाख, ₹20 सालाना में
+for: account holders aged 18 to 70 | 18 से 70 वर्ष के खाताधारक
+trap: It pays nothing for death from illness. | बीमारी से मृत्यु पर यह कुछ नहीं देता।
+
+= apy | Atal Pension Yojana | अटल पेंशन योजना
+in: money
+by: fin
+on: 2015
+gives: a fixed pension of ₹1,000 to ₹5,000 a month from the age of 60, as chosen | 60 वर्ष की आयु से ₹1,000 से ₹5,000 महीना तय पेंशन, जो चुनी हो
+for: people aged 18 to 40 with a bank account who do not pay income tax | 18 से 40 वर्ष के बैंक खाताधारक जो आयकर नहीं देते
+trap: PFRDA runs it. Since October 2022 income-tax payers cannot join. | इसे पीएफआरडीए चलाता है। अक्टूबर 2022 से आयकर देने वाले नहीं जुड़ सकते।
+new: Continued up to 2030-31 (January 2026). | 2030-31 तक जारी (जनवरी 2026)।
+
+= npsvatsalya | NPS Vatsalya | एनपीएस वात्सल्य
+in: money
+by: fin
+also: wcd
+on: 2024
+gives: a pension account that parents open for a child; at 18 it becomes the child's own | माता-पिता द्वारा बच्चे के लिए खोला पेंशन खाता; 18 वर्ष पर वह बच्चे का अपना हो जाता है
+for: children under 18 | 18 वर्ष से छोटे बच्चे
+trap: The return depends on the market. Mission Vatsalya, for child protection, is a different thing. | लाभ बाज़ार पर निर्भर है। बाल संरक्षण वाला मिशन वात्सल्य अलग चीज़ है।
+
+= ups | Unified Pension Scheme | एकीकृत पेंशन योजना
+in: money
+by: fin
+also: dopt
+on: 2025
+gives: half of the average basic pay of the last year, after 25 years of service | 25 साल की सेवा के बाद अंतिम वर्ष के औसत मूल वेतन का आधा
+for: Central government staff who choose it instead of the NPS | वे केंद्रीय कर्मचारी जो एनपीएस की जगह इसे चुनें
+trap: Unlike the Old Pension Scheme, the worker pays in 10% of pay. | पुरानी पेंशन के उलट इसमें कर्मचारी वेतन का 10% जमा करता है।
+
+= suryaghar | PM Surya Ghar: Muft Bijli Yojana | पीएम सूर्य घर: मुफ़्त बिजली योजना
+in: energy
+by: mnre
+on: 2024
+pay: all
+gives: a subsidy for solar panels on the roof (up to ₹78,000) and up to 300 free units a month | छत पर सौर पैनल के लिए सब्सिडी (₹78,000 तक) और महीने में 300 यूनिट तक मुफ़्त बिजली
+for: homes: the aim is 1 crore by 2026-27 | घर: लक्ष्य 2026-27 तक 1 करोड़
+trap: It is for homes, not farms or factories. PM-KUSUM is the one for farms. | यह घरों के लिए है, खेत या कारखाने के लिए नहीं। खेतों के लिए पीएम-कुसुम है।
+
+= suryasarovar | PM Surya Sarovar Yojana | पीएम सूर्य सरोवर योजना
+in: energy
+by: mnre
+on: 2026
+gives: ₹1 crore a megawatt for floating solar plants with at least two hours of storage | कम से कम दो घंटे के भंडारण वाले तैरते सौर संयंत्रों को ₹1 करोड़ प्रति मेगावाट
+for: 5,000 MW on dams and lakes | बाँधों और झीलों पर 5,000 मेगावाट
+trap: Floating panels save land and cut evaporation. | तैरते पैनल ज़मीन बचाते हैं और वाष्पन घटाते हैं।
+new: Approved in July 2026, ₹5,070 crore. | जुलाई 2026 में मंज़ूर, ₹5,070 करोड़।
+
+= greenh2 | National Green Hydrogen Mission | राष्ट्रीय हरित हाइड्रोजन मिशन
+in: energy
+by: mnre
+on: 2023
+gives: incentives to make electrolysers and green hydrogen (the SIGHT programme) | इलेक्ट्रोलाइज़र और हरित हाइड्रोजन बनाने पर प्रोत्साहन (साइट कार्यक्रम)
+for: industry; the aim is 5 million tonnes a year by 2030 | उद्योग; लक्ष्य 2030 तक साल में 50 लाख टन
+trap: Green hydrogen comes from water split with renewable power, or from biomass. From natural gas it is grey. | हरित हाइड्रोजन नवीकरणीय बिजली से पानी तोड़कर या जैव पदार्थ से बनता है। प्राकृतिक गैस से बना हाइड्रोजन "ग्रे" है।
+
+= shp | Small Hydro Power Scheme | लघु जलविद्युत योजना
+in: energy
+by: mnre
+also: power
+on: 2026
+gives: ₹2,585 crore to build about 1,500 MW up to 2030-31 | 2030-31 तक क़रीब 1,500 मेगावाट के लिए ₹2,585 करोड़
+for: plants of 1 to 25 MW, above all in hill and border areas | 1 से 25 मेगावाट के संयंत्र, सबसे पहले पहाड़ी और सीमावर्ती इलाके
+trap: Up to 25 MW is "small hydro" and is with the renewable energy ministry; larger dams are with the Power Ministry. | 25 मेगावाट तक "लघु जलविद्युत" है और नवीकरणीय ऊर्जा मंत्रालय में है; बड़े बाँध विद्युत मंत्रालय में।
+new: Approved in March 2026. | मार्च 2026 में मंज़ूर।
+
+= vgfstorage | Viability gap funding for energy storage | ऊर्जा भंडारण के लिए व्यवहार्यता अंतर निधि
+in: energy
+by: power
+also: mnre
+on: 2026
+gives: ₹14,500 crore towards 92 GWh of storage: 60 in pumped hydro, 30 in batteries, 2 in other forms | 92 गीगावाट-घंटा भंडारण के लिए ₹14,500 करोड़: 60 पंप-भंडारण, 30 बैटरी, 2 अन्य
+for: builders of large storage plants, up to 2030-31 | बड़े भंडारण संयंत्र बनाने वाले, 2030-31 तक
+trap: Viability gap funding is a one-time grant to a useful project that would not pay by itself. | व्यवहार्यता अंतर निधि ऐसी उपयोगी परियोजना को एक बार का अनुदान है जो अपने दम पर लाभ नहीं देती।
+new: Approved in November 2026. | नवंबर 2026 में मंज़ूर।
+
+= gec | Green Energy Corridor | हरित ऊर्जा गलियारा
+in: energy
+by: mnre
+also: power
+on: 2015
+gives: power lines that carry solar and wind power to where it is used | सौर और पवन बिजली को उपयोग की जगह तक ले जाने वाली लाइनें
+for: States rich in sun and wind | धूप और हवा वाले राज्य
+trap: It builds lines, not power plants. | यह लाइनें बनाता है, बिजलीघर नहीं।
+new: Phase III (September 2026): lines inside States for up to 135 GW, central help of ₹54,082 crore. | तीसरा चरण (सितंबर 2026): राज्यों के भीतर 135 गीगावाट तक की लाइनें, केंद्र की मदद ₹54,082 करोड़।
+
+= rdss | RDSS (power supply reform) | आरडीएसएस (बिजली वितरण सुधार)
+in: energy
+by: power
+also: mnre
+on: 2021
+gives: money for smart meters and better local lines, tied to results | स्मार्ट मीटर और बेहतर स्थानीय लाइनों के लिए धन, नतीजों से जुड़ा
+for: State power distribution companies | राज्यों की बिजली वितरण कंपनियाँ
+trap: Saubhagya (2017) was the scheme that gave every home a connection; it is over. RDSS aims to cut losses. | हर घर को कनेक्शन देने वाली योजना सौभाग्य (2017) थी, जो पूरी हो चुकी है। आरडीएसएस का लक्ष्य घाटा कम करना है।
+
+= edrive | PM E-DRIVE | पीएम ई-ड्राइव
+in: energy
+by: hi
+on: 2024
+pay: all
+gives: a price cut on electric two- and three-wheelers, and money for e-trucks, e-buses, e-ambulances and charging points | इलेक्ट्रिक दोपहिया-तिपहिया पर दाम में छूट, और ई-ट्रक, ई-बस, ई-एम्बुलेंस व चार्जिंग के लिए धन
+for: buyers of such vehicles and transport bodies | ऐसे वाहनों के ख़रीदार और परिवहन संस्थाएँ
+trap: Private electric cars get nothing from it. It came after FAME-II. | निजी इलेक्ट्रिक कारों को इससे कुछ नहीं मिलता। यह फ़ेम-II के बाद आई।
+
+= gobardhan | GOBARdhan (National Circular Bioenergy Scheme) | गोबरधन (राष्ट्रीय चक्रीय जैव ऊर्जा योजना)
+in: energy
+by: petro
+also: jal mnre
+on: 2026
+gives: ₹23,731 crore up to 2035-36 to turn dung, crop waste and city waste into compressed biogas and manure | गोबर, फसल अवशेष और शहरी कचरे से संपीड़ित बायोगैस और खाद बनाने के लिए 2035-36 तक ₹23,731 करोड़
+for: biogas plants and those who bring them waste | बायोगैस संयंत्र और उन्हें कचरा देने वाले
+trap: The name GOBARdhan began in 2018 under the rural Swachh Bharat Mission. Gas companies must now blend 5% biogas from 2028-29. | गोबरधन नाम 2018 में ग्रामीण स्वच्छ भारत मिशन से शुरू हुआ। अब गैस कंपनियों को 2028-29 से 5% बायोगैस मिलानी है।
+new: Approved in August 2026. | अगस्त 2026 में मंज़ूर।
+
+= samudra | Samudra Manthan (offshore exploration) | समुद्र मंथन (अपतटीय खोज)
+in: energy
+by: petro
+on: 2026
+pay: all
+gives: ₹84,084 crore up to 2030-31 to look for oil and gas under the sea | समुद्र के नीचे तेल और गैस खोजने के लिए 2030-31 तक ₹84,084 करोड़
+for: exploration companies | खोज करने वाली कंपनियाँ
+trap: The Deep Ocean Mission is different: it is under Earth Sciences and looks at minerals and sea life. | डीप ओशन मिशन अलग है: वह पृथ्वी विज्ञान मंत्रालय में है और खनिज व समुद्री जीवन देखता है।
+new: Approved in July 2026. | जुलाई 2026 में मंज़ूर।
+
+= coalgas | Coal gasification scheme | कोयला गैसीकरण योजना
+in: energy
+by: coal
+also: petro
+on: 2024
+gives: part of the cost of plants that turn coal into gas for fertiliser, methanol and chemicals | कोयले को गैस में बदलकर खाद, मेथनॉल और रसायन बनाने वाले संयंत्रों की लागत का हिस्सा
+for: public and private plants; the national goal is 100 million tonnes by 2030 | सरकारी और निजी संयंत्र; राष्ट्रीय लक्ष्य 2030 तक 10 करोड़ टन
+trap: The product is syngas: carbon monoxide and hydrogen. It is not natural gas (methane). | इससे सिनगैस मिलती है: कार्बन मोनोऑक्साइड और हाइड्रोजन। यह प्राकृतिक गैस (मीथेन) नहीं है।
+new: A new round of ₹37,500 crore was approved in May 2026. | मई 2026 में ₹37,500 करोड़ का नया दौर मंज़ूर।
+
+= ncap | National Clean Air Programme | राष्ट्रीय स्वच्छ वायु कार्यक्रम
+in: energy
+by: env
+on: 2019
+gives: money and yearly targets to cut dust (PM10) in the air | हवा में धूल (पीएम10) घटाने के लिए धन और सालाना लक्ष्य
+for: about 130 cities with poor air | ख़राब हवा वाले क़रीब 130 शहर
+trap: It is a programme, not a law. The goal was a cut of up to 40% in PM10 by 2025-26, from 2017-18. | यह कार्यक्रम है, क़ानून नहीं। लक्ष्य था 2017-18 के मुकाबले 2025-26 तक पीएम10 में 40% तक कमी।
+
+= mishti | MISHTI | मिष्टी
+in: energy
+by: env
+on: 2023
+gives: planting of mangroves and jobs for people on the coast | मैंग्रोव रोपण और तट के लोगों को काम
+for: about 540 sq km in nine States and four Union Territories, over five years | पाँच साल में नौ राज्यों और चार केंद्र शासित प्रदेशों में क़रीब 540 वर्ग किमी
+trap: It is for mangroves. Amrit Dharohar is the one for Ramsar wetlands. | यह मैंग्रोव के लिए है। रामसर आर्द्रभूमियों के लिए अमृत धरोहर है।
+
+= greencredit | Green Credit Programme | ग्रीन क्रेडिट कार्यक्रम
+in: energy
+by: env
+on: 2023
+gives: tradable credits for good acts such as restoring degraded forest land | बंजर वन भूमि सुधारने जैसे अच्छे कामों पर ख़रीदे-बेचे जा सकने वाले क्रेडिट
+for: people, companies and local bodies that choose to join | जुड़ने के इच्छुक लोग, कंपनियाँ और स्थानीय निकाय
+trap: It is voluntary and is not the carbon market. ICFRE, Dehradun, administers it. | यह स्वैच्छिक है और कार्बन बाज़ार से अलग है। इसे आईसीएफ़आरई, देहरादून चलाता है।
+
+= samagra | Samagra Shiksha | समग्र शिक्षा
+in: learn
+by: edu
+on: 2018
+pay: shared
+gives: one scheme for school education from pre-school to Class 12 | पूर्व-प्राथमिक से कक्षा 12 तक स्कूली शिक्षा की एक योजना
+for: government and aided schools | सरकारी और सहायता प्राप्त स्कूल
+trap: It joined three: Sarva Shiksha Abhiyan, RMSA and Teacher Education. NIPUN Bharat (reading and number skills by Class 3) works through it. | इसमें तीन मिलीं: सर्व शिक्षा अभियान, आरएमएसए और शिक्षक शिक्षा। निपुण भारत (कक्षा 3 तक पढ़ना और गिनती) इसी से चलता है।
+
+= pmshri | PM SHRI Schools | पीएम श्री स्कूल
+in: learn
+by: edu
+on: 2022
+pay: shared
+gives: more than 14,500 existing schools made into models of the 2020 education policy | 14,500 से अधिक मौजूदा स्कूलों को 2020 की शिक्षा नीति के नमूने बनाना
+for: government schools chosen in a contest | प्रतियोगिता में चुने गए सरकारी स्कूल
+trap: It improves existing schools; it does not build new ones. A State must first sign an agreement. | यह मौजूदा स्कूल सुधारता है, नए नहीं बनाता। राज्य को पहले समझौता करना होता है।
+
+= ullas | ULLAS | उल्लास
+in: learn
+by: edu
+on: 2022
+pay: shared
+gives: reading, number work and life skills, taught by volunteers | पढ़ना, गिनती और जीवन कौशल, स्वयंसेवकों द्वारा
+for: people aged 15 or more who could not go to school | 15 वर्ष या अधिक के लोग जो स्कूल नहीं जा सके
+trap: It is for adults and youth; NIPUN Bharat is for small children. | यह वयस्कों और युवाओं के लिए है; निपुण भारत छोटे बच्चों के लिए।
+
+= vidyalaxmi | PM Vidyalaxmi | पीएम विद्यालक्ष्मी
+in: learn
+by: edu
+on: 2024
+pay: all
+gives: education loans without security or guarantor for the best colleges | अच्छे कॉलेजों के लिए बिना गारंटी और बिना ज़मानतदार शिक्षा ऋण
+for: students who get in on merit; a 3% interest cut if the family earns up to ₹8 lakh | योग्यता से प्रवेश पाने वाले विद्यार्थी; परिवार की आय ₹8 लाख तक हो तो ब्याज में 3% छूट
+trap: It is a loan, not a scholarship. | यह ऋण है, छात्रवृत्ति नहीं।
+
+= onos | One Nation One Subscription | एक राष्ट्र एक सदस्यता
+in: learn
+by: edu
+also: st
+on: 2024
+pay: all
+gives: free reading of about 13,000 international journals | क़रीब 13,000 अंतरराष्ट्रीय शोध पत्रिकाएँ मुफ़्त पढ़ना
+for: students and staff of government colleges and research bodies | सरकारी कॉलेजों और शोध संस्थाओं के विद्यार्थी और कर्मचारी
+trap: INFLIBNET, a body under the UGC, runs it. Private colleges were not part of its first phase. | इसे यूजीसी की संस्था इनफ्लिबनेट चलाती है। निजी कॉलेज इसके पहले चरण में नहीं थे।
+
+= rdi | RDI Scheme and ANRF | आरडीआई योजना और एएनआरएफ़
+in: learn
+by: st
+on: 2025
+gives: ₹1 lakh crore of long loans at low or no interest for private research | निजी शोध के लिए कम या शून्य ब्याज पर ₹1 लाख करोड़ के लंबे ऋण
+for: companies in new and strategic fields | नए और रणनीतिक क्षेत्रों की कंपनियाँ
+trap: The Anusandhan National Research Foundation (Act of 2023) took the place of SERB; the Prime Minister is its President. | अनुसंधान नेशनल रिसर्च फ़ाउंडेशन (2023 का अधिनियम) ने एसईआरबी की जगह ली; प्रधानमंत्री इसके अध्यक्ष हैं।
+
+= nqm | National Quantum Mission | राष्ट्रीय क्वांटम मिशन
+in: learn
+by: st
+on: 2023
+gives: ₹6,003 crore up to 2030-31 for quantum computers, safe messages, sensors and materials | क्वांटम कंप्यूटर, सुरक्षित संदेश, सेंसर और सामग्री के लिए 2030-31 तक ₹6,003 करोड़
+for: four research hubs and start-ups | चार शोध केंद्र और स्टार्टअप
+trap: The Department of Science and Technology runs it, not the IT Ministry. | इसे विज्ञान एवं प्रौद्योगिकी विभाग चलाता है, आईटी मंत्रालय नहीं।
+
+= indiaai | IndiaAI Mission | इंडियाएआई मिशन
+in: learn
+by: meity
+also: st
+on: 2024
+gives: shared computing power, Indian AI models, open data and money for start-ups | साझा कंप्यूटिंग शक्ति, भारतीय एआई मॉडल, खुला डेटा और स्टार्टअप के लिए धन
+for: start-ups, researchers and students | स्टार्टअप, शोधकर्ता और विद्यार्थी
+trap: The IT Ministry runs it; the quantum mission is with Science and Technology. | इसे आईटी मंत्रालय चलाता है; क्वांटम मिशन विज्ञान एवं प्रौद्योगिकी के पास है।
+
+= khelo | Khelo India | खेलो इंडिया
+in: learn
+by: sports
+on: 2018
+pay: all
+gives: youth games, sports centres, coaches and yearly support for young talent | युवा खेल, खेल केंद्र, प्रशिक्षक और युवा प्रतिभाओं को सालाना मदद
+for: young players across India | पूरे भारत के युवा खिलाड़ी
+trap: TOPS (2014) is a different scheme: it is for athletes who may win Olympic medals. | टॉप्स (2014) अलग योजना है: वह ओलंपिक पदक जीत सकने वाले खिलाड़ियों के लिए है।
+new: A bigger scheme with help to sports federations: ₹36,441 crore for 2026-31 (July 2026). | खेल महासंघों की मदद के साथ बड़ी योजना: 2026-31 के लिए ₹36,441 करोड़ (जुलाई 2026)।
+
+= swadesh | Swadesh Darshan 2.0 | स्वदेश दर्शन 2.0
+in: learn
+by: tourism
+also: culture
+on: 2023
+pay: all
+gives: better tourist places, planned one destination at a time | बेहतर पर्यटन स्थल, एक-एक गंतव्य की योजना से
+for: destinations chosen with the States | राज्यों के साथ चुने गए गंतव्य
+trap: The first round (2014-15) built theme circuits, such as the Buddhist or the Ramayana circuit. | पहले दौर (2014-15) में विषय-आधारित परिपथ बने, जैसे बौद्ध या रामायण परिपथ।
+
+= prashad | PRASHAD | प्रशाद
+in: learn
+by: tourism
+also: culture
+on: 2014
+pay: all
+gives: roads, toilets, lighting and other services at places of pilgrimage | तीर्थ स्थलों पर सड़क, शौचालय, रोशनी और दूसरी सुविधाएँ
+for: pilgrim towns and heritage sites | तीर्थ नगर और विरासत स्थल
+trap: The Tourism Ministry runs it, not Culture. | इसे पर्यटन मंत्रालय चलाता है, संस्कृति नहीं।
+
+= gyanbharatam | Gyan Bharatam Mission | ज्ञान भारतम् मिशन
+in: learn
+by: culture
+also: edu
+on: 2025
+pay: all
+gives: survey, care and digital copies of old manuscripts | पुरानी पांडुलिपियों का सर्वेक्षण, देखभाल और डिजिटल प्रतियाँ
+for: libraries, temples, mathas and families that hold manuscripts | पुस्तकालय, मंदिर, मठ और परिवार जिनके पास पांडुलिपियाँ हैं
+trap: A manuscript here is hand-written and at least 75 years old. A printed book is not one. | यहाँ पांडुलिपि वह है जो हाथ से लिखी और कम से कम 75 साल पुरानी हो। छपी किताब पांडुलिपि नहीं है।
+new: The National Manuscript Survey began on 16 March 2026. | राष्ट्रीय पांडुलिपि सर्वेक्षण 16 मार्च 2026 से शुरू।
+
+= heritageppp | National Policy for Heritage PPP | विरासत पीपीपी राष्ट्रीय नीति
+in: learn
+by: culture
+also: tourism
+on: 2026
+gives: private money for visitor services at monuments, for up to 15 years | स्मारकों पर आगंतुक सुविधाओं के लिए निजी धन, 15 साल तक
+for: protected monuments; ticketed ones are to grow from 144 to 500 | संरक्षित स्मारक; टिकट वाले 144 से बढ़कर 500 होने हैं
+trap: The Government keeps ownership and does the conservation. A company runs only the services. | स्वामित्व और संरक्षण सरकार के पास रहता है। कंपनी केवल सुविधाएँ चलाती है।
+new: Approved in December 2026. | दिसंबर 2026 में मंज़ूर।
+
+= gatishakti | PM Gati Shakti | पीएम गति शक्ति
+in: govt
+by: com
+also: *
+on: 2021
+gives: one digital map on which ministries plan roads, railways, ports and pipelines together | एक डिजिटल नक्शा जिस पर मंत्रालय सड़क, रेल, बंदरगाह और पाइपलाइन मिलकर तय करते हैं
+for: Central ministries and States | केंद्रीय मंत्रालय और राज्य
+trap: It is a planning tool, not a fund. DPIIT looks after it. | यह योजना बनाने का साधन है, कोष नहीं। इसे डीपीआईआईटी देखता है।
+
+= sagarmala | Sagarmala 2.0 | सागरमाला 2.0
+in: govt
+by: ports
+on: 2015
+gives: better ports, links to ports, coastal shipping, islands and coastal people | बेहतर बंदरगाह, बंदरगाहों तक संपर्क, तटीय जहाज़रानी, द्वीप और तटीय समुदाय
+for: coastal States and islands | तटीय राज्य और द्वीप
+trap: Bharatmala is for roads, Sagarmala for ports, UDAN for flights. | भारतमाला सड़कों के लिए, सागरमाला बंदरगाहों के लिए, उड़ान विमानों के लिए।
+new: Version 2.0 approved in December 2026: ₹8,872.85 crore over ten years up to 2035-36. | दिसंबर 2026 में 2.0 मंज़ूर: 2035-36 तक दस साल में ₹8,872.85 करोड़।
+
+= udan | UDAN | उड़ान
+in: govt
+by: civil
+on: 2016
+gives: capped fares on some seats, with the airline's loss made good | कुछ सीटों पर तय अधिकतम किराया, एयरलाइन के घाटे की भरपाई के साथ
+for: towns with few or no flights | वे नगर जहाँ उड़ानें कम या नहीं हैं
+trap: "Udaan" schemes for girls' coaching or for minorities have nothing to do with it. | लड़कियों की कोचिंग आदि की "उड़ान" नाम की योजनाओं से इसका संबंध नहीं।
+new: Modified UDAN (March 2026): ₹28,840 crore up to 2035-36 for 100 airports and 200 helipads. | संशोधित उड़ान (मार्च 2026): 100 हवाई अड्डों और 200 हेलीपैड के लिए 2035-36 तक ₹28,840 करोड़।
+
+= shipbuilding | Shipbuilding package | जहाज़ निर्माण पैकेज
+in: govt
+by: ports
+on: 2025
+gives: ₹69,725 crore: help to shipyards, a Maritime Development Fund and new shipbuilding clusters | ₹69,725 करोड़: शिपयार्ड को मदद, समुद्री विकास कोष और नए जहाज़ निर्माण समूह
+for: Indian shipyards and ship owners | भारतीय शिपयार्ड और जहाज़ मालिक
+trap: The shipbuilding help now runs up to March 2036. | जहाज़ निर्माण की मदद अब मार्च 2036 तक है।
+
+= amritstation | Amrit Bharat Station Scheme | अमृत भारत स्टेशन योजना
+in: govt
+by: rail
+on: 2022
+gives: better buildings, lifts, waiting halls and local craft stalls, step by step | बेहतर भवन, लिफ़्ट, प्रतीक्षालय और स्थानीय शिल्प की दुकानें, चरणों में
+for: more than 1,300 railway stations | 1,300 से अधिक रेलवे स्टेशन
+trap: Amrit Bharat is also the name of a non-AC train. Kavach is the system that stops collisions. | अमृत भारत एक गैर-एसी ट्रेन का भी नाम है। टक्कर रोकने वाली प्रणाली कवच है।
+
+= bharatnet | BharatNet and Digital Bharat Nidhi | भारतनेट और डिजिटल भारत निधि
+in: govt
+by: dot
+also: meity
+on: 2011
+gives: optical fibre to gram panchayats, and phones and internet in far-off places | ग्राम पंचायतों तक ऑप्टिकल फ़ाइबर, और दूर के इलाकों में फ़ोन और इंटरनेट
+for: rural and remote areas | ग्रामीण और दूरस्थ क्षेत्र
+trap: Digital Bharat Nidhi is the new name of the Universal Service Obligation Fund (Telecommunications Act, 2023). Telecom companies pay into it. | डिजिटल भारत निधि सार्वभौमिक सेवा दायित्व कोष का नया नाम है (दूरसंचार अधिनियम, 2023)। इसमें दूरसंचार कंपनियाँ धन देती हैं।
+
+= karmayogi | Mission Karmayogi | मिशन कर्मयोगी
+in: govt
+by: dopt
+on: 2020
+gives: online courses (iGOT) and training by role for government staff | सरकारी कर्मचारियों के लिए ऑनलाइन पाठ्यक्रम (आईगॉट) और भूमिका के अनुसार प्रशिक्षण
+for: civil servants | सिविल सेवक
+trap: The Prime Minister's Public HR Council guides it. The Capacity Building Commission makes the plans. | इसे प्रधानमंत्री की लोक मानव संसाधन परिषद दिशा देती है। योजनाएँ क्षमता निर्माण आयोग बनाता है।
+
+= ftsc | Fast Track Special Courts | फ़ास्ट ट्रैक विशेष अदालतें
+in: govt
+by: law
+also: home wcd
+on: 2019
+pay: shared
+gives: 850 courts for rape cases and crimes against children (POCSO) | बलात्कार और बच्चों के विरुद्ध अपराध (पॉक्सो) के मामलों के लिए 850 अदालतें
+for: victims of these crimes | इन अपराधों के पीड़ित
+trap: The Centre's share comes from the Nirbhaya Fund. | केंद्र का हिस्सा निर्भया कोष से आता है।
+new: Continued to March 2031, ₹3,788.04 crore (November 2026). | मार्च 2031 तक जारी, ₹3,788.04 करोड़ (नवंबर 2026)।
+
+= vistar | VISTAR (official statistics) | विस्तार (सरकारी आँकड़े)
+in: govt
+by: stats
+on: 2026
+gives: ₹4,371.10 crore up to 2030-31 for surveys, the Economic Census and better data | सर्वेक्षणों, आर्थिक गणना और बेहतर आँकड़ों के लिए 2030-31 तक ₹4,371.10 करोड़
+for: the statistics system of the Centre and the States | केंद्र और राज्यों की सांख्यिकी व्यवस्था
+trap: The Economic Census counts businesses (Statistics Ministry). The population Census is with the Home Ministry. | आर्थिक गणना व्यवसायों की गिनती है (सांख्यिकी मंत्रालय)। जनगणना गृह मंत्रालय के पास है।
+new: Approved in November 2026. | नवंबर 2026 में मंज़ूर।

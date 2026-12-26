@@ -441,7 +441,7 @@ Two questions: free legal help (2020) and persons with disabilities (2026). Both
 |---|---|
 | Law | **Rights of Persons with Disabilities Act, 2016**, in force from April 2017; it replaced the 1995 law |
 | UN treaty | Convention of 2006; India ratified it in 2007 |
-| Kinds | **21** (earlier 7), including acid attack victims, dwarfism, Parkinson's disease, thalassaemia |
+| Kinds | **21** (earlier 7), including acid attack victims (since May 2026 also those hurt **inside** the body), dwarfism, Parkinson's disease, thalassaemia |
 | **Benchmark disability** | **40%** or more |
 | Reservation | At least **4%** of government posts and **5%** of seats in higher education |
 | School | Free education from **6 to 18** for children with benchmark disability |
@@ -456,7 +456,7 @@ Two questions: free legal help (2020) and persons with disabilities (2026). Both
 
 - **Maintenance and Welfare of Parents and Senior Citizens Act, 2007**: aged **60 or more**. Children, and relatives who will inherit, must support them. A **tribunal** decides quickly; lawyers have no right to appear there.
 - **Atal Vayo Abhyuday Yojana**: umbrella scheme of the Social Justice Ministry. **Elderline: 14567.** **Rashtriya Vayoshri Yojana**: free aids for the poor.
-- **National Social Assistance Programme**, 1995 (Rural Development Ministry): pensions for old people, widows and persons with disabilities in **poor** families. Article 41 is its base.
+- **PM Samajik Sahayata Yojana**: since October 2026 the new name of the **National Social Assistance Programme** of 1995 (Rural Development Ministry). Pensions for old people, widows and persons with disabilities in **poor** families. Article 41 is its base. The disability pension now needs **40% disability**, not 80%.
 
 **Transgender persons**
 

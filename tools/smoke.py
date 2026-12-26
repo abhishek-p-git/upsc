@@ -70,6 +70,18 @@ def check(b, path, shots=None):
     elif path.name == 'flashcards.html':
         pg.click('#show'); pg.click('#yes'); pg.click('#show'); pg.click('#no')
         info = pg.inner_text('#cstat').split('\n')[0]
+    elif path.name == 'schemes.html':        # search, then answer a whole round: right and wrong answers in turn, in every kind of question
+        pg.fill('#sc-q', 'pension'); n = pg.locator('#sc .sc').count()
+        bad = pg.evaluate("""() => { const T = SCHEME_TEST, out = []; T.all.forEach(x => [0, 1, 2].forEach(k => { for (let r = 0; r < 4; r++) { const c = T.make(x, k), o = c.o.map(v => v[0]);
+          if (o.length !== 4 || new Set(o).size !== 4 || c.c < 0) out.push(x.i + '/' + k); } })); return out; }""")
+        if bad or not n:
+            errs.append(f'quiz questions without four different answers: {bad[:5]}, found {n}')
+        pg.click('#sc-t [data-m=quiz]')
+        for i in range(10):
+            r = pg.evaluate('SCHEME_TEST.right()'); pg.click(f'#sc [data-o="{r if i % 2 else (r + 1) % 4}"]'); pg.click('#sc-next')
+        pg.wait_for_selector('#sc-end'); info = '%d found, round finished, %d to read again' % (n, pg.locator('#sc .sc').count())
+        if pg.locator('#sc .sc').count() != 5:
+            errs.append('wrong number of missed schemes')
     elif path.name == 'atlas.html':          # both maps: tap a place, then answer one of each kind of question
         pg.wait_for_selector('#at-layers button')
         for m in ('india', 'world'):

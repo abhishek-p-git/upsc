@@ -1021,7 +1021,7 @@ Six questions on farming with less harm, and on India's reports to the UN.
 
 - **National Policy on Biofuels, 2018** (changed in 2022): ethanol may come from sugar-cane juice, sugar beet, sweet sorghum, corn, cassava, **damaged wheat, broken rice, rotten potatoes**, and surplus grain with approval.
 - *Not named for ethanol*: **groundnut, horse gram** (2020).
-- **20% ethanol in petrol** was moved from 2030 to 2025–26, and reached in 2025. **Biodiesel** in diesel: 5% by 2030. **SATAT**: compressed biogas from waste.
+- **20% ethanol in petrol** was moved from 2030 to 2025–26, and reached in 2025. **Biodiesel** in diesel: 5% by 2030. **SATAT**: compressed biogas from waste; since August 2026 the bigger **GOBARdhan** bioenergy scheme (₹23,731 crore, Petroleum Ministry) pays for such plants, and gas companies must blend **5% biogas from 2028-29**.
 
 **Forests that earn from carbon: REDD+**
 

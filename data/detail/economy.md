@@ -967,7 +967,7 @@ Farmer sells at MSP > Food Corporation of India (1965) and State agencies buy an
 | **Kisan Credit Card** (1998) | **running costs** of the farm, needs after harvest, household needs, upkeep of farm assets; also animals and fish since 2018-19. **Not** for buying tractors or building a house |
 | **PM-KISAN** (2019) | ₹6,000 a year in three parts |
 | **PM Fasal Bima** (2016) | crop insurance; the farmer pays 2% (kharif), 1.5% (rabi), 5% (commercial crops) |
-| Agriculture Infrastructure Fund (2020) | loans for stores and cold chains |
+| Agriculture Infrastructure Fund (2020) | cheaper loans for stores and cold chains; the target was doubled to ₹2 lakh crore in 2026 |
 
 - **Public investment in farming** builds something that lasts: **computers for PACS, social capital, cold storage**. *Support prices, free power and loan waivers are not investment.*
 
@@ -1186,7 +1186,7 @@ Fourteen questions. They ask who regulates which fuel, and what a plan or a law 
 - **Major ports are under the Centre**, other ports under the States. **Kamarajar (Ennore)** was the first major port run as a company. **Mundra** (private, Gujarat) handles the most cargo of any Indian port.
 - **Jawaharlal Nehru Port** handles the most containers among major ports. **Vadhavan** (Maharashtra) will be a new major port.
 - **Vizhinjam (Kerala, May 2025)**: deep sea, close to the main shipping lane, for moving containers **from ship to ship**, work that Colombo and Singapore did for India.
-- **Sagarmala (2015)**: ports as engines of growth, coastal shipping, river routes. **Sagarmala 2.0** adds shipbuilding and start-ups.
+- **Sagarmala (2015)**: ports as engines of growth, coastal shipping, river routes. **Sagarmala 2.0** (December 2026) runs for ten years up to 2035-36: ₹8,872.85 crore for ports, links to ports, coastal shipping, coastal people and islands.
 
 **Rail, road and air**
 
@@ -1194,7 +1194,7 @@ Fourteen questions. They ask who regulates which fuel, and what a plan or a law 
 - **Kavach**: an **Indian** system that stops a train by itself if the driver misses a signal; made by RDSO with Indian firms; reads **RFID tags on the track**.
 - **Dedicated Freight Corridors**: Eastern (Ludhiana–Sonnagar) and Western (Dadri–Jawaharlal Nehru Port), open over its full length since September 2026.
 - **PM Gati Shakti (2021)**: one digital map so that ministries plan roads, rails and pipes together.
-- **Bharatmala**: roads. **UDAN (2016)**: cheap flights to small airports.
+- **Bharatmala**: roads. **UDAN (2016)**: cheap flights to small airports. **Modified UDAN** (March 2026): ₹28,840 crore over ten years for 100 airports and 200 helipads.
 - **Greenfield airport**: on a **new site**, such as **Donyi Polo** (Itanagar) and **Kushinagar**. **Brownfield**: an old one made bigger, such as Vijayawada.
 
 **Who pays for building**
@@ -1281,6 +1281,7 @@ The last ten questions. They ask what an index measures and what a scheme does *
 | DAY-NRLM (2011) | self-help groups |
 
 - **Central sector scheme**: the Centre pays all and runs it. **Centrally sponsored scheme**: Centre and States share, often **60:40**, and **90:10** for hill and north-eastern States.
+- All 142 main schemes, with a quiz: [Government schemes](../schemes.html).
 - **How to answer scheme questions**: ask who runs it, who gets it, what it gives, and which year. A list of aims with one item that belongs to another scheme is the usual form.
 
 ```box How UPSC asks it

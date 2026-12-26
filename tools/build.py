@@ -627,6 +627,7 @@ def build():
     (ROOT / 'truefalse.html').write_text(truefalse_page(bank, where), encoding='utf-8')
     (ROOT / 'practice.html').write_text(practice_page(), encoding='utf-8')
     (ROOT / 'atlas.html').write_text(atlas_page(), encoding='utf-8')
+    (ROOT / 'schemes.html').write_text(schemes_page(), encoding='utf-8')
     (ROOT / 'flashcards.html').write_text(flashcards_page(notes), encoding='utf-8')
     (ROOT / 'plan.html').write_text(plan_page(catalog, note_list, ncert), encoding='utf-8')
     (ROOT / 'index.html').write_text(home_page(catalog, note_list, live_months, updates, stats, hi_stats, ncert), encoding='utf-8')
@@ -1180,6 +1181,75 @@ def atlas_page():
                  desc='Tap-the-map atlas and quiz for UPSC Prelims: rivers, passes, parks, ports, straits, seas, countries and places in the news.')
 
 
+def read_schemes():
+    """data/schemes/schemes.txt -> {g: groups, m: ministries, s: schemes}; stops on any gap, so both languages stay complete"""
+    path = ROOT / 'data' / 'schemes' / 'schemes.txt'
+    groups, mins, out, ids, cur = [], {}, [], set(), None
+    both = lambda v, n: [x.strip() for x in v.split('|')] if v.count('|') == n - 1 else None
+    for ln, line in enumerate(path.read_text(encoding='utf-8').split('\n'), 1):
+        line = line.rstrip()
+        if not line or line.startswith('#'):
+            continue
+        stop = lambda why: SystemExit(f'schemes.txt line {ln}: {why}: {line[:80]}')
+        k, _, v = line.partition('= ' if line.startswith('= ') else ': ')
+        if k == 'group' or k == 'ministry' or line.startswith('= '):
+            v = both(v, 3)
+            if not v or not all(v):
+                raise stop('needs key | English | Hindi')
+            if k == 'group':
+                groups.append(v)
+            elif k == 'ministry':
+                mins[v[0]] = v[1:]
+            else:
+                if v[0] in ids:
+                    raise stop('the id is used twice')
+                ids.add(v[0])
+                cur = {'i': v[0], 'n': v[1], 'nh': v[2]}
+                out.append(cur)
+        elif k == 'in' and v in [x[0] for x in groups]:
+            cur['g'] = v
+        elif k == 'by' and v in mins:
+            cur['m'] = v
+        elif k == 'on' and re.fullmatch(r'(19|20)\d\d', v):
+            cur['y'] = v
+        elif k == 'pay' and v in ('all', 'shared'):
+            cur['p'] = v
+        elif k == 'also' and all(x == '*' or x in mins for x in v.split()):
+            cur['a'] = v.split()
+        elif k in ('gives', 'for', 'trap', 'new'):
+            v = both(v, 2)
+            if not v or not all(v) or re.search('[\u0900-\u097f]', v[0]) or not re.search('[\u0900-\u097f]', v[1]):
+                raise stop('needs English | Hindi')
+            cur[{'gives': 'v', 'for': 'w', 'trap': 'x', 'new': 'z'}[k]] = v
+        else:
+            raise stop('not understood')
+    for x in out:
+        if not all(k in x for k in 'gmyvw'):
+            raise SystemExit(f'schemes.txt: {x["i"]} needs in, by, on, gives and for')
+    return {'g': groups, 'm': mins, 's': out}
+
+
+def schemes_page():
+    d = read_schemes()
+    n = len(d['s'])
+    print('schemes', n)
+    (ROOT / 'assets' / 'schemes.js').write_text('window.SCHEMES=' + js_data(d) + ';\n', encoding='utf-8')
+    body = ('<main class="page"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> '
+            '<a href="notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div>'
+            f'<h1>{bih("Government schemes", "सरकारी योजनाएँ")}</h1>'
+            '<p class="lede">' + bi(f'{n} schemes in one place: which ministry runs each, when it began, what it gives, who gets it, and the point UPSC could use to mislead you. Read a topic, then take its quiz.',
+                                    f'{n} योजनाएँ एक जगह: कौन-सा मंत्रालय चलाता है, कब शुरू हुई, क्या मिलता है, किसे मिलता है, और किस बात से UPSC भ्रमित कर सकता है। एक विषय पढ़ें, फिर उसका क्विज़ दें।') + '</p>'
+            '<div class="filters" id="sc-t" role="group" aria-label="Mode"><button data-m="list">' + bi('Read', 'पढ़ें') + '</button><button data-m="quiz">' + bi('Quiz', 'क्विज़') + '</button></div>'
+            '<div class="filters" id="sc-g" role="group" aria-label="Topic"></div>'
+            '<div class="toolbar" id="sc-find"><input type="search" id="sc-q" placeholder="Try: farmer, pension, solar, आवास" aria-label="Search the schemes"></div>'
+            '<div id="sc" aria-live="polite"></div>'
+            '<p class="small muted">' + bi('The changes of 2026 were checked against Press Information Bureau releases in December 2026. Older points and amounts come mostly from general study knowledge. “Centre pays all” means a central sector scheme; “Centre and States share” means a centrally sponsored one, often 60:40, and 90:10 in hill and north-eastern States. Where we were not sure, nothing is shown.',
+                                           '2026 के बदलाव दिसंबर 2026 में पत्र सूचना कार्यालय (PIB) की विज्ञप्तियों से जाँचे गए। पुरानी बातें और राशियाँ ज़्यादातर सामान्य अध्ययन के ज्ञान से हैं। "पूरा खर्च केंद्र का" यानी केंद्रीय क्षेत्र की योजना; "केंद्र और राज्य मिलकर" यानी केंद्र प्रायोजित योजना, अक्सर 60:40, और पहाड़ी व पूर्वोत्तर राज्यों में 90:10। जहाँ पक्का नहीं था, वहाँ कुछ नहीं लिखा है।') + '</p></main>'
+            '<style>' + (TOOLS / 'schemes.css').read_text(encoding='utf-8') + '</style>')
+    return shell('Government schemes', body, depth=0, active='notes', scripts='<script src="assets/schemes.js"></script><script>' + tool_js('schemes.js') + '</script>',
+                 desc='Government schemes for UPSC Prelims: ministry, year, benefit, who gets it and the usual trap, with a quiz. English and Hindi.')
+
+
 def flashcards_page(notes):
     metas = [(m, en, hi) for m, en, hi in notes]
     cards = flashcards.build(metas)
@@ -1317,6 +1387,7 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
   <p class="sub">{bi('Read a subject, then test it. Every page has tables, mind maps and the facts UPSC keeps asking about.', 'विषय पढ़ें, फिर उसका टेस्ट दें। हर पृष्ठ में तालिकाएँ, माइंड मैप और वे तथ्य हैं जो UPSC बार-बार पूछता है।')}</p>
   <div class="nl">{nl}</div>
   {detail_line(note_list)}
+  <p style="margin-top:12px"><a class="btn" href="schemes.html">{bih('Government schemes: list and quiz', 'सरकारी योजनाएँ: सूची और क्विज़')}</a></p>
   {ncert_line(ncert)}
 </section>
 
@@ -1407,7 +1478,7 @@ def plan_page(catalog, note_list, ncert):
                   'u': n['file'] + (f'#s{sec}' if i > 1 else ''), 'm': max(10, round(words / 90 / 5) * 5)} for i, (sec, words) in enumerate(ps, 1)]
         blocks.append({'parts': parts, 'ch': detail.get(nid, []) + [k for b in books for k in by_book[b]], 'tests': ts})
         used.update(books)
-    data = {'v': 1, 'exam': EXAM, 'ms': MILESTONES, 'tests': tests, 'ch': chapters, 'blocks': blocks,
+    data = {'v': 1, 'exam': EXAM, 'ms': MILESTONES, 'sch': read_schemes()['g'], 'tests': tests, 'ch': chapters, 'blocks': blocks,
             'parts': [p for b in blocks for p in b['parts']], 'more': [k for b, ks in by_book.items() if b not in used for k in ks]}
     body = ('<main class="page"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
             '<h1><span class="l-en">Today\'s task board</span><span class="l-hi sub">आज के काम</span></h1>'

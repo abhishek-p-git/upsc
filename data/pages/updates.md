@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-26 (Government schemes page, and 2026 scheme changes)
+- New: [Government schemes](schemes.html), 142 schemes with ministry, year, benefit, who gets it, the usual trap and what changed in 2026, plus a quiz; the study plan now has one topic every Saturday. Corrected in the notes: the pension programme NSAP has a new name (PM Samajik Sahayata Yojana), Sagarmala 2.0, modified UDAN, biogas blending, the disability list / नया: [सरकारी योजनाएँ](schemes.html), 142 योजनाएँ: मंत्रालय, वर्ष, लाभ, किसे मिलता है, आम जाल और 2026 के बदलाव, साथ में क्विज़; अध्ययन योजना में अब हर शनिवार एक विषय। नोट्स में सुधार: पेंशन कार्यक्रम एनएसएपी का नया नाम (पीएम सामाजिक सहायता योजना), सागरमाला 2.0, संशोधित उड़ान, बायोगैस मिश्रण, दिव्यांगता सूची
+
 ### 2026-12-26 (CSAT in detail: 17 chapters)
 - A detailed CSAT guide is ready: how the marks work, three chapters on comprehension, twelve on sums and reasoning, and one on data sufficiency. Every worked example was checked by a program. After the chapters come 340 real UPSC questions of 2017 to 2022; the papers of 2023 to 2026 are left for you to take whole. Numbers and data sufficiency have grown from 9 questions a year to 20. / CSAT की विस्तृत मार्गदर्शिका तैयार है: अंक कैसे काम करते हैं, बोधगम्यता पर तीन अध्याय, गणनाओं और तर्कशक्ति पर बारह, और आँकड़ा पर्याप्तता पर एक। हर हल किया उदाहरण प्रोग्राम से जाँचा गया है। अध्यायों के बाद 2017 से 2022 के 340 असली UPSC प्रश्न हैं; 2023 से 2026 के प्रश्नपत्र आपके पूरे टेस्ट के लिए छोड़े गए हैं। संख्याओं और आँकड़ा पर्याप्तता के प्रश्न साल में 9 से बढ़कर 20 हो गए हैं।
 
