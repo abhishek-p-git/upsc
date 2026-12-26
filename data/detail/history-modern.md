@@ -980,7 +980,7 @@ UPSC swapped the leaders of the Socialist and Swatantra parties in 2024.
 | Year | Event |
 |---|---|
 | 1950 | Constitution in force; Planning Commission set up |
-| 1951–52 | First general election; Sukumar Sen was Election Commissioner; the Bhoodan movement of Vinoba Bhave began at Pochampalli (1951) |
+| 1951–52 | First general election; Sukumar Sen was the first Chief Election Commissioner; the Bhoodan movement of Vinoba Bhave began at Pochampalli (1951) |
 | **1953** | **Air India nationalised**, along with other airlines |
 | 1954 | Panchsheel agreement with China |
 | **1955** | **Imperial Bank became the State Bank of India**; Bandung Conference |

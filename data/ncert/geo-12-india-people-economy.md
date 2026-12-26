@@ -31,7 +31,7 @@ subject: Geography
   - **sex ratio**: **943** women per 1,000 men; literacy about 74%, highest in **Kerala** and lowest in **Bihar**.
 
 ```box Updates since the book
-The National Family Health Survey-5 (2019–21) recorded 1,020 women per 1,000 men and a total fertility rate of 2.0, below the replacement level of 2.1. India's population is about 1.46 billion (UN estimate), the largest in the world. The next census, Census 2027, has a reference date of 1 March 2027 (1 October 2026 for snow-bound areas); it is digital and also counts caste.
+The National Family Health Survey-5 (2019–21) recorded 1,020 women per 1,000 men and a total fertility rate of 2.0, below the replacement level of 2.1. India's population is about 1.46 billion (UN estimate), the largest in the world. The next census, Census 2027, has a reference date of 1 March 2027 (5 January 2027 for Goa, Punjab, Uttar Pradesh and most of Uttarakhand, and 1 October 2026 for snow-bound areas); it is digital and also counts caste.
 ```
 
 ## Chapter 2: Human Settlements

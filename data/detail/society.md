@@ -53,7 +53,7 @@ High births, high deaths: slow growth > Deaths fall first: very fast growth > Bi
 - It is the **16th** Census of India and the **8th** since Independence. The first count was in 1865–72, not at one time everywhere; the first at the same time across the country was in **1881**.
 - Census is in the **Union List** (entry 69). The law is the **Census Act, 1948**. The **Registrar General and Census Commissioner**, under the **Home Ministry**, runs it. What a person tells the Census is secret: it cannot be used in court or given out under the RTI Act.
 - **Phase 1**, houses: April to September 2026. **Phase 2**, people: **25 January to 28 February 2027**, with self-entry online from 10 to 24 January and a check round from 1 to 5 March.
-- **Reference date: 1 March 2027.** Snowy areas have 1 October 2026. Manipur, Goa, Uttar Pradesh, Punjab and Uttarakhand get their own dates.
+- **Reference date: 1 March 2027** for most of the country, and **1 October 2026** for snowy areas. **Goa, Punjab, Uttar Pradesh and the rest of Uttarakhand** have Assembly elections early in 2027, so they are counted from 1 December 2026 to 4 January 2027, with **5 January 2027** as their reference date. Manipur will get its own dates.
 - It is the first **digital** Census, and the first since **1931** to count **every caste**.
 
 **Four sources that get mixed up**

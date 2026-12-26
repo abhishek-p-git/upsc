@@ -40,7 +40,7 @@ subject: Geography
 - **Population control** measures include family planning, education of women and access to contraceptives.
 
 ```box Updates since the book
-The world's population passed 8 billion on 15 November 2022 (UN) and is about 8.2 billion; the UN's World Population Prospects 2024 expects it to peak at about 10.3 billion in the mid-2080s. India became the most populous country in 2023 and has about 1.46 billion people. India's Census 2027 has a reference date of 1 March 2027 (1 October 2026 for snow-bound areas); it is the first digital census and also counts caste.
+The world's population passed 8 billion on 15 November 2022 (UN) and is about 8.2 billion; the UN's World Population Prospects 2024 expects it to peak at about 10.3 billion in the mid-2080s. India became the most populous country in 2023 and has about 1.46 billion people. India's Census 2027 has a reference date of 1 March 2027 (5 January 2027 for Goa, Punjab, Uttar Pradesh and most of Uttarakhand, and 1 October 2026 for snow-bound areas); it is the first digital census and also counts caste.
 ```
 
 ## Chapter 3: Human Development

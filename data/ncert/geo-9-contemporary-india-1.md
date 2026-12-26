@@ -190,5 +190,5 @@ India has **18 biosphere reserves**, of which **13** are in UNESCO's network (th
   - make family welfare a people-centred programme.
 
 ```box Updates since the book
-**Census 2027** is India's first digital census and will also count caste. House-listing ran from April to September 2026. House-to-house population enumeration runs from 25 January to 28 February 2027, with 1 March 2027 as the reference date; snow-bound areas were counted in September 2026. The UN estimates India became the world's most populous country in 2023. The **SRS 2024** report puts the total fertility rate at **1.9** (below the replacement level of 2.1) and the infant mortality rate at **24** per 1,000 live births.
+**Census 2027** is India's first digital census and will also count caste. House-listing ran from April to September 2026. House-to-house population enumeration runs from 25 January to 28 February 2027, with 1 March 2027 as the reference date; snow-bound areas were counted in September 2026. Goa, Punjab, Uttar Pradesh and most of Uttarakhand are counted from 1 December 2026 to 4 January 2027 (reference date 5 January 2027). The UN estimates India became the world's most populous country in 2023. The **SRS 2024** report puts the total fertility rate at **1.9** (below the replacement level of 2.1) and the infant mortality rate at **24** per 1,000 live births.
 ```

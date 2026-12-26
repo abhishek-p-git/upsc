@@ -13,7 +13,7 @@ order: 9.2
 
 - **Total fertility rate**: average number of live births a woman would have by the end of her child-bearing years. Replacement level: about **2.1**. India: 1.9 (SRS 2024).
 - **Infant mortality rate**: deaths before the first birthday per 1,000 live births. **Maternal mortality ratio**: deaths of mothers per 1,00,000 live births.
-- **Census 2027**: 16th Census, first digital, counts every caste. People are counted from 25 January to 28 February 2027; reference date 1 March 2027.
+- **Census 2027**: 16th Census, first digital, counts every caste. People are counted from 25 January to 28 February 2027; reference date 1 March 2027 (5 January 2027 for Goa, Punjab, Uttar Pradesh and most of Uttarakhand, and 1 October 2026 for snow-bound areas).
 
 | Source | Made by |
 |---|---|

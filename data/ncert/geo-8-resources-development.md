@@ -179,7 +179,7 @@ The world's fast growth came from *falling death rates*, not rising birth rates.
 ```
 
 ```box Updates since the book
-The world's population reached 8 billion in November 2022, and India became the most populous country in 2023. The next Census counts people in February 2027, with 1 March 2027 as the reference date.
+The world's population reached 8 billion in November 2022, and India became the most populous country in 2023. In most of the country the next Census counts people from 25 January to 28 February 2027, with 1 March 2027 as the reference date.
 ```
 
 ## Dropped chapter worth reading: Mineral and Power Resources

@@ -910,8 +910,8 @@ Only one question in this chapter's area since 2017, on coal power plants. But t
 
 (Highest and lowest are for States only.)
 
-- Scheduled Castes were 16.6% and Scheduled Tribes 8.6% of the people. **1921** is called the "great divide": the population fell before it and has only grown since.
-- The next **Census** has 1 March 2027 as its reference date (1 October 2026 for snowy areas). People are counted from 25 January to 28 February 2027. It is India's first digital census and the first since 1931 to count every caste.
+- Scheduled Castes were 16.6% and Scheduled Tribes 8.6% of the people. **1921** is called the "great divide": the population fell a little between 1911 and 1921, and every count since has been higher.
+- **Census 2027**: people are counted from 25 January to 28 February 2027, with 1 March 2027 as the reference date (1 October 2026 for snowy areas). Goa, Punjab, Uttar Pradesh and most of Uttarakhand are counted earlier, from 1 December 2026 to 4 January 2027, with 5 January 2027 as their reference date. It is India's first digital census and the first since 1931 to count every caste.
 - **Migration**: marriage is the main reason for women, work for men.
 
 ```box How UPSC asks it
