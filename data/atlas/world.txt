@@ -1,0 +1,177 @@
+# Places on the world map of atlas.html, same format as india.txt. The layer of countries is made by tools/atlas.py from the map itself.
+[strait] Straits, canals and capes / जलडमरूमध्य, नहरें और अंतरीप
+Strait of Hormuz | होर्मुज़ जलडमरूमध्य | 26.57,56.35 | Between Iran and Oman; the only sea exit from the Persian Gulf to the Gulf of Oman. | ईरान और ओमान के बीच; फ़ारस की खाड़ी से ओमान की खाड़ी में निकलने का एकमात्र समुद्री रास्ता।
+Bab-el-Mandeb | बाब-अल-मंदेब | 12.60,43.35 | Between Yemen and Djibouti; joins the Red Sea with the Gulf of Aden. | यमन और जिबूती के बीच; लाल सागर को अदन की खाड़ी से जोड़ता है।
+Suez Canal | स्वेज़ नहर | 30.60,32.33 | In Egypt; joins the Mediterranean with the Red Sea without locks. | मिस्र में; भूमध्य सागर को लाल सागर से बिना लॉक के जोड़ती है।
+Strait of Tiran | तिरान जलडमरूमध्य | 27.98,34.47 | Entrance to the Gulf of Aqaba, off Egypt's Sinai peninsula. | अक़ाबा की खाड़ी का प्रवेश द्वार, मिस्र के सिनाई प्रायद्वीप के पास।
+Strait of Gibraltar | जिब्राल्टर जलडमरूमध्य | 35.95,-5.60 | Between Spain and Morocco; joins the Mediterranean with the Atlantic. | स्पेन और मोरक्को के बीच; भूमध्य सागर को अटलांटिक से जोड़ता है।
+Bosporus | बोस्पोरस | 41.12,29.07 | At Istanbul; joins the Black Sea with the Sea of Marmara. | इस्तांबुल में; काला सागर को मरमरा सागर से जोड़ता है।
+Dardanelles | डार्डेनेल्स | 40.20,26.40 | In Türkiye; joins the Sea of Marmara with the Aegean Sea. | तुर्किये में; मरमरा सागर को एजियन सागर से जोड़ता है।
+Kerch Strait | केर्च जलडमरूमध्य | 45.25,36.60 | Joins the Black Sea with the Sea of Azov, east of Crimea. | क्रीमिया के पूर्व में काला सागर को आज़ोव सागर से जोड़ता है।
+Strait of Dover | डोवर जलडमरूमध्य | 51.00,1.45 | Narrowest part of the English Channel, between Britain and France. | इंग्लिश चैनल का सबसे सँकरा भाग, ब्रिटेन और फ़्रांस के बीच।
+Strait of Malacca | मलक्का जलडमरूमध्य | 3.00,100.70 | Between the Malay Peninsula and Sumatra; joins the Andaman Sea with the South China Sea. | मलय प्रायद्वीप और सुमात्रा के बीच; अंडमान सागर को दक्षिण चीन सागर से जोड़ता है।
+Sunda Strait | सुंडा जलडमरूमध्य | -5.95,105.80 | Between Java and Sumatra; the Krakatoa volcano is in it. | जावा और सुमात्रा के बीच; क्राकाटोआ ज्वालामुखी इसी में है।
+Lombok Strait | लोम्बोक जलडमरूमध्य | -8.60,115.75 | Between Bali and Lombok; a deep route used when Malacca is too shallow. | बाली और लोम्बोक के बीच; गहरा मार्ग, जब मलक्का उथला पड़ता है।
+Taiwan Strait | ताइवान जलडमरूमध्य | 24.30,119.40 | Between Taiwan and mainland China. | ताइवान और चीन की मुख्य भूमि के बीच।
+Luzon Strait | लूज़ोन जलडमरूमध्य | 20.40,121.40 | Between Taiwan and the Philippines. | ताइवान और फ़िलीपींस के बीच।
+Bering Strait | बेरिंग जलडमरूमध्य | 65.80,-168.90 | Between Russia and Alaska; the International Date Line runs through it. | रूस और अलास्का के बीच; अंतर्राष्ट्रीय तिथि रेखा इससे गुज़रती है।
+Torres Strait | टोरेस जलडमरूमध्य | -10.10,142.20 | Between Australia and New Guinea. | ऑस्ट्रेलिया और न्यू गिनी के बीच।
+Bass Strait | बास जलडमरूमध्य | -40.00,146.00 | Between Tasmania and mainland Australia. | तस्मानिया और ऑस्ट्रेलिया की मुख्य भूमि के बीच।
+Mozambique Channel | मोज़ाम्बिक चैनल | -18.00,41.50 | Between Madagascar and Africa. | मेडागास्कर और अफ़्रीका के बीच।
+Panama Canal | पनामा नहर | 9.10,-79.70 | Joins the Atlantic with the Pacific through locks that use the fresh water of Gatun Lake. | गातुन झील के मीठे पानी वाले लॉक से अटलांटिक को प्रशांत से जोड़ती है।
+Strait of Magellan | मैगेलन जलडमरूमध्य | -53.40,-70.80 | Between the South American mainland and Tierra del Fuego. | दक्षिण अमेरिका की मुख्य भूमि और टिएरा डेल फ़्यूगो के बीच।
+Drake Passage | ड्रेक मार्ग | -59.00,-65.00 | Between Cape Horn and Antarctica. | केप हॉर्न और अंटार्कटिका के बीच।
+Denmark Strait | डेनमार्क जलडमरूमध्य | 66.50,-27.00 | Between Greenland and Iceland; the world's largest waterfall is under it. | ग्रीनलैंड और आइसलैंड के बीच; विश्व का सबसे बड़ा जलप्रपात इसके नीचे, समुद्र के भीतर है।
+Cape of Good Hope | उत्तमाशा अंतरीप | -34.36,18.47 | In South Africa; the long way round when ships avoid the Red Sea. It is not the southernmost point of Africa. | दक्षिण अफ़्रीका में; लाल सागर से बचने वाले जहाज़ों का लंबा रास्ता। यह अफ़्रीका का सबसे दक्षिणी बिंदु नहीं है।
+
+[sea] Seas, gulfs and bays / सागर और खाड़ियाँ
+Mediterranean Sea | भूमध्य सागर | 35.00,18.50 | Between Europe, Africa and Asia. Jordan and Iraq do not touch it; Syria and Lebanon do. | यूरोप, अफ़्रीका और एशिया के बीच। जॉर्डन और इराक इसे नहीं छूते; सीरिया और लेबनान छूते हैं।
+Black Sea | काला सागर | 43.30,34.50 | Bordered by Türkiye, Bulgaria, Romania, Ukraine, Russia and Georgia. | तुर्किये, बुल्गारिया, रोमानिया, यूक्रेन, रूस और जॉर्जिया से घिरा।
+Sea of Azov | आज़ोव सागर | 46.10,36.60 | The shallowest sea in the world, north-east of Crimea. | विश्व का सबसे उथला सागर, क्रीमिया के उत्तर-पूर्व में।
+Caspian Sea | कैस्पियन सागर | 41.90,50.60 | The largest inland water body: Russia, Kazakhstan, Turkmenistan, Iran and Azerbaijan touch it. | सबसे बड़ा अंतर्देशीय जलाशय: रूस, कज़ाख़स्तान, तुर्कमेनिस्तान, ईरान और अज़रबैजान इसे छूते हैं।
+Adriatic Sea | एड्रियाटिक सागर | 42.80,15.90 | Between Italy and the Balkans; Croatia, Montenegro and Albania are on it. | इटली और बाल्कन के बीच; क्रोएशिया, मॉन्टेनीग्रो और अल्बानिया इस पर हैं।
+Aegean Sea | एजियन सागर | 38.60,25.30 | Between Greece and Türkiye. | यूनान और तुर्किये के बीच।
+Baltic Sea | बाल्टिक सागर | 57.50,19.90 | Bordered by Sweden, Finland, Russia, Estonia, Latvia, Lithuania, Poland, Germany and Denmark. | स्वीडन, फ़िनलैंड, रूस, एस्टोनिया, लातविया, लिथुआनिया, पोलैंड, जर्मनी और डेनमार्क से घिरा।
+North Sea | उत्तरी सागर | 56.00,3.50 | Between Britain and Norway; Finland and Russia do not touch it. | ब्रिटेन और नॉर्वे के बीच; फ़िनलैंड और रूस इसे नहीं छूते।
+Red Sea | लाल सागर | 20.50,38.30 | A rift between Africa and Arabia; very little rain, no permanent river, very salty. | अफ़्रीका और अरब के बीच भ्रंश; बहुत कम वर्षा, कोई स्थायी नदी नहीं, बहुत खारा।
+Persian Gulf | फ़ारस की खाड़ी | 27.20,51.40 | Bahrain, Qatar, Kuwait and Iraq have no other coast. | बहरीन, क़तर, कुवैत और इराक का कोई दूसरा तट नहीं है।
+Gulf of Oman | ओमान की खाड़ी | 24.60,58.80 | Joins the Arabian Sea with the Strait of Hormuz; Chabahar is on it. | अरब सागर को होर्मुज़ जलडमरूमध्य से जोड़ती है; चाबहार इसी पर है।
+Gulf of Aden | अदन की खाड़ी | 12.40,47.50 | Between Yemen and Somalia; piracy patrols work here. | यमन और सोमालिया के बीच; यहाँ समुद्री डकैती रोकने की गश्त होती है।
+Gulf of Aqaba | अक़ाबा की खाड़ी | 28.90,34.75 | Egypt, Israel, Jordan and Saudi Arabia meet here; Jordan's only coast. | मिस्र, इज़राइल, जॉर्डन और सऊदी अरब यहाँ मिलते हैं; जॉर्डन का एकमात्र तट।
+Andaman Sea | अंडमान सागर | 11.20,95.60 | East of the Andaman and Nicobar Islands; the Irrawaddy and the Salween end in it. | अंडमान और निकोबार द्वीपसमूह के पूर्व में; इरावदी और साल्विन इसमें गिरती हैं।
+South China Sea | दक्षिण चीन सागर | 13.50,114.50 | Claimed in parts by China, Taiwan, Vietnam, the Philippines, Malaysia and Brunei; the Mekong ends in it. | इसके भागों पर चीन, ताइवान, वियतनाम, फ़िलीपींस, मलेशिया और ब्रुनेई दावा करते हैं; मेकांग इसमें गिरती है।
+East China Sea | पूर्वी चीन सागर | 28.80,125.00 | Between China and Japan's Ryukyu Islands; the Senkaku (Diaoyu) dispute. | चीन और जापान के रयूक्यू द्वीपों के बीच; सेनकाकू (दियाओयू) विवाद।
+Yellow Sea | पीला सागर | 35.80,123.30 | Between China and the Korean Peninsula. | चीन और कोरियाई प्रायद्वीप के बीच।
+Sea of Japan | जापान सागर | 40.00,135.00 | Between Japan, Korea and Russia. | जापान, कोरिया और रूस के बीच।
+Gulf of Tonkin | टोंकिन की खाड़ी | 19.90,107.60 | Between Vietnam and China's Hainan. | वियतनाम और चीन के हैनान के बीच।
+Coral Sea | कोरल सागर | -17.50,153.00 | North-east of Australia; the Great Barrier Reef is on its edge. | ऑस्ट्रेलिया के उत्तर-पूर्व में; ग्रेट बैरियर रीफ़ इसके किनारे है।
+Gulf of Guinea | गिनी की खाड़ी | 2.50,3.50 | Where the Equator meets the Prime Meridian; oil and piracy. | जहाँ भूमध्य रेखा और प्रधान मध्याह्न रेखा मिलती हैं; तेल और समुद्री डकैती।
+Gulf of Mexico | मेक्सिको की खाड़ी | 25.20,-90.00 | The Mississippi ends in it; the United States now calls it the Gulf of America. | मिसिसिपी इसमें गिरती है; अमेरिका अब इसे गल्फ ऑफ़ अमेरिका कहता है।
+Caribbean Sea | कैरेबियन सागर | 15.20,-74.00 | Between the West Indies, Central America and South America. | वेस्ट इंडीज़, मध्य अमेरिका और दक्षिण अमेरिका के बीच।
+Hudson Bay | हडसन की खाड़ी | 59.80,-85.50 | A large shallow bay in Canada. | कनाडा की बड़ी, उथली खाड़ी।
+Barents Sea | बैरेंट्स सागर | 73.50,38.00 | Arctic sea north of Norway and Russia; Murmansk stays ice-free. | नॉर्वे और रूस के उत्तर में आर्कटिक सागर; मुरमांस्क बंदरगाह बर्फ़ से मुक्त रहता है।
+
+[lake] Lakes and river mouths / झीलें और नदियों के मुहाने
+Lake Victoria | विक्टोरिया झील | -1.00,33.00 | Shared by Uganda, Kenya and Tanzania; the Equator crosses it and the White Nile leaves it. | युगांडा, केन्या और तंज़ानिया में; भूमध्य रेखा इसे पार करती है और श्वेत नील इससे निकलती है।
+Lake Tanganyika | तांगान्यिका झील | -6.20,29.60 | In the Rift Valley; Africa's deepest lake. It lies south of the Equator. | भ्रंश घाटी में; अफ़्रीका की सबसे गहरी झील। यह भूमध्य रेखा के दक्षिण में है।
+Lake Turkana | तुर्काना झील | 3.60,36.05 | In Kenya, its northern tip in Ethiopia; the largest permanent desert lake in the world. | केन्या में, उत्तरी सिरा इथियोपिया में; विश्व की सबसे बड़ी स्थायी मरुस्थलीय झील।
+Lake Tana | ताना झील | 12.00,37.30 | In Ethiopia; the Blue Nile leaves it. | इथियोपिया में; नीली नील इससे निकलती है।
+Lake Chad | चाड झील | 13.10,14.40 | Shared by Chad, Niger, Nigeria and Cameroon; has shrunk greatly since the 1960s. | चाड, नाइजर, नाइजीरिया और कैमरून में; 1960 के दशक के बाद बहुत सिकुड़ गई है।
+Lake Baikal | बैकाल झील | 53.50,108.00 | In Siberia; the deepest lake and the largest store of liquid fresh water. | साइबेरिया में; सबसे गहरी झील और तरल मीठे पानी का सबसे बड़ा भंडार।
+Aral Sea | अरल सागर | 45.00,59.50 | Between Kazakhstan and Uzbekistan; dried up after the Amu Darya and Syr Darya were taken for cotton. | कज़ाख़स्तान और उज़्बेकिस्तान के बीच; कपास के लिए अमू दरिया और सीर दरिया का पानी लेने से सूखा।
+Dead Sea | मृत सागर | 31.40,35.48 | Between Jordan, Israel and the West Bank; the lowest land surface on Earth, fed by the River Jordan. | जॉर्डन, इज़राइल और वेस्ट बैंक के बीच; पृथ्वी की सबसे नीची स्थलीय सतह, जिसमें जॉर्डन नदी गिरती है।
+Lake Van | वान झील | 38.60,42.90 | Türkiye's largest lake, salty and alkaline. | तुर्किये की सबसे बड़ी झील, खारी और क्षारीय।
+Tonlé Sap | टोनले साप | 12.90,104.10 | In Cambodia; its river changes direction with the flood of the Mekong. | कंबोडिया में; मेकांग की बाढ़ के साथ इसकी नदी की दिशा बदल जाती है।
+Lake Titicaca | टिटिकाका झील | -15.80,-69.40 | In the Andes, shared by Peru and Bolivia. | एंडीज़ में, पेरू और बोलीविया के बीच।
+Patos Lagoon | पाटोस लैगून | -31.00,-51.30 | A large lagoon in southern Brazil. | दक्षिणी ब्राज़ील का बड़ा लैगून।
+Lake Superior | सुपीरियर झील | 47.70,-87.50 | Between the United States and Canada; the largest freshwater lake by area. | अमेरिका और कनाडा के बीच; क्षेत्रफल में मीठे पानी की सबसे बड़ी झील।
+Great Salt Lake | ग्रेट सॉल्ट झील | 41.10,-112.50 | In Utah, United States; a shrinking salt lake. | अमेरिका के यूटा में; सिकुड़ती हुई खारी झील।
+Mouth of the Nile | नील का मुहाना | 31.40,31.40 | The Nile flows north through Sudan and Egypt into the Mediterranean. | नील सूडान और मिस्र से उत्तर की ओर बहकर भूमध्य सागर में गिरती है।
+Mouth of the Congo | कांगो का मुहाना | -6.05,12.50 | The Congo crosses the Equator twice and ends in the Atlantic. | कांगो भूमध्य रेखा को दो बार पार करके अटलांटिक में गिरती है।
+Mouth of the Zambezi | ज़ाम्बेज़ी का मुहाना | -18.80,36.25 | Ends in the Indian Ocean; Victoria Falls and the Kariba Dam are on this river. | हिंद महासागर में गिरती है; विक्टोरिया जलप्रपात और करीबा बाँध इसी नदी पर हैं।
+Mouth of the Niger | नाइजर का मुहाना | 4.50,6.00 | Ends in the Gulf of Guinea; an oil-rich delta in Nigeria. | गिनी की खाड़ी में गिरती है; नाइजीरिया का तेल-समृद्ध डेल्टा।
+Mouth of the Volga | वोल्गा का मुहाना | 45.90,48.00 | Europe's longest river ends in the Caspian Sea. | यूरोप की सबसे लंबी नदी कैस्पियन सागर में गिरती है।
+Mouth of the Danube | डेन्यूब का मुहाना | 45.10,29.40 | Rises in Germany, passes four capitals and ends in the Black Sea. | जर्मनी से निकलकर चार राजधानियों से गुज़रती है और काला सागर में गिरती है।
+Mouth of the Rhine | राइन का मुहाना | 51.95,4.20 | Ends in the North Sea near Rotterdam. | रॉटरडैम के पास उत्तरी सागर में गिरती है।
+Mouth of the Mekong | मेकांग का मुहाना | 9.90,106.40 | Rises in Tibet, flows through six countries and ends in the South China Sea. | तिब्बत से निकलकर छह देशों से बहती है और दक्षिण चीन सागर में गिरती है।
+Mouth of the Amazon | अमेज़न का मुहाना | 0.20,-50.00 | Carries the most water of all rivers; ends in the Atlantic at the Equator. | सभी नदियों में सबसे अधिक पानी; भूमध्य रेखा पर अटलांटिक में गिरती है।
+
+[relief] Mountains, deserts and plateaus / पर्वत, मरुस्थल और पठार
+Alps | आल्प्स | 46.50,9.50 | Young fold mountains of Europe. | यूरोप के नवीन वलित पर्वत।
+Vosges | वोस्ज | 48.00,7.00 | Block mountain (horst) in France, across the Rhine rift from the Black Forest. | फ़्रांस का ब्लॉक पर्वत (होर्स्ट), राइन भ्रंश घाटी के पार ब्लैक फ़ॉरेस्ट के सामने।
+Pyrenees | पिरेनीज़ | 42.70,0.70 | Between France and Spain; Andorra is in them. | फ़्रांस और स्पेन के बीच; अंडोरा इन्हीं में है।
+Carpathians | कार्पेथियन | 47.50,25.00 | Curve through Slovakia, Ukraine and Romania. | स्लोवाकिया, यूक्रेन और रोमानिया से होकर मुड़ते हैं।
+Caucasus | काकेशस | 42.80,44.50 | Between the Black Sea and the Caspian Sea; Elbrus is the highest peak. | काला सागर और कैस्पियन सागर के बीच; एल्ब्रुस सबसे ऊँची चोटी।
+Urals | यूराल | 60.00,59.50 | Old fold mountains in Russia, the usual line between Europe and Asia. | रूस के प्राचीन वलित पर्वत, यूरोप और एशिया के बीच की प्रचलित सीमा।
+Atlas Mountains | एटलस पर्वत | 32.50,-5.00 | Fold mountains of Morocco, Algeria and Tunisia. | मोरक्को, अल्जीरिया और ट्यूनीशिया के वलित पर्वत।
+Zagros Mountains | ज़ाग्रोस पर्वत | 33.00,49.00 | Fold mountains of western Iran. | पश्चिमी ईरान के वलित पर्वत।
+Hindu Kush | हिंदूकुश | 35.80,70.50 | Mainly in Afghanistan, running south-west from the Pamirs. | मुख्यतः अफ़ग़ानिस्तान में, पामीर से दक्षिण-पश्चिम की ओर।
+Pamir | पामीर | 38.30,73.30 | The "roof of the world", mostly in Tajikistan; the Karakoram, Hindu Kush, Kunlun and Tian Shan meet here. | "विश्व की छत", अधिकतर ताजिकिस्तान में; काराकोरम, हिंदूकुश, कुनलुन और तियान शान यहाँ मिलते हैं।
+Tian Shan | तियान शान | 42.00,79.50 | Between Kyrgyzstan, Kazakhstan and China. | किर्गिज़स्तान, कज़ाख़स्तान और चीन के बीच।
+Kunlun | कुनलुन | 36.00,86.00 | Northern edge of the Tibetan Plateau. | तिब्बत के पठार का उत्तरी किनारा।
+Altai | अल्ताई | 48.50,89.00 | Where Russia, Mongolia, China and Kazakhstan meet. | जहाँ रूस, मंगोलिया, चीन और कज़ाख़स्तान मिलते हैं।
+Drakensberg | ड्रैकेंसबर्ग | -29.30,29.40 | Great escarpment of South Africa and Lesotho. | दक्षिण अफ़्रीका और लेसोथो की विशाल कगार।
+Mount Kilimanjaro | किलिमंजारो पर्वत | -3.07,37.35 | In Tanzania; the highest peak of Africa, a dormant volcano. | तंज़ानिया में; अफ़्रीका की सबसे ऊँची चोटी, सुप्त ज्वालामुखी।
+Rocky Mountains | रॉकी पर्वत | 45.00,-111.00 | Young mountains of western North America. | पश्चिमी उत्तर अमेरिका के नवीन पर्वत।
+Appalachians | अपालाचियन | 38.00,-80.00 | Old fold mountains in the eastern United States, rich in coal. | पूर्वी अमेरिका के प्राचीन वलित पर्वत, कोयले से समृद्ध।
+Andes | एंडीज़ | -20.00,-67.50 | The longest mountain chain on land, through seven countries from Venezuela to Chile and Argentina. | स्थल की सबसे लंबी पर्वत शृंखला, वेनेज़ुएला से चिली और अर्जेंटीना तक सात देशों में।
+Great Dividing Range | ग्रेट डिवाइडिंग रेंज | -30.50,151.50 | Along the eastern coast of Australia. | ऑस्ट्रेलिया के पूर्वी तट के साथ।
+Sahara | सहारा | 23.50,10.00 | The largest hot desert in the world. | विश्व का सबसे बड़ा गर्म मरुस्थल।
+Sahel | साहेल | 14.50,2.00 | Dry grassland belt south of the Sahara, from Senegal to Eritrea; the Great Green Wall crosses it. | सहारा के दक्षिण में सेनेगल से इरिट्रिया तक सूखी घास-भूमि; ग्रेट ग्रीन वॉल यहीं बनाई जा रही है।
+Namib | नामीब | -23.00,15.20 | Coastal desert beside the cold Benguela Current. | ठंडी बेंगुएला धारा के पास का तटीय मरुस्थल।
+Kalahari | कालाहारी | -23.50,22.00 | Mostly in Botswana; home of the San people. | अधिकतर बोत्सवाना में; सान लोगों का घर।
+Atacama | अटाकामा | -23.80,-69.20 | In Chile beside the cold Humboldt (Peru) Current; one of the driest deserts on Earth. | चिली में ठंडी हम्बोल्ट (पेरू) धारा के पास; सबसे शुष्क मरुस्थलों में से एक।
+Patagonia | पेटागोनिया | -44.00,-69.50 | Cold dry plateau in Argentina, in the rain shadow of the Andes. | अर्जेंटीना का ठंडा, सूखा पठार, एंडीज़ की वृष्टि-छाया में।
+Gobi | गोबी | 43.00,105.50 | Cold desert of Mongolia and China. | मंगोलिया और चीन का ठंडा मरुस्थल।
+Taklamakan | तकलामकान | 38.80,82.50 | In the Tarim basin of Xinjiang, China. | चीन के शिनजियांग की तारिम द्रोणी में।
+Karakum | काराकुम | 39.50,60.00 | Covers most of Turkmenistan. | तुर्कमेनिस्तान के अधिकतर भाग में फैला।
+Rub' al Khali | रूब अल खाली | 20.00,50.50 | The "Empty Quarter" of southern Arabia. | दक्षिणी अरब का "ख़ाली इलाक़ा"।
+Great Victoria Desert | ग्रेट विक्टोरिया मरुस्थल | -28.80,128.50 | The largest desert of Australia. | ऑस्ट्रेलिया का सबसे बड़ा मरुस्थल।
+Pampas | पम्पास | -35.00,-63.00 | Temperate grassland of Argentina. | अर्जेंटीना की शीतोष्ण घास-भूमि।
+Prairies | प्रेयरी | 49.50,-104.00 | Temperate grassland and wheat belt of North America. | उत्तर अमेरिका की शीतोष्ण घास-भूमि और गेहूँ पट्टी।
+
+[news] Regions and cities in the news / चर्चित क्षेत्र और नगर
+Crimea | क्रीमिया | 45.20,34.30 | Ukrainian peninsula in the Black Sea, annexed by Russia in 2014. | काला सागर में यूक्रेन का प्रायद्वीप, जिसे रूस ने 2014 में मिला लिया।
+Donbas | डोनबास | 48.30,38.30 | Coal region of eastern Ukraine: Donetsk and Luhansk. | पूर्वी यूक्रेन का कोयला क्षेत्र: दोनेत्स्क और लुहांस्क।
+Zaporizhzhia | ज़ापोरिज़िया | 47.50,34.60 | In Ukraine; Europe's largest nuclear power station. | यूक्रेन में; यूरोप का सबसे बड़ा परमाणु बिजलीघर।
+Kaliningrad | कैलिनिनग्राद | 54.70,20.50 | Russian territory cut off between Poland and Lithuania. | पोलैंड और लिथुआनिया के बीच रूस का अलग पड़ा क्षेत्र।
+Transnistria | ट्रांसनिस्ट्रिया | 46.85,29.60 | Breakaway strip of Moldova beside Ukraine. | यूक्रेन के पास मॉल्डोवा की अलगाववादी पट्टी।
+Nagorno-Karabakh | नागोर्नो-काराबाख | 39.85,46.75 | In Azerbaijan; Armenians lived here until Azerbaijan took control in 2023. | अज़रबैजान में; 2023 में अज़रबैजान के नियंत्रण से पहले यहाँ आर्मेनियाई लोग रहते थे।
+Abkhazia | अबख़ाज़िया | 43.00,41.00 | Breakaway region of Georgia on the Black Sea. | काला सागर पर जॉर्जिया का अलगाववादी क्षेत्र।
+Catalonia | कैटेलोनिया | 41.70,1.80 | Region of Spain around Barcelona. | बार्सिलोना के आसपास स्पेन का क्षेत्र।
+Kosovo | कोसोवो | 42.60,20.90 | Declared independence from Serbia in 2008; India does not recognise it. | 2008 में सर्बिया से स्वतंत्रता घोषित की; भारत इसे मान्यता नहीं देता।
+Gaza Strip | गाज़ा पट्टी | 31.42,34.38 | Palestinian territory on the Mediterranean, bordered by Israel and Egypt. | भूमध्य सागर पर फ़िलिस्तीनी क्षेत्र, इज़राइल और मिस्र से घिरा।
+West Bank | वेस्ट बैंक | 32.00,35.25 | Palestinian territory west of the River Jordan. | जॉर्डन नदी के पश्चिम में फ़िलिस्तीनी क्षेत्र।
+Golan Heights | गोलन पहाड़ियाँ | 33.00,35.75 | Syrian plateau held by Israel since 1967. | सीरिया का पठार, 1967 से इज़राइल के क़ब्ज़े में।
+Aleppo | अलेप्पो | 36.20,37.16 | Old city of northern Syria. | उत्तरी सीरिया का पुराना नगर।
+Mosul | मोसुल | 36.34,43.13 | City on the Tigris in northern Iraq. | उत्तरी इराक में दजला (टिगरिस) पर नगर।
+Kirkuk | किरकुक | 35.47,44.39 | Oil city of northern Iraq. | उत्तरी इराक का तेल नगर।
+Kurdistan region | कुर्दिस्तान क्षेत्र | 36.90,44.20 | Self-governing part of Iraq; Kurds also live in Türkiye, Iran and Syria. | इराक का स्वशासी भाग; कुर्द तुर्किये, ईरान और सीरिया में भी रहते हैं।
+Natanz | नतांज़ | 33.72,51.73 | Uranium enrichment site in Iran. | ईरान का यूरेनियम संवर्धन स्थल।
+Chabahar | चाबहार | 25.30,60.63 | Iran's ocean port on the Gulf of Oman; India developed a terminal here. | ओमान की खाड़ी पर ईरान का समुद्री बंदरगाह; भारत ने यहाँ टर्मिनल विकसित किया।
+Bandar Abbas | बंदर अब्बास | 27.18,56.27 | Iranian port on the Strait of Hormuz; a link in the North–South Transport Corridor. | होर्मुज़ जलडमरूमध्य पर ईरान का बंदरगाह; उत्तर–दक्षिण परिवहन गलियारे की कड़ी।
+Gwadar | ग्वादर | 25.13,62.33 | Port in Pakistan's Balochistan, built with China. | पाकिस्तान के बलूचिस्तान में चीन की मदद से बना बंदरगाह।
+Mazar-i-Sharif | मज़ार-ए-शरीफ़ | 36.70,67.11 | City of northern Afghanistan. | उत्तरी अफ़ग़ानिस्तान का नगर।
+Duqm | दुक़्म | 19.66,57.70 | Port in Oman that the Indian Navy can use. | ओमान का बंदरगाह, जिसका उपयोग भारतीय नौसेना कर सकती है।
+Hodeidah | होदेदा | 14.80,42.95 | Red Sea port of Yemen. | यमन का लाल सागर बंदरगाह।
+Darfur | दारफुर | 13.50,24.50 | Western region of Sudan, scene of mass killings and war. | सूडान का पश्चिमी क्षेत्र, जहाँ नरसंहार और युद्ध हुए।
+Tigray | टिग्रे | 13.80,38.70 | Northern region of Ethiopia; war from 2020 to 2022. | इथियोपिया का उत्तरी क्षेत्र; 2020 से 2022 तक युद्ध।
+Amhara | अमहारा | 11.40,38.20 | Region of Ethiopia around Lake Tana. | ताना झील के आसपास इथियोपिया का क्षेत्र।
+Oromia | ओरोमिया | 7.90,39.60 | The largest region of Ethiopia. | इथियोपिया का सबसे बड़ा क्षेत्र।
+Somaliland | सोमालीलैंड | 9.70,46.20 | Northern part of Somalia that declared independence in 1991; Berbera is its port. | सोमालिया का उत्तरी भाग, जिसने 1991 में स्वतंत्रता घोषित की; बरबेरा इसका बंदरगाह है।
+North Kivu | उत्तरी किवु | -0.80,29.00 | Eastern DR Congo, near Rwanda; the M23 rebels and coltan mines. | पूर्वी डीआर कांगो, रवांडा के पास; एम23 विद्रोही और कोल्टन खदानें।
+Cabo Delgado | काबो देलगादो | -12.30,39.60 | Gas-rich northern province of Mozambique with an insurgency. | मोज़ाम्बिक का गैस-समृद्ध उत्तरी प्रांत, जहाँ उग्रवाद है।
+Western Sahara | पश्चिमी सहारा | 24.50,-13.50 | Disputed land held mostly by Morocco; the Polisario Front wants independence. | विवादित क्षेत्र, अधिकतर मोरक्को के नियंत्रण में; पोलिसारियो फ़्रंट स्वतंत्रता चाहता है।
+Agadez | अगादेज़ | 16.97,7.99 | Desert town in Niger on the migrant route to Libya; uranium nearby. | नाइजर का मरुस्थलीय नगर, लीबिया जाने वाले प्रवासियों के मार्ग पर; पास में यूरेनियम।
+Rakhine | रखाइन | 20.10,93.50 | Coastal state of Myanmar; home of the Rohingya. Sittwe port (Kaladan project) is here. | म्यांमार का तटीय राज्य; रोहिंग्या का घर। सितवे बंदरगाह (कालादान परियोजना) यहीं है।
+Xinjiang | शिनजियांग | 41.50,86.00 | Uyghur region of western China. | पश्चिमी चीन का उइगर क्षेत्र।
+Mindanao | मिंडानाओ | 7.80,125.00 | Large southern island of the Philippines with a Muslim self-governing region. | फ़िलीपींस का बड़ा दक्षिणी द्वीप, जहाँ मुस्लिम स्वशासी क्षेत्र है।
+Essequibo | एसेक्विबो | 6.00,-59.50 | Oil-rich western Guyana, claimed by Venezuela. | तेल-समृद्ध पश्चिमी गयाना, जिस पर वेनेज़ुएला दावा करता है।
+Darién Gap | डेरियन गैप | 7.90,-77.40 | Jungle between Colombia and Panama where the Pan-American Highway stops. | कोलंबिया और पनामा के बीच जंगल, जहाँ पैन-अमेरिकन राजमार्ग रुक जाता है।
+
+[island] Islands and bases / द्वीप और सैन्य ठिकाने
+Diego Garcia | डिएगो गार्सिया | -7.32,72.42 | UK–US base in the Chagos Archipelago, which Mauritius claims. | चागोस द्वीपसमूह में ब्रिटेन–अमेरिका का सैन्य अड्डा; इस द्वीपसमूह पर मॉरीशस का दावा है।
+Agaléga | अगालेगा | -10.40,56.62 | Islands of Mauritius where India built an airstrip and a jetty. | मॉरीशस के द्वीप, जहाँ भारत ने हवाई पट्टी और घाट बनाया।
+Assumption Island | असम्पशन द्वीप | -9.73,46.51 | Island of Seychelles. | सेशेल्स का द्वीप।
+Réunion | रियूनियन | -21.10,55.50 | French island near Mauritius; France is an Indian Ocean Rim member because of it. | मॉरीशस के पास फ़्रांस का द्वीप; इसी के कारण फ़्रांस हिंद महासागर रिम संघ का सदस्य है।
+Socotra | सोकोत्रा | 12.50,53.90 | Yemen's island with dragon's blood trees; a World Heritage Site. | यमन का द्वीप, जहाँ ड्रैगन ब्लड वृक्ष हैं; विश्व धरोहर स्थल।
+Maldives (Malé) | मालदीव (माले) | 4.17,73.51 | The lowest country in the world, made of coral atolls. | विश्व का सबसे नीचा देश, प्रवाल वलयों से बना।
+Hambantota | हम्बनटोटा | 6.12,81.11 | Port in southern Sri Lanka leased to a Chinese company for 99 years. | दक्षिणी श्रीलंका का बंदरगाह, 99 साल के लिए चीनी कंपनी को पट्टे पर।
+Trincomalee | त्रिंकोमाली | 8.57,81.23 | Deep natural harbour in eastern Sri Lanka; oil tank farm with India. | पूर्वी श्रीलंका का गहरा प्राकृतिक बंदरगाह; भारत के साथ तेल टैंक फ़ार्म।
+Coco Islands | कोको द्वीप | 14.10,93.37 | Myanmar's islands just north of the Andamans. | अंडमान के ठीक उत्तर में म्यांमार के द्वीप।
+Sabang | सबांग | 5.88,95.32 | Indonesian port near the Malacca Strait, close to Great Nicobar. | मलक्का जलडमरूमध्य के पास इंडोनेशिया का बंदरगाह, ग्रेट निकोबार के निकट।
+Cocos (Keeling) Islands | कोकोस (कीलिंग) द्वीप | -12.17,96.83 | Australian islands in the Indian Ocean; ISRO has used a tracking station here for Gaganyaan plans. | हिंद महासागर में ऑस्ट्रेलिया के द्वीप; गगनयान की ट्रैकिंग के लिए इसरो ने इन्हें चुना।
+Paracel Islands | पारासेल द्वीप | 16.50,112.00 | In the South China Sea; held by China, claimed by Vietnam. | दक्षिण चीन सागर में; चीन के नियंत्रण में, वियतनाम का भी दावा।
+Spratly Islands | स्प्रैटली द्वीप | 10.00,114.30 | In the South China Sea; claimed by six governments in whole or part. | दक्षिण चीन सागर में; छह पक्षों का पूरा या आंशिक दावा।
+Scarborough Shoal | स्कारबोरो शोल | 15.15,117.76 | Reef disputed by China and the Philippines. | चीन और फ़िलीपींस के बीच विवादित चट्टान।
+Senkaku (Diaoyu) Islands | सेनकाकू (दियाओयू) द्वीप | 25.75,123.50 | Held by Japan, claimed by China and Taiwan. | जापान के नियंत्रण में, चीन और ताइवान का भी दावा।
+Kuril Islands | कुरील द्वीप | 46.50,151.00 | Held by Russia; Japan claims the southernmost four. | रूस के नियंत्रण में; सबसे दक्षिणी चार पर जापान का दावा।
+Guam | गुआम | 13.45,144.78 | US island base in the western Pacific. | पश्चिमी प्रशांत में अमेरिका का द्वीप और सैन्य अड्डा।
+New Caledonia | न्यू कैलेडोनिया | -21.30,165.50 | French territory in the Pacific with large nickel deposits. | प्रशांत में फ़्रांस का क्षेत्र, निकल के बड़े भंडार वाला।
+Tuvalu | तुवालू | -8.52,179.20 | Low Pacific island country; has a climate migration treaty with Australia. | प्रशांत का नीचा द्वीपीय देश; ऑस्ट्रेलिया के साथ जलवायु प्रवासन संधि।
+Falkland Islands | फ़ॉकलैंड द्वीप | -51.75,-59.20 | British islands claimed by Argentina (Malvinas). | ब्रिटेन के द्वीप, जिन पर अर्जेंटीना का दावा है (माल्विनास)।
+Galápagos Islands | गैलापागोस द्वीप | -0.60,-90.60 | Ecuador's islands on the Equator; Darwin studied finches here. | भूमध्य रेखा पर इक्वाडोर के द्वीप; डार्विन ने यहाँ फ़िंच का अध्ययन किया।
+Greenland | ग्रीनलैंड | 72.00,-40.00 | The world's largest island; self-governing under Denmark, rich in rare earths. | विश्व का सबसे बड़ा द्वीप; डेनमार्क के अधीन स्वशासी, दुर्लभ मृदा तत्वों से समृद्ध।
+Svalbard | स्वालबार्ड | 78.60,16.50 | Norwegian islands in the Arctic; India's Himadri station and the Global Seed Vault are here. | आर्कटिक में नॉर्वे के द्वीप; भारत का हिमाद्रि केंद्र और वैश्विक बीज भंडार यहीं हैं।
+Maitri station | मैत्री केंद्र | -70.77,11.73 | India's research station in the Schirmacher Oasis of Antarctica. | अंटार्कटिका के शिरमाकर ओएसिस में भारत का शोध केंद्र।
+Bharati station | भारती केंद्र | -69.41,76.19 | India's research station in the Larsemann Hills of Antarctica. | अंटार्कटिका की लार्समैन पहाड़ियों में भारत का शोध केंद्र।

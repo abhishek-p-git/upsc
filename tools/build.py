@@ -44,6 +44,7 @@ sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import notes_md  # noqa: E402
 import flashcards  # noqa: E402
 import units  # noqa: E402
+import atlas  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / 'tools'
@@ -421,6 +422,9 @@ def folder_index(f, tests, notes_by_subject, months=None, live_note=''):
             + (f'<p>{bi("How UPSC sets the paper, year by year, and which NCERTs to read:", "UPSC प्रश्नपत्र कैसे बनाता है, वर्षवार, और कौन-सी NCERT पढ़ें:")} '
                f'<a href="../trends.html">{bi("What ten years of papers show", "दस साल के प्रश्नपत्र क्या बताते हैं")}</a> · '
                f'<a href="../pyq-ncert.html">{bi("PYQ and NCERT guide", "PYQ और NCERT मार्गदर्शिका")}</a></p>' if f['kind'] == 'pyq' else '')
+            + (f'<div class="card" style="margin:14px 0"><h2 style="margin-top:0">{bih("First learn the places on the map", "पहले मानचित्र पर स्थान सीखें")}</h2><p>'
+               + bi("Tap rivers, passes, parks, ports, straits and countries to read about them, then test whether you can find them.", "नदियों, दर्रों, उद्यानों, बंदरगाहों, जलडमरूमध्यों और देशों पर टैप करके पढ़ें, फिर जाँचें कि आप उन्हें ढूँढ पाते हैं या नहीं।")
+               + f'</p><a class="btn pri" href="../atlas.html">{bi("Open the map atlas and quiz", "मानचित्र एटलस और क्विज़ खोलें")}</a></div>' if f['kind'] == 'map' else '')
             + f'{listing}</main>')
     return shell(f['label'], body, depth=1, active=f['nav'], scripts=STATUS_JS)
 
@@ -615,6 +619,7 @@ def build():
     (ROOT / 'revision.html').write_text(revision_page(test_kind), encoding='utf-8')
     write_units(notes, bank)
     (ROOT / 'practice.html').write_text(practice_page(), encoding='utf-8')
+    (ROOT / 'atlas.html').write_text(atlas_page(), encoding='utf-8')
     (ROOT / 'flashcards.html').write_text(flashcards_page(notes), encoding='utf-8')
     (ROOT / 'plan.html').write_text(plan_page(catalog, note_list, ncert), encoding='utf-8')
     (ROOT / 'index.html').write_text(home_page(catalog, note_list, live_months, updates, stats, hi_stats, ncert), encoding='utf-8')
@@ -1032,6 +1037,34 @@ def practice_page():
                  scripts='<script src="assets/units.js"></script><script>' + tool_js('engine.js') + '</script><script>' + tool_js('practice.js') + '</script>')
 
 
+def atlas_page():
+    maps = atlas.make()
+    for m in maps:
+        (ROOT / 'assets' / f'atlas-{m["id"]}.js').write_text(f'(window.ATLAS=window.ATLAS||{{}}).{m["id"]}=' + js_data(m) + ';\n', encoding='utf-8')
+    n = [sum(len(L['items']) for L in m['layers']) for m in maps]
+    print('atlas', n)
+    body = ('<main class="page at"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> '
+            '<a href="map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a></div>'
+            f'<h1>{bih("Map atlas and quiz", "मानचित्र एटलस और क्विज़")}</h1>'
+            '<p class="lede">' + bi(f'{n[0]} places in India and {n[1]} in the world, each with the facts worth remembering. Learn a layer, then find the places yourself.',
+                                    f'भारत के {n[0]} और विश्व के {n[1]} स्थान, हर एक के साथ याद रखने योग्य तथ्य। पहले एक परत सीखें, फिर स्थान स्वयं ढूँढें।') + '</p>'
+            '<div class="at-top"><div class="filters" id="at-maps" role="group" aria-label="Map"></div><div class="filters" id="at-modes" role="group" aria-label="Mode"></div><div class="filters" id="at-ns" role="group" aria-label="Number of places" hidden></div></div>'
+            '<div class="filters at-lay" id="at-layers" role="group" aria-label="Layer"></div>'
+            '<div class="at-grid"><div class="at-box"><div class="at-bar"><div id="at-ask"></div><div class="at-z noprint"><button id="z-in" aria-label="Zoom in">+</button><button id="z-out" aria-label="Zoom out">−</button><button id="z-all" aria-label="Whole map">⤢</button></div></div>'
+            '<svg id="at-map" role="img" aria-label="Map" preserveAspectRatio="xMidYMid meet"></svg>'
+            '<p id="at-hint" hidden role="status"></p><p id="at-note" hidden role="status">' + bi('Loading the map…', 'मानचित्र लोड हो रहा है…') + '</p></div>'
+            '<div class="card at-panel" id="at-panel" aria-live="polite"></div></div>'
+            '<p class="kbd noprint">' + bi('Zoom with + and −, two fingers, or Ctrl and the wheel. Once the map is larger, drag to move it. The numbers on the buttons show how many places you got right the last time.',
+                                           '+ और −, दो उँगलियों, या Ctrl और माउस-पहिए से बड़ा-छोटा करें। बड़ा करने के बाद खींचकर खिसकाएँ। बटनों पर लिखी संख्या बताती है कि पिछली बार आपके कितने स्थान सही थे।') + '</p>'
+            '<div id="at-list"></div>'
+            '<p class="small muted">' + bi('Positions are good enough to learn from, not for measuring. India is drawn with the boundary shown on official Indian maps. Outlines:', 'स्थान सीखने के लिए पर्याप्त सही हैं, नापने के लिए नहीं। भारत की सीमा भारत के आधिकारिक मानचित्रों जैसी है। रेखाएँ:')
+            + ' <a href="https://github.com/datameet/maps">DataMeet India</a> (CC BY 4.0), <a href="https://www.naturalearthdata.com/">Natural Earth</a>; '
+            + bi('six rivers', 'छह नदियाँ') + ': Overture Maps, © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).</p></main>'
+            '<style>' + (TOOLS / 'atlas.css').read_text(encoding='utf-8') + '</style>')
+    return shell('Map atlas and quiz', body, depth=0, active='map', scripts='<script>' + tool_js('atlas.js') + '</script>',
+                 desc='Tap-the-map atlas and quiz for UPSC Prelims: rivers, passes, parks, ports, straits, seas, countries and places in the news.')
+
+
 def flashcards_page(notes):
     metas = [(m, en, hi) for m, en, hi in notes]
     cards = flashcards.build(metas)
@@ -1158,8 +1191,10 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
 
 <section class="sec" id="maps">
   <h2>{bih('Map practice', 'मानचित्र अभ्यास')}</h2>
-  <p class="sub">{bi('Rivers, passes, national parks and places in the news. Keep an atlas open.', 'नदियाँ, दर्रे, राष्ट्रीय उद्यान और ख़बरों में रहे स्थान। एटलस खुला रखें।')}</p>
-  <div class="tl">{map_rows}</div>
+  <p class="sub">{bi('Learn the places on the map first, then take the question sets.', 'पहले मानचित्र पर स्थान सीखें, फिर प्रश्न सेट हल करें।')}</p>
+  <div class="tl"><div class="tr"><span class="bub" aria-hidden="true"></span><div><a class="nm" href="atlas.html">{bih('Map atlas and quiz', 'मानचित्र एटलस और क्विज़')}</a>
+    <div class="ds">{bi('Tap rivers, passes, parks, ports, straits and countries; then find them yourself', 'नदियों, दर्रों, उद्यानों, बंदरगाहों, जलडमरूमध्यों और देशों पर टैप करें; फिर उन्हें स्वयं ढूँढें')}</div></div>
+    <div class="acts"><a class="btn pri" href="atlas.html"><span class="l-en">Open</span><span class="l-hi">खोलें</span></a></div></div>{map_rows}</div>
 </section>
 
 <section class="sec" id="notes">

@@ -1,0 +1,32 @@
+.at{--sea:#DCE9F3;--land:#FBF8F0;--near:#ECE8DD;--edge:#A79F8C;--river:#6FA3CF;--mark:#B3401F;--pick:#F2B705;--good:#1F8A4C;--wrong:#C62828;--mapink:#23262E;--halo:#FBF8F0;max-width:1240px}
+@media (prefers-color-scheme:dark){.at{--sea:#16222F;--land:#2C303A;--near:#22252D;--edge:#5F6677;--river:#4F86B8;--mark:#FF8F66;--pick:#FFD24A;--good:#4CC27E;--wrong:#FF7A70;--mapink:#F1F2F5;--halo:#1B1E26}}
+.at-top{display:flex;flex-wrap:wrap;gap:0 26px}.at .filters{margin:6px 0}
+.at [hidden]{display:none!important}.at .filters button.on .hi-in{color:inherit;opacity:.85}
+.at-c{font-size:.78em;opacity:.72;font-variant-numeric:tabular-nums}
+.at-grid{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:14px;align-items:start;margin:10px 0}
+.at-box{position:relative;border:1px solid var(--line2);border-radius:var(--r);overflow:hidden;background:var(--sea)}
+.at-bar{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:7px 8px 7px 14px;background:var(--card);border-bottom:1px solid var(--line2);min-height:58px}
+#at-map{display:block;width:100%;height:min(74vh,720px);user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent}
+.at-z{display:flex;gap:6px;flex:0 0 auto}
+.at-z button{width:42px;height:42px;font-size:1.3rem;line-height:1;border:1px solid var(--line2);border-radius:10px;background:var(--card);color:var(--ink);cursor:pointer}
+#at-note{position:absolute;inset:0;margin:auto;height:2em;text-align:center}
+#at-ask{display:flex;gap:10px;align-items:center;justify-content:space-between;flex:1;min-width:0;line-height:1.3}
+#at-ask .btn{display:none;padding:6px 12px}#at-ask .at-res{margin:0}
+#at-hint{position:absolute;left:10px;right:10px;bottom:10px;margin:0 auto;max-width:max-content;padding:6px 12px;border-radius:10px;background:var(--card);border:1px solid var(--line2);font-size:.9rem;pointer-events:none}
+.at-panel{margin:0;position:sticky;top:70px;max-height:calc(100vh - 90px);overflow:auto}
+.at-panel h2{margin:0 0 8px;font-size:1.25rem;line-height:1.35}.at-n{margin:0 0 6px}.at-fact{margin:8px 0 12px}
+.at-opts{display:grid;gap:8px}.at-opts .btn{text-align:left;white-space:normal;justify-content:flex-start;display:block}
+.at-res{font-weight:650;margin:6px 0}.at-res.ok{color:var(--ok)}.at-res.bad{color:var(--bad)}
+.at-ck{display:flex;gap:8px;align-items:center;margin:10px 0;cursor:pointer}.at-ck input{width:20px;height:20px}
+.at-miss{padding-left:18px}.at-miss li{margin:8px 0}
+.at-ul{list-style:none;padding:0;columns:2 340px;column-gap:28px}.at-ul li{break-inside:avoid;padding:8px 0;border-bottom:1px solid var(--line)}
+.at-li{display:block;border:0;background:none;padding:2px 0;font:inherit;font-weight:650;color:var(--brand);text-align:left;cursor:pointer}
+.m-sea{fill:var(--sea)}.m-near{fill:var(--near);stroke:var(--edge)}.m-ar{fill:var(--land);stroke:var(--edge)}.m-near,.m-ar,.m-lake,.m-river,.m-line{vector-effect:non-scaling-stroke;stroke-width:.8}
+.m-ar[data-c=hl]{fill:var(--pick)}.m-ar[data-c=ok]{fill:var(--good)}.m-ar[data-c=bad]{fill:var(--wrong)}
+.m-lake{fill:var(--river)}.m-river{fill:none;stroke:var(--river);stroke-width:1}.m-line{fill:none;stroke:var(--edge);stroke-dasharray:6 5}
+.m-lake,.m-river,.m-line,#m-marks,#m-labels,#m-lt{pointer-events:none}
+.k-line{fill:none;stroke:var(--river);stroke-linecap:round;stroke-linejoin:round}.k-line.case{stroke:var(--mapink)}.k-line.hl{stroke:var(--pick)}.k-line.ok{stroke:var(--good)}.k-line.bad{stroke:var(--wrong)}
+.k-dot{fill:var(--mark);stroke:var(--halo)}.k-dot.hl{fill:var(--pick);stroke:var(--mapink)}.k-dot.ok{fill:var(--good)}.k-dot.bad{fill:var(--wrong)}.k-dot.dim{opacity:.45}
+#at-map text{fill:var(--mapink);stroke:var(--halo);paint-order:stroke;stroke-linejoin:round;font-family:var(--ui),sans-serif;font-weight:500}#at-map text.b{font-weight:700}#at-map text.lt{fill:var(--mapink);opacity:.65;stroke:none}
+@media (max-width:900px){.at-grid{grid-template-columns:minmax(0,1fr)}#at-map{height:min(50vh,520px)}.at-bar{padding-left:10px}#at-ask .btn{display:inline-flex}.at-panel{position:static;max-height:none}.at-lay{flex-wrap:nowrap;overflow-x:auto;padding-bottom:6px}.at-lay button{flex:0 0 auto}}
+@media print{.at-box,.at-top,.at-lay,.at-panel{display:none}}

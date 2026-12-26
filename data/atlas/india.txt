@@ -1,0 +1,301 @@
+# Places on the India map of atlas.html. [layer] name / Hindi name, then one place a line:
+#   name | Hindi name | latitude,longitude | fact | fact in Hindi          (rivers: the names of their lines instead of coordinates)
+[river] Rivers / नदियाँ
+Indus | सिंधु | NE:Indus | Rises near Lake Manasarovar in Tibet and flows between the Ladakh and Zanskar ranges; Leh stands on it. | तिब्बत में मानसरोवर झील के पास से निकलती है और लद्दाख तथा ज़ास्कर श्रेणियों के बीच बहती है; लेह इसी पर है।
+Jhelum | झेलम | NE:Jhelum | Starts at Verinag spring and flows through Wular Lake. | वेरीनाग झरने से शुरू होकर वुलर झील से गुज़रती है।
+Chenab | चिनाब | NE:Chenab | Formed by the Chandra and the Bhaga at Tandi in Himachal Pradesh. | हिमाचल प्रदेश के तांदी में चंद्रा और भागा के मिलने से बनती है।
+Ravi | रावी | NE:Ravi | Rises in Himachal Pradesh, west of the Rohtang Pass; the Ranjit Sagar Dam is on it. | हिमाचल प्रदेश में रोहतांग दर्रे के पश्चिम से निकलती है; रणजीत सागर बाँध इसी पर है।
+Beas | ब्यास | NE:Beas | Rises near the Rohtang Pass and joins the Sutlej at Harike in Punjab. It flows only in India. | रोहतांग दर्रे के पास से निकलकर पंजाब के हरिके में सतलुज से मिलती है। यह केवल भारत में बहती है।
+Sutlej | सतलुज | NE:Sutlej | Rises near Rakshastal in Tibet and enters India at Shipki La. | तिब्बत में राक्षसताल के पास से निकलती है और शिपकी ला से भारत में आती है।
+Ganga | गंगा | NE:Ganges | Takes this name at Devprayag, where the Bhagirathi and the Alaknanda meet. | देवप्रयाग में भागीरथी और अलकनंदा के मिलने पर इसे यह नाम मिलता है।
+Yamuna | यमुना | NE:Yamuna | Rises at the Yamunotri glacier and joins the Ganga at Prayagraj; the longest tributary of the Ganga. | यमुनोत्री हिमनद से निकलकर प्रयागराज में गंगा से मिलती है; गंगा की सबसे लंबी सहायक नदी।
+Chambal | चंबल | NE:Chambal | Rises near Mhow in Madhya Pradesh; known for ravines and gharials. | मध्य प्रदेश के महू के पास से निकलती है; बीहड़ों और घड़ियालों के लिए जानी जाती है।
+Banas | बनास | NE:Banas | A tributary of the Chambal that flows only in Rajasthan. | चंबल की सहायक नदी, जो केवल राजस्थान में बहती है।
+Betwa | बेतवा | NE:Betwa | Joins the Yamuna at Hamirpur. The first river-link project joins it with the Ken. | हमीरपुर में यमुना से मिलती है। पहली नदी-जोड़ परियोजना इसे केन से जोड़ती है।
+Son | सोन | NE:Son | Rises near Amarkantak and joins the Ganga from the south, upstream of Patna. | अमरकंटक के पास से निकलकर पटना से पहले दक्षिण की ओर से गंगा में मिलती है।
+Ghaghara | घाघरा | NE:Ghäghara | Comes from Tibet through Nepal, where it is called the Karnali; joins the Ganga near Chhapra. | तिब्बत से नेपाल होकर आती है, जहाँ इसे करनाली कहते हैं; छपरा के पास गंगा से मिलती है।
+Gandak | गंडक | NE:Gandak | Comes from Nepal and joins the Ganga at Sonpur, opposite Patna. | नेपाल से आती है और पटना के सामने सोनपुर में गंगा से मिलती है।
+Kosi | कोसी | NE:Sapt | Shifts its course often; called the "sorrow of Bihar". | बार-बार रास्ता बदलती है; इसे "बिहार का शोक" कहते हैं।
+Damodar | दामोदर | OV:Damodar | Flows through a rift valley with India's main coalfields and joins the Hooghly. | भारत के प्रमुख कोयला क्षेत्रों वाली भ्रंश घाटी से बहकर हुगली में मिलती है।
+Brahmaputra | ब्रह्मपुत्र | NE:Brahmaputra,Dihang | Called the Tsangpo in Tibet and the Siang (Dihang) in Arunachal Pradesh; Majuli island is in it. | तिब्बत में सांगपो और अरुणाचल प्रदेश में सियांग (दिहांग) कहलाती है; माजुली द्वीप इसी में है।
+Lohit | लोहित | NE:Luhit | An eastern tributary of the Brahmaputra; the Dhola–Sadiya bridge crosses it. | ब्रह्मपुत्र की पूर्वी सहायक नदी; ढोला–सदिया पुल इसी पर है।
+Teesta | तीस्ता | NE:Tista | Rises in Sikkim and joins the Brahmaputra in Bangladesh. | सिक्किम से निकलकर बांग्लादेश में ब्रह्मपुत्र से मिलती है।
+Barak | बराक | OV:Barak | Rises in the Manipur hills, passes Silchar and enters Bangladesh. | मणिपुर की पहाड़ियों से निकलकर सिलचर से होते हुए बांग्लादेश जाती है।
+Narmada | नर्मदा | NE:Narmada | Rises at Amarkantak and flows west in a rift valley between the Vindhya and the Satpura. | अमरकंटक से निकलकर विंध्य और सतपुड़ा के बीच भ्रंश घाटी में पश्चिम की ओर बहती है।
+Tapi | तापी | NE:Tapi | Rises near Multai in Madhya Pradesh and flows west; Surat is near its mouth. | मध्य प्रदेश के मुलताई के पास से निकलकर पश्चिम की ओर बहती है; सूरत इसके मुहाने के पास है।
+Mahi | माही | NE:Mahi | Rises in Madhya Pradesh and crosses the Tropic of Cancer twice. | मध्य प्रदेश से निकलती है और कर्क रेखा को दो बार पार करती है।
+Sabarmati | साबरमती | OV:Sabarmati | Rises in the Aravallis in Rajasthan and falls into the Gulf of Khambhat. | राजस्थान की अरावली से निकलकर खंभात की खाड़ी में गिरती है।
+Luni | लूनी | OV:Luni | Rises near Ajmer and ends in the Rann of Kachchh; it never reaches the sea. | अजमेर के पास से निकलकर कच्छ के रण में समाप्त हो जाती है; समुद्र तक नहीं पहुँचती।
+Mahanadi | महानदी | NE:Mahäna Nadï | Rises in Chhattisgarh; the Hirakud Dam is on it and Cuttack stands at the head of its delta. | छत्तीसगढ़ से निकलती है; हीराकुंड बाँध इसी पर है और कटक इसके डेल्टा के शीर्ष पर है।
+Subarnarekha | सुवर्णरेखा | OV:Subarnarekha | Rises near Ranchi and passes Jamshedpur. | राँची के पास से निकलकर जमशेदपुर से गुज़रती है।
+Brahmani | ब्राह्मणी | NE:Brahmani | Formed near Rourkela by the South Koel and the Sankh. | राउरकेला के पास दक्षिण कोयल और शंख के मिलने से बनती है।
+Godavari | गोदावरी | NE:Godävari | Rises at Trimbakeshwar near Nashik; the longest river of the Peninsula. | नासिक के पास त्र्यंबकेश्वर से निकलती है; प्रायद्वीप की सबसे लंबी नदी।
+Wainganga | वैनगंगा | NE:Wainganga | Joins the Wardha to form the Pranhita, the largest tributary of the Godavari. | वर्धा से मिलकर प्राणहिता बनाती है, जो गोदावरी की सबसे बड़ी सहायक नदी है।
+Indravati | इंद्रावती | NE:Indravati | A tributary of the Godavari; the Chitrakote Falls are on it. | गोदावरी की सहायक नदी; चित्रकोट जलप्रपात इसी पर है।
+Krishna | कृष्णा | NE:Krishna | Rises near Mahabaleshwar; the Bhima and the Tungabhadra join it. | महाबलेश्वर के पास से निकलती है; भीमा और तुंगभद्रा इसमें मिलती हैं।
+Bhima | भीमा | NE:Bhima | Rises at Bhimashankar in Maharashtra and joins the Krishna near Raichur. | महाराष्ट्र के भीमाशंकर से निकलकर रायचूर के पास कृष्णा में मिलती है।
+Tungabhadra | तुंगभद्रा | NE:Tungabhadra | Formed by the Tunga and the Bhadra; Hampi stands on its bank. | तुंगा और भद्रा से बनती है; हम्पी इसके किनारे है।
+Penner | पेन्नार | NE:Penner | Rises in the Nandi Hills of Karnataka and meets the sea near Nellore. | कर्नाटक की नंदी पहाड़ियों से निकलकर नेल्लोर के पास समुद्र में गिरती है।
+Kaveri | कावेरी | NE:Cauvery,Kolidam | Rises at Talakaveri in Kodagu; the Shivanasamudra Falls and Srirangam island are on it. | कोडगु के तलकावेरी से निकलती है; शिवनसमुद्र जलप्रपात और श्रीरंगम द्वीप इसी पर हैं।
+Periyar | पेरियार | OV:Periyar | Flows west through Kerala; the Idukki and Mullaperiyar dams are on it. | केरल में पश्चिम की ओर बहती है; इडुक्की और मुल्लापेरियार बाँध इसी पर हैं।
+
+[water] Dams, lakes and wetlands / बाँध, झीलें और आर्द्रभूमि
+Bhakra Dam | भाखड़ा बाँध | 31.41,76.43 | On the Sutlej in Himachal Pradesh; its reservoir is Gobind Sagar. | हिमाचल प्रदेश में सतलुज पर; इसका जलाशय गोबिंद सागर है।
+Pong Dam | पोंग बाँध | 31.97,75.95 | On the Beas in Himachal Pradesh; its lake is a Ramsar site. | हिमाचल प्रदेश में ब्यास पर; इसकी झील रामसर स्थल है।
+Ranjit Sagar Dam | रणजीत सागर बाँध | 32.44,75.73 | On the Ravi, on the border of Punjab and Jammu and Kashmir; also called the Thein Dam. | रावी पर, पंजाब और जम्मू-कश्मीर की सीमा पर; इसे थीन बाँध भी कहते हैं।
+Baglihar Dam | बगलिहार बाँध | 33.16,75.33 | On the Chenab; a neutral expert settled Pakistan's objections in 2007. | चिनाब पर; 2007 में एक तटस्थ विशेषज्ञ ने पाकिस्तान की आपत्तियों पर निर्णय दिया।
+Kishanganga Dam | किशनगंगा बाँध | 34.65,74.78 | On the Kishanganga (Neelum), a tributary of the Jhelum; its water is taken to Wular Lake. | झेलम की सहायक किशनगंगा (नीलम) पर; इसका पानी वुलर झील में ले जाया जाता है।
+Tehri Dam | टिहरी बाँध | 30.38,78.48 | On the Bhagirathi in Uttarakhand; India's tallest dam. | उत्तराखंड में भागीरथी पर; भारत का सबसे ऊँचा बाँध।
+Rihand Dam | रिहंद बाँध | 24.20,83.01 | In Uttar Pradesh, on a tributary of the Son; its reservoir is Govind Ballabh Pant Sagar. | उत्तर प्रदेश में सोन की सहायक नदी पर; इसका जलाशय गोविंद बल्लभ पंत सागर है।
+Gandhi Sagar Dam | गांधी सागर बाँध | 24.70,75.55 | The first dam on the Chambal from its source, in Madhya Pradesh. | उद्गम की ओर से चंबल पर पहला बाँध, मध्य प्रदेश में।
+Indira Sagar Dam | इंदिरा सागर बाँध | 22.28,76.47 | On the Narmada in Madhya Pradesh; one of the largest reservoirs in India. | मध्य प्रदेश में नर्मदा पर; भारत के सबसे बड़े जलाशयों में से एक।
+Sardar Sarovar Dam | सरदार सरोवर बाँध | 21.83,73.75 | On the Narmada in Gujarat; the Statue of Unity stands near it. | गुजरात में नर्मदा पर; स्टैच्यू ऑफ़ यूनिटी इसके पास है।
+Ukai Dam | उकाई बाँध | 21.25,73.59 | On the Tapi in Gujarat. | गुजरात में तापी पर।
+Hirakud Dam | हीराकुंड बाँध | 21.53,83.87 | On the Mahanadi in Odisha; one of the longest dams in the world and a Ramsar site. | ओडिशा में महानदी पर; विश्व के सबसे लंबे बाँधों में से एक और रामसर स्थल।
+Maithon Dam | मैथन बाँध | 23.79,86.81 | On the Barakar, on the border of Jharkhand and West Bengal; part of the Damodar Valley project. | बराकर पर, झारखंड और पश्चिम बंगाल की सीमा पर; दामोदर घाटी परियोजना का भाग।
+Farakka Barrage | फरक्का बैराज | 24.80,87.93 | On the Ganga in West Bengal; sends water into the Hooghly to keep Kolkata port open. | पश्चिम बंगाल में गंगा पर; कोलकाता बंदरगाह को चालू रखने के लिए हुगली में पानी भेजता है।
+Subansiri Lower Dam | सुबनसिरी लोअर बाँध | 27.55,94.26 | A run-of-river project on the border of Assam and Arunachal Pradesh. | असम और अरुणाचल प्रदेश की सीमा पर बहती नदी की (रन-ऑफ़-रिवर) परियोजना।
+Koyna Dam | कोयना बाँध | 17.40,73.75 | In Maharashtra, on a tributary of the Krishna; an earthquake struck here in 1967. | महाराष्ट्र में कृष्णा की सहायक नदी पर; 1967 में यहाँ भूकंप आया था।
+Jayakwadi Dam | जायकवाड़ी बाँध | 19.47,75.37 | On the Godavari in Maharashtra; its reservoir is Nath Sagar. | महाराष्ट्र में गोदावरी पर; इसका जलाशय नाथ सागर है।
+Polavaram Project | पोलावरम परियोजना | 17.26,81.66 | On the Godavari in Andhra Pradesh; a national project that will link the river with the Krishna. | आंध्र प्रदेश में गोदावरी पर; राष्ट्रीय परियोजना, जो इसे कृष्णा से जोड़ेगी।
+Almatti Dam | अलमट्टी बाँध | 16.331,75.887 | On the Krishna in Karnataka. | कर्नाटक में कृष्णा पर।
+Nagarjuna Sagar Dam | नागार्जुन सागर बाँध | 16.57,79.31 | On the Krishna, on the border of Telangana and Andhra Pradesh; a stone-masonry dam. | कृष्णा पर, तेलंगाना और आंध्र प्रदेश की सीमा पर; पत्थर की चिनाई से बना बाँध।
+Tungabhadra Dam | तुंगभद्रा बाँध | 15.26,76.34 | Near Hosapete in Karnataka, close to Hampi. | कर्नाटक के होसपेटे के पास, हम्पी के निकट।
+Krishna Raja Sagara Dam | कृष्णराज सागर बाँध | 12.42,76.57 | On the Kaveri near Mysuru; Visvesvaraya was its chief engineer. | मैसूरु के पास कावेरी पर; विश्वेश्वरैया इसके मुख्य अभियंता थे।
+Mettur Dam | मेट्टूर बाँध | 11.80,77.81 | On the Kaveri in Tamil Nadu; its reservoir is the Stanley Reservoir. | तमिलनाडु में कावेरी पर; इसका जलाशय स्टेनली जलाशय है।
+Idukki Dam | इडुक्की बाँध | 9.84,76.98 | An arch dam on the Periyar in Kerala. | केरल में पेरियार पर मेहराबदार बाँध।
+Wular Lake | वुलर झील | 34.35,74.59 | One of Asia's largest freshwater lakes, fed by the Jhelum. | एशिया की सबसे बड़ी मीठे पानी की झीलों में से एक, जिसमें झेलम का पानी आता है।
+Pangong Tso | पैंगोंग त्सो | 33.72,78.90 | A long salty lake in Ladakh and Tibet; the Line of Actual Control crosses it. | लद्दाख और तिब्बत में फैली लंबी खारी झील; वास्तविक नियंत्रण रेखा इसे पार करती है।
+Tso Moriri | त्सो मोरीरी | 32.89,78.32 | A high lake in Ladakh where bar-headed geese breed; a Ramsar site. | लद्दाख की ऊँची झील, जहाँ बार-हेडेड हंस प्रजनन करते हैं; रामसर स्थल।
+Chandra Taal | चंद्रताल | 32.48,77.61 | A high Ramsar lake in Lahaul and Spiti. | लाहौल-स्पीति की ऊँची रामसर झील।
+Harike Wetland | हरिके आर्द्रभूमि | 31.17,74.95 | Where the Beas meets the Sutlej in Punjab; the Indira Gandhi Canal starts here. | पंजाब में जहाँ ब्यास सतलुज से मिलती है; इंदिरा गांधी नहर यहीं से शुरू होती है।
+Sambhar Lake | सांभर झील | 26.95,75.01 | In Rajasthan; India's largest inland salt lake. | राजस्थान में; भारत की सबसे बड़ी अंतर्देशीय खारी झील।
+Nal Sarovar | नल सरोवर | 22.78,72.04 | A bird lake near Ahmedabad; Gujarat's first Ramsar site. | अहमदाबाद के पास पक्षियों की झील; गुजरात का पहला रामसर स्थल।
+Lonar Lake | लोनार झील | 19.98,76.51 | A crater lake made by a meteorite in basalt, in Maharashtra. | महाराष्ट्र में बेसाल्ट में उल्कापिंड से बनी क्रेटर झील।
+Kanwar (Kabar Taal) | काँवर (कबर ताल) झील | 25.62,86.14 | An oxbow lake in Begusarai; Bihar's first Ramsar site. | बेगूसराय की गोखुर झील; बिहार का पहला रामसर स्थल।
+Chilika Lake | चिल्का झील | 19.69,85.38 | A brackish lagoon in Odisha with Irrawaddy dolphins; one of India's first two Ramsar sites (1981). | ओडिशा का खारा लैगून, जहाँ इरावदी डॉल्फ़िन हैं; भारत के पहले दो रामसर स्थलों में से एक (1981)।
+Kolleru Lake | कोल्लेरू झील | 16.65,81.22 | A freshwater lake between the Krishna and Godavari deltas. | कृष्णा और गोदावरी के डेल्टाओं के बीच मीठे पानी की झील।
+Pulicat Lake | पुलिकट झील | 13.64,80.19 | A lagoon on the border of Andhra Pradesh and Tamil Nadu; Sriharikota separates it from the sea. | आंध्र प्रदेश और तमिलनाडु की सीमा पर लैगून; श्रीहरिकोटा इसे समुद्र से अलग करता है।
+Point Calimere | पॉइंट कैलिमियर | 10.29,79.83 | A Ramsar site and bird sanctuary in Tamil Nadu, also called Kodiakkarai. | तमिलनाडु का रामसर स्थल और पक्षी अभयारण्य, जिसे कोडियाकरै भी कहते हैं।
+Vembanad Lake | वेम्बनाड झील | 9.60,76.40 | In Kerala; India's longest lake. Kuttanad's below-sea-level fields lie beside it. | केरल में; भारत की सबसे लंबी झील। समुद्र तल से नीचे के कुट्टनाड के खेत इसी के पास हैं।
+Ashtamudi Lake | अष्टमुडी झील | 8.95,76.60 | A backwater near Kollam in Kerala; its clam fishery is certified as sustainable. | केरल के कोल्लम के पास बैकवाटर; इसका क्लैम मत्स्यन टिकाऊ प्रमाणित है।
+Deepor Beel | दीपोर बील | 26.12,91.64 | A freshwater lake next to Guwahati; Assam's first Ramsar site (2002). | गुवाहाटी के पास मीठे पानी की झील; असम का पहला रामसर स्थल (2002)।
+Loktak Lake | लोकटक झील | 24.56,93.81 | In Manipur, with floating phumdis; on the Montreux Record. | मणिपुर में, तैरते फुमदी के लिए प्रसिद्ध; मॉन्ट्रो रिकॉर्ड में शामिल।
+
+[pass] Passes and gaps / दर्रे
+Karakoram Pass | काराकोरम दर्रा | 35.51,77.82 | On the old trade route from Leh to Yarkand, north of Daulat Beg Oldi. | लेह से यारकंद के पुराने व्यापार मार्ग पर, दौलत बेग ओल्डी के उत्तर में।
+Khardung La | खारदुंग ला | 34.28,77.60 | Joins Leh with the Nubra valley, across the Ladakh range. | लद्दाख श्रेणी के पार लेह को नुब्रा घाटी से जोड़ता है।
+Chang La | चांग ला | 34.05,77.93 | On the road from Leh to Pangong Tso. | लेह से पैंगोंग त्सो जाने वाली सड़क पर।
+Umling La | उमलिंग ला | 32.70,79.28 | One of the highest motorable roads in the world, near Demchok in Ladakh. | विश्व की सबसे ऊँची मोटर सड़कों में से एक, लद्दाख के डेमचोक के पास।
+Zoji La | ज़ोजी ला | 34.28,75.47 | Joins the Kashmir valley with Ladakh; a long road tunnel is being built under it. | कश्मीर घाटी को लद्दाख से जोड़ता है; इसके नीचे लंबी सड़क सुरंग बन रही है।
+Banihal Pass | बनिहाल दर्रा | 33.51,75.21 | In the Pir Panjal, between Jammu and the Kashmir valley. | पीर पंजाल में, जम्मू और कश्मीर घाटी के बीच।
+Burzil Pass | बुर्ज़िल दर्रा | 34.90,75.08 | On the old route from Srinagar to Gilgit. | श्रीनगर से गिलगित के पुराने मार्ग पर।
+Khunjerab Pass | खुंजराब दर्रा | 36.85,75.43 | The Karakoram Highway crosses from Pakistan-occupied territory into China here. | काराकोरम राजमार्ग यहाँ पाकिस्तान के क़ब्ज़े वाले क्षेत्र से चीन में जाता है।
+Bara-lacha La | बारालाचा ला | 32.76,77.42 | On the Manali–Leh road; the Chandra and the Bhaga rise near it. | मनाली–लेह सड़क पर; चंद्रा और भागा इसके पास से निकलती हैं।
+Rohtang Pass | रोहतांग दर्रा | 32.37,77.25 | Joins the Kullu valley with Lahaul; the Atal Tunnel runs under it. | कुल्लू घाटी को लाहौल से जोड़ता है; अटल सुरंग इसके नीचे से जाती है।
+Shipki La | शिपकी ला | 31.82,78.74 | In Kinnaur; the Sutlej enters India here. | किन्नौर में; सतलुज यहीं से भारत में आती है।
+Mana Pass | माणा दर्रा | 31.07,79.42 | North of Badrinath in Uttarakhand, on the way to Tibet. | उत्तराखंड में बद्रीनाथ के उत्तर में, तिब्बत के रास्ते पर।
+Niti Pass | नीति दर्रा | 30.97,79.88 | Joins Uttarakhand with Tibet, east of the Mana Pass. | उत्तराखंड को तिब्बत से जोड़ता है, माणा दर्रे के पूर्व में।
+Lipulekh Pass | लिपुलेख दर्रा | 30.23,81.03 | Near the meeting point of India, Nepal and China, on the way to Kailash Mansarovar. | भारत, नेपाल और चीन के मिलन बिंदु के पास, कैलाश मानसरोवर के रास्ते पर।
+Nathu La | नाथू ला | 27.39,88.83 | Joins Sikkim with Tibet's Chumbi valley; opened for border trade in 2006. | सिक्किम को तिब्बत की चुंबी घाटी से जोड़ता है; 2006 में सीमा व्यापार के लिए खुला।
+Bum La | बुम ला | 27.72,91.89 | North of Tawang; a meeting point for Indian and Chinese troops. | तवांग के उत्तर में; भारतीय और चीनी सैनिकों का बैठक स्थल।
+Sela Pass | सेला दर्रा | 27.50,92.10 | On the road to Tawang; the Sela Tunnel keeps the road open all year. | तवांग जाने वाली सड़क पर; सेला सुरंग सड़क को साल भर खुला रखती है।
+Diphu Pass | दीफू दर्रा | 28.15,97.34 | Near the meeting point of India, China and Myanmar. | भारत, चीन और म्यांमार के मिलन बिंदु के पास।
+Pangsau Pass | पांगसाऊ दर्रा | 27.25,96.15 | In the Patkai hills, on the Stilwell (Ledo) Road to Myanmar. | पटकाई पहाड़ियों में, म्यांमार जाने वाली स्टिलवेल (लेडो) सड़क पर।
+Thal Ghat | थाल घाट | 19.69,73.50 | On the Mumbai–Nashik route across the Western Ghats. | पश्चिमी घाट के पार मुंबई–नासिक मार्ग पर।
+Bhor Ghat | भोर घाट | 18.77,73.36 | On the Mumbai–Pune route across the Western Ghats. | पश्चिमी घाट के पार मुंबई–पुणे मार्ग पर।
+Palakkad Gap | पालक्काड दर्रा | 10.77,76.65 | The widest break in the Western Ghats, between the Nilgiri and the Anaimalai hills. | पश्चिमी घाट का सबसे चौड़ा अंतराल, नीलगिरि और अन्नामलाई पहाड़ियों के बीच।
+
+[hill] Mountains, hills and glaciers / पर्वत, पहाड़ियाँ और हिमनद
+K2 | के2 | 35.88,76.51 | In the Karakoram; the second highest peak in the world and the highest in India's territory. | काराकोरम में; विश्व की दूसरी और भारत के क्षेत्र की सबसे ऊँची चोटी।
+Siachen Glacier | सियाचिन हिमनद | 35.42,77.11 | In the eastern Karakoram; its meltwater feeds the Nubra river. | पूर्वी काराकोरम में; इसके पिघले पानी से नुब्रा नदी बनती है।
+Nanga Parbat | नंगा पर्वत | 35.24,74.59 | Marks the western end of the Himalaya, near a bend of the Indus. | हिमालय का पश्चिमी सिरा, सिंधु के मोड़ के पास।
+Nanda Devi | नंदा देवी | 30.38,79.97 | In Uttarakhand; the highest peak that lies wholly inside India. | उत्तराखंड में; पूरी तरह भारत के भीतर स्थित सबसे ऊँची चोटी।
+Kangchenjunga | कंचनजंगा | 27.70,88.15 | On the border of Sikkim and Nepal; the third highest peak in the world. | सिक्किम और नेपाल की सीमा पर; विश्व की तीसरी सबसे ऊँची चोटी।
+Namcha Barwa | नमचा बरवा | 29.63,95.05 | In Tibet; marks the eastern end of the Himalaya, where the Brahmaputra turns south. | तिब्बत में; हिमालय का पूर्वी सिरा, जहाँ ब्रह्मपुत्र दक्षिण मुड़ती है।
+Guru Shikhar | गुरु शिखर | 24.65,72.78 | At Mount Abu; the highest peak of the Aravallis. | माउंट आबू में; अरावली की सबसे ऊँची चोटी।
+Girnar Hills | गिरनार पहाड़ियाँ | 21.53,70.53 | In Gujarat; Ashoka, Rudradaman and Skandagupta left inscriptions at Junagadh below them. | गुजरात में; इनके नीचे जूनागढ़ में अशोक, रुद्रदामन और स्कंदगुप्त के अभिलेख हैं।
+Dhupgarh | धूपगढ़ | 22.45,78.37 | Near Pachmarhi; the highest point of the Satpura range. | पचमढ़ी के पास; सतपुड़ा श्रेणी का सबसे ऊँचा बिंदु।
+Amarkantak | अमरकंटक | 22.67,81.76 | In the Maikal hills; the Narmada and the Son rise here. | मैकाल पहाड़ियों में; नर्मदा और सोन यहीं से निकलती हैं।
+Rajmahal Hills | राजमहल पहाड़ियाँ | 24.80,87.60 | In Jharkhand, made of old lava; the Ganga bends round them. | झारखंड में, पुराने लावा से बनी; गंगा इनका चक्कर लगाकर मुड़ती है।
+Parasnath | पारसनाथ | 23.96,86.13 | In Jharkhand; a holy hill of the Jains (Shikharji). | झारखंड में; जैनों की पवित्र पहाड़ी (शिखरजी)।
+Kalsubai | कलसुबाई | 19.60,73.71 | The highest peak in Maharashtra. | महाराष्ट्र की सबसे ऊँची चोटी।
+Mahendragiri | महेंद्रगिरि | 18.97,84.36 | A high peak of the Eastern Ghats in Odisha. | ओडिशा में पूर्वी घाट की ऊँची चोटी।
+Nallamala Hills | नल्लामला पहाड़ियाँ | 15.70,78.80 | Part of the Eastern Ghats, between the Krishna and the Penner. | पूर्वी घाट का भाग, कृष्णा और पेन्नार के बीच।
+Shevaroy Hills | शेवरॉय पहाड़ियाँ | 11.82,78.21 | In Tamil Nadu near Salem; Yercaud is here. | तमिलनाडु में सेलम के पास; येरकौड यहीं है।
+Baba Budan Hills | बाबा बुदन पहाड़ियाँ | 13.42,75.76 | In Karnataka; coffee was first grown in India here. | कर्नाटक में; भारत में कॉफ़ी सबसे पहले यहीं उगाई गई।
+Doddabetta | दोड्डाबेट्टा | 11.40,76.74 | The highest peak of the Nilgiris. | नीलगिरि की सबसे ऊँची चोटी।
+Anamudi | अनाइमुडी | 10.17,77.06 | In Kerala; the highest peak of peninsular India. | केरल में; प्रायद्वीपीय भारत की सबसे ऊँची चोटी।
+Agasthyamala | अगस्त्यमलै | 8.62,77.25 | On the border of Kerala and Tamil Nadu; a biosphere reserve on UNESCO's list. | केरल और तमिलनाडु की सीमा पर; यूनेस्को की सूची का जैवमंडल क्षेत्र।
+Garo Hills | गारो पहाड़ियाँ | 25.50,90.30 | The western part of the Meghalaya plateau. | मेघालय पठार का पश्चिमी भाग।
+Khasi Hills | खासी पहाड़ियाँ | 25.45,91.70 | The middle of the Meghalaya plateau; Mawsynram and Cherrapunji are on its southern edge. | मेघालय पठार का मध्य भाग; मॉसिनराम और चेरापूँजी इसके दक्षिणी किनारे पर हैं।
+Mount Saramati | सारामती पर्वत | 25.74,95.04 | On the border with Myanmar; the highest peak in Nagaland. | म्यांमार की सीमा पर; नागालैंड की सबसे ऊँची चोटी।
+Phawngpui | फौंगपुई | 22.62,93.05 | The Blue Mountain; the highest peak in Mizoram. | ब्लू माउंटेन; मिज़ोरम की सबसे ऊँची चोटी।
+Saddle Peak | सैडल पीक | 13.16,93.01 | On North Andaman; the highest point of the Andaman and Nicobar Islands. | उत्तरी अंडमान में; अंडमान और निकोबार द्वीपसमूह का सबसे ऊँचा बिंदु।
+
+[park] National parks and reserves / राष्ट्रीय उद्यान और अभयारण्य
+Hemis | हेमिस | 33.66,77.37 | In Ladakh; India's largest national park, home of the snow leopard. | लद्दाख में; भारत का सबसे बड़ा राष्ट्रीय उद्यान, हिम तेंदुए का घर।
+Dachigam | दाचीगाम | 34.13,75.02 | Near Srinagar; the last stronghold of the hangul (Kashmir stag). | श्रीनगर के पास; हांगुल (कश्मीरी हिरण) का अंतिम गढ़।
+Great Himalayan National Park | ग्रेट हिमालयन राष्ट्रीय उद्यान | 31.80,77.61 | In Kullu; a World Heritage Site since 2014, home of the western tragopan. | कुल्लू में; 2014 से विश्व धरोहर स्थल, जुजुराना (वेस्टर्न ट्रैगोपैन) का घर।
+Pin Valley | पिन वैली | 31.97,77.88 | A cold desert park in Spiti; ibex and snow leopard. | स्पीति का शीत मरुस्थलीय उद्यान; आइबेक्स और हिम तेंदुआ।
+Corbett | कॉर्बेट | 29.56,78.88 | In Uttarakhand on the Ramganga; India's first national park (1936). | उत्तराखंड में रामगंगा पर; भारत का पहला राष्ट्रीय उद्यान (1936)।
+Rajaji | राजाजी | 30.06,78.13 | In Uttarakhand, where the Ganga leaves the hills; known for elephants. | उत्तराखंड में, जहाँ गंगा पहाड़ों से निकलती है; हाथियों के लिए प्रसिद्ध।
+Valley of Flowers | फूलों की घाटी | 30.74,79.62 | Alpine meadows in Uttarakhand; a World Heritage Site together with Nanda Devi. | उत्तराखंड के अल्पाइन घास के मैदान; नंदा देवी के साथ विश्व धरोहर स्थल।
+Dudhwa | दुधवा | 28.51,80.71 | In the Terai of Uttar Pradesh; swamp deer and rhinos. | उत्तर प्रदेश के तराई में; बारहसिंगा और गैंडा।
+Pilibhit | पीलीभीत | 28.62,80.09 | A Terai tiger reserve in Uttar Pradesh. | उत्तर प्रदेश का तराई बाघ अभयारण्य।
+Valmiki | वाल्मीकि | 27.41,84.12 | Bihar's tiger reserve, on the Gandak next to Nepal. | बिहार का बाघ अभयारण्य, नेपाल के पास गंडक पर।
+Palamau | पलामू | 23.68,84.12 | Jharkhand's only tiger reserve. | झारखंड का एकमात्र बाघ अभयारण्य।
+Keoladeo | केवलादेव | 27.17,77.53 | A man-made wetland at Bharatpur; a World Heritage Site for birds, on the Montreux Record. | भरतपुर की मानव-निर्मित आर्द्रभूमि; पक्षियों के लिए विश्व धरोहर स्थल, मॉन्ट्रो रिकॉर्ड में शामिल।
+Ranthambore | रणथंभौर | 26.02,76.46 | Tigers in dry forest, where the Aravalli and Vindhya hills meet. | सूखे वन के बाघ, जहाँ अरावली और विंध्य पहाड़ियाँ मिलती हैं।
+Sariska | सरिस्का | 27.33,76.45 | In Alwar; tigers disappeared here and were brought back from 2008. | अलवर में; यहाँ बाघ लुप्त हो गए थे और 2008 से वापस लाए गए।
+Desert National Park | मरु राष्ट्रीय उद्यान | 26.35,70.52 | In Jaisalmer and Barmer; the main home of the Great Indian Bustard. | जैसलमेर और बाड़मेर में; सोन चिरैया (ग्रेट इंडियन बस्टर्ड) का मुख्य घर।
+Gir | गिर | 21.09,70.77 | In Gujarat; the only wild home of the Asiatic lion. | गुजरात में; एशियाई सिंह का एकमात्र प्राकृतिक घर।
+Velavadar | वेलावदर | 22.04,72.06 | A grassland park for blackbuck near the Gulf of Khambhat. | खंभात की खाड़ी के पास काले हिरणों का घास-मैदान उद्यान।
+Kuno | कूनो | 25.77,77.22 | In Madhya Pradesh; cheetahs were released here in September 2022. | मध्य प्रदेश में; सितंबर 2022 में यहाँ चीते छोड़े गए।
+Madhav | माधव | 25.45,77.73 | At Shivpuri in Madhya Pradesh; became a tiger reserve in 2025. | मध्य प्रदेश के शिवपुरी में; 2025 में बाघ अभयारण्य बना।
+Gandhi Sagar Sanctuary | गांधी सागर अभयारण्य | 24.55,75.60 | The second home for cheetahs in India, from April 2025. | अप्रैल 2025 से भारत में चीतों का दूसरा घर।
+Panna | पन्ना | 24.70,80.02 | On the Ken; tigers were brought back from 2009. The Ken–Betwa link affects it. | केन पर; 2009 से बाघ वापस लाए गए। केन–बेतवा जोड़ का इस पर असर पड़ता है।
+Bandhavgarh | बांधवगढ़ | 23.64,80.99 | In Madhya Pradesh; many tigers in a small area. | मध्य प्रदेश में; छोटे क्षेत्र में बहुत-से बाघ।
+Kanha | कान्हा | 22.24,80.76 | In the Maikal hills; saved the hard-ground barasingha. | मैकाल पहाड़ियों में; कठोर भूमि वाले बारहसिंगा को यहाँ बचाया गया।
+Satpura | सतपुड़ा | 22.48,78.23 | In the Pachmarhi Biosphere Reserve of Madhya Pradesh. | मध्य प्रदेश के पचमढ़ी जैवमंडल क्षेत्र में।
+Pench | पेंच | 21.69,79.23 | Spread over Madhya Pradesh and Maharashtra; the setting of Kipling's Jungle Book. | मध्य प्रदेश और महाराष्ट्र में फैला; किपलिंग की जंगल बुक की पृष्ठभूमि।
+Melghat | मेलघाट | 21.44,77.20 | In Maharashtra; one of the first nine tiger reserves (1973). | महाराष्ट्र में; पहले नौ बाघ अभयारण्यों में से एक (1973)।
+Tadoba–Andhari | ताडोबा–अंधारी | 20.27,79.43 | In Chandrapur; Maharashtra's oldest national park. | चंद्रपुर में; महाराष्ट्र का सबसे पुराना राष्ट्रीय उद्यान।
+Sahyadri Tiger Reserve | सह्याद्रि बाघ अभयारण्य | 17.35,73.78 | Made of the Koyna sanctuary and Chandoli National Park. | कोयना अभयारण्य और चांदोली राष्ट्रीय उद्यान से मिलकर बना।
+Indravati | इंद्रावती | 19.13,80.50 | A tiger reserve in Chhattisgarh with wild buffalo. | छत्तीसगढ़ का बाघ अभयारण्य, जहाँ जंगली भैंसे हैं।
+Guru Ghasidas–Tamor Pingla | गुरु घासीदास–तमोर पिंगला | 23.68,82.21 | In Chhattisgarh; became a tiger reserve in 2024. | छत्तीसगढ़ में; 2024 में बाघ अभयारण्य बना।
+Simlipal | सिमलीपाल | 21.80,86.38 | In Odisha; tigers with wide, dark stripes. | ओडिशा में; चौड़ी, काली धारियों वाले बाघ।
+Satkosia | सतकोसिया | 20.60,84.87 | Around a gorge of the Mahanadi in Odisha. | ओडिशा में महानदी की तंग घाटी के आसपास।
+Bhitarkanika | भितरकनिका | 20.72,86.87 | Mangroves with saltwater crocodiles in Odisha; the Gahirmatha turtle beach is next to it. | ओडिशा के मैंग्रोव, खारे पानी के मगरमच्छ; गहिरमाथा का कछुआ तट इसके पास है।
+Sundarbans | सुंदरबन | 21.85,88.85 | Tigers in mangrove forest; a World Heritage Site and a Ramsar site. | मैंग्रोव वन के बाघ; विश्व धरोहर और रामसर स्थल।
+Jaldapara | जलदापाड़ा | 26.69,89.33 | In northern West Bengal; one-horned rhinos. | उत्तरी पश्चिम बंगाल में; एक सींग वाले गैंडे।
+Khangchendzonga | कंचनजंगा राष्ट्रीय उद्यान | 27.66,88.33 | In Sikkim; India's only mixed World Heritage Site. | सिक्किम में; भारत का एकमात्र मिश्रित विश्व धरोहर स्थल।
+Manas | मानस | 26.72,91.02 | In Assam next to Bhutan; pygmy hog and golden langur. | असम में भूटान के पास; पिग्मी हॉग और सुनहरा लंगूर।
+Kaziranga | काज़ीरंगा | 26.64,93.30 | In Assam; the largest number of one-horned rhinos in the world. | असम में; विश्व में एक सींग वाले सबसे अधिक गैंडे।
+Dibru-Saikhowa | डिब्रू-सैखोवा | 27.69,95.36 | An island-like forest in upper Assam; feral horses. | ऊपरी असम का द्वीप जैसा वन; जंगली हो चुके घोड़े।
+Pakke | पक्के | 27.00,92.90 | In Arunachal Pradesh; villagers protect hornbill nests. | अरुणाचल प्रदेश में; गाँव के लोग धनेश के घोंसलों की रक्षा करते हैं।
+Namdapha | नामदफा | 27.47,96.57 | In Arunachal Pradesh; the easternmost tiger reserve. | अरुणाचल प्रदेश में; सबसे पूर्वी बाघ अभयारण्य।
+Nokrek | नोकरेक | 25.48,90.38 | In the Garo Hills; protects wild citrus plants. | गारो पहाड़ियों में; जंगली नींबू वर्ग के पौधों की रक्षा करता है।
+Keibul Lamjao | केइबुल लामजाओ | 24.48,93.85 | On Loktak Lake in Manipur; a floating national park, the only wild home of the sangai deer. | मणिपुर की लोकटक झील पर; तैरता राष्ट्रीय उद्यान, संगाई हिरण का एकमात्र प्राकृतिक घर।
+Dampa | डम्पा | 23.60,92.40 | Mizoram's tiger reserve, on the border with Bangladesh. | मिज़ोरम का बाघ अभयारण्य, बांग्लादेश की सीमा पर।
+Nagarjunasagar–Srisailam | नागार्जुनसागर–श्रीशैलम | 16.03,78.93 | In Andhra Pradesh; the largest tiger reserve in India. | आंध्र प्रदेश में; भारत का सबसे बड़ा बाघ अभयारण्य।
+Papikonda | पापीकोंडा | 17.48,81.45 | Hills around a gorge of the Godavari in Andhra Pradesh. | आंध्र प्रदेश में गोदावरी की तंग घाटी के आसपास की पहाड़ियाँ।
+Kali Tiger Reserve | काली बाघ अभयारण्य | 15.05,74.49 | In northern Karnataka; black panthers and hornbills. | उत्तरी कर्नाटक में; काले तेंदुए और धनेश।
+Nagarhole | नागरहोल | 12.06,76.14 | In Karnataka, north of the Kabini river. | कर्नाटक में, काबिनी नदी के उत्तर में।
+Bandipur | बांदीपुर | 11.79,76.55 | In Karnataka; one of the first nine tiger reserves, in the Nilgiri Biosphere Reserve. | कर्नाटक में; पहले नौ बाघ अभयारण्यों में से एक, नीलगिरि जैवमंडल क्षेत्र में।
+Silent Valley | साइलेंट वैली | 11.14,76.44 | A rainforest in Kerala with lion-tailed macaques; a dam was stopped here in the 1980s. | केरल का वर्षावन, सिंह-पुच्छ वानर का घर; 1980 के दशक में यहाँ बाँध रोका गया।
+Eravikulam | एराविकुलम | 10.23,77.07 | Near Munnar; Nilgiri tahr and the kurinji flower. | मुन्नार के पास; नीलगिरि तहर और कुरिंजी फूल।
+Periyar | पेरियार | 9.50,77.17 | In Kerala; elephants around the lake of the Mullaperiyar Dam. | केरल में; मुल्लापेरियार बाँध की झील के आसपास हाथी।
+Kalakkad–Mundanthurai | कलक्काड–मुंडनथुरै | 8.62,77.37 | India's southernmost tiger reserve, in Tamil Nadu. | भारत का सबसे दक्षिणी बाघ अभयारण्य, तमिलनाडु में।
+Gulf of Mannar Marine Park | मन्नार की खाड़ी समुद्री उद्यान | 9.10,78.80 | 21 islands with coral reefs and dugongs in Tamil Nadu. | तमिलनाडु में प्रवाल भित्तियों और डूगोंग वाले 21 द्वीप।
+Campbell Bay | कैंपबेल बे | 7.11,93.80 | On Great Nicobar; giant leatherback turtles nest on the coast of this island. | ग्रेट निकोबार पर; इस द्वीप के तट पर लेदरबैक कछुए अंडे देते हैं।
+
+[energy] Minerals and energy / खनिज और ऊर्जा
+Jharia | झरिया | 23.75,86.42 | Coking coal in Jharkhand; underground fires have burnt here for a century. | झारखंड में कोकिंग कोयला; यहाँ सौ साल से भूमिगत आग जल रही है।
+Raniganj | रानीगंज | 23.62,87.13 | In West Bengal; coal mining in India began here in 1774. | पश्चिम बंगाल में; भारत में कोयला खनन 1774 में यहीं शुरू हुआ।
+Talcher | तालचेर | 20.95,85.23 | A large coalfield in Odisha. | ओडिशा का बड़ा कोयला क्षेत्र।
+Korba | कोरबा | 22.35,82.69 | Coal and power stations in Chhattisgarh; the Gevra mine is here. | छत्तीसगढ़ में कोयला और बिजलीघर; गेवरा खदान यहीं है।
+Neyveli | नेवेली | 11.60,79.49 | Lignite mines and power stations in Tamil Nadu. | तमिलनाडु में लिग्नाइट की खदानें और बिजलीघर।
+Digboi | डिगबोई | 27.39,95.62 | In Assam; the oldest oil field and refinery in India. | असम में; भारत का सबसे पुराना तेल क्षेत्र और रिफ़ाइनरी।
+Mumbai High | मुंबई हाई | 19.42,71.33 | India's largest offshore oil field, in the Arabian Sea. | अरब सागर में भारत का सबसे बड़ा अपतटीय तेल क्षेत्र।
+Jamnagar | जामनगर | 22.35,69.87 | In Gujarat; the largest oil refinery complex in the world. | गुजरात में; विश्व का सबसे बड़ा तेल शोधन परिसर।
+Khetri | खेतड़ी | 28.00,75.79 | Copper belt of Rajasthan, mined since ancient times. | राजस्थान की ताँबा पट्टी, जहाँ प्राचीन काल से खनन होता रहा है।
+Malanjkhand | मलाजखंड | 22.02,80.71 | In Madhya Pradesh; India's largest copper mine. | मध्य प्रदेश में; भारत की सबसे बड़ी ताँबा खदान।
+Rampura Agucha | रामपुरा आगूचा | 25.83,74.73 | In Rajasthan; one of the largest zinc mines in the world. | राजस्थान में; विश्व की सबसे बड़ी जस्ता खदानों में से एक।
+Panna Diamond Belt | पन्ना हीरा पट्टी | 24.65,80.03 | In Madhya Pradesh; India's only working mechanised diamond mine is at Majhgawan. | मध्य प्रदेश में; भारत की एकमात्र चालू यंत्रीकृत हीरा खदान मझगवाँ में है।
+Bailadila | बैलाडीला | 18.67,81.23 | High-grade iron ore in Chhattisgarh. | छत्तीसगढ़ में उच्च कोटि का लौह अयस्क।
+Sukinda | सुकिंदा | 21.03,85.78 | In Odisha; almost all of India's chromite. | ओडिशा में; भारत का लगभग सारा क्रोमाइट।
+Jaduguda | जादूगोड़ा | 22.65,86.35 | In Jharkhand; India's first uranium mine. | झारखंड में; भारत की पहली यूरेनियम खदान।
+Tummalapalle | तुम्मलपल्ले | 14.32,78.26 | A large uranium deposit in Andhra Pradesh. | आंध्र प्रदेश में यूरेनियम का बड़ा भंडार।
+Kolar Gold Fields | कोलार स्वर्ण क्षेत्र | 12.96,78.27 | In Karnataka; closed in 2001 after more than a century. | कर्नाटक में; सौ साल से अधिक चलने के बाद 2001 में बंद।
+Hutti | हट्टी | 16.19,76.65 | In Raichur, Karnataka; India's main working gold mine. | कर्नाटक के रायचूर में; भारत की मुख्य चालू सोने की खदान।
+Reasi | रियासी | 33.08,74.83 | In Jammu and Kashmir; lithium was reported here in 2023. | जम्मू-कश्मीर में; 2023 में यहाँ लिथियम मिलने की सूचना दी गई।
+Narora | नरोरा | 28.16,78.41 | Nuclear power station on the Ganga in Uttar Pradesh. | उत्तर प्रदेश में गंगा पर परमाणु बिजलीघर।
+Rawatbhata | रावतभाटा | 24.87,75.61 | Nuclear power station on the Chambal in Rajasthan. | राजस्थान में चंबल पर परमाणु बिजलीघर।
+Kakrapar | काकरापार | 21.24,73.35 | Nuclear power station in Gujarat; the first Indian-designed 700 MW reactors. | गुजरात में परमाणु बिजलीघर; भारत में डिज़ाइन किए पहले 700 मेगावाट के रिएक्टर।
+Tarapur | तारापुर | 19.83,72.66 | In Maharashtra; India's first nuclear power station (1969). | महाराष्ट्र में; भारत का पहला परमाणु बिजलीघर (1969)।
+Kaiga | कैगा | 14.87,74.44 | Nuclear power station on the Kali river in Karnataka. | कर्नाटक में काली नदी पर परमाणु बिजलीघर।
+Kalpakkam | कलपक्कम | 12.56,80.17 | In Tamil Nadu; nuclear power station and the prototype fast breeder reactor. | तमिलनाडु में; परमाणु बिजलीघर और प्रोटोटाइप फ़ास्ट ब्रीडर रिएक्टर।
+Kudankulam | कुडनकुलम | 8.17,77.71 | In Tamil Nadu; India's largest nuclear power station, built with Russia. | तमिलनाडु में; रूस के सहयोग से बना भारत का सबसे बड़ा परमाणु बिजलीघर।
+Bhadla Solar Park | भड़ला सौर पार्क | 27.53,71.91 | A huge solar park in Phalodi district (earlier part of Jodhpur), Rajasthan. | राजस्थान के फलोदी ज़िले (पहले जोधपुर का भाग) में विशाल सौर पार्क।
+
+[port] Ports and space centres / बंदरगाह और अंतरिक्ष केंद्र
+Deendayal Port (Kandla) | दीनदयाल बंदरगाह (कांडला) | 23.00,70.22 | A tidal port on the Gulf of Kachchh, built after Partition took Karachi away. | कच्छ की खाड़ी पर ज्वारीय बंदरगाह, विभाजन में कराची जाने के बाद बना।
+Jawaharlal Nehru Port | जवाहरलाल नेहरू बंदरगाह | 18.95,72.95 | At Nhava Sheva near Mumbai; one of India's two busiest container ports. | मुंबई के पास न्हावा शेवा में; भारत के दो सबसे व्यस्त कंटेनर बंदरगाहों में से एक।
+Vadhavan Port | वाढवण बंदरगाह | 19.93,72.65 | A new deep-water major port approved in 2024, at Dahanu in Maharashtra. | 2024 में स्वीकृत नया गहरे पानी का प्रमुख बंदरगाह, महाराष्ट्र के डहाणू में।
+Mormugao Port | मुरगाँव बंदरगाह | 15.41,73.80 | In Goa, at the mouth of the Zuari; built up on iron-ore exports. | गोवा में, ज़ुआरी के मुहाने पर; लौह अयस्क के निर्यात से बढ़ा।
+New Mangalore Port | न्यू मंगलौर बंदरगाह | 12.93,74.81 | The major port of Karnataka. | कर्नाटक का प्रमुख बंदरगाह।
+Cochin Port | कोचीन बंदरगाह | 9.97,76.26 | In Kerala on Willingdon Island; the Vallarpadam container terminal is here. | केरल में विलिंगडन द्वीप पर; वल्लारपदम कंटेनर टर्मिनल यहीं है।
+Vizhinjam Port | विझिंजम बंदरगाह | 8.37,76.99 | In Kerala; India's first deep-water transshipment port, opened in 2025. | केरल में; भारत का पहला गहरे पानी का ट्रांसशिपमेंट बंदरगाह, 2025 में खुला।
+V.O. Chidambaranar Port | वी.ओ. चिदंबरनार बंदरगाह | 8.75,78.20 | At Thoothukudi (Tuticorin) in Tamil Nadu, on the Gulf of Mannar. | तमिलनाडु के थूथुकुडी (तूतीकोरिन) में, मन्नार की खाड़ी पर।
+Kamarajar Port (Ennore) | कामराजर बंदरगाह (एन्नोर) | 13.26,80.34 | North of Chennai; the first major port set up as a company. | चेन्नई के उत्तर में; कंपनी के रूप में बना पहला प्रमुख बंदरगाह।
+Visakhapatnam Port | विशाखापत्तनम बंदरगाह | 17.69,83.28 | A land-locked harbour in Andhra Pradesh; home of the Eastern Naval Command. | आंध्र प्रदेश का भूमि से घिरा बंदरगाह; पूर्वी नौसेना कमान का मुख्यालय।
+Paradip Port | पारादीप बंदरगाह | 20.26,86.67 | In Odisha, near the mouth of the Mahanadi. | ओडिशा में, महानदी के मुहाने के पास।
+Kolkata Port | कोलकाता बंदरगाह | 22.55,88.31 | On the Hooghly; India's only major river port, named after Syama Prasad Mookerjee. | हुगली पर; भारत का एकमात्र प्रमुख नदी बंदरगाह, श्यामा प्रसाद मुखर्जी के नाम पर।
+Galathea Bay | गलाथिया खाड़ी | 6.80,93.86 | On Great Nicobar; site of a planned transshipment port. | ग्रेट निकोबार पर; प्रस्तावित ट्रांसशिपमेंट बंदरगाह का स्थल।
+Sriharikota | श्रीहरिकोटा | 13.72,80.23 | ISRO's launch centre in Andhra Pradesh (Satish Dhawan Space Centre). | आंध्र प्रदेश में इसरो का प्रक्षेपण केंद्र (सतीश धवन अंतरिक्ष केंद्र)।
+Kulasekarapattinam | कुलसेकरपट्टिनम | 8.40,78.05 | In Tamil Nadu; site of ISRO's second launch port, for small rockets. | तमिलनाडु में; छोटे रॉकेटों के लिए इसरो के दूसरे प्रक्षेपण केंद्र का स्थल।
+Dr Abdul Kalam Island | डॉ. अब्दुल कलाम द्वीप | 20.76,87.08 | A missile test range off Odisha, earlier called Wheeler Island. | ओडिशा तट के पास मिसाइल परीक्षण स्थल, पहले व्हीलर द्वीप कहलाता था।
+Hanle | हानले | 32.78,78.96 | In Ladakh; India's first dark sky reserve, with a high observatory. | लद्दाख में; भारत का पहला डार्क स्काई रिज़र्व, ऊँची वेधशाला के साथ।
+
+[site] History and heritage / इतिहास और धरोहर
+Harappa | हड़प्पा | 30.63,72.86 | On the Ravi in Pakistan; the first city of the civilisation to be dug, in 1921. | पाकिस्तान में रावी पर; इस सभ्यता का पहला नगर जिसकी खुदाई हुई, 1921 में।
+Mohenjo-daro | मोहनजोदड़ो | 27.33,68.14 | On the Indus in Sindh; the Great Bath and the bronze dancing girl. | सिंध में सिंधु पर; विशाल स्नानागार और काँसे की नर्तकी।
+Dholavira | धोलावीरा | 23.887,70.213 | On an island in the Rann of Kachchh; water reservoirs and a large signboard; World Heritage Site (2021). | कच्छ के रण के एक द्वीप पर; जलाशय और बड़ा सूचना-पट्ट; विश्व धरोहर स्थल (2021)।
+Lothal | लोथल | 22.52,72.25 | In Gujarat; a Harappan dockyard and bead factory. | गुजरात में; हड़प्पा काल की गोदी और मनके बनाने का कारख़ाना।
+Kalibangan | कालीबंगन | 29.47,74.13 | In Rajasthan on the Ghaggar; a ploughed field and fire altars. | राजस्थान में घग्गर पर; जुता हुआ खेत और अग्निकुंड।
+Rakhigarhi | राखीगढ़ी | 29.29,76.11 | In Hisar, Haryana; the largest Harappan site in India. | हरियाणा के हिसार में; भारत का सबसे बड़ा हड़प्पा स्थल।
+Burzahom | बुर्ज़होम | 34.17,74.87 | Near Srinagar; Neolithic pit houses and dogs buried with people. | श्रीनगर के पास; नवपाषाण काल के गर्त-घर और मनुष्यों के साथ दफ़नाए गए कुत्ते।
+Bhimbetka | भीमबेटका | 22.94,77.61 | In Madhya Pradesh; rock shelters with ancient paintings. | मध्य प्रदेश में; प्राचीन चित्रों वाले शैलाश्रय।
+Keeladi | कीलडी | 9.86,78.18 | Near Madurai; a Sangam-age town on the Vaigai. | मदुरै के पास; वैगई पर संगम काल का नगर।
+Taxila | तक्षशिला | 33.75,72.83 | In Pakistan; an ancient centre of learning on the Uttarapatha. | पाकिस्तान में; उत्तरापथ पर विद्या का प्राचीन केंद्र।
+Lumbini | लुंबिनी | 27.47,83.28 | In Nepal; birthplace of the Buddha, marked by an Ashokan pillar. | नेपाल में; बुद्ध का जन्मस्थान, जहाँ अशोक का स्तंभ है।
+Sarnath | सारनाथ | 25.38,83.02 | Near Varanasi; the Buddha's first sermon and the Lion Capital. | वाराणसी के पास; बुद्ध का पहला उपदेश और सिंह शीर्ष।
+Bodh Gaya | बोधगया | 24.70,84.99 | In Bihar; the Buddha became enlightened here. | बिहार में; यहाँ बुद्ध को ज्ञान प्राप्त हुआ।
+Kushinagar | कुशीनगर | 26.74,83.89 | In Uttar Pradesh; the Buddha died here. | उत्तर प्रदेश में; यहाँ बुद्ध का महापरिनिर्वाण हुआ।
+Nalanda | नालंदा | 25.14,85.44 | In Bihar; a great monastery and university, linked with Kumaragupta I. | बिहार में; महान विहार और विश्वविद्यालय, कुमारगुप्त प्रथम से जुड़ा।
+Sanchi | साँची | 23.48,77.74 | In Madhya Pradesh; the Great Stupa, begun by Ashoka. | मध्य प्रदेश में; महास्तूप, जिसे अशोक ने शुरू कराया।
+Ajanta | अजंता | 20.55,75.70 | In Maharashtra; Buddhist caves famous for paintings. | महाराष्ट्र में; चित्रों के लिए प्रसिद्ध बौद्ध गुफाएँ।
+Ellora | एलोरा | 20.03,75.18 | Buddhist, Hindu and Jain caves; the Kailasa temple of the Rashtrakutas. | बौद्ध, हिंदू और जैन गुफाएँ; राष्ट्रकूटों का कैलास मंदिर।
+Elephanta | एलिफेंटा | 18.96,72.93 | Caves on an island near Mumbai; the three-faced Shiva. | मुंबई के पास द्वीप की गुफाएँ; तीन मुख वाले शिव।
+Amaravati | अमरावती | 16.57,80.36 | In Andhra Pradesh on the Krishna; a great stupa of the Satavahana age. | आंध्र प्रदेश में कृष्णा पर; सातवाहन काल का महान स्तूप।
+Khajuraho | खजुराहो | 24.85,79.92 | In Madhya Pradesh; Chandela temples in the Nagara style. | मध्य प्रदेश में; नागर शैली के चंदेल मंदिर।
+Konark | कोणार्क | 19.89,86.09 | In Odisha; the Sun Temple of Narasimhadeva I of the Eastern Gangas. | ओडिशा में; पूर्वी गंग वंश के नरसिंहदेव प्रथम का सूर्य मंदिर।
+Rani ki Vav | रानी की वाव | 23.86,72.10 | A stepwell at Patan in Gujarat, built by Queen Udayamati. | गुजरात के पाटन की बावड़ी, रानी उदयमती की बनवाई।
+Dilwara Temples | दिलवाड़ा मंदिर | 24.61,72.72 | Jain marble temples at Mount Abu. | माउंट आबू के जैन संगमरमर मंदिर।
+Mandu | मांडू | 22.34,75.40 | Capital of the Malwa sultans in Madhya Pradesh; Jahaz Mahal. | मध्य प्रदेश में मालवा के सुल्तानों की राजधानी; जहाज़ महल।
+Hampi | हम्पी | 15.34,76.46 | Capital of Vijayanagara, on the Tungabhadra. | विजयनगर की राजधानी, तुंगभद्रा पर।
+Badami | बादामी | 15.92,75.68 | Rock-cut caves; capital of the early Chalukyas. Aihole and Pattadakal are near it. | शैलकृत गुफाएँ; आरंभिक चालुक्यों की राजधानी। ऐहोल और पट्टदकल इसके पास हैं।
+Halebidu | हलेबिडु | 13.21,75.99 | Hoysala capital with star-shaped temples; a World Heritage Site with Belur and Somanathapura. | तारे के आकार के मंदिरों वाली होयसल राजधानी; बेलूर और सोमनाथपुर के साथ विश्व धरोहर स्थल।
+Ramappa Temple | रामप्पा मंदिर | 18.26,79.94 | A Kakatiya temple in Telangana built with light, floating bricks. | तेलंगाना का काकतीय मंदिर, जिसमें हल्की, तैरने वाली ईंटें लगी हैं।
+Mahabalipuram | महाबलीपुरम | 12.62,80.19 | Pallava rathas and the Shore Temple in Tamil Nadu. | तमिलनाडु में पल्लवों के रथ और तट मंदिर।
+Thanjavur | तंजावुर | 10.78,79.13 | The Brihadishvara temple of Rajaraja Chola I. | राजराज चोल प्रथम का बृहदीश्वर मंदिर।
+Arikamedu | अरिकामेडु | 11.89,79.82 | Near Puducherry; a trading port with Roman goods. | पुदुचेरी के पास; रोमन वस्तुओं वाला व्यापारिक बंदरगाह।
+Charaideo | चराइदेव | 26.94,94.88 | In Assam; burial mounds (moidams) of the Ahoms; World Heritage Site (2024). | असम में; अहोमों के समाधि टीले (मोइदम); विश्व धरोहर स्थल (2024)।
+Unakoti | उनाकोटि | 24.32,92.07 | Giant rock carvings of Shiva in Tripura. | त्रिपुरा में शिव की विशाल शैल मूर्तियाँ।
+Panipat | पानीपत | 29.39,76.97 | In Haryana; battles of 1526, 1556 and 1761. | हरियाणा में; 1526, 1556 और 1761 के युद्ध।
+Plassey | प्लासी | 23.80,88.25 | In West Bengal; Clive defeated Siraj-ud-Daulah here in 1757. | पश्चिम बंगाल में; 1757 में क्लाइव ने यहाँ सिराजुद्दौला को हराया।
+Buxar | बक्सर | 25.57,83.98 | In Bihar; the Company beat Mir Qasim, Awadh and the Mughal emperor in 1764. | बिहार में; 1764 में कंपनी ने मीर क़ासिम, अवध और मुग़ल बादशाह को हराया।
+Champaran | चंपारण | 26.65,84.92 | In Bihar; Gandhi's first satyagraha in India (1917), against forced indigo. | बिहार में; भारत में गांधी का पहला सत्याग्रह (1917), ज़बरन नील की खेती के ख़िलाफ़।
+Dandi | दांडी | 20.89,72.80 | On the coast of Gujarat; Gandhi broke the salt law here on 6 April 1930. | गुजरात के तट पर; 6 अप्रैल 1930 को गांधी ने यहाँ नमक क़ानून तोड़ा।
+Chauri Chaura | चौरी चौरा | 26.65,83.59 | Near Gorakhpur; violence here in February 1922 ended the Non-Cooperation Movement. | गोरखपुर के पास; फ़रवरी 1922 की हिंसा से असहयोग आंदोलन समाप्त हुआ।
+Moirang | मोइरांग | 24.50,93.77 | In Manipur; the INA raised its flag on Indian soil here in April 1944. | मणिपुर में; अप्रैल 1944 में आज़ाद हिंद फ़ौज ने भारत की धरती पर यहाँ झंडा फहराया।
+
+[sea] Islands, gulfs and channels / द्वीप, खाड़ियाँ और चैनल
+Sir Creek | सर क्रीक | 23.65,68.20 | A disputed tidal channel between Kachchh and Sindh. | कच्छ और सिंध के बीच विवादित ज्वारीय खाड़ी।
+Gulf of Kachchh | कच्छ की खाड़ी | 22.60,69.60 | High tides and India's first marine national park. | ऊँचे ज्वार और भारत का पहला समुद्री राष्ट्रीय उद्यान।
+Gulf of Khambhat | खंभात की खाड़ी | 21.40,72.40 | Very high tides; the Narmada, Tapi, Mahi and Sabarmati end here. | बहुत ऊँचे ज्वार; नर्मदा, तापी, माही और साबरमती यहीं गिरती हैं।
+Kavaratti | कवरत्ती | 10.57,72.64 | Capital of Lakshadweep, a group of coral islands. | प्रवाल द्वीपों के समूह लक्षद्वीप की राजधानी।
+Nine Degree Channel | नाइन डिग्री चैनल | 9.00,73.00 | Separates Minicoy from the other Lakshadweep islands. | मिनिकॉय को लक्षद्वीप के बाकी द्वीपों से अलग करता है।
+Eight Degree Channel | एट डिग्री चैनल | 7.70,73.00 | Separates Minicoy from the Maldives. | मिनिकॉय को मालदीव से अलग करता है।
+Palk Strait | पाक जलडमरूमध्य | 10.00,79.75 | Between Tamil Nadu and northern Sri Lanka. | तमिलनाडु और उत्तरी श्रीलंका के बीच।
+Katchatheevu | कच्चातिवु | 9.38,79.52 | A small island in the Palk Strait, recognised as Sri Lanka's in 1974. | पाक जलडमरूमध्य का छोटा द्वीप, 1974 में श्रीलंका का माना गया।
+Gulf of Mannar | मन्नार की खाड़ी | 8.60,78.90 | South of Adam's Bridge; pearls, corals and dugongs. | आदम के पुल के दक्षिण में; मोती, प्रवाल और डूगोंग।
+Sagar Island | सागर द्वीप | 21.72,88.10 | At the mouth of the Hooghly; the Gangasagar fair is held here. | हुगली के मुहाने पर; गंगासागर मेला यहीं लगता है।
+Majuli | माजुली | 26.95,94.17 | A large river island in the Brahmaputra; centre of Vaishnava satras. | ब्रह्मपुत्र का बड़ा नदी द्वीप; वैष्णव सत्रों का केंद्र।
+Coco Channel | कोको चैनल | 13.85,93.20 | Separates North Andaman from Myanmar's Coco Islands. | उत्तरी अंडमान को म्यांमार के कोको द्वीपों से अलग करता है।
+Barren Island | बैरन द्वीप | 12.28,93.86 | India's only active volcano, in the Andaman Sea. | अंडमान सागर में भारत का एकमात्र सक्रिय ज्वालामुखी।
+Duncan Passage | डंकन मार्ग | 11.10,92.60 | Between South Andaman and Little Andaman. | दक्षिण अंडमान और लिटिल अंडमान के बीच।
+North Sentinel Island | नॉर्थ सेंटिनल द्वीप | 11.55,92.24 | Home of the Sentinelese, who avoid all contact. | सेंटिनली जनजाति का घर, जो हर संपर्क से बचती है।
+Ten Degree Channel | टेन डिग्री चैनल | 10.00,92.60 | Separates the Andaman from the Nicobar islands. | अंडमान को निकोबार द्वीपों से अलग करता है।
+Indira Point | इंदिरा पॉइंट | 6.76,93.83 | On Great Nicobar; the southernmost point of India. | ग्रेट निकोबार पर; भारत का सबसे दक्षिणी बिंदु।

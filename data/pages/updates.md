@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-26 (2026-12-26 (map atlas and quiz))
+- New page: a [map atlas and quiz](atlas.html) of India and the world. 655 places in 20 layers: states, rivers, dams, passes, mountains, national parks, minerals, ports, heritage sites, countries, straits, seas and places in the news. Tap a place to read the facts UPSC asks about, then test yourself by finding or naming it. The study plan now gives one layer every Monday and Thursday. / नया पृष्ठ: भारत और विश्व का [मानचित्र एटलस और क्विज़](atlas.html)। 20 परतों में 655 स्थान: राज्य, नदियाँ, बाँध, दर्रे, पर्वत, राष्ट्रीय उद्यान, खनिज, बंदरगाह, धरोहर स्थल, देश, जलडमरूमध्य, सागर और चर्चित स्थान। किसी स्थान पर टैप करके वे तथ्य पढ़ें जो UPSC पूछता है, फिर उसे ढूँढकर या उसका नाम बताकर स्वयं को जाँचें। अध्ययन योजना अब हर सोमवार और गुरुवार को एक परत देती है।
+
 ### 2026-12-26 (What ten years of UPSC papers show)
 - New page on all 1,000 GS questions of 2017 to 2026: questions by subject, the 20 chapters UPSC asks from most, what is rising and fading, question types by year, words that signal a trap, UPSC's official cut-offs, and how many questions to attempt. The practice target in the PYQ guide is now 110 marks. / 2017 से 2026 के सभी 1,000 GS प्रश्नों पर नया पृष्ठ: विषयवार प्रश्न, 20 अध्याय जिनसे UPSC सबसे अधिक पूछता है, क्या बढ़ और क्या घट रहा है, वर्षवार प्रश्नों के प्रकार, जाल वाले शब्द, UPSC के आधिकारिक कट-ऑफ़, और कितने प्रश्न हल करें। PYQ मार्गदर्शिका में अभ्यास का लक्ष्य अब 110 अंक है।
 

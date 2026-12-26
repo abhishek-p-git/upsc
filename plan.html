@@ -451,6 +451,12 @@ var SRS = window.SRS = (function () {
   }
 
   /* ---------- one day ---------- */
+  var MAPS = [['india/river', 'the rivers of India', 'भारत की नदियाँ'], ['world/strait', 'straits, canals and capes', 'जलडमरूमध्य, नहरें और अंतरीप'], ['india/park', 'national parks and reserves', 'राष्ट्रीय उद्यान और अभयारण्य'],
+    ['world/asia', 'the countries of Asia', 'एशिया के देश'], ['india/water', 'dams, lakes and wetlands', 'बाँध, झीलें और आर्द्रभूमि'], ['world/sea', 'seas, gulfs and bays', 'सागर और खाड़ियाँ'], ['india/state', 'states and their neighbours', 'राज्य और उनके पड़ोसी'],
+    ['world/africa', 'the countries of Africa', 'अफ़्रीका के देश'], ['india/pass', 'passes and gaps', 'दर्रे'], ['world/news', 'regions and cities in the news', 'चर्चित क्षेत्र और नगर'], ['india/hill', 'mountains, hills and glaciers', 'पर्वत, पहाड़ियाँ और हिमनद'],
+    ['world/europe', 'the countries of Europe', 'यूरोप के देश'], ['india/energy', 'minerals and energy', 'खनिज और ऊर्जा'], ['world/lake', 'lakes and river mouths of the world', 'विश्व की झीलें और नदियों के मुहाने'], ['india/port', 'ports and space centres', 'बंदरगाह और अंतरिक्ष केंद्र'],
+    ['world/relief', 'mountains, deserts and plateaus of the world', 'विश्व के पर्वत, मरुस्थल और पठार'], ['india/site', 'places of history and heritage', 'इतिहास और धरोहर के स्थान'], ['world/am', 'the Americas and Oceania', 'अमेरिका और ओशिआनिया'],
+    ['india/sea', 'islands, gulfs and channels of India', 'भारत के द्वीप, खाड़ियाँ और चैनल'], ['world/island', 'islands and bases', 'द्वीप और सैन्य ठिकाने']];
   function tasksFor(d, S) {
     var L = [], dow = d.getDay(), ph = phase(d), key = ymd(d), toExam = gap(d, exam), main = null;
     D.ms.forEach(function (m) { if (m[0] === key && key !== D.exam) L.push({ id: 'ms:' + key, u: 'https://upsc.gov.in/', t: m[1] + ': check upsc.gov.in and apply online', th: m[2] + ': upsc.gov.in देखें और ऑनलाइन आवेदन करें', tag: 'Date', m: 0 }); });
@@ -478,6 +484,11 @@ var SRS = window.SRS = (function () {
     } else if (S.sim && d.getDate() % 3 === 2) L.push({ id: 'live', u: 'ca-live/index.html', t: 'Read the digest and take the new current-affairs set', th: 'समाचार सार पढ़ें और नया करेंट अफेयर्स सेट दें', tag: 'CA', m: 40 });
     // the chapters the reader gets wrong most, once some tests have been taken
     if (toExam > 2 && Object.keys(S.taken).length && (ph === 'build' ? dow === 3 : dow === 2 || dow === 5)) L.push({ id: 'weak', u: 'practice.html', test: 'practice', t: 'Practise your weakest chapters (10 to 25 questions)', th: 'अपने सबसे कमज़ोर अध्यायों का अभ्यास करें (10 से 25 प्रश्न)', tag: 'Revise', m: 25 });
+    // the map: one layer of the atlas twice a week, so that all twenty come round twice before the exam
+    if (toExam > 2 && (dow === 1 || dow === 4)) {
+      var a = MAPS[(((21 - Math.floor(toExam / 7)) * 2 + (dow === 4 ? 1 : 0)) % MAPS.length + MAPS.length) % MAPS.length];
+      L.push({ id: 'map', u: 'atlas.html#' + a[0] + '/learn', t: 'Map atlas: learn and find ' + a[1], th: 'मानचित्र एटलस: सीखें और ढूँढें: ' + a[2], tag: 'Map', m: 12 });
+    }
     // daily recall
     var due = S.sim ? 0 : SRS.dueIds(g('upsc-wrong')).length;
     if (due) L.push({ id: 'rev', u: 'revision.html', test: 'revision', t: 'Retest the mistakes due today (' + due + ')', th: 'आज की ग़लतियाँ दोबारा परखें (' + due + ')', tag: 'Revise', m: Math.min(60, Math.max(5, Math.round(due * 0.8))) });

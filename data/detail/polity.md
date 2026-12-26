@@ -517,7 +517,7 @@ The favourite topics are vote values, who votes, and what the Governor can do. T
 - **Privilege (Article 105)**: free speech in the House, no court case for a speech or vote there, no arrest in civil cases from 40 days before to 40 days after a session. It does **not cover bribery** for a vote or speech (*Sita Soren*, 2024). Privileges have not been made into a full code.
 
 ```box How UPSC asks it
-This is the most asked chapter in Polity. Watch the numbers (10, 14, 40, 50), who fixes what date, and which Bills lapse. "The President can summon Parliament at any place" is true. "There must be at least three sessions" is false.
+Parliament, in this chapter and the next, is one of UPSC's favourite topics. Watch the numbers (10, 14, 40, 50), who fixes what date, and which Bills lapse. "The President can summon Parliament at any place" is true. "There must be at least three sessions" is false.
 ```
 
 ## Chapter 10: Parliament II: law-making, money and committees

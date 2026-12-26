@@ -56,6 +56,24 @@ def check(b, path, shots=None):
     elif path.name == 'flashcards.html':
         pg.click('#show'); pg.click('#yes'); pg.click('#show'); pg.click('#no')
         info = pg.inner_text('#cstat').split('\n')[0]
+    elif path.name == 'atlas.html':          # both maps: tap a place, then answer one of each kind of question
+        pg.wait_for_selector('#at-layers button')
+        for m in ('india', 'world'):
+            pg.click(f'#at-maps [data-map={m}]'); pg.wait_for_function(f"document.querySelector('#at-maps .on').dataset.map === '{m}' && document.querySelectorAll('.m-ar').length > 30")
+            for i in range(pg.locator('#at-layers button').count()):
+                pg.click(f'#at-layers button >> nth={i}')
+                pg.click('#at-modes [data-m=find]'); pg.evaluate("document.querySelector('#at-map').scrollIntoView({block: 'end'})")
+                
+                for t in range(5):           # places close together: the first taps only zoom in
+                    x, y = pg.evaluate('ATLAS_TEST.point(ATLAS_TEST.now())'); pg.mouse.click(x, y)
+                    if pg.locator('#at-next').count():
+                        break
+                pg.wait_for_selector('#at-next')
+                if not pg.locator('.at-res.ok').count():
+                    errs.append('atlas: tapping the right place was marked wrong: ' + pg.evaluate('ATLAS_TEST.now()'))
+                pg.click('#at-modes [data-m=name]'); pg.click('#at-panel [data-opt] >> nth=0'); pg.click('#at-next')
+                pg.click('#at-modes [data-m=learn]')
+        info = '%d places listed' % pg.locator('#at-list li').count()
     elif path.name == 'plan.html':
         info = '%d tasks today, %d weeks ahead' % (pg.locator('.task').count(), pg.locator('.wk').count())
     if shots:
