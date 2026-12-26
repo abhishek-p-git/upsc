@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UPSC questions on chapter 2: Comprehension: the main message</title><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#2348C9"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}.filters button.on .hi-in{color:inherit;opacity:.85}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+/* backup and offline page */
+.ap .row{margin:10px 0}.ap .tr{grid-template-columns:minmax(0,1fr) auto}.ap .tr .row{margin:0;flex-wrap:nowrap}.ap .tr.ok b{color:var(--ok)}
+.ap .pgbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:520px}.ap .pgbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+.ap [hidden]{display:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vh:focus+*{outline:3px solid var(--brand)}
+.msgb{padding:10px 14px;border-radius:var(--rs);background:var(--brand2);max-width:76ch}.msgb.ok{background:var(--okbg)}.msgb.bad{background:var(--badbg)}
+body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
+.ap .tl+p{margin-top:10px}@media (max-width:520px){.ap .tr .row{flex-direction:column;align-items:stretch;gap:6px}.ap .tr .btn{padding:8px 12px}}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"csat-ch02","title":"UPSC questions on chapter 2: Comprehension: the main message","title_hi":"अध्याय 2 पर UPSC के प्रश्न: बोधगम्यता: मुख्य संदेश","desc":"19 real questions from the CSAT papers of 2017 to 2022. The papers of 2023 to 2026 are not used here, so you can take them whole.","desc_hi":"2017 से 2022 के CSAT प्रश्नपत्रों के 19 असली प्रश्न। 2023 से 2026 के प्रश्नपत्र यहाँ नहीं लिए गए, ताकि आप उन्हें पूरा दे सकें।","subject":"CSAT","back":"csat.html#s1","chapter":1,"home":"../index.html","minutes":28,"questions":[{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"During the summer in the Arctic Ocean, sea ice has been melting earlier and faster, and the winter freeze has been coming later. In the last three decades, the extent of summer ice has declined by about 30 per cent. The lengthening period of summer melt threatens to undermine the whole Arctic food web, atop which stand polar bears.\"\nWhich among the following is the most crucial message conveyed by the above passage?","o":["Climate change has caused Arctic summer to be short but temperature to be high.","Polar bears can be shifted to South Pole to ensure their survival.","Without the presence of polar bears, the food chains in Arctic region will disappear.","Climate change poses a threat to the survival of polar bears."],"a":3,"ex":"Longer summer melting threatens to undermine the whole Arctic food web, and polar bears stand at the top of it. If the web beneath them weakens, their survival is in danger.","w":["Wrong: the period of summer melt is getting longer, not shorter.","Wrong: the passage does not suggest shifting polar bears.","Wrong: this reverses the link: the food web is under threat first, and the bears depend on it.","Correct: polar bears stand on top of a food web that is being undermined."],"id":"pyq-2017-csat-003","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"आर्कटिक महासागर में ग्रीष्म ऋतु के दौरान समुद्री बर्फ अपेक्षाकृत अधिक पहले और तेजी से पिघल रही है, और शीत ऋतु की बर्फ के बनने में अधिक देरी लग रही है। पिछले तीन दशकों में, ग्रीष्म ऋतु की बर्फ का परिमाण लगभग 30 प्रतिशत तक घट गया है। ग्रीष्म-गलन की अवधि के लम्बे हो जाने से सम्पूर्ण आर्कटिक खाद्यजाल के, जिसमें ध्रुवीय भालू शीर्ष पर हैं, छिन्न-भिन्न हो जाने का संकट सामने आ गया है।\"\nउपर्युक्त परिच्छेद से, निम्नलिखित में से कौन-सा सर्वाधिक निर्णायक सन्देश व्यक्त होता है?","o":["जलवायु परिवर्तन के कारण, आर्कटिक ग्रीष्म ऋतु अल्पावधि की परन्तु उच्च तापमान वाली हो गई है।","ध्रुवीय भालुओं की उत्तरजीविता को सुनिश्चित करने के लिए उन्हें दक्षिणी ध्रुव में स्थानांतरित किया जा सकता है।","ध्रुवीय भालुओं के न होने से आर्कटिक क्षेत्र की खाद्य-शृंखलाएँ लुप्त हो जाएँगी।","जलवायु परिवर्तन से ध्रुवीय भालुओं की उत्तरजीविता के लिए संकट उत्पन्न हो गया है।"],"ex":"ग्रीष्म में बर्फ पिघलने की अवधि लंबी होने से पूरे आर्कटिक खाद्यजाल पर संकट है, और ध्रुवीय भालू उसके शीर्ष पर हैं। नीचे का जाल कमजोर हुआ तो उनका बचे रहना भी खतरे में पड़ेगा।","w":["गलत: ग्रीष्म में पिघलने की अवधि लंबी हो रही है, छोटी नहीं।","गलत: परिच्छेद ध्रुवीय भालुओं को कहीं और ले जाने का सुझाव नहीं देता।","गलत: यह संबंध को उलट देता है: संकट पहले खाद्यजाल पर है, और भालू उस पर निर्भर हैं।","सही: ध्रुवीय भालू उसी खाद्यजाल के शीर्ष पर हैं जो छिन्न-भिन्न हो रहा है।"]},"y":"2017"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"The very first lesson that should be taught to us when we are old enough to understand it, is that complete freedom from the obligation to work is unnatural, and ought to be illegal, as we can escape our share of the burden of work only by throwing it on someone else's shoulders. Nature ordains that the human race shall perish of famine if it stops working. We cannot escape from this tyranny. The question we have to settle is how much leisure we can afford to allow ourselves.\"\nThe main idea of the passage is that","o":["it is essential for human beings to work","there should be a balance between work and leisure","working is a tyranny which we have to face","human's understanding of the nature of work is essential"],"a":0,"ex":"The author calls complete freedom from work unnatural, says it ought to be illegal, and points out that the human race would perish if it stopped working. The main idea is that people must work.\nOption (b) is close because the last line speaks of leisure. But that line only asks how much leisure we can afford after accepting the duty to work. The rest of the passage is about the need to work.","w":["Correct: the whole passage argues that no one can be free from the duty to work.","Wrong: leisure comes up only in the last line; a \"balance\" is not argued for.","Wrong: \"tyranny\" is used for nature's rule that we must work; it is not the main idea.","Wrong: understanding the nature of work is not the subject."],"id":"pyq-2017-csat-007","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"सबसे पहला पाठ, जो हमें तब पढ़ाया जाना चाहिए जब हम उसे समझने के लिए पर्याप्त बड़े हो चुके हों, यह है कि कार्य करने की बाध्यता से पूरी स्वतंत्रता अप्राकृतिक है, और इसे गैर-कानूनी होना चाहिए, क्योंकि हम कार्य-भार के अपने हिस्से से केवल तभी बच सकते हैं, जब हम इसे किसी दूसरे के कंधों पर डाल दें। प्रकृति ने यह विधान किया है कि मानव प्रजाति, यदि कार्य करना बंद कर दे, तो भुखमरी से नष्ट हो जाएगी। हम इस निरंकुशता से बच नहीं सकते हैं। हमें इस प्रश्न को सुलझाना पड़ेगा कि हम अपने-आपको कितना अवकाश देने में समर्थ हो सकते हैं।\"\nउपर्युक्त परिच्छेद का यह मुख्य विचार है कि","o":["मनुष्यों के लिए यह आवश्यक है कि वे काम करें","कार्य एवं अवकाश के मध्य संतुलन होना चाहिए","कार्य करना एक निरंकुशता है जिसका हमें सामना करना ही पड़ता है","मनुष्य के लिए कार्य की प्रकृति को समझना आवश्यक है"],"ex":"लेखक कार्य से पूरी स्वतंत्रता को अप्राकृतिक कहता है, उसे गैर-कानूनी मानने की बात करता है, और बताता है कि मानव प्रजाति काम बंद कर दे तो नष्ट हो जाएगी। मुख्य विचार यह है कि मनुष्यों को काम करना ही होगा।\nविकल्प (b) पास का है, क्योंकि आखिरी पंक्ति अवकाश की बात करती है। लेकिन वह पंक्ति केवल यह पूछती है कि काम की बाध्यता मान लेने के बाद हम कितना अवकाश ले सकते हैं। बाकी पूरा परिच्छेद काम की जरूरत के बारे में है।","w":["सही: पूरा परिच्छेद यही तर्क देता है कि काम की बाध्यता से कोई मुक्त नहीं हो सकता।","गलत: अवकाश की बात केवल आखिरी पंक्ति में आती है; \"संतुलन\" का तर्क नहीं दिया गया है।","गलत: \"निरंकुशता\" शब्द प्रकृति के इस नियम के लिए आया है कि हमें काम करना है; यह मुख्य विचार नहीं है।","गलत: कार्य की प्रकृति को समझना इस परिच्छेद का विषय नहीं है।"]},"y":"2017"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"We live in digital times. The digital is not just something we use strategically and specifically to do a few tasks. Our very perception of who we are, how we connect to the world around us, and the ways in which we define our domains of life, labour and language are hugely structured by the digital technologies. The digital is everywhere and, like air, invisible. We live within digital systems, we live with intimate gadgets, we interact through digital media, and the very presence and imagination of the digital has dramatically restructured our lives. The digital, far from being a tool, is a condition and context that defines the shapes and boundaries of our understanding of the self, the society, and the structure of governance.\"\nWhich among the following is the most logical and essential message conveyed by the above passage?","o":["All problems of governance can be solved by using digital technologies.","Speaking of digital technologies is speaking of our life and living.","Our creativity and imagination cannot be expressed without digital media.","Use of digital systems is imperative for the existence of mankind in future."],"a":1,"ex":"The passage says that the digital is not just a tool. It shapes who we are, how we connect, and our life, labour and language. So to speak of digital technologies is to speak of our life itself.","w":["Wrong: the passage mentions governance but does not say that all its problems can be solved.","Correct: the digital is called the condition and context of our lives.","Wrong: the passage does not say that creativity is impossible without digital media.","Wrong: the passage describes the present; it does not say that mankind cannot exist without digital systems."],"id":"pyq-2017-csat-043","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"हम डिजिटल काल में रहते हैं। डिजिटल सिर्फ ऐसी कोई चीज़ नहीं है जिसका उपयोग कार्यनीतिक रूप से और विशिष्ट तौर पर कुछ कार्यों को पूरा करने के लिए किया जाता है। हमारा यह प्रत्यक्ष-ज्ञान कि हम कौन हैं, और हमारे चारों ओर की दुनिया से हम किस प्रकार जुड़ते हैं, और वे तरीके जिनसे हम अपने जीवन, श्रम और भाषा के प्रभाव-क्षेत्रों को परिभाषित करते हैं, बड़े पैमाने पर डिजिटल प्रौद्योगिकियों द्वारा ही संरचित हैं। डिजिटल हर जगह विद्यमान है और हवा की तरह अदृश्य है। हम डिजिटल व्यवस्थाओं के अंदर रहते हैं, हम अन्तरंग गैजेटों (gadgets) के साथ जीते हैं, हमारी पारस्परिक क्रियाएँ डिजिटल माध्यमों के द्वारा होती हैं, और डिजिटल की मौजूदगी तथा उसकी कल्पना ने हमारे जीवन को प्रभावशाली ढंग से पुनर्संरचित कर दिया है। डिजिटल, सिर्फ एक उपकरण मात्र होने से अधिक, वह दशा और सन्दर्भ है जो हमारे आत्म-बोध, समाज-बोध और शासन संरचना बोध के आकार और सीमाओं को परिभाषित करता है।\"\nनिम्नलिखित में से कौन-सा सर्वाधिक तार्किक और सारभूत सन्देश है, जो उपर्युक्त परिच्छेद द्वारा व्यक्त किया गया है?","o":["डिजिटल प्रौद्योगिकियों का उपयोग कर शासन की सभी समस्याओं का समाधान किया जा सकता है।","डिजिटल प्रौद्योगिकियों की बात करना हमारे जीवन और जीवनचर्या की बात करना है।","हमारी रचनात्मकता और कल्पना को डिजिटल माध्यमों के बिना अभिव्यक्त नहीं किया जा सकता।","डिजिटल तंत्रों का उपयोग भविष्य में मानव के अस्तित्व के लिए अत्यावश्यक है।"],"ex":"परिच्छेद कहता है कि डिजिटल केवल एक उपकरण नहीं है। हम कौन हैं, दूसरों से कैसे जुड़ते हैं, और हमारा जीवन, श्रम और भाषा, सब पर इसकी छाप है। इसलिए डिजिटल प्रौद्योगिकियों की बात करना अपने जीवन की ही बात करना है।","w":["गलत: परिच्छेद में शासन का उल्लेख है, लेकिन यह नहीं कि उसकी सभी समस्याएँ हल हो सकती हैं।","सही: डिजिटल को हमारे जीवन की दशा और सन्दर्भ कहा गया है।","गलत: परिच्छेद यह नहीं कहता कि डिजिटल माध्यमों के बिना रचनात्मकता असंभव है।","गलत: परिच्छेद वर्तमान की बात करता है; यह नहीं कहता कि डिजिटल तंत्रों के बिना मानव का अस्तित्व संभव नहीं।"]},"y":"2017"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Monoculture carries great risks. A single disease or pest can wipe out swathes of the world's food production, an alarming prospect given that its growing and wealthier population will eat 70% more by 2050. The risks are magnified by the changing climate. As the planet warms and monsoon rains intensify, farmlands in Asia will flood. North America will suffer more intense droughts, and crop diseases will spread to new latitudes.\"\nWhich of the following is the most logical, rational and crucial message given by the passage?","o":["Preserving crop genetic diversity is an insurance against the effects of climate change.","Despite great risks, monoculture is the only way to ensure food security in the world.","More and more genetically modified crops only can save the world from impending shortages of food.","Asia and North America will be worst sufferers from climate change and the consequent shortage of food."],"a":0,"ex":"The passage says that monoculture carries great risks, as a single disease or pest can wipe out food crops, and that climate change magnifies these risks. The lesson is to keep crops genetically diverse, so that some survive.","w":["Correct: diversity protects against the risks the passage describes.","Wrong: the passage warns against monoculture.","Wrong: the passage does not mention genetically modified crops.","Wrong: these are examples of effects, not the message."],"id":"pyq-2018-csat-056","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"एकधान्य कृषि करने में बड़े जोखिम हैं। कोई एकमात्र रोग या पीड़क विश्वभर के खाद्य उत्पादन की कतारों का समूल नाश कर सकता है, एक भयप्रद सम्भावना यह है कि इसकी बढ़ती हुई और अपेक्षाकृत धनाढ्य जनसंख्या 2050 तक 70% और अधिक खाद्य का उपभोग करेगी। परिवर्तित होती जलवायु से ये जोखिम और अधिक बढ़ गए हैं। जैसे-जैसे ग्रह गर्म होगा और मानसून वर्षा में तीव्रता आएगी, एशिया की कृषिभूमियाँ बाढ़ग्रस्त हो जाएँगी। उत्तरी अमेरिका को अधिक गहन सूखे का सामना करना होगा और फसल के रोग नए परिमाणों तक विस्तारित हो जाएँगे।\"\nनिम्नलिखित में से कौन-सा सर्वाधिक तार्किक, तर्कसंगत और निर्णायक संदेश इस परिच्छेद द्वारा दिया गया है?","o":["फसल आनुवंशिक विविधता को सुरक्षित रखना जलवायु परिवर्तन के प्रभावों के विरुद्ध बीमा है।","बहुत अधिक जोखिम होने के बावजूद, विश्व में खाद्य सुरक्षा को सुनिश्चित करने का एकमात्र उपाय एकधान्य कृषि ही है।","अधिक से अधिक आनुवंशिक तौर पर रूपांतरित फसलें ही केवल सन्निकट खाद्य कमी से विश्व की रक्षा कर सकती हैं।","जलवायु परिवर्तन और तद्जनित खाद्य की कमी से एशिया और उत्तरी अमेरिका सबसे बुरी तरह आक्रांत होंगे।"],"ex":"परिच्छेद कहता है कि एकधान्य कृषि में बड़े जोखिम हैं, क्योंकि एक ही रोग या पीड़क खाद्य फसलों का नाश कर सकता है, और जलवायु परिवर्तन इन जोखिमों को बढ़ाता है। सीख यह है कि फसलों में आनुवंशिक विविधता रखी जाए, ताकि कुछ फसलें बच जाएँ।","w":["सही: विविधता उन जोखिमों से बचाती है जिनका परिच्छेद वर्णन करता है।","गलत: परिच्छेद एकधान्य कृषि के विरुद्ध चेतावनी देता है।","गलत: परिच्छेद में आनुवंशिक रूप से रूपांतरित फसलों का उल्लेख नहीं है।","गलत: ये प्रभावों के उदाहरण हैं, संदेश नहीं।"]},"y":"2018"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"The quest for cheap and plentiful meat has resulted in factory farms where more and more animals are squeezed into smaller lots in cruel and shocking conditions. Such practices have resulted in many of the world's health pandemics such as the avian flu. Worldwide, livestock are increasingly raised in cruel, cramped conditions, where animals spend their short lives under artificial light, pumped full of antibiotics and growth hormones, until the day they are slaughtered. Meat production is water-intensive. 15000 litres of water is needed for every kilogram of meat compared with 3400 litres for rice, 3300 litres for eggs and 255 litres for a kilogram of potatoes.\"\nWhat is the most rational and crucial message given by the passage?","o":["Mass production of meat through industrial farming is cheap and is suitable for providing protein nutrition to poor countries.","Meat-producing industry violates the laws against cruelty to animals.","Mass production of meat through industrial farming is undesirable and should be stopped immediately.","Environmental cost of meat production is unsustainable when it is produced through industrial farming."],"a":3,"ex":"The passage lists the costs of factory farms: health pandemics, cruel conditions, antibiotics and heavy use of water. A kilogram of meat needs 15000 litres of water, against 255 litres for potatoes. So producing meat this way costs the environment too much to go on.\nOption (c) is close, but the passage does not ask for an immediate stop.","w":["Wrong: the passage criticises such farming and does not mention protein for poor countries.","Wrong: the passage speaks of cruelty, not of breaking laws.","Wrong: \"stopped immediately\" goes beyond the passage.","Correct: the use of water and the health risks show an unsustainable cost."],"id":"pyq-2018-csat-078","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"सस्ते और प्रचुर मांस की तलाश के परिणामस्वरूप फैक्टरी फार्म बनाए गए हैं जहाँ अधिक से अधिक पशुओं को क्रूर और शोचनीय दशाओं में छोटी-छोटी ढेरियों में ठूँसा जाता है। इस प्रकार के प्रचलनों के परिणामस्वरूप विश्व की अनेक स्वास्थ्य संबंधी देशांतरगामी महामारियाँ उठ खड़ी हुई हैं, जैसे कि एवियन फ्लू। विश्वभर में पशुधन का पालन लगातार बढ़ती हुई क्रूर और तंग दशाओं में किया जा रहा है, जहाँ पशु अपना लघु जीवन कृत्रिम प्रकाश, प्रतिजैविकों और वृद्धि हॉर्मोनों के ठसाठस इस्तेमाल के बीच वध होने के दिन तक व्यतीत करते हैं। मांस उत्पादन जल की अत्यधिक खपत माँगता है। मांस के प्रत्येक किलोग्राम के लिए 15000 लीटर जल की आवश्यकता होती है जबकि 1 किलोग्राम धान के लिए 3400 लीटर, 1 किलोग्राम अंडों के लिए 3300 लीटर और 1 किलोग्राम आलू के लिए 255 लीटर जल की आवश्यकता होती है।\"\nइस परिच्छेद द्वारा दिया गया सर्वाधिक तर्कसंगत और निर्णायक संदेश कौन-सा है?","o":["औद्योगिक पशुपालन (इंडस्ट्रियल फार्मिंग) से बड़े पैमाने पर मांस का उत्पादन करना सस्ता होता है और यह गरीब देशों को प्रोटीन पोषण प्रदान करने के लिए उपयुक्त है।","मांस उत्पादन उद्योग पशुओं के प्रति क्रूरता के विरुद्ध कानूनों का उल्लंघन करता है।","औद्योगिक पशुपालन के द्वारा बड़े पैमाने पर मांस उत्पादन अवांछनीय है और इसको तुरंत रोक देना चाहिए।","मांस उत्पादन की पर्यावरणीय लागत अधारणीय होती है जब इसका उत्पादन औद्योगिक पशुपालन से किया जाता है।"],"ex":"परिच्छेद फैक्टरी फार्मों की कीमत गिनाता है: स्वास्थ्य संबंधी महामारियाँ, क्रूर दशाएँ, प्रतिजैविक और जल की भारी खपत। एक किलोग्राम मांस के लिए 15000 लीटर जल चाहिए, जबकि आलू के लिए 255 लीटर। इसलिए इस तरह मांस उत्पादन की पर्यावरणीय लागत लंबे समय तक नहीं चल सकती।\nविकल्प (c) निकट है, पर परिच्छेद तुरंत रोकने की माँग नहीं करता।","w":["गलत: परिच्छेद ऐसे पशुपालन की आलोचना करता है और गरीब देशों के लिए प्रोटीन का उल्लेख नहीं करता।","गलत: परिच्छेद क्रूरता की बात करता है, कानून तोड़ने की नहीं।","गलत: \"तुरंत रोक देना\" परिच्छेद से आगे जाता है।","सही: जल की खपत और स्वास्थ्य के जोखिम दिखाते हैं कि यह लागत अधारणीय है।"]},"y":"2018"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Political theorists no doubt have to take history of injustice, for example, untouchability, seriously. The concept of historical injustice takes note of a variety of historical wrongs that continue into the present in some form or the other and tend to resist repair. Two reasons might account for resistance to repair. One, not only are the roots of injustice buried deep in history, injustice itself constitutes economic structures of exploitation, ideologies of discrimination and modes of representation. Two, the category of historical injustice generally extends across a number of wrongs such as economic deprivation, social discrimination and lack of recognition. This category is complex, not only because of the overlap between a number of wrongs, but because one or the other wrong, generally discrimination, tends to acquire partial autonomy from others. This is borne out by the history of repair in India.\"\nWhat is the main idea that we can infer from the passage?","o":["Untouchability in India has not been taken seriously by political theorists.","Historical injustice is inevitable in any society and is always beyond repair.","Social discrimination and deprivation have their roots in bad economies.","It is difficult, if not impossible, to repair every manifestation of historical injustice."],"a":3,"ex":"The passage says that historical wrongs \"tend to resist repair\" and gives two reasons: they are built deep into society, and they are made of many wrongs that overlap. So repairing every form of them is very difficult.","w":["Wrong: the passage says theorists have to take untouchability seriously; it does not say they have failed to.","Wrong: \"inevitable\" and \"always beyond repair\" are too strong; the wrongs only tend to resist repair.","Wrong: deprivation and discrimination are listed as parts of the injustice, not as results of a bad economy.","Correct: both reasons in the passage explain why repair is so hard."],"id":"pyq-2019-csat-001","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"इसमें कोई संदेह नहीं कि राजनीतिक सिद्धांतकारों को अन्याय, जैसे कि अस्पृश्यता, के इतिहास को गंभीरता से लेना चाहिए। ऐतिहासिक अन्याय की अवधारणा में अनेक प्रकार के ऐतिहासिक अपकारों को विचार में लिया गया है, जो किसी न किसी रूप में वर्तमान में भी हो रहे हैं, और उनकी प्रवृत्ति ही ऐसी है कि उनमें सुधार न हो पाए। सुधार न होने देने के पीछे दो कारण कहे जा सकते हैं। एक तो यह, कि केवल इतना ही नहीं कि अन्याय की जड़ें इतिहास में गहरी जमी हुई हैं, बल्कि अन्याय स्वयं भी शोषण की आर्थिक संरचनाओं, भेदभाव की विचारधाराओं और प्रतिनिधित्व की रीतियों को संरचित करता है। दूसरा यह, कि ऐतिहासिक अन्याय की कोटि आम तौर पर बहुत से अपकारों, जैसे कि आर्थिक वंचन, सामाजिक भेदभाव और मान्यता के अभाव, के आर-पार फैली होती है। यह कोटि जटिल होती है, केवल इसलिए नहीं कि इसमें बहुत से अपकारों के बीच कोई स्पष्ट सीमा-रेखा नहीं होती, बल्कि इसलिए कि किसी न किसी अपकार की, आम तौर पर भेदभाव की, प्रवृत्ति दूसरे अपकारों से आंशिक रूप में स्वायत्तता हासिल कर लेने की होती है। यह भारत में सुधार के इतिहास से सिद्ध हुआ है।\"\nइस परिच्छेद से कौन-सा मुख्य विचार अनुगत होता है?","o":["भारत में अस्पृश्यता को राजनीतिक सिद्धांतकारों ने गंभीरता से नहीं लिया है।","ऐतिहासिक अन्याय किसी भी समाज में अपरिहार्य है और सुधार से सदैव परे है।","सामाजिक भेदभाव और वंचन की जड़ें दोषपूर्ण अर्थव्यवस्थाओं में हैं।","ऐतिहासिक अन्याय की प्रत्येक अभिव्यक्ति का सुधार करना, यदि असंभव नहीं, तो कठिन अवश्य है।"],"ex":"परिच्छेद कहता है कि ऐतिहासिक अपकारों की प्रवृत्ति ही ऐसी है कि उनमें सुधार न हो पाए, और इसके दो कारण देता है: वे समाज में गहरे जमे हैं, और वे आपस में मिले हुए कई अपकारों से बने हैं। इसलिए उनके हर रूप को सुधारना बहुत कठिन है।","w":["गलत: परिच्छेद कहता है कि सिद्धांतकारों को अस्पृश्यता को गंभीरता से लेना चाहिए; यह नहीं कहता कि उन्होंने नहीं लिया।","गलत: \"अपरिहार्य\" और \"सदैव परे\" बहुत कड़े शब्द हैं; इन अपकारों में केवल सुधार न होने की प्रवृत्ति बताई गई है।","गलत: वंचन और भेदभाव को अन्याय के हिस्से बताया गया है, दोषपूर्ण अर्थव्यवस्था का परिणाम नहीं।","सही: परिच्छेद के दोनों कारण बताते हैं कि सुधार इतना कठिन क्यों है।"]},"y":"2019"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"A majority of the TB infected in India are poor and lack sufficient nutrition, suitable housing and have little understanding of prevention. TB then devastates families, makes the poor poorer, particularly affects women and children, and leads to ostracisation and loss of employment. The truth is that even if TB does not kill them, hunger and poverty will. Another truth is that deep-seated stigma, lack of counselling, expensive treatment and lack of adequate support from providers and family, coupled with torturous side-effects demotivate patients to continue treatment — with disastrous health consequences.\"\nWhich one of the following is the most logical, rational and crucial message conveyed by the above passage?","o":["TB is not a curable disease in Indian circumstances.","Curing TB requires more than diagnosis and medical treatment.","Government's surveillance mechanism is deficient; and poor people have no access to treatment.","India will be free from diseases like TB only when its poverty alleviation programmes are effectively and successfully implemented."],"a":1,"ex":"The passage lists stigma, lack of counselling, cost, side-effects and weak support from providers and family as reasons why patients stop treatment. So a cure needs support beyond tests and medicines.","w":["Wrong: the passage explains why patients give up treatment; it does not say TB cannot be cured.","Correct: counselling, support and an end to stigma are needed along with medicines.","Wrong: surveillance is not mentioned, and patients do start treatment.","Wrong: poverty is one part of the problem; \"only when\" goes too far."],"id":"pyq-2019-csat-028","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"भारत में तपेदिक (TB) संक्रमित बहुसंख्य लोग निर्धन हैं और उनको पर्याप्त पोषण, उपयुक्त आवास का अभाव है और बचाव के बारे में उनकी समझ न के बराबर है। ऐसे में, तपेदिक परिवारों का सर्वनाश कर देता है, निर्धनों को और निर्धन बनाता है, खास तौर पर महिलाओं और बच्चों को ग्रस्त करता है, और उन्हें निर्वासन और रोज़गार की बर्बादी की ओर ले जाता है। सच्चाई यह है कि यदि तपेदिक उन्हें न भी मारे, तब भी भूख और ग़रीबी से वे मर जाएँगे। दूसरी सच्चाई यह है कि इसका गहरा बैठा हुआ लांछन, परामर्श का अभाव, महँगा उपचार और साधन-प्रदाताओं तथा परिवार से पर्याप्त संबल का अभाव, यंत्रणाकारी पार्श्व-प्रभावों के साथ मिल कर रोगी को उपचार जारी रखने में हतोत्साहित करते हैं — जिसके अनर्थकारी स्वास्थ्य-संबंधी परिणाम होते हैं।\"\nनिम्नलिखित में से कौन-सा एक, उपर्युक्त परिच्छेद द्वारा दिया गया सर्वाधिक तर्कसंगत, विवेकपूर्ण और निर्णायक संदेश है?","o":["भारतीय परिस्थितियों में तपेदिक साध्य रोग नहीं है।","तपेदिक को ठीक करने के लिए निदान और चिकित्सकीय उपचार से कहीं और अधिक की आवश्यकता होती है।","सरकार की निगरानी की क्रियाविधि त्रुटिपूर्ण है; और निर्धन लोगों की उपचार तक पहुँच नहीं है।","भारत तपेदिक जैसे रोगों से केवल तभी मुक्त होगा जब इसके निर्धनता उन्मूलन कार्यक्रम प्रभावकारिता और सफलता से कार्यान्वित किए जाएँ।"],"ex":"परिच्छेद लांछन, परामर्श का अभाव, ख़र्च, पार्श्व-प्रभाव और परिवार तथा साधन-प्रदाताओं के कम सहारे को रोगियों के उपचार छोड़ने के कारण बताता है। इसलिए ठीक होने के लिए जाँच और दवा से आगे भी सहारा चाहिए।","w":["गलत: परिच्छेद बताता है कि रोगी उपचार क्यों छोड़ते हैं; यह नहीं कहता कि तपेदिक ठीक नहीं हो सकता।","सही: दवाओं के साथ परामर्श, सहारा और लांछन का अंत भी चाहिए।","गलत: निगरानी का उल्लेख नहीं है, और रोगी उपचार शुरू तो करते हैं।","गलत: निर्धनता समस्या का एक भाग है; \"केवल तभी\" कहना ज़्यादती है।"]},"y":"2019"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"What stands in the way of the widespread and careful adoption of 'Genetic Modification (GM)' technology is an 'Intellectual Property Rights' regime that seeks to create private monopolies for such technologies. If GM technology is largely corporate driven, it seeks to maximize profits and that too in the short run. That is why corporations make major investments for herbicide-tolerant and pest-resistant crops. Such properties have only a short window, as soon enough, pests and weeds will evolve to overcome such resistance. This suits the corporations. The National Farmers Commission pointed out that priority must be given in genetic modification to the incorporation of genes that can help impart resistance to drought, salinity and other stresses.\"\nWhich one of the following is the most logical, rational and crucial message conveyed by the above passage?","o":["Public research institutions should take the lead in GM technology and prioritise the technology agenda.","Developing countries should raise this issue in WTO and ensure the abolition of Intellectual Property Rights.","Private corporations should not be allowed to do agribusiness in India, particularly the seed business.","Present Indian circumstances do not favour the cultivation of genetically modified crops."],"a":0,"ex":"Private companies choose crops that bring quick profit, while the country needs crops that can stand drought and salinity. So the work and its priorities should be led by public institutions, which do not depend on profit.","w":["Correct: public institutions can give priority to genes for drought and salinity.","Wrong: the passage criticises private monopolies, but it does not mention the WTO or ask to abolish these rights.","Wrong: the passage does not ask for private companies to be banned.","Wrong: the passage wants wide and careful adoption of the technology."],"id":"pyq-2019-csat-041","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"'आनुवंशिक रूपांतरण [जेनेटिक मॉडिफिकेशन (GM)]' प्रौद्योगिकी को व्यापक और सुविचारित रूप से अपनाने के मार्ग में जो गतिरोध है, वह है 'बौद्धिक संपदा अधिकार' की व्यवस्था, जो ऐसी प्रौद्योगिकियों के लिए ग़ैर-सरकारी एकाधिकार सृजित करना चाहती है। यदि GM प्रौद्योगिकी अधिकांशतः कंपनी चालित हो, तो यह लाभ को अधिकतम करना चाहती है और वह भी थोड़ी ही अवधि में। यही कारण है कि कंपनियाँ शाकनाशी-सहिष्णु और नाशक जीव-प्रतिरोधी फसलों के लिए बड़े निवेश करती हैं। ऐसे गुणधर्म थोड़े समय के लिए ही बने रह पाते हैं, क्योंकि काफी जल्दी ही नाशक जीव और खरपतवार विकसित होने लगेंगे और ऐसे प्रतिरोध पर काबू पा लेंगे। कंपनियों को यह अनुकूल ठहरता है। राष्ट्रीय किसान आयोग ने यह बात उठाई थी कि आनुवंशिक रूपांतरण में प्राथमिकता ऐसे जीन के समावेशन को दी जानी चाहिए जो सूखा, लवणता और अन्य कष्टकर प्रभावों के लिए प्रतिरोध प्रदान करने में सहायक हों।\"\nनिम्नलिखित में से कौन-सा एक, उपर्युक्त परिच्छेद द्वारा दिया गया सर्वाधिक तर्कसंगत, विवेकपूर्ण और निर्णायक संदेश है?","o":["लोक अनुसंधान संस्थाओं को GM प्रौद्योगिकी में अग्रणी होना चाहिए और इस प्रौद्योगिकी की प्राथमिकताओं को तय करना चाहिए।","विकासशील देशों को यह मुद्दा WTO में उठाना चाहिए और बौद्धिक संपदा अधिकारों का समापन सुनिश्चित करना चाहिए।","ग़ैर-सरकारी कंपनियों को भारत में कृषि व्यवसाय (ऐग्री-बिज़नेस) करने, खास कर बीज का व्यापार करने, की अनुमति नहीं होनी चाहिए।","वर्तमान भारतीय परिस्थितियाँ आनुवंशिकतः रूपांतरित फसलों की कृषि के पक्ष में नहीं हैं।"],"ex":"ग़ैर-सरकारी कंपनियाँ जल्दी लाभ देने वाली फसलें चुनती हैं, जबकि देश को सूखा और लवणता सहने वाली फसलें चाहिए। इसलिए यह काम और इसकी प्राथमिकताएँ लोक संस्थाओं के हाथ में होनी चाहिए, जो लाभ पर निर्भर नहीं हैं।","w":["सही: लोक संस्थाएँ सूखा और लवणता से जुड़े जीन को प्राथमिकता दे सकती हैं।","गलत: परिच्छेद ग़ैर-सरकारी एकाधिकार की आलोचना करता है, पर WTO का नाम नहीं लेता और न इन अधिकारों के समापन को कहता है।","गलत: परिच्छेद ग़ैर-सरकारी कंपनियों पर रोक की बात नहीं करता।","गलत: परिच्छेद इस प्रौद्योगिकी को व्यापक और सुविचारित रूप से अपनाना चाहता है।"]},"y":"2019"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Although most of the Genetically Modified (GM) crops cultivated now are genetically engineered for a single trait, in future, crops genetically engineered for more than one trait will be the norm. Thus, biotechnology's role in agriculture and the regulation of the same cannot be understood solely in the context of the current generation of GM crops. Instead, there is a need to take a comprehensive look, taking into account various aspects, including socio-economic impacts, so that the potential of the technology can be harnessed while minimizing negative impacts. Given the importance of biotechnology in developing varieties that can help in climate change mitigation and adaptation, not using biotechnology as a part of the climate change action plan cannot be an option. Domestic regulation of biotechnology cannot be viewed in isolation of trade policy and obligations under various international treaties and conventions.\"\nWhich one of the following statements best implies the crux of the passage?","o":["Precautionary principle is not given importance in current debate on developing GM crops.","Biotechnology is not currently used in climate change mitigation and adaptation mechanisms.","Biotechnology's role is not confined to the current priorities of developing GM crops.","The negative impacts of biotechnology are not properly understood."],"a":2,"ex":"The passage says that biotechnology and its regulation cannot be understood only through today's GM crops. Its role is wider: crops with many traits, climate change, trade policy and treaties.","w":["Wrong: the precautionary principle is not mentioned.","Wrong: the passage says it should be a part of the climate plan; it does not say that it is not used now.","Correct: it states the main point, that the role goes beyond the present GM crops.","Wrong: negative impacts are to be minimised, but the passage does not say that they are poorly understood."],"id":"pyq-2020-csat-006","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"यद्यपि आजकल उगायी जाने वाली अधिकतर आनुवंशिकतः रूपांतरित (जी० एम०) फसलें एकल लक्षण के लिए आनुवंशिकतः अभिरचित हैं, भविष्य में फसलों का एक से अधिक लक्षणों के लिए आनुवंशिकतः अभिरचित होना सामान्य मानक होगा। अतः कृषि में जैव प्रौद्योगिकी की भूमिका और उसके नियमन को, अकेले जी० एम० फसलों की वर्तमान पीढ़ी के प्रसंग में नहीं समझा जा सकता। बल्कि विभिन्न पहलुओं को जिनमें सामाजिक-आर्थिक प्रभाव सम्मिलित हैं, ध्यान में रखते हुए एक व्यापक अवलोकन की आवश्यकता है, ताकि नकारात्मक प्रभावों को न्यूनीकृत करते हुए प्रौद्योगिकी की क्षमता का उपयोग किया जा सके। उन किस्मों के विकास में, जो जलवायु परिवर्तन के प्रशमन और अनुकूलन में मददगार हैं, जैव प्रौद्योगिकी के महत्त्व के आलोक में, जलवायु परिवर्तन की कार्य-योजना के एक अंश के रूप में जैव प्रौद्योगिकी का उपयोग न करना, एक विकल्प नहीं हो सकता। जैव प्रौद्योगिकी के घरेलू नियमन को व्यापार नीति और विभिन्न अंतर्राष्ट्रीय संधियों तथा सम्मेलनों के अंतर्गत दायित्वों से अलग करके नहीं देखा जा सकता।\"\nनिम्नलिखित में से कौन-सा कथन परिच्छेद के मर्म को श्रेष्ठ रूप से अंतर्निहित करता है?","o":["जी० एम० फसलों के विकास पर वर्तमान विमर्श में सतर्कता सिद्धांत को महत्त्व नहीं दिया गया है।","वर्तमान में जलवायु परिवर्तन प्रशमन और अनुकूलन क्रियाविधियों में जैव प्रौद्योगिकी का उपयोग नहीं किया जाता है।","जैव प्रौद्योगिकी की भूमिका जी० एम० फसलों के विकास के लिए आज की प्राथमिकता तक सीमित नहीं है।","जैव प्रौद्योगिकी के नकारात्मक परिणाम ठीक ढंग से नहीं समझे गए हैं।"],"ex":"परिच्छेद कहता है कि जैव प्रौद्योगिकी और उसके नियमन को केवल आज की जी० एम० फसलों से नहीं समझा जा सकता। उसकी भूमिका कहीं बड़ी है: कई लक्षणों वाली फसलें, जलवायु परिवर्तन, व्यापार नीति और संधियाँ।","w":["गलत: सतर्कता सिद्धांत का उल्लेख नहीं है।","गलत: परिच्छेद कहता है कि इसे जलवायु योजना का हिस्सा होना चाहिए; वह यह नहीं कहता कि अभी इसका उपयोग नहीं होता।","सही: यह मुख्य बात कहता है कि भूमिका आज की जी० एम० फसलों से आगे जाती है।","गलत: नकारात्मक प्रभाव घटाने की बात है, पर यह नहीं कहा गया कि उन्हें ठीक से समझा नहीं गया।"]},"y":"2020"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"In India, agriculture still engages about half of its workforce, and about 85 per cent of its farms are small and marginal. Compared to China and Vietnam, which have experienced fast structural and rural transformation, India's story is of slow transformation. As a result, poverty reduction in India was at a much slower pace during 1988-2014, compared to China and Vietnam. India's poverty reduction was slow during 1988-2005, but during 2005-2012, it accelerated dramatically—almost three times faster than during the earlier period. What did India do during this period? Research reveals that the relative price scenario changed significantly (by more than 50%) in favour of agriculture in the wake of rising global prices. This boosted private investments in agriculture by more than 50%. As a result, agri-GDP growth touched 4.1% during 2007-2012 as against 2.4% during 2002-2007. The net surplus of agri-trade touched $25 billion in 2013-2014; real farm wages rose by 7% per annum. All this led to unprecedented fall in poverty.\"\nWhich one of the following statements best reflects the critical message of the passage?","o":["India should create large-scale off-farm rural employment to reduce poverty in the near future.","India should create a large number of farmer producer companies.","Private investment in agriculture should be given priority over public investment.","Inclusive agricultural growth is key to reduce poverty in the near future."],"a":3,"ex":"Half the workforce is in agriculture and most farms are small. When agriculture grew faster and farm wages rose, poverty fell at a record pace. So growth in agriculture that reaches all is the key to reducing poverty.","w":["Wrong: off-farm employment is not discussed.","Wrong: farmer producer companies are not mentioned.","Wrong: private investment rose, but it is not compared with public investment.","Correct: it links faster farm growth with the fall in poverty, as the passage does."],"id":"pyq-2020-csat-027","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"भारत में, अभी भी लगभग पचास प्रतिशत कामगार कृषि में विनियोजित हैं, तथा लगभग 85 प्रतिशत खेत छोटे और सीमांत हैं। चीन और वियतनाम की तुलना में, जहाँ तेज़ गति से संरचनात्मक और ग्रामीण परिवर्तन हुए, भारत की कहानी धीमे परिवर्तन की है। परिणामस्वरूप भारत में गरीबी-ह्रास, चीन और वियतनाम की तुलना में, 1988–2014 के बीच बहुत धीमी गति का था। भारत का गरीबी-ह्रास 1988–2005 के बीच धीमा था, परंतु 2005–2012 के दौरान यह नाटकीय गति से बढ़ा—पूर्व के काल की तुलना में तीन गुना तेज़ गति से। इस काल में भारत ने क्या किया? शोध से पता चलता है कि सापेक्ष कीमतों का दृश्यलेख, बढ़ती वैश्विक कीमतों के परिणामस्वरूप, कृषि के पक्ष में महत्त्वपूर्ण ढंग से परिवर्तित हुआ है (50% से भी अधिक)। इससे कृषि में निजी निवेश 50% से भी अधिक बढ़ा। परिणामस्वरूप, कृषि-जी० डी० पी० की वृद्धि ने 2002–2007 के 2.4% के मुकाबले 2007–2012 में 4.1% के स्तर को छुआ। कृषि-व्यापार के निवल अधिशेष ने 2013–2014 में $25 बिलियन के स्तर को छुआ; वास्तविक कृषि मज़दूरी 7% प्रति वर्ष की दर से बढ़ी। इन सबके कारण गरीबी में अभूतपूर्व गिरावट आई।\"\nनिम्नलिखित में से कौन-सा कथन परिच्छेद के क्रांतिक संदेश का सर्वोत्तम प्रेषण करता है?","o":["निकट भविष्य में भारत की गरीबी कम करने के लिए बड़े पैमाने पर कृषीतर ग्रामीण रोज़गार सृजित करना चाहिए।","भारत को बड़े पैमाने पर कृषक उत्पाद कंपनियाँ सृजित करनी चाहिए।","कृषि में लोक निवेश की तुलना में निजी निवेश को प्राथमिकता देनी चाहिए।","निकट भविष्य में गरीबी कम करने के लिए समावेशी कृषि विकास मुख्य समाधान है।"],"ex":"आधे कामगार कृषि में हैं और अधिकतर खेत छोटे हैं। जब कृषि तेज़ी से बढ़ी और खेत की मज़दूरी बढ़ी, तब गरीबी में अभूतपूर्व गिरावट आई। इसलिए सब तक पहुँचने वाला कृषि विकास गरीबी घटाने की कुंजी है।","w":["गलत: कृषि से बाहर के रोज़गार की चर्चा नहीं है।","गलत: कृषक उत्पाद कंपनियों का उल्लेख नहीं है।","गलत: निजी निवेश बढ़ा, पर उसकी तुलना लोक निवेश से नहीं की गई।","सही: यह तेज़ कृषि वृद्धि को गरीबी में आई गिरावट से जोड़ता है, जैसा परिच्छेद करता है।"]},"y":"2020"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Spanish ships in the late 16th century first brought the potato tuber from South America to Europe whereby in the early 19th century, it had become a reliable backup to cereal crops, particularly in the cold, rain-soaked soils of Ireland. The Irish were soon almost wholly dependent on the potato as their staple food. And they were planting primarily one prodigious variety, the 'Lumper' potato, whose genetic frailty would be cruelly exposed by the fungus 'Phytophthora infestans'. In 1845, spores of the deadly fungus began spreading across the country, destroying nearly all the Lumpers in its path. The resulting famine killed or displaced millions.\"\nWhich one of the following statements best reflects the critical message of the passage?","o":["For introducing any foreign plant into a country, the soil and climate conditions of that country should be suitable.","As a staple food of a country, tuber crops like potato cannot replace cereal crops.","Some of the fungal infections of plants cannot be prevented or stopped from spreading across large areas.","Relying on a homogeneous food source is not desirable."],"a":3,"ex":"Ireland depended almost wholly on one crop, and mainly on one variety of it. A single fungus destroyed that variety and brought famine. The lesson is not to depend on one uniform source of food.","w":["Wrong: the potato grew well in Ireland; soil and climate were not the problem.","Wrong: the potato did become the staple food; the trouble came from depending on one variety.","Wrong: the passage describes one outbreak and does not say that such diseases cannot be stopped.","Correct: dependence on one weak variety turned a plant disease into a famine."],"id":"pyq-2020-csat-041","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"स्पैनिश जहाज 16वीं शताब्दी के उत्तरार्ध में पहली बार दक्षिण अमेरिका से आलू कंद यूरोप लाए, जिससे कि प्रारंभिक 19वीं शताब्दी में यह विशेषकर ठंडे आयरलैंड की वर्षा से तर भूमि में धान्य फसलों का विश्वसनीय पूर्तिकर हो गया। आयरलैंड-वासी शीघ्र ही लगभग पूर्णतः प्रधान खाद्य के रूप में आलू पर निर्भर हो गए। और वे मुख्य रूप से उसकी एक बृहदाकार किस्म, 'लम्पर' आलू को उगाने लगे, जिसकी आनुवंशिक भंगुरता को एक कवक 'फाइटोफ्थोरा इन्फेस्टेन्स (Phytophthora infestans)' ने आने वाले समय में निर्ममता से अनावृत कर दिया। 1845 में इस घातक कवक के बीजाणुओं ने समूचे देश में फैलना आरम्भ कर दिया और अपने पथ में आने वाले लगभग सभी लम्परों को नष्ट कर दिया। इसके परिणामस्वरूप हुए अकाल ने कई मिलियन लोगों को मार दिया या विस्थापित किया।\"\nनिम्नलिखित में से कौन-सा कथन परिच्छेद के क्रांतिक संदेश का सर्वोत्तम प्रेषण करता है?","o":["किसी विदेशी पादप को किसी देश में समाविष्ट करने के लिए उस देश की भूमि और जलवायु दशाएँ उपयुक्त होनी चाहिए।","किसी देश के प्रधान खाद्य के रूप में आलू जैसी कंद वाली फसलें, धान्य फसलों का स्थान नहीं ले सकतीं।","पादपों के कुछ कवक संक्रमणों को बड़े क्षेत्रों में फैलने से बाधित किया या रोका नहीं जा सकता।","किसी समांगी खाद्य स्रोत पर निर्भर होना वांछनीय नहीं है।"],"ex":"आयरलैंड लगभग पूरी तरह एक ही फसल पर, और मुख्य रूप से उसकी एक ही किस्म पर निर्भर था। एक कवक ने उस किस्म को नष्ट कर दिया और अकाल आ गया। सीख यह है कि भोजन के एक ही तरह के स्रोत पर निर्भर न रहें।","w":["गलत: आलू आयरलैंड में अच्छा उगा; भूमि और जलवायु समस्या नहीं थी।","गलत: आलू प्रधान खाद्य बन ही गया था; परेशानी एक किस्म पर निर्भरता से आई।","गलत: परिच्छेद एक प्रकोप का वर्णन करता है, यह नहीं कहता कि ऐसे रोग रोके नहीं जा सकते।","सही: एक कमज़ोर किस्म पर निर्भरता ने पौधे के रोग को अकाल बना दिया।"]},"y":"2020"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Computers increasingly deal not just with abstract data like credit card details and databases, but also with the real world of physical objects and vulnerable human bodies. A modern car is a computer on wheels; an aeroplane is a computer on wings. The arrival of the 'Internet of Things' will see computers baked into everything from road signs and MRI scanners to prosthetics and insulin pumps. There is little evidence that these gadgets will be any more trustworthy than their desktop counterparts. Hackers have already proved that they can take remote control of internet connected cars and pacemakers.\"\nWhich one of the following statements best reflects the most critical inference that can be made from the passage given above?","o":["Computers are not completely safe.","Companies producing the software do not take cyber security seriously.","Stringent data security laws are needed.","The present trend of communication technologies will affect our lives in future."],"a":0,"ex":"The passage says computers are entering cars, pacemakers and homes, that they are no more trustworthy than desktops, and that hackers have already taken control of some. The inference is that computers are not fully safe.","w":["Correct: it follows from the lack of trust and the proven hacking.","Wrong: software companies are not mentioned.","Wrong: laws are not mentioned; this is a suggestion, not an inference.","Wrong: this is too general and misses the point about safety."],"id":"pyq-2021-csat-013","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"न केवल क्रेडिट कार्ड के विवरण और डाटाबेस जैसे अमूर्त डाटा के साथ कंप्यूटरों का संबंध उत्तरोत्तर बढ़ता जा रहा है, बल्कि भौतिक वस्तुओं की वास्तविक दुनिया और संवेदनशील मानव शरीर के साथ भी यह संबंध बढ़ रहा है। एक आधुनिक कार, पहियों पर एक कंप्यूटर है; एक विमान, पंखों पर एक कंप्यूटर है। 'इंटरनेट ऑफ थिंग्स' के आगमन से सड़क चिह्नों और एम.आर.आई. स्कैनरों से लेकर कृत्रिम अंगों (प्रॉस्थैटिक्स) और इंसुलिन पंपों तक प्रत्येक वस्तु में कंप्यूटर शामिल हो जाएगा। इस बात का प्रमाण नगण्य है कि ये उपकरण (गैजेट), इनके डेस्कटॉप समकक्षों की तुलना में अधिक विश्वासयोग्य होंगे। हैकर पहले ही यह प्रमाणित कर चुके हैं कि वे इंटरनेट से जुड़ी कारों और पेसमेकरों का दूरस्थ नियंत्रण (रिमोट कंट्रोल) कर सकते हैं।\"\nउपर्युक्त परिच्छेद के आधार पर प्रतिपादित, निम्नलिखित में से कौन-सा कथन सर्वाधिक निर्णायक निष्कर्ष को सर्वोत्तम रूप से दर्शाता है?","o":["कंप्यूटर पूरी तरह सुरक्षित नहीं हैं।","सॉफ्टवेयर बनाने वाली कंपनियाँ साइबर सुरक्षा को गंभीरता से नहीं लेती हैं।","डाटा सुरक्षा संबंधी कठोर नियमों की आवश्यकता है।","संचार प्रौद्योगिकी की वर्तमान प्रवृत्ति, भविष्य में हमारे जीवन को प्रभावित करेगी।"],"ex":"परिच्छेद कहता है कि कंप्यूटर कारों, पेसमेकरों और रोज़ की वस्तुओं में आ रहे हैं, वे डेस्कटॉप से अधिक भरोसेमंद नहीं हैं, और हैकर कुछ पर नियंत्रण कर भी चुके हैं। निष्कर्ष यह है कि कंप्यूटर पूरी तरह सुरक्षित नहीं हैं।","w":["सही: यह भरोसे की कमी और हैकिंग के प्रमाण से निकलता है।","गलत: सॉफ्टवेयर कंपनियों का उल्लेख नहीं है।","गलत: नियमों का उल्लेख नहीं है; यह सुझाव है, निष्कर्ष नहीं।","गलत: यह बहुत सामान्य बात है और सुरक्षा वाला मुद्दा छोड़ देती है।"]},"y":"2021"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"India faces a challenging immediate future in energy and climate policy-making. The problems are multiple: sputtering fossil fuel production capabilities; limited access to electricity and modern cooking fuel for the poorest; rising fuel imports in an unstable global energy context; continued electricity pricing and governance challenges leading to its costly deficits or surplus supply; and not least, growing environmental contestation around land, water and air. But all is not bleak: growing energy efficiency programmes; integrated urbanisation and transport policy discussions; inroads to enhancing energy access and security; and bold renewable energy initiatives, even if not fully conceptualised, suggest the promise of transformation.\"\nWhich one of the following statements best reflects the critical message conveyed by the passage given above?","o":["India's energy decision-making process is ever more complex and interconnected.","India's energy and climate policy is heavily tuned to sustainable development goals.","India's energy and climate actions are not compatible with its broader social, economic and environmental goals.","India's energy decision-making process is straightforward supply-oriented and ignores the demand side."],"a":0,"ex":"The passage lists many problems at once: fuel production, access for the poor, imports, pricing and the environment. It then lists efforts in efficiency, transport, cities and renewables. The message is that energy decisions are complex and tied to one another.","w":["Correct: it covers both the many problems and the many linked efforts.","Wrong: sustainable development goals are not mentioned.","Wrong: the passage sees \"the promise of transformation\", so it does not call the actions incompatible.","Wrong: efficiency programmes work on demand, so demand is not ignored."],"id":"pyq-2021-csat-021","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"ऊर्जा और जलवायु संबंधी नीति-निर्माण के क्षेत्र में भारत चुनौतीपूर्ण आसन्न भविष्य का सामना कर रहा है। समस्याएँ कई हैं: जीवाश्मी ईंधन की उत्पादन क्षमताओं में अस्थिरता; सबसे ग़रीब लोगों के लिए बिजली और खाना पकाने के आधुनिक ईंधन की सीमित पहुँच; अस्थिर वैश्विक ऊर्जा के संदर्भ में ईंधन के आयात में वृद्धि; बिजली के निरंतर मूल्य निर्धारण और शासन की चुनौतियों के फलस्वरूप बिजली की अत्यधिक कमी अथवा अतिरिक्त आपूर्ति; केवल यही नहीं, भूमि, जल तथा वायु पर बढ़ता हुआ पर्यावरणीय विवाद। किंतु यह सब इतना निराशाजनक भी नहीं है: बढ़ते हुए ऊर्जा दक्षता कार्यक्रम; एकीकृत शहरीकरण और परिवहन नीति पर चर्चा; ऊर्जा तक पहुँच और ऊर्जा सुरक्षा बढ़ाने के लिए ठोस प्रयास; और नवीकरणीय ऊर्जा हेतु साहसिक पहल, भले ही इनकी पूरी संकल्पना तैयार नहीं है, तथापि ये परिवर्तन की आशा की ओर संकेत करते हैं।\"\nनिम्नलिखित में से कौन-सा कथन उपर्युक्त परिच्छेद का सर्वाधिक निर्णायक संदेश प्रस्तुत करता है?","o":["भारत के ऊर्जा निर्णयन की प्रक्रिया सदैव जटिल और अंतःसंबंधित है।","भारत की ऊर्जा और जलवायु नीति संधारणीय विकास के लक्ष्यों के लिए अत्यधिक सुसंगत है।","भारत की ऊर्जा और जलवायु संबंधी कार्रवाई, इसके व्यापक सामाजिक, आर्थिक और पर्यावरणीय लक्ष्यों के लिए अनुकूल नहीं हैं।","भारत के ऊर्जा निर्णयन की प्रक्रिया सीधे तौर पर आपूर्ति-उन्मुख है और माँग पक्ष की उपेक्षा करती है।"],"ex":"परिच्छेद एक साथ कई समस्याएँ गिनाता है: ईंधन उत्पादन, ग़रीबों तक पहुँच, आयात, मूल्य निर्धारण और पर्यावरण। फिर दक्षता, परिवहन, शहर और नवीकरणीय ऊर्जा के प्रयास बताता है। संदेश यह है कि ऊर्जा के निर्णय जटिल हैं और एक-दूसरे से जुड़े हैं।","w":["सही: इसमें कई समस्याएँ और उनसे जुड़े कई प्रयास, दोनों आ जाते हैं।","गलत: संधारणीय विकास लक्ष्यों का उल्लेख नहीं है।","गलत: परिच्छेद \"परिवर्तन की आशा\" देखता है, इसलिए वह कार्रवाई को प्रतिकूल नहीं कहता।","गलत: दक्षता कार्यक्रम माँग पर काम करते हैं, इसलिए माँग की उपेक्षा नहीं है।"]},"y":"2021"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Aristocratic government ruins itself by limiting too narrowly the circle within which power is confined; oligarchic government ruins itself by the incautious scramble for immediate wealth. But even democracy ruins itself by excess of democracy. Its basic principle is the equal right of all to hold office and determine public policy. This is, at first glance, a delightful arrangement; it becomes disastrous because the people are not properly equipped by education to select the best rulers and the wisest courses. The people have no understanding and only repeat what their rulers are pleased to tell them. Such a democracy is tyranny or autocracy. — Plato\"\nWhich one of the following statements best reflects the crux of the passage given above?","o":["Human societies experiment with different forms of governments.","Any form of government tends to deteriorate by excess of its basic principle.","Education of all citizens ensures a perfect, functional and sustainable democracy.","Having a government is a necessary evil because tyranny is inherent in any form of government."],"a":1,"ex":"Aristocracy is ruined by keeping power in too narrow a circle, oligarchy by rushing after wealth, and democracy by too much democracy. The common thread is that each form fails through an excess of its own principle.","w":["Wrong: the passage explains how forms of government fail, not how societies try them out.","Correct: it covers all three examples.","Wrong: the passage says lack of education is a problem; it does not promise a perfect democracy.","Wrong: the passage does not call government a necessary evil."],"id":"pyq-2021-csat-034","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"अभिजातीय शासन स्वयं को उस दायरे में अत्यधिक रूप से सीमाबद्ध करके विनष्ट कर लेता है, जिस दायरे में सत्ता सीमित होती है; अल्पतंत्रीय शासन तात्कालिक धन प्राप्ति के लिए असावधानीपूर्वक संघर्ष कर स्वयं को विनष्ट करता है। यहाँ तक कि, लोकतंत्र के अतिरेक से लोकतंत्र भी स्वयं को विनष्ट करता है। इसका मूलभूत सिद्धांत यह है कि पद धारण करने और लोक नीति निर्धारण करने का सबको समान अधिकार है। प्रथम दृष्टि में, यह एक सुखद व्यवस्था है; किंतु यह विनाशकारी बन जाता है, क्योंकि लोग समुचित रूप से शिक्षित नहीं होते हैं कि वे उत्तम शासकों और सर्वाधिक विवेकपूर्ण मार्ग का चयन कर सकें। लोगों में समझ नहीं होती है और वे केवल वही दोहराते हैं जो उनके शासक उन्हें कहना पसंद करते हैं। ऐसा लोकतंत्र, निरंकुश शासन या स्वेच्छाचारी शासन होता है। — प्लेटो\"\nनिम्नलिखित में से कौन-सा कथन उपर्युक्त परिच्छेद के मर्म को सर्वोत्तम रूप से दर्शाता है?","o":["मानव समाज शासन के भिन्न-भिन्न रूपों के साथ प्रयोग करते हैं।","अपने मूलभूत सिद्धांत के अतिरेक के कारण शासन के किसी भी रूप का अपकर्ष हो जाता है।","सभी नागरिकों की शिक्षा ही पूर्ण, कार्यात्मक और धारणीय लोकतंत्र को सुनिश्चित करती है।","शासन का अस्तित्व एक अपरिहार्य बुराई है, क्योंकि शासन के सभी रूपों में निरंकुशता अंतर्निहित होती है।"],"ex":"अभिजाततंत्र सत्ता को बहुत छोटे दायरे में रखने से, अल्पतंत्र धन के पीछे भागने से और लोकतंत्र बहुत अधिक लोकतंत्र से नष्ट होता है। साझी बात यह है कि हर रूप अपने ही सिद्धांत के अतिरेक से बिगड़ता है।","w":["गलत: परिच्छेद बताता है कि शासन के रूप कैसे बिगड़ते हैं, यह नहीं कि समाज उन्हें कैसे आज़माते हैं।","सही: इसमें तीनों उदाहरण आ जाते हैं।","गलत: परिच्छेद शिक्षा की कमी को समस्या बताता है; वह पूर्ण लोकतंत्र का वादा नहीं करता।","गलत: परिच्छेद शासन को अपरिहार्य बुराई नहीं कहता।"]},"y":"2021"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"Nothing can exist in a natural state which can be called good or bad by common assent, since every man who is in a natural state consults only his own advantage, and determines what is good or bad according to his own fancy and insofar as he has regard for his own advantage alone, and holds himself responsible to no one save himself by any law; and therefore sin cannot be conceived in a natural state, but only in a civil state, which is decreed by common consent what is good or bad, and each one holds himself responsible to the state.\"\nWhich one of the following statements best reflects the central idea of the passage given above?","o":["The conceptions of what is right or wrong exist due to the formation of a state.","Unless a ruling authority decides as to what is right or wrong, no man would be morally right.","Man is inherently immoral and selfish in a natural state.","The idea of what is right or wrong is necessary for the survival of human species."],"a":0,"ex":"In a natural state each person judges good and bad by personal advantage. Only in a civil state is good or bad settled \"by common consent\". So ideas of right and wrong come with the forming of a state.","w":["Correct: it states the main contrast of the passage.","Wrong: the passage speaks of common consent, not of a ruler's decision.","Wrong: in a natural state there is no common idea of good or bad, so nobody can be called immoral.","Wrong: survival of the species is not discussed."],"id":"pyq-2021-csat-041","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"नैसर्गिक राज्य में ऐसा कुछ भी विद्यमान नहीं हो सकता, जिसे सामान्य सहमति से अच्छा या बुरा कहा जा सके, क्योंकि प्रत्येक व्यक्ति जो नैसर्गिक राज्य में रहता है, वह केवल अपने ही लाभ का ध्यान रखता है, और अपनी पसंद के अनुसार तथा जहाँ तक कि उसके अपने लाभ का संबंध है, अच्छे या बुरे का निर्णय करता है, और स्वयं को किसी भी विधि (लॉ) के अंतर्गत अपने सिवा अन्य किसी के प्रति उत्तरदायी नहीं मानता है; और इसलिए, नैसर्गिक राज्य में अपराध की कल्पना नहीं की जा सकती, केवल सिविल राज्य में ही ऐसा संभव है, जहाँ सामान्य सहमति से अच्छे या बुरे का निर्णय किया जाता है, और प्रत्येक व्यक्ति स्वयं को राज्य के प्रति उत्तरदायी मानता है।\"\nनिम्नलिखित में से कौन-सा कथन उपर्युक्त परिच्छेद के मूल विचार को सर्वोत्तम रूप से दर्शाता है?","o":["क्या सही या ग़लत है — ये अवधारणाएँ राज्य के निर्माण के कारण अस्तित्व में हैं।","क्या सही या ग़लत है — इस बारे में जब तक कोई शासक प्राधिकारी निर्णय नहीं लेता, कोई भी व्यक्ति नैतिक रूप से सही नहीं हो सकता।","नैसर्गिक राज्य में व्यक्ति स्वाभाविक रूप से अनैतिक और स्वार्थी होता है।","क्या सही या ग़लत है — यह विचार मानव जाति की उत्तरजीविता के लिए आवश्यक है।"],"ex":"नैसर्गिक राज्य में हर व्यक्ति अपने लाभ से अच्छे-बुरे का निर्णय करता है। केवल सिविल राज्य में अच्छा या बुरा \"सामान्य सहमति से\" तय होता है। इसलिए सही और ग़लत के विचार राज्य बनने के साथ आते हैं।","w":["सही: यह परिच्छेद का मुख्य अंतर बताता है।","गलत: परिच्छेद सामान्य सहमति की बात करता है, शासक के निर्णय की नहीं।","गलत: नैसर्गिक राज्य में अच्छे-बुरे का कोई साझा विचार ही नहीं है, इसलिए किसी को अनैतिक नहीं कहा जा सकता।","गलत: मानव जाति की उत्तरजीविता की चर्चा नहीं है।"]},"y":"2021"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"The best universities like Harvard and MIT, despite having the luxury of having some truly excellent teachers on their payroll, are increasingly embracing the 'flipped classroom' format, where students listen to video lectures at home, and spend class time applying their knowledge, solving problems, discussing examples, etc. Professors guide that discussion and fill in wherever necessary, explaining those bits that seem to be eluding the students and throwing in advanced ideas that happen to be topical. These universities have made their video lectures available free for anyone in the world. They are also encouraging colleges and universities all over the world to integrate these online courses into their own pedagogy, picking the pieces that are appropriate for their needs and building a package around them.\"\nWhich one of the following statements best reflects the central idea of the passage given above?","o":["Efficacy of universities would be better in online mode of conducting classroom tuition as compared to conventional method.","Availability of higher education can be made easier and cheaper without diluting the content.","We need not invest much in infrastructure related to higher education and yet develop better human and social capital.","Private sector institutions in higher education as well as coaching institutes can take advantage of this opportunity and thrive well."],"a":1,"ex":"Lectures by excellent teachers are free for anyone in the world, and other colleges are encouraged to build them into their own courses. So good higher education can reach more people at low cost without losing quality.","w":["Wrong: the format joins online lectures with class discussion; it does not replace the classroom.","Correct: free lectures by top teachers mean wide reach, low cost and full content.","Wrong: spending on infrastructure is not discussed.","Wrong: private institutions and coaching institutes are not mentioned."],"id":"pyq-2021-csat-051","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"हार्वर्ड और एम.आई.टी. जैसे सर्वोत्तम विश्वविद्यालय, उनके वेतन-पत्रक (पे-रोल) पर वास्तव में कुछ उत्कृष्ट अध्यापकों की सुविधा होने के बावजूद, 'फ्लिप कक्षा' (Flipped classroom) प्रारूप को तेज़ी से अपना रहे हैं, जहाँ विद्यार्थी घर बैठे वीडियो व्याख्यान सुनते हैं, और कक्षा के समय में अपने ज्ञान का अनुप्रयोग, समस्याओं का समाधान, उदाहरणों पर चर्चा, इत्यादि करते हैं। प्रोफेसर उस चर्चा को संचालित करते हैं और आवश्यकतानुसार अपने विचार देते हैं, उन अंशों को स्पष्ट करते हैं, जो विद्यार्थियों को अस्पष्ट प्रतीत होते हैं और उन्हें ऐसे उन्नत विचारों से अवगत कराते हैं जो प्रासंगिक हों। इन विश्वविद्यालयों ने अपने वीडियो व्याख्यानों को पूरे विश्व में सबके लिए निःशुल्क उपलब्ध किया है। वे संपूर्ण विश्व के महाविद्यालयों और विश्वविद्यालयों को इन ऑनलाइन पाठ्यक्रमों को एकीकृत करके अपने अध्यापन में शामिल करने, अपनी आवश्यकताओं के अनुरूप उपयुक्त खंडों को लेकर उसके आधार पर पैकेज तैयार करने के लिए भी प्रोत्साहित कर रहे हैं।\"\nनिम्नलिखित में से कौन-सा कथन उपर्युक्त परिच्छेद के केंद्रीय विचार को सर्वोत्तम रूप से दर्शाता है?","o":["पारंपरिक पद्धति की तुलना में कक्षा शिक्षण संचालित करने की ऑनलाइन पद्धति से विश्वविद्यालयों की क्षमता बेहतर होगी।","विषय-वस्तु में कोई कमी किए बिना उच्चतर शिक्षा सहजता से और कम व्यय में उपलब्ध कराई जा सकेगी।","हमें उच्चतर शिक्षा से संबंधित आधारिक संरचना में अधिक निवेश करने की आवश्यकता नहीं है और तब भी, हम बेहतर मानवीय और सामाजिक पूँजी विकसित कर सकते हैं।","उच्चतर शिक्षा में निजी क्षेत्र के संस्थानों के साथ-साथ कोचिंग संस्थान इस अवसर का लाभ ले सकते हैं और फल-फूल सकते हैं।"],"ex":"उत्कृष्ट अध्यापकों के व्याख्यान पूरे विश्व में निःशुल्क हैं, और दूसरे महाविद्यालयों को उन्हें अपने पाठ्यक्रम में जोड़ने के लिए प्रोत्साहित किया जा रहा है। इसलिए अच्छी उच्चतर शिक्षा गुणवत्ता घटाए बिना कम खर्च में अधिक लोगों तक पहुँच सकती है।","w":["गलत: यह प्रारूप ऑनलाइन व्याख्यान को कक्षा की चर्चा से जोड़ता है; कक्षा की जगह नहीं लेता।","सही: शीर्ष अध्यापकों के निःशुल्क व्याख्यान का अर्थ है बड़ी पहुँच, कम खर्च और पूरी विषय-वस्तु।","गलत: आधारिक संरचना पर खर्च की चर्चा नहीं है।","गलत: निजी और कोचिंग संस्थानों का उल्लेख नहीं है।"]},"y":"2021"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"In simple matters like shoe-making, we think only a specially trained person will serve our purpose, but in politics, we presume that everyone who knows how to get votes knows how to administer a State. When we are ill, we call for a trained physician, whose degree is a guarantee of specific preparation and technical competence—we do not ask for the handsomest physician, or the most eloquent one: well then, when the whole State is ill should we not look for the service and guidance of the wisest and the best?\"\nWhich one of the following statements best reflects the message of the author of the passage?","o":["We assume that in a democracy, any politician is qualified to administer a State.","Politicians should be selected from those trained in administration.","We need to devise a method of barring incompetence from public office.","As voters select their administrators, the eligibility of politicians to administer a State cannot be questioned."],"a":2,"ex":"The author compares shoe-making and medicine, where we insist on ability, with politics, where we do not. The closing question asks us to look for \"the wisest and the best\". So the message is that unfit people should be kept out of public office.","w":["Wrong: this is the assumption the author criticises, not the message.","Wrong: the author asks for the wisest and the best, not only for trained administrators.","Correct: it states the need that the closing question points to.","Wrong: the author questions exactly this eligibility."],"id":"pyq-2022-csat-011","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"जूते गाँठने जैसे साधारण से काम के लिए हम सोचते हैं कि कोई विशेष प्रशिक्षण-प्राप्त व्यक्ति ही हमारे इस काम को कर सकेगा, लेकिन राजनीति में हम मान लेते हैं कि हर कोई जो मत (वोट) प्राप्त करना जानता है, वह राज्य का शासन करना जानता है। बीमार पड़ने पर हमें एक प्रशिक्षित चिकित्सक की आवश्यकता होती है, जिसकी डिग्री उसकी खास तैयारी और तकनीकी क्षमता की गारंटी होती है—हमारी तलाश यह नहीं होती कि चिकित्सक सबसे सुंदर हो, या सबसे अच्छा वक्ता हो: तो फिर, जब पूरा राज्य ही बीमार है, तो क्या हमें इसकी तलाश नहीं होनी चाहिए कि हमें सबसे बुद्धिमान और सबसे उत्तम व्यक्ति की सेवा और मार्गदर्शन मिले?\"\nनिम्नलिखित कथनों में से कौन-सा एक इस परिच्छेद के लेखक के संदेश को सर्वोत्तम रूप में प्रतिबिम्बित करता है?","o":["हम मान लेते हैं कि गणतंत्र में कोई भी राजनीतिज्ञ देश का शासन चलाने के योग्य है।","राजनीतिज्ञों को प्रशासन में प्रशिक्षित लोगों में से चुना जाना चाहिए।","हमें कोई ऐसी पद्धति सोच निकालने की जरूरत है, जिससे सार्वजनिक पद से अयोग्यता को दूर रखा जा सके।","चूँकि मतदाता अपने प्रशासकों को चुनते हैं, राज्य का प्रशासन करने की राजनीतिज्ञों की योग्यता पर प्रश्न नहीं उठाया जा सकता।"],"ex":"लेखक जूते गाँठने और चिकित्सा की, जहाँ हम योग्यता पर जोर देते हैं, राजनीति से तुलना करता है, जहाँ हम ऐसा नहीं करते। अंतिम प्रश्न \"सबसे बुद्धिमान और सबसे उत्तम\" व्यक्ति की तलाश की बात करता है। इसलिए संदेश यह है कि अयोग्य लोगों को सार्वजनिक पद से दूर रखा जाए।","w":["गलत: यह वह मान्यता है जिसकी लेखक आलोचना करता है, संदेश नहीं।","गलत: लेखक सबसे बुद्धिमान और उत्तम व्यक्ति चाहता है, केवल प्रशिक्षित प्रशासक नहीं।","सही: यह वही जरूरत बताता है जिसकी ओर अंतिम प्रश्न इशारा करता है।","गलत: लेखक इसी योग्यता पर प्रश्न उठाता है।"]},"y":"2022"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"With steady economic growth, higher literacy and increasing skill levels, the number of Indian middle-class families has gone up exponentially. Direct results of the affluence have been changes in dietary patterns and energy consumption levels. People have moved to a higher protein-based diet like milk products, fish and meat, all of which need significantly more water to produce than cereal-based diets. Increasing use of electronic and electric machines/gadgets and motor vehicles needs more and more energy and generation of energy needs water.\"\nWhich one of the following statements best reflects the crux of the passage?","o":["People should be persuaded to continue with the mainly Indian traditional cereal-based diets.","India needs to focus on developing agricultural productivity and capacity for more energy generation in the coming years.","Modern technological developments result in the change of cultural and social behaviour of the people.","Water management practices in India need to change dramatically in the coming years."],"a":3,"ex":"Both changes in the passage, richer diets and higher energy use, end at the same point: they need more water. So the crux is that water has to be managed very differently.","w":["Wrong: the passage does not ask people to change what they eat.","Wrong: this speaks of food and energy but misses water, the common thread.","Wrong: the cause given is rising income, not technology, and the point is water.","Correct: higher demand for water is where both lines of the passage lead."],"id":"pyq-2022-csat-034","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"स्थिर आर्थिक संवृद्धि, उच्चतर साक्षरता और बढ़ते हुए कौशल स्तर के साथ भारतीय मध्यवर्गीय परिवारों की संख्या अत्यधिक तेजी से बढ़ी है। इस संपन्नता के सीधे परिणाम ये हुए हैं कि आहार प्रतिरूपों और ऊर्जा उपभोग स्तरों में बदलाव आए हैं। लोग दुग्ध-उत्पाद, मछली और मांस जैसे उच्चतर प्रोटीन-आधारित आहार लेने लगे हैं, जिन सभी के उत्पादन में अनाज-आधारित आहार के उत्पादन की अपेक्षा कहीं अधिक मात्रा में जल की आवश्यकता होती है। इलेक्ट्रॉनिक और विद्युत् मशीनों/औजारों और मोटर वाहनों के बढ़ते हुए उपयोग के लिए अधिकाधिक ऊर्जा की आवश्यकता होती है, और ऊर्जा के जनन के लिए जल की आवश्यकता होती है।\"\nनिम्नलिखित कथनों में से कौन-सा एक इस परिच्छेद के मर्म को सर्वोत्तम रूप से प्रतिबिम्बित करता है?","o":["लोगों को मुख्यतः भारतीय पारम्परिक अनाज-आधारित आहारों को ही लेते रहने के लिए राजी किया जाना चाहिए।","आने वाले वर्षों में भारत को कृषि उत्पादकता और अधिक ऊर्जा-जनन क्षमता विकसित करने पर ध्यान केन्द्रित करने की आवश्यकता है।","आधुनिक प्रौद्योगिकीय विकास लोगों के सांस्कृतिक और सामाजिक व्यवहार में बदलाव लाता है।","आने वाले वर्षों में भारत में जल प्रबंधन प्रणालियों में नाटकीय बदलाव लाने की आवश्यकता है।"],"ex":"परिच्छेद के दोनों बदलाव, बेहतर आहार और अधिक ऊर्जा उपयोग, एक ही बात पर पहुँचते हैं: दोनों में अधिक जल चाहिए। इसलिए मर्म यह है कि जल का प्रबंधन बहुत अलग ढंग से करना होगा।","w":["गलत: परिच्छेद लोगों से आहार बदलने को नहीं कहता।","गलत: इसमें खाद्य और ऊर्जा है, पर दोनों को जोड़ने वाला जल छूट गया है।","गलत: बताया गया कारण बढ़ती आय है, प्रौद्योगिकी नहीं, और मुख्य बात जल है।","सही: परिच्छेद की दोनों धाराएँ जल की बढ़ती माँग पर पहुँचती हैं।"]},"y":"2022"},{"t":"Reading Comprehension","q":"Read the following passage and answer the question that follows.\n\"The majority of people who fail to accumulate money sufficient for their needs, are generally, easily influenced by the opinions of others. They permit the newspapers and the gossiping neighbours to do their thinking for them. Opinions are the cheapest commodities on the earth. Everyone has a flock of opinions ready to be wished upon by anyone who will accept them. If you are influenced by opinions when you reach decisions, you will not succeed in any undertaking.\"\nWhat is the main idea of the passage?","o":["People should not be influenced by the opinions of others.","People should accumulate as much money as they can.","People should neither give nor accept the opinions.","People will succeed in any undertaking if they do not accept any opinion at all."],"a":0,"ex":"The passage links failure with letting others think for you, and ends: \"If you are influenced by opinions when you reach decisions, you will not succeed in any undertaking.\" So the main idea is option (a).","w":["Correct: it is the advice behind the last line.","Wrong: money is only the example used.","Wrong: the passage is about being influenced, not about giving opinions.","Wrong: the passage says that following opinions leads to failure, not that ignoring them ensures success."],"id":"pyq-2022-csat-062","h":{"t":"बोधगम्यता","q":"निम्नलिखित परिच्छेद को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए।\n\"अधिकांश लोग, जो अपनी जरूरतों के लिए पर्याप्त धन संचित करने में असफल रहते हैं, सामान्य तौर पर दूसरों की राय से आसानी से प्रभावित हो जाते हैं। वे अपने लिए सोचने का काम समाचार-पत्रों और गपोड़िये पड़ोसियों पर छोड़े रहते हैं। राय पृथ्वी पर सबसे सस्ती वस्तु है। हर किसी के पास, किसी के भी चाहने पर देने के लिए, जो भी उन्हें मानने को तैयार हो, राय का जखीरा तैयार रहता है। जब आप किसी निर्णय पर पहुँचते समय लोगों की राय से प्रभावित होते हैं, तो आप किसी भी उपक्रम में सफल नहीं हो सकेंगे।\"\nइस परिच्छेद का मुख्य विचार क्या है?","o":["लोगों को दूसरों की राय से प्रभावित नहीं होना चाहिए।","लोगों को यथासम्भव अधिकाधिक धन संचित करना चाहिए।","लोगों को न तो राय देनी चाहिए, न ही लेनी चाहिए।","लोग किसी भी उपक्रम में सफल हो जाएँगे, अगर वे कोई भी राय बिलकुल न लें।"],"ex":"परिच्छेद असफलता को दूसरों से अपने लिए सोचवाने से जोड़ता है और अंत में कहता है कि निर्णय लेते समय लोगों की राय से प्रभावित होने पर \"आप किसी भी उपक्रम में सफल नहीं हो सकेंगे\"। इसलिए मुख्य विचार विकल्प (a) है।","w":["सही: अंतिम पंक्ति के पीछे यही सलाह है।","गलत: धन केवल एक उदाहरण है।","गलत: परिच्छेद प्रभावित होने के बारे में है, राय देने के बारे में नहीं।","गलत: परिच्छेद कहता है कि राय के पीछे चलने से असफलता मिलती है, यह नहीं कि राय न लेने से सफलता पक्की है।"]},"y":"2022"}],"mark":2.5};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
+   it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
+window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
+  function put(s, svg) { return esc(s).replace(/\s*\[fig\]\s*/, function () { return svg ? '<span class="fig">' + svg + '</span>' : '\n(चित्र ऊपर दिया गया है)\n'; }); }
+  var h = q.h || {};
+  if (lang === 'hi' && h.q) return put(h.q, h.g || q.g);
+  var en = put(q.q, q.g);
+  return lang === 'en' || !h.q ? en : en + '<div class="' + hiClass + '">' + put(h.q, '') + '</div>';
+};
+/* Spaced repetition, shared by the tests, Revision, Flashcards, the home page and the task board.
+   A wrong answer comes back after 1 day. Each time it is answered right when due, the gap grows to
+   3, 7 and then 21 days; one more right answer and it leaves the list.
+   List entry: {n: times wrong, d: last wrong (ms), t: test id, b: step 0-3, due: day it returns (ms, local midnight)}. */
+var SRS = window.SRS = (function () {
+  'use strict';
+  var GAPS = [1, 3, 7, 21], CARD_GAPS = [1, 3, 7, 21, 45];
+  function day(add, from) { var d = from == null ? new Date() : new Date(from); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + (add || 0)).getTime(); }
+  function due(w) { return w.due != null ? w.due : day(GAPS[0], w.d); }   // entries saved before this feature have no date
+  function isDue(w) { return due(w) <= Date.now(); }
+  function wrong(w, test) { return { n: ((w && w.n) || 0) + 1, d: Date.now(), t: test, b: 0, due: day(GAPS[0]) }; }
+  /* returns the updated entry, or null when the question has been learnt; answering early changes nothing */
+  function right(w) {
+    if (!isDue(w)) return w;
+    var b = (w.b || 0) + 1;
+    return b >= GAPS.length ? null : { n: w.n, d: w.d, t: w.t, b: b, due: day(GAPS[b]) };
+  }
+  function card(c, knew) { var b = knew ? Math.min((c ? c.b : 0) + 1, CARD_GAPS.length - 1) : 0; return { b: b, due: day(CARD_GAPS[b]) }; }
+  function dueIds(o) { return Object.keys(o || {}).filter(function (id) { return isDue(o[id]); }).sort(function (a, b) { return due(o[a]) - due(o[b]) || (o[b].n || 0) - (o[a].n || 0); }); }
+  function daysTo(w) { return Math.round((due(w) - day(0)) / 864e5); }
+  return { GAPS: GAPS, day: day, due: due, isDue: isDue, wrong: wrong, right: right, card: card, dueIds: dueIds, daysTo: daysTo };
+})();
+/* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
+   Usage: window.UPSC.start(TEST)
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mode,mark,neg,qual,subject,questions:[{id,t,q,g,o:[4],a,ex,w:[4],h:{t,q,g,o,ex,w},s}]}   (g = figure as SVG, drawn at [fig] in q; see qtext.js)
+   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT), mode = 'practice' to preselect it. */
+(function () {
+  'use strict';
+  var L = 'abcd';
+  var app, T, st, tick, view = 'home', lastR = null, lastF = 'all';
+  var LANG = 'both';
+  function sv(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function ld(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function rm(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
+  function fmt(sec) { sec = Math.max(0, Math.round(sec)); var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return (h ? h + ':' : '') + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function MK() { return T.mark || 2; }
+  function PEN() { return MK() * (T.neg != null ? T.neg : 1 / 3); }
+  function KEY() { return 'upsc:' + T.id; }
+  function HKEY() { return 'upsc-hist:' + T.id; }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function Q(i) { return T.questions[st.order[i]]; }
+  function save() { if (st && !st.done) { st.elapsed = elapsed(); sv(KEY(), st); } }
+  function elapsed() { return st.elapsed0 + (Date.now() - st.t0) / 1000; }
+
+  /* ---------- i18n ---------- */
+  var UI = {
+    all: ['← All tests', '← सभी टेस्ट'], chap: ['← The chapter', '← अध्याय'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
+    exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
+    mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
+    time: ['Time limit (minutes)', 'समय सीमा (मिनट)'], notimer: ['0 = no timer', '0 = कोई टाइमर नहीं'], order: ['Question order', 'प्रश्न क्रम'],
+    asset: ['As set', 'निर्धारित क्रम'], shuf: ['Shuffled', 'मिश्रित क्रम'], lang: ['Language', 'भाषा'], start: ['Start test', 'टेस्ट शुरू करें'],
+    resume: ['Resume saved attempt', 'सहेजा गया प्रयास जारी रखें'], answered: ['answered', 'उत्तरित'],
+    keys: ['Keys while testing: 1–4 or A–D to choose · → / N next · ← / P previous · M mark for review', 'कुंजियाँ: 1–4 या A–D उत्तर चुनें · → / N अगला · ← / P पिछला · M समीक्षा हेतु चिह्नित'],
+    prev: ['Your previous attempts', 'आपके पिछले प्रयास'], date: ['Date', 'तिथि'], score: ['Score', 'अंक'], correct: ['Correct', 'सही'], wrong: ['Wrong', 'गलत'],
+    skipped: ['Skipped', 'छोड़े'], timeT: ['Time', 'समय'], submit: ['Submit', 'जमा करें'], question: ['Question', 'प्रश्न'], of: ['of', '/'],
+    back: ['← Previous', '← पिछला'], clear: ['Clear', 'हटाएँ'], mfr: ['Mark for review', 'समीक्षा हेतु चिह्नित करें'], unmark: ['Unmark', 'चिह्न हटाएँ'],
+    next: ['Save & next →', 'सहेजें और आगे →'], saveL: ['Save', 'सहेजें'], pal: ['Question palette', 'प्रश्न पैलेट'], ans: ['Answered', 'उत्तरित'],
+    notans: ['Not answered', 'अनुत्तरित'], marked: ['Marked', 'चिह्नित'], notvis: ['Not visited', 'नहीं देखा'], subtest: ['Submit test', 'टेस्ट जमा करें'],
+    confirm: ['Submit the test?', 'क्या टेस्ट जमा करना है?'], after: ['After submission you will see your score and a full explanation for every option.', 'जमा करने के बाद आपको अंक और हर विकल्प की पूरी व्याख्या दिखेगी।'],
+    keep: ['Keep going', 'जारी रखें'], result: ['Result', 'परिणाम'], net: ['net score', 'शुद्ध अंक'], acc: ['accuracy', 'सटीकता'], taken: ['time taken', 'लिया गया समय'],
+    na: ['not attempted', 'अनुत्तरित'],
+    cut: ['For reference, the UPSC Prelims GS Paper I general-category cut-off has usually fallen between roughly 75 and 100 out of 200 in recent years. Aim for a net score of 110+ in practice to be safe.', 'संदर्भ के लिए: हाल के वर्षों में UPSC प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I का सामान्य वर्ग कट-ऑफ लगभग 75 से 100 (200 में से) के बीच रहा है। सुरक्षित रहने के लिए अभ्यास में 110+ शुद्ध अंक का लक्ष्य रखें।'],
+    tperf: ['Topic-wise performance', 'विषयवार प्रदर्शन'], topic: ['Topic', 'विषय'], qn: ['Qs', 'प्रश्न'], retake: ['Retake test', 'टेस्ट दोबारा दें'],
+    redo: ['Retake only wrong + skipped', 'केवल गलत + छोड़े गए दोबारा'], ae: ['Answers and explanations', 'उत्तर और व्याख्या'], allf: ['All', 'सभी'],
+    answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
+    yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
+    corr2: ['Correct', 'सही'], drop: ['Dropped by UPSC: not scored', 'UPSC द्वारा हटाया गया: अंक नहीं'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या'], home: ['Home', 'मुख पृष्ठ'],
+    weakl: ['Your weakest chapters across all tests →', 'सभी टेस्ट में आपके सबसे कमज़ोर अध्याय →'],
+    qualT: ['Qualifying', 'अर्हक'], bm: ['Bookmark', 'बुकमार्क'], bmd: ['Bookmarked', 'बुकमार्क किया'],
+    qualcut: ['CSAT is qualifying: you need at least 66.67 out of 200 (33%). Aim for 100+ in practice so a tough paper cannot catch you out.', 'CSAT अर्हक है: 200 में से कम से कम 66.67 (33%) अंक चाहिए। अभ्यास में 100+ का लक्ष्य रखें ताकि कठिन प्रश्नपत्र में भी जोखिम न रहे।']
+  };
+  function lb(k) { var v = UI[k]; if (!v) return k; return LANG === 'en' ? v[0] : LANG === 'hi' ? v[1] : v[0] + ' / ' + v[1]; }
+  function hasHi(q) { return !!(q && q.h); }
+  /* bilingual text: en string, hi string; block=true puts Hindi on its own line */
+  function bi(en, hi, block) {
+    if (LANG === 'hi') return esc(hi || en);
+    if (LANG === 'en' || !hi) return esc(en);
+    return esc(en) + (block ? '<div class="hi">' + esc(hi) + '</div>' : ' <span class="hi-in">/ ' + esc(hi) + '</span>');
+  }
+  function H(q, f, i) { if (!q.h) return ''; return i == null ? q.h[f] : (q.h[f] || [])[i]; }
+  function langBar() {
+    return '<div class="langbar" role="group" aria-label="Language">' + [['en', 'EN'], ['hi', 'हिन्दी'], ['both', 'EN + हिं']].map(function (p) {
+      return '<button data-lang="' + p[0] + '"' + (LANG === p[0] ? ' class="on"' : '') + '>' + p[1] + '</button>'; }).join('') + '</div>';
+  }
+  function wireLang(root) {
+    (root || document).querySelectorAll('.langbar button').forEach(function (b) {
+      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); var c = document.body.classList; c.remove('lang-en', 'lang-hi', 'lang-both'); c.add('lang-' + LANG); refresh(); };
+    });
+  }
+  function crumb() {
+    var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb(T.chapter ? 'chap' : 'all') + '</a>';
+    return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
+  }
+  function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
+  function bmGet() { return ld('upsc-bm') || {}; }
+  function bmBtn(q) { var on = !!bmGet()[q.id]; return '<button class="btn bmk' + (on ? ' on' : '') + '" data-bm="' + esc(q.id) + '" aria-pressed="' + on + '">' + (on ? '★ ' + lb('bmd') : '☆ ' + lb('bm')) + '</button>'; }
+  function wireBm(root) {
+    (root || document).querySelectorAll('[data-bm]').forEach(function (b) {
+      b.onclick = function () { var B = bmGet(), id = b.getAttribute('data-bm'); if (B[id]) delete B[id]; else B[id] = Date.now(); sv('upsc-bm', B); var on = !!B[id]; b.className = 'btn bmk' + (on ? ' on' : ''); b.setAttribute('aria-pressed', on); b.innerHTML = on ? '★ ' + lb('bmd') : '☆ ' + lb('bm'); };
+    });
+  }
+  function refresh() {
+    if (view === 'home') home();
+    else if (view === 'test') { renderTop(); renderQ(); renderPal(); }
+    else if (view === 'results') results(lastR, lastF);
+  }
+
+  /* ---------- home ---------- */
+  function home() {
+    setView('home'); clearInterval(tick); document.onkeydown = null;
+    var saved = ld(KEY()), hist = ld(HKEY()) || [];
+    // a saved attempt stores question positions, so it only fits the same list of questions
+    if (saved && saved.qids && saved.qids.join() !== T.questions.map(function (q) { return q.id; }).join()) saved = null;
+    var n = T.questions.length, topics = {}, topicsHi = {};
+    T.questions.forEach(function (q) { var g = grp(q); topics[g] = (topics[g] || 0) + 1; topicsHi[g] = grpHi(q) || topicsHi[g]; });
+    var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
+    var mins = T.minutes || Math.round(n * 1.2);
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + bi(T.title, T.title_hi, true) + '</h1>' + (T.desc ? '<p class="muted">' + bi(T.desc, T.desc_hi, true) + '</p>' : '') +
+      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + r2((n - T.questions.filter(function (q) { return q.x; }).length) * MK()) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div>' + (T.qual ? '<div class="stat"><b>' + T.qual + '</b>' + lb('qualT') + '</div>' : '') + '</div>' +
+      '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
+      '<h2>' + lb('settings') + '</h2>' +
+      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice"' + (T.mode === 'practice' ? ' selected' : '') + '>' + lb('prac') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + ': +' + MK() + ' / −' + r2(PEN()) + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
+      '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
+      '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">' + lb('start') + '</button>' + (saved && !saved.done ? '<button class="btn" id="resume">' + lb('resume') + ' (' + Object.keys(saved.ans).length + ' ' + lb('answered') + ')</button>' : '') + '</div>' +
+      '<p class="kbd" style="margin-top:14px">' + lb('keys') + '</p></div>';
+    if (hist.length) {
+      h += '<div class="card" style="margin-top:16px"><h2>' + lb('prev') + '</h2><table class="hist"><tr><th>' + lb('date') + '</th><th class="n">' + lb('score') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th class="n">' + lb('timeT') + '</th></tr>' +
+        hist.slice(-10).reverse().map(function (x) { return '<tr><td>' + esc(x.d) + '</td><td class="n"><b>' + x.s + '</b>/' + x.m + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td class="n">' + fmt(x.t) + '</td></tr>'; }).join('') + '</table></div>';
+    }
+    app.innerHTML = h + '</div>';
+    wireLang(app);
+    document.getElementById('go').onclick = function () {
+      var order = T.questions.map(function (_, i) { return i; });
+      if (document.getElementById('shuf').value === '1') shuffle(order);
+      st = { u: location.href, ti: T.title, th: T.title_hi, qids: T.questions.map(function (q) { return q.id; }), order: order, ans: {}, mk: {}, vis: {}, cur: 0, mode: document.getElementById('mode').value, neg: document.getElementById('neg').value === '1', limit: (+document.getElementById('mins').value || 0) * 60, elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var r = document.getElementById('resume');
+    if (r) r.onclick = function () { st = saved; st.elapsed0 = saved.elapsed || 0; st.t0 = Date.now(); test(); };
+    window.scrollTo(0, 0);
+  }
+
+  function counts() {
+    var a = 0, m = 0;
+    for (var i = 0; i < st.order.length; i++) { var id = st.order[i]; if (st.ans[id] != null) a++; if (st.mk[id]) m++; }
+    return { a: a, m: m, u: st.order.length - a };
+  }
+
+  /* ---------- test ---------- */
+  function test() {
+    setView('test'); clearInterval(tick);
+    app.innerHTML = '<div class="topbar" id="tb"></div><div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
+    renderTop(); renderQ(); renderPal(); upTimer();
+    tick = setInterval(function () { upTimer(); if (Math.round(elapsed()) % 5 === 0) save(); }, 1000);
+    document.onkeydown = onKey;
+  }
+  function renderTop() {
+    var tb = document.getElementById('tb'); if (!tb) return;
+    tb.innerHTML = '<div class="wrap"><div class="ttl">' + bi(T.title, T.title_hi) + '</div>' + langBar() + '<div class="timer" id="tm"></div><button class="btn danger" id="sub">' + lb('submit') + '</button></div>';
+    wireLang(tb); document.getElementById('sub').onclick = confirmSubmit; upTimer();
+  }
+  function upTimer() {
+    var el = document.getElementById('tm'); if (!el || !st) return;
+    var e = elapsed();
+    if (st.limit) { var left = st.limit - e; el.textContent = '⏱ ' + fmt(left); el.className = 'timer' + (left < 300 ? ' low' : ''); if (left <= 0) { submit(); } }
+    else el.textContent = '⏱ ' + fmt(e);
+  }
+  function renderQ() {
+    var i = st.cur, q = Q(i), id = st.order[i];
+    st.vis[id] = 1;
+    var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></div>' +
+      '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+    q.o.forEach(function (o, k) {
+      var cls = 'opt';
+      if (locked) { if (isR(q, k)) cls += ' right'; else if (k === chosen) cls += q.x ? ' sel' : ' wrong'; }
+      else if (k === chosen) cls += ' sel';
+      h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></button>';
+    });
+    if (locked) h += explain(q, chosen);
+    h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>' + lb('back') + '</button>' +
+      '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>' + lb('clear') + '</button></div>' +
+      '<div class="row">' + bmBtn(q) + '<button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
+      '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? lb('saveL') : lb('next')) + '</button></div></div>';
+    var qp = document.getElementById('qp'); qp.innerHTML = h;
+    qp.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { choose(+b.getAttribute('data-k')); }; });
+    wireBm(qp);
+    document.getElementById('pv').onclick = function () { go(st.cur - 1); };
+    document.getElementById('nx').onclick = function () { if (st.cur < st.order.length - 1) go(st.cur + 1); else { save(); renderPal(); } };
+    document.getElementById('cl').onclick = function () { delete st.ans[id]; save(); renderQ(); renderPal(); };
+    document.getElementById('mkb').onclick = function () { if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); };
+  }
+  function choose(k) {
+    var id = st.order[st.cur];
+    if (st.mode === 'practice' && st.locked[id]) return;
+    st.ans[id] = k;
+    if (st.mode === 'practice') st.locked[id] = 1;
+    save(); renderQ(); renderPal();
+  }
+  function go(i) { if (i < 0 || i >= st.order.length) return; st.cur = i; save(); renderQ(); renderPal(); window.scrollTo(0, 0); }
+  function renderPal() {
+    var c = counts(), h = '<h2>' + lb('pal') + '</h2><div class="small muted">' + lb('ans') + ' ' + c.a + ' · ' + lb('notans') + ' ' + c.u + ' · ' + lb('marked') + ' ' + c.m + '</div><div class="pal">';
+    st.order.forEach(function (id, i) {
+      var cls = st.ans[id] != null ? (st.mk[id] ? 'am' : 'an') : (st.mk[id] ? 'mk' : (st.vis[id] ? 'nv' : ''));
+      if (i === st.cur) cls += ' cur';
+      h += '<button class="' + cls + '" data-i="' + i + '">' + (i + 1) + '</button>';
+    });
+    h += '</div><div class="legend"><span><i style="background:var(--okbg);border-color:var(--ok)"></i>' + lb('ans') + '</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>' + lb('notans') + '</span><span><i style="background:var(--mkbg);border-color:var(--mk)"></i>' + lb('marked') + '</span><span><i></i>' + lb('notvis') + '</span></div>' +
+      '<button class="btn danger" style="width:100%;margin-top:14px" id="sub2">' + lb('subtest') + '</button>';
+    var pp = document.getElementById('pp'); pp.innerHTML = h;
+    pp.querySelectorAll('.pal button').forEach(function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
+    document.getElementById('sub2').onclick = confirmSubmit;
+  }
+  function onKey(e) {
+    if (!st || st.done || document.querySelector('.modal')) return;
+    if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    var k = (e.key || '').toLowerCase();
+    if (k.length === 1 && '1234'.indexOf(k) >= 0) choose(+k - 1);
+    else if (k.length === 1 && 'abcd'.indexOf(k) >= 0) choose(L.indexOf(k));
+    else if (k === 'arrowright' || k === 'n') go(st.cur + 1);
+    else if (k === 'arrowleft' || k === 'p') go(st.cur - 1);
+    else if (k === 'm') { var id = st.order[st.cur]; if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); }
+  }
+  function confirmSubmit() {
+    var c = counts(), d = document.createElement('div'); d.className = 'modal';
+    d.innerHTML = '<div class="card"><h2>' + lb('confirm') + '</h2><p>' + lb('ans') + ' <b>' + c.a + '</b> · ' + lb('notans') + ' <b>' + c.u + '</b> · ' + lb('marked') + ' <b>' + c.m + '</b></p><p class="small muted">' + lb('after') + '</p><div class="row" style="justify-content:flex-end"><button class="btn" id="no">' + lb('keep') + '</button><button class="btn danger" id="yes">' + lb('submit') + '</button></div></div>';
+    document.body.appendChild(d);
+    d.querySelector('#no').onclick = function () { d.remove(); };
+    d.querySelector('#yes').onclick = function () { d.remove(); submit(); };
+  }
+  function submit() {
+    if (st.done) return;
+    clearInterval(tick); document.onkeydown = null;
+    st.elapsed = elapsed(); st.done = true;
+    var r = score();
+    var hist = ld(HKEY()) || [];
+    hist.push({ d: new Date().toLocaleString(), s: r.net, m: r.max, c: r.c, w: r.w, k: r.k, t: Math.round(st.elapsed) });
+    sv(HKEY(), hist.slice(-30)); rm(KEY());
+    try {
+      var la = {}; st.order.forEach(function (id) { if (st.ans[id] != null) la[T.questions[id].id] = st.ans[id]; });
+      sv('upsc-lastans:' + T.id, { d: Date.now(), a: la });
+      var dt = new Date(), dk = 'upsc-day:' + dt.getFullYear() + '-' + String(dt.getMonth() + 1).padStart(2, '0') + '-' + String(dt.getDate()).padStart(2, '0');
+      var dl = ld(dk) || []; if (dl.indexOf(T.id) < 0) dl.push(T.id); sv(dk, dl);
+    } catch (e) {}
+    track(r);
+    results(r, 'all');
+  }
+  function track(r) {
+    try {
+      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, SN = ld('upsc-seen') || {}, now = Date.now();
+      st.order.forEach(function (id) {
+        var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
+        if (q.x) return;
+        if (a == null) { x.k++; return; }
+        SN[q.id] = isR(q, a) ? 1 : 0;   // last result of every question, read by practice.js
+        if (isR(q, a)) { x.c++; if (W[q.id]) { var nw = SRS.right(W[q.id]); if (nw) W[q.id] = nw; else delete W[q.id]; } }
+        else { x.w++; W[q.id] = SRS.wrong(W[q.id], T.id); }
+      });
+      sv('upsc-wrong', W); sv('upsc-stats', S); sv('upsc-seen', SN);
+      sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });
+    } catch (e) {}
+  }
+  // Papers that mix subjects (previous papers, mocks) are reported by subject; single-subject tests by topic.
+  var SUB_HI = { 'Polity': 'राजव्यवस्था', 'History': 'इतिहास', 'Art & Culture': 'कला एवं संस्कृति', 'Geography': 'भूगोल', 'Economy': 'अर्थव्यवस्था', 'Environment': 'पर्यावरण', 'Science & Technology': 'विज्ञान एवं प्रौद्योगिकी', 'Security & Defence': 'सुरक्षा एवं रक्षा', 'Society & Social Justice': 'समाज एवं सामाजिक न्याय', 'Current Affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT' };
+  function YR(q) { return q.y ? ' · UPSC ' + q.y : ''; }   // year of a real question shown outside its paper
+  function grp(q) { return q.s || q.t; }
+  function grpHi(q) { return q.s ? SUB_HI[q.s] : q.h && q.h.t; }
+  function score() {
+    var c = 0, w = 0, k = 0, dr = 0, by = {}, byHi = {};
+    st.order.forEach(function (id) {
+      if (T.questions[id].x) { dr++; return; }
+      var q = T.questions[id], a = st.ans[id], g = grp(q), t = by[g] || (by[g] = { n: 0, c: 0, w: 0, k: 0 });
+      byHi[g] = grpHi(q) || byHi[g];
+      t.n++;
+      if (a == null) { k++; t.k++; } else if (isR(q, a)) { c++; t.c++; } else { w++; t.w++; }
+    });
+    var pen = st.neg ? PEN() : 0;
+    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * MK() - w * pen), max: r2((st.order.length - dr) * MK()), neg: r2(w * pen), dr: dr };
+  }
+
+  /* ---------- results ---------- */
+  function results(r, f) {
+    setView('results'); lastR = r; lastF = f || 'all';
+    var n = st.order.length, att = r.c + r.w;
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + lb('result') + ': ' + bi(T.title, T.title_hi) + '</h1>' +
+      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + r2(r.c * MK()) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
+      (r.dr ? '<p class="small muted">' + r.dr + ' × ' + lb('drop') + '</p>' : '') + '<p class="small muted">' + lb(T.qual ? 'qualcut' : 'cut') + '</p>' +
+      '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
+      Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
+      '</table>' + (T.qual || !T.home ? '' : '<p class="small"><a href="' + esc(T.home.replace(/index\.html$/, 'practice.html')) + '">' + lb('weakl') + '</a></p>') + '<div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
+      '<div class="card" style="margin-top:16px"><h2>' + lb('ae') + '</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
+    app.innerHTML = h;
+    wireLang(app);
+    document.getElementById('again').onclick = home;
+    var rd = document.getElementById('redo');
+    if (rd) rd.onclick = function () {
+      var ids = st.order.filter(function (id) { return !T.questions[id].x && !isR(T.questions[id], st.ans[id]); });
+      st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * ((T.minutes || 120) * 60 / Math.max(1, T.questions.length))), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var F = [['all', lb('allf') + ' (' + n + ')'], ['wrong', lb('wrong') + ' (' + r.w + ')'], ['skip', lb('na') + ' (' + r.k + ')'], ['right', lb('correct') + ' (' + r.c + ')'], ['mk', lb('marked') + ' (' + Object.keys(st.mk).length + ')']];
+    var fl = document.getElementById('flt');
+    fl.innerHTML = F.map(function (x) { return '<button data-f="' + x[0] + '"' + (x[0] === lastF ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('');
+    fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
+    review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
+  }
+  // q.b is a second option that UPSC also accepted as correct (rare; written "ANS: c/d")
+  function isR(q, k) { return k != null && (k === q.a || k === q.b); }
+  function ansL(q) { return '(' + L[q.a] + ')' + (q.b != null ? ' / (' + L[q.b] + ')' : ''); }
+  function explain(q, chosen) {
+    var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
+    var h = '<div class="expl">';
+    if (q.x) h += '<b>' + lb('drop') + '</b>\n' + bi(q.ex, hiEx, true);
+    else if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(q.o[q.a])) + '</b>\n' + esc(q.ex);
+    if (!q.x && LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(hiOpt)) + '</b>\n' + esc(hiEx) + '</div>';
+    h += '</div>';
+    if (q.w && q.w.length) {
+      h += '<div class="why"><div class="whyh">' + lb('why') + '</div>';
+      q.w.forEach(function (w, k) {
+        if (!w) return;
+        var tag = (q.x ? '' : isR(q, k) ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
+        h += '<div class="' + (isR(q, k) ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
+      });
+      h += '</div>';
+    }
+    return h;
+  }
+  function review(f) {
+    var out = '';
+    st.order.forEach(function (id, i) {
+      var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
+      if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
+      var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+      q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
+    });
+    var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
+  }
+
+  window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('upsc-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };
+})();
+</script><script>UPSC.start(window.TEST);</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="../app.html">Back them up, or use the site without internet</a>.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="../app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script></body></html>

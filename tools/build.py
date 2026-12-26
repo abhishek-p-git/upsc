@@ -664,12 +664,15 @@ def build_detail(notes, sub_test, bank):
         out.mkdir(exist_ok=True)
         meta, en, hi = read_md_pair(p)
         heads, hheads = notes_md.sections(en), notes_md.sections(hi)
+        paper = meta.get('paper', 'gs1')   # csat: a selection of questions, so that the newest papers stay unseen for full tests
+        csat = paper == 'csat'
+        drills = dict(x.split('=') for x in meta.get('drills', '').split())   # chapter=drill, for the notes that practice.html leaves out
         shared = meta.get('shared')  # a subject whose questions are filed under other subjects: they may appear in two places
         pick = {}
         for ln in (src / f'{nid}.pyq').read_text(encoding='utf-8').splitlines():
             if ln.strip() and not ln.startswith('#'):
                 n, ids = ln.split(':')
-                pick[int(n)] = [f'pyq-20{x[:2]}-gs1-{x[3:]}' for x in ids.split()]
+                pick[int(n)] = [f'pyq-20{x[:2]}-{paper}-{x[3:]}' for x in ids.split()]
         chs, after, total = [], [], 0
         for i, (t, md) in enumerate(heads):
             m, mh = re.match(r'Chapter (\d+): (.+)', t), re.match(r'अध्याय (\d+): (.+)', hheads[i][0])
@@ -690,13 +693,19 @@ def build_detail(notes, sub_test, bank):
                 test = {'id': tid, 'title': f'UPSC questions on chapter {n}: {m.group(2)}', 'title_hi': f'अध्याय {n} पर UPSC के प्रश्न: {mh.group(2)}',
                         'desc': f'{len(qs)} real questions from the Prelims papers of 2017 to 2026. They are also in the year-wise papers.',
                         'desc_hi': f'2017 से 2026 के प्रारंभिक परीक्षा प्रश्नपत्रों के {len(qs)} असली प्रश्न। ये वर्षवार प्रश्नपत्रों में भी हैं।',
-                        'subject': subject, 'back': f'{nid}.html#s{i}', 'chapter': 1, 'home': '../index.html', 'minutes': max(3, round(len(qs) * 1.2)), 'questions': qs}
+                        'subject': subject, 'back': f'{nid}.html#s{i}', 'chapter': 1, 'home': '../index.html', 'minutes': max(3, round(len(qs) * (1.5 if csat else 1.2))), 'questions': qs}
+                if csat:
+                    test.update(mark=2.5, desc=f'{len(qs)} real questions from the CSAT papers of 2017 to 2022. The papers of 2023 to 2026 are not used here, so you can take them whole.',
+                                desc_hi=f'2017 से 2022 के CSAT प्रश्नपत्रों के {len(qs)} असली प्रश्न। 2023 से 2026 के प्रश्नपत्र यहाँ नहीं लिए गए, ताकि आप उन्हें पूरा दे सकें।')
                 (out / f'{tid}.html').write_text(test_page(test, active='notes'), encoding='utf-8')
                 (out / f'{tid}-pdf.html').write_text(answer_page(test, active='notes'), encoding='utf-8')
                 total += len(qs)
                 btn = (f'<a class="btn pri" href="{tid}.html" data-tid="{tid}">{bi(f"UPSC questions on this chapter ({len(qs)})", f"इस अध्याय पर UPSC के प्रश्न ({len(qs)})")}</a>'
                        f'<a class="btn" href="{tid}-pdf.html">{bi("Answers PDF", "उत्तर PDF")}</a>')
-            btn += f'<a class="btn" href="../practice.html#{NOTE_CODE[nid]}{units.b36(n)}">{bi("More practice on this chapter", "इस अध्याय पर और अभ्यास")}</a>'
+            if nid in NOTE_CODE:
+                btn += f'<a class="btn" href="../practice.html#{NOTE_CODE[nid]}{units.b36(n)}">{bi("More practice on this chapter", "इस अध्याय पर और अभ्यास")}</a>'
+            elif str(n) in drills:
+                btn += f'<a class="btn" href="../csat-questions/csat-drill-{drills[str(n)]}.html">{bi("Practice drill on this topic", "इस विषय का अभ्यास")}</a>'
             after.append(f'<div class="qz noprint" data-rk="detail-{nid}#{n}">{btn}<button class="btn rd" type="button">{bi("Mark chapter as read", "अध्याय पढ़ा हुआ चिह्नित करें")}</button><span class="best"></span></div>')
             chs.append({'n': n, 'title': m.group(2), 'title_hi': mh.group(2), 'sec': i, 'quiz': f'detail/{tid}.html' if qs else '', 'qid': tid if qs else '',
                         'nq': len(qs), 'm': max(10, round(len(md.split()) / 55 / 5) * 5)})
@@ -707,12 +716,12 @@ def build_detail(notes, sub_test, bank):
             practice += f'<a class="btn" href="../{t["file"]}">{bih("Practise: " + t["title"].split(":")[0], ("अभ्यास: " + t["title_hi"].split(":")[0]) if t["title_hi"] else "")}</a>'
         crumbs = [('index.html', 'Home', 'मुख पृष्ठ'), ('notes/index.html', 'Notes', 'नोट्स')]
         (out / f'{nid}.html').write_text(note_page(meta, en, hi, 1, 'notes', crumbs, practice, after=after) + READ_JS, encoding='utf-8')
-        res[nid] = {'file': f'detail/{nid}.html', 'title': meta['title'], 'title_hi': meta['title_hi'], 'desc': meta['desc'], 'desc_hi': meta['desc_hi'],
+        res[nid] = {'file': f'detail/{nid}.html', 'title': meta['title'], 'title_hi': meta['title_hi'], 'desc': meta['desc'], 'desc_hi': meta['desc_hi'], 'sample': csat,
                     'short': meta0.get('title', '').split(':')[0], 'short_hi': meta0.get('title_hi', '').split(':')[0], 'chapters': chs, 'n_q': total}
         print(f'detail/{nid}.html  {len(chs)} chapters, {total} UPSC questions')
     # a subject is checked for forgotten questions once all of its notes pages have detailed chapters
     for subject in {m.get('subject') for m, _, _ in notes}:
-        if all(m['id'] in res for m, _, _ in notes if m.get('subject') == subject):
+        if all(m['id'] in res and not res[m['id']]['sample'] for m, _, _ in notes if m.get('subject') == subject):
             left = [i for i, q in real.items() if q['s'] == subject and i not in used]
             if left:
                 raise SystemExit(f'data/detail: {subject} questions not placed in any chapter: {left}')
@@ -1059,7 +1068,7 @@ def write_units(notes, bank):
     texts, known, also, sets = {}, {}, {}, []
     real = [q['id'] for q in bank if q['k'] == 'pyq']
     # notes whose questions are filed under other subjects come last, so a question keeps its own subject's chapter first
-    pages = [(m['id'], *read_md_pair(ROOT / 'data' / 'detail' / f"{m['id']}.md")) for m, _, _ in notes if (ROOT / 'data' / 'detail' / f"{m['id']}.md").exists()]
+    pages = [(m['id'], *read_md_pair(ROOT / 'data' / 'detail' / f"{m['id']}.md")) for m, _, _ in notes if m['id'] in code and (ROOT / 'data' / 'detail' / f"{m['id']}.md").exists()]
     for nid, meta, en, hi in sorted(pages, key=lambda x: bool(x[1].get('shared'))):
         heads, hheads, asked = notes_md.sections(en), notes_md.sections(hi), collections.defaultdict(list)
         for ln in (ROOT / 'data' / 'detail' / f'{nid}.pyq').read_text(encoding='utf-8').splitlines():

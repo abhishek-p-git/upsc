@@ -1,0 +1,2628 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CSAT in detail: 17 chapters</title><meta name="description" content="How Paper II works and a plan to pass it, comprehension (main message, inference, assumption), numbers and digits, percentages, averages and mixtures, speed and work, equations, series and codes, statements and conclusions, arrangements and directions, counting, clocks and calendars, graphs and data sufficiency, with worked examples and real UPSC questions after the chapters."><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#2348C9"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}.filters button.on .hi-in{color:inherit;opacity:.85}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+/* backup and offline page */
+.ap .row{margin:10px 0}.ap .tr{grid-template-columns:minmax(0,1fr) auto}.ap .tr .row{margin:0;flex-wrap:nowrap}.ap .tr.ok b{color:var(--ok)}
+.ap .pgbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:520px}.ap .pgbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+.ap [hidden]{display:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vh:focus+*{outline:3px solid var(--brand)}
+.msgb{padding:10px 14px;border-radius:var(--rs);background:var(--brand2);max-width:76ch}.msgb.ok{background:var(--okbg)}.msgb.bad{background:var(--badbg)}
+body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
+.ap .tl+p{margin-top:10px}@media (max-width:520px){.ap .tr .row{flex-direction:column;align-items:stretch;gap:6px}.ap .tr .btn{padding:8px 12px}}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a></div><h1><span class="l-en">CSAT in detail: 17 chapters</span><span class="l-hi sub">CSAT विस्तार से: 17 अध्याय</span></h1><p class="lede"><span class="l-en">How Paper II works and a plan to pass it, comprehension (main message, inference, assumption), numbers and digits, percentages, averages and mixtures, speed and work, equations, series and codes, statements and conclusions, arrangements and directions, counting, clocks and calendars, graphs and data sufficiency, with worked examples and real UPSC questions after the chapters.</span><span class="l-hi sub">प्रश्नपत्र II कैसे काम करता है और उसे पास करने की योजना, बोधगम्यता (मुख्य संदेश, निष्कर्ष, पूर्वधारणा), संख्याएँ और अंक, प्रतिशत, औसत और मिश्रण, चाल और कार्य, समीकरण, शृंखला और कूट, कथन और निष्कर्ष, क्रम और दिशाएँ, गणना, घड़ी और कैलेंडर, आलेख और आँकड़ा पर्याप्तता; हल किए उदाहरणों और अध्यायों के बाद असली UPSC प्रश्नों के साथ।</span></p><div class="row noprint" style="margin-bottom:14px"><a class="btn" href="../notes/csat.html"><span class="l-en">Short notes</span><span class="l-hi sub">संक्षिप्त नोट्स</span></a><a class="btn" href="../csat-questions/csat-01.html"><span class="l-en">Practise: CSAT Test 01</span><span class="l-hi sub">अभ्यास: CSAT टेस्ट 01</span></a><a class="btn" href="../csat-questions/csat-02.html"><span class="l-en">Practise: CSAT Test 02</span><span class="l-hi sub">अभ्यास: CSAT टेस्ट 02</span></a><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Chapter 1: The paper, the marks and your plan</span><span class="l-hi">अध्याय 1: प्रश्नपत्र, अंक और आपकी योजना</span></a></li><li><a href="#s1"><span class="l-en">Chapter 2: Comprehension: the main message</span><span class="l-hi">अध्याय 2: बोधगम्यता: मुख्य संदेश</span></a></li><li><a href="#s2"><span class="l-en">Chapter 3: Comprehension: inferences and what the passage says</span><span class="l-hi">अध्याय 3: बोधगम्यता: निष्कर्ष और गद्यांश क्या कहता है</span></a></li><li><a href="#s3"><span class="l-en">Chapter 4: Comprehension: assumptions</span><span class="l-hi">अध्याय 4: बोधगम्यता: पूर्वधारणाएँ</span></a></li><li><a href="#s4"><span class="l-en">Chapter 5: Numbers 1: divisibility, factors and remainders</span><span class="l-hi">अध्याय 5: संख्याएँ 1: विभाज्यता, गुणनखंड और शेषफल</span></a></li><li><a href="#s5"><span class="l-en">Chapter 6: Numbers 2: digits and letter sums</span><span class="l-hi">अध्याय 6: संख्याएँ 2: अंक और अक्षरों वाले योग</span></a></li><li><a href="#s6"><span class="l-en">Chapter 7: Percentages, profit and interest</span><span class="l-hi">अध्याय 7: प्रतिशत, लाभ और ब्याज</span></a></li><li><a href="#s7"><span class="l-en">Chapter 8: Averages, ratios and mixtures</span><span class="l-hi">अध्याय 8: औसत, अनुपात और मिश्रण</span></a></li><li><a href="#s8"><span class="l-en">Chapter 9: Time, work and speed</span><span class="l-hi">अध्याय 9: समय, कार्य और चाल</span></a></li><li><a href="#s9"><span class="l-en">Chapter 10: Equations, ages and inequalities</span><span class="l-hi">अध्याय 10: समीकरण, आयु और असमिकाएँ</span></a></li><li><a href="#s10"><span class="l-en">Chapter 11: Series and codes</span><span class="l-hi">अध्याय 11: शृंखला और कूट</span></a></li><li><a href="#s11"><span class="l-en">Chapter 12: Statements and conclusions</span><span class="l-hi">अध्याय 12: कथन और निष्कर्ष</span></a></li><li><a href="#s12"><span class="l-en">Chapter 13: Arrangements, ranks, directions and families</span><span class="l-hi">अध्याय 13: क्रम, स्थान, दिशाएँ और परिवार</span></a></li><li><a href="#s13"><span class="l-en">Chapter 14: Counting and probability</span><span class="l-hi">अध्याय 14: गणना और प्रायिकता</span></a></li><li><a href="#s14"><span class="l-en">Chapter 15: Geometry, cubes, clocks and calendars</span><span class="l-hi">अध्याय 15: ज्यामिति, घन, घड़ी और कैलेंडर</span></a></li><li><a href="#s15"><span class="l-en">Chapter 16: Tables, charts and graphs</span><span class="l-hi">अध्याय 16: तालिकाएँ, चार्ट और आलेख</span></a></li><li><a href="#s16"><span class="l-en">Chapter 17: Data sufficiency</span><span class="l-hi">अध्याय 17: आँकड़ा पर्याप्तता</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Chapter 1: The paper, the marks and your plan</h2>
+<p><strong>The rules</strong></p>
+<ul>
+<li>80 questions, 200 marks, 2 hours. A right answer gives <strong>2.5</strong>, a wrong one takes away <strong>0.83</strong>, a blank costs nothing.</li>
+<li>You must get <strong>33%, which is 66.67 marks</strong>. The marks do not count for rank. But below 66.67 you cannot be selected, however good your GS score is.</li>
+</ul>
+<p><strong>Few sure answers beat many guesses</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>You attempt</th>
+<th>Right</th>
+<th>Wrong</th>
+<th>Marks</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30</td>
+<td>28</td>
+<td>2</td>
+<td>68.33</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>40</td>
+<td>32</td>
+<td>8</td>
+<td>73.33</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>50</td>
+<td>35</td>
+<td>15</td>
+<td>75.00</td>
+<td>Pass</td>
+</tr>
+<tr>
+<td>50</td>
+<td>30</td>
+<td>20</td>
+<td>58.33</td>
+<td><strong>Fail</strong></td>
+</tr>
+<tr>
+<td>70</td>
+<td>35</td>
+<td>35</td>
+<td>58.33</td>
+<td><strong>Fail</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>A blind guess among four options is worth <strong>zero</strong> on average: it gains 2.5 once and loses 0.83 three times. If you can strike out one option, a guess gains about 0.28 on average; if two, about 0.83.</li>
+</ul>
+<p><strong>What UPSC asked, 2017 to 2026 (800 questions, by our sorting)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Topic</th>
+<th>Ten papers</th>
+<th>A year, 2017–21</th>
+<th>A year, 2022–26</th>
+<th>Chapters</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Comprehension</td>
+<td>272</td>
+<td>28</td>
+<td>27</td>
+<td>2–4</td>
+</tr>
+<tr>
+<td>Numbers and digits</td>
+<td>105</td>
+<td>7</td>
+<td><strong>14</strong></td>
+<td>5–6</td>
+</tr>
+<tr>
+<td>Reasoning, directions, families</td>
+<td>90</td>
+<td>12</td>
+<td>6</td>
+<td>12–13</td>
+</tr>
+<tr>
+<td>Percentages, ratios, averages, profit</td>
+<td>59</td>
+<td>7</td>
+<td>5</td>
+<td>7–8</td>
+</tr>
+<tr>
+<td>Series and codes</td>
+<td>56</td>
+<td>5</td>
+<td>6</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Counting and probability</td>
+<td>43</td>
+<td>4</td>
+<td>4</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Geometry, clocks, calendars</td>
+<td>41</td>
+<td>5</td>
+<td>4</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Data sufficiency</td>
+<td>40</td>
+<td>2</td>
+<td><strong>6</strong></td>
+<td>17</td>
+</tr>
+<tr>
+<td>Equations and inequalities</td>
+<td>39</td>
+<td>4</td>
+<td>4</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Time, work and speed</td>
+<td>30</td>
+<td>3</td>
+<td>3</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Tables and graphs</td>
+<td>19</td>
+<td>3</td>
+<td>0–1</td>
+<td>16</td>
+</tr>
+<tr>
+<td>Communication skills</td>
+<td>6</td>
+<td>0</td>
+<td>6 in 2026 only</td>
+<td>below</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Two topics have grown: <strong>numbers</strong> and <strong>data sufficiency</strong>. Together they were 9 questions a year and are now 20. Graphs have almost gone.</li>
+</ul>
+<p><strong>A safe way through the two hours</strong></p>
+<div class="flow"><span class="st">0–50 min: comprehension, the shorter passages first</span><span class="ar" aria-hidden="true">›</span><span class="st">50–95 min: the sums and reasoning you know at sight</span><span class="ar" aria-hidden="true">›</span><span class="st">95–115 min: the marked ones where you have a method</span><span class="ar" aria-hidden="true">›</span><span class="st">last 5 min: check the answer sheet</span></div>
+<ul>
+<li>Give no sum more than <strong>two minutes</strong> on the first visit. Mark it and move on. Every question carries the same 2.5 marks.</li>
+</ul>
+<div class="callout"><div class="ct">If maths frightens you</div><p>27 right answers with none wrong already pass. Learn chapters 2, 3 and 4 first, then 7, 8, 11, 12 and 17. These alone cover more than half of the paper. Chapters 5 and 6 come next, because UPSC now asks so many of them.</p></div>
+<p><strong>How to use this guide</strong></p>
+<ul>
+<li>Do each example on paper before you read its answer. Then take the real UPSC questions under the chapter, and then the drill.</li>
+<li>Those questions come from the papers of <strong>2017 to 2022</strong>. The papers of 2023 to 2026 are not used here, so you can sit them as fresh full tests.</li>
+</ul>
+<p><strong>New in 2026: communication skills</strong></p>
+<ul>
+<li><strong>Barriers</strong>: <em>semantic</em>, a word is misunderstood; <em>cognitive</em>, the mind is overloaded or already made up; <em>organisational</em>, too many levels or no feedback; <em>affective</em>, fear, anger or dislike.</li>
+<li><strong>Tools</strong>: a <em>memorandum</em> carries a direction inside an office; a <em>circular</em> sends the same text to many; <em>minutes</em> record what a meeting decided; <em>Bcc</em> sends a hidden copy; a <em>flyer</em> tells the public.</li>
+<li><strong>A good questionnaire</strong> asks only what its purpose needs, one thing at a time, and does not push the reader to an answer.</li>
+<li><strong>A quarrel in the office</strong>: hear both sides, look for the shared goal, and do not treat a person as a sample of their community.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 1: प्रश्नपत्र, अंक और आपकी योजना</h2>
+<p><strong>नियम</strong></p>
+<ul>
+<li>80 प्रश्न, 200 अंक, 2 घंटे। सही उत्तर पर <strong>2.5</strong> अंक, गलत पर <strong>0.83</strong> की कटौती, खाली छोड़ने पर कुछ नहीं।</li>
+<li><strong>33%, यानी 66.67 अंक</strong> लाना ज़रूरी है। ये अंक रैंक में नहीं जुड़ते। पर 66.67 से कम हुए तो GS में कितने भी अच्छे अंक हों, चयन नहीं हो सकता।</li>
+</ul>
+<p><strong>कम पर पक्के उत्तर, बहुत सारे अनुमानों से बेहतर</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रयास</th>
+<th>सही</th>
+<th>गलत</th>
+<th>अंक</th>
+<th>परिणाम</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30</td>
+<td>28</td>
+<td>2</td>
+<td>68.33</td>
+<td>पास</td>
+</tr>
+<tr>
+<td>40</td>
+<td>32</td>
+<td>8</td>
+<td>73.33</td>
+<td>पास</td>
+</tr>
+<tr>
+<td>50</td>
+<td>35</td>
+<td>15</td>
+<td>75.00</td>
+<td>पास</td>
+</tr>
+<tr>
+<td>50</td>
+<td>30</td>
+<td>20</td>
+<td>58.33</td>
+<td><strong>फ़ेल</strong></td>
+</tr>
+<tr>
+<td>70</td>
+<td>35</td>
+<td>35</td>
+<td>58.33</td>
+<td><strong>फ़ेल</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>चार विकल्पों में आँख मूँदकर लगाया अनुमान औसतन <strong>शून्य</strong> देता है: एक बार 2.5 मिलते हैं, तीन बार 0.83 कटते हैं। एक विकल्प हटा सकें तो अनुमान से औसतन लगभग 0.28 अंक का लाभ है; दो हटा सकें तो लगभग 0.83 का।</li>
+</ul>
+<p><strong>UPSC ने क्या पूछा, 2017 से 2026 (800 प्रश्न, हमारे वर्गीकरण से)</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>विषय</th>
+<th>दस प्रश्नपत्र</th>
+<th>प्रति वर्ष, 2017–21</th>
+<th>प्रति वर्ष, 2022–26</th>
+<th>अध्याय</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>बोधगम्यता</td>
+<td>272</td>
+<td>28</td>
+<td>27</td>
+<td>2–4</td>
+</tr>
+<tr>
+<td>संख्याएँ और अंक</td>
+<td>105</td>
+<td>7</td>
+<td><strong>14</strong></td>
+<td>5–6</td>
+</tr>
+<tr>
+<td>तर्कशक्ति, दिशाएँ, परिवार</td>
+<td>90</td>
+<td>12</td>
+<td>6</td>
+<td>12–13</td>
+</tr>
+<tr>
+<td>प्रतिशत, अनुपात, औसत, लाभ</td>
+<td>59</td>
+<td>7</td>
+<td>5</td>
+<td>7–8</td>
+</tr>
+<tr>
+<td>शृंखला और कूट</td>
+<td>56</td>
+<td>5</td>
+<td>6</td>
+<td>11</td>
+</tr>
+<tr>
+<td>गणना और प्रायिकता</td>
+<td>43</td>
+<td>4</td>
+<td>4</td>
+<td>14</td>
+</tr>
+<tr>
+<td>ज्यामिति, घड़ी, कैलेंडर</td>
+<td>41</td>
+<td>5</td>
+<td>4</td>
+<td>15</td>
+</tr>
+<tr>
+<td>आँकड़ा पर्याप्तता</td>
+<td>40</td>
+<td>2</td>
+<td><strong>6</strong></td>
+<td>17</td>
+</tr>
+<tr>
+<td>समीकरण और असमिकाएँ</td>
+<td>39</td>
+<td>4</td>
+<td>4</td>
+<td>10</td>
+</tr>
+<tr>
+<td>समय, कार्य और चाल</td>
+<td>30</td>
+<td>3</td>
+<td>3</td>
+<td>9</td>
+</tr>
+<tr>
+<td>तालिका और आलेख</td>
+<td>19</td>
+<td>3</td>
+<td>0–1</td>
+<td>16</td>
+</tr>
+<tr>
+<td>संचार कौशल</td>
+<td>6</td>
+<td>0</td>
+<td>केवल 2026 में 6</td>
+<td>नीचे</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>दो विषय बढ़े हैं: <strong>संख्याएँ</strong> और <strong>आँकड़ा पर्याप्तता</strong>। दोनों मिलाकर पहले साल में 9 प्रश्न आते थे, अब 20 आते हैं। आलेख लगभग गायब हो गए हैं।</li>
+</ul>
+<p><strong>दो घंटे बिताने का सुरक्षित तरीका</strong></p>
+<div class="flow"><span class="st">0–50 मिनट: बोधगम्यता, छोटे गद्यांश पहले</span><span class="ar" aria-hidden="true">›</span><span class="st">50–95 मिनट: वे गणनाएँ और तर्क जो देखते ही आ जाएँ</span><span class="ar" aria-hidden="true">›</span><span class="st">95–115 मिनट: निशान लगे वे प्रश्न जिनकी विधि पता है</span><span class="ar" aria-hidden="true">›</span><span class="st">अंतिम 5 मिनट: उत्तर पत्रक की जाँच</span></div>
+<ul>
+<li>पहली बार में किसी गणना को <strong>दो मिनट</strong> से ज़्यादा न दें। निशान लगाइए और आगे बढ़िए। हर प्रश्न के अंक बराबर हैं: 2.5।</li>
+</ul>
+<div class="callout"><div class="ct">अगर गणित से डर लगता है</div><p>27 सही और एक भी गलत नहीं, तो भी आप पास हैं। पहले अध्याय 2, 3 और 4 सीखिए, फिर 7, 8, 11, 12 और 17। इतने से ही आधे से ज़्यादा प्रश्नपत्र आ जाता है। उसके बाद अध्याय 5 और 6 आते हैं, क्योंकि UPSC अब इनसे बहुत प्रश्न पूछता है।</p></div>
+<p><strong>इस मार्गदर्शिका का उपयोग कैसे करें</strong></p>
+<ul>
+<li>हर उदाहरण का उत्तर पढ़ने से पहले उसे काग़ज़ पर हल कीजिए। फिर अध्याय के नीचे दिए असली UPSC प्रश्न कीजिए, और उसके बाद अभ्यास।</li>
+<li>वे प्रश्न <strong>2017 से 2022</strong> के प्रश्नपत्रों से हैं। 2023 से 2026 के प्रश्नपत्र यहाँ नहीं लिए गए, ताकि आप उन्हें नए पूरे टेस्ट की तरह दे सकें।</li>
+</ul>
+<p><strong>2026 में नया: संचार कौशल</strong></p>
+<ul>
+<li><strong>बाधाएँ</strong>: <em>शब्दार्थ संबंधी</em>, शब्द का गलत अर्थ समझा गया; <em>संज्ञानात्मक</em>, मन पर बहुत बोझ है या वह पहले से राय बना चुका है; <em>संगठनात्मक</em>, बहुत सारे स्तर या प्रतिक्रिया का अभाव; <em>भावात्मक</em>, डर, क्रोध या नापसंदगी।</li>
+<li><strong>साधन</strong>: <em>ज्ञापन</em> (memorandum) कार्यालय के भीतर निर्देश पहुँचाता है; <em>परिपत्र</em> (circular) एक ही पाठ बहुत लोगों को भेजता है; <em>कार्यवृत्त</em> (minutes) बैठक के निर्णय दर्ज करता है; <em>Bcc</em> छिपी हुई प्रति भेजता है; <em>पर्चा</em> (flyer) जनता को बताता है।</li>
+<li><strong>अच्छी प्रश्नावली</strong> वही पूछती है जो उसके उद्देश्य के लिए चाहिए, एक बार में एक बात पूछती है, और किसी उत्तर की ओर नहीं धकेलती।</li>
+<li><strong>कार्यालय में झगड़ा</strong>: दोनों पक्षों को सुनिए, साझा लक्ष्य खोजिए, और किसी व्यक्ति को उसके समुदाय का नमूना मानकर न चलिए।</li>
+</ul></div></section><div class="qz noprint" data-rk="detail-csat#1"><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s1"><div class="l-en"><h2>Chapter 2: Comprehension: the main message</h2>
+<p>About 80 questions in ten years ask for the crux, the central idea, the message or the best summing up. They came most often from 2021 to 2025.</p>
+<p><strong>Three steps</strong></p>
+<div class="flow"><span class="st">Find the sentence that turns or concludes</span><span class="ar" aria-hidden="true">›</span><span class="st">Say the message in ten words of your own</span><span class="ar" aria-hidden="true">›</span><span class="st">Only then read the options and choose the nearest</span></div>
+<ul>
+<li>The turn is often marked: <em>but, yet, however, therefore, what is needed, the real question is</em>. What stands before "but" is usually the view the author leaves behind.</li>
+<li>Facts and examples hold the message up. They are not the message.</li>
+</ul>
+<p><strong>Five ways an option goes wrong</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Fault</th>
+<th>How it looks</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Too narrow</td>
+<td>True, but covers one example or one sentence</td>
+</tr>
+<tr>
+<td>Too wide</td>
+<td>Speaks of the world when the passage speaks of one city</td>
+</tr>
+<tr>
+<td>From outside</td>
+<td>True in life, not said here</td>
+</tr>
+<tr>
+<td>Too strong</td>
+<td>"Only", "must", "never" where the author is careful</td>
+</tr>
+<tr>
+<td>Turned round</td>
+<td>Cause and effect, or the two sides, have changed places</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>What the ten years show</strong></p>
+<ul>
+<li>We counted the 151 comprehension questions that have four plain options. An option with an absolute word (<em>only, all, never, must, cannot</em>) was right <strong>18%</strong> of the time. One with a careful word (<em>may, can, often, likely</em>) was right <strong>38%</strong> of the time. Chance would be 25%.</li>
+<li>So an absolute word is a warning, not a proof. If the passage itself is absolute, the right option may be too.</li>
+<li>The longest option was right 24% of the time. Length tells you nothing.</li>
+</ul>
+<p><strong>Example 1</strong></p>
+<p><em>For years the city met each summer's shortage by drilling deeper borewells. Each new well gave water for a season or two and then ran dry, while the old tanks that once refilled the ground were filled up and built upon. Engineers now speak of a crisis of supply. It would be truer to speak of a crisis of memory: the town has forgotten how its water used to return to the earth.</em></p>
+<p>What is the central message?</p>
+<p>(a) Cities must ban borewells.<br />
+(b) The shortage comes from neglecting the ways in which groundwater was refilled.<br />
+(c) Engineers do not understand water supply.<br />
+(d) Old tanks gave more water than borewells do.</p>
+<ul>
+<li><strong>Answer: (b).</strong> The turn is "It would be truer to speak of". (a) is a remedy that the author does not give. (c) is too strong. (d) compares two amounts that the passage never compares.</li>
+</ul>
+<p><strong>Example 2: "the most practical suggestion"</strong></p>
+<p><em>Most farmers in the district own a phone, and weather warnings are sent to every one of them. Yet after the last hailstorm fewer than one in ten said that the message had changed what they did. The warnings came in a language they did not read, named the district but not the village, and gave no advice.</em></p>
+<p>(a) Phones should be given free to all farmers.<br />
+(b) Crop insurance should be made compulsory.<br />
+(c) Warnings should be local, in the farmers' language, and say what to do.<br />
+(d) Forecasting should be left to private companies.</p>
+<ul>
+<li><strong>Answer: (c).</strong> In this type, find the <strong>cause</strong> that the passage names and choose the action that removes it. The passage names three faults of the message; only (c) mends them.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 2: बोधगम्यता: मुख्य संदेश</h2>
+<p>दस वर्षों में लगभग 80 प्रश्नों ने सार, केंद्रीय विचार, संदेश या सबसे अच्छा सारांश पूछा। ये 2021 से 2025 के बीच सबसे अधिक आए।</p>
+<p><strong>तीन चरण</strong></p>
+<div class="flow"><span class="st">वह वाक्य खोजिए जहाँ बात मुड़ती या पूरी होती है</span><span class="ar" aria-hidden="true">›</span><span class="st">संदेश को अपने दस शब्दों में कहिए</span><span class="ar" aria-hidden="true">›</span><span class="st">तभी विकल्प पढ़िए और सबसे पास वाला चुनिए</span></div>
+<ul>
+<li>मोड़ के निशान अक्सर मिलते हैं: <em>परंतु, फिर भी, इसलिए, ज़रूरत इस बात की है, असली प्रश्न यह है</em>। "परंतु" से पहले प्रायः वह विचार होता है जिसे लेखक पीछे छोड़ रहा है।</li>
+<li>तथ्य और उदाहरण संदेश को सहारा देते हैं। वे स्वयं संदेश नहीं हैं।</li>
+</ul>
+<p><strong>विकल्प के गलत होने के पाँच रूप</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>दोष</th>
+<th>कैसा दिखता है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>बहुत संकीर्ण</td>
+<td>सही है, पर केवल एक उदाहरण या एक वाक्य को समेटता है</td>
+</tr>
+<tr>
+<td>बहुत व्यापक</td>
+<td>गद्यांश एक शहर की बात करता है और विकल्प पूरी दुनिया की</td>
+</tr>
+<tr>
+<td>बाहर से आया</td>
+<td>जीवन में सच है, पर यहाँ कहा नहीं गया</td>
+</tr>
+<tr>
+<td>बहुत कठोर</td>
+<td>जहाँ लेखक सँभलकर बोलता है वहाँ "केवल", "अवश्य", "कभी नहीं"</td>
+</tr>
+<tr>
+<td>उलटा</td>
+<td>कारण और परिणाम, या दोनों पक्ष, आपस में बदल गए हैं</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>दस वर्ष क्या दिखाते हैं</strong></p>
+<ul>
+<li>हमने बोधगम्यता के वे 151 प्रश्न गिने जिनमें चार सीधे विकल्प हैं। जिस विकल्प में कोई निरपेक्ष शब्द था (<em>केवल, सभी, कभी नहीं, अवश्य, नहीं हो सकता</em>), वह <strong>18%</strong> बार सही निकला। जिसमें सँभला हुआ शब्द था (<em>हो सकता है, प्रायः, संभवतः</em>), वह <strong>38%</strong> बार सही निकला। संयोग से 25% होता। (गिनती अंग्रेज़ी पाठ पर की गई है।)</li>
+<li>इसलिए निरपेक्ष शब्द एक चेतावनी है, प्रमाण नहीं। गद्यांश स्वयं निरपेक्ष हो, तो सही विकल्प भी वैसा हो सकता है।</li>
+<li>सबसे लंबा विकल्प 24% बार सही था। लंबाई से कुछ पता नहीं चलता।</li>
+</ul>
+<p><strong>उदाहरण 1</strong></p>
+<p><em>वर्षों तक शहर हर गर्मी की कमी को और गहरे बोरवेल खोदकर पूरा करता रहा। हर नया कुआँ एक-दो मौसम पानी देता और फिर सूख जाता, जबकि ज़मीन को दोबारा भरने वाले पुराने तालाब पाट दिए गए और उन पर मकान बन गए। इंजीनियर अब इसे आपूर्ति का संकट कहते हैं। इसे स्मृति का संकट कहना ज़्यादा सच होगा: शहर भूल गया है कि उसका पानी धरती में लौटता कैसे था।</em></p>
+<p>केंद्रीय संदेश क्या है?</p>
+<p>(a) शहरों को बोरवेल पर रोक लगा देनी चाहिए।<br />
+(b) पानी की कमी इसलिए है कि भूजल को फिर से भरने के तरीकों की उपेक्षा हुई।<br />
+(c) इंजीनियर जल आपूर्ति को नहीं समझते।<br />
+(d) पुराने तालाब बोरवेल से ज़्यादा पानी देते थे।</p>
+<ul>
+<li><strong>उत्तर: (b)।</strong> मोड़ है "इसे स्मृति का संकट कहना ज़्यादा सच होगा"। (a) ऐसा उपाय है जो लेखक नहीं बताता। (c) बहुत कठोर है। (d) दो मात्राओं की तुलना करता है, जो गद्यांश कहीं नहीं करता।</li>
+</ul>
+<p><strong>उदाहरण 2: "सबसे व्यावहारिक सुझाव"</strong></p>
+<p><em>ज़िले के अधिकतर किसानों के पास फ़ोन है, और मौसम की चेतावनी उनमें से हर एक को भेजी जाती है। फिर भी पिछली ओलावृष्टि के बाद दस में से एक से भी कम ने कहा कि संदेश से उनके काम में कोई बदलाव आया। चेतावनी ऐसी भाषा में थी जिसे वे पढ़ते नहीं, उसमें ज़िले का नाम था पर गाँव का नहीं, और कोई सलाह नहीं थी।</em></p>
+<p>(a) सभी किसानों को मुफ़्त फ़ोन दिए जाएँ।<br />
+(b) फ़सल बीमा अनिवार्य कर दिया जाए।<br />
+(c) चेतावनी स्थानीय हो, किसानों की भाषा में हो और बताए कि करना क्या है।<br />
+(d) मौसम का पूर्वानुमान निजी कंपनियों पर छोड़ दिया जाए।</p>
+<ul>
+<li><strong>उत्तर: (c)।</strong> ऐसे प्रश्न में वह <strong>कारण</strong> खोजिए जो गद्यांश बताता है, और वह काम चुनिए जो उस कारण को दूर करे। गद्यांश संदेश के तीन दोष बताता है; केवल (c) उन्हें ठीक करता है।</li>
+</ul></div></section><div class="qz noprint" data-rk="detail-csat#2"><a class="btn pri" href="csat-ch02.html" data-tid="csat-ch02"><span class="l-en">UPSC questions on this chapter (19)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (19)</span></a><a class="btn" href="csat-ch02-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s2"><div class="l-en"><h2>Chapter 3: Comprehension: inferences and what the passage says</h2>
+<p>This is the largest group: about 110 questions in ten years. In 2026 nearly all the comprehension questions were of this kind, with numbered statements to be checked against a dense text.</p>
+<p><strong>One test for every inference</strong></p>
+<div class="callout"><div class="ct">Ask this</div><p>Could the passage be true and this statement still be false? If yes, throw it out.</p></div>
+<ul>
+<li><strong>Inference, implication, corollary</strong>: all three must follow from the text. A corollary follows at once, often by turning the sentence round.</li>
+<li><strong>"According to the passage"</strong>: put your finger on the line. Match <em>who</em>, <em>what</em>, <em>how many</em> and <em>when</em>.</li>
+</ul>
+<p><strong>Where statements slip</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>The passage says</th>
+<th>The statement says</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Some, many</td>
+<td>Most, all</td>
+<td>Does not follow</td>
+</tr>
+<tr>
+<td>A came before B</td>
+<td>A caused B</td>
+<td>Does not follow</td>
+</tr>
+<tr>
+<td>A is one cause</td>
+<td>A is the main cause</td>
+<td>Does not follow</td>
+</tr>
+<tr>
+<td>Has risen</td>
+<td>Will go on rising</td>
+<td>Does not follow</td>
+</tr>
+<tr>
+<td>True of the group</td>
+<td>True of each member</td>
+<td>Does not follow</td>
+</tr>
+<tr>
+<td>A rose by 5</td>
+<td>A is now higher than B</td>
+<td>Does not follow: no levels given</td>
+</tr>
+<tr>
+<td>Up by 8 percentage points</td>
+<td>Up by 8 per cent</td>
+<td>Different things</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Example 1</strong></p>
+<p><em>In the study, villages that received piped water saw girls' attendance at school rise by 8 percentage points in two years. Boys' attendance did not change. The researchers note that fetching water had taken girls two hours a day on average. They add that where the pipes ran dry in summer, attendance fell back in those months.</em></p>
+<ol>
+<li>Fetching water had been one reason why girls missed school.</li>
+<li>Piped water raises the attendance of all children.</li>
+<li>A pipe is not enough; the water must keep flowing.</li>
+<li>Girls now attend school more than boys do.</li>
+</ol>
+<ul>
+<li><strong>Answer: 1 and 3 only.</strong> 2 fails because boys' attendance did not change. 4 fails because the passage gives a rise, not the level of either group.</li>
+</ul>
+<p><strong>Example 2: a corollary</strong></p>
+<p><em>No common good lasts long if those who use it take no part in its care.</em></p>
+<ul>
+<li><strong>Follows</strong>: "If a village tank has lasted for generations, its users have taken part in its care." This is the sentence turned round: <em>if not Q, then not P</em>.</li>
+<li><strong>Does not follow</strong>: "Whatever its users care for will last." Care is needed, but the passage does not say that it is enough.</li>
+</ul>
+<p><strong>Long passages with several questions</strong></p>
+<ul>
+<li>Read the first question, then the passage once at a steady pace, marking names, numbers and turning words. Do not read again from the top: go back only to the line you need.</li>
+<li>A passage of 200 words with one question earns the same 2.5 marks as one of 60 words. Do the short ones first.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 3: बोधगम्यता: निष्कर्ष और गद्यांश क्या कहता है</h2>
+<p>यह सबसे बड़ा समूह है: दस वर्षों में लगभग 110 प्रश्न। 2026 में बोधगम्यता के लगभग सभी प्रश्न इसी प्रकार के थे: क्रमांकित कथन, जिन्हें एक कठिन पाठ से मिलाना था।</p>
+<p><strong>हर निष्कर्ष के लिए एक कसौटी</strong></p>
+<div class="callout"><div class="ct">यह पूछिए</div><p>क्या ऐसा हो सकता है कि गद्यांश सच हो और यह कथन फिर भी झूठ हो? अगर हाँ, तो उसे हटा दीजिए।</p></div>
+<ul>
+<li><strong>निष्कर्ष, निहितार्थ, उपप्रमेय</strong>: तीनों को पाठ से निकलना चाहिए। उपप्रमेय (corollary) तुरंत निकलता है, अक्सर वाक्य को घुमाकर कहने से।</li>
+<li><strong>"गद्यांश के अनुसार"</strong>: पंक्ति पर उँगली रखिए। <em>कौन</em>, <em>क्या</em>, <em>कितना</em> और <em>कब</em> मिलाइए।</li>
+</ul>
+<p><strong>कथन कहाँ फिसलते हैं</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>गद्यांश कहता है</th>
+<th>कथन कहता है</th>
+<th>निर्णय</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>कुछ, बहुत-से</td>
+<td>अधिकतर, सभी</td>
+<td>नहीं निकलता</td>
+</tr>
+<tr>
+<td>A, B से पहले आया</td>
+<td>A के कारण B हुआ</td>
+<td>नहीं निकलता</td>
+</tr>
+<tr>
+<td>A एक कारण है</td>
+<td>A मुख्य कारण है</td>
+<td>नहीं निकलता</td>
+</tr>
+<tr>
+<td>बढ़ा है</td>
+<td>आगे भी बढ़ता रहेगा</td>
+<td>नहीं निकलता</td>
+</tr>
+<tr>
+<td>समूह के लिए सच</td>
+<td>हर सदस्य के लिए सच</td>
+<td>नहीं निकलता</td>
+</tr>
+<tr>
+<td>A में 5 की वृद्धि हुई</td>
+<td>A अब B से ऊपर है</td>
+<td>नहीं निकलता: स्तर दिए ही नहीं गए</td>
+</tr>
+<tr>
+<td>8 प्रतिशत अंक की वृद्धि</td>
+<td>8 प्रतिशत की वृद्धि</td>
+<td>दो अलग बातें</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>उदाहरण 1</strong></p>
+<p><em>अध्ययन में जिन गाँवों को नल का पानी मिला, वहाँ दो वर्षों में लड़कियों की स्कूल उपस्थिति 8 प्रतिशत अंक बढ़ी। लड़कों की उपस्थिति नहीं बदली। शोधकर्ता बताते हैं कि पानी लाने में लड़कियों के औसतन दो घंटे रोज़ लगते थे। वे यह भी जोड़ते हैं कि जहाँ गर्मियों में नल सूख गए, वहाँ उन महीनों में उपस्थिति फिर गिर गई।</em></p>
+<ol>
+<li>पानी लाना एक कारण था जिससे लड़कियाँ स्कूल नहीं जा पाती थीं।</li>
+<li>नल का पानी सभी बच्चों की उपस्थिति बढ़ाता है।</li>
+<li>नल काफ़ी नहीं है; पानी लगातार आना चाहिए।</li>
+<li>अब लड़कियाँ लड़कों से ज़्यादा स्कूल जाती हैं।</li>
+</ol>
+<ul>
+<li><strong>उत्तर: केवल 1 और 3।</strong> 2 गलत है, क्योंकि लड़कों की उपस्थिति नहीं बदली। 4 गलत है, क्योंकि गद्यांश वृद्धि बताता है, किसी समूह का स्तर नहीं।</li>
+</ul>
+<p><strong>उदाहरण 2: उपप्रमेय</strong></p>
+<p><em>कोई भी साझा संपत्ति लंबे समय तक नहीं टिकती, अगर उसका उपयोग करने वाले उसकी देखभाल में भाग नहीं लेते।</em></p>
+<ul>
+<li><strong>निकलता है</strong>: "अगर गाँव का तालाब पीढ़ियों से टिका है, तो उसका उपयोग करने वालों ने उसकी देखभाल की है।" यह वही वाक्य है, घुमाकर कहा गया: <em>Q नहीं, तो P नहीं</em>।</li>
+<li><strong>नहीं निकलता</strong>: "जिसकी देखभाल लोग करेंगे, वह टिकेगा ही।" देखभाल ज़रूरी है, पर गद्यांश यह नहीं कहता कि वह काफ़ी है।</li>
+</ul>
+<p><strong>कई प्रश्नों वाले लंबे गद्यांश</strong></p>
+<ul>
+<li>पहला प्रश्न पढ़िए, फिर गद्यांश एक बार समान गति से पढ़िए; नाम, संख्याएँ और मोड़ वाले शब्द चिह्नित कीजिए। दोबारा शुरू से न पढ़िए: केवल उस पंक्ति पर लौटिए जिसकी ज़रूरत है।</li>
+<li>200 शब्दों का एक प्रश्न वाला गद्यांश भी 2.5 अंक ही देता है, 60 शब्दों वाला भी। छोटे पहले कीजिए।</li>
+</ul></div></section><div class="qz noprint" data-rk="detail-csat#3"><a class="btn pri" href="csat-ch03.html" data-tid="csat-ch03"><span class="l-en">UPSC questions on this chapter (23)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (23)</span></a><a class="btn" href="csat-ch03-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s3"><div class="l-en"><h2>Chapter 4: Comprehension: assumptions</h2>
+<p>About 80 questions in ten years: 15 in 2019, 13 in 2025, only 2 in 2026. The usual form is two statements and "which of the above assumptions is/are valid?"</p>
+<p><strong>What "valid" means in this paper</strong></p>
+<ul>
+<li>In logic, an assumption is something <strong>unstated</strong> that the argument needs. UPSC uses the word more loosely. In its keys, a statement is valid if the passage <strong>needs it or clearly supports it</strong>. Do not reject one just because the passage says it.</li>
+</ul>
+<p><strong>Four tests, in this order</strong></p>
+<div class="flow"><span class="st">Is it about the same thing as the passage?</span><span class="ar" aria-hidden="true">›</span><span class="st">Is it as careful as the passage?</span><span class="ar" aria-hidden="true">›</span><span class="st">Deny it: does the argument fall?</span><span class="ar" aria-hidden="true">›</span><span class="st">Does it need a fact from outside?</span></div>
+<ul>
+<li><strong>Deny it.</strong> If the opposite would ruin the argument, the assumption is valid. If the argument stands anyway, it is not.</li>
+<li><strong>Beware of the leap to policy.</strong> A passage that describes a problem does not assume your favourite solution, nor any solution.</li>
+<li><strong>Beware of "only".</strong> The passage gives a cause; the statement calls it the only cause.</li>
+</ul>
+<div class="callout"><div class="ct">Do not fear "Neither"</div><p>Of the 48 two-statement assumption questions in ten years, the key was "Neither" in 17, one of the two in 21 and "Both" in 10. "Neither" is a normal answer here.</p></div>
+<p><strong>Example 1</strong></p>
+<p><em>A town that wants fewer cars cannot simply raise the price of parking. Where buses are rare and footpaths broken, people pay the higher price and drive on. Cities that cut traffic first gave people another way to travel, and only then made driving dearer.</em></p>
+<ol>
+<li>Many people will leave their cars if there is a good alternative.</li>
+<li>Parking charges have no effect on traffic in any city.</li>
+</ol>
+<ul>
+<li><strong>Answer: 1 only.</strong> Deny 1: if nobody would leave the car even then, the advice falls, so it is valid. Statement 2 goes too far: in the cities that succeeded, dearer driving was part of the plan.</li>
+</ul>
+<p><strong>Example 2</strong></p>
+<p><em>Solar pumps have spread fast in the State, helped by a subsidy of 60 per cent. Groundwater in the same blocks has fallen faster than before, for a pump that costs nothing to run is rarely switched off.</em></p>
+<ol>
+<li>The subsidy on solar pumps should be ended.</li>
+<li>Groundwater has fallen only because of solar pumps.</li>
+</ol>
+<ul>
+<li><strong>Answer: Neither.</strong> The author points out a side effect and gives no remedy. "Only" is not in the passage: water was falling before, too.</li>
+</ul>
+<p><strong>Example 3: the single-answer form</strong></p>
+<p><em>A language lives in the kitchen and the playground, not in the academy.</em></p>
+<ul>
+<li>The author assumes that <strong>daily use, more than official support, keeps a language alive</strong>. "Academies harm languages" goes too far; "children learn languages faster than adults" is from outside.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अध्याय 4: बोधगम्यता: पूर्वधारणाएँ</h2>
+<p>दस वर्षों में लगभग 80 प्रश्न: 2019 में 15, 2025 में 13, और 2026 में केवल 2। आम रूप है दो कथन और "उपर्युक्त पूर्वधारणाओं में से कौन-सी वैध है/हैं?"</p>
+<p><strong>इस प्रश्नपत्र में "वैध" का अर्थ</strong></p>
+<ul>
+<li>तर्कशास्त्र में पूर्वधारणा वह <strong>अनकही</strong> बात है जिसकी तर्क को ज़रूरत होती है। UPSC इस शब्द को ढीले अर्थ में लेता है। उसकी उत्तर कुंजियों में कथन तब वैध है जब गद्यांश को उसकी <strong>ज़रूरत हो या गद्यांश साफ़ तौर पर उसका समर्थन करे</strong>। किसी कथन को केवल इसलिए न हटाइए कि वह गद्यांश में कहा गया है।</li>
+</ul>
+<p><strong>चार कसौटियाँ, इसी क्रम में</strong></p>
+<div class="flow"><span class="st">क्या यह उसी विषय पर है जिस पर गद्यांश है?</span><span class="ar" aria-hidden="true">›</span><span class="st">क्या यह गद्यांश जितना ही सँभला हुआ है?</span><span class="ar" aria-hidden="true">›</span><span class="st">इसे नकारिए: क्या तर्क गिर जाता है?</span><span class="ar" aria-hidden="true">›</span><span class="st">क्या इसे बाहर का कोई तथ्य चाहिए?</span></div>
+<ul>
+<li><strong>नकारकर देखिए।</strong> अगर उलटी बात तर्क को तोड़ देती है, तो पूर्वधारणा वैध है। अगर तर्क फिर भी खड़ा रहता है, तो नहीं।</li>
+<li><strong>नीति की ओर छलाँग से बचिए।</strong> समस्या बताने वाला गद्यांश आपका पसंदीदा समाधान मानकर नहीं चलता, और न ही कोई समाधान।</li>
+<li><strong>"केवल" से सावधान।</strong> गद्यांश एक कारण देता है; कथन उसे एकमात्र कारण कह देता है।</li>
+</ul>
+<div class="callout"><div class="ct">"न तो 1, न ही 2" से न डरिए</div><p>दस वर्षों के दो कथनों वाले 48 पूर्वधारणा प्रश्नों में उत्तर 17 बार "न तो 1, न ही 2" था, 21 बार दोनों में से एक, और 10 बार "दोनों"। यहाँ "कोई नहीं" एक सामान्य उत्तर है।</p></div>
+<p><strong>उदाहरण 1</strong></p>
+<p><em>जो शहर कम कारें चाहता है, वह केवल पार्किंग का दाम बढ़ाकर काम नहीं चला सकता। जहाँ बसें कम हों और फुटपाथ टूटे हों, वहाँ लोग बढ़ा हुआ दाम देते हैं और कार चलाते रहते हैं। जिन शहरों ने यातायात घटाया, उन्होंने पहले लोगों को आने-जाने का दूसरा साधन दिया, और तभी कार चलाना महँगा किया।</em></p>
+<ol>
+<li>अच्छा विकल्प हो तो बहुत-से लोग कार छोड़ देंगे।</li>
+<li>पार्किंग शुल्क का किसी भी शहर के यातायात पर कोई असर नहीं होता।</li>
+</ol>
+<ul>
+<li><strong>उत्तर: केवल 1।</strong> 1 को नकारिए: अगर तब भी कोई कार न छोड़े, तो सलाह ही गिर जाती है, इसलिए यह वैध है। कथन 2 बहुत आगे चला जाता है: सफल शहरों में कार चलाना महँगा करना योजना का हिस्सा था।</li>
+</ul>
+<p><strong>उदाहरण 2</strong></p>
+<p><em>60 प्रतिशत सब्सिडी की मदद से राज्य में सौर पंप तेज़ी से फैले हैं। उन्हीं विकासखंडों में भूजल पहले से तेज़ी से गिरा है, क्योंकि जिस पंप को चलाने में कुछ खर्च नहीं होता उसे शायद ही कोई बंद करता है।</em></p>
+<ol>
+<li>सौर पंपों की सब्सिडी समाप्त कर देनी चाहिए।</li>
+<li>भूजल केवल सौर पंपों के कारण गिरा है।</li>
+</ol>
+<ul>
+<li><strong>उत्तर: न तो 1, न ही 2।</strong> लेखक एक दुष्प्रभाव दिखाता है, कोई उपाय नहीं बताता। "केवल" गद्यांश में नहीं है: पानी पहले भी गिर रहा था।</li>
+</ul>
+<p><strong>उदाहरण 3: एक उत्तर वाला रूप</strong></p>
+<p><em>भाषा रसोई और खेल के मैदान में जीती है, अकादमी में नहीं।</em></p>
+<ul>
+<li>लेखक मानकर चलता है कि <strong>भाषा को सरकारी सहारे से ज़्यादा रोज़ का उपयोग जीवित रखता है</strong>। "अकादमियाँ भाषा को नुकसान पहुँचाती हैं" बहुत आगे की बात है; "बच्चे बड़ों से जल्दी भाषा सीखते हैं" बाहर से आया है।</li>
+</ul></div></section><div class="qz noprint" data-rk="detail-csat#4"><a class="btn pri" href="csat-ch04.html" data-tid="csat-ch04"><span class="l-en">UPSC questions on this chapter (23)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (23)</span></a><a class="btn" href="csat-ch04-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s4"><div class="l-en"><h2>Chapter 5: Numbers 1: divisibility, factors and remainders</h2>
+<p>Numbers and digits together gave 105 questions in ten years, 69 of them since 2022. No other sums pay back your time so well.</p>
+<p><strong>Beyond the usual divisibility rules</strong></p>
+<ul>
+<li><strong>7</strong>: double the last digit and take it from the rest. 1,799 → 179 − 18 = 161 → 16 − 2 = 14, so yes.</li>
+<li><strong>1001 = 7 × 11 × 13.</strong> So any number of the form <em>abcabc</em> divides by 7, 11 and 13.</li>
+<li><strong>111 = 3 × 37.</strong> So 222, 333 … 999 all divide by 37.</li>
+<li>A number and the <strong>sum of its digits</strong> leave the same remainder when divided by 9 (and by 3).</li>
+</ul>
+<p><strong>Odd, even and prime</strong></p>
+<ul>
+<li>Odd × odd = odd; any even factor makes the product even. Odd ± odd = even; odd ± even = odd.</li>
+<li><strong>2 is the only even prime.</strong> If two primes add up to an odd number, one of them is 2.</li>
+<li>Primes below 50: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47.</li>
+</ul>
+<p><strong>LCM and HCF: which one?</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>The question says</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Least number that leaves the <strong>same remainder r</strong> each time</td>
+<td>LCM + r</td>
+</tr>
+<tr>
+<td>Remainders differ, but each is <strong>d less than its divisor</strong></td>
+<td>LCM − d</td>
+</tr>
+<tr>
+<td>Greatest number that divides all with the <strong>same remainder</strong></td>
+<td>HCF of the <strong>differences</strong></td>
+</tr>
+<tr>
+<td>Bells ring together again, runners meet again</td>
+<td>LCM of the times</td>
+</tr>
+<tr>
+<td>Largest equal bottle, tile or piece</td>
+<td>HCF</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Powers, zeros, last digits</strong></p>
+<ul>
+<li><strong>Zeros at the end</strong> come from pairs of 2 and 5. Count the 5s if there are plenty of 2s. For n!, add n/5 + n/25 + n/125 …, whole parts only.</li>
+<li><strong>Last digit of a power</strong> repeats every four: divide the power by 4 and use the remainder (0 means the fourth).</li>
+<li><strong>Remainder of a product</strong> = product of the remainders. For "divided by 100", keep only the last two digits at every step.</li>
+</ul>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>Smallest four-digit number that leaves 5 when divided by 6, 8 or 9.</em> The LCM is 72. 72 × 14 = 1,008 is the first multiple above 1,000 − 5, so <strong>1,013</strong>.</li>
+<li><em>Smallest number that leaves 3, 4 and 6 when divided by 5, 6 and 8.</em> Each remainder is 2 less than its divisor. LCM 120 − 2 = <strong>118</strong>.</li>
+<li><em>Greatest number that divides 122, 164 and 227 with the same remainder.</em> The differences are 42, 63 and 105. Their HCF is <strong>21</strong> (the remainder is 17).</li>
+<li><em>Zeros at the end of 60!</em> 60/5 = 12 and 60/25 = 2, so <strong>14</strong>.</li>
+<li><em>Remainder when 7¹⁰⁰ is divided by 5.</em> Powers of 7 leave 2, 4, 3, 1, and repeat. 100 is a multiple of 4, so <strong>1</strong>.</li>
+<li><em>Last two digits of 43 × 57 × 61.</em> 43 × 57 = 2,451, keep 51. 51 × 61 = 3,111, so <strong>11</strong>.</li>
+<li><em>How many factors has 720?</em> 720 = 2⁴ × 3² × 5, so 5 × 3 × 2 = <strong>30</strong>.</li>
+<li><em>For how many whole numbers x does x divide 5x + 48?</em> x always divides 5x, so x must divide 48 = 2⁴ × 3. That gives 5 × 2 = <strong>10</strong>.</li>
+</ol>
+<div class="callout"><div class="ct">Only squares are odd</div><p>A number has an odd number of factors only if it is a perfect square. This one line settles many statement questions.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 5: संख्याएँ 1: विभाज्यता, गुणनखंड और शेषफल</h2>
+<p>संख्याओं और अंकों से दस वर्षों में 105 प्रश्न आए, जिनमें 69 केवल 2022 के बाद। कोई और गणना आपके समय का इतना अच्छा फल नहीं देती।</p>
+<p><strong>विभाज्यता के आम नियमों से आगे</strong></p>
+<ul>
+<li><strong>7</strong>: अंतिम अंक को दुगुना करके शेष संख्या में से घटाइए। 1,799 → 179 − 18 = 161 → 16 − 2 = 14, इसलिए हाँ।</li>
+<li><strong>1001 = 7 × 11 × 13।</strong> इसलिए <em>abcabc</em> रूप की हर संख्या 7, 11 और 13 से विभाज्य है।</li>
+<li><strong>111 = 3 × 37।</strong> इसलिए 222, 333 … 999 सभी 37 से विभाज्य हैं।</li>
+<li>किसी संख्या और उसके <strong>अंकों के योग</strong> को 9 (और 3) से भाग देने पर एक ही शेषफल बचता है।</li>
+</ul>
+<p><strong>विषम, सम और अभाज्य</strong></p>
+<ul>
+<li>विषम × विषम = विषम; एक भी गुणनखंड सम हो तो गुणनफल सम है। विषम ± विषम = सम; विषम ± सम = विषम।</li>
+<li><strong>2 अकेली सम अभाज्य संख्या है।</strong> दो अभाज्य संख्याओं का योग विषम हो, तो उनमें से एक 2 है।</li>
+<li>50 से छोटी अभाज्य संख्याएँ: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47।</li>
+</ul>
+<p><strong>LCM (ल.स.) या HCF (म.स.): कौन-सा?</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रश्न कहता है</th>
+<th>लगाइए</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>वह सबसे छोटी संख्या जिससे हर बार <strong>एक ही शेषफल r</strong> बचे</td>
+<td>LCM + r</td>
+</tr>
+<tr>
+<td>शेषफल अलग हैं, पर हर एक अपने <strong>भाजक से d कम</strong> है</td>
+<td>LCM − d</td>
+</tr>
+<tr>
+<td>वह सबसे बड़ी संख्या जो सबको <strong>एक ही शेषफल</strong> के साथ भाग दे</td>
+<td><strong>अंतरों</strong> का HCF</td>
+</tr>
+<tr>
+<td>घंटियाँ फिर साथ बजें, धावक फिर मिलें</td>
+<td>समयों का LCM</td>
+</tr>
+<tr>
+<td>सबसे बड़ी बराबर बोतल, टाइल या टुकड़ा</td>
+<td>HCF</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>घात, शून्य, अंतिम अंक</strong></p>
+<ul>
+<li><strong>अंत के शून्य</strong> 2 और 5 के जोड़ों से बनते हैं। 2 काफ़ी हों तो 5 गिनिए। n! के लिए n/5 + n/25 + n/125 … जोड़िए, केवल पूर्ण भाग लेकर।</li>
+<li><strong>घात का अंतिम अंक</strong> हर चार पर दोहराता है: घात को 4 से भाग दीजिए और शेषफल देखिए (0 का अर्थ है चौथा)।</li>
+<li><strong>गुणनफल का शेषफल</strong> = शेषफलों का गुणनफल। "100 से भाग" में हर चरण पर केवल अंतिम दो अंक रखिए।</li>
+</ul>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>चार अंकों की सबसे छोटी संख्या, जिसे 6, 8 या 9 से भाग देने पर 5 बचे।</em> LCM 72 है। 1,000 − 5 से ऊपर पहला गुणज 72 × 14 = 1,008 है, इसलिए <strong>1,013</strong>।</li>
+<li><em>सबसे छोटी संख्या, जिसे 5, 6 और 8 से भाग देने पर 3, 4 और 6 बचें।</em> हर शेषफल अपने भाजक से 2 कम है। LCM 120 − 2 = <strong>118</strong>।</li>
+<li><em>सबसे बड़ी संख्या, जो 122, 164 और 227 को एक ही शेषफल के साथ भाग दे।</em> अंतर 42, 63 और 105 हैं। उनका HCF <strong>21</strong> है (शेषफल 17)।</li>
+<li><em>60! के अंत में शून्य।</em> 60/5 = 12 और 60/25 = 2, इसलिए <strong>14</strong>।</li>
+<li><em>7¹⁰⁰ को 5 से भाग देने पर शेषफल।</em> 7 की घातों से 2, 4, 3, 1 बचते हैं और यही दोहराता है। 100, 4 का गुणज है, इसलिए <strong>1</strong>।</li>
+<li><em>43 × 57 × 61 के अंतिम दो अंक।</em> 43 × 57 = 2,451, 51 रखिए। 51 × 61 = 3,111, इसलिए <strong>11</strong>।</li>
+<li><em>720 के कितने गुणनखंड हैं?</em> 720 = 2⁴ × 3² × 5, इसलिए 5 × 3 × 2 = <strong>30</strong>।</li>
+<li><em>x की कितनी पूर्ण संख्याओं के लिए x, 5x + 48 को भाग देता है?</em> x, 5x को सदा भाग देता है, इसलिए उसे 48 = 2⁴ × 3 को भाग देना होगा। 5 × 2 = <strong>10</strong>।</li>
+</ol>
+<div class="callout"><div class="ct">केवल वर्ग संख्याएँ</div><p>किसी संख्या के गुणनखंडों की संख्या विषम तभी होती है जब वह पूर्ण वर्ग हो। यह एक पंक्ति कथनों वाले कई प्रश्न सुलझा देती है।</p></div></div></section><div class="qz noprint" data-rk="detail-csat#5"><a class="btn pri" href="csat-ch05.html" data-tid="csat-ch05"><span class="l-en">UPSC questions on this chapter (21)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (21)</span></a><a class="btn" href="csat-ch05-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-01.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s5"><div class="l-en"><h2>Chapter 6: Numbers 2: digits and letter sums</h2>
+<p><strong>Write the number out</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Form</th>
+<th>Equals</th>
+<th>So</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AB</td>
+<td>10A + B</td>
+<td></td>
+</tr>
+<tr>
+<td>AB + BA</td>
+<td>11(A + B)</td>
+<td>Always a multiple of 11</td>
+</tr>
+<tr>
+<td>AB − BA</td>
+<td>9(A − B)</td>
+<td>Always a multiple of 9</td>
+</tr>
+<tr>
+<td>ABC − CBA</td>
+<td>99(A − C)</td>
+<td>Always a multiple of 99</td>
+</tr>
+<tr>
+<td>ABC + BCA + CAB</td>
+<td>111(A + B + C)</td>
+<td>Always a multiple of 37</td>
+</tr>
+<tr>
+<td>All six numbers from A, B, C</td>
+<td>222(A + B + C)</td>
+<td>Three different digits, none of them 0</td>
+</tr>
+<tr>
+<td>AAA</td>
+<td>111A</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Counting the digits in page numbers</strong></p>
+<ul>
+<li>Pages 1–9 use <strong>9</strong> digits, 10–99 use <strong>180</strong>, 100–999 use <strong>2,700</strong>. So up to page 99 it is 189, and up to 999 it is 2,889.</li>
+<li>From 0 to 99 each digit from 1 to 9 is written <strong>20</strong> times; from 0 to 999, <strong>300</strong> times.</li>
+</ul>
+<p><strong>Letter sums: how to start</strong></p>
+<ul>
+<li>Begin with the column that has the <strong>fewest letters</strong>, usually the units.</li>
+<li>The carry from adding two numbers is 0 or 1; from adding three, at most 2.</li>
+<li>If a sum of two two-digit numbers has three digits, it begins with <strong>1</strong>.</li>
+<li>In a product, look at the last digit: A × A ends in A only for 0, 1, 5 and 6.</li>
+</ul>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>A book's page numbers use 1,086 digits. How many pages?</em> 1,086 − 189 = 897, and 897 ÷ 3 = 299 pages from 100 onwards. 99 + 299 = <strong>398</strong>.</li>
+<li><em>How many two-digit numbers grow by 36 when reversed?</em> 9(B − A) = 36, so B − A = 4: 15, 26, 37, 48, 59. <strong>Five</strong>.</li>
+<li><em>Sum of all three-digit numbers made from 2, 5 and 7, each used once.</em> 222 × 14 = <strong>3,108</strong>.</li>
+<li><em>AB + BA = 132 with different digits. How many values can AB have?</em> A + B = 12: 39, 48, 57, 75, 84, 93. <strong>Six</strong>.</li>
+<li><em>The 250th digit of 123456789101112…</em> 189 digits are used up to 99. 61 are left: 20 numbers of three digits take 60, up to 119. The next digit is the first of 120: <strong>1</strong>.</li>
+<li><em>How often is 7 written from 1 to 500?</em> 50 times in the units place and 50 in the tens: <strong>100</strong>.</li>
+<li><em>1A × A = 9A. Find A.</em> A must be 0, 1, 5 or 6. 16 × 6 = 96, so <strong>6</strong>.</li>
+</ol>
+<div class="callout"><div class="ct">Use the options</div><p>In digit puzzles the four options are often the fastest way in. Put each into the condition that rules out most, such as "divisible by 11" or "digits all different".</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 6: संख्याएँ 2: अंक और अक्षरों वाले योग</h2>
+<p><strong>संख्या को खोलकर लिखिए</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>रूप</th>
+<th>बराबर</th>
+<th>इसलिए</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>AB</td>
+<td>10A + B</td>
+<td></td>
+</tr>
+<tr>
+<td>AB + BA</td>
+<td>11(A + B)</td>
+<td>सदा 11 का गुणज</td>
+</tr>
+<tr>
+<td>AB − BA</td>
+<td>9(A − B)</td>
+<td>सदा 9 का गुणज</td>
+</tr>
+<tr>
+<td>ABC − CBA</td>
+<td>99(A − C)</td>
+<td>सदा 99 का गुणज</td>
+</tr>
+<tr>
+<td>ABC + BCA + CAB</td>
+<td>111(A + B + C)</td>
+<td>सदा 37 का गुणज</td>
+</tr>
+<tr>
+<td>A, B, C से बनी सभी छह संख्याएँ</td>
+<td>222(A + B + C)</td>
+<td>तीनों अंक अलग, कोई 0 नहीं</td>
+</tr>
+<tr>
+<td>AAA</td>
+<td>111A</td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>पृष्ठ संख्याओं के अंक गिनना</strong></p>
+<ul>
+<li>पृष्ठ 1–9 में <strong>9</strong> अंक लगते हैं, 10–99 में <strong>180</strong>, 100–999 में <strong>2,700</strong>। इसलिए पृष्ठ 99 तक 189 और 999 तक 2,889।</li>
+<li>0 से 99 तक 1 से 9 का हर अंक <strong>20</strong> बार लिखा जाता है; 0 से 999 तक <strong>300</strong> बार।</li>
+</ul>
+<p><strong>अक्षरों वाले योग: शुरुआत कैसे करें</strong></p>
+<ul>
+<li>उस स्तंभ से शुरू कीजिए जिसमें <strong>सबसे कम अक्षर</strong> हों, प्रायः इकाई।</li>
+<li>दो संख्याएँ जोड़ने पर हासिल 0 या 1 होता है; तीन जोड़ने पर अधिकतम 2।</li>
+<li>दो अंकों की दो संख्याओं का योग तीन अंकों का हो, तो वह <strong>1</strong> से शुरू होगा।</li>
+<li>गुणा में अंतिम अंक देखिए: A × A का अंतिम अंक A केवल 0, 1, 5 और 6 के लिए होता है।</li>
+</ul>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>एक पुस्तक की पृष्ठ संख्याओं में 1,086 अंक लगे। कितने पृष्ठ हैं?</em> 1,086 − 189 = 897, और 897 ÷ 3 = 299 पृष्ठ 100 से आगे के। 99 + 299 = <strong>398</strong>।</li>
+<li><em>दो अंकों की कितनी संख्याएँ उलटने पर 36 बढ़ जाती हैं?</em> 9(B − A) = 36, इसलिए B − A = 4: 15, 26, 37, 48, 59। <strong>पाँच</strong>।</li>
+<li><em>2, 5 और 7 का एक-एक बार उपयोग करके बनी तीन अंकों की सभी संख्याओं का योग।</em> 222 × 14 = <strong>3,108</strong>।</li>
+<li><em>AB + BA = 132, अंक अलग-अलग। AB के कितने मान हो सकते हैं?</em> A + B = 12: 39, 48, 57, 75, 84, 93। <strong>छह</strong>।</li>
+<li><em>123456789101112… का 250वाँ अंक।</em> 99 तक 189 अंक लग गए। 61 बचे: तीन अंकों की 20 संख्याओं में 60, यानी 119 तक। अगला अंक 120 का पहला अंक है: <strong>1</strong>।</li>
+<li><em>1 से 500 तक 7 कितनी बार लिखा जाता है?</em> इकाई के स्थान पर 50 बार और दहाई पर 50 बार: <strong>100</strong>।</li>
+<li><em>1A × A = 9A। A ज्ञात कीजिए।</em> A केवल 0, 1, 5 या 6 हो सकता है। 16 × 6 = 96, इसलिए <strong>6</strong>।</li>
+</ol>
+<div class="callout"><div class="ct">विकल्पों का उपयोग कीजिए</div><p>अंकों की पहेली में चारों विकल्प ही अक्सर सबसे तेज़ रास्ता हैं। हर एक को उस शर्त में रखिए जो सबसे ज़्यादा विकल्प हटाती है, जैसे "11 से विभाज्य" या "सभी अंक अलग"।</p></div></div></section><div class="qz noprint" data-rk="detail-csat#6"><a class="btn pri" href="csat-ch06.html" data-tid="csat-ch06"><span class="l-en">UPSC questions on this chapter (23)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (23)</span></a><a class="btn" href="csat-ch06-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-02.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s6"><div class="l-en"><h2>Chapter 7: Percentages, profit and interest</h2>
+<p>Percentages, ratios and averages with profit and interest gave 59 questions in ten years: about five a year, mostly short. Expect to do them all.</p>
+<p><strong>First ask "per cent of what?"</strong></p>
+<ul>
+<li>The base is what stands after "of" or "than". "A is 25% more than B": the base is B. Turned round, B is <strong>20%</strong> less than A.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Percentage</th>
+<th>Fraction</th>
+<th>Percentage</th>
+<th>Fraction</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12.5%</td>
+<td>1/8</td>
+<td>37.5%</td>
+<td>3/8</td>
+</tr>
+<tr>
+<td>14.29%</td>
+<td>1/7</td>
+<td>62.5%</td>
+<td>5/8</td>
+</tr>
+<tr>
+<td>16.67%</td>
+<td>1/6</td>
+<td>66.67%</td>
+<td>2/3</td>
+</tr>
+<tr>
+<td>20%</td>
+<td>1/5</td>
+<td>83.33%</td>
+<td>5/6</td>
+</tr>
+<tr>
+<td>33.33%</td>
+<td>1/3</td>
+<td>87.5%</td>
+<td>7/8</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Changes one after another: multiply</strong></p>
+<ul>
+<li>+20% is × 1.2 and −25% is × 0.75. The order does not matter.</li>
+<li>What undoes a change: +25% by −20%, +33⅓% by −25%, +50% by −33⅓%, +100% by −50%.</li>
+<li>The same % up and then down always ends in a <strong>loss</strong> of x²/100 %.</li>
+</ul>
+<p><strong>Profit and interest</strong></p>
+<ul>
+<li>Profit and loss are counted on the <strong>cost price</strong>, a discount on the <strong>marked price</strong>.</li>
+<li>Selling at cost price with a short weight: gain = short amount ÷ amount really given.</li>
+<li>For part payments under compound interest, go <strong>year by year</strong>: add the interest, take off the payment, and go on.</li>
+<li>At the same yearly rate, compounding more often gives more. So to reach the same amount, the half-yearly rate can be lower.</li>
+</ul>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>A price goes up 20%, down 25% and up 10%.</em> 1.2 × 0.75 × 1.1 = 0.99: a <strong>1% fall</strong>.</li>
+<li><em>A has 30 marks more than B, and B has 12% less than A.</em> 12% of A = 30, so A = 250 and B = <strong>220</strong>.</li>
+<li><em>65% passed in English, 75% in Hindi, and 10% failed in both. How many failed in just one?</em> 90% passed in at least one. Both: 65 + 75 − 90 = 50%. Just one: 90 − 50 = <strong>40%</strong>.</li>
+<li><em>75% of voters voted. The winner got 54% of the votes and won by 1,200. How many voters are there?</em> The lead is 54 − 46 = 8% of the votes cast, so 15,000 votes were cast, and there are <strong>20,000</strong> voters.</li>
+<li><em>A shopkeeper sells at cost price but gives 950 g for 1 kg.</em> Gain = 50/950 = <strong>5.26%</strong>, not 5%.</li>
+<li><em>A loan of ₹10,000 at 10% compound interest; ₹5,000 is paid after one year. How much clears it after two?</em> 11,000 − 5,000 = 6,000, and 6,000 × 1.1 = <strong>₹6,600</strong>.</li>
+<li><em>Sugar becomes 25% dearer, and ₹400 now buys 2 kg less. What was the old price?</em> 25% dearer means 20% less sugar. 20% is 2 kg, so it was 10 kg: <strong>₹40 a kg</strong>.</li>
+</ol></div><div class="l-hi" lang="hi"><h2>अध्याय 7: प्रतिशत, लाभ और ब्याज</h2>
+<p>प्रतिशत, अनुपात और औसत से, लाभ और ब्याज मिलाकर, दस वर्षों में 59 प्रश्न आए: साल में लगभग पाँच, अधिकतर छोटे। इन सभी को करने की उम्मीद रखिए।</p>
+<p><strong>पहले पूछिए: "किसका प्रतिशत?"</strong></p>
+<ul>
+<li>आधार वह है जो "का" या "से" के साथ आता है। "A, B से 25% अधिक है": आधार B है। उलटकर देखें तो B, A से <strong>20%</strong> कम है।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रतिशत</th>
+<th>भिन्न</th>
+<th>प्रतिशत</th>
+<th>भिन्न</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>12.5%</td>
+<td>1/8</td>
+<td>37.5%</td>
+<td>3/8</td>
+</tr>
+<tr>
+<td>14.29%</td>
+<td>1/7</td>
+<td>62.5%</td>
+<td>5/8</td>
+</tr>
+<tr>
+<td>16.67%</td>
+<td>1/6</td>
+<td>66.67%</td>
+<td>2/3</td>
+</tr>
+<tr>
+<td>20%</td>
+<td>1/5</td>
+<td>83.33%</td>
+<td>5/6</td>
+</tr>
+<tr>
+<td>33.33%</td>
+<td>1/3</td>
+<td>87.5%</td>
+<td>7/8</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>एक के बाद एक बदलाव: गुणा कीजिए</strong></p>
+<ul>
+<li>+20% यानी × 1.2 और −25% यानी × 0.75। क्रम से फ़र्क़ नहीं पड़ता।</li>
+<li>बदलाव को वापस लाने वाला बदलाव: +25% को −20%, +33⅓% को −25%, +50% को −33⅓%, +100% को −50%।</li>
+<li>उतने ही % बढ़ाकर उतने ही % घटाने पर सदा x²/100 % की <strong>हानि</strong> होती है।</li>
+</ul>
+<p><strong>लाभ और ब्याज</strong></p>
+<ul>
+<li>लाभ और हानि <strong>क्रय मूल्य</strong> पर गिने जाते हैं, छूट <strong>अंकित मूल्य</strong> पर।</li>
+<li>क्रय मूल्य पर बेचना पर कम तौलना: लाभ = कम दी गई मात्रा ÷ वास्तव में दी गई मात्रा।</li>
+<li>चक्रवृद्धि ब्याज में किस्तें हों तो <strong>साल-दर-साल</strong> चलिए: ब्याज जोड़िए, भुगतान घटाइए, और आगे बढ़िए।</li>
+<li>वार्षिक दर वही हो तो जितनी बार ब्याज जुड़े, रकम उतनी ज़्यादा। इसलिए उसी रकम तक पहुँचने के लिए छमाही वाली दर कम हो सकती है।</li>
+</ul>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>दाम 20% बढ़ा, 25% घटा और 10% बढ़ा।</em> 1.2 × 0.75 × 1.1 = 0.99: <strong>1% की कमी</strong>।</li>
+<li><em>A के अंक B से 30 अधिक हैं, और B के अंक A से 12% कम।</em> A का 12% = 30, इसलिए A = 250 और B = <strong>220</strong>।</li>
+<li><em>65% अंग्रेज़ी में पास हुए, 75% हिंदी में, और 10% दोनों में फ़ेल। केवल एक में कितने फ़ेल हुए?</em> 90% कम से कम एक में पास हैं। दोनों में: 65 + 75 − 90 = 50%। केवल एक में: 90 − 50 = <strong>40%</strong>।</li>
+<li><em>75% मतदाताओं ने मत दिया। विजेता को 54% मत मिले और वह 1,200 मतों से जीता। कुल मतदाता कितने हैं?</em> बढ़त पड़े मतों की 54 − 46 = 8% है, इसलिए 15,000 मत पड़े, और मतदाता <strong>20,000</strong> हैं।</li>
+<li><em>दुकानदार क्रय मूल्य पर बेचता है पर 1 किग्रा की जगह 950 ग्राम देता है।</em> लाभ = 50/950 = <strong>5.26%</strong>, 5% नहीं।</li>
+<li><em>₹10,000 का ऋण, 10% चक्रवृद्धि ब्याज; एक साल बाद ₹5,000 चुकाए। दो साल बाद कितना देने पर ऋण पूरा होगा?</em> 11,000 − 5,000 = 6,000, और 6,000 × 1.1 = <strong>₹6,600</strong>।</li>
+<li><em>चीनी 25% महँगी हुई, और ₹400 में अब 2 किग्रा कम आती है। पुराना दाम क्या था?</em> 25% महँगी यानी 20% कम चीनी। 20%, 2 किग्रा है, इसलिए पहले 10 किग्रा आती थी: <strong>₹40 प्रति किग्रा</strong>।</li>
+</ol></div></section><div class="qz noprint" data-rk="detail-csat#7"><a class="btn pri" href="csat-ch07.html" data-tid="csat-ch07"><span class="l-en">UPSC questions on this chapter (20)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (20)</span></a><a class="btn" href="csat-ch07-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-03.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s7"><div class="l-en"><h2>Chapter 8: Averages, ratios and mixtures</h2>
+<p><strong>Think in totals</strong></p>
+<ul>
+<li>Average × number = total. Nearly every average question is two totals and a subtraction.</li>
+<li>One entry wrong: the average changes by (right − wrong) ÷ number.</li>
+<li>The average of evenly spaced numbers is the <strong>middle</strong> one, or the mean of the first and the last.</li>
+<li>The average of two groups lies <strong>between</strong> their averages, nearer to that of the bigger group.</li>
+</ul>
+<p><strong>Ratios</strong></p>
+<ul>
+<li>Write 5 : 4 as 5k and 4k. Then a sum, a difference or a saving gives k.</li>
+<li>To share in 1/2 : 1/3 : 1/4, multiply by the LCM: 6 : 4 : 3.</li>
+<li>Partners share profit in the ratio of <strong>money × time</strong>.</li>
+</ul>
+<p><strong>Mixtures</strong></p>
+<ul>
+<li><strong>Cross rule</strong> (alligation): cheaper : dearer = (dearer price − mean) : (mean − cheaper price).</li>
+<li><strong>Draw and refill</strong>: the share of the old liquid left after n rounds is (1 − drawn/total)ⁿ.</li>
+<li><strong>Two equal cups</strong>: move a spoon from the milk to the water, stir, and move a spoon back. The water in the milk is <strong>equal</strong> to the milk in the water, because each cup ends as full as it began.</li>
+</ul>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>The average of 40 students is 52. A mark of 78 had been read as 38.</em> +40 shared by 40 students is +1: <strong>53</strong>.</li>
+<li><em>A batter averages 42 after 20 innings and 44 after 21. What was the last score?</em> 21 × 44 − 20 × 42 = 924 − 840 = <strong>84</strong>.</li>
+<li><em>Nine numbers average 30. The first five average 28 and the last five 33. Find the fifth.</em> 140 + 165 − 270 = <strong>35</strong>. The fifth is counted twice.</li>
+<li><em>In what ratio should rice at ₹40 and at ₹60 be mixed to cost ₹45?</em> 60 − 45 : 45 − 40 = <strong>3 : 1</strong>.</li>
+<li><em>6 litres are drawn from 30 litres of milk and replaced with water, twice. How much milk is left?</em> 30 × (4/5)² = <strong>19.2 litres</strong>.</li>
+<li><em>Incomes are 5 : 4, spending 3 : 2, and each saves ₹4,000.</em> 5x − 3y = 4,000 and 4x − 2y = 4,000 give x = y = 2,000. Incomes: <strong>₹10,000 and ₹8,000</strong>.</li>
+<li><em>A puts in ₹20,000 for 12 months and B ₹30,000 for 6 months.</em> 2,40,000 : 1,80,000 = <strong>4 : 3</strong>.</li>
+</ol>
+<div class="callout"><div class="ct">Is there enough information?</div><p>"The average rises when a student joins" does not tell you by how much. Two unknowns need two facts. Where an option said "cannot be determined", "data inadequate" or "none of the above" in the sums and reasoning of these ten papers, it was right 12 times out of 32, so take it seriously.</p></div></div><div class="l-hi" lang="hi"><h2>अध्याय 8: औसत, अनुपात और मिश्रण</h2>
+<p><strong>योग में सोचिए</strong></p>
+<ul>
+<li>औसत × संख्या = योग। औसत का लगभग हर प्रश्न दो योग और एक घटाव है।</li>
+<li>एक प्रविष्टि गलत हो: औसत में बदलाव (सही − गलत) ÷ संख्या।</li>
+<li>बराबर दूरी वाली संख्याओं का औसत <strong>बीच वाली</strong> संख्या है, या पहली और अंतिम का औसत।</li>
+<li>दो समूहों का औसत दोनों औसतों के <strong>बीच</strong> होता है, और बड़े समूह वाले के ज़्यादा पास।</li>
+</ul>
+<p><strong>अनुपात</strong></p>
+<ul>
+<li>5 : 4 को 5k और 4k लिखिए। फिर योग, अंतर या बचत से k मिल जाता है।</li>
+<li>1/2 : 1/3 : 1/4 में बाँटना हो तो LCM से गुणा कीजिए: 6 : 4 : 3।</li>
+<li>साझेदार लाभ <strong>पूँजी × समय</strong> के अनुपात में बाँटते हैं।</li>
+</ul>
+<p><strong>मिश्रण</strong></p>
+<ul>
+<li><strong>तिरछा नियम</strong> (alligation): सस्ता : महँगा = (महँगे का दाम − औसत) : (औसत − सस्ते का दाम)।</li>
+<li><strong>निकालना और भरना</strong>: n बार के बाद पुराने द्रव का बचा हिस्सा (1 − निकाला/कुल)ⁿ है।</li>
+<li><strong>दो बराबर प्याले</strong>: दूध से एक चम्मच पानी में डालिए, मिलाइए, और एक चम्मच वापस डालिए। दूध में जितना पानी है, पानी में उतना ही दूध है: दोनों <strong>बराबर</strong>, क्योंकि हर प्याला अंत में उतना ही भरा है जितना शुरू में था।</li>
+</ul>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>40 विद्यार्थियों का औसत 52 है। 78 अंक को 38 पढ़ लिया गया था।</em> +40, 40 विद्यार्थियों में बँटकर +1: <strong>53</strong>।</li>
+<li><em>20 पारियों के बाद एक बल्लेबाज़ का औसत 42 है, 21 के बाद 44। अंतिम पारी में कितने रन बने?</em> 21 × 44 − 20 × 42 = 924 − 840 = <strong>84</strong>।</li>
+<li><em>नौ संख्याओं का औसत 30 है। पहली पाँच का 28 और अंतिम पाँच का 33। पाँचवीं ज्ञात कीजिए।</em> 140 + 165 − 270 = <strong>35</strong>। पाँचवीं दो बार गिनी गई है।</li>
+<li><em>₹40 और ₹60 वाले चावल किस अनुपात में मिलाएँ कि दाम ₹45 हो?</em> 60 − 45 : 45 − 40 = <strong>3 : 1</strong>।</li>
+<li><em>30 लीटर दूध से 6 लीटर निकालकर पानी भरा गया, दो बार। कितना दूध बचा?</em> 30 × (4/5)² = <strong>19.2 लीटर</strong>।</li>
+<li><em>आय 5 : 4, खर्च 3 : 2, और दोनों ₹4,000 बचाते हैं।</em> 5x − 3y = 4,000 और 4x − 2y = 4,000 से x = y = 2,000। आय: <strong>₹10,000 और ₹8,000</strong>।</li>
+<li><em>A ने 12 महीने के लिए ₹20,000 लगाए और B ने 6 महीने के लिए ₹30,000।</em> 2,40,000 : 1,80,000 = <strong>4 : 3</strong>।</li>
+</ol>
+<div class="callout"><div class="ct">क्या जानकारी काफ़ी है?</div><p>"एक विद्यार्थी के आने पर औसत बढ़ जाता है" यह नहीं बताता कि कितना। दो अज्ञात के लिए दो तथ्य चाहिए। इन दस प्रश्नपत्रों की गणनाओं और तर्क वाले प्रश्नों में जहाँ "निर्धारित नहीं किया जा सकता", "आँकड़े अपर्याप्त" या "उपर्युक्त में से कोई नहीं" विकल्प था, वहाँ वह 32 में से 12 बार सही निकला। इसलिए उसे गंभीरता से लीजिए।</p></div></div></section><div class="qz noprint" data-rk="detail-csat#8"><a class="btn pri" href="csat-ch08.html" data-tid="csat-ch08"><span class="l-en">UPSC questions on this chapter (18)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (18)</span></a><a class="btn" href="csat-ch08-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-03.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s8"><div class="l-en"><h2>Chapter 9: Time, work and speed</h2>
+<p>30 questions in ten years, five each in 2025 and 2026.</p>
+<p><strong>Work: use whole units, not fractions</strong></p>
+<ul>
+<li>Take the <strong>LCM of the days</strong> as the whole job. A in 12 days and B in 18: the job is 36 units, A does 3 a day and B 2.</li>
+<li>Workers × days × hours ÷ work stays the same.</li>
+<li>Twice as fast means <strong>half</strong> the time. Pay is shared in the ratio of work done.</li>
+<li>Pipes that empty a tank do negative work.</li>
+</ul>
+<p><strong>Speed</strong></p>
+<ul>
+<li>km/h × 5/18 = m/s. 36 km/h is 10 m/s, 54 is 15, 72 is 20, 90 is 25.</li>
+<li>Average speed = <strong>total distance ÷ total time</strong>. For equal distances at x and y it is 2xy/(x + y).</li>
+<li>Towards each other, add the speeds; one behind the other, subtract.</li>
+<li>A train passing a pole or a person covers its own length; passing a platform, its length plus the platform.</li>
+<li>Boats: with the stream u + v, against it u − v.</li>
+</ul>
+<p><strong>Circles and races</strong></p>
+<ul>
+<li>On a circular track in the <strong>same</strong> direction, the faster runner passes once for every extra lap. In <strong>opposite</strong> directions, they meet once for every lap that the two complete <strong>together</strong>.</li>
+<li>"X beats Y by 100 m in 1,000 m": while X runs 1,000, Y runs 900. Chain such ratios by multiplying.</li>
+</ul>
+<p><strong>Climbing and slipping</strong></p>
+<ul>
+<li>Take away the <strong>last jump</strong> first: from there it does not slip back.</li>
+</ul>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>A alone needs 12 days, B alone 18. Together?</em> 36 ÷ 5 = <strong>7.2 days</strong>.</li>
+<li><em>They work on alternate days, A first.</em> Two days give 5 units, so 14 days give 35. A does the last unit in a third of a day: <strong>14⅓ days</strong>.</li>
+<li><em>15 workers need 12 days. How many are needed for 9 days?</em> 15 × 12 ÷ 9 = <strong>20</strong>.</li>
+<li><em>A train of 180 m passes a pole in 9 seconds. How long for a platform of 220 m?</em> 20 m/s; 400 ÷ 20 = <strong>20 seconds</strong>.</li>
+<li><em>Out at 40 km/h, back at 60.</em> 2 × 40 × 60 ÷ 100 = <strong>48 km/h</strong>, not 50.</li>
+<li><em>A train leaves at 50 km/h; two hours later another follows at 75.</em> The gap of 100 km closes at 25 km/h: 4 hours, <strong>300 km</strong> from the start.</li>
+<li><em>A frog in a 10 m well climbs 3 m and slips 2 m with each jump.</em> After 7 jumps it is at 7 m; the 8th takes it out: <strong>8</strong>.</li>
+<li><em>Two people run 10 laps of a track in the same direction, speeds 4 : 3. How often does the faster one pass the slower?</em> When the faster has done 10 laps, the slower has done 7.5. The lead is 2.5 laps: <strong>twice</strong>.</li>
+<li><em>X beats Y by 100 m, and Y beats Z by 100 m, each in 1,000 m. By how much does X beat Z?</em> 0.9 × 0.9 = 0.81, so Z runs 810 m: <strong>190 m</strong>.</li>
+</ol></div><div class="l-hi" lang="hi"><h2>अध्याय 9: समय, कार्य और चाल</h2>
+<p>दस वर्षों में 30 प्रश्न, 2025 और 2026 में पाँच-पाँच।</p>
+<p><strong>कार्य: भिन्न नहीं, पूरी इकाइयाँ लीजिए</strong></p>
+<ul>
+<li><strong>दिनों का LCM</strong> पूरा काम मान लीजिए। A 12 दिन में और B 18 दिन में: काम 36 इकाई है, A रोज़ 3 करता है और B 2।</li>
+<li>मज़दूर × दिन × घंटे ÷ काम, यह सदा एक-सा रहता है।</li>
+<li>दुगुना तेज़ यानी <strong>आधा</strong> समय। मज़दूरी किए गए काम के अनुपात में बँटती है।</li>
+<li>टंकी खाली करने वाला पाइप ऋणात्मक काम करता है।</li>
+</ul>
+<p><strong>चाल</strong></p>
+<ul>
+<li>किमी/घंटा × 5/18 = मीटर/सेकंड। 36 किमी/घंटा यानी 10 मी/से, 54 यानी 15, 72 यानी 20, 90 यानी 25।</li>
+<li>औसत चाल = <strong>कुल दूरी ÷ कुल समय</strong>। बराबर दूरियाँ x और y चाल से तय हों तो 2xy/(x + y)।</li>
+<li>आमने-सामने चलें तो चालें जोड़िए; एक दूसरे के पीछे चलें तो घटाइए।</li>
+<li>खंभे या व्यक्ति को पार करने में रेलगाड़ी अपनी लंबाई चलती है; प्लेटफ़ॉर्म पार करने में अपनी और प्लेटफ़ॉर्म की लंबाई।</li>
+<li>नाव: धारा के साथ u + v, धारा के विरुद्ध u − v।</li>
+</ul>
+<p><strong>वृत्ताकार पथ और दौड़</strong></p>
+<ul>
+<li><strong>एक ही दिशा</strong> में तेज़ धावक हर अतिरिक्त चक्कर पर एक बार आगे निकलता है। <strong>विपरीत दिशाओं</strong> में वे हर उस चक्कर पर एक बार मिलते हैं जो दोनों <strong>मिलकर</strong> पूरा करते हैं।</li>
+<li>"1,000 मी में X, Y को 100 मी से हराता है": जितने में X 1,000 दौड़ता है, Y 900 दौड़ता है। ऐसे अनुपातों को गुणा करके जोड़िए।</li>
+</ul>
+<p><strong>चढ़ना और फिसलना</strong></p>
+<ul>
+<li>पहले <strong>अंतिम छलाँग</strong> अलग कर दीजिए: वहाँ से वह वापस नहीं फिसलता।</li>
+</ul>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>A को अकेले 12 दिन लगते हैं, B को 18। साथ में?</em> 36 ÷ 5 = <strong>7.2 दिन</strong>।</li>
+<li><em>वे बारी-बारी से एक-एक दिन काम करते हैं, पहले A।</em> दो दिन में 5 इकाई, इसलिए 14 दिन में 35। अंतिम इकाई A एक-तिहाई दिन में करता है: <strong>14⅓ दिन</strong>।</li>
+<li><em>15 मज़दूरों को 12 दिन लगते हैं। 9 दिन में पूरा करने को कितने चाहिए?</em> 15 × 12 ÷ 9 = <strong>20</strong>।</li>
+<li><em>180 मी लंबी रेलगाड़ी 9 सेकंड में खंभा पार करती है। 220 मी का प्लेटफ़ॉर्म कितने में?</em> 20 मी/से; 400 ÷ 20 = <strong>20 सेकंड</strong>।</li>
+<li><em>40 किमी/घंटा से गए, 60 से लौटे।</em> 2 × 40 × 60 ÷ 100 = <strong>48 किमी/घंटा</strong>, 50 नहीं।</li>
+<li><em>एक रेलगाड़ी 50 किमी/घंटा से चली; दो घंटे बाद दूसरी 75 से उसके पीछे।</em> 100 किमी की दूरी 25 किमी/घंटा से घटती है: 4 घंटे, आरंभ से <strong>300 किमी</strong>।</li>
+<li><em>10 मी गहरे कुएँ में मेंढक हर छलाँग में 3 मी चढ़ता और 2 मी फिसलता है।</em> 7 छलाँगों के बाद वह 7 मी पर है; 8वीं उसे बाहर ले जाती है: <strong>8</strong>।</li>
+<li><em>दो लोग एक ही दिशा में पथ पर दौड़ते हैं, चाल 4 : 3, और तेज़ वाला 10 चक्कर लगाता है। वह धीमे से कितनी बार आगे निकलता है?</em> जब तेज़ वाला 10 चक्कर पूरे करता है, धीमा 7.5 कर चुका है। बढ़त 2.5 चक्कर: <strong>दो बार</strong>।</li>
+<li><em>1,000 मी में X, Y को 100 मी से हराता है, और Y, Z को 100 मी से। X, Z को कितने से हराएगा?</em> 0.9 × 0.9 = 0.81, इसलिए Z 810 मी दौड़ता है: <strong>190 मी</strong>।</li>
+</ol></div></section><div class="qz noprint" data-rk="detail-csat#9"><a class="btn pri" href="csat-ch09.html" data-tid="csat-ch09"><span class="l-en">UPSC questions on this chapter (16)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (16)</span></a><a class="btn" href="csat-ch09-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-04.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s9"><div class="l-en"><h2>Chapter 10: Equations, ages and inequalities</h2>
+<p>39 questions in ten years, six of them in 2026.</p>
+<p><strong>Turning words into equations</strong></p>
+<ul>
+<li>Name the thing that is <strong>asked</strong>. Write one equation for each full stop in the question.</li>
+<li>Whole things (coins, people, notes) must come out whole. This often settles a question that seems to have too few equations.</li>
+<li>Try the options, starting with a middle one. If it is too big, two options go at once.</li>
+</ul>
+<p><strong>Useful patterns</strong></p>
+<ul>
+<li><strong>Ages</strong>: the difference never changes. "At your birth I was as old as you are now" means that I am twice your age.</li>
+<li><strong>All questions attempted</strong>: if every answer were right you would score full marks; each wrong one costs (marks + penalty).</li>
+<li><strong>x² − y² = N</strong>: write N = (x − y)(x + y). Both factors must be odd or both even.</li>
+<li>For a fixed sum, the product is largest when the numbers are <strong>equal</strong> or as near as possible.</li>
+</ul>
+<p><strong>Inequalities</strong></p>
+<ul>
+<li>Multiply or divide by a <strong>negative</strong> number: the sign turns round.</li>
+<li>For ranges, test the <strong>ends</strong>. If a range contains 0, the smallest square is 0.</li>
+<li>Between 0 and 1, powers shrink: x³ &lt; x² &lt; x &lt; √x. Above 1, they grow.</li>
+<li>A chain gives an answer only if all its signs point the same way. A ≥ B &gt; C = D &lt; E gives A &gt; D, but says nothing about A and E.</li>
+</ul>
+<div class="callout"><div class="ct">"Which is always true?"</div><p>Try 0, 1, −1, ½ and a large number. One failure is enough to strike an option out.</p></div>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>60 questions, +4 and −1, all attempted, 165 marks. How many wrong?</em> Full marks are 240. 240 − 165 = 75, and each wrong answer costs 5: <strong>15</strong>.</li>
+<li><em>A father is 4 times as old as his son. In 10 years he will be 2½ times as old.</em> 4s + 10 = 2.5(s + 10), so s = 10: <strong>40 and 10</strong>.</li>
+<li><em>How many pairs of natural numbers have squares that differ by 45?</em> 1 × 45, 3 × 15 and 5 × 9 give (23, 22), (9, 6) and (7, 2): <strong>three</strong>.</li>
+<li><em>x lies between −4 and −1, y between −2 and 2. Where does x² − y² lie?</em> x² is between 1 and 16, y² from 0 up to 4. So <strong>between −3 and 16</strong>.</li>
+<li><em>4 pens and 3 pencils cost as much as 2 pens and 9 pencils.</em> 2 pens = 6 pencils: <strong>a pen costs three pencils</strong>.</li>
+<li><em>40 coins of ₹2 and ₹5 make ₹140. How many of ₹5?</em> All ₹2 would make 80. The missing 60 comes from 3 more for each ₹5 coin: <strong>20</strong>.</li>
+<li><em>Three natural numbers add up to their own product.</em> <strong>1, 2, 3</strong> is the only set.</li>
+</ol></div><div class="l-hi" lang="hi"><h2>अध्याय 10: समीकरण, आयु और असमिकाएँ</h2>
+<p>दस वर्षों में 39 प्रश्न, जिनमें छह 2026 में।</p>
+<p><strong>शब्दों को समीकरण में बदलना</strong></p>
+<ul>
+<li>जो <strong>पूछा</strong> गया है उसे नाम दीजिए। प्रश्न के हर पूर्णविराम के लिए एक समीकरण लिखिए।</li>
+<li>साबुत चीज़ें (सिक्के, लोग, नोट) पूर्ण संख्या में ही आएँगी। जिस प्रश्न में समीकरण कम लगें, वह अक्सर इसी से सुलझता है।</li>
+<li>विकल्प रखकर देखिए, बीच वाले से शुरू कीजिए। वह बहुत बड़ा निकला तो एक साथ दो विकल्प हट जाते हैं।</li>
+</ul>
+<p><strong>काम के ढाँचे</strong></p>
+<ul>
+<li><strong>आयु</strong>: अंतर कभी नहीं बदलता। "तुम्हारे जन्म के समय मेरी आयु वही थी जो आज तुम्हारी है" का अर्थ है कि मेरी आयु तुमसे दुगुनी है।</li>
+<li><strong>सभी प्रश्न किए गए</strong>: सब सही होते तो पूरे अंक मिलते; हर गलत उत्तर (अंक + कटौती) का नुकसान करता है।</li>
+<li><strong>x² − y² = N</strong>: N = (x − y)(x + y) लिखिए। दोनों गुणनखंड या तो विषम हों या दोनों सम।</li>
+<li>योग निश्चित हो तो गुणनफल सबसे बड़ा तब होता है जब संख्याएँ <strong>बराबर</strong> हों या जितना हो सके उतनी पास।</li>
+</ul>
+<p><strong>असमिकाएँ</strong></p>
+<ul>
+<li><strong>ऋणात्मक</strong> संख्या से गुणा या भाग दें तो चिह्न पलट जाता है।</li>
+<li>परास वाले प्रश्नों में <strong>सिरे</strong> जाँचिए। परास में 0 आता हो तो सबसे छोटा वर्ग 0 है।</li>
+<li>0 और 1 के बीच घात लेने पर संख्या घटती है: x³ &lt; x² &lt; x &lt; √x। 1 से ऊपर बढ़ती है।</li>
+<li>चिह्नों की कड़ी तभी उत्तर देती है जब सभी चिह्न एक ही ओर हों। A ≥ B &gt; C = D &lt; E से A &gt; D मिलता है, पर A और E के बारे में कुछ नहीं।</li>
+</ul>
+<div class="callout"><div class="ct">"कौन-सा सदा सत्य है?"</div><p>0, 1, −1, ½ और एक बड़ी संख्या रखकर देखिए। एक भी बार गलत निकला तो विकल्प हट गया।</p></div>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>60 प्रश्न, +4 और −1, सभी किए गए, 165 अंक। कितने गलत?</em> पूरे अंक 240 हैं। 240 − 165 = 75, और हर गलत उत्तर 5 का नुकसान करता है: <strong>15</strong>।</li>
+<li><em>पिता की आयु पुत्र की 4 गुनी है। 10 वर्ष बाद 2½ गुनी होगी।</em> 4s + 10 = 2.5(s + 10), इसलिए s = 10: <strong>40 और 10</strong>।</li>
+<li><em>प्राकृत संख्याओं के कितने युग्मों के वर्गों का अंतर 45 है?</em> 1 × 45, 3 × 15 और 5 × 9 से (23, 22), (9, 6) और (7, 2): <strong>तीन</strong>।</li>
+<li><em>x, −4 और −1 के बीच है, y, −2 और 2 के बीच। x² − y² कहाँ है?</em> x², 1 और 16 के बीच है, y² 0 से 4 तक। इसलिए <strong>−3 और 16 के बीच</strong>।</li>
+<li><em>4 पेन और 3 पेंसिल का दाम 2 पेन और 9 पेंसिल के बराबर है।</em> 2 पेन = 6 पेंसिल: <strong>एक पेन तीन पेंसिल के बराबर</strong>।</li>
+<li><em>₹2 और ₹5 के 40 सिक्के ₹140 के हैं। ₹5 के कितने हैं?</em> सब ₹2 के होते तो 80 होते। बाकी 60, हर ₹5 के सिक्के पर 3 अधिक से आते हैं: <strong>20</strong>।</li>
+<li><em>तीन प्राकृत संख्याओं का योग उनके गुणनफल के बराबर है।</em> केवल <strong>1, 2, 3</strong>।</li>
+</ol></div></section><div class="qz noprint" data-rk="detail-csat#10"><a class="btn pri" href="csat-ch10.html" data-tid="csat-ch10"><span class="l-en">UPSC questions on this chapter (25)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (25)</span></a><a class="btn" href="csat-ch10-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-05.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s10"><div class="l-en"><h2>Chapter 11: Series and codes</h2>
+<p>28 questions on series and 28 on codes in ten years, about six a year together. They are quick if you test in a fixed order.</p>
+<p><strong>Number series: test in this order</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Test</th>
+<th>Example</th>
+<th>Next</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Differences</td>
+<td>4, 7, 12, 19, 28 (+3, +5, +7, +9)</td>
+<td>39</td>
+</tr>
+<tr>
+<td>Multiply and add</td>
+<td>3, 7, 15, 31 (× 2 + 1)</td>
+<td>63</td>
+</tr>
+<tr>
+<td>Two steps in turn</td>
+<td>2, 6, 3, 9, 6, 18 (× 3, − 3)</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Two series mixed</td>
+<td>5, 20, 8, 17, 11, 14</td>
+<td>14</td>
+</tr>
+<tr>
+<td>Squares, cubes</td>
+<td>6, 24, 60, 120 (n³ − n)</td>
+<td>210</td>
+</tr>
+<tr>
+<td>Primes</td>
+<td>3, 4, 6, 8, 12, 14 (prime + 1)</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Growing multipliers</td>
+<td>2, 2, 4, 12, 48 (× 1, 2, 3, 4)</td>
+<td>240</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>If the numbers grow slowly, test differences. If they shoot up, test multiplying.</li>
+</ul>
+<p><strong>Letters</strong></p>
+<ul>
+<li>Learn <strong>E5, J10, O15, T20, Y25</strong>. Every other place is one or two steps away.</li>
+<li><strong>Opposite letters</strong> add up to 27: A–Z, B–Y, C–X … M–N.</li>
+<li>For gaps such as <em>a_bcab_c</em>, count the full length first. A length of 12 suggests a block of 3, 4 or 6. Fill in the block and check it from both ends.</li>
+<li>In A, B, B, C, C, C … the nth letter ends at place n(n + 1)/2.</li>
+</ul>
+<p><strong>Codes</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>What to check</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Shift</td>
+<td>Is each letter moved by the same number, or by 1, 2, 3 …?</td>
+</tr>
+<tr>
+<td>Mirror</td>
+<td>Do letter and code add up to 27?</td>
+</tr>
+<tr>
+<td>Number</td>
+<td>Sum, product or list of the places?</td>
+</tr>
+<tr>
+<td>Sentences</td>
+<td>Compare two that share one word: the common code is that word</td>
+</tr>
+<tr>
+<td>Swapped signs</td>
+<td>Rewrite the whole line first, then do × and ÷ before + and −</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>CAT is written DCW. How is DOG written?</em> The steps are +1, +2, +3: <strong>EQJ</strong>.</li>
+<li><em>LAMP in the mirror code.</em> 12, 1, 13, 16 become 15, 26, 14, 11: <strong>OZNK</strong>.</li>
+<li><em>HEN = 27, COW = 41. GOAT = ?</em> The places are added: 7 + 15 + 1 + 20 = <strong>43</strong>.</li>
+<li><em>"347" is "good cold milk", "795" is "milk is white", "387" is "good milk tea". What is the code for tea?</em> 7 is milk; 3 is common to the first and the third, so it is good; tea is <strong>8</strong>.</li>
+<li><em>Fill in a_bcab_c_bbc.</em> Twelve letters, block abbc: <strong>b, b, a</strong>.</li>
+<li><em>What is the 50th letter of A, B, B, C, C, C …?</em> I ends at place 45 and J at 55: <strong>J</strong>.</li>
+<li><em>If + means ×, − means ÷, × means − and ÷ means +, find 12 + 3 − 4 × 5 ÷ 6.</em> 12 × 3 ÷ 4 − 5 + 6 = <strong>10</strong>.</li>
+</ol></div><div class="l-hi" lang="hi"><h2>अध्याय 11: शृंखला और कूट</h2>
+<p>दस वर्षों में शृंखला पर 28 और कूट पर 28 प्रश्न, दोनों मिलाकर साल में लगभग छह। तय क्रम से जाँचें तो ये जल्दी हो जाते हैं।</p>
+<p><strong>संख्या शृंखला: इसी क्रम में जाँचिए</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>जाँच</th>
+<th>उदाहरण</th>
+<th>अगली</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>अंतर</td>
+<td>4, 7, 12, 19, 28 (+3, +5, +7, +9)</td>
+<td>39</td>
+</tr>
+<tr>
+<td>गुणा करके जोड़ना</td>
+<td>3, 7, 15, 31 (× 2 + 1)</td>
+<td>63</td>
+</tr>
+<tr>
+<td>बारी-बारी से दो क्रियाएँ</td>
+<td>2, 6, 3, 9, 6, 18 (× 3, − 3)</td>
+<td>15</td>
+</tr>
+<tr>
+<td>दो मिली हुई शृंखलाएँ</td>
+<td>5, 20, 8, 17, 11, 14</td>
+<td>14</td>
+</tr>
+<tr>
+<td>वर्ग, घन</td>
+<td>6, 24, 60, 120 (n³ − n)</td>
+<td>210</td>
+</tr>
+<tr>
+<td>अभाज्य</td>
+<td>3, 4, 6, 8, 12, 14 (अभाज्य + 1)</td>
+<td>18</td>
+</tr>
+<tr>
+<td>बढ़ते गुणक</td>
+<td>2, 2, 4, 12, 48 (× 1, 2, 3, 4)</td>
+<td>240</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>संख्याएँ धीरे बढ़ें तो अंतर जाँचिए। तेज़ी से उछलें तो गुणा।</li>
+</ul>
+<p><strong>अक्षर</strong></p>
+<ul>
+<li><strong>E5, J10, O15, T20, Y25</strong> याद कर लीजिए। बाकी हर अक्षर एक-दो कदम दूर है।</li>
+<li><strong>विपरीत अक्षरों</strong> का योग 27 होता है: A–Z, B–Y, C–X … M–N।</li>
+<li><em>a_bcab_c</em> जैसे रिक्त स्थानों में पहले पूरी लंबाई गिनिए। 12 की लंबाई 3, 4 या 6 का खंड सुझाती है। खंड भरिए और दोनों सिरों से जाँचिए।</li>
+<li>A, B, B, C, C, C … में nवाँ अक्षर n(n + 1)/2 स्थान पर समाप्त होता है।</li>
+</ul>
+<p><strong>कूट</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>क्या जाँचें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>खिसकाना</td>
+<td>क्या हर अक्षर उतना ही खिसका है, या 1, 2, 3 …?</td>
+</tr>
+<tr>
+<td>दर्पण</td>
+<td>क्या अक्षर और उसके कूट का योग 27 है?</td>
+</tr>
+<tr>
+<td>संख्या</td>
+<td>स्थानों का योग, गुणनफल या सूची?</td>
+</tr>
+<tr>
+<td>वाक्य</td>
+<td>ऐसे दो की तुलना कीजिए जिनमें एक शब्द साझा हो: साझा कूट वही शब्द है</td>
+</tr>
+<tr>
+<td>बदले हुए चिह्न</td>
+<td>पहले पूरी पंक्ति दोबारा लिखिए, फिर × और ÷ को + और − से पहले कीजिए</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>CAT को DCW लिखते हैं। DOG को कैसे लिखेंगे?</em> कदम +1, +2, +3 हैं: <strong>EQJ</strong>।</li>
+<li><em>दर्पण कूट में LAMP।</em> 12, 1, 13, 16 से 15, 26, 14, 11: <strong>OZNK</strong>।</li>
+<li><em>HEN = 27, COW = 41। GOAT = ?</em> स्थान जोड़े गए हैं: 7 + 15 + 1 + 20 = <strong>43</strong>।</li>
+<li><em>"347" यानी "अच्छा ठंडा दूध", "795" यानी "दूध सफ़ेद है", "387" यानी "अच्छी दूध चाय" (अच्छा/अच्छी एक ही शब्द मानें)। चाय का कूट क्या है?</em> 7 दूध है; पहले और तीसरे में 3 साझा है, इसलिए वह "अच्छा" है; चाय <strong>8</strong> है।</li>
+<li><em>a_bcab_c_bbc भरिए।</em> बारह अक्षर, खंड abbc: <strong>b, b, a</strong>।</li>
+<li><em>A, B, B, C, C, C … का 50वाँ अक्षर?</em> I 45वें स्थान पर समाप्त होता है और J 55वें पर: <strong>J</strong>।</li>
+<li><em>+ का अर्थ ×, − का ÷, × का − और ÷ का + हो, तो 12 + 3 − 4 × 5 ÷ 6?</em> 12 × 3 ÷ 4 − 5 + 6 = <strong>10</strong>।</li>
+</ol></div></section><div class="qz noprint" data-rk="detail-csat#11"><a class="btn pri" href="csat-ch11.html" data-tid="csat-ch11"><span class="l-en">UPSC questions on this chapter (26)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (26)</span></a><a class="btn" href="csat-ch11-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-06.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s11"><div class="l-en"><h2>Chapter 12: Statements and conclusions</h2>
+<p>Reasoning gave 90 questions in ten years with directions and families, but only about six a year since 2022. Most are sure marks.</p>
+<p><strong>Accept the statement, forget the world</strong></p>
+<ul>
+<li>Take the statements as true even if they sound silly. Accept a conclusion only if it <strong>must</strong> be true.</li>
+</ul>
+<p><strong>The four sentences</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Sentence</th>
+<th>Turned round</th>
+<th>Its opposite</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All A are B</td>
+<td>Some B are A</td>
+<td>Some A are not B</td>
+</tr>
+<tr>
+<td>No A is B</td>
+<td>No B is A</td>
+<td>Some A are B</td>
+</tr>
+<tr>
+<td>Some A are B</td>
+<td>Some B are A</td>
+<td>No A is B</td>
+</tr>
+<tr>
+<td>Some A are not B</td>
+<td>Nothing follows</td>
+<td>All A are B</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Joining two sentences through a common word</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>First</th>
+<th>Second</th>
+<th>You get</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>All A are B</td>
+<td>All B are C</td>
+<td>All A are C</td>
+</tr>
+<tr>
+<td>All A are B</td>
+<td>No B is C</td>
+<td>No A is C</td>
+</tr>
+<tr>
+<td>Some A are B</td>
+<td>All B are C</td>
+<td>Some A are C</td>
+</tr>
+<tr>
+<td>Some A are B</td>
+<td>No B is C</td>
+<td>Some A are not C</td>
+</tr>
+<tr>
+<td>All A are B</td>
+<td>Some B are C</td>
+<td><strong>Nothing</strong></td>
+</tr>
+<tr>
+<td>Some A are B</td>
+<td>Some B are C</td>
+<td><strong>Nothing</strong></td>
+</tr>
+<tr>
+<td>All A are B</td>
+<td>All C are B</td>
+<td><strong>Nothing</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>If … then</strong></p>
+<ul>
+<li>"If P, then Q" also gives "<strong>if not Q, then not P</strong>". It does not give "if Q, then P".</li>
+</ul>
+<p><strong>Overlaps</strong></p>
+<ul>
+<li>If a% have one thing and b% another, at least <strong>a + b − 100</strong> per cent have both, and at most the smaller of the two.</li>
+</ul>
+<p><strong>Who is telling the truth?</strong></p>
+<ul>
+<li>Look for two people who <strong>contradict each other</strong>: one of them is right and the other wrong. Then the rest is easy.</li>
+</ul>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>All poets are readers. No reader is careless. Some careless people are rich.</em> "No poet is careless" <strong>follows</strong>. "Some rich people are not readers" also <strong>follows</strong>: the rich ones who are careless. "Some poets are rich" does not.</li>
+<li><em>Of 200 students, 130 play chess and 110 play carrom.</em> At least 130 + 110 − 200 = <strong>40</strong> play both. If 20 play neither, exactly 130 + 110 − 180 = <strong>60</strong> do.</li>
+<li><em>If it rains, the match is off.</em> The match was played: <strong>it did not rain</strong>. The match was off: <strong>nothing</strong> follows, there may be another reason.</li>
+<li><em>One of three broke a glass. A: "B did it." B: "I did not." C: "I did not." Only one of them speaks the truth.</em> A and B contradict each other, so the one true statement is there. So C's is false: <strong>C broke it</strong>.</li>
+<li><em>"Not all metals are heavy" is true.</em> Then "some metals are not heavy" is true. "Some metals are heavy" <strong>cannot be decided</strong>.</li>
+</ol></div><div class="l-hi" lang="hi"><h2>अध्याय 12: कथन और निष्कर्ष</h2>
+<p>दिशाओं और परिवारों को मिलाकर तर्कशक्ति से दस वर्षों में 90 प्रश्न आए, पर 2022 के बाद साल में केवल लगभग छह। इनमें से अधिकतर पक्के अंक हैं।</p>
+<p><strong>कथन मानिए, दुनिया भूल जाइए</strong></p>
+<ul>
+<li>कथनों को सच मानिए, चाहे वे अटपटे लगें। निष्कर्ष तभी मानिए जब उसका सच होना <strong>अनिवार्य</strong> हो।</li>
+</ul>
+<p><strong>चार वाक्य</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>वाक्य</th>
+<th>उलटने पर</th>
+<th>इसका विरोधी</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सभी A, B हैं</td>
+<td>कुछ B, A हैं</td>
+<td>कुछ A, B नहीं हैं</td>
+</tr>
+<tr>
+<td>कोई A, B नहीं है</td>
+<td>कोई B, A नहीं है</td>
+<td>कुछ A, B हैं</td>
+</tr>
+<tr>
+<td>कुछ A, B हैं</td>
+<td>कुछ B, A हैं</td>
+<td>कोई A, B नहीं है</td>
+</tr>
+<tr>
+<td>कुछ A, B नहीं हैं</td>
+<td>कुछ नहीं निकलता</td>
+<td>सभी A, B हैं</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>साझा शब्द से दो वाक्य जोड़ना</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>पहला</th>
+<th>दूसरा</th>
+<th>मिलता है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सभी A, B हैं</td>
+<td>सभी B, C हैं</td>
+<td>सभी A, C हैं</td>
+</tr>
+<tr>
+<td>सभी A, B हैं</td>
+<td>कोई B, C नहीं है</td>
+<td>कोई A, C नहीं है</td>
+</tr>
+<tr>
+<td>कुछ A, B हैं</td>
+<td>सभी B, C हैं</td>
+<td>कुछ A, C हैं</td>
+</tr>
+<tr>
+<td>कुछ A, B हैं</td>
+<td>कोई B, C नहीं है</td>
+<td>कुछ A, C नहीं हैं</td>
+</tr>
+<tr>
+<td>सभी A, B हैं</td>
+<td>कुछ B, C हैं</td>
+<td><strong>कुछ नहीं</strong></td>
+</tr>
+<tr>
+<td>कुछ A, B हैं</td>
+<td>कुछ B, C हैं</td>
+<td><strong>कुछ नहीं</strong></td>
+</tr>
+<tr>
+<td>सभी A, B हैं</td>
+<td>सभी C, B हैं</td>
+<td><strong>कुछ नहीं</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>यदि … तो</strong></p>
+<ul>
+<li>"यदि P, तो Q" से "<strong>Q नहीं, तो P नहीं</strong>" भी मिलता है। "यदि Q, तो P" नहीं मिलता।</li>
+</ul>
+<p><strong>साझा हिस्सा</strong></p>
+<ul>
+<li>a% के पास एक चीज़ हो और b% के पास दूसरी, तो कम से कम <strong>a + b − 100</strong> प्रतिशत के पास दोनों हैं, और अधिक से अधिक उतनों के पास जितनी दोनों में छोटी संख्या है।</li>
+</ul>
+<p><strong>सच कौन बोल रहा है?</strong></p>
+<ul>
+<li>ऐसे दो लोग खोजिए जो <strong>एक-दूसरे की बात काटते हों</strong>: उनमें से एक सही है और दूसरा गलत। फिर बाकी आसान है।</li>
+</ul>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>सभी कवि पाठक हैं। कोई पाठक लापरवाह नहीं है। कुछ लापरवाह लोग धनी हैं।</em> "कोई कवि लापरवाह नहीं है" <strong>निकलता है</strong>। "कुछ धनी लोग पाठक नहीं हैं" भी <strong>निकलता है</strong>: वे धनी जो लापरवाह हैं। "कुछ कवि धनी हैं" नहीं निकलता।</li>
+<li><em>200 विद्यार्थियों में 130 शतरंज और 110 कैरम खेलते हैं।</em> कम से कम 130 + 110 − 200 = <strong>40</strong> दोनों खेलते हैं। 20 कोई भी नहीं खेलते हों, तो ठीक 130 + 110 − 180 = <strong>60</strong>।</li>
+<li><em>बारिश होगी तो मैच रद्द होगा।</em> मैच हुआ: <strong>बारिश नहीं हुई</strong>। मैच रद्द हुआ: <strong>कुछ नहीं</strong> निकलता, कारण कोई और भी हो सकता है।</li>
+<li><em>तीन में से एक ने गिलास तोड़ा। A: "B ने तोड़ा।" B: "मैंने नहीं तोड़ा।" C: "मैंने नहीं तोड़ा।" इनमें केवल एक सच बोलता है।</em> A और B एक-दूसरे की बात काटते हैं, इसलिए वह एक सच इन्हीं में है। यानी C की बात झूठ है: <strong>C ने तोड़ा</strong>।</li>
+<li><em>"सभी धातुएँ भारी नहीं होतीं" सच है (यानी सब की सब भारी नहीं)।</em> तब "कुछ धातुएँ भारी नहीं हैं" सच है। "कुछ धातुएँ भारी हैं", यह <strong>तय नहीं हो सकता</strong>।</li>
+</ol></div></section><div class="qz noprint" data-rk="detail-csat#12"><a class="btn pri" href="csat-ch12.html" data-tid="csat-ch12"><span class="l-en">UPSC questions on this chapter (17)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (17)</span></a><a class="btn" href="csat-ch12-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-08.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s12"><div class="l-en"><h2>Chapter 13: Arrangements, ranks, directions and families</h2>
+<p><strong>Ranks and rows</strong></p>
+<ul>
+<li>Total = place from the left + place from the right − 1.</li>
+<li>Between the 8th and the 15th there are 6, not 7.</li>
+<li>In a knock-out with n players, <strong>n − 1</strong> matches are played, because each match sends one home. If everyone plays everyone, n(n − 1)/2.</li>
+</ul>
+<p><strong>Seating</strong></p>
+<ul>
+<li>Start with the clue that fixes a place, then with the one that joins two people. Draw both cases if there are two, and strike one out.</li>
+<li>Round a table <strong>facing the centre</strong>, your left-hand neighbour is the next one <strong>clockwise</strong>.</li>
+<li>With several facts for each person (city, job, day), draw a <strong>grid</strong> and mark every "no" as well as every "yes".</li>
+</ul>
+<p><strong>Directions</strong></p>
+<ul>
+<li>Draw it. Up is north. Add up the north–south moves and the east–west moves separately.</li>
+<li>Shortest distance: use 3-4-5, 6-8-10, 5-12-13, 8-15-17.</li>
+<li>Read what is asked: the direction <strong>from the start</strong>, or the direction the person now <strong>faces</strong>?</li>
+<li>For turns in degrees, count clockwise from north: NE 45, E 90, SE 135, S 180, SW 225, W 270, NW 315.</li>
+</ul>
+<p><strong>Families</strong></p>
+<ul>
+<li>One line for each generation; a double line for a couple; + for male and − for female.</li>
+<li><strong>A name does not tell you the gender.</strong> Many wrong options live on that.</li>
+<li>Read a long description from the end: "the only daughter of my mother" is the speaker, if she is a woman.</li>
+</ul>
+<p><strong>Odd ball out</strong></p>
+<ul>
+<li>With a balance, one lighter ball among 3 is found in <strong>one</strong> weighing, among 9 in <strong>two</strong>, among 27 in <strong>three</strong>.</li>
+</ul>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>A is 14th from the left and B 17th from the right. They change places, and A is now 22nd from the left. How many are in the row?</em> A now stands where B stood: 22 + 17 − 1 = <strong>38</strong>.</li>
+<li><em>6 km north, 4 km east, 3 km south.</em> 3 north and 4 east of the start: <strong>5 km, to the north-east</strong>.</li>
+<li><em>Someone facing NE turns 135° clockwise and then 90° anticlockwise.</em> 45 + 135 = 180, south; then 90: <strong>east</strong>.</li>
+<li><em>Rita says of a man, "His mother is the only daughter of my mother."</em> That daughter is Rita, so she is <strong>his mother</strong>.</li>
+<li><em>P, Q, R, S, T sit in a row facing north. R is in the middle, T is just to the right of R, P is at an end, and Q sits next to P.</em> R is 3rd and T 4th. If P were 5th, Q would need T's seat. So <strong>P, Q, R, T, S</strong>.</li>
+<li><em>64 players in a knock-out.</em> <strong>63</strong> matches.</li>
+</ol></div><div class="l-hi" lang="hi"><h2>अध्याय 13: क्रम, स्थान, दिशाएँ और परिवार</h2>
+<p><strong>स्थान और पंक्तियाँ</strong></p>
+<ul>
+<li>कुल = बाएँ से स्थान + दाएँ से स्थान − 1।</li>
+<li>8वें और 15वें के बीच 6 होते हैं, 7 नहीं।</li>
+<li>n खिलाड़ियों के नॉक-आउट में <strong>n − 1</strong> मैच होते हैं, क्योंकि हर मैच एक को घर भेजता है। हर कोई हर एक से खेले तो n(n − 1)/2।</li>
+</ul>
+<p><strong>बैठने की व्यवस्था</strong></p>
+<ul>
+<li>उस संकेत से शुरू कीजिए जो कोई स्थान तय करता है, फिर वह जो दो लोगों को जोड़ता है। दो स्थितियाँ बनें तो दोनों बनाइए, और एक काटिए।</li>
+<li>मेज़ के चारों ओर <strong>केंद्र की ओर मुँह</strong> हो, तो आपके बाएँ वाला व्यक्ति <strong>घड़ी की दिशा</strong> में अगला है।</li>
+<li>हर व्यक्ति के कई तथ्य हों (शहर, काम, दिन), तो <strong>तालिका</strong> बनाइए और हर "हाँ" के साथ हर "नहीं" भी लिखिए।</li>
+</ul>
+<p><strong>दिशाएँ</strong></p>
+<ul>
+<li>चित्र बनाइए। ऊपर उत्तर है। उत्तर–दक्षिण और पूर्व–पश्चिम की चाल अलग-अलग जोड़िए।</li>
+<li>न्यूनतम दूरी: 3-4-5, 6-8-10, 5-12-13, 8-15-17 काम आते हैं।</li>
+<li>पढ़िए कि पूछा क्या है: <strong>आरंभिक स्थान से</strong> दिशा, या अब व्यक्ति का <strong>मुँह</strong> किधर है?</li>
+<li>अंशों में घूमना हो तो उत्तर से घड़ी की दिशा में गिनिए: उ-पू 45, पू 90, द-पू 135, द 180, द-प 225, प 270, उ-प 315।</li>
+</ul>
+<p><strong>परिवार</strong></p>
+<ul>
+<li>हर पीढ़ी की एक पंक्ति; दंपती के लिए दोहरी रेखा; पुरुष के लिए + और महिला के लिए −।</li>
+<li><strong>नाम से लिंग का पता नहीं चलता।</strong> कई गलत विकल्प इसी पर टिके होते हैं।</li>
+<li>लंबा वर्णन अंत से पढ़िए: "मेरी माँ की इकलौती बेटी" स्वयं बोलने वाली है, अगर वह महिला है।</li>
+</ul>
+<p><strong>अलग गेंद</strong></p>
+<ul>
+<li>तराज़ू से 3 गेंदों में एक हल्की गेंद <strong>एक</strong> तौल में मिल जाती है, 9 में <strong>दो</strong> में, 27 में <strong>तीन</strong> में।</li>
+</ul>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>A बाएँ से 14वाँ है और B दाएँ से 17वाँ। वे स्थान बदलते हैं, और A अब बाएँ से 22वाँ है। पंक्ति में कितने हैं?</em> A अब वहाँ है जहाँ B था: 22 + 17 − 1 = <strong>38</strong>।</li>
+<li><em>6 किमी उत्तर, 4 किमी पूर्व, 3 किमी दक्षिण।</em> आरंभ से 3 उत्तर और 4 पूर्व: <strong>5 किमी, उत्तर-पूर्व में</strong>।</li>
+<li><em>उत्तर-पूर्व की ओर मुँह किए व्यक्ति 135° घड़ी की दिशा में और फिर 90° उलटी दिशा में घूमता है।</em> 45 + 135 = 180, दक्षिण; फिर 90: <strong>पूर्व</strong>।</li>
+<li><em>रीता एक आदमी के बारे में कहती है, "इसकी माँ मेरी माँ की इकलौती बेटी है।"</em> वह बेटी रीता ही है, इसलिए वह <strong>उसकी माँ</strong> है।</li>
+<li><em>P, Q, R, S, T उत्तर की ओर मुँह करके एक पंक्ति में बैठे हैं। R बीच में है, T, R के ठीक दाएँ है, P एक सिरे पर है, और Q, P के बगल में है।</em> R तीसरा और T चौथा है। P पाँचवाँ होता तो Q को T की जगह चाहिए होती। इसलिए <strong>P, Q, R, T, S</strong>।</li>
+<li><em>नॉक-आउट में 64 खिलाड़ी।</em> <strong>63</strong> मैच।</li>
+</ol></div></section><div class="qz noprint" data-rk="detail-csat#13"><a class="btn pri" href="csat-ch13.html" data-tid="csat-ch13"><span class="l-en">UPSC questions on this chapter (26)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (26)</span></a><a class="btn" href="csat-ch13-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-08.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s13"><div class="l-en"><h2>Chapter 14: Counting and probability</h2>
+<p>43 questions in ten years: ten in 2023, none in 2025, two in 2026.</p>
+<p><strong>And, or</strong></p>
+<ul>
+<li>One thing <strong>and</strong> another: multiply. One <strong>or</strong> the other: add.</li>
+<li><strong>Order matters</strong> (numbers, words, seats): nPr. <strong>It does not</strong> (teams, handshakes, triangles): nCr.</li>
+<li>Begin with the place that has a condition: the last digit of an even number, or the first digit, which cannot be 0.</li>
+</ul>
+<p><strong>Ready results</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>To count</th>
+<th>Formula</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Words with repeated letters</td>
+<td>n! ÷ (repeats)!</td>
+</tr>
+<tr>
+<td>Lines through n points; handshakes</td>
+<td>n(n − 1)/2</td>
+</tr>
+<tr>
+<td>Diagonals of an n-sided figure</td>
+<td>n(n − 3)/2</td>
+</tr>
+<tr>
+<td>Rectangles from h and v lines</td>
+<td>hC2 × vC2</td>
+</tr>
+<tr>
+<td>Squares on an n × n board</td>
+<td>1² + 2² + … + n²</td>
+</tr>
+<tr>
+<td>x + y + z = n in natural numbers</td>
+<td>(n − 1)C2</td>
+</tr>
+<tr>
+<td>Triangles in a semicircle, on n equally spaced points (n even)</td>
+<td>(n/2) × (n − 2), all right-angled</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Not together</strong>: seat the others first and use the gaps.</li>
+<li><strong>At least one</strong> = all − none.</li>
+</ul>
+<p><strong>The worst case</strong></p>
+<ul>
+<li>"How many must be drawn to be <strong>sure</strong>?" Imagine the worst luck: draw everything that does not help, then one more.</li>
+</ul>
+<p><strong>Two sets</strong></p>
+<ul>
+<li>Both = first + second − (total − neither). Exactly one = first + second − 2 × both.</li>
+</ul>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>Three-digit even numbers from 1, 2, 3, 4, 5, no digit repeated.</em> Last place 2 ways, then 4, then 3: <strong>24</strong>.</li>
+<li><em>Arrangements of LEVEL.</em> 5! ÷ (2! × 2!) = <strong>30</strong>.</li>
+<li><em>3 boys and 3 girls in a row, no two girls together.</em> Boys 3! = 6; the girls take 3 of the 4 gaps in 4 × 3 × 2 = 24 ways: <strong>144</strong>.</li>
+<li><em>A bag has 6 red, 5 blue and 4 green balls.</em> To be sure of three of one colour: 2 + 2 + 2 + 1 = <strong>7</strong>. To be sure of all three colours: 6 + 5 + 1 = <strong>12</strong>.</li>
+<li><em>5 horizontal and 4 vertical lines.</em> 10 × 6 = <strong>60</strong> rectangles.</li>
+<li><em>x + y + z = 8 in natural numbers.</em> 7C2 = <strong>21</strong>.</li>
+<li><em>Two dice add up to 8.</em> 5 of the 36 ways: <strong>5/36</strong>.</li>
+<li><em>Of 60 people, 35 take tea, 30 coffee, and 8 neither.</em> Both: 65 − 52 = <strong>13</strong>. Exactly one: <strong>39</strong>.</li>
+<li><em>In how many ways can ₹45 be paid with notes and coins of ₹5, ₹10 and ₹20?</em> With no ₹20: 5 ways; with one: 3; with two: 1. <strong>9</strong>.</li>
+</ol></div><div class="l-hi" lang="hi"><h2>अध्याय 14: गणना और प्रायिकता</h2>
+<p>दस वर्षों में 43 प्रश्न: 2023 में दस, 2025 में एक भी नहीं, 2026 में दो।</p>
+<p><strong>और, या</strong></p>
+<ul>
+<li>एक चीज़ <strong>और</strong> दूसरी: गुणा। एक <strong>या</strong> दूसरी: जोड़।</li>
+<li><strong>क्रम का महत्व हो</strong> (संख्याएँ, शब्द, सीटें): nPr। <strong>न हो</strong> (दल, हाथ मिलाना, त्रिभुज): nCr।</li>
+<li>उस स्थान से शुरू कीजिए जिस पर शर्त है: सम संख्या का अंतिम अंक, या पहला अंक, जो 0 नहीं हो सकता।</li>
+</ul>
+<p><strong>तैयार परिणाम</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>क्या गिनना है</th>
+<th>सूत्र</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>दोहराए अक्षरों वाले शब्द</td>
+<td>n! ÷ (दोहराव)!</td>
+</tr>
+<tr>
+<td>n बिंदुओं से रेखाएँ; हाथ मिलाना</td>
+<td>n(n − 1)/2</td>
+</tr>
+<tr>
+<td>n भुजाओं वाली आकृति के विकर्ण</td>
+<td>n(n − 3)/2</td>
+</tr>
+<tr>
+<td>h और v रेखाओं से आयत</td>
+<td>hC2 × vC2</td>
+</tr>
+<tr>
+<td>n × n बोर्ड पर वर्ग</td>
+<td>1² + 2² + … + n²</td>
+</tr>
+<tr>
+<td>प्राकृत संख्याओं में x + y + z = n</td>
+<td>(n − 1)C2</td>
+</tr>
+<tr>
+<td>वृत्त पर बराबर दूरी के n बिंदु (n सम): समकोण त्रिभुज</td>
+<td>(n/2) × (n − 2)</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>साथ-साथ नहीं</strong>: पहले बाकी को बिठाइए और बीच की जगहें लीजिए।</li>
+<li><strong>कम से कम एक</strong> = कुल − एक भी नहीं।</li>
+</ul>
+<p><strong>सबसे बुरी स्थिति</strong></p>
+<ul>
+<li>"<strong>पक्का</strong> करने के लिए कितने निकालने होंगे?" सबसे बुरा भाग्य सोचिए: वह सब निकल आए जो काम का नहीं, फिर एक और।</li>
+</ul>
+<p><strong>दो समुच्चय</strong></p>
+<ul>
+<li>दोनों = पहला + दूसरा − (कुल − कोई नहीं)। ठीक एक = पहला + दूसरा − 2 × दोनों।</li>
+</ul>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>1, 2, 3, 4, 5 से तीन अंकों की सम संख्याएँ, कोई अंक दोबारा नहीं।</em> अंतिम स्थान 2 तरह से, फिर 4, फिर 3: <strong>24</strong>।</li>
+<li><em>LEVEL के विन्यास।</em> 5! ÷ (2! × 2!) = <strong>30</strong>।</li>
+<li><em>3 लड़के और 3 लड़कियाँ एक पंक्ति में, कोई दो लड़कियाँ साथ नहीं।</em> लड़के 3! = 6; लड़कियाँ 4 में से 3 जगहें 4 × 3 × 2 = 24 तरह से लेती हैं: <strong>144</strong>।</li>
+<li><em>थैले में 6 लाल, 5 नीली और 4 हरी गेंदें हैं।</em> एक ही रंग की तीन पक्की करने के लिए: 2 + 2 + 2 + 1 = <strong>7</strong>। तीनों रंग पक्के करने के लिए: 6 + 5 + 1 = <strong>12</strong>।</li>
+<li><em>5 क्षैतिज और 4 ऊर्ध्वाधर रेखाएँ।</em> 10 × 6 = <strong>60</strong> आयत।</li>
+<li><em>प्राकृत संख्याओं में x + y + z = 8।</em> 7C2 = <strong>21</strong>।</li>
+<li><em>दो पासों का योग 8।</em> 36 में से 5 तरह: <strong>5/36</strong>।</li>
+<li><em>60 लोगों में 35 चाय, 30 कॉफ़ी लेते हैं और 8 कुछ नहीं।</em> दोनों: 65 − 52 = <strong>13</strong>। ठीक एक: <strong>39</strong>।</li>
+<li><em>₹5, ₹10 और ₹20 से ₹45 कितनी तरह चुकाए जा सकते हैं?</em> ₹20 एक भी नहीं: 5 तरह; एक: 3; दो: 1। <strong>9</strong>।</li>
+</ol></div></section><div class="qz noprint" data-rk="detail-csat#14"><a class="btn pri" href="csat-ch14.html" data-tid="csat-ch14"><span class="l-en">UPSC questions on this chapter (28)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (28)</span></a><a class="btn" href="csat-ch14-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-10.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s14"><div class="l-en"><h2>Chapter 15: Geometry, cubes, clocks and calendars</h2>
+<p>41 questions in ten years.</p>
+<p><strong>Units and shapes</strong></p>
+<ul>
+<li>1 m³ = <strong>1,000 litres</strong>; 1 litre = 1,000 cm³ and weighs 1 kg if it is water. 1 hectare = 10,000 m². 1 tonne = 1,000 kg.</li>
+<li>Make the side k times as long: area becomes k² times, volume <strong>k³</strong> times.</li>
+<li>The longest rod in a box is √(l² + b² + h²).</li>
+<li>Trees along a road: <strong>one more</strong> than the gaps. Round a field: as many as the gaps.</li>
+</ul>
+<p><strong>Cutting and painting a cube</strong></p>
+<ul>
+<li>Cuts in three directions: a, b and c cuts give (a + 1)(b + 1)(c + 1) pieces. For the most pieces, share the cuts equally.</li>
+<li>An n × n × n cube, painted outside and cut up:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Painted faces</th>
+<th>How many</th>
+<th>n = 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Three</td>
+<td>8</td>
+<td>8</td>
+</tr>
+<tr>
+<td>Two</td>
+<td>12(n − 2)</td>
+<td>36</td>
+</tr>
+<tr>
+<td>One</td>
+<td>6(n − 2)²</td>
+<td>54</td>
+</tr>
+<tr>
+<td>None</td>
+<td>(n − 2)³</td>
+<td>27</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Dice</strong>: two faces seen together are never opposite. Take the face that is seen most often and list its neighbours; the one left over is opposite.</li>
+</ul>
+<p><strong>Clocks</strong></p>
+<ul>
+<li>The minute hand moves 6° a minute, the hour hand ½°. Angle = |30H − 5.5M|; if it is above 180, take it from 360.</li>
+<li>The hands meet every <strong>65 5/11 minutes</strong>: 11 times in 12 hours. They are opposite 11 times and at right angles 22 times.</li>
+<li>A clock that strikes n times has <strong>n − 1</strong> gaps.</li>
+<li>A fast clock: find how much it shows for each <strong>true</strong> hour and use the ratio.</li>
+</ul>
+<p><strong>Calendars</strong></p>
+<ul>
+<li>An ordinary year moves the day on by <strong>1</strong>, a leap year by <strong>2</strong>. A century year is a leap year only if 400 divides it.</li>
+<li>Months move the day on by: 31 days 3, 30 days 2, February 0 (leap year 1).</li>
+<li>A year has the same calendar as another if the days moved add up to a multiple of 7 <strong>and</strong> both are leap years or both are not.</li>
+<li>In an ordinary year January and October begin on the same day; February, March and November; April and July; September and December.</li>
+</ul>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>A clock takes 9 seconds to strike 4. How long to strike 9?</em> 3 gaps in 9 seconds, 3 seconds each; 8 gaps: <strong>24 seconds</strong>.</li>
+<li><em>Angle at 7:20.</em> |210 − 110| = <strong>100°</strong>.</li>
+<li><em>A clock gains 5 minutes every hour and is right at 6 am. What is the true time when it shows 7 pm?</em> It shows 65 minutes for each true 60. 13 hours shown are 12 true: <strong>6 pm</strong>.</li>
+<li><em>1 January 2027 is a Friday. What day is 15 August 2027?</em> 226 days later. 226 = 32 × 7 + 2: <strong>Sunday</strong>.</li>
+<li><em>Three people come every 4th, 6th and 10th day and met on a Monday. On what day do they meet next?</em> After 60 days. 60 leaves 4 when divided by 7: <strong>Friday</strong>.</li>
+<li><em>Trees 8 m apart on both ends and along a 120 m path.</em> 15 gaps: <strong>16</strong> trees.</li>
+<li><em>Most pieces of a cube with 7 cuts.</em> 3 + 2 + 2 cuts: 4 × 3 × 3 = <strong>36</strong>.</li>
+</ol></div><div class="l-hi" lang="hi"><h2>अध्याय 15: ज्यामिति, घन, घड़ी और कैलेंडर</h2>
+<p>दस वर्षों में 41 प्रश्न।</p>
+<p><strong>इकाइयाँ और आकृतियाँ</strong></p>
+<ul>
+<li>1 घन मीटर = <strong>1,000 लीटर</strong>; 1 लीटर = 1,000 घन सेमी, और पानी हो तो भार 1 किग्रा। 1 हेक्टेयर = 10,000 वर्ग मीटर। 1 टन = 1,000 किग्रा।</li>
+<li>भुजा k गुनी करें: क्षेत्रफल k² गुना, आयतन <strong>k³</strong> गुना।</li>
+<li>डिब्बे में सबसे लंबी छड़ √(l² + b² + h²)।</li>
+<li>सड़क के किनारे पेड़: अंतरालों से <strong>एक अधिक</strong>। खेत के चारों ओर: अंतरालों के बराबर।</li>
+</ul>
+<p><strong>घन काटना और रंगना</strong></p>
+<ul>
+<li>तीन दिशाओं में a, b और c कटाव (a + 1)(b + 1)(c + 1) टुकड़े देते हैं। सबसे ज़्यादा टुकड़ों के लिए कटाव बराबर बाँटिए।</li>
+<li>n × n × n घन, बाहर से रंगकर काटा गया:</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>रंगे हुए फलक</th>
+<th>कितने</th>
+<th>n = 5</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>तीन</td>
+<td>8</td>
+<td>8</td>
+</tr>
+<tr>
+<td>दो</td>
+<td>12(n − 2)</td>
+<td>36</td>
+</tr>
+<tr>
+<td>एक</td>
+<td>6(n − 2)²</td>
+<td>54</td>
+</tr>
+<tr>
+<td>कोई नहीं</td>
+<td>(n − 2)³</td>
+<td>27</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>पासा</strong>: साथ दिखने वाले दो फलक कभी आमने-सामने नहीं होते। जो फलक सबसे ज़्यादा बार दिखे उसके पड़ोसी लिखिए; जो बच जाए वह सामने वाला है।</li>
+</ul>
+<p><strong>घड़ी</strong></p>
+<ul>
+<li>मिनट की सुई एक मिनट में 6° चलती है, घंटे की ½°। कोण = |30H − 5.5M|; 180 से ऊपर हो तो 360 में से घटाइए।</li>
+<li>सुइयाँ हर <strong>65 5/11 मिनट</strong> पर मिलती हैं: 12 घंटे में 11 बार। 11 बार विपरीत और 22 बार समकोण पर होती हैं।</li>
+<li>n बार बजने वाली घड़ी में <strong>n − 1</strong> अंतराल होते हैं।</li>
+<li>तेज़ चलने वाली घड़ी: देखिए कि एक <strong>सही</strong> घंटे में वह कितना दिखाती है, और अनुपात लगाइए।</li>
+</ul>
+<p><strong>कैलेंडर</strong></p>
+<ul>
+<li>साधारण वर्ष दिन को <strong>1</strong> आगे बढ़ाता है, लीप वर्ष <strong>2</strong>। शताब्दी वर्ष तभी लीप है जब 400 से विभाज्य हो।</li>
+<li>महीने दिन को आगे बढ़ाते हैं: 31 दिन वाले 3, 30 दिन वाले 2, फ़रवरी 0 (लीप वर्ष में 1)।</li>
+<li>दो वर्षों का कैलेंडर एक-सा तब होता है जब बढ़े हुए दिनों का योग 7 का गुणज हो <strong>और</strong> दोनों लीप हों या दोनों न हों।</li>
+<li>साधारण वर्ष में जनवरी और अक्टूबर एक ही दिन से शुरू होते हैं; फ़रवरी, मार्च और नवंबर; अप्रैल और जुलाई; सितंबर और दिसंबर।</li>
+</ul>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>घड़ी को 4 बजाने में 9 सेकंड लगते हैं। 9 बजाने में?</em> 3 अंतराल 9 सेकंड में, हर एक 3 सेकंड; 8 अंतराल: <strong>24 सेकंड</strong>।</li>
+<li><em>7:20 पर कोण।</em> |210 − 110| = <strong>100°</strong>।</li>
+<li><em>घड़ी हर घंटे 5 मिनट तेज़ होती है और सुबह 6 बजे सही थी। वह शाम 7 दिखाए तो सही समय क्या है?</em> हर सही 60 मिनट पर वह 65 दिखाती है। दिखाए गए 13 घंटे, सही 12 घंटे हैं: <strong>शाम 6 बजे</strong>।</li>
+<li><em>1 जनवरी 2027 को शुक्रवार है। 15 अगस्त 2027 को कौन-सा दिन है?</em> 226 दिन बाद। 226 = 32 × 7 + 2: <strong>रविवार</strong>।</li>
+<li><em>तीन लोग हर 4थे, 6ठे और 10वें दिन आते हैं और सोमवार को मिले। वे अगली बार किस दिन मिलेंगे?</em> 60 दिन बाद। 60 को 7 से भाग देने पर 4 बचते हैं: <strong>शुक्रवार</strong>।</li>
+<li><em>120 मी लंबे रास्ते पर 8 मी की दूरी पर पेड़, दोनों सिरों पर भी।</em> 15 अंतराल: <strong>16</strong> पेड़।</li>
+<li><em>7 कटावों से घन के सबसे ज़्यादा टुकड़े।</em> 3 + 2 + 2 कटाव: 4 × 3 × 3 = <strong>36</strong>।</li>
+</ol></div></section><div class="qz noprint" data-rk="detail-csat#15"><a class="btn pri" href="csat-ch15.html" data-tid="csat-ch15"><span class="l-en">UPSC questions on this chapter (23)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (23)</span></a><a class="btn" href="csat-ch15-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-09.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s15"><div class="l-en"><h2>Chapter 16: Tables, charts and graphs</h2>
+<p>19 questions in ten years, but 13 of them in 2018. Since 2019 there has been one a year at most, except two in 2021. Learn the method; do not spend weeks on it.</p>
+<p><strong>Before you count</strong></p>
+<div class="flow"><span class="st">Title: what is shown?</span><span class="ar" aria-hidden="true">›</span><span class="st">Unit: lakh, crore, per cent, per 1,000?</span><span class="ar" aria-hidden="true">›</span><span class="st">Axis: does it start at 0?</span><span class="ar" aria-hidden="true">›</span><span class="st">Key: which line is which?</span><span class="ar" aria-hidden="true">›</span><span class="st">Only then the question</span></div>
+<p><strong>Four ideas that decide most questions</strong></p>
+<ul>
+<li><strong>Growth rate and level.</strong> If the growth rate falls from 8% to 4%, the quantity is <strong>still rising</strong>, only more slowly. It falls only when the rate goes below 0.</li>
+<li><strong>Percentage change</strong> = change ÷ <strong>old</strong> value. From 40 to 50 is 25% up; from 50 to 40 is 20% down.</li>
+<li><strong>Share and amount.</strong> A smaller share of a larger total can be more money.</li>
+<li><strong>Birth rate − death rate</strong> = natural growth. The population grows as long as births are above deaths, even if both are falling.</li>
+</ul>
+<p><strong>Charts</strong></p>
+<ul>
+<li><strong>Pie</strong>: 1% is <strong>3.6°</strong>. 90° is 25%, 72° is 20%, 45° is 12.5%.</li>
+<li><strong>Line graph</strong>: a steeper line means a faster change. Two lines with the same slope change by the same amount, not by the same per cent.</li>
+<li><strong>Two axes</strong>: read each line on its own axis. Where two lines cross may mean nothing.</li>
+</ul>
+<p><strong>What the data cannot say</strong></p>
+<ul>
+<li>A table shows that two things go together. It does not show that one <strong>causes</strong> the other. Conclusions with "because of" need words, not numbers.</li>
+</ul>
+<p><strong>Worked example</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Wheat, lakh tonnes</th>
+<th>Year 1</th>
+<th>Year 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>State A</td>
+<td>40</td>
+<td>44</td>
+</tr>
+<tr>
+<td>State B</td>
+<td>50</td>
+<td>60</td>
+</tr>
+<tr>
+<td>State C</td>
+<td>60</td>
+<td>57</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li><em>Which State grew fastest?</em> A 10%, <strong>B 20%</strong>, C down 5%.</li>
+<li><em>By how much did the total grow?</em> 150 to 161: 11/150 = <strong>7.3%</strong>. It is not the average of the three rates.</li>
+<li><em>B's share in year 2.</em> 60/161, just over 60/162 = <strong>about 37%</strong>. No long division is needed if the options are far apart.</li>
+<li><em>In a pie chart of ₹4,500 the angle for rent is 72°.</em> 20%: <strong>₹900</strong>.</li>
+<li><em>Birth rate 30 and death rate 10 become 22 and 8.</em> Natural growth falls from 20 to <strong>14 per 1,000</strong>. The population is still growing.</li>
+</ol></div><div class="l-hi" lang="hi"><h2>अध्याय 16: तालिकाएँ, चार्ट और आलेख</h2>
+<p>दस वर्षों में 19 प्रश्न, पर उनमें 13 अकेले 2018 में। 2019 के बाद साल में अधिक से अधिक एक आया है, केवल 2021 में दो। विधि सीख लीजिए; इस पर हफ़्ते न लगाइए।</p>
+<p><strong>गिनने से पहले</strong></p>
+<div class="flow"><span class="st">शीर्षक: क्या दिखाया गया है?</span><span class="ar" aria-hidden="true">›</span><span class="st">इकाई: लाख, करोड़, प्रतिशत, प्रति 1,000?</span><span class="ar" aria-hidden="true">›</span><span class="st">अक्ष: क्या वह 0 से शुरू होता है?</span><span class="ar" aria-hidden="true">›</span><span class="st">संकेत: कौन-सी रेखा किसकी है?</span><span class="ar" aria-hidden="true">›</span><span class="st">तभी प्रश्न</span></div>
+<p><strong>चार विचार जो अधिकतर प्रश्न तय करते हैं</strong></p>
+<ul>
+<li><strong>वृद्धि दर और स्तर।</strong> वृद्धि दर 8% से घटकर 4% हो जाए, तो भी मात्रा <strong>बढ़ ही रही है</strong>, केवल धीरे। वह तभी घटती है जब दर 0 से नीचे जाए।</li>
+<li><strong>प्रतिशत बदलाव</strong> = बदलाव ÷ <strong>पुराना</strong> मान। 40 से 50 यानी 25% ऊपर; 50 से 40 यानी 20% नीचे।</li>
+<li><strong>हिस्सा और राशि।</strong> बड़े योग का छोटा हिस्सा भी ज़्यादा धन हो सकता है।</li>
+<li><strong>जन्म दर − मृत्यु दर</strong> = प्राकृतिक वृद्धि। जब तक जन्म मृत्यु से अधिक हैं, जनसंख्या बढ़ती है, चाहे दोनों दरें घट रही हों।</li>
+</ul>
+<p><strong>चार्ट</strong></p>
+<ul>
+<li><strong>पाई</strong>: 1% यानी <strong>3.6°</strong>। 90° यानी 25%, 72° यानी 20%, 45° यानी 12.5%।</li>
+<li><strong>रेखा आलेख</strong>: ज़्यादा खड़ी रेखा यानी तेज़ बदलाव। एक-सी ढाल वाली दो रेखाएँ बराबर मात्रा से बदलती हैं, बराबर प्रतिशत से नहीं।</li>
+<li><strong>दो अक्ष</strong>: हर रेखा को उसके अपने अक्ष पर पढ़िए। रेखाएँ जहाँ कटती हैं, उसका कोई अर्थ न भी हो सकता है।</li>
+</ul>
+<p><strong>आँकड़े क्या नहीं बता सकते</strong></p>
+<ul>
+<li>तालिका दिखाती है कि दो चीज़ें साथ चलती हैं। वह यह नहीं दिखाती कि एक दूसरे का <strong>कारण</strong> है। "के कारण" वाले निष्कर्षों को शब्द चाहिए, संख्याएँ नहीं।</li>
+</ul>
+<p><strong>हल किया उदाहरण</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>गेहूँ, लाख टन</th>
+<th>वर्ष 1</th>
+<th>वर्ष 2</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>राज्य A</td>
+<td>40</td>
+<td>44</td>
+</tr>
+<tr>
+<td>राज्य B</td>
+<td>50</td>
+<td>60</td>
+</tr>
+<tr>
+<td>राज्य C</td>
+<td>60</td>
+<td>57</td>
+</tr>
+</tbody>
+</table></div>
+<ol>
+<li><em>कौन-सा राज्य सबसे तेज़ बढ़ा?</em> A 10%, <strong>B 20%</strong>, C 5% नीचे।</li>
+<li><em>योग कितना बढ़ा?</em> 150 से 161: 11/150 = <strong>7.3%</strong>। यह तीनों दरों का औसत नहीं है।</li>
+<li><em>वर्ष 2 में B का हिस्सा।</em> 60/161, यानी 60/162 से ज़रा ऊपर = <strong>लगभग 37%</strong>। विकल्प दूर-दूर हों तो लंबे भाग की ज़रूरत नहीं।</li>
+<li><em>₹4,500 के पाई चार्ट में किराए का कोण 72° है।</em> 20%: <strong>₹900</strong>।</li>
+<li><em>जन्म दर 30 और मृत्यु दर 10 बदलकर 22 और 8 हो गईं।</em> प्राकृतिक वृद्धि 20 से घटकर <strong>14 प्रति 1,000</strong> हुई। जनसंख्या अब भी बढ़ रही है।</li>
+</ol></div></section><div class="qz noprint" data-rk="detail-csat#16"><a class="btn pri" href="csat-ch16.html" data-tid="csat-ch16"><span class="l-en">UPSC questions on this chapter (17)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (17)</span></a><a class="btn" href="csat-ch16-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-10.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div><section class="pair" id="s16"><div class="l-en"><h2>Chapter 17: Data sufficiency</h2>
+<p>9 questions from 2017 to 2021 and <strong>31</strong> since: about six a year, ten in 2024. They reward a cool method more than maths.</p>
+<p><strong>You are not asked for the answer. You are asked whether there can be one.</strong></p>
+<div class="flow"><span class="st">Read the question alone: can it be answered already?</span><span class="ar" aria-hidden="true">›</span><span class="st">Statement 1 alone (forget 2)</span><span class="ar" aria-hidden="true">›</span><span class="st">Statement 2 alone (forget 1)</span><span class="ar" aria-hidden="true">›</span><span class="st">Only then both together</span></div>
+<p><strong>What counts as sufficient</strong></p>
+<ul>
+<li><strong>One value, and only one.</strong> If two different values fit, the statement is not sufficient.</li>
+<li>For a yes/no question, a <strong>certain "No"</strong> is as good as a certain "Yes". Only "sometimes" is not sufficient.</li>
+<li>Try to break a statement: find two cases that satisfy it and give different answers. If you find them, stop.</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>What you find</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Each alone is enough</td>
+<td>Either statement alone</td>
+</tr>
+<tr>
+<td>One is enough, the other is not</td>
+<td>That one alone</td>
+</tr>
+<tr>
+<td>Neither is enough, together they are</td>
+<td>Both together</td>
+</tr>
+<tr>
+<td>Two answers are left even together</td>
+<td>Not sufficient</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">What the keys show</div><p>Of the 40 questions in ten years, the answer was "not sufficient even together" in 16, "both are needed" in 12, "one of them alone" in 7, "either alone" in 3, and "no statement is needed" in 2.</p></div>
+<p><strong>Traps</strong></p>
+<ul>
+<li><strong>Squares</strong>: x² = 49 leaves 7 and −7.</li>
+<li><strong>Unsaid conditions</strong>: a number need not be whole or positive unless the question says so.</li>
+<li><strong>The same fact twice</strong>: the second statement may only repeat the first.</li>
+<li><strong>The order of the options changes</strong> from paper to paper, and so does the wording. Read all four every time.</li>
+<li>Do not carry a fact from Statement 1 into your test of Statement 2.</li>
+</ul>
+<p><strong>Worked examples</strong></p>
+<ol>
+<li><em>What is x? S1: x² = 49. S2: x is less than 5.</em> S1 leaves two values, S2 many. Together −7: <strong>both are needed</strong>.</li>
+<li><em>n is a whole number. Is it even? S1: n² is even. S2: 3n is even.</em> An odd n would make both odd: <strong>either alone</strong>.</li>
+<li><em>How old is Ravi? S1: Ravi is 6 years older than Mina. S2: Five years from now Ravi will be 6 years older than Mina.</em> The same fact twice: <strong>not sufficient</strong>.</li>
+<li><em>Who is the tallest of P, Q, R and S? S1: P is taller than Q and R. S2: S is shorter than R.</em> S1 says nothing about S. Together P &gt; R &gt; S: <strong>both are needed</strong>.</li>
+<li><em>a and b are whole numbers. Is ab odd? S1: a + b is even. S2: a is even.</em> S1 fits 3 and 5 as well as 2 and 4. S2 makes ab even, a certain "No": <strong>S2 alone</strong>.</li>
+<li><em>What is the two-digit number? S1: its digits add up to 9. S2: it is divisible by 9.</em> Every two-digit number with digit sum 9 is divisible by 9. Even together 18, 27, 36 … are left: <strong>not sufficient</strong>.</li>
+</ol></div><div class="l-hi" lang="hi"><h2>अध्याय 17: आँकड़ा पर्याप्तता</h2>
+<p>2017 से 2021 तक 9 प्रश्न और उसके बाद <strong>31</strong>: साल में लगभग छह, 2024 में दस। इनमें गणित से ज़्यादा ठंडे दिमाग़ की विधि काम आती है।</p>
+<p><strong>आपसे उत्तर नहीं पूछा गया। पूछा गया है कि क्या एक निश्चित उत्तर हो सकता है।</strong></p>
+<div class="flow"><span class="st">केवल प्रश्न पढ़िए: क्या उत्तर पहले ही मिल सकता है?</span><span class="ar" aria-hidden="true">›</span><span class="st">अकेला कथन 1 (2 को भूल जाइए)</span><span class="ar" aria-hidden="true">›</span><span class="st">अकेला कथन 2 (1 को भूल जाइए)</span><span class="ar" aria-hidden="true">›</span><span class="st">तभी दोनों साथ</span></div>
+<p><strong>"पर्याप्त" किसे कहते हैं</strong></p>
+<ul>
+<li><strong>एक मान, और केवल एक।</strong> दो अलग मान बैठ जाएँ, तो कथन पर्याप्त नहीं है।</li>
+<li>हाँ/नहीं वाले प्रश्न में <strong>पक्का "नहीं"</strong> भी उतना ही अच्छा है जितना पक्का "हाँ"। केवल "कभी-कभी" पर्याप्त नहीं है।</li>
+<li>कथन को तोड़ने की कोशिश कीजिए: ऐसी दो स्थितियाँ खोजिए जो उसे पूरा करें और अलग उत्तर दें। मिल जाएँ, तो रुक जाइए।</li>
+</ul>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>आपने क्या पाया</th>
+<th>निर्णय</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>दोनों अलग-अलग काफ़ी हैं</td>
+<td>कोई भी एक कथन</td>
+</tr>
+<tr>
+<td>एक काफ़ी है, दूसरा नहीं</td>
+<td>केवल वही एक</td>
+</tr>
+<tr>
+<td>अकेला कोई काफ़ी नहीं, साथ में हैं</td>
+<td>दोनों साथ</td>
+</tr>
+<tr>
+<td>साथ में भी दो उत्तर बचते हैं</td>
+<td>पर्याप्त नहीं</td>
+</tr>
+</tbody>
+</table></div>
+<div class="callout"><div class="ct">उत्तर कुंजियाँ क्या दिखाती हैं</div><p>दस वर्षों के 40 प्रश्नों में उत्तर 16 बार "साथ में भी पर्याप्त नहीं", 12 बार "दोनों की ज़रूरत", 7 बार "केवल एक कथन", 3 बार "कोई भी एक", और 2 बार "किसी कथन की ज़रूरत नहीं" था।</p></div>
+<p><strong>फंदे</strong></p>
+<ul>
+<li><strong>वर्ग</strong>: x² = 49 से 7 और −7 दोनों मिलते हैं।</li>
+<li><strong>अनकही शर्तें</strong>: प्रश्न न कहे तो संख्या का पूर्ण या धनात्मक होना ज़रूरी नहीं।</li>
+<li><strong>एक ही तथ्य दो बार</strong>: दूसरा कथन पहले को ही दोहरा सकता है।</li>
+<li><strong>विकल्पों का क्रम</strong> हर प्रश्नपत्र में बदलता है, और उनके शब्द भी। हर बार चारों पढ़िए।</li>
+<li>कथन 1 का तथ्य कथन 2 की जाँच में साथ न ले जाइए।</li>
+</ul>
+<p><strong>हल किए उदाहरण</strong></p>
+<ol>
+<li><em>x क्या है? S1: x² = 49। S2: x, 5 से कम है।</em> S1 से दो मान बचते हैं, S2 से बहुत सारे। साथ में −7: <strong>दोनों की ज़रूरत है</strong>।</li>
+<li><em>n एक पूर्ण संख्या है। क्या वह सम है? S1: n² सम है। S2: 3n सम है।</em> n विषम होता तो दोनों विषम होते: <strong>कोई भी एक कथन</strong>।</li>
+<li><em>रवि की आयु क्या है? S1: रवि मीना से 6 वर्ष बड़ा है। S2: पाँच वर्ष बाद रवि मीना से 6 वर्ष बड़ा होगा।</em> एक ही तथ्य दो बार: <strong>पर्याप्त नहीं</strong>।</li>
+<li><em>P, Q, R और S में सबसे लंबा कौन है? S1: P, Q और R से लंबा है। S2: S, R से छोटा है।</em> S1, S के बारे में कुछ नहीं कहता। साथ में P &gt; R &gt; S: <strong>दोनों की ज़रूरत है</strong>।</li>
+<li><em>a और b पूर्ण संख्याएँ हैं। क्या ab विषम है? S1: a + b सम है। S2: a सम है।</em> S1 में 3 और 5 भी बैठते हैं और 2 और 4 भी। S2 से ab सम है, यानी पक्का "नहीं": <strong>केवल S2</strong>।</li>
+<li><em>दो अंकों की वह संख्या क्या है? S1: उसके अंकों का योग 9 है। S2: वह 9 से विभाज्य है।</em> अंकों का योग 9 हो तो संख्या 9 से विभाज्य होती ही है। साथ में भी 18, 27, 36 … बचते हैं: <strong>पर्याप्त नहीं</strong>।</li>
+</ol></div></section><div class="qz noprint" data-rk="detail-csat#17"><a class="btn pri" href="csat-ch17.html" data-tid="csat-ch17"><span class="l-en">UPSC questions on this chapter (15)</span><span class="l-hi sub">इस अध्याय पर UPSC के प्रश्न (15)</span></a><a class="btn" href="csat-ch17-pdf.html"><span class="l-en">Answers PDF</span><span class="l-hi sub">उत्तर PDF</span></a><a class="btn" href="../csat-questions/csat-drill-07.html"><span class="l-en">Practice drill on this topic</span><span class="l-hi sub">इस विषय का अभ्यास</span></a><button class="btn rd" type="button"><span class="l-en">Mark chapter as read</span><span class="l-hi sub">अध्याय पढ़ा हुआ चिह्नित करें</span></button><span class="best"></span></div></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="../app.html">Back them up, or use the site without internet</a>.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="../app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script></body></html>
+<script>(function(){var K='upsc-read',R={};try{R=JSON.parse(localStorage.getItem(K))||{}}catch(e){}
+function g(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}}
+document.querySelectorAll('.qz').forEach(function(z,i){var k=z.getAttribute('data-rk'),b=z.querySelector('.rd'),a=z.querySelector('[data-tid]'),t=z.querySelector('.best'),li=document.querySelectorAll('.toc-l li')[i];
+function paint(){var on=!!R[k];b.classList.toggle('on',on);b.innerHTML=on?'<span class="l-en">Read ✓</span><span class="l-hi">पढ़ा ✓</span>':'<span class="l-en">Mark chapter as read</span><span class="l-hi">अध्याय पढ़ा हुआ चिह्नित करें</span>';if(li)li.classList.toggle('read',on);}
+b.onclick=function(){if(R[k])delete R[k];else R[k]=Date.now();try{localStorage.setItem(K,JSON.stringify(R))}catch(e){}paint();};paint();
+if(a&&t){var h=g('upsc-hist:'+a.getAttribute('data-tid'))||[];if(h.length){var m=h.reduce(function(x,y){return y.s>x.s?y:x},h[0]);t.textContent='best '+m.s+'/'+m.m;}}});})();</script>

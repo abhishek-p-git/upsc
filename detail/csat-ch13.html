@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UPSC questions on chapter 13: Arrangements, ranks, directions and families</title><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#2348C9"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}.filters button.on .hi-in{color:inherit;opacity:.85}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+/* backup and offline page */
+.ap .row{margin:10px 0}.ap .tr{grid-template-columns:minmax(0,1fr) auto}.ap .tr .row{margin:0;flex-wrap:nowrap}.ap .tr.ok b{color:var(--ok)}
+.ap .pgbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:520px}.ap .pgbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+.ap [hidden]{display:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vh:focus+*{outline:3px solid var(--brand)}
+.msgb{padding:10px 14px;border-radius:var(--rs);background:var(--brand2);max-width:76ch}.msgb.ok{background:var(--okbg)}.msgb.bad{background:var(--badbg)}
+body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
+.ap .tl+p{margin-top:10px}@media (max-width:520px){.ap .tr .row{flex-direction:column;align-items:stretch;gap:6px}.ap .tr .btn{padding:8px 12px}}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"csat-ch13","title":"UPSC questions on chapter 13: Arrangements, ranks, directions and families","title_hi":"अध्याय 13 पर UPSC के प्रश्न: क्रम, स्थान, दिशाएँ और परिवार","desc":"26 real questions from the CSAT papers of 2017 to 2022. The papers of 2023 to 2026 are not used here, so you can take them whole.","desc_hi":"2017 से 2022 के CSAT प्रश्नपत्रों के 26 असली प्रश्न। 2023 से 2026 के प्रश्नपत्र यहाँ नहीं लिए गए, ताकि आप उन्हें पूरा दे सकें।","subject":"CSAT","back":"csat.html#s12","chapter":1,"home":"../index.html","minutes":39,"questions":[{"t":"Logical Reasoning","q":"Four tests—Physics, Chemistry, Mathematics and Biology are to be conducted on four consecutive days, not necessarily in the same order. The Physics test is held before the test which is conducted after Biology. Chemistry is conducted exactly after two tests are held. Which is the last test held?","o":["Physics","Biology","Mathematics","Chemistry"],"a":2,"ex":"Chemistry comes after exactly two tests, so it is third.\nSome test comes after Biology, so Biology is not last. If Biology were first, the test after it would be the second, and Physics would have to come before that, on Biology's own day. That is not possible. So Biology is second.\nThe test after Biology is Chemistry, and Physics comes before it, so Physics is first. Mathematics is left for the last day.\nOrder: Physics, Biology, Chemistry, Mathematics.","w":["Wrong: Physics is first.","Wrong: Biology is second.","Correct: only the fourth day is left for Mathematics.","Wrong: Chemistry is third."],"id":"pyq-2017-csat-013","h":{"t":"तार्किक विवेचन","q":"भौतिकविज्ञान, रसायनविज्ञान, गणित और जीवविज्ञान की चार परीक्षाएँ चार क्रमिक दिवसों पर की जानी हैं, किन्तु आवश्यक नहीं कि परीक्षाएँ इसी क्रम में हों। भौतिकविज्ञान की परीक्षा उस परीक्षा से पहले की गई जिसे जीवविज्ञान के बाद किया गया। रसायनविज्ञान की परीक्षा दो परीक्षाएँ किए जाने के ठीक बाद में की गई। किसकी परीक्षा अंत में की गई?","o":["भौतिकविज्ञान","जीवविज्ञान","गणित","रसायनविज्ञान"],"ex":"रसायनविज्ञान ठीक दो परीक्षाओं के बाद है, इसलिए वह तीसरे दिन है।\nजीवविज्ञान के बाद कोई परीक्षा है, इसलिए वह अंतिम नहीं है। यदि जीवविज्ञान पहले दिन हो, तो उसके बाद की परीक्षा दूसरे दिन होगी, और भौतिकविज्ञान को उससे पहले, यानी जीवविज्ञान वाले दिन ही आना होगा। यह संभव नहीं है। इसलिए जीवविज्ञान दूसरे दिन है।\nजीवविज्ञान के बाद की परीक्षा रसायनविज्ञान की है और भौतिकविज्ञान उससे पहले है, इसलिए भौतिकविज्ञान पहले दिन है। गणित के लिए अंतिम दिन बचता है।\nक्रम: भौतिकविज्ञान, जीवविज्ञान, रसायनविज्ञान, गणित।","w":["गलत: भौतिकविज्ञान पहले दिन है।","गलत: जीवविज्ञान दूसरे दिन है।","सही: गणित के लिए केवल चौथा दिन बचता है।","गलत: रसायनविज्ञान तीसरे दिन है।"]},"y":"2017"},{"t":"Blood Relations","q":"Consider the following:\nA + B means A is the son of B.\nA − B means A is the wife of B.\nWhat does the expression P + R − Q mean?","o":["Q is the son of P.","Q is the wife of P.","Q is the father of P.","None of the above"],"a":2,"ex":"P + R means that P is the son of R. R − Q means that R is the wife of Q.\nSo R is the mother of P and Q is R's husband. Q is the father of P.","w":["Wrong: P is the son, not Q.","Wrong: R is the wife, and of Q.","Correct: Q is the husband of P's mother.","Wrong: option (c) is correct."],"id":"pyq-2017-csat-019","h":{"t":"रक्त संबंध","q":"निम्नलिखित पर विचार कीजिए:\nA + B का अर्थ है कि A, B का पुत्र है।\nA − B का अर्थ है कि A, B की पत्नी है।\nव्यंजक P + R − Q का अर्थ क्या है?","o":["Q, P का पुत्र है।","Q, P की पत्नी है।","Q, P का पिता है।","उपर्युक्त में से कोई नहीं"],"ex":"P + R का अर्थ है कि P, R का पुत्र है। R − Q का अर्थ है कि R, Q की पत्नी है।\nइसलिए R, P की माता है और Q, R का पति है। Q, P का पिता है।","w":["गलत: पुत्र P है, Q नहीं।","गलत: पत्नी R है, और वह Q की पत्नी है।","सही: Q, P की माता का पति है।","गलत: विकल्प (c) सही है।"]},"y":"2017"},{"t":"Logical Reasoning","q":"In a group of six women, there are four tennis players, four postgraduates in Sociology, one postgraduate in Commerce and three bank employees. Vimala and Kamla are the bank employees while Amala and Komala are unemployed. Komala and Nirmala are among the tennis players. Amala, Kamla, Komala and Nirmala are postgraduates in Sociology of whom two are bank employees. If Shyamala is a postgraduate in Commerce, who among the following is both a tennis player and a bank employee?","o":["Amala","Komala","Nirmala","Shyamala"],"a":2,"ex":"The four postgraduates in Sociology are Amala, Kamla, Komala and Nirmala, and two of them work in a bank. Amala and Komala are unemployed, so the two are Kamla and Nirmala.\nNirmala is also among the tennis players. So Nirmala is both.","w":["Wrong: Amala is unemployed.","Wrong: Komala plays tennis but is unemployed.","Correct: Nirmala plays tennis and is the third bank employee.","Wrong: the three bank employees are Vimala, Kamla and Nirmala."],"id":"pyq-2017-csat-029","h":{"t":"तार्किक विवेचन","q":"छः स्त्रियों के एक समूह में चार टेनिस की खिलाड़ी हैं, चार समाजशास्त्र में स्नातकोत्तर हैं, एक वाणिज्य में स्नातकोत्तर है और तीन बैंक कर्मचारी हैं। विमला और कमला बैंक कर्मचारी हैं जबकि अमला और कोमला बेरोजगार हैं। कोमला और निर्मला टेनिस की खिलाड़ियों में से हैं। अमला, कमला, कोमला और निर्मला समाजशास्त्र में स्नातकोत्तर हैं जिनमें से दो बैंक कर्मचारी हैं। यदि श्यामला वाणिज्य में स्नातकोत्तर है, तो इनमें से कौन टेनिस की खिलाड़ी और बैंक कर्मचारी दोनों है?","o":["अमला","कोमला","निर्मला","श्यामला"],"ex":"समाजशास्त्र में स्नातकोत्तर चार स्त्रियाँ अमला, कमला, कोमला और निर्मला हैं, और इनमें से दो बैंक में काम करती हैं। अमला और कोमला बेरोजगार हैं, इसलिए वे दो कमला और निर्मला हैं।\nनिर्मला टेनिस की खिलाड़ियों में भी है। इसलिए निर्मला दोनों है।","w":["गलत: अमला बेरोजगार है।","गलत: कोमला टेनिस खेलती है, लेकिन बेरोजगार है।","सही: निर्मला टेनिस खेलती है और तीसरी बैंक कर्मचारी है।","गलत: तीन बैंक कर्मचारी विमला, कमला और निर्मला हैं।"]},"y":"2017"},{"t":"Blood Relations","q":"Consider the following relationships among members of a family of six persons A, B, C, D, E and F:\n1. The number of males equals that of females.\n2. A and E are sons of F.\n3. D is the mother of two, one boy and one girl.\n4. B is the son of A.\n5. There is only one married couple in the family at present.\nWhich one of the following inferences can be drawn from the above?","o":["A, B and C are all females.","A is the husband of D.","E and F are children of D.","D is the daughter of F."],"a":1,"ex":"A, E and B are males. With three males and three females, C, D and F are females.\nF is a woman, and the mother of A and E.\nD is the mother of a boy and a girl. The boy is B, as A and E are sons of F. The girl is C.\nB is the son of A and D is his mother. So A and D are the one married couple.","w":["Wrong: A and B are males.","Correct: A and D are the parents of B.","Wrong: E is a son of F, and F is the grandmother of D's children.","Wrong: D is the wife of F's son."],"id":"pyq-2017-csat-055","h":{"t":"रक्त संबंध","q":"छः व्यक्तियों A, B, C, D, E और F के एक परिवार में निम्नलिखित सम्बन्धों पर विचार कीजिए:\n1. पुरुषों की संख्या, स्त्रियों की संख्या के बराबर है।\n2. A और E, F के पुत्र हैं।\n3. D दो व्यक्तियों, एक पुत्र और एक पुत्री की माता है।\n4. B, A का पुत्र है।\n5. वर्तमान में परिवार में केवल एक ही विवाहित जोड़ा है।\nउपर्युक्त से, निम्नलिखित में से कौन-सा एक निष्कर्ष निकाला जा सकता है?","o":["A, B और C सभी स्त्री हैं।","A, D का पति है।","E और F, D की संतान हैं।","D, F की पुत्री है।"],"ex":"A, E और B पुरुष हैं। तीन पुरुष और तीन स्त्रियाँ हैं, इसलिए C, D और F स्त्रियाँ हैं।\nF स्त्री है, और A तथा E की माता है।\nD एक पुत्र और एक पुत्री की माता है। पुत्र B है, क्योंकि A और E, F के पुत्र हैं। पुत्री C है।\nB, A का पुत्र है और D उसकी माता है। इसलिए A और D ही वह एक विवाहित जोड़ा हैं।","w":["गलत: A और B पुरुष हैं।","सही: A और D, B के माता-पिता हैं।","गलत: E, F का पुत्र है, और F, D के बच्चों की दादी है।","गलत: D, F के पुत्र की पत्नी है।"]},"y":"2017"},{"t":"Logical Reasoning","q":"Consider the following:\nA, B, C, D, E, F, G and H are standing in a row facing North.\nB is not neighbour of G.\nF is to the immediate right of G and neighbour of E.\nG is not at the extreme end.\nA is sixth to the left of E.\nH is sixth to the right of C.\nWhich one of the following is correct in respect of the above?","o":["C is to the immediate left of A.","D is immediate neighbour of B and F.","G is to the immediate right of D.","A and E are at the extreme ends."],"a":2,"ex":"All face North, so the left end of the row is their left. Number the places 1 to 8 from the left.\nF is just right of G and next to E, so the order is G, F, E.\nA is sixth to the left of E: A is 1 and E is 7, or A is 2 and E is 8. H is sixth to the right of C: C is 1 and H is 7, or C is 2 and H is 8.\nIf E is 8, then F is 7, so H cannot be 7 and must be 8, which is already taken. So E is 7, A is 1, C is 2 and H is 8. Then F is 6 and G is 5.\nB and D take places 3 and 4. B is not next to G, so B is 3 and D is 4.\nOrder: A, C, B, D, G, F, E, H.","w":["Wrong: C is to the immediate right of A.","Wrong: D is between B and G.","Correct: D is 4th and G is 5th.","Wrong: A is at one end, but H is at the other."],"id":"pyq-2017-csat-059","h":{"t":"तार्किक विवेचन","q":"निम्नलिखित पर विचार कीजिए:\nA, B, C, D, E, F, G और H एक पंक्ति में उत्तर की ओर मुख कर खड़े हैं।\nB, G का पड़ोसी नहीं है।\nF, G के ठीक दायें है और E का पड़ोसी है।\nG अंतिम छोर पर नहीं है।\nA, E के बायें से छठा है।\nH, C के दायें से छठा है।\nउपर्युक्त के बारे में, निम्नलिखित में से कौन-सा एक सही है?","o":["C, A के ठीक बायें है।","D, B और F का सन्निकट पड़ोसी है।","G, D के ठीक दायें है।","A और E अंतिम छोरों पर हैं।"],"ex":"सभी उत्तर की ओर देख रहे हैं, इसलिए पंक्ति का बायाँ सिरा ही उनका बायाँ है। बायें से जगहों को 1 से 8 तक गिनिए।\nF, G के ठीक दायें है और E के बगल में है, इसलिए क्रम G, F, E है।\nA, E के बायें छठे स्थान पर है: A 1 और E 7, या A 2 और E 8. H, C के दायें छठे स्थान पर है: C 1 और H 7, या C 2 और H 8.\nE 8 हो, तो F 7 होगा, इसलिए H 7 नहीं हो सकता और उसे 8 होना पड़ेगा, जो पहले से भरा है। इसलिए E 7, A 1, C 2 और H 8 है। तब F 6 और G 5 है।\nB और D के लिए जगह 3 और 4 बचती हैं। B, G के बगल में नहीं है, इसलिए B 3 और D 4 है।\nक्रम: A, C, B, D, G, F, E, H.","w":["गलत: C, A के ठीक दायें है।","गलत: D, B और G के बीच है।","सही: D चौथा और G पाँचवाँ है।","गलत: A एक छोर पर है, लेकिन दूसरे छोर पर H है।"]},"y":"2017"},{"t":"Logical Reasoning","q":"Consider the given information and answer the question that follows.\nA, B, C, D, E, F and G are Lecturers from different cities—Hyderabad, Delhi, Shillong, Kanpur, Chennai, Mumbai and Srinagar (not necessarily in the same order) who participated in a conference. Each one of them is specialized in a different subject, viz., Economics, Commerce, History, Sociology, Geography, Mathematics and Statistics (not necessarily in the same order). Further\n1. Lecturer from Kanpur is specialized in Geography\n2. Lecturer D is from Shillong\n3. Lecturer C from Delhi is specialized in Sociology\n4. Lecturer B is specialized in neither History nor Mathematics\n5. Lecturer A who is specialized in Economics does not belong to Hyderabad\n6. Lecturer F who is specialized in Commerce belongs to Srinagar\n7. Lecturer G who is specialized in Statistics belongs to Chennai\nWho is specialized in Geography?","o":["B","D","E","Cannot be determined as data are inadequate"],"a":0,"ex":"The subjects of A, C, F and G are given. B, D and E share History, Geography and Mathematics. B teaches neither History nor Mathematics, so B teaches Geography and is from Kanpur (statement 1).\nThe cities of B, C, D, F and G are now known: Kanpur, Delhi, Shillong, Srinagar and Chennai. Hyderabad and Mumbai are left for A and E. A is not from Hyderabad, so A is from Mumbai and E is from Hyderabad.\nSo: A – Economics, Mumbai; B – Geography, Kanpur; C – Sociology, Delhi; D – Shillong; E – Hyderabad; F – Commerce, Srinagar; G – Statistics, Chennai. D and E teach History and Mathematics, but we cannot say who teaches which.","w":["Correct: B is in Kanpur, and the Lecturer from Kanpur teaches Geography.","Wrong: D is from Shillong, not Kanpur.","Wrong: E is from Hyderabad.","Wrong: the data are enough."],"id":"pyq-2017-csat-069","h":{"t":"तार्किक विवेचन","q":"दी गयी सूचना पर विचार कीजिए और उसके नीचे आने वाले प्रश्न का उत्तर दीजिए।\nव्याख्याता A, B, C, D, E, F और G विभिन्न शहर—हैदराबाद, दिल्ली, शिलाँग, कानपुर, चेन्नई, मुंबई और श्रीनगर (आवश्यक नहीं कि इसी क्रम में हों) के हैं, जो एक सम्मेलन में शामिल हुए। इनमें से प्रत्येक व्याख्याता अलग-अलग विषय—अर्थशास्त्र, वाणिज्य, इतिहास, समाजशास्त्र, भूगोल, गणित और सांख्यिकी (आवश्यक नहीं कि इसी क्रम में हों) का विशेषज्ञ है। इसके साथ ही\n1. कानपुर का व्याख्याता भूगोल में विशेषज्ञ है\n2. व्याख्याता D, शिलाँग का है\n3. व्याख्याता C, जो दिल्ली का है, समाजशास्त्र में विशेषज्ञ है\n4. व्याख्याता B, न तो इतिहास में न ही गणित में, विशेषज्ञ है\n5. व्याख्याता A, जो अर्थशास्त्र में विशेषज्ञ है, हैदराबाद का नहीं है\n6. व्याख्याता F, जो वाणिज्य में विशेषज्ञ है, श्रीनगर का है\n7. व्याख्याता G, जो सांख्यिकी में विशेषज्ञ है, चेन्नई का है\nभूगोल में विशेषज्ञ कौन है?","o":["B","D","E","निर्धारित नहीं किया जा सकता क्योंकि आँकड़े अपर्याप्त हैं"],"ex":"A, C, F और G के विषय दिए गए हैं। B, D और E के बीच इतिहास, भूगोल और गणित बँटे हैं। B न इतिहास में विशेषज्ञ है, न गणित में, इसलिए B भूगोल में विशेषज्ञ है और कानपुर का है (कथन 1)।\nअब B, C, D, F और G के शहर पता हैं: कानपुर, दिल्ली, शिलाँग, श्रीनगर और चेन्नई। A और E के लिए हैदराबाद और मुंबई बचते हैं। A हैदराबाद का नहीं है, इसलिए A मुंबई का और E हैदराबाद का है।\nयानी: A – अर्थशास्त्र, मुंबई; B – भूगोल, कानपुर; C – समाजशास्त्र, दिल्ली; D – शिलाँग; E – हैदराबाद; F – वाणिज्य, श्रीनगर; G – सांख्यिकी, चेन्नई। D और E के विषय इतिहास और गणित हैं, लेकिन यह नहीं कहा जा सकता कि किसका कौन-सा है।","w":["सही: B कानपुर का है, और कानपुर का व्याख्याता भूगोल में विशेषज्ञ है।","गलत: D शिलाँग का है, कानपुर का नहीं।","गलत: E हैदराबाद का है।","गलत: आँकड़े पर्याप्त हैं।"]},"y":"2017"},{"t":"Logical Reasoning","q":"Consider the given information and answer the question that follows.\nA, B, C, D, E, F and G are Lecturers from different cities—Hyderabad, Delhi, Shillong, Kanpur, Chennai, Mumbai and Srinagar (not necessarily in the same order) who participated in a conference. Each one of them is specialized in a different subject, viz., Economics, Commerce, History, Sociology, Geography, Mathematics and Statistics (not necessarily in the same order). Further\n1. Lecturer from Kanpur is specialized in Geography\n2. Lecturer D is from Shillong\n3. Lecturer C from Delhi is specialized in Sociology\n4. Lecturer B is specialized in neither History nor Mathematics\n5. Lecturer A who is specialized in Economics does not belong to Hyderabad\n6. Lecturer F who is specialized in Commerce belongs to Srinagar\n7. Lecturer G who is specialized in Statistics belongs to Chennai\nTo which city does the Lecturer specialized in Economics belong?","o":["Hyderabad","Mumbai","Neither Hyderabad nor Mumbai","Cannot be determined as data are inadequate"],"a":1,"ex":"The subjects of A, C, F and G are given. B, D and E share History, Geography and Mathematics. B teaches neither History nor Mathematics, so B teaches Geography and is from Kanpur (statement 1).\nThe cities of B, C, D, F and G are now known: Kanpur, Delhi, Shillong, Srinagar and Chennai. Hyderabad and Mumbai are left for A and E. A is not from Hyderabad, so A is from Mumbai and E is from Hyderabad.\nSo: A – Economics, Mumbai; B – Geography, Kanpur; C – Sociology, Delhi; D – Shillong; E – Hyderabad; F – Commerce, Srinagar; G – Statistics, Chennai. D and E teach History and Mathematics, but we cannot say who teaches which.","w":["Wrong: statement 5 says that A does not belong to Hyderabad.","Correct: A teaches Economics and is from Mumbai.","Wrong: A is from Mumbai.","Wrong: the data are enough."],"id":"pyq-2017-csat-070","h":{"t":"तार्किक विवेचन","q":"दी गयी सूचना पर विचार कीजिए और उसके नीचे आने वाले प्रश्न का उत्तर दीजिए।\nव्याख्याता A, B, C, D, E, F और G विभिन्न शहर—हैदराबाद, दिल्ली, शिलाँग, कानपुर, चेन्नई, मुंबई और श्रीनगर (आवश्यक नहीं कि इसी क्रम में हों) के हैं, जो एक सम्मेलन में शामिल हुए। इनमें से प्रत्येक व्याख्याता अलग-अलग विषय—अर्थशास्त्र, वाणिज्य, इतिहास, समाजशास्त्र, भूगोल, गणित और सांख्यिकी (आवश्यक नहीं कि इसी क्रम में हों) का विशेषज्ञ है। इसके साथ ही\n1. कानपुर का व्याख्याता भूगोल में विशेषज्ञ है\n2. व्याख्याता D, शिलाँग का है\n3. व्याख्याता C, जो दिल्ली का है, समाजशास्त्र में विशेषज्ञ है\n4. व्याख्याता B, न तो इतिहास में न ही गणित में, विशेषज्ञ है\n5. व्याख्याता A, जो अर्थशास्त्र में विशेषज्ञ है, हैदराबाद का नहीं है\n6. व्याख्याता F, जो वाणिज्य में विशेषज्ञ है, श्रीनगर का है\n7. व्याख्याता G, जो सांख्यिकी में विशेषज्ञ है, चेन्नई का है\nअर्थशास्त्र में विशेषज्ञ व्याख्याता किस शहर का है?","o":["हैदराबाद","मुंबई","न तो हैदराबाद, न ही मुंबई","निर्धारित नहीं किया जा सकता क्योंकि आँकड़े अपर्याप्त हैं"],"ex":"A, C, F और G के विषय दिए गए हैं। B, D और E के बीच इतिहास, भूगोल और गणित बँटे हैं। B न इतिहास में विशेषज्ञ है, न गणित में, इसलिए B भूगोल में विशेषज्ञ है और कानपुर का है (कथन 1)।\nअब B, C, D, F और G के शहर पता हैं: कानपुर, दिल्ली, शिलाँग, श्रीनगर और चेन्नई। A और E के लिए हैदराबाद और मुंबई बचते हैं। A हैदराबाद का नहीं है, इसलिए A मुंबई का और E हैदराबाद का है।\nयानी: A – अर्थशास्त्र, मुंबई; B – भूगोल, कानपुर; C – समाजशास्त्र, दिल्ली; D – शिलाँग; E – हैदराबाद; F – वाणिज्य, श्रीनगर; G – सांख्यिकी, चेन्नई। D और E के विषय इतिहास और गणित हैं, लेकिन यह नहीं कहा जा सकता कि किसका कौन-सा है।","w":["गलत: कथन 5 कहता है कि A हैदराबाद का नहीं है।","सही: A अर्थशास्त्र में विशेषज्ञ है और मुंबई का है।","गलत: A मुंबई का है।","गलत: आँकड़े पर्याप्त हैं।"]},"y":"2017"},{"t":"Logical Reasoning","q":"Consider the given information and answer the question that follows.\nA, B, C, D, E, F and G are Lecturers from different cities—Hyderabad, Delhi, Shillong, Kanpur, Chennai, Mumbai and Srinagar (not necessarily in the same order) who participated in a conference. Each one of them is specialized in a different subject, viz., Economics, Commerce, History, Sociology, Geography, Mathematics and Statistics (not necessarily in the same order). Further\n1. Lecturer from Kanpur is specialized in Geography\n2. Lecturer D is from Shillong\n3. Lecturer C from Delhi is specialized in Sociology\n4. Lecturer B is specialized in neither History nor Mathematics\n5. Lecturer A who is specialized in Economics does not belong to Hyderabad\n6. Lecturer F who is specialized in Commerce belongs to Srinagar\n7. Lecturer G who is specialized in Statistics belongs to Chennai\nWho of the following belongs to Hyderabad?","o":["B","E","Neither B nor E","Cannot be determined as data are inadequate"],"a":1,"ex":"The subjects of A, C, F and G are given. B, D and E share History, Geography and Mathematics. B teaches neither History nor Mathematics, so B teaches Geography and is from Kanpur (statement 1).\nThe cities of B, C, D, F and G are now known: Kanpur, Delhi, Shillong, Srinagar and Chennai. Hyderabad and Mumbai are left for A and E. A is not from Hyderabad, so A is from Mumbai and E is from Hyderabad.\nSo: A – Economics, Mumbai; B – Geography, Kanpur; C – Sociology, Delhi; D – Shillong; E – Hyderabad; F – Commerce, Srinagar; G – Statistics, Chennai. D and E teach History and Mathematics, but we cannot say who teaches which.","w":["Wrong: B is from Kanpur.","Correct: Hyderabad is the only city left for E.","Wrong: E is from Hyderabad.","Wrong: the data are enough."],"id":"pyq-2017-csat-071","h":{"t":"तार्किक विवेचन","q":"दी गयी सूचना पर विचार कीजिए और उसके नीचे आने वाले प्रश्न का उत्तर दीजिए।\nव्याख्याता A, B, C, D, E, F और G विभिन्न शहर—हैदराबाद, दिल्ली, शिलाँग, कानपुर, चेन्नई, मुंबई और श्रीनगर (आवश्यक नहीं कि इसी क्रम में हों) के हैं, जो एक सम्मेलन में शामिल हुए। इनमें से प्रत्येक व्याख्याता अलग-अलग विषय—अर्थशास्त्र, वाणिज्य, इतिहास, समाजशास्त्र, भूगोल, गणित और सांख्यिकी (आवश्यक नहीं कि इसी क्रम में हों) का विशेषज्ञ है। इसके साथ ही\n1. कानपुर का व्याख्याता भूगोल में विशेषज्ञ है\n2. व्याख्याता D, शिलाँग का है\n3. व्याख्याता C, जो दिल्ली का है, समाजशास्त्र में विशेषज्ञ है\n4. व्याख्याता B, न तो इतिहास में न ही गणित में, विशेषज्ञ है\n5. व्याख्याता A, जो अर्थशास्त्र में विशेषज्ञ है, हैदराबाद का नहीं है\n6. व्याख्याता F, जो वाणिज्य में विशेषज्ञ है, श्रीनगर का है\n7. व्याख्याता G, जो सांख्यिकी में विशेषज्ञ है, चेन्नई का है\nनिम्नलिखित में से कौन हैदराबाद का है?","o":["B","E","न तो B, न ही E","निर्धारित नहीं किया जा सकता क्योंकि आँकड़े अपर्याप्त हैं"],"ex":"A, C, F और G के विषय दिए गए हैं। B, D और E के बीच इतिहास, भूगोल और गणित बँटे हैं। B न इतिहास में विशेषज्ञ है, न गणित में, इसलिए B भूगोल में विशेषज्ञ है और कानपुर का है (कथन 1)।\nअब B, C, D, F और G के शहर पता हैं: कानपुर, दिल्ली, शिलाँग, श्रीनगर और चेन्नई। A और E के लिए हैदराबाद और मुंबई बचते हैं। A हैदराबाद का नहीं है, इसलिए A मुंबई का और E हैदराबाद का है।\nयानी: A – अर्थशास्त्र, मुंबई; B – भूगोल, कानपुर; C – समाजशास्त्र, दिल्ली; D – शिलाँग; E – हैदराबाद; F – वाणिज्य, श्रीनगर; G – सांख्यिकी, चेन्नई। D और E के विषय इतिहास और गणित हैं, लेकिन यह नहीं कहा जा सकता कि किसका कौन-सा है।","w":["गलत: B कानपुर का है।","सही: E के लिए केवल हैदराबाद बचता है।","गलत: E हैदराबाद का है।","गलत: आँकड़े पर्याप्त हैं।"]},"y":"2017"},{"t":"Logical Reasoning","q":"Read the following information and answer the question that follows.\nThe plan of an office block for six officers A, B, C, D, E and F is as follows: Both B and C occupy offices to the right of the corridor (as one enters the office block) and A occupies on the left of the corridor. E and F occupy offices on opposite sides of the corridor but their offices do not face each other. The offices of C and D face each other. E does not have a corner office. F's office is further down the corridor than A's, but on the same side.\nIf E sits in his office and faces the corridor, whose office is to his left?","o":["A","B","C","D"],"a":2,"ex":"Three offices are on each side.\nB and C are on the right and A is on the left. D faces C, so D is on the left. F is on A's side, so F is on the left, and E is on the right.\nE is not at a corner, so E is in the middle on the right. C is then at an end, and D, who faces C, is also at an end.\nF is further down than A and does not face E, so F is at the far end. D is then nearest the entrance, with C facing D.\nLeft side from the entrance: D, A, F. Right side from the entrance: C, E, B.\nE is on the right side and faces the corridor, so his left hand is towards the entrance. That is C's office.","w":["Wrong: A is directly across the corridor from E.","Wrong: B is on E's right.","Correct: C is next to E on the side of the entrance, which is E's left.","Wrong: D is on the other side of the corridor."],"id":"pyq-2018-csat-025","h":{"t":"तार्किक विवेचन","q":"निम्नलिखित जानकारी को पढ़िए और उसके पश्चात् आने वाले प्रश्न का उत्तर दीजिए।\nछः अधिकारियों A, B, C, D, E और F के लिए किसी कार्यालय खण्ड की योजना इस प्रकार है: B और C दोनों के कार्यालय, इस कार्यालय खण्ड में प्रवेश करते ही गलियारे की दायीं ओर है, और A का कार्यालय गलियारे की बायीं ओर है। E और F के कार्यालय गलियारे के विपरीत पार्श्वों पर हैं किन्तु उनके कार्यालय आमने-सामने नहीं हैं। C और D के कार्यालय आमने-सामने हैं। E का कार्यालय किनारे पर नहीं है। F का कार्यालय गलियारे में A के कार्यालय के और आगे किन्तु उसी पार्श्व में है।\nयदि E अपने कार्यालय में गलियारे की ओर मुँह करके बैठता है, तो उसकी बायीं ओर किसका कार्यालय है?","o":["A","B","C","D"],"ex":"हर ओर तीन कार्यालय हैं।\nB और C दायीं ओर तथा A बायीं ओर है। D, C के सामने है, इसलिए D बायीं ओर है। F, A वाले पार्श्व में है, इसलिए F बायीं ओर है और E दायीं ओर।\nE किनारे पर नहीं है, इसलिए E दायीं ओर बीच में है। तब C किसी सिरे पर है, और C के सामने वाला D भी सिरे पर है।\nF, A से और आगे है और E के सामने नहीं है, इसलिए F सबसे दूर के सिरे पर है। तब D प्रवेश के सबसे पास है और C उसके सामने।\nप्रवेश से बायीं ओर: D, A, F. प्रवेश से दायीं ओर: C, E, B.\nE दायीं ओर बैठा गलियारे की ओर मुँह करता है, इसलिए उसका बायाँ हाथ प्रवेश की ओर है। वहाँ C का कार्यालय है।","w":["गलत: A गलियारे के पार E के ठीक सामने है।","गलत: B, E की दायीं ओर है।","सही: C प्रवेश की ओर E के पास है, और वही E की बायीं ओर है।","गलत: D गलियारे के दूसरी ओर है।"]},"y":"2018"},{"t":"Logical Reasoning","q":"Read the following information and answer the question that follows.\nThe plan of an office block for six officers A, B, C, D, E and F is as follows: Both B and C occupy offices to the right of the corridor (as one enters the office block) and A occupies on the left of the corridor. E and F occupy offices on opposite sides of the corridor but their offices do not face each other. The offices of C and D face each other. E does not have a corner office. F's office is further down the corridor than A's, but on the same side.\nWho is/are F's immediate neighbour/neighbours?","o":["A only","A and D","C only","B and C"],"a":0,"ex":"E is not at a corner, so E is in the middle on the right side. C and D face each other, so both are at an end.\nF is on the same side as A, further down, and does not face E. So F is at the far end on the left.\nLeft side from the entrance: D, A, F. Right side from the entrance: C, E, B.\nF is at the end of the row, so only A is next to F.","w":["Correct: A is in the middle and F is at the end next to A.","Wrong: D is at the other end of the same side.","Wrong: C is on the other side of the corridor.","Wrong: B and C are both on the other side of the corridor."],"id":"pyq-2018-csat-026","h":{"t":"तार्किक विवेचन","q":"निम्नलिखित जानकारी को पढ़िए और उसके पश्चात् आने वाले प्रश्न का उत्तर दीजिए।\nछः अधिकारियों A, B, C, D, E और F के लिए किसी कार्यालय खण्ड की योजना इस प्रकार है: B और C दोनों के कार्यालय, इस कार्यालय खण्ड में प्रवेश करते ही गलियारे की दायीं ओर है, और A का कार्यालय गलियारे की बायीं ओर है। E और F के कार्यालय गलियारे के विपरीत पार्श्वों पर हैं किन्तु उनके कार्यालय आमने-सामने नहीं हैं। C और D के कार्यालय आमने-सामने हैं। E का कार्यालय किनारे पर नहीं है। F का कार्यालय गलियारे में A के कार्यालय के और आगे किन्तु उसी पार्श्व में है।\nF का/के निकटतम पड़ोसी कौन है/हैं?","o":["केवल A","A और D","केवल C","B और C"],"ex":"E किनारे पर नहीं है, इसलिए E दायीं ओर बीच में है। C और D आमने-सामने हैं, इसलिए दोनों किसी सिरे पर हैं।\nF, A वाले पार्श्व में और आगे है तथा E के सामने नहीं है। इसलिए F बायीं ओर सबसे दूर के सिरे पर है।\nप्रवेश से बायीं ओर: D, A, F. प्रवेश से दायीं ओर: C, E, B.\nF पंक्ति के अंत में है, इसलिए उसके पास केवल A है।","w":["सही: A बीच में है और F सिरे पर A के पास है।","गलत: D उसी पार्श्व के दूसरे सिरे पर है।","गलत: C गलियारे के दूसरी ओर है।","गलत: B और C दोनों गलियारे के दूसरी ओर हैं।"]},"y":"2018"},{"t":"Direction Sense","q":"P, Q and R are three towns. The distance between P and Q is 60 km, whereas the distance between P and R is 80 km. Q is in the West of P and R is in the South of P. What is the distance between Q and R?","o":["140 km","130 km","110 km","100 km"],"a":3,"ex":"West and South are at a right angle, so triangle QPR has its right angle at P.\nQR² = 60² + 80² = 3,600 + 6,400 = 10,000\nQR = 100 km.","w":["Wrong: 140 km is 60 + 80, the distance through P, not the straight distance.","Wrong: 130² = 16,900, not 10,000.","Wrong: 110² = 12,100, not 10,000.","Correct: 60, 80 and 100 make a right-angled triangle."],"id":"pyq-2019-csat-030","h":{"t":"दिशा ज्ञान","q":"P, Q और R तीन नगर हैं। P और Q के बीच की दूरी 60 km है, जबकि P और R के बीच की दूरी 80 km है। Q, P के पश्चिम में है और R, P के दक्षिण में है। Q और R के बीच कितनी दूरी है?","o":["140 km","130 km","110 km","100 km"],"ex":"पश्चिम और दक्षिण के बीच समकोण है, इसलिए त्रिभुज QPR में P पर समकोण है।\nQR² = 60² + 80² = 3,600 + 6,400 = 10,000\nQR = 100 km.","w":["गलत: 140 km, 60 + 80 है, यानी P से होकर जाने की दूरी, सीधी दूरी नहीं।","गलत: 130² = 16,900, 10,000 नहीं।","गलत: 110² = 12,100, 10,000 नहीं।","सही: 60, 80 और 100 से समकोण त्रिभुज बनता है।"]},"y":"2019"},{"t":"Direction Sense","q":"'A' started from his house and walked 20 m towards East, where his friend 'B' joined him. They together walked 10 m in the same direction. Then 'A' turned left while 'B' turned right and travelled 2 m and 8 m respectively. Again 'B' turned left to travel 4 m followed by 5 m to his right to reach his office. 'A' turned right and travelled 12 m to reach his office. What is the shortest distance between the two offices?","o":["15 m","17 m","19 m","20 m"],"a":1,"ex":"Start from the point where they part.\nA: 2 m north, then right, 12 m east. A's office is 12 m east and 2 m north.\nB: 8 m south, then left, 4 m east, then right, 5 m south. B's office is 4 m east and 13 m south.\nDifference: 12 − 4 = 8 m east-west and 2 + 13 = 15 m north-south.\nDistance² = 8² + 15² = 64 + 225 = 289, so the distance is 17 m.","w":["Wrong: 15 m is only the north-south part.","Correct: 8, 15 and 17 make a right-angled triangle.","Wrong: 19² = 361, not 289.","Wrong: 20² = 400, not 289."],"id":"pyq-2019-csat-057","h":{"t":"दिशा ज्ञान","q":"'A' अपने घर से प्रारंभ कर पूर्व की ओर 20 m चला, जहाँ उसका मित्र 'B' उससे मिल गया। वे दोनों उसी दिशा में 10 m साथ-साथ चले। तब 'A' बाईं ओर मुड़ गया जबकि 'B' दाहिनी ओर मुड़ गया और वे क्रमशः 2 m और 8 m चले। फिर 'B' बाईं ओर मुड़ कर 4 m चला जिसके बाद अपनी दाहिनी ओर 5 m चलकर अपने कार्यालय पहुँच गया। 'A' दाहिनी ओर मुड़ गया और 12 m चलकर अपने कार्यालय पहुँच गया। दोनों कार्यालयों के बीच न्यूनतम दूरी कितनी है?","o":["15 m","17 m","19 m","20 m"],"ex":"जहाँ से वे अलग हुए, वहाँ से गिनें।\nA: 2 m उत्तर, फिर दाहिने, 12 m पूर्व। A का कार्यालय 12 m पूर्व और 2 m उत्तर में है।\nB: 8 m दक्षिण, फिर बाएँ, 4 m पूर्व, फिर दाहिने, 5 m दक्षिण। B का कार्यालय 4 m पूर्व और 13 m दक्षिण में है।\nअंतर: पूर्व-पश्चिम में 12 − 4 = 8 m और उत्तर-दक्षिण में 2 + 13 = 15 m.\nदूरी² = 8² + 15² = 64 + 225 = 289, इसलिए दूरी 17 m है।","w":["गलत: 15 m केवल उत्तर-दक्षिण वाला भाग है।","सही: 8, 15 और 17 से समकोण त्रिभुज बनता है।","गलत: 19² = 361, 289 नहीं।","गलत: 20² = 400, 289 नहीं।"]},"y":"2019"},{"t":"Blood Relations","q":"A joint family consists of seven members A, B, C, D, E, F and G with three females. G is a widow and sister-in-law of D's father F. B and D are siblings and A is daughter of B. C is cousin of B. Who is E?\n1. Wife of F\n2. Grandmother of A\n3. Aunt of C\nSelect the correct answer using the code given below:","o":["1 and 2 only","2 and 3 only","1 and 3 only","1, 2 and 3"],"a":3,"ex":"F is the father of D and B. A is B's daughter. G, a widow, is F's sister-in-law, and C, a cousin of B, is G's child.\nE is the only member left, so E is F's wife and the mother of B and D. The three females are A, G and E.\nStatement 1 is correct: E is the wife of F.\nStatement 2 is correct: E is the mother of B, and A is B's daughter.\nStatement 3 is correct: C is the child of F's sister-in-law, so F's wife is C's aunt.\nTip: the question does not state E's place directly; it is what remains after placing the other six.","w":["Wrong: E is also the aunt of C.","Wrong: E is also the wife of F.","Wrong: E is also the grandmother of A.","Correct: all three are true of F's wife."],"id":"pyq-2019-csat-071","h":{"t":"रक्त संबंध","q":"किसी संयुक्त परिवार में सात सदस्य A, B, C, D, E, F और G हैं, जिनमें तीन महिलाएँ हैं। G विधवा है और D के पिता F की साली/भाभी है। B और D एक ही माता-पिता की संतान हैं और A, B की पुत्री है। C, B का/की रिश्ते में चचेरा/ममेरा/फूफेरा/मौसेरा भाई अथवा चचेरी/ममेरी/फूफेरी/मौसेरी बहन है। E कौन है?\n1. F की पत्नी\n2. A की दादी/नानी\n3. C की चाची/मामी/मौसी/बुआ\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:","o":["केवल 1 और 2","केवल 2 और 3","केवल 1 और 3","1, 2 और 3"],"ex":"F, D और B का पिता है। A, B की पुत्री है। विधवा G, F की साली/भाभी है, और B का रिश्ते का भाई या बहन C, G की संतान है।\nअब केवल E बचता है, इसलिए E, F की पत्नी और B तथा D की माता है। तीन महिलाएँ A, G और E हैं।\nकथन 1 सही है: E, F की पत्नी है।\nकथन 2 सही है: E, B की माता है, और A, B की पुत्री है।\nकथन 3 सही है: C, F की साली/भाभी की संतान है, इसलिए F की पत्नी C की चाची/मौसी लगती है।\nसुझाव: प्रश्न E का स्थान सीधे नहीं बताता; बाकी छह को रखने के बाद जो जगह बचती है, वही E की है।","w":["गलत: E, C की चाची/मौसी भी है।","गलत: E, F की पत्नी भी है।","गलत: E, A की दादी/नानी भी है।","सही: F की पत्नी पर तीनों बातें लागू होती हैं।"]},"y":"2019"},{"t":"Logical Reasoning","q":"Read the following information and answer the question that follows:\nSix students A, B, C, D, E and F appeared in several tests. Either C or F scores the highest. Whenever C scores the highest, then E scores the least. Whenever F scores the highest, B scores the least.\nIn all the tests they got different marks; D scores higher than A, but they are close competitors; A scores higher than B; C scores higher than A.\nIf F stands second in the ranking, then the position of B is","o":["Third","Fourth","Fifth","Sixth"],"a":2,"ex":"F is second, so C is first. Then E scores the least and is sixth.\nD, A and B are left for places 3, 4 and 5. D is above A and A is above B.\nOrder: C, F, D, A, B, E. B is fifth.","w":["Wrong: D is third.","Wrong: A is fourth.","Correct: the order is C, F, D, A, B, E.","Wrong: E is sixth, because C scores the highest."],"id":"pyq-2019-csat-076","h":{"t":"तार्किक विवेचन","q":"निम्नलिखित सूचना को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए:\nछह विद्यार्थी A, B, C, D, E और F कई परीक्षाओं में बैठे। या तो C का या F का प्राप्तांक अधिकतम है। जब भी C का प्राप्तांक अधिकतम होता है, तब E का प्राप्तांक न्यूनतम होता है। जब भी F का प्राप्तांक अधिकतम होता है, B का प्राप्तांक न्यूनतम होता है।\nसभी परीक्षाओं में, उन्हें अलग-अलग अंक प्राप्त होते हैं; D का प्राप्तांक A के प्राप्तांक से अधिक है, लेकिन वे निकट प्रतिस्पर्धी हैं; A का प्राप्तांक B के प्राप्तांक से अधिक है; C का प्राप्तांक A के प्राप्तांक से अधिक है।\nयदि F योग्यता-क्रम में दूसरे स्थान पर आता है, तो B का स्थान क्या है?","o":["तीसरा","चौथा","पाँचवाँ","छठा"],"ex":"F दूसरे स्थान पर है, इसलिए C पहला है। तब E का प्राप्तांक न्यूनतम है और वह छठा है।\nस्थान 3, 4 और 5 के लिए D, A और B बचे। D, A से ऊपर है और A, B से ऊपर है।\nक्रम: C, F, D, A, B, E. B पाँचवाँ है।","w":["गलत: D तीसरा है।","गलत: A चौथा है।","सही: क्रम C, F, D, A, B, E है।","गलत: छठा E है, क्योंकि C का प्राप्तांक अधिकतम है।"]},"y":"2019"},{"t":"Logical Reasoning","q":"Read the following information and answer the question that follows:\nSix students A, B, C, D, E and F appeared in several tests. Either C or F scores the highest. Whenever C scores the highest, then E scores the least. Whenever F scores the highest, B scores the least.\nIn all the tests they got different marks; D scores higher than A, but they are close competitors; A scores higher than B; C scores higher than A.\nIf B scores the least, the rank of C will be","o":["Second","Third","Fourth","Second or third"],"a":3,"ex":"If C scored the highest, E would score the least. Here B scores the least, so F is first and B is sixth.\nC, D, A and E are left for places 2 to 5. D and A are \"close competitors\", so they are taken as next to each other, with D just above A. C is above A, so C is above both.\nPossible orders: C D A E, or C E D A, or E C D A. So C is second or third.\nTip: the answer depends on reading \"close competitors\" as neighbouring ranks. Without it, C could also be fourth (E, D, C, A).","w":["Wrong: C can also be third.","Wrong: C can also be second.","Wrong: C must be above both D and A, so at most one student (E) can come between F and C.","Correct: E may be above C or below C."],"id":"pyq-2019-csat-077","h":{"t":"तार्किक विवेचन","q":"निम्नलिखित सूचना को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए:\nछह विद्यार्थी A, B, C, D, E और F कई परीक्षाओं में बैठे। या तो C का या F का प्राप्तांक अधिकतम है। जब भी C का प्राप्तांक अधिकतम होता है, तब E का प्राप्तांक न्यूनतम होता है। जब भी F का प्राप्तांक अधिकतम होता है, B का प्राप्तांक न्यूनतम होता है।\nसभी परीक्षाओं में, उन्हें अलग-अलग अंक प्राप्त होते हैं; D का प्राप्तांक A के प्राप्तांक से अधिक है, लेकिन वे निकट प्रतिस्पर्धी हैं; A का प्राप्तांक B के प्राप्तांक से अधिक है; C का प्राप्तांक A के प्राप्तांक से अधिक है।\nयदि B का प्राप्तांक न्यूनतम हो, तो C का स्थान क्या होगा?","o":["दूसरा","तीसरा","चौथा","दूसरा या तीसरा"],"ex":"यदि C का प्राप्तांक अधिकतम होता, तो E का न्यूनतम होता। यहाँ B का न्यूनतम है, इसलिए F पहला और B छठा है।\nस्थान 2 से 5 के लिए C, D, A और E बचे। D और A \"निकट प्रतिस्पर्धी\" हैं, इसलिए उन्हें साथ-साथ माना जाता है, D ठीक A के ऊपर। C, A से ऊपर है, इसलिए वह दोनों से ऊपर है।\nसंभव क्रम: C D A E, या C E D A, या E C D A. इसलिए C दूसरा या तीसरा है।\nसुझाव: यह उत्तर \"निकट प्रतिस्पर्धी\" को साथ-साथ के स्थान मानने पर टिका है। ऐसा न मानें, तो C चौथा भी हो सकता है (E, D, C, A)।","w":["गलत: C तीसरा भी हो सकता है।","गलत: C दूसरा भी हो सकता है।","गलत: C को D और A दोनों से ऊपर होना है, इसलिए F और C के बीच अधिक-से-अधिक एक विद्यार्थी (E) आ सकता है।","सही: E, C से ऊपर या नीचे हो सकता है।"]},"y":"2019"},{"t":"Logical Reasoning","q":"Read the following information and answer the question that follows:\nSix students A, B, C, D, E and F appeared in several tests. Either C or F scores the highest. Whenever C scores the highest, then E scores the least. Whenever F scores the highest, B scores the least.\nIn all the tests they got different marks; D scores higher than A, but they are close competitors; A scores higher than B; C scores higher than A.\nIf E is ranked third, then which one of the following is correct?","o":["E gets more marks than C","C gets more marks than E","A is ranked fourth","D is ranked fifth"],"a":1,"ex":"E is third, not last, so C is not first. F is first and B is sixth.\nC, D and A are left for places 2, 4 and 5. D and A are next to each other, with D above A, so D is fourth and A is fifth. C is second.\nOrder: F, C, E, D, A, B. C is above E.","w":["Wrong: C is second and E is third.","Correct: C is second and E is third.","Wrong: A is fifth.","Wrong: D is fourth."],"id":"pyq-2019-csat-078","h":{"t":"तार्किक विवेचन","q":"निम्नलिखित सूचना को पढ़िए और उसके बाद आने वाले प्रश्न का उत्तर दीजिए:\nछह विद्यार्थी A, B, C, D, E और F कई परीक्षाओं में बैठे। या तो C का या F का प्राप्तांक अधिकतम है। जब भी C का प्राप्तांक अधिकतम होता है, तब E का प्राप्तांक न्यूनतम होता है। जब भी F का प्राप्तांक अधिकतम होता है, B का प्राप्तांक न्यूनतम होता है।\nसभी परीक्षाओं में, उन्हें अलग-अलग अंक प्राप्त होते हैं; D का प्राप्तांक A के प्राप्तांक से अधिक है, लेकिन वे निकट प्रतिस्पर्धी हैं; A का प्राप्तांक B के प्राप्तांक से अधिक है; C का प्राप्तांक A के प्राप्तांक से अधिक है।\nयदि E का योग्यता-क्रम तीसरा हो, तो निम्नलिखित में से कौन-सा एक सही है?","o":["E का प्राप्तांक C के प्राप्तांक से अधिक होगा","C का प्राप्तांक E के प्राप्तांक से अधिक होगा","A का योग्यता-क्रम चौथा है","D का योग्यता-क्रम पाँचवाँ है"],"ex":"E तीसरा है, अंतिम नहीं, इसलिए C पहला नहीं है। F पहला और B छठा है।\nस्थान 2, 4 और 5 के लिए C, D और A बचे। D और A साथ-साथ हैं, D ऊपर, इसलिए D चौथा और A पाँचवाँ है। C दूसरा है।\nक्रम: F, C, E, D, A, B. C, E से ऊपर है।","w":["गलत: C दूसरा और E तीसरा है।","सही: C दूसरा और E तीसरा है।","गलत: A पाँचवाँ है।","गलत: D चौथा है।"]},"y":"2019"},{"t":"Blood Relations","q":"A family of two generations consisting of six members P, Q, R, S, T and U has three males and three females. There are two married couples and two unmarried siblings. U is P's daughter and Q is R's mother-in-law. T is an unmarried male and S is a male. Which one of the following is correct?","o":["R is U's husband.","R is S's wife.","S is unmarried.","None of the above"],"a":1,"ex":"Q is a mother-in-law, so Q belongs to the older couple. U is P's daughter, so P is the other member of that couple and is Q's husband.\nThe second couple is in the younger generation, and R is one of them. The unmarried siblings are T (unmarried male) and U.\nSo S is R's partner. S is a male, so R is his wife.\nCheck: males are P, S and T; females are Q, R and U.","w":["Wrong: U is one of the two unmarried siblings.","Correct: S and R are the younger couple, and S is the male.","Wrong: the two unmarried members are T and U, so S is married.","Wrong: statement (b) is correct."],"id":"pyq-2020-csat-019","h":{"t":"रक्त संबंध","q":"एक परिवार की दो पीढ़ियों के छः सदस्यों P, Q, R, S, T और U में तीन पुरुष और तीन महिलाएँ हैं। उनमें दो विवाहित जोड़े और दो अविवाहित सहोदर हैं। U, P की पुत्री है और Q, R की सास है। T अविवाहित पुरुष है और S एक पुरुष है। निम्नलिखित में से कौन-सा सही है?","o":["R, U का पति है।","R, S की पत्नी है।","S अविवाहित है।","उपर्युक्त में से कोई नहीं"],"ex":"Q सास है, इसलिए वह बड़ी पीढ़ी के जोड़े में है। U, P की पुत्री है, इसलिए उस जोड़े का दूसरा सदस्य P है, यानी Q का पति।\nदूसरा जोड़ा छोटी पीढ़ी का है और R उसी में है। अविवाहित सहोदर T (अविवाहित पुरुष) और U हैं।\nइसलिए R का जीवनसाथी S है। S पुरुष है, इसलिए R उसकी पत्नी है।\nजाँच: पुरुष P, S और T; महिलाएँ Q, R और U.","w":["गलत: U दो अविवाहित सहोदरों में से एक है।","सही: S और R छोटी पीढ़ी का जोड़ा हैं, और S पुरुष है।","गलत: दो अविवाहित सदस्य T और U हैं, इसलिए S विवाहित है।","गलत: कथन (b) सही है।"]},"y":"2020"},{"t":"Direction Sense","q":"A man walks down the backside of his house straight 25 metres, then turns to the right and walks 50 metres again; then he turns towards left and again walks 25 metres. If his house faces to the East, what is his direction from the starting point?","o":["South-East","South-West","North-East","North-West"],"a":3,"ex":"The house faces East, so its back is towards the West. He walks 25 m West.\nA right turn from West is North: he walks 50 m North.\nA left turn from North is West: he walks 25 m West.\nIn all he is 50 m West and 50 m North of the start, that is, to the North-West.","w":["Wrong: he moved neither South nor East.","Wrong: he moved North, not South.","Wrong: he moved West, not East.","Correct: 50 m West and 50 m North."],"id":"pyq-2020-csat-031","h":{"t":"दिशा ज्ञान","q":"एक व्यक्ति अपने घर के पीछे से सीधे 25 मीटर चलता है, फिर वह दाहिने मुड़कर 50 मीटर और चलता है; फिर वह बाएँ मुड़कर पुनः 25 मीटर चलता है। यदि उसके घर का मुख पूर्व की ओर है, तो वह अपने प्रारंभिक बिंदु से किस दिशा में है?","o":["दक्षिण-पूर्व","दक्षिण-पश्चिम","उत्तर-पूर्व","उत्तर-पश्चिम"],"ex":"घर का मुख पूर्व की ओर है, इसलिए उसका पिछला भाग पश्चिम की ओर है। वह 25 मीटर पश्चिम चलता है।\nपश्चिम की ओर चलते हुए दाहिने मुड़ने पर उत्तर दिशा आती है: वह 50 मीटर उत्तर चलता है।\nउत्तर की ओर चलते हुए बाएँ मुड़ने पर पश्चिम दिशा आती है: वह 25 मीटर पश्चिम चलता है।\nकुल मिलाकर वह आरंभ से 50 मीटर पश्चिम और 50 मीटर उत्तर में है, यानी उत्तर-पश्चिम में।","w":["गलत: वह न दक्षिण गया, न पूर्व।","गलत: वह उत्तर गया, दक्षिण नहीं।","गलत: वह पश्चिम गया, पूर्व नहीं।","सही: 50 मीटर पश्चिम और 50 मीटर उत्तर।"]},"y":"2020"},{"t":"Logical Reasoning","q":"A is 16th from the left end in a row of boys and V is 18th from the right end. G is 11th from A towards the right and 3rd from V towards the right end. How many boys are there in the row?","o":["40","41","42","Cannot be determined due to insufficient data"],"a":1,"ex":"G is 11 places to the right of A: 16 + 11 = 27th from the left.\nG is 3 places to the right of V, so V is 27 − 3 = 24th from the left.\nV is 18th from the right, so there are 17 boys to the right of V.\nTotal = 24 + 17 = 41.","w":["Wrong: 24 + 16 would leave out one boy to the right of V.","Correct: 24 up to V and 17 after V.","Wrong: 24 + 18 = 42 counts V twice.","Wrong: the positions of A, G and V fix the total."],"id":"pyq-2020-csat-035","h":{"t":"तार्किक विवेचन","q":"लड़कों की एक पंक्ति में A बाएँ छोर से 16वें स्थान पर और V दाएँ छोर से 18वें स्थान पर है। G, A की दाईं ओर 11वें और V से तीसरे स्थान पर दाहिने छोर की ओर है। पंक्ति में कितने लड़के हैं?","o":["40","41","42","अपर्याप्त आँकड़ों के कारण निर्धारित नहीं किया जा सकता है"],"ex":"G, A से 11 स्थान दाईं ओर है: बाएँ से 16 + 11 = 27वाँ।\nG, V से 3 स्थान दाईं ओर है, इसलिए V बाएँ से 27 − 3 = 24वाँ है।\nV दाएँ से 18वाँ है, इसलिए V की दाईं ओर 17 लड़के हैं।\nकुल = 24 + 17 = 41.","w":["गलत: 24 + 16 में V की दाईं ओर का एक लड़का छूट जाता है।","सही: V तक 24 और उसके बाद 17.","गलत: 24 + 18 = 42 में V दो बार गिना जाता है।","गलत: A, G और V के स्थानों से कुल संख्या तय हो जाती है।"]},"y":"2020"},{"t":"Direction Sense","q":"A bank employee drives 10 km towards South from her house and turns to her left and drives another 20 km. She again turns left and drives 40 km, then she turns to her right and drives for another 5 km. She again turns to her right and drives another 30 km to reach her bank where she works. What is the shortest distance between her bank and her house?","o":["20 km","25 km","30 km","35 km"],"a":1,"ex":"Moves: 10 south, 20 east, 40 north, 5 east, 30 south.\nNorth–south: 40 − 10 − 30 = 0. East: 20 + 5 = 25.\nThe bank is 25 km due east of the house.","w":["Wrong: this leaves out the last 5 km east.","Correct: 20 + 5 = 25 km east and nothing north or south.","Wrong: this is only the last stretch.","Wrong: the net distance is 25 km."],"id":"pyq-2021-csat-018","h":{"t":"दिशा ज्ञान","q":"एक बैंक कर्मचारी अपने घर से दक्षिण की ओर 10 km गाड़ी चलाती है, फिर वह अपने बायीं ओर मुड़ती है और 20 km गाड़ी चलाती है। वह पुनः अपने बायीं ओर मुड़ती है और 40 km गाड़ी चलाती है, फिर वह अपने दायीं ओर मुड़ती है और 5 km गाड़ी चलाती है। वह पुनः अपने दायीं ओर मुड़ती है और 30 km गाड़ी चलाकर अपने बैंक पहुँचती है, जहाँ वह कार्यरत है। उसके बैंक और उसके घर के बीच न्यूनतम दूरी कितनी है?","o":["20 km","25 km","30 km","35 km"],"ex":"चाल: 10 दक्षिण, 20 पूर्व, 40 उत्तर, 5 पूर्व, 30 दक्षिण।\nउत्तर–दक्षिण: 40 − 10 − 30 = 0. पूर्व: 20 + 5 = 25.\nबैंक घर से ठीक पूर्व में 25 km दूर है।","w":["गलत: इसमें अंतिम 5 km पूर्व छूट गया है।","सही: 20 + 5 = 25 km पूर्व, और उत्तर या दक्षिण में कुछ नहीं।","गलत: यह केवल अंतिम हिस्सा है।","गलत: कुल दूरी 25 km है।"]},"y":"2021"},{"t":"Direction Sense","q":"A woman runs 12 km towards her North, then 6 km towards her South and then 8 km towards her East. In which direction is she from her starting point?","o":["An angle less than 45° South of East","An angle less than 45° North of East","An angle more than 45° South of East","An angle more than 45° North of East"],"a":1,"ex":"Net north = 12 − 6 = 6 km. East = 8 km.\nShe is north of east. Because 6 is less than 8, the angle from the east line is less than 45°.","w":["Wrong: she is to the north of the east line, not the south.","Correct: 6 km north against 8 km east gives an angle below 45°.","Wrong: she is to the north of the east line, not the south.","Wrong: the angle would pass 45° only if north were more than east."],"id":"pyq-2021-csat-020","h":{"t":"दिशा ज्ञान","q":"एक महिला उत्तर की ओर 12 km दौड़ती है, फिर वह दक्षिण की ओर 6 km तथा उसके पश्चात पूर्व की ओर 8 km दौड़ती है। अपने प्रस्थान बिंदु से वह किस दिशा में है?","o":["दक्षिण-पूर्व में 45° से कम कोण पर","उत्तर-पूर्व में 45° से कम कोण पर","दक्षिण-पूर्व में 45° से अधिक कोण पर","उत्तर-पूर्व में 45° से अधिक कोण पर"],"ex":"कुल उत्तर = 12 − 6 = 6 km. पूर्व = 8 km.\nवह पूर्व से उत्तर की ओर है। 6, 8 से कम है, इसलिए पूर्व रेखा से कोण 45° से कम है।","w":["गलत: वह पूर्व रेखा के उत्तर में है, दक्षिण में नहीं।","सही: 8 km पूर्व के सामने 6 km उत्तर होने से कोण 45° से कम बनता है।","गलत: वह पूर्व रेखा के उत्तर में है, दक्षिण में नहीं।","गलत: कोण 45° से अधिक तभी होता जब उत्तर की दूरी पूर्व से अधिक होती।"]},"y":"2021"},{"t":"Logical Reasoning","q":"Seven books P, Q, R, S, T, U and V are placed side by side. R, Q and T have blue covers and other books have red covers. Only S and U are new books and the rest are old. P, R and S are law reports; the rest are Gazetteers. Books of old Gazetteers with blue covers are","o":["Q and R","Q and U","Q and T","T and U"],"a":2,"ex":"Blue covers: R, Q, T. Old books: P, Q, R, T, V. Gazetteers: Q, T, U, V.\nOnly Q and T are in all three lists.","w":["Wrong: R is a law report.","Wrong: U is new and red.","Correct: both are blue, old and Gazetteers.","Wrong: U is new and red."],"id":"pyq-2021-csat-025","h":{"t":"तार्किक विवेचन","q":"सात पुस्तकें P, Q, R, S, T, U और V साथ-साथ रखी हैं। R, Q और T के आवरण नीले हैं और अन्य पुस्तकों के आवरण लाल रंग के हैं। केवल S और U नई पुस्तकें हैं और शेष पुस्तकें पुरानी हैं। P, R और S विधि रिपोर्ट हैं; शेष गज़ेटियर हैं। नीले आवरण वाले पुराने गज़ेटियर कौन-से हैं?","o":["Q और R","Q और U","Q और T","T और U"],"ex":"नीले आवरण: R, Q, T. पुरानी पुस्तकें: P, Q, R, T, V. गज़ेटियर: Q, T, U, V.\nकेवल Q और T तीनों सूचियों में हैं।","w":["गलत: R विधि रिपोर्ट है।","गलत: U नई है और लाल है।","सही: दोनों नीली, पुरानी और गज़ेटियर हैं।","गलत: U नई है और लाल है।"]},"y":"2021"},{"t":"Direction Sense","q":"Two friends X and Y start running and they run together for 50 m in the same direction and reach a point. X turns right and runs 60 m, while Y turns left and runs 40 m. Then X turns left and runs 50 m and stops, while Y turns right and runs 50 m and then stops. How far are the two friends from each other now?","o":["100 m","90 m","60 m","50 m"],"a":0,"ex":"Say they first run north. X goes 60 m east and then 50 m north. Y goes 40 m west and then 50 m north.\nBoth end the same distance north, so the gap is only east to west: 60 + 40 = 100 m.","w":["Correct: 60 m east plus 40 m west gives 100 m.","Wrong: the gap is 60 + 40 = 100 m.","Wrong: 60 m is only X's share of the gap.","Wrong: 50 m is how far each ran north, which does not separate them."],"id":"pyq-2022-csat-006","h":{"t":"दिशा ज्ञान","q":"दो मित्र X और Y दौड़ना शुरू करते हैं और वे एक साथ 50 m तक एक ही दिशा में दौड़कर एक बिन्दु पर पहुँचते हैं। X दाहिने मुड़कर 60 m दौड़ता है, जबकि Y बाएँ मुड़कर 40 m दौड़ता है। इसके बाद X बाएँ मुड़कर 50 m दौड़कर रुक जाता है, जबकि Y दाहिने मुड़कर 50 m दौड़कर रुक जाता है। अब दोनों मित्र एक-दूसरे से कितनी दूर हैं?","o":["100 m","90 m","60 m","50 m"],"ex":"मान लें कि वे पहले उत्तर की ओर दौड़े। X पूर्व में 60 m और फिर उत्तर में 50 m जाता है। Y पश्चिम में 40 m और फिर उत्तर में 50 m जाता है।\nदोनों उत्तर में बराबर दूरी पर हैं, इसलिए अंतर केवल पूर्व-पश्चिम का है: 60 + 40 = 100 m।","w":["सही: पूर्व में 60 m और पश्चिम में 40 m मिलकर 100 m होते हैं।","गलत: दूरी 60 + 40 = 100 m है।","गलत: 60 m इस दूरी में केवल X का हिस्सा है।","गलत: 50 m वह दूरी है जो दोनों उत्तर में दौड़े; इससे वे अलग नहीं होते।"]},"y":"2022"},{"t":"Logical Reasoning","q":"In a tournament of Chess having 150 entrants, a player is eliminated whenever he loses a match. It is given that no match results in a tie/draw. How many matches are played in the entire tournament?","o":["151","150","149","148"],"a":2,"ex":"Each match removes exactly one player. To leave one winner out of 150, 149 players must be removed, so 149 matches are played.","w":["Wrong: only 149 players have to lose.","Wrong: the winner never loses, so one fewer match is needed.","Correct: 150 − 1 = 149.","Wrong: this would leave two players still in."],"id":"pyq-2022-csat-017","h":{"t":"तार्किक विवेचन","q":"150 प्रतियोगियों वाली किसी शतरंज टूर्नामेंट में जब-जब कोई खिलाड़ी बाजी हारता है, उसे बाहर कर दिया जाता है। यह निश्चित किया गया है कि कोई भी बाजी बराबरी (टाई/ड्रॉ) पर निर्णीत नहीं होगी। इस पूरे टूर्नामेंट में कितनी बाजियाँ खेली गईं?","o":["151","150","149","148"],"ex":"हर बाजी में ठीक एक खिलाड़ी बाहर होता है। 150 में से एक विजेता बचाने के लिए 149 खिलाड़ी बाहर होने चाहिए, इसलिए 149 बाजियाँ हुईं।","w":["गलत: केवल 149 खिलाड़ियों को हारना है।","गलत: विजेता कभी नहीं हारता, इसलिए एक बाजी कम लगती है।","सही: 150 − 1 = 149।","गलत: इससे दो खिलाड़ी बचे रह जाएँगे।"]},"y":"2022"},{"t":"Logical Reasoning","q":"Three persons A, B and C are standing in a queue not necessarily in the same order. There are 4 persons between A and B, and 7 persons between B and C. If there are 11 persons ahead of C and 13 behind A, what could be the minimum number of persons in the queue?","o":["22","28","32","38"],"a":0,"ex":"C is 12th from the front. B is 8 places away, so B is 4th or 20th. A is 5 places from B.\nIf B is 4th, A is 9th (there is no place 5 ahead of 4th). If B is 20th, A is 15th or 25th.\nThe queue ends 13 places after A, so its length is 9 + 13 = 22, 15 + 13 = 28 or 25 + 13 = 38. The least is 22.","w":["Correct: the order B (4th), A (9th), C (12th) gives 22.","Wrong: 28 is possible, but it is not the least.","Wrong: no arrangement gives 32.","Wrong: 38 is the largest possible, not the least."],"id":"pyq-2022-csat-030","h":{"t":"तार्किक विवेचन","q":"तीन व्यक्ति A, B और C किसी पंक्ति (क्यू) में खड़े हैं किन्तु आवश्यक नहीं कि इसी क्रम में हों। A और B के बीच 4 व्यक्ति हैं और B तथा C के बीच 7 व्यक्ति हैं। यदि C के आगे 11 व्यक्ति हैं और A के पीछे 13 व्यक्ति हैं, तो पंक्ति में खड़े व्यक्तियों की न्यूनतम संख्या क्या है?","o":["22","28","32","38"],"ex":"C आगे से 12वाँ है। B उससे 8 स्थान दूर है, इसलिए B 4था या 20वाँ है। A, B से 5 स्थान दूर है।\nB 4था हो, तो A 9वाँ है (4थे से 5 स्थान आगे कोई जगह नहीं है)। B 20वाँ हो, तो A 15वाँ या 25वाँ है।\nपंक्ति A के 13 स्थान बाद खत्म होती है, इसलिए उसकी लंबाई 9 + 13 = 22, 15 + 13 = 28 या 25 + 13 = 38 है। सबसे कम 22 है।","w":["सही: क्रम B (4था), A (9वाँ), C (12वाँ) से 22 आता है।","गलत: 28 संभव है, पर न्यूनतम नहीं है।","गलत: किसी भी क्रम से 32 नहीं आता।","गलत: 38 सबसे बड़ी संभव संख्या है, सबसे छोटी नहीं।"]},"y":"2022"},{"t":"Logical Reasoning","q":"Eight students A, B, C, D, E, F, G and H sit around a circular table, equidistant from each other, facing the centre of the table, not necessarily in the same order. B and D sit neither adjacent to C nor opposite to C. A sits in between E and D, and F sits in between B and H. Which one of the following is definitely correct?","o":["B sits in between A and G","C sits opposite to G","E sits opposite to F","None of the above"],"a":3,"ex":"To show that a statement is not definite, one valid seating that breaks it is enough. Going round the table, take A, E, B, F, H, C, G, D.\nC's neighbours are H and G and E sits opposite C, so B and D are fine. A is between D and E, and F is between B and H. All conditions hold.\nHere B sits between E and F, E is opposite C, and G is opposite B. So (a), (b) and (c) all fail.","w":["Wrong: in the seating shown, B sits between E and F.","Wrong: in the seating shown, C is opposite E.","Wrong: in the seating shown, E is opposite C.","Correct: one valid seating breaks all three."],"id":"pyq-2022-csat-040","h":{"t":"तार्किक विवेचन","q":"आठ विद्यार्थी A, B, C, D, E, F, G और H किसी वृत्ताकार मेज के परितः मेज के केन्द्र की ओर मुख किए हुए एक-दूसरे से एक-समान दूरी पर बैठे हैं, किन्तु आवश्यक नहीं है कि वे इसी क्रम में हों। B और D न तो C के सन्निकट हैं, न ही C के ठीक सामने बैठे हैं। E और D के बीच में A बैठा है, और B और H के बीच में F बैठा है। निम्नलिखित में से कौन-सा एक निश्चित रूप से सही है?","o":["A और G के बीच में B बैठा है","G के ठीक सामने C बैठा है","F के ठीक सामने E बैठा है","उपर्युक्त में से कोई नहीं"],"ex":"कोई कथन निश्चित नहीं है, यह दिखाने के लिए एक ऐसी सही व्यवस्था काफी है जो उसे तोड़ती हो। मेज के चारों ओर यह क्रम लें: A, E, B, F, H, C, G, D।\nC के पड़ोसी H और G हैं और उसके सामने E है, इसलिए B और D की शर्त पूरी है। A, D और E के बीच है, और F, B और H के बीच। सभी शर्तें पूरी हैं।\nयहाँ B, E और F के बीच बैठा है, E के सामने C है, और G के सामने B है। इसलिए (a), (b) और (c) तीनों ग़लत हो जाते हैं।","w":["गलत: दिखाई गई व्यवस्था में B, E और F के बीच बैठा है।","गलत: दिखाई गई व्यवस्था में C के सामने E है।","गलत: दिखाई गई व्यवस्था में E के सामने C है।","सही: एक सही व्यवस्था तीनों को तोड़ देती है।"]},"y":"2022"}],"mark":2.5};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
+   it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
+window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
+  function put(s, svg) { return esc(s).replace(/\s*\[fig\]\s*/, function () { return svg ? '<span class="fig">' + svg + '</span>' : '\n(चित्र ऊपर दिया गया है)\n'; }); }
+  var h = q.h || {};
+  if (lang === 'hi' && h.q) return put(h.q, h.g || q.g);
+  var en = put(q.q, q.g);
+  return lang === 'en' || !h.q ? en : en + '<div class="' + hiClass + '">' + put(h.q, '') + '</div>';
+};
+/* Spaced repetition, shared by the tests, Revision, Flashcards, the home page and the task board.
+   A wrong answer comes back after 1 day. Each time it is answered right when due, the gap grows to
+   3, 7 and then 21 days; one more right answer and it leaves the list.
+   List entry: {n: times wrong, d: last wrong (ms), t: test id, b: step 0-3, due: day it returns (ms, local midnight)}. */
+var SRS = window.SRS = (function () {
+  'use strict';
+  var GAPS = [1, 3, 7, 21], CARD_GAPS = [1, 3, 7, 21, 45];
+  function day(add, from) { var d = from == null ? new Date() : new Date(from); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + (add || 0)).getTime(); }
+  function due(w) { return w.due != null ? w.due : day(GAPS[0], w.d); }   // entries saved before this feature have no date
+  function isDue(w) { return due(w) <= Date.now(); }
+  function wrong(w, test) { return { n: ((w && w.n) || 0) + 1, d: Date.now(), t: test, b: 0, due: day(GAPS[0]) }; }
+  /* returns the updated entry, or null when the question has been learnt; answering early changes nothing */
+  function right(w) {
+    if (!isDue(w)) return w;
+    var b = (w.b || 0) + 1;
+    return b >= GAPS.length ? null : { n: w.n, d: w.d, t: w.t, b: b, due: day(GAPS[b]) };
+  }
+  function card(c, knew) { var b = knew ? Math.min((c ? c.b : 0) + 1, CARD_GAPS.length - 1) : 0; return { b: b, due: day(CARD_GAPS[b]) }; }
+  function dueIds(o) { return Object.keys(o || {}).filter(function (id) { return isDue(o[id]); }).sort(function (a, b) { return due(o[a]) - due(o[b]) || (o[b].n || 0) - (o[a].n || 0); }); }
+  function daysTo(w) { return Math.round((due(w) - day(0)) / 864e5); }
+  return { GAPS: GAPS, day: day, due: due, isDue: isDue, wrong: wrong, right: right, card: card, dueIds: dueIds, daysTo: daysTo };
+})();
+/* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
+   Usage: window.UPSC.start(TEST)
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mode,mark,neg,qual,subject,questions:[{id,t,q,g,o:[4],a,ex,w:[4],h:{t,q,g,o,ex,w},s}]}   (g = figure as SVG, drawn at [fig] in q; see qtext.js)
+   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT), mode = 'practice' to preselect it. */
+(function () {
+  'use strict';
+  var L = 'abcd';
+  var app, T, st, tick, view = 'home', lastR = null, lastF = 'all';
+  var LANG = 'both';
+  function sv(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function ld(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function rm(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
+  function fmt(sec) { sec = Math.max(0, Math.round(sec)); var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return (h ? h + ':' : '') + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function MK() { return T.mark || 2; }
+  function PEN() { return MK() * (T.neg != null ? T.neg : 1 / 3); }
+  function KEY() { return 'upsc:' + T.id; }
+  function HKEY() { return 'upsc-hist:' + T.id; }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function Q(i) { return T.questions[st.order[i]]; }
+  function save() { if (st && !st.done) { st.elapsed = elapsed(); sv(KEY(), st); } }
+  function elapsed() { return st.elapsed0 + (Date.now() - st.t0) / 1000; }
+
+  /* ---------- i18n ---------- */
+  var UI = {
+    all: ['← All tests', '← सभी टेस्ट'], chap: ['← The chapter', '← अध्याय'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
+    exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
+    mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
+    time: ['Time limit (minutes)', 'समय सीमा (मिनट)'], notimer: ['0 = no timer', '0 = कोई टाइमर नहीं'], order: ['Question order', 'प्रश्न क्रम'],
+    asset: ['As set', 'निर्धारित क्रम'], shuf: ['Shuffled', 'मिश्रित क्रम'], lang: ['Language', 'भाषा'], start: ['Start test', 'टेस्ट शुरू करें'],
+    resume: ['Resume saved attempt', 'सहेजा गया प्रयास जारी रखें'], answered: ['answered', 'उत्तरित'],
+    keys: ['Keys while testing: 1–4 or A–D to choose · → / N next · ← / P previous · M mark for review', 'कुंजियाँ: 1–4 या A–D उत्तर चुनें · → / N अगला · ← / P पिछला · M समीक्षा हेतु चिह्नित'],
+    prev: ['Your previous attempts', 'आपके पिछले प्रयास'], date: ['Date', 'तिथि'], score: ['Score', 'अंक'], correct: ['Correct', 'सही'], wrong: ['Wrong', 'गलत'],
+    skipped: ['Skipped', 'छोड़े'], timeT: ['Time', 'समय'], submit: ['Submit', 'जमा करें'], question: ['Question', 'प्रश्न'], of: ['of', '/'],
+    back: ['← Previous', '← पिछला'], clear: ['Clear', 'हटाएँ'], mfr: ['Mark for review', 'समीक्षा हेतु चिह्नित करें'], unmark: ['Unmark', 'चिह्न हटाएँ'],
+    next: ['Save & next →', 'सहेजें और आगे →'], saveL: ['Save', 'सहेजें'], pal: ['Question palette', 'प्रश्न पैलेट'], ans: ['Answered', 'उत्तरित'],
+    notans: ['Not answered', 'अनुत्तरित'], marked: ['Marked', 'चिह्नित'], notvis: ['Not visited', 'नहीं देखा'], subtest: ['Submit test', 'टेस्ट जमा करें'],
+    confirm: ['Submit the test?', 'क्या टेस्ट जमा करना है?'], after: ['After submission you will see your score and a full explanation for every option.', 'जमा करने के बाद आपको अंक और हर विकल्प की पूरी व्याख्या दिखेगी।'],
+    keep: ['Keep going', 'जारी रखें'], result: ['Result', 'परिणाम'], net: ['net score', 'शुद्ध अंक'], acc: ['accuracy', 'सटीकता'], taken: ['time taken', 'लिया गया समय'],
+    na: ['not attempted', 'अनुत्तरित'],
+    cut: ['For reference, the UPSC Prelims GS Paper I general-category cut-off has usually fallen between roughly 75 and 100 out of 200 in recent years. Aim for a net score of 110+ in practice to be safe.', 'संदर्भ के लिए: हाल के वर्षों में UPSC प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I का सामान्य वर्ग कट-ऑफ लगभग 75 से 100 (200 में से) के बीच रहा है। सुरक्षित रहने के लिए अभ्यास में 110+ शुद्ध अंक का लक्ष्य रखें।'],
+    tperf: ['Topic-wise performance', 'विषयवार प्रदर्शन'], topic: ['Topic', 'विषय'], qn: ['Qs', 'प्रश्न'], retake: ['Retake test', 'टेस्ट दोबारा दें'],
+    redo: ['Retake only wrong + skipped', 'केवल गलत + छोड़े गए दोबारा'], ae: ['Answers and explanations', 'उत्तर और व्याख्या'], allf: ['All', 'सभी'],
+    answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
+    yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
+    corr2: ['Correct', 'सही'], drop: ['Dropped by UPSC: not scored', 'UPSC द्वारा हटाया गया: अंक नहीं'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या'], home: ['Home', 'मुख पृष्ठ'],
+    weakl: ['Your weakest chapters across all tests →', 'सभी टेस्ट में आपके सबसे कमज़ोर अध्याय →'],
+    qualT: ['Qualifying', 'अर्हक'], bm: ['Bookmark', 'बुकमार्क'], bmd: ['Bookmarked', 'बुकमार्क किया'],
+    qualcut: ['CSAT is qualifying: you need at least 66.67 out of 200 (33%). Aim for 100+ in practice so a tough paper cannot catch you out.', 'CSAT अर्हक है: 200 में से कम से कम 66.67 (33%) अंक चाहिए। अभ्यास में 100+ का लक्ष्य रखें ताकि कठिन प्रश्नपत्र में भी जोखिम न रहे।']
+  };
+  function lb(k) { var v = UI[k]; if (!v) return k; return LANG === 'en' ? v[0] : LANG === 'hi' ? v[1] : v[0] + ' / ' + v[1]; }
+  function hasHi(q) { return !!(q && q.h); }
+  /* bilingual text: en string, hi string; block=true puts Hindi on its own line */
+  function bi(en, hi, block) {
+    if (LANG === 'hi') return esc(hi || en);
+    if (LANG === 'en' || !hi) return esc(en);
+    return esc(en) + (block ? '<div class="hi">' + esc(hi) + '</div>' : ' <span class="hi-in">/ ' + esc(hi) + '</span>');
+  }
+  function H(q, f, i) { if (!q.h) return ''; return i == null ? q.h[f] : (q.h[f] || [])[i]; }
+  function langBar() {
+    return '<div class="langbar" role="group" aria-label="Language">' + [['en', 'EN'], ['hi', 'हिन्दी'], ['both', 'EN + हिं']].map(function (p) {
+      return '<button data-lang="' + p[0] + '"' + (LANG === p[0] ? ' class="on"' : '') + '>' + p[1] + '</button>'; }).join('') + '</div>';
+  }
+  function wireLang(root) {
+    (root || document).querySelectorAll('.langbar button').forEach(function (b) {
+      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); var c = document.body.classList; c.remove('lang-en', 'lang-hi', 'lang-both'); c.add('lang-' + LANG); refresh(); };
+    });
+  }
+  function crumb() {
+    var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb(T.chapter ? 'chap' : 'all') + '</a>';
+    return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
+  }
+  function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
+  function bmGet() { return ld('upsc-bm') || {}; }
+  function bmBtn(q) { var on = !!bmGet()[q.id]; return '<button class="btn bmk' + (on ? ' on' : '') + '" data-bm="' + esc(q.id) + '" aria-pressed="' + on + '">' + (on ? '★ ' + lb('bmd') : '☆ ' + lb('bm')) + '</button>'; }
+  function wireBm(root) {
+    (root || document).querySelectorAll('[data-bm]').forEach(function (b) {
+      b.onclick = function () { var B = bmGet(), id = b.getAttribute('data-bm'); if (B[id]) delete B[id]; else B[id] = Date.now(); sv('upsc-bm', B); var on = !!B[id]; b.className = 'btn bmk' + (on ? ' on' : ''); b.setAttribute('aria-pressed', on); b.innerHTML = on ? '★ ' + lb('bmd') : '☆ ' + lb('bm'); };
+    });
+  }
+  function refresh() {
+    if (view === 'home') home();
+    else if (view === 'test') { renderTop(); renderQ(); renderPal(); }
+    else if (view === 'results') results(lastR, lastF);
+  }
+
+  /* ---------- home ---------- */
+  function home() {
+    setView('home'); clearInterval(tick); document.onkeydown = null;
+    var saved = ld(KEY()), hist = ld(HKEY()) || [];
+    // a saved attempt stores question positions, so it only fits the same list of questions
+    if (saved && saved.qids && saved.qids.join() !== T.questions.map(function (q) { return q.id; }).join()) saved = null;
+    var n = T.questions.length, topics = {}, topicsHi = {};
+    T.questions.forEach(function (q) { var g = grp(q); topics[g] = (topics[g] || 0) + 1; topicsHi[g] = grpHi(q) || topicsHi[g]; });
+    var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
+    var mins = T.minutes || Math.round(n * 1.2);
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + bi(T.title, T.title_hi, true) + '</h1>' + (T.desc ? '<p class="muted">' + bi(T.desc, T.desc_hi, true) + '</p>' : '') +
+      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + r2((n - T.questions.filter(function (q) { return q.x; }).length) * MK()) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div>' + (T.qual ? '<div class="stat"><b>' + T.qual + '</b>' + lb('qualT') + '</div>' : '') + '</div>' +
+      '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
+      '<h2>' + lb('settings') + '</h2>' +
+      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice"' + (T.mode === 'practice' ? ' selected' : '') + '>' + lb('prac') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + ': +' + MK() + ' / −' + r2(PEN()) + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
+      '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
+      '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">' + lb('start') + '</button>' + (saved && !saved.done ? '<button class="btn" id="resume">' + lb('resume') + ' (' + Object.keys(saved.ans).length + ' ' + lb('answered') + ')</button>' : '') + '</div>' +
+      '<p class="kbd" style="margin-top:14px">' + lb('keys') + '</p></div>';
+    if (hist.length) {
+      h += '<div class="card" style="margin-top:16px"><h2>' + lb('prev') + '</h2><table class="hist"><tr><th>' + lb('date') + '</th><th class="n">' + lb('score') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th class="n">' + lb('timeT') + '</th></tr>' +
+        hist.slice(-10).reverse().map(function (x) { return '<tr><td>' + esc(x.d) + '</td><td class="n"><b>' + x.s + '</b>/' + x.m + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td class="n">' + fmt(x.t) + '</td></tr>'; }).join('') + '</table></div>';
+    }
+    app.innerHTML = h + '</div>';
+    wireLang(app);
+    document.getElementById('go').onclick = function () {
+      var order = T.questions.map(function (_, i) { return i; });
+      if (document.getElementById('shuf').value === '1') shuffle(order);
+      st = { u: location.href, ti: T.title, th: T.title_hi, qids: T.questions.map(function (q) { return q.id; }), order: order, ans: {}, mk: {}, vis: {}, cur: 0, mode: document.getElementById('mode').value, neg: document.getElementById('neg').value === '1', limit: (+document.getElementById('mins').value || 0) * 60, elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var r = document.getElementById('resume');
+    if (r) r.onclick = function () { st = saved; st.elapsed0 = saved.elapsed || 0; st.t0 = Date.now(); test(); };
+    window.scrollTo(0, 0);
+  }
+
+  function counts() {
+    var a = 0, m = 0;
+    for (var i = 0; i < st.order.length; i++) { var id = st.order[i]; if (st.ans[id] != null) a++; if (st.mk[id]) m++; }
+    return { a: a, m: m, u: st.order.length - a };
+  }
+
+  /* ---------- test ---------- */
+  function test() {
+    setView('test'); clearInterval(tick);
+    app.innerHTML = '<div class="topbar" id="tb"></div><div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
+    renderTop(); renderQ(); renderPal(); upTimer();
+    tick = setInterval(function () { upTimer(); if (Math.round(elapsed()) % 5 === 0) save(); }, 1000);
+    document.onkeydown = onKey;
+  }
+  function renderTop() {
+    var tb = document.getElementById('tb'); if (!tb) return;
+    tb.innerHTML = '<div class="wrap"><div class="ttl">' + bi(T.title, T.title_hi) + '</div>' + langBar() + '<div class="timer" id="tm"></div><button class="btn danger" id="sub">' + lb('submit') + '</button></div>';
+    wireLang(tb); document.getElementById('sub').onclick = confirmSubmit; upTimer();
+  }
+  function upTimer() {
+    var el = document.getElementById('tm'); if (!el || !st) return;
+    var e = elapsed();
+    if (st.limit) { var left = st.limit - e; el.textContent = '⏱ ' + fmt(left); el.className = 'timer' + (left < 300 ? ' low' : ''); if (left <= 0) { submit(); } }
+    else el.textContent = '⏱ ' + fmt(e);
+  }
+  function renderQ() {
+    var i = st.cur, q = Q(i), id = st.order[i];
+    st.vis[id] = 1;
+    var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></div>' +
+      '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+    q.o.forEach(function (o, k) {
+      var cls = 'opt';
+      if (locked) { if (isR(q, k)) cls += ' right'; else if (k === chosen) cls += q.x ? ' sel' : ' wrong'; }
+      else if (k === chosen) cls += ' sel';
+      h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></button>';
+    });
+    if (locked) h += explain(q, chosen);
+    h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>' + lb('back') + '</button>' +
+      '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>' + lb('clear') + '</button></div>' +
+      '<div class="row">' + bmBtn(q) + '<button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
+      '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? lb('saveL') : lb('next')) + '</button></div></div>';
+    var qp = document.getElementById('qp'); qp.innerHTML = h;
+    qp.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { choose(+b.getAttribute('data-k')); }; });
+    wireBm(qp);
+    document.getElementById('pv').onclick = function () { go(st.cur - 1); };
+    document.getElementById('nx').onclick = function () { if (st.cur < st.order.length - 1) go(st.cur + 1); else { save(); renderPal(); } };
+    document.getElementById('cl').onclick = function () { delete st.ans[id]; save(); renderQ(); renderPal(); };
+    document.getElementById('mkb').onclick = function () { if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); };
+  }
+  function choose(k) {
+    var id = st.order[st.cur];
+    if (st.mode === 'practice' && st.locked[id]) return;
+    st.ans[id] = k;
+    if (st.mode === 'practice') st.locked[id] = 1;
+    save(); renderQ(); renderPal();
+  }
+  function go(i) { if (i < 0 || i >= st.order.length) return; st.cur = i; save(); renderQ(); renderPal(); window.scrollTo(0, 0); }
+  function renderPal() {
+    var c = counts(), h = '<h2>' + lb('pal') + '</h2><div class="small muted">' + lb('ans') + ' ' + c.a + ' · ' + lb('notans') + ' ' + c.u + ' · ' + lb('marked') + ' ' + c.m + '</div><div class="pal">';
+    st.order.forEach(function (id, i) {
+      var cls = st.ans[id] != null ? (st.mk[id] ? 'am' : 'an') : (st.mk[id] ? 'mk' : (st.vis[id] ? 'nv' : ''));
+      if (i === st.cur) cls += ' cur';
+      h += '<button class="' + cls + '" data-i="' + i + '">' + (i + 1) + '</button>';
+    });
+    h += '</div><div class="legend"><span><i style="background:var(--okbg);border-color:var(--ok)"></i>' + lb('ans') + '</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>' + lb('notans') + '</span><span><i style="background:var(--mkbg);border-color:var(--mk)"></i>' + lb('marked') + '</span><span><i></i>' + lb('notvis') + '</span></div>' +
+      '<button class="btn danger" style="width:100%;margin-top:14px" id="sub2">' + lb('subtest') + '</button>';
+    var pp = document.getElementById('pp'); pp.innerHTML = h;
+    pp.querySelectorAll('.pal button').forEach(function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
+    document.getElementById('sub2').onclick = confirmSubmit;
+  }
+  function onKey(e) {
+    if (!st || st.done || document.querySelector('.modal')) return;
+    if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    var k = (e.key || '').toLowerCase();
+    if (k.length === 1 && '1234'.indexOf(k) >= 0) choose(+k - 1);
+    else if (k.length === 1 && 'abcd'.indexOf(k) >= 0) choose(L.indexOf(k));
+    else if (k === 'arrowright' || k === 'n') go(st.cur + 1);
+    else if (k === 'arrowleft' || k === 'p') go(st.cur - 1);
+    else if (k === 'm') { var id = st.order[st.cur]; if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); }
+  }
+  function confirmSubmit() {
+    var c = counts(), d = document.createElement('div'); d.className = 'modal';
+    d.innerHTML = '<div class="card"><h2>' + lb('confirm') + '</h2><p>' + lb('ans') + ' <b>' + c.a + '</b> · ' + lb('notans') + ' <b>' + c.u + '</b> · ' + lb('marked') + ' <b>' + c.m + '</b></p><p class="small muted">' + lb('after') + '</p><div class="row" style="justify-content:flex-end"><button class="btn" id="no">' + lb('keep') + '</button><button class="btn danger" id="yes">' + lb('submit') + '</button></div></div>';
+    document.body.appendChild(d);
+    d.querySelector('#no').onclick = function () { d.remove(); };
+    d.querySelector('#yes').onclick = function () { d.remove(); submit(); };
+  }
+  function submit() {
+    if (st.done) return;
+    clearInterval(tick); document.onkeydown = null;
+    st.elapsed = elapsed(); st.done = true;
+    var r = score();
+    var hist = ld(HKEY()) || [];
+    hist.push({ d: new Date().toLocaleString(), s: r.net, m: r.max, c: r.c, w: r.w, k: r.k, t: Math.round(st.elapsed) });
+    sv(HKEY(), hist.slice(-30)); rm(KEY());
+    try {
+      var la = {}; st.order.forEach(function (id) { if (st.ans[id] != null) la[T.questions[id].id] = st.ans[id]; });
+      sv('upsc-lastans:' + T.id, { d: Date.now(), a: la });
+      var dt = new Date(), dk = 'upsc-day:' + dt.getFullYear() + '-' + String(dt.getMonth() + 1).padStart(2, '0') + '-' + String(dt.getDate()).padStart(2, '0');
+      var dl = ld(dk) || []; if (dl.indexOf(T.id) < 0) dl.push(T.id); sv(dk, dl);
+    } catch (e) {}
+    track(r);
+    results(r, 'all');
+  }
+  function track(r) {
+    try {
+      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, SN = ld('upsc-seen') || {}, now = Date.now();
+      st.order.forEach(function (id) {
+        var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
+        if (q.x) return;
+        if (a == null) { x.k++; return; }
+        SN[q.id] = isR(q, a) ? 1 : 0;   // last result of every question, read by practice.js
+        if (isR(q, a)) { x.c++; if (W[q.id]) { var nw = SRS.right(W[q.id]); if (nw) W[q.id] = nw; else delete W[q.id]; } }
+        else { x.w++; W[q.id] = SRS.wrong(W[q.id], T.id); }
+      });
+      sv('upsc-wrong', W); sv('upsc-stats', S); sv('upsc-seen', SN);
+      sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });
+    } catch (e) {}
+  }
+  // Papers that mix subjects (previous papers, mocks) are reported by subject; single-subject tests by topic.
+  var SUB_HI = { 'Polity': 'राजव्यवस्था', 'History': 'इतिहास', 'Art & Culture': 'कला एवं संस्कृति', 'Geography': 'भूगोल', 'Economy': 'अर्थव्यवस्था', 'Environment': 'पर्यावरण', 'Science & Technology': 'विज्ञान एवं प्रौद्योगिकी', 'Security & Defence': 'सुरक्षा एवं रक्षा', 'Society & Social Justice': 'समाज एवं सामाजिक न्याय', 'Current Affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT' };
+  function YR(q) { return q.y ? ' · UPSC ' + q.y : ''; }   // year of a real question shown outside its paper
+  function grp(q) { return q.s || q.t; }
+  function grpHi(q) { return q.s ? SUB_HI[q.s] : q.h && q.h.t; }
+  function score() {
+    var c = 0, w = 0, k = 0, dr = 0, by = {}, byHi = {};
+    st.order.forEach(function (id) {
+      if (T.questions[id].x) { dr++; return; }
+      var q = T.questions[id], a = st.ans[id], g = grp(q), t = by[g] || (by[g] = { n: 0, c: 0, w: 0, k: 0 });
+      byHi[g] = grpHi(q) || byHi[g];
+      t.n++;
+      if (a == null) { k++; t.k++; } else if (isR(q, a)) { c++; t.c++; } else { w++; t.w++; }
+    });
+    var pen = st.neg ? PEN() : 0;
+    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * MK() - w * pen), max: r2((st.order.length - dr) * MK()), neg: r2(w * pen), dr: dr };
+  }
+
+  /* ---------- results ---------- */
+  function results(r, f) {
+    setView('results'); lastR = r; lastF = f || 'all';
+    var n = st.order.length, att = r.c + r.w;
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + lb('result') + ': ' + bi(T.title, T.title_hi) + '</h1>' +
+      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + r2(r.c * MK()) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
+      (r.dr ? '<p class="small muted">' + r.dr + ' × ' + lb('drop') + '</p>' : '') + '<p class="small muted">' + lb(T.qual ? 'qualcut' : 'cut') + '</p>' +
+      '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
+      Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
+      '</table>' + (T.qual || !T.home ? '' : '<p class="small"><a href="' + esc(T.home.replace(/index\.html$/, 'practice.html')) + '">' + lb('weakl') + '</a></p>') + '<div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
+      '<div class="card" style="margin-top:16px"><h2>' + lb('ae') + '</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
+    app.innerHTML = h;
+    wireLang(app);
+    document.getElementById('again').onclick = home;
+    var rd = document.getElementById('redo');
+    if (rd) rd.onclick = function () {
+      var ids = st.order.filter(function (id) { return !T.questions[id].x && !isR(T.questions[id], st.ans[id]); });
+      st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * ((T.minutes || 120) * 60 / Math.max(1, T.questions.length))), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var F = [['all', lb('allf') + ' (' + n + ')'], ['wrong', lb('wrong') + ' (' + r.w + ')'], ['skip', lb('na') + ' (' + r.k + ')'], ['right', lb('correct') + ' (' + r.c + ')'], ['mk', lb('marked') + ' (' + Object.keys(st.mk).length + ')']];
+    var fl = document.getElementById('flt');
+    fl.innerHTML = F.map(function (x) { return '<button data-f="' + x[0] + '"' + (x[0] === lastF ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('');
+    fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
+    review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
+  }
+  // q.b is a second option that UPSC also accepted as correct (rare; written "ANS: c/d")
+  function isR(q, k) { return k != null && (k === q.a || k === q.b); }
+  function ansL(q) { return '(' + L[q.a] + ')' + (q.b != null ? ' / (' + L[q.b] + ')' : ''); }
+  function explain(q, chosen) {
+    var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
+    var h = '<div class="expl">';
+    if (q.x) h += '<b>' + lb('drop') + '</b>\n' + bi(q.ex, hiEx, true);
+    else if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(q.o[q.a])) + '</b>\n' + esc(q.ex);
+    if (!q.x && LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(hiOpt)) + '</b>\n' + esc(hiEx) + '</div>';
+    h += '</div>';
+    if (q.w && q.w.length) {
+      h += '<div class="why"><div class="whyh">' + lb('why') + '</div>';
+      q.w.forEach(function (w, k) {
+        if (!w) return;
+        var tag = (q.x ? '' : isR(q, k) ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
+        h += '<div class="' + (isR(q, k) ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
+      });
+      h += '</div>';
+    }
+    return h;
+  }
+  function review(f) {
+    var out = '';
+    st.order.forEach(function (id, i) {
+      var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
+      if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
+      var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+      q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
+    });
+    var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
+  }
+
+  window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('upsc-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };
+})();
+</script><script>UPSC.start(window.TEST);</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="../app.html">Back them up, or use the site without internet</a>.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="../app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script></body></html>

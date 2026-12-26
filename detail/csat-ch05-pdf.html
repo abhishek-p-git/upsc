@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>UPSC questions on chapter 5: Numbers 1: divisibility, factors and remainders (answers)</title><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#2348C9"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}.filters button.on .hi-in{color:inherit;opacity:.85}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+/* backup and offline page */
+.ap .row{margin:10px 0}.ap .tr{grid-template-columns:minmax(0,1fr) auto}.ap .tr .row{margin:0;flex-wrap:nowrap}.ap .tr.ok b{color:var(--ok)}
+.ap .pgbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:520px}.ap .pgbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+.ap [hidden]{display:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vh:focus+*{outline:3px solid var(--brand)}
+.msgb{padding:10px 14px;border-radius:var(--rs);background:var(--brand2);max-width:76ch}.msgb.ok{background:var(--okbg)}.msgb.bad{background:var(--badbg)}
+body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
+.ap .tl+p{margin-top:10px}@media (max-width:520px){.ap .tr .row{flex-direction:column;align-items:stretch;gap:6px}.ap .tr .btn{padding:8px 12px}}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html" class=on aria-current=page><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page sheet-a" data-test="csat-ch05"><div class="crumb noprint"><a href="csat.html#s4"><span class="l-en">Back</span><span class="l-hi">वापस</span></a></div><h1><span class="l-en">UPSC questions on chapter 5: Numbers 1: divisibility, factors and remainders</span><span class="l-hi sub">अध्याय 5 पर UPSC के प्रश्न: संख्याएँ 1: विभाज्यता, गुणनखंड और शेषफल</span></h1><p class="lede"><span class="l-en">Answer sheet with explanations: 21 questions, +2.5 for a correct answer, −0.83 for a wrong one. ✓ marks the right option; every option has a note on why it is right or wrong.</span><span class="l-hi sub">व्याख्या सहित उत्तर पत्रक: 21 प्रश्न, सही उत्तर पर +2.5, ग़लत पर −0.83। ✓ सही विकल्प दिखाता है; हर विकल्प के साथ नोट है कि वह सही या ग़लत क्यों है।</span></p><p id="yours" class="yours" hidden></p><div class="row noprint" style="margin-bottom:16px"><button class="btn pri" onclick="window.print()"><span class="l-en">Download PDF (Print → Save as PDF)</span><span class="l-hi">PDF डाउनलोड (प्रिंट → PDF के रूप में सहेजें)</span></button><a class="btn" href="csat-ch05.html"><span class="l-en">Take the test</span><span class="l-hi">टेस्ट दें</span></a></div><p class="sub noprint"><span class="l-en">Tip: choose EN, हिन्दी or EN + हिं at the top before saving; the PDF follows the language you see.</span><span class="l-hi sub">सुझाव: सहेजने से पहले ऊपर EN, हिन्दी या EN + हिं चुनें; PDF उसी भाषा में बनेगा जो आप देख रहे हैं।</span></p><article class="aq" data-q="pyq-2019-csat-015" data-a="1"><div class="aq-h"><b>1.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2019</span><span class="ya"></span></div><div class="qtext l-en">In a school every student is assigned a unique identification number. A student is a football player if and only if the identification number is divisible by 4, whereas a student is a cricketer if and only if the identification number is divisible by 6. If every number from 1 to 100 is assigned to a student, then how many of them play cricket as well as football?</div><div class="qtext l-hi sub">किसी विद्यालय में प्रत्येक विद्यार्थी को एक विशिष्ट पहचान संख्या नियत की गई है। एक विद्यार्थी फुटबाल का खिलाड़ी है यदि और केवल यदि पहचान संख्या 4 से विभाज्य है, जबकि एक विद्यार्थी क्रिकेट का खिलाड़ी है यदि और केवल यदि पहचान संख्या 6 से विभाज्य है। यदि 1 से 100 तक की प्रत्येक संख्या किसी न किसी विद्यार्थी के लिए नियत की गई है, तो उनमें से कितने विद्यार्थी क्रिकेट के साथ-साथ फुटबाल भी खेलते हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">4</span><span class="l-hi sub">4</span><div class="nt"><span class="l-en">Wrong: 100 ÷ 24 gives 4, but 24 is 4 × 6, not their LCM.</span><span class="l-hi sub">गलत: 100 ÷ 24 से 4 आता है, पर 24 तो 4 × 6 है, लघुतम समापवर्त्य नहीं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">8</span><span class="l-hi sub">8</span><div class="nt"><span class="l-en">Correct: there are 8 multiples of 12 up to 100.</span><span class="l-hi sub">सही: 100 तक 12 के 8 गुणज हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">10</span><span class="l-hi sub">10</span><div class="nt"><span class="l-en">Wrong: 10 multiples of 12 would need numbers up to 120.</span><span class="l-hi sub">गलत: 12 के 10 गुणजों के लिए संख्याएँ 120 तक चाहिए।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">12</span><span class="l-hi sub">12</span><div class="nt"><span class="l-en">Wrong: 12 is the LCM, not the count.</span><span class="l-hi sub">गलत: 12 लघुतम समापवर्त्य है, गिनती नहीं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">A student who plays both has a number divisible by both 4 and 6, so it is divisible by their LCM, 12.
+100 ÷ 12 = 8 and some remainder, so there are 8 such numbers: 12, 24, 36, 48, 60, 72, 84 and 96.</div><div class="l-hi sub">जो विद्यार्थी दोनों खेलता है उसकी संख्या 4 और 6 दोनों से विभाज्य है, यानी उनके लघुतम समापवर्त्य 12 से विभाज्य है।
+100 ÷ 12 = 8 और कुछ शेष, इसलिए ऐसी 8 संख्याएँ हैं: 12, 24, 36, 48, 60, 72, 84 और 96.</div></div></article><article class="aq" data-q="pyq-2019-csat-035" data-a="3"><div class="aq-h"><b>2.</b> <span class="tp"><span class="l-en">Clocks and Calendars</span><span class="l-hi sub">घड़ी और कैलेंडर</span> · UPSC 2019</span><span class="ya"></span></div><div class="qtext l-en">Seeta and Geeta go for a swim after a gap of every 2 days and every 3 days respectively. If on 1st January both of them went for a swim together, when will they go together next?</div><div class="qtext l-hi sub">सीता और गीता क्रमशः प्रत्येक 2 दिनों और प्रत्येक 3 दिनों के अंतराल के बाद तैराकी के लिए जाती हैं। यदि 1 जनवरी को वे दोनों एक साथ तैराकी के लिए गई थीं, तो वे अगली बार कब एक साथ जाएँगी?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">7th January</span><span class="l-hi sub">7 जनवरी</span><div class="nt"><span class="l-en">Wrong: 7 January comes from taking the cycles as 2 and 3 days, but the days in between are the gap.</span><span class="l-hi sub">गलत: 7 जनवरी तब आता है जब चक्र 2 और 3 दिन के मान लिए जाएँ, पर अंतराल तो बीच के दिन हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">8th January</span><span class="l-hi sub">8 जनवरी</span><div class="nt"><span class="l-en">Wrong: neither of them swims on 8 January.</span><span class="l-hi sub">गलत: 8 जनवरी को दोनों में से कोई नहीं जाती।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">12th January</span><span class="l-hi sub">12 जनवरी</span><div class="nt"><span class="l-en">Wrong: 12 is the number of days to add to 1 January, not the date.</span><span class="l-hi sub">गलत: 12, 1 जनवरी में जोड़े जाने वाले दिनों की संख्या है, तारीख नहीं।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">13th January</span><span class="l-hi sub">13 जनवरी</span><div class="nt"><span class="l-en">Correct: 13 January is the first date on both lists.</span><span class="l-hi sub">सही: 13 जनवरी दोनों सूचियों में आने वाली पहली तारीख है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">A gap of 2 days means Seeta swims on every 3rd day: 1, 4, 7, 10, 13 January.
+A gap of 3 days means Geeta swims on every 4th day: 1, 5, 9, 13 January.
+The LCM of 3 and 4 is 12, so they next meet 12 days after 1 January, on 13 January.</div><div class="l-hi sub">2 दिनों के अंतराल का अर्थ है कि सीता हर 3सरे दिन जाती है: 1, 4, 7, 10, 13 जनवरी।
+3 दिनों के अंतराल का अर्थ है कि गीता हर 4थे दिन जाती है: 1, 5, 9, 13 जनवरी।
+3 और 4 का लघुतम समापवर्त्य 12 है, इसलिए वे 1 जनवरी के 12 दिन बाद, यानी 13 जनवरी को मिलेंगी।</div></div></article><article class="aq" data-q="pyq-2019-csat-060" data-a="3"><div class="aq-h"><b>3.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2019</span><span class="ya"></span></div><div class="qtext l-en">Number 136 is added to 5B7 and the sum obtained is 7A3, where A and B are integers. It is given that 7A3 is exactly divisible by 3. The only possible value of B is</div><div class="qtext l-hi sub">संख्या 136 को 5B7 में जोड़ने पर प्राप्त योगफल 7A3 है, जहाँ A और B पूर्णांक हैं। यह दिया गया है कि 7A3 यथार्थतः 3 से विभाज्य है। B का एकमात्र संभव मान क्या है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">2</span><span class="l-hi sub">2</span><div class="nt"><span class="l-en">Wrong: 527 + 136 = 663, which does not begin with 7.</span><span class="l-hi sub">गलत: 527 + 136 = 663, जो 7 से शुरू नहीं होता।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">5</span><span class="l-hi sub">5</span><div class="nt"><span class="l-en">Wrong: 557 + 136 = 693, which does not begin with 7.</span><span class="l-hi sub">गलत: 557 + 136 = 693, जो 7 से शुरू नहीं होता।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">7</span><span class="l-hi sub">7</span><div class="nt"><span class="l-en">Wrong: 577 + 136 = 713, which is not divisible by 3.</span><span class="l-hi sub">गलत: 577 + 136 = 713, जो 3 से विभाज्य नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">8</span><span class="l-hi sub">8</span><div class="nt"><span class="l-en">Correct: 587 + 136 = 723 = 3 × 241.</span><span class="l-hi sub">सही: 587 + 136 = 723 = 3 × 241.</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">Units: 7 + 6 = 13, write 3 and carry 1.
+Tens: B + 3 + 1 = B + 4. The hundreds digit of the sum is 7 = 5 + 1 + 1, so there is a carry from the tens: B + 4 = A + 10, or A = B − 6.
+So B can be 6, 7, 8 or 9 and A is 0, 1, 2 or 3.
+7A3 is divisible by 3 when 7 + A + 3 = 10 + A is a multiple of 3: A = 2, so B = 8.
+Check: 587 + 136 = 723, and 723 = 3 × 241.</div><div class="l-hi sub">इकाई: 7 + 6 = 13, 3 लिखें और 1 हासिल।
+दहाई: B + 3 + 1 = B + 4. योग का सैकड़े का अंक 7 = 5 + 1 + 1 है, यानी दहाई से हासिल आया है: B + 4 = A + 10, या A = B − 6.
+इसलिए B, 6, 7, 8 या 9 और A, 0, 1, 2 या 3 हो सकता है।
+7A3, 3 से तब विभाज्य है जब 7 + A + 3 = 10 + A, 3 का गुणज हो: A = 2, इसलिए B = 8.
+जाँच: 587 + 136 = 723, और 723 = 3 × 241.</div></div></article><article class="aq" data-q="pyq-2019-csat-075" data-a="2"><div class="aq-h"><b>4.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2019</span><span class="ya"></span></div><div class="qtext l-en">An 8-digit number 4252746B leaves remainder 0 when divided by 3. How many values of B are possible?</div><div class="qtext l-hi sub">आठ अंकों की एक संख्या 4252746B को 3 से भाग देने पर शेषफल 0 रहता है। B के कितने मान संभव हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">2</span><span class="l-hi sub">2</span><div class="nt"><span class="l-en">Wrong: B can be 0, 3, 6 or 9.</span><span class="l-hi sub">गलत: B, 0, 3, 6 या 9 हो सकता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">3</span><span class="l-hi sub">3</span><div class="nt"><span class="l-en">Wrong: this leaves out one value; B = 0 also counts.</span><span class="l-hi sub">गलत: इसमें एक मान छूट जाता है; B = 0 भी गिना जाएगा।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">4</span><span class="l-hi sub">4</span><div class="nt"><span class="l-en">Correct: 0, 3, 6 and 9.</span><span class="l-hi sub">सही: 0, 3, 6 और 9.</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">6</span><span class="l-hi sub">6</span><div class="nt"><span class="l-en">Wrong: only 4 digits are multiples of 3.</span><span class="l-hi sub">गलत: 3 से विभाज्य अंक केवल 4 हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">A number is divisible by 3 if the sum of its digits is divisible by 3.
+Sum = 4 + 2 + 5 + 2 + 7 + 4 + 6 + B = 30 + B
+30 is a multiple of 3, so B must be 0, 3, 6 or 9: 4 values.</div><div class="l-hi sub">कोई संख्या 3 से तब विभाज्य है जब उसके अंकों का योग 3 से विभाज्य हो।
+योग = 4 + 2 + 5 + 2 + 7 + 4 + 6 + B = 30 + B
+30, 3 का गुणज है, इसलिए B, 0, 3, 6 या 9 होगा: 4 मान।</div></div></article><article class="aq" data-q="pyq-2020-csat-007" data-a="0"><div class="aq-h"><b>5.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">How many zeroes are there at the end of the following product?
+1 × 5 × 10 × 15 × 20 × 25 × 30 × 35 × 40 × 45 × 50 × 55 × 60</div><div class="qtext l-hi sub">निम्नलिखित गुणनफल के अंत में कितने शून्य होंगे?
+1 × 5 × 10 × 15 × 20 × 25 × 30 × 35 × 40 × 45 × 50 × 55 × 60</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">10</span><span class="l-hi sub">10</span><div class="nt"><span class="l-en">Correct: only ten 2s are available to pair with the 5s.</span><span class="l-hi sub">सही: 5 के साथ जोड़ी बनाने के लिए केवल दस 2 हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">12</span><span class="l-hi sub">12</span><div class="nt"><span class="l-en">Wrong: this counts only the twelve 5s taken out first.</span><span class="l-hi sub">गलत: इसमें केवल पहले निकाले गए बारह 5 गिने गए हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">14</span><span class="l-hi sub">14</span><div class="nt"><span class="l-en">Wrong: this is the number of 5s, but there are only ten 2s.</span><span class="l-hi sub">गलत: यह 5 की संख्या है, पर 2 केवल दस हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">15</span><span class="l-hi sub">15</span><div class="nt"><span class="l-en">Wrong: there are neither 15 fives nor 15 twos.</span><span class="l-hi sub">गलत: न तो 5 पंद्रह हैं, न ही 2 पंद्रह हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">A zero at the end needs one 2 and one 5.
+The numbers from 5 to 60 are 5 × 1, 5 × 2, … 5 × 12. So the product = 5¹² × (1 × 2 × 3 × … × 12).
+Number of 5s: 12 + 2 (from 5 and 10) = 14.
+Number of 2s: 6 + 3 + 1 = 10 (from 2, 4, 6, 8, 10 and 12).
+The 2s are fewer, so there are 10 zeroes.</div><div class="l-hi sub">अंत के हर शून्य के लिए एक 2 और एक 5 चाहिए।
+5 से 60 तक की संख्याएँ 5 × 1, 5 × 2, … 5 × 12 हैं। इसलिए गुणनफल = 5¹² × (1 × 2 × 3 × … × 12)।
+5 की संख्या: 12 + 2 (5 और 10 से) = 14
+2 की संख्या: 6 + 3 + 1 = 10 (2, 4, 6, 8, 10 और 12 से)
+2 कम हैं, इसलिए 10 शून्य होंगे।</div></div></article><article class="aq" data-q="pyq-2020-csat-010" data-a="0"><div class="aq-h"><b>6.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">How many five-digit prime numbers can be obtained by using all the digits 1, 2, 3, 4 and 5 without repetition of digits?</div><div class="qtext l-hi sub">पाँच अंकों की कितनी अभाज्य संख्याएँ अंकों 1, 2, 3, 4 और 5 के द्वारा, बिना अंकों की पुनरावृत्ति किए हुए, बनाई जा सकती हैं?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">Zero</span><span class="l-hi sub">शून्य</span><div class="nt"><span class="l-en">Correct: all such numbers are divisible by 3.</span><span class="l-hi sub">सही: ऐसी सभी संख्याएँ 3 से विभाज्य हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">One</span><span class="l-hi sub">एक</span><div class="nt"><span class="l-en">Wrong: no arrangement changes the sum of the digits, so not even one is prime.</span><span class="l-hi sub">गलत: क्रम बदलने से अंकों का योग नहीं बदलता, इसलिए एक भी संख्या अभाज्य नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">Nine</span><span class="l-hi sub">नौ</span><div class="nt"><span class="l-en">Wrong: every arrangement is a multiple of 3.</span><span class="l-hi sub">गलत: हर क्रम 3 का गुणज देता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Ten</span><span class="l-hi sub">दस</span><div class="nt"><span class="l-en">Wrong: every arrangement is a multiple of 3.</span><span class="l-hi sub">गलत: हर क्रम 3 का गुणज देता है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">The sum of the digits is 1 + 2 + 3 + 4 + 5 = 15, which is divisible by 3.
+So every number made from these five digits is divisible by 3, and none of them is prime.</div><div class="l-hi sub">अंकों का योग 1 + 2 + 3 + 4 + 5 = 15 है, जो 3 से विभाज्य है।
+इसलिए इन पाँच अंकों से बनी हर संख्या 3 से विभाज्य होगी, और कोई भी अभाज्य नहीं होगी।</div></div></article><article class="aq" data-q="pyq-2020-csat-012" data-a="1"><div class="aq-h"><b>7.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">If you have two straight sticks of length 7.5 feet and 3.25 feet, what is the minimum length can you measure?</div><div class="qtext l-hi sub">यदि आपके पास दो सीधी 7.5 फुट और 3.25 फुट की छड़ें हैं, तो आप कम-से-कम कितनी लम्बाई नाप सकते हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">0.05 foot</span><span class="l-hi sub">0.05 फुट</span><div class="nt"><span class="l-en">Wrong: every measured length is a multiple of 0.25 foot.</span><span class="l-hi sub">गलत: नापी गई हर लम्बाई 0.25 फुट का गुणज होगी।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">0.25 foot</span><span class="l-hi sub">0.25 फुट</span><div class="nt"><span class="l-en">Correct: it is the highest common factor of 7.5 and 3.25.</span><span class="l-hi sub">सही: यह 7.5 और 3.25 का महत्तम समापवर्तक है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 foot</span><span class="l-hi sub">1 फुट</span><div class="nt"><span class="l-en">Wrong: 1 foot can be measured, but a smaller length is possible.</span><span class="l-hi sub">गलत: 1 फुट नापा जा सकता है, पर इससे छोटी लम्बाई भी संभव है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">3.25 feet</span><span class="l-hi sub">3.25 फुट</span><div class="nt"><span class="l-en">Wrong: this is only the length of the shorter stick.</span><span class="l-hi sub">गलत: यह तो केवल छोटी छड़ की लम्बाई है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">Only lengths got by laying the sticks end to end and taking differences can be measured.
+7.5 − 2 × 3.25 = 1 foot.
+3.25 − 3 × 1 = 0.25 foot.
+Both 7.5 and 3.25 are multiples of 0.25 (30 times and 13 times), so nothing smaller can be measured.</div><div class="l-hi sub">केवल वही लम्बाई नापी जा सकती है जो छड़ों को एक के बाद एक रखने और अंतर लेने से मिले।
+7.5 − 2 × 3.25 = 1 फुट
+3.25 − 3 × 1 = 0.25 फुट
+7.5 और 3.25 दोनों 0.25 के गुणज हैं (30 गुना और 13 गुना), इसलिए इससे छोटी लम्बाई नहीं नापी जा सकती।</div></div></article><article class="aq" data-q="pyq-2020-csat-050" data-a="2"><div class="aq-h"><b>8.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">What is the largest number among the following?</div><div class="qtext l-hi sub">निम्न में कौन-सी सबसे बड़ी संख्या है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">(1/2)⁻⁶</span><span class="l-hi sub">(1/2)⁻⁶</span><div class="nt"><span class="l-en">Wrong: 2⁶ = 64, less than 81.</span><span class="l-hi sub">गलत: 2⁶ = 64, जो 81 से कम है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">(1/4)⁻³</span><span class="l-hi sub">(1/4)⁻³</span><div class="nt"><span class="l-en">Wrong: 4³ = 64, less than 81.</span><span class="l-hi sub">गलत: 4³ = 64, जो 81 से कम है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">(1/3)⁻⁴</span><span class="l-hi sub">(1/3)⁻⁴</span><div class="nt"><span class="l-en">Correct: 3⁴ = 81 is the largest.</span><span class="l-hi sub">सही: 3⁴ = 81 सबसे बड़ी है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">(1/6)⁻²</span><span class="l-hi sub">(1/6)⁻²</span><div class="nt"><span class="l-en">Wrong: 6² = 36, the smallest.</span><span class="l-hi sub">गलत: 6² = 36 सबसे छोटी है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">A negative power turns the fraction over.
+(1/2)⁻⁶ = 2⁶ = 64
+(1/4)⁻³ = 4³ = 64
+(1/3)⁻⁴ = 3⁴ = 81
+(1/6)⁻² = 6² = 36</div><div class="l-hi sub">ऋणात्मक घात भिन्न को उलट देती है।
+(1/2)⁻⁶ = 2⁶ = 64
+(1/4)⁻³ = 4³ = 64
+(1/3)⁻⁴ = 3⁴ = 81
+(1/6)⁻² = 6² = 36</div></div></article><article class="aq" data-q="pyq-2020-csat-051" data-a="3"><div class="aq-h"><b>9.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">What is the greatest length x such that 3½ m and 8¾ m are integral multiples of x?</div><div class="qtext l-hi sub">अधिकतम लम्बाई x क्या होगी, जिससे कि 3½ m और 8¾ m, x के पूर्णांक गुणज हों?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1½ m</span><span class="l-hi sub">1½ m</span><div class="nt"><span class="l-en">Wrong: 350 ÷ 150 is not a whole number.</span><span class="l-hi sub">गलत: 350 ÷ 150 पूर्ण संख्या नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1⅓ m</span><span class="l-hi sub">1⅓ m</span><div class="nt"><span class="l-en">Wrong: 3½ ÷ 1⅓ is not a whole number.</span><span class="l-hi sub">गलत: 3½ ÷ 1⅓ पूर्ण संख्या नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1¼ m</span><span class="l-hi sub">1¼ m</span><div class="nt"><span class="l-en">Wrong: 875 ÷ 125 = 7, but 350 ÷ 125 is not a whole number.</span><span class="l-hi sub">गलत: 875 ÷ 125 = 7, पर 350 ÷ 125 पूर्ण संख्या नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1¾ m</span><span class="l-hi sub">1¾ m</span><div class="nt"><span class="l-en">Correct: 3½ m is 2 times and 8¾ m is 5 times 1¾ m.</span><span class="l-hi sub">सही: 3½ m, 1¾ m का 2 गुना है और 8¾ m, 5 गुना।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">3½ m = 350 cm and 8¾ m = 875 cm.
+Highest common factor: 350 = 2 × 175 and 875 = 5 × 175, so it is 175 cm.
+x = 1.75 m = 1¾ m.</div><div class="l-hi sub">3½ m = 350 cm और 8¾ m = 875 cm
+महत्तम समापवर्तक: 350 = 2 × 175 और 875 = 5 × 175, इसलिए यह 175 cm है।
+x = 1.75 m = 1¾ m.</div></div></article><article class="aq" data-q="pyq-2020-csat-053" data-a="1"><div class="aq-h"><b>10.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">The recurring decimal representation 1.272727... is equivalent to</div><div class="qtext l-hi sub">आवर्त दशमलव निरूपण 1.272727... किसके समान है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">13/11</span><span class="l-hi sub">13/11</span><div class="nt"><span class="l-en">Wrong: 13/11 = 1.181818…</span><span class="l-hi sub">गलत: 13/11 = 1.181818…</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">14/11</span><span class="l-hi sub">14/11</span><div class="nt"><span class="l-en">Correct: 14/11 = 1.272727…</span><span class="l-hi sub">सही: 14/11 = 1.272727…</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">127/99</span><span class="l-hi sub">127/99</span><div class="nt"><span class="l-en">Wrong: 127/99 = 1.282828…</span><span class="l-hi sub">गलत: 127/99 = 1.282828…</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">137/99</span><span class="l-hi sub">137/99</span><div class="nt"><span class="l-en">Wrong: 137/99 = 1.383838…</span><span class="l-hi sub">गलत: 137/99 = 1.383838…</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">Let x = 1.272727…
+100x = 127.272727…
+99x = 126, so x = 126/99 = 14/11.</div><div class="l-hi sub">माना कि x = 1.272727…
+100x = 127.272727…
+99x = 126, इसलिए x = 126/99 = 14/11.</div></div></article><article class="aq" data-q="pyq-2020-csat-054" data-a="1"><div class="aq-h"><b>11.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">What is the least four-digit number when divided by 3, 4, 5 and 6 leaves a remainder 2 in each case?</div><div class="qtext l-hi sub">चार अंकों की सबसे छोटी संख्या कौन-सी है जिसे 3, 4, 5 और 6 से विभाजित करने पर प्रत्येक बार 2 शेष बचता है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1012</span><span class="l-hi sub">1012</span><div class="nt"><span class="l-en">Wrong: 1012 − 2 = 1010 is not divisible by 60.</span><span class="l-hi sub">गलत: 1012 − 2 = 1010, 60 से विभाज्य नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">1022</span><span class="l-hi sub">1022</span><div class="nt"><span class="l-en">Correct: 1022 − 2 = 1020 = 60 × 17.</span><span class="l-hi sub">सही: 1022 − 2 = 1020 = 60 × 17.</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1122</span><span class="l-hi sub">1122</span><div class="nt"><span class="l-en">Wrong: 1122 − 2 = 1120 is not divisible by 60.</span><span class="l-hi sub">गलत: 1122 − 2 = 1120, 60 से विभाज्य नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1222</span><span class="l-hi sub">1222</span><div class="nt"><span class="l-en">Wrong: 1222 − 2 = 1220 is not divisible by 60.</span><span class="l-hi sub">गलत: 1222 − 2 = 1220, 60 से विभाज्य नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">The number is a multiple of the LCM plus 2.
+LCM of 3, 4, 5 and 6 = 60.
+The least multiple of 60 that gives four digits: 60 × 17 = 1020.
+1020 + 2 = 1022.
+Check the one before it: 960 + 2 = 962 has only three digits.</div><div class="l-hi sub">संख्या लघुतम समापवर्त्य के गुणज से 2 अधिक होगी।
+3, 4, 5 और 6 का लघुतम समापवर्त्य = 60
+60 का चार अंकों वाला सबसे छोटा गुणज: 60 × 17 = 1020
+1020 + 2 = 1022.
+इससे पहले वाली संख्या 960 + 2 = 962 केवल तीन अंकों की है।</div></div></article><article class="aq" data-q="pyq-2020-csat-056" data-a="0"><div class="aq-h"><b>12.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">What is the remainder when 51 × 27 × 35 × 62 × 75 is divided by 100?</div><div class="qtext l-hi sub">जब 51 × 27 × 35 × 62 × 75 को 100 से विभाजित किया जाता है, तो शेषफल क्या है?</div><ol class="aopts"><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(a)</b> <span class="l-en">50</span><span class="l-hi sub">50</span><div class="nt"><span class="l-en">Correct: the product ends in 50.</span><span class="l-hi sub">सही: गुणनफल के अंतिम दो अंक 50 हैं।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">25</span><span class="l-hi sub">25</span><div class="nt"><span class="l-en">Wrong: the product is even because of 62, so it cannot end in 25.</span><span class="l-hi sub">गलत: 62 के कारण गुणनफल सम है, इसलिए अंत में 25 नहीं आ सकता।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">5</span><span class="l-hi sub">5</span><div class="nt"><span class="l-en">Wrong: the product is even, so it cannot end in 05.</span><span class="l-hi sub">गलत: गुणनफल सम है, इसलिए अंत में 05 नहीं आ सकता।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1</span><span class="l-hi sub">1</span><div class="nt"><span class="l-en">Wrong: the product is a multiple of 5, so it cannot end in 01.</span><span class="l-hi sub">गलत: गुणनफल 5 का गुणज है, इसलिए अंत में 01 नहीं आ सकता।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (a). Explanation</span><span class="l-hi inl">उत्तर (a)। व्याख्या</span></b><div class="l-en">Multiply step by step and keep only the last two digits.
+51 × 27 = 1377 → 77
+77 × 35 = 2695 → 95
+95 × 62 = 5890 → 90
+90 × 75 = 6750 → 50
+The remainder is 50.</div><div class="l-hi sub">एक-एक कर गुणा करें और केवल अंतिम दो अंक रखें।
+51 × 27 = 1377 → 77
+77 × 35 = 2695 → 95
+95 × 62 = 5890 → 90
+90 × 75 = 6750 → 50
+शेषफल 50 है।</div></div></article><article class="aq" data-q="pyq-2020-csat-077" data-a="3"><div class="aq-h"><b>13.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2020</span><span class="ya"></span></div><div class="qtext l-en">A digit n &gt; 3 is divisible by 3 but not divisible by 6. Which one of the following is divisible by 4?</div><div class="qtext l-hi sub">एक अंक n &gt; 3 भाज्य है 3 से लेकिन 6 से भाज्य नहीं है। निम्नलिखित में से कौन-सा एक 4 से भाज्य है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">2n</span><span class="l-hi sub">2n</span><div class="nt"><span class="l-en">Wrong: 2n = 18 is not divisible by 4.</span><span class="l-hi sub">गलत: 2n = 18, 4 से भाज्य नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">3n</span><span class="l-hi sub">3n</span><div class="nt"><span class="l-en">Wrong: 3n = 27 is not divisible by 4.</span><span class="l-hi sub">गलत: 3n = 27, 4 से भाज्य नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">2n + 4</span><span class="l-hi sub">2n + 4</span><div class="nt"><span class="l-en">Wrong: 2n + 4 = 22 is not divisible by 4.</span><span class="l-hi sub">गलत: 2n + 4 = 22, 4 से भाज्य नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">3n + 1</span><span class="l-hi sub">3n + 1</span><div class="nt"><span class="l-en">Correct: 3n + 1 = 28 is divisible by 4.</span><span class="l-hi sub">सही: 3n + 1 = 28, 4 से भाज्य है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">The digits above 3 that are divisible by 3 are 6 and 9. 6 is divisible by 6, so n = 9.
+3n + 1 = 27 + 1 = 28 = 4 × 7.</div><div class="l-hi sub">3 से बड़े और 3 से भाज्य अंक 6 और 9 हैं। 6 तो 6 से भाज्य है, इसलिए n = 9.
+3n + 1 = 27 + 1 = 28 = 4 × 7.</div></div></article><article class="aq" data-q="pyq-2021-csat-005" data-a="2"><div class="aq-h"><b>14.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2021</span><span class="ya"></span></div><div class="qtext l-en">If 3²⁰¹⁹ is divided by 10, then what is the remainder?</div><div class="qtext l-hi sub">यदि 3²⁰¹⁹ को 10 से विभाजित किया जाए, तो क्या शेष रहेगा?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1</span><span class="l-hi sub">1</span><div class="nt"><span class="l-en">Wrong: this is for powers that are multiples of 4.</span><span class="l-hi sub">गलत: यह तब होता है जब घात 4 की गुणज हो।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">3</span><span class="l-hi sub">3</span><div class="nt"><span class="l-en">Wrong: this is for powers that leave remainder 1 on division by 4.</span><span class="l-hi sub">गलत: यह तब होता है जब घात को 4 से भाग देने पर शेष 1 हो।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">7</span><span class="l-hi sub">7</span><div class="nt"><span class="l-en">Correct: 2019 leaves remainder 3, and 3³ ends in 7.</span><span class="l-hi sub">सही: 2019 को 4 से भाग देने पर शेष 3 है, और 3³ का अंतिम अंक 7 है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">9</span><span class="l-hi sub">9</span><div class="nt"><span class="l-en">Wrong: this is for powers that leave remainder 2 on division by 4.</span><span class="l-hi sub">गलत: यह तब होता है जब घात को 4 से भाग देने पर शेष 2 हो।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">The remainder on division by 10 is the last digit. Last digits of powers of 3 repeat in fours: 3, 9, 7, 1.
+2019 = 4 × 504 + 3, so 3²⁰¹⁹ ends like 3³ = 27, that is in 7.</div><div class="l-hi sub">10 से भाग देने पर शेष संख्या का अंतिम अंक होता है। 3 की घातों के अंतिम अंक चार-चार पर दोहराते हैं: 3, 9, 7, 1.
+2019 = 4 × 504 + 3, इसलिए 3²⁰¹⁹ का अंतिम अंक 3³ = 27 जैसा, यानी 7 है।</div></div></article><article class="aq" data-q="pyq-2021-csat-006" data-a="1"><div class="aq-h"><b>15.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2021</span><span class="ya"></span></div><div class="qtext l-en">The number 3798125P369 is divisible by 7. What is the value of the digit P?</div><div class="qtext l-hi sub">संख्या 3798125P369 अंक 7 से भाज्य है। अंक P का मान क्या है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1</span><span class="l-hi sub">1</span><div class="nt"><span class="l-en">Wrong: 1063 − 1 = 1062 is not a multiple of 7.</span><span class="l-hi sub">गलत: 1063 − 1 = 1062, यह 7 का गुणज नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">6</span><span class="l-hi sub">6</span><div class="nt"><span class="l-en">Correct: 1057 = 7 × 151.</span><span class="l-hi sub">सही: 1057 = 7 × 151.</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">7</span><span class="l-hi sub">7</span><div class="nt"><span class="l-en">Wrong: 1063 − 7 = 1056 is not a multiple of 7.</span><span class="l-hi sub">गलत: 1063 − 7 = 1056, यह 7 का गुणज नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">9</span><span class="l-hi sub">9</span><div class="nt"><span class="l-en">Wrong: 1063 − 9 = 1054 is not a multiple of 7. Tip: You can also try each option by long division; only four digits need checking.</span><span class="l-hi sub">गलत: 1063 − 9 = 1054, यह 7 का गुणज नहीं है। सुझाव: हर विकल्प रखकर सीधे भाग भी दे सकते हैं; केवल चार अंक जाँचने हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">Because 1001 is a multiple of 7, split the number into groups of three from the right: 37, 981, 25P and 369.
+Alternating sum: 369 − (250 + P) + 981 − 37 = 1063 − P.
+1063 leaves remainder 6 on division by 7, so P must be 6.
+Check: 1063 − 6 = 1057 = 7 × 151.</div><div class="l-hi sub">1001 संख्या 7 की गुणज है, इसलिए संख्या को दाएँ से तीन-तीन अंकों में बाँटें: 37, 981, 25P और 369.
+एकांतर योग: 369 − (250 + P) + 981 − 37 = 1063 − P.
+1063 को 7 से भाग देने पर शेष 6 है, इसलिए P = 6 होगा।
+जाँच: 1063 − 6 = 1057 = 7 × 151.</div></div></article><article class="aq" data-q="pyq-2021-csat-067" data-a="2"><div class="aq-h"><b>16.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2021</span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements:
+1. The sum of 5 consecutive integers can be 100.
+2. The product of three consecutive natural numbers can be equal to their sum.
+Which of the above statements is/are correct?</div><div class="qtext l-hi sub">निम्नलिखित कथनों पर विचार कीजिए:
+1. 5 क्रमागत पूर्णांकों का योगफल 100 हो सकता है।
+2. तीन क्रमागत धन-पूर्णांकों का गुणनफल उनके योगफल के बराबर हो सकता है।
+उपर्युक्त कथनों में से कौन-सा/कौन-से सही है/हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 only</span><span class="l-hi sub">केवल 1</span><div class="nt"><span class="l-en">Wrong: 1, 2, 3 proves the second statement.</span><span class="l-hi sub">गलत: 1, 2, 3 से दूसरा कथन सिद्ध होता है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 only</span><span class="l-hi sub">केवल 2</span><div class="nt"><span class="l-en">Wrong: 18 to 22 proves the first statement.</span><span class="l-hi sub">गलत: 18 से 22 तक के पूर्णांकों से पहला कथन सिद्ध होता है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">Both 1 and 2</span><span class="l-hi sub">1 और 2 दोनों</span><div class="nt"><span class="l-en">Correct: one example of each is enough, because both say &quot;can be&quot;.</span><span class="l-hi sub">सही: दोनों में &quot;हो सकता है&quot; लिखा है, इसलिए एक-एक उदाहरण काफ़ी है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">Neither 1 nor 2</span><span class="l-hi sub">न तो 1, न ही 2</span><div class="nt"><span class="l-en">Wrong: both statements hold.</span><span class="l-hi sub">गलत: दोनों कथन सही हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">Statement 1 is correct: five consecutive integers add up to 5 times the middle one. 100 ÷ 5 = 20, so 18 + 19 + 20 + 21 + 22 = 100.
+Statement 2 is correct: 1 × 2 × 3 = 6 and 1 + 2 + 3 = 6.</div><div class="l-hi sub">कथन 1 सही है: पाँच क्रमागत पूर्णांकों का योग बीच वाले का 5 गुना होता है। 100 ÷ 5 = 20, इसलिए 18 + 19 + 20 + 21 + 22 = 100.
+कथन 2 सही है: 1 × 2 × 3 = 6 और 1 + 2 + 3 = 6.</div></div></article><article class="aq" data-q="pyq-2022-csat-009" data-a="1"><div class="aq-h"><b>17.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2022</span><span class="ya"></span></div><div class="qtext l-en">Which number amongst 2⁴⁰, 3²¹, 4¹⁸ and 8¹² is the smallest?</div><div class="qtext l-hi sub">2⁴⁰, 3²¹, 4¹⁸ और 8¹² में से कौन-सी संख्या लघुतम है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">2⁴⁰</span><span class="l-hi sub">2⁴⁰</span><div class="nt"><span class="l-en">Wrong: 2⁴⁰ is the largest of the four.</span><span class="l-hi sub">गलत: 2⁴⁰ चारों में सबसे बड़ी है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">3²¹</span><span class="l-hi sub">3²¹</span><div class="nt"><span class="l-en">Correct: 2187³ is less than 4096³.</span><span class="l-hi sub">सही: 2187³, 4096³ से छोटा है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">4¹⁸</span><span class="l-hi sub">4¹⁸</span><div class="nt"><span class="l-en">Wrong: 4¹⁸ = 2³⁶, which is more than 3²¹.</span><span class="l-hi sub">गलत: 4¹⁸ = 2³⁶, जो 3²¹ से बड़ी है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">8¹²</span><span class="l-hi sub">8¹²</span><div class="nt"><span class="l-en">Wrong: 8¹² = 2³⁶, which is more than 3²¹.</span><span class="l-hi sub">गलत: 8¹² = 2³⁶, जो 3²¹ से बड़ी है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">4¹⁸ = 2³⁶ and 8¹² = 2³⁶, both smaller than 2⁴⁰. Now compare 3²¹ with 2³⁶ by taking out a cube.
+3²¹ = (3⁷)³ = 2187³ and 2³⁶ = (2¹²)³ = 4096³. So 3²¹ is the smallest.</div><div class="l-hi sub">4¹⁸ = 2³⁶ और 8¹² = 2³⁶, दोनों 2⁴⁰ से छोटी हैं। अब 3²¹ और 2³⁶ को घन के रूप में लिखकर तुलना करें।
+3²¹ = (3⁷)³ = 2187³ और 2³⁶ = (2¹²)³ = 4096³। इसलिए 3²¹ लघुतम है।</div></div></article><article class="aq" data-q="pyq-2022-csat-058" data-a="3"><div class="aq-h"><b>18.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2022</span><span class="ya"></span></div><div class="qtext l-en">What is the remainder when
+91 × 92 × 93 × 94 × 95 × 96 × 97 × 98 × 99
+is divided by 1261?</div><div class="qtext l-hi sub">91 × 92 × 93 × 94 × 95 × 96 × 97 × 98 × 99
+को 1261 से भाग देने पर शेषफल क्या होगा?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">3</span><span class="l-hi sub">3</span><div class="nt"><span class="l-en">Wrong: the product is an exact multiple of 1261.</span><span class="l-hi sub">गलत: गुणनफल 1261 का पूरा गुणज है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2</span><span class="l-hi sub">2</span><div class="nt"><span class="l-en">Wrong: the product is an exact multiple of 1261.</span><span class="l-hi sub">गलत: गुणनफल 1261 का पूरा गुणज है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1</span><span class="l-hi sub">1</span><div class="nt"><span class="l-en">Wrong: the product is an exact multiple of 1261.</span><span class="l-hi sub">गलत: गुणनफल 1261 का पूरा गुणज है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">0</span><span class="l-hi sub">0</span><div class="nt"><span class="l-en">Correct: both 13 and 97 are factors of the product.</span><span class="l-hi sub">सही: 13 और 97 दोनों गुणनफल के गुणनखंड हैं।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">1261 = 13 × 97. The product contains 97, and 91 = 13 × 7. So it is divisible by 1261 and the remainder is 0.</div><div class="l-hi sub">1261 = 13 × 97। गुणनफल में 97 है, और 91 = 13 × 7। इसलिए यह 1261 से विभाज्य है और शेषफल 0 है।</div></div></article><article class="aq" data-q="pyq-2022-csat-065" data-a="2"><div class="aq-h"><b>19.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2022</span><span class="ya"></span></div><div class="qtext l-en">What is the smallest number greater than 1000 that when divided by any one of the numbers 6, 9, 12, 15, 18 leaves a remainder of 3?</div><div class="qtext l-hi sub">1000 से बड़ी वह लघुतम संख्या कौन-सी है जिसे 6, 9, 12, 15, 18 में से किसी एक से भी विभाजित करें, तो शेषफल 3 बचे?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1063</span><span class="l-hi sub">1063</span><div class="nt"><span class="l-en">Wrong: 1063 − 3 = 1060 is not a multiple of 180.</span><span class="l-hi sub">गलत: 1063 − 3 = 1060, 180 का गुणज नहीं है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">1073</span><span class="l-hi sub">1073</span><div class="nt"><span class="l-en">Wrong: 1073 − 3 = 1070 is not a multiple of 180.</span><span class="l-hi sub">गलत: 1073 − 3 = 1070, 180 का गुणज नहीं है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(c)</b> <span class="l-en">1083</span><span class="l-hi sub">1083</span><div class="nt"><span class="l-en">Correct: 1083 = 180 × 6 + 3.</span><span class="l-hi sub">सही: 1083 = 180 × 6 + 3।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">1183</span><span class="l-hi sub">1183</span><div class="nt"><span class="l-en">Wrong: 1183 − 3 = 1180 is not a multiple of 180.</span><span class="l-hi sub">गलत: 1183 − 3 = 1180, 180 का गुणज नहीं है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (c). Explanation</span><span class="l-hi inl">उत्तर (c)। व्याख्या</span></b><div class="l-en">The LCM of 6, 9, 12, 15 and 18 is 180. The number is 3 more than a multiple of 180.
+The first such number above 1000 is 180 × 6 + 3 = 1083.</div><div class="l-hi sub">6, 9, 12, 15 और 18 का लघुतम समापवर्त्य 180 है। संख्या 180 के किसी गुणज से 3 अधिक होगी।
+1000 से ऊपर ऐसी पहली संख्या 180 × 6 + 3 = 1083 है।</div></div></article><article class="aq" data-q="pyq-2022-csat-067" data-a="3"><div class="aq-h"><b>20.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2022</span><span class="ya"></span></div><div class="qtext l-en">Consider the following statements in respect of two natural numbers p and q such that p is a prime number and q is a composite number:
+1. p × q can be an odd number.
+2. q / p can be a prime number.
+3. p + q can be a prime number.
+Which of the above statements are correct?</div><div class="qtext l-hi sub">दो धनपूर्ण संख्याओं p और q के बारे में, जो इस प्रकार हैं कि p अभाज्य और q भाज्य संख्या है, निम्नलिखित कथनों पर विचार कीजिए:
+1. p × q विषम संख्या हो सकती है।
+2. q / p अभाज्य संख्या हो सकती है।
+3. p + q अभाज्य संख्या हो सकती है।
+उपर्युक्त कथनों में से कौन-से सही हैं?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">1 and 2 only</span><span class="l-hi sub">केवल 1 और 2</span><div class="nt"><span class="l-en">Wrong: statement 3 is also correct.</span><span class="l-hi sub">गलत: कथन 3 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(b)</b> <span class="l-en">2 and 3 only</span><span class="l-hi sub">केवल 2 और 3</span><div class="nt"><span class="l-en">Wrong: statement 1 is also correct.</span><span class="l-hi sub">गलत: कथन 1 भी सही है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">1 and 3 only</span><span class="l-hi sub">केवल 1 और 3</span><div class="nt"><span class="l-en">Wrong: statement 2 is also correct.</span><span class="l-hi sub">गलत: कथन 2 भी सही है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(d)</b> <span class="l-en">1, 2 and 3</span><span class="l-hi sub">1, 2 और 3</span><div class="nt"><span class="l-en">Correct: an example works for each.</span><span class="l-hi sub">सही: हर एक के लिए उदाहरण मिल जाता है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (d). Explanation</span><span class="l-hi inl">उत्तर (d)। व्याख्या</span></b><div class="l-en">The statements say &quot;can be&quot;, so one example is enough for each.
+Statement 1 is correct: 3 × 9 = 27 is odd.
+Statement 2 is correct: 4 / 2 = 2 is prime.
+Statement 3 is correct: 2 + 9 = 11 is prime.</div><div class="l-hi sub">कथनों में &quot;हो सकती है&quot; लिखा है, इसलिए हर एक के लिए एक उदाहरण काफी है।
+कथन 1 सही है: 3 × 9 = 27 विषम है।
+कथन 2 सही है: 4 / 2 = 2 अभाज्य है।
+कथन 3 सही है: 2 + 9 = 11 अभाज्य है।</div></div></article><article class="aq" data-q="pyq-2022-csat-074" data-a="1"><div class="aq-h"><b>21.</b> <span class="tp"><span class="l-en">Number System</span><span class="l-hi sub">संख्या पद्धति</span> · UPSC 2022</span><span class="ya"></span></div><div class="qtext l-en">If 15 × 14 × 13 × … × 3 × 2 × 1 = 3ᵐ × n
+where m and n are positive integers, then what is the maximum value of m?</div><div class="qtext l-hi sub">यदि 15 × 14 × 13 × … × 3 × 2 × 1 = 3ᵐ × n
+जहाँ m और n धनात्मक पूर्णांक हैं, तो m का महत्तम मान क्या है?</div><ol class="aopts"><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(a)</b> <span class="l-en">7</span><span class="l-hi sub">7</span><div class="nt"><span class="l-en">Wrong: there are only six 3s in the product.</span><span class="l-hi sub">गलत: गुणनफल में 3 केवल छह बार आता है।</span></div></div></li><li class="ok"><span class="mk" aria-hidden="true">✓</span><div><b>(b)</b> <span class="l-en">6</span><span class="l-hi sub">6</span><div class="nt"><span class="l-en">Correct: 5 + 1 = 6.</span><span class="l-hi sub">सही: 5 + 1 = 6।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(c)</b> <span class="l-en">5</span><span class="l-hi sub">5</span><div class="nt"><span class="l-en">Wrong: this misses the second 3 in 9.</span><span class="l-hi sub">गलत: इसमें 9 का दूसरा 3 छूट गया है।</span></div></div></li><li class=""><span class="mk" aria-hidden="true">✗</span><div><b>(d)</b> <span class="l-en">4</span><span class="l-hi sub">4</span><div class="nt"><span class="l-en">Wrong: there are six 3s in the product.</span><span class="l-hi sub">गलत: गुणनफल में 3 छह बार आता है।</span></div></div></li></ol><div class="aex"><b><span class="l-en">Answer (b). Explanation</span><span class="l-hi inl">उत्तर (b)। व्याख्या</span></b><div class="l-en">Count the 3s in the product. The multiples of 3 up to 15 are 3, 6, 9, 12 and 15, which gives 5. The number 9 has one more 3.
+So the highest power is 5 + 1 = 6.</div><div class="l-hi sub">गुणनफल में 3 कितनी बार आता है, यह गिनें। 15 तक 3 के गुणज 3, 6, 9, 12 और 15 हैं, जिनसे 5 मिलते हैं। संख्या 9 में एक 3 और है।
+इसलिए अधिकतम घात 5 + 1 = 6 है।</div></div></article></main><script>(function(){var p=document.querySelector('[data-test]');if(!p)return;var id=p.getAttribute('data-test'),L='abcd',r=null;
+try{r=JSON.parse(localStorage.getItem('upsc-lastans:'+id))}catch(e){}
+if(r&&r.a){var c=0,w=0,k=0;document.querySelectorAll('.aq').forEach(function(q){if(q.getAttribute('data-a')==='-1')return;var a=+q.getAttribute('data-a'),a2=q.getAttribute('data-b'),y=r.a[q.getAttribute('data-q')],o=q.querySelectorAll('.aopts li'),b=q.querySelector('.ya');
+if(y==null){k++;b.innerHTML='<span class="l-en">Your answer: skipped</span><span class="l-hi inl">आपका उत्तर: छोड़ा</span>';b.className='ya sk';return;}
+o[y].classList.add('you');if(y===a||String(y)===a2){c++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): right</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): सही</span>';b.className='ya ok';}
+else{w++;b.innerHTML='<span class="l-en">Your answer ('+L[y]+'): wrong</span><span class="l-hi inl">आपका उत्तर ('+L[y]+'): ग़लत</span>';b.className='ya no';}});
+var d=new Date(r.d),el=document.getElementById('yours');el.innerHTML='<span class="l-en">Your last attempt on this device ('+d.toLocaleDateString()+'): '+c+' right, '+w+' wrong, '+k+' skipped.</span><span class="l-hi sub">इस डिवाइस पर आपका पिछला प्रयास ('+d.toLocaleDateString()+'): '+c+' सही, '+w+' ग़लत, '+k+' छोड़े।</span>';el.hidden=false;}
+if(/[?&]print=1/.test(location.search))setTimeout(function(){window.print()},600);})();</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="../app.html">Back them up, or use the site without internet</a>.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="../app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script></body></html>
