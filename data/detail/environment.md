@@ -380,7 +380,7 @@ Twelve questions, nearly all on **which park has what**: its State, river, anima
 | Project Elephant | 1992 | |
 | Project Snow Leopard | 2009 | |
 | Project Dolphin | 2020 | |
-| **Project Cheetah** | 2022 | From Namibia (8, 2022), South Africa (12, 2023) and Botswana (9, 2026); first move of a big hunter between continents; **66 cheetahs** in December 2026 |
+| **Project Cheetah** | 2022 | From Namibia (8, 2022), South Africa (12, 2023) and Botswana (9, 2026); first move of a big hunter between continents; **more than 60 cheetahs** in December 2026 |
 
 - **M-STrIPES**: software used by **tiger reserve** guards on patrol.
 - **Lions**: in 2013 the Supreme Court ordered some moved from Gir to **Kuno**, so that one disease could not kill all. It has not happened. Barda, in Gujarat, is being made their second home.

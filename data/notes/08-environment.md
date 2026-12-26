@@ -59,7 +59,7 @@ order: 8
 ## Climate change and India's commitments
 
 - Greenhouse gases: CO2 (largest contributor), methane (paddy, livestock; short-lived but potent), nitrous oxide (fertilisers), HFCs, SF6 (highest GWP). **Black carbon** is a short-lived particulate pollutant that darkens ice.
-- **India's updated NDC (2022)**: cut emissions intensity of GDP by 45% by 2030 from 2005 levels; 50% of installed power capacity from non-fossil sources by 2030 (reached in 2025); additional carbon sink of 2.5–3 billion tonnes CO2-equivalent. **Net zero by 2070** (announced at COP26, Glasgow).
+- **India's updated NDC (2022)**: cut emissions intensity of GDP by 45% by 2030 from 2005 levels; 50% of installed power capacity from non-fossil sources by 2030 (reached in 2025); additional carbon sink of 2.5–3 billion tonnes CO2-equivalent. **For 2035 (NDC of April 2026)**: 47% lower intensity, 60% non-fossil capacity, sink of 3.5–4 billion tonnes. **Net zero by 2070** (announced at COP26, Glasgow).
 - **India's pledge for 2031–35** (sent in April 2026): emissions intensity **47%** below 2005 by 2035; **60%** of power capacity from non-fossil sources; carbon sink of **3.5–4 billion tonnes** CO2-equivalent.
 - **NAPCC (2008)**, eight missions: Solar, Enhanced Energy Efficiency, Sustainable Habitat, Water, Himalayan Ecosystem, Green India, Sustainable Agriculture, Strategic Knowledge.
 - Other initiatives: **Mission LiFE** (idea at COP26, 2021; launched 2022), **Green Credit Programme** (2023, voluntary, ICFRE administrator), **Carbon Credit Trading Scheme** (2023), **International Solar Alliance** (launched 2015 with France; HQ Gurugram), **National Green Hydrogen Mission** (2023), **MISHTI** (mangroves), **Amrit Dharohar** (Ramsar sites), **Nagar Van Yojana** (urban forests).

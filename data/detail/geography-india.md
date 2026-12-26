@@ -848,6 +848,7 @@ Only one question in this chapter's area since 2017, on coal power plants. But t
 
 - **Odisha, Chhattisgarh and Jharkhand** mine the most. Output first crossed 1,000 million tonnes in 2024-25. Indian coal has **much ash and little sulphur**; steel plants import coking coal.
 - Fields: Jharia (best coking coal), Raniganj (oldest, 1774), Bokaro, Talcher, Korba, Singrauli, Singareni.
+- **Coal gasification** turns coal into **syngas** (carbon monoxide + hydrogen), used to make urea, methanol and synthetic gas. Goal: 100 million tonnes of coal by 2030. In May 2026 the Cabinet approved a ₹37,500 crore scheme for about 75 million tonnes.
 
 **Oil and gas**
 
