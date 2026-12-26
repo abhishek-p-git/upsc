@@ -31,7 +31,7 @@ subject: History
 - **The First World War** brought new taxes, price rises, forced recruitment and crop failures, creating discontent.
 - **Gandhi and satyagraha**: Gandhi returned from **South Africa** in **January 1915**; **satyagraha** stressed the power of truth and non-violent resistance.
   - **Champaran** (Bihar, **1917**): against the oppressive **indigo** plantation system;
-  - **Kheda** (Gujarat, **1917**): for peasants who could not pay revenue because of crop failure;
+  - **Kheda** (Gujarat, **1918**; this textbook prints 1917): for peasants who could not pay revenue because of crop failure;
   - **Ahmedabad** (**1918**): for cotton mill workers.
 - **The Rowlatt Act (1919)** allowed detention of political prisoners without trial; Gandhi called a nationwide hartal.
 - **Jallianwala Bagh**: on **13 April 1919** in **Amritsar**, **General Dyer** ordered troops to fire on a peaceful crowd, killing hundreds.
@@ -104,7 +104,7 @@ Sequence the movements and dates: Champaran 1917, Rowlatt Act and Jallianwala Ba
   - the **Deoband Seminary** (founded **1867**) published thousands of fatwas; Tulsidas's ***Ramcharitmanas*** was printed in Calcutta in **1810**.
 - **New readers and new voices**:
   - **women**: **Rashsundari Debi** wrote her autobiography ***Amar Jiban*** (**1876**); **Tarabai Shinde** and **Pandita Ramabai** wrote about upper-caste women's lives; **Begum Rokeya Sakhawat Hossain** criticised men for denying women education;
-  - **caste**: **Jyotiba Phule** wrote ***Gulamgiri*** (**1871**) about the injustices of caste; **E.V. Ramaswamy Naicker (Periyar)** in Madras;
+  - **caste**: **Jyotiba Phule** wrote ***Gulamgiri*** (**1873**; this textbook prints 1871) about the injustices of caste; **E.V. Ramaswamy Naicker (Periyar)** in Madras;
   - **workers**: **Kashibaba**, a Kanpur mill worker, wrote ***Chhote Aur Bade Ka Sawal*** (**1938**);
   - cheap books from **Battala** in Calcutta and printed images by **Raja Ravi Varma** reached many people.
 - **Censorship**: the **Vernacular Press Act (1878)**, modelled on the Irish Press Laws, gave the government power to censor Indian-language newspapers; **Bal Gangadhar Tilak** wrote in his ***Kesari*** about Punjab revolutionaries and was imprisoned in **1908**.

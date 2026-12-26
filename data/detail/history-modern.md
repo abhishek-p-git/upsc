@@ -147,7 +147,7 @@ Its aims were a large army at others' expense, safety from French influence and 
 **Doctrine of Lapse (Lord Dalhousie, 1848–56)**
 
 - If a dependent ruler died without a natural heir, an adopted son could not inherit the state without the Company's consent. The state "lapsed" to the Company.
-- Annexed this way: **Satara (1848)**, Jaitpur and Sambalpur (1849), Jhansi (1853) and Nagpur (1854).
+- Annexed this way: **Satara (1848)**, Jaitpur and Sambalpur (1849), Jhansi and Nagpur (1854). Both rulers died without a son in late 1853, so some books give 1853 for one or the other.
 - **Awadh (1856) was not a case of lapse.** Dalhousie annexed it on the ground of misgovernment.
 
 **Governors-General to remember**
@@ -442,7 +442,7 @@ In the nineteenth century Indians looked again at their own customs: sati, child
 - **Pandita Ramabai**: Arya Mahila Samaj; Sharada Sadan (1889) for widows.
 - **Gopal Baba Walangkar**: published ***Vital-Vidhvansak*** (1888), the first monthly written for untouchable readers.
 - **Arya Samaj (Bombay, 1875)**: Dayananda Saraswati; "Go back to the Vedas"; *Satyarth Prakash*; the shuddhi movement; DAV schools.
-- **Aligarh movement**: Syed Ahmad Khan; the college at Aligarh (1877) and the Scientific Society. **Deoband** (1866) taught traditional Islam and opposed British rule.
+- **Aligarh movement**: Syed Ahmad Khan; the school opened at Aligarh in 1875, which became the Muhammadan Anglo-Oriental College in 1877, and the Scientific Society. **Deoband** (1866) taught traditional Islam and opposed British rule.
 - **Singh Sabha** (1873) and later the Akali movement, which won the Sikh Gurdwaras Act, 1925.
 
 **Southern India**
