@@ -18,14 +18,14 @@ d= Wrong: not Strabo.
 Q: The systematic approach to geography, in which one phenomenon is studied across the world, was introduced by:
 a) Carl Ritter
 b) Richard Hartshorne
-c) Ellen Semple
-d) Alexander von Humboldt
-ANS: d
+c) Alexander von Humboldt
+d) Ellen Semple
+ANS: c
 EXP: Carl Ritter developed the regional approach.
 a= Wrong: Ritter developed the regional approach.
 b= Wrong: not Hartshorne.
-c= Wrong: not Semple.
-d= Correct.
+c= Correct.
+d= Wrong: not Semple.
 
 Q: The regional approach to geography, in which one region is studied in all its aspects, was developed by:
 a) Carl Ritter
@@ -88,19 +88,19 @@ c= Wrong: not this.
 d= Wrong: not this.
 
 Q: Consider the following statements:
-1. Humboldt and Ritter were both German geographers.
-2. Geography is an integrating discipline that draws on many other subjects.
+1. Humboldt and Ritter were both French geographers.
+2. Vidal de la Blache was a German geographer.
 Which of the statements given above is/are correct?
 a) 1 only
 b) 2 only
 c) Both 1 and 2
 d) Neither 1 nor 2
-ANS: c
-EXP: Both are correct.
-a= Wrong: statement 2 is also true.
-b= Wrong: statement 1 is also true.
-c= Correct: both.
-d= Wrong: both are true.
+ANS: d
+EXP: Humboldt and Ritter were German: Humboldt is linked with the systematic approach and Ritter with the regional approach. Vidal de la Blache was French.
+a= Wrong: statement 1 is false.
+b= Wrong: statement 2 is false.
+c= Wrong: both statements are false.
+d= Correct: both statements are false.
 
 T: Chapter 2: The Origin and Evolution of the Earth
 Q: The nebular hypothesis of the origin of the planets was put forward by:
@@ -530,19 +530,19 @@ c= Wrong: that is oxidation.
 d= Wrong: not this.
 
 Q: Consider the following statements about soil formation:
-1. Parent material, topography, climate, biological activity and time are its main factors.
+1. Topography is an active factor of soil formation, like climate.
 2. Climate is considered the most important active factor.
 Which of the statements given above is/are correct?
 a) 1 only
 b) 2 only
 c) Both 1 and 2
 d) Neither 1 nor 2
-ANS: c
-EXP: Both are correct.
-a= Wrong: statement 2 is also true.
-b= Wrong: statement 1 is also true.
-c= Correct: both.
-d= Wrong: both are true.
+ANS: b
+EXP: Climate and biological activity are the active factors. Parent material and topography are passive ones, and time decides how far the soil matures.
+a= Wrong: statement 1 is false.
+b= Correct: statement 2 is true and the other is false.
+c= Wrong: statement 1 is false.
+d= Wrong: statement 2 is true.
 
 T: Chapter 6: Landforms and their Evolution
 Q: In limestone caves, stalactites:
@@ -756,19 +756,19 @@ c= Correct.
 d= Wrong: too high.
 
 Q: Consider the following statements:
-1. The temperature at the tropopause is lower over the equator than over the poles.
+1. The temperature at the tropopause is higher over the equator than over the poles.
 2. Temperature in the mesosphere falls to about −100°C at 80 km.
 Which of the statements given above is/are correct?
 a) 1 only
 b) 2 only
 c) Both 1 and 2
 d) Neither 1 nor 2
-ANS: c
-EXP: The tropopause is about −80°C over the equator and −45°C over the poles.
-a= Wrong: statement 2 is also true.
-b= Wrong: statement 1 is also true.
-c= Correct: both.
-d= Wrong: both are true.
+ANS: b
+EXP: The tropopause is higher above the ground at the equator, so the air there has cooled more: about −80°C, against about −45°C over the poles.
+a= Wrong: statement 1 is false.
+b= Correct: statement 2 is true and the other is false.
+c= Wrong: statement 1 is false.
+d= Wrong: statement 2 is true.
 
 T: Chapter 8: Solar Radiation, Heat Balance and Temperature
 Q: The earth is farthest from the sun (aphelion) around:
@@ -880,19 +880,19 @@ c= Wrong: not this.
 d= Correct.
 
 Q: Consider the following statements:
-1. The earth receives energy from the sun as short waves.
-2. The atmosphere is heated mainly by long-wave terrestrial radiation from the earth.
+1. The earth receives energy from the sun mainly as long waves.
+2. The atmosphere is heated mainly by the sun's rays as they pass through it.
 Which of the statements given above is/are correct?
 a) 1 only
 b) 2 only
 c) Both 1 and 2
 d) Neither 1 nor 2
-ANS: c
-EXP: The atmosphere is largely transparent to incoming short waves.
-a= Wrong: statement 2 is also true.
-b= Wrong: statement 1 is also true.
-c= Correct: both.
-d= Wrong: both are true.
+ANS: d
+EXP: The sun's energy arrives as short waves, and the atmosphere lets most of them through. The warmed earth then sends out long waves, and these heat the atmosphere from below.
+a= Wrong: statement 1 is false.
+b= Wrong: statement 2 is false.
+c= Wrong: both statements are false.
+d= Correct: both statements are false.
 
 T: Chapter 9: Atmospheric Circulation and Weather Systems
 Q: The Coriolis force deflects winds in the northern hemisphere to the:
@@ -1309,18 +1309,18 @@ d= Wrong: far too wide for an average.
 Q: Consider the following statements about salinity:
 1. High evaporation increases salinity.
 2. The inflow of fresh water from rivers increases salinity.
-3. Winds and ocean currents affect the distribution of salinity.
+3. Salinity stays the same from the surface to the sea floor.
 How many of the above statements are correct?
 a) Only one
 b) Only two
 c) All three
 d) None
-ANS: b
-EXP: Statements 1 and 3 are correct; fresh water lowers salinity.
-a= Wrong: two are correct.
-b= Correct: 1 and 3.
-c= Wrong: statement 2 is false.
-d= Wrong: 1 and 3 are true.
+ANS: a
+EXP: Fresh river water lowers salinity. Below the surface there is a zone where salinity rises sharply with depth, called the halocline.
+a= Correct: only 1 is right.
+b= Wrong: 2 and 3 are wrong.
+c= Wrong: 2 and 3 are wrong.
+d= Wrong: 1 is right.
 
 T: Chapter 13: Movements of Ocean Water
 Q: Spring tides occur when:
@@ -1432,19 +1432,19 @@ c= Wrong: it flows past North America.
 d= Correct.
 
 Q: Consider the following statements about ocean currents:
-1. Warm currents usually flow along the east coasts of continents in low and middle latitudes.
+1. Warm currents usually flow along the west coasts of continents in low and middle latitudes.
 2. Ocean currents are affected by differences in water density.
 Which of the statements given above is/are correct?
 a) 1 only
 b) 2 only
 c) Both 1 and 2
 d) Neither 1 nor 2
-ANS: c
-EXP: Density depends on temperature and salinity.
-a= Wrong: statement 2 is also true.
-b= Wrong: statement 1 is also true.
-c= Correct: both.
-d= Wrong: both are true.
+ANS: b
+EXP: In these latitudes warm currents flow along the east coasts and cold currents along the west coasts. Water density depends on temperature and salinity.
+a= Wrong: statement 1 is false.
+b= Correct: statement 2 is true and the other is false.
+c= Wrong: statement 1 is false.
+d= Wrong: statement 2 is true.
 
 T: Chapter 14: Biodiversity and Conservation
 Q: Biodiversity is usually studied at which three levels?
