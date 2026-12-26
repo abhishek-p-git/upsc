@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-26 (New test: Government Schemes (CA Test 07))
+- Added [CA Test 07](current-affairs-questions/ca-07-government-schemes.html): 50 questions on old and new schemes, with the 2026 changes. Read the [schemes page](schemes.html) first. / [CA टेस्ट 07](current-affairs-questions/ca-07-government-schemes.html) जोड़ा: पुरानी और नई योजनाओं पर 50 प्रश्न, 2026 के बदलावों के साथ। पहले [योजनाओं वाला पृष्ठ](schemes.html) पढ़ें।
+
 ### 2026-12-26 (Government schemes page, and 2026 scheme changes)
 - New: [Government schemes](schemes.html), 142 schemes with ministry, year, benefit, who gets it, the usual trap and what changed in 2026, plus a quiz; the study plan now has one topic every Saturday. Corrected in the notes: the pension programme NSAP has a new name (PM Samajik Sahayata Yojana), Sagarmala 2.0, modified UDAN, biogas blending, the disability list / नया: [सरकारी योजनाएँ](schemes.html), 142 योजनाएँ: मंत्रालय, वर्ष, लाभ, किसे मिलता है, आम जाल और 2026 के बदलाव, साथ में क्विज़; अध्ययन योजना में अब हर शनिवार एक विषय। नोट्स में सुधार: पेंशन कार्यक्रम एनएसएपी का नया नाम (पीएम सामाजिक सहायता योजना), सागरमाला 2.0, संशोधित उड़ान, बायोगैस मिश्रण, दिव्यांगता सूची
 

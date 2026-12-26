@@ -1,6 +1,6 @@
 {
- "total": 8708,
- "hindi": 8708,
+ "total": 8758,
+ "hindi": 8758,
  "folders": [
   {
    "folder": "other-questions",
@@ -7678,6 +7678,51 @@
       ]
      ],
      "file": "current-affairs-questions/ca-05-environment-reports-culture.html"
+    },
+    {
+     "id": "ca-07-government-schemes",
+     "title": "CA Test 07: Government Schemes (old and new, up to December 2026)",
+     "title_hi": "करेंट अफेयर्स टेस्ट 07: सरकारी योजनाएँ (पुरानी और नई, दिसंबर 2026 तक)",
+     "desc": "50 questions on who runs a scheme, who gets it, what it gives and what changed in 2026. Read the schemes page first.",
+     "desc_hi": "50 प्रश्न: योजना कौन चलाता है, किसे मिलती है, क्या देती है और 2026 में क्या बदला। पहले योजनाओं वाला पृष्ठ पढ़ें।",
+     "n": 50,
+     "n_hi": 50,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Women, children and social justice",
+       9
+      ],
+      [
+       "Food and health schemes",
+       8
+      ],
+      [
+       "Jobs, business and industry",
+       8
+      ],
+      [
+       "Farming schemes",
+       7
+      ],
+      [
+       "Housing, villages and cities",
+       7
+      ],
+      [
+       "Education, transport and governance",
+       5
+      ],
+      [
+       "Energy and environment",
+       4
+      ],
+      [
+       "Money and pensions",
+       2
+      ]
+     ],
+     "file": "current-affairs-questions/ca-07-government-schemes.html"
     }
    ],
    "months": []

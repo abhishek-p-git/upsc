@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CA Test 07: Government Schemes (old and new, up to December 2026)</title><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#2348C9"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}.filters button.on .hi-in{color:inherit;opacity:.85}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+/* backup and offline page */
+.ap .row{margin:10px 0}.ap .tr{grid-template-columns:minmax(0,1fr) auto}.ap .tr .row{margin:0;flex-wrap:nowrap}.ap .tr.ok b{color:var(--ok)}
+.ap .pgbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:520px}.ap .pgbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+.ap [hidden]{display:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vh:focus+*{outline:3px solid var(--brand)}
+.msgb{padding:10px 14px;border-radius:var(--rs);background:var(--brand2);max-width:76ch}.msgb.ok{background:var(--okbg)}.msgb.bad{background:var(--badbg)}
+body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
+.ap .tl+p{margin-top:10px}@media (max-width:520px){.ap .tr .row{flex-direction:column;align-items:stretch;gap:6px}.ap .tr .btn{padding:8px 12px}}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html" class=on aria-current=page><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"ca-07-government-schemes","title":"CA Test 07: Government Schemes (old and new, up to December 2026)","title_hi":"करेंट अफेयर्स टेस्ट 07: सरकारी योजनाएँ (पुरानी और नई, दिसंबर 2026 तक)","desc":"50 questions on who runs a scheme, who gets it, what it gives and what changed in 2026. Read the schemes page first.","desc_hi":"50 प्रश्न: योजना कौन चलाता है, किसे मिलती है, क्या देती है और 2026 में क्या बदला। पहले योजनाओं वाला पृष्ठ पढ़ें।","subject":"Current Affairs","back":"index.html","home":"../index.html","minutes":60,"questions":[{"t":"Farming schemes","q":"A farmer family rents all the land that it tills and owns none. Which of the following can it use?\n1. PM-KISAN\n2. PM Fasal Bima Yojana\n3. Kisan Credit Card\nSelect the correct answer using the code given below:","o":["1 only","2 and 3 only","1 and 3 only","1, 2 and 3"],"a":1,"ex":"S1 incorrect: PM-KISAN is only for families who own farmland. A tenant without land in their own name is left out.\nS2 correct: tenants and sharecroppers may insure the notified crops.\nS3 correct: tenant farmers and sharecroppers may get the card.","w":["Wrong: 1 needs land of one's own.","Correct: insurance and the card are open to tenants.","Wrong: 1 needs land of one's own.","Wrong: 1 needs land of one's own."],"id":"ca-07-government-schemes-001","h":{"t":"खेती की योजनाएँ","q":"एक किसान परिवार सारी ज़मीन किराए पर लेकर जोतता है, अपनी ज़मीन उसके पास नहीं है। वह निम्नलिखित में से किनका लाभ ले सकता है?\n1. पीएम-किसान\n2. पीएम फ़सल बीमा योजना\n3. किसान क्रेडिट कार्ड\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:","o":["केवल 1","केवल 2 और 3","केवल 1 और 3","1, 2 और 3"],"ex":"S1 गलत: पीएम-किसान केवल उन परिवारों के लिए है जिनके पास अपनी खेती की ज़मीन है। जिस बटाईदार के नाम ज़मीन नहीं, वह बाहर है।\nS2 सही: किराएदार और बटाईदार किसान अधिसूचित फ़सलों का बीमा करा सकते हैं।\nS3 सही: किराएदार और बटाईदार किसानों को भी यह कार्ड मिल सकता है।","w":["गलत: 1 के लिए अपनी ज़मीन चाहिए।","सही: बीमा और कार्ड किराएदार किसानों के लिए खुले हैं।","गलत: 1 के लिए अपनी ज़मीन चाहिए।","गलत: 1 के लिए अपनी ज़मीन चाहिए।"]}},{"t":"Farming schemes","q":"Consider the following statements about the PM Fasal Bima Yojana:\n1. A farmer who has a crop loan must join it.\n2. The farmer pays a lower share of the sum insured for rabi food crops than for kharif food crops.\n3. From kharif 2026 a State may add cover for damage by wild animals.\nWhich of the statements given above are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":2,"ex":"S1 incorrect: since kharif 2020 the scheme is voluntary for all farmers, with or without a loan.\nS2 correct: the farmer pays 1.5% for rabi and 2% for kharif food crops. For commercial and horticultural crops it is 5%.\nS3 correct: a State may add this cover at its own cost.","w":["Wrong: 1 is wrong.","Wrong: 1 is wrong.","Correct: only 1 is wrong.","Wrong: 1 is wrong."],"id":"ca-07-government-schemes-002","h":{"t":"खेती की योजनाएँ","q":"पीएम फ़सल बीमा योजना के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. जिस किसान ने फ़सल ऋण लिया है, उसे इसमें शामिल होना ही होगा।\n2. ख़रीफ़ की खाद्य फ़सलों के मुक़ाबले रबी की खाद्य फ़सलों में किसान बीमित राशि का कम हिस्सा देता है।\n3. ख़रीफ़ 2026 से राज्य चाहे तो जंगली जानवरों से नुकसान का बीमा जोड़ सकता है।\nउपर्युक्त कथनों में से कौन-से सही हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"S1 गलत: ख़रीफ़ 2020 से यह योजना सभी किसानों के लिए स्वैच्छिक है, ऋण हो या न हो।\nS2 सही: किसान रबी में 1.5% और ख़रीफ़ की खाद्य फ़सलों में 2% देता है। वाणिज्यिक और बाग़वानी फ़सलों में यह 5% है।\nS3 सही: राज्य अपने ख़र्च पर यह बीमा जोड़ सकता है।","w":["गलत: 1 गलत है।","गलत: 1 गलत है।","सही: केवल 1 गलत है।","गलत: 1 गलत है।"]}},{"t":"Farming schemes","q":"Under the mission for self-reliance in pulses, NAFED and NCCF buy all that registered farmers offer of which pulses?","o":["Gram, moong and tur","Urad, moong and lobia","Moong, moth and gram","Tur, urad and masoor"],"a":3,"ex":"The promise to buy covers tur (arhar), urad and masoor for four years. India imports these three in large amounts. The aim is 350 lakh tonnes of pulses by 2030-31.","w":["Wrong: gram and moong are not covered.","Wrong: moong and lobia are not covered.","Wrong: none of these is covered.","Correct: these are the three."],"id":"ca-07-government-schemes-003","h":{"t":"खेती की योजनाएँ","q":"दालों में आत्मनिर्भरता के मिशन के तहत नैफ़ेड और एनसीसीएफ़ किन दालों की वह सारी उपज ख़रीदते हैं जो पंजीकृत किसान बेचना चाहें?","o":["चना, मूँग और अरहर","उड़द, मूँग और लोबिया","मूँग, मोठ और चना","अरहर, उड़द और मसूर"],"ex":"ख़रीद का वादा चार साल के लिए अरहर (तूर), उड़द और मसूर का है। भारत इन तीनों का बड़ी मात्रा में आयात करता है। लक्ष्य 2030-31 तक 350 लाख टन दाल का है।","w":["गलत: चना और मूँग इसमें नहीं हैं।","गलत: मूँग और लोबिया इसमें नहीं हैं।","गलत: इनमें से कोई शामिल नहीं है।","सही: यही तीन दालें हैं।"]}},{"t":"Farming schemes","q":"A women's self-help group wants a drone so that it can earn by spraying crops for others. Which ministry runs the scheme that would help it?","o":["Civil Aviation","Women and Child Development","Agriculture and Farmers Welfare","Skill Development and Entrepreneurship"],"a":2,"ex":"The Namo Drone Didi scheme (2023) pays 80% of the cost of a drone, up to ₹8 lakh, and trains the pilot. The help goes to the group, not to one woman. The Agriculture Ministry runs it.","w":["Wrong: this ministry makes the rules for flying drones.","Wrong: the group is of women, but the scheme is for farm services.","Correct: it runs Namo Drone Didi.","Wrong: the training is a part of the farm scheme."],"id":"ca-07-government-schemes-004","h":{"t":"खेती की योजनाएँ","q":"महिलाओं का एक स्वयं सहायता समूह ड्रोन चाहता है, ताकि दूसरों के खेतों में छिड़काव करके कमाई हो। इसमें मदद करने वाली योजना कौन-सा मंत्रालय चलाता है?","o":["नागर विमानन","महिला एवं बाल विकास","कृषि एवं किसान कल्याण","कौशल विकास और उद्यमशीलता"],"ex":"नमो ड्रोन दीदी योजना (2023) ड्रोन की लागत का 80%, अधिकतम ₹8 लाख देती है और पायलट को प्रशिक्षण भी। मदद समूह को मिलती है, किसी एक महिला को नहीं। इसे कृषि मंत्रालय चलाता है।","w":["गलत: यह मंत्रालय ड्रोन उड़ाने के नियम बनाता है।","गलत: समूह महिलाओं का है, पर योजना खेती की सेवा के लिए है।","सही: नमो ड्रोन दीदी यही चलाता है।","गलत: प्रशिक्षण इसी कृषि योजना का हिस्सा है।"]}},{"t":"Farming schemes","q":"Consider the following statements about the Agriculture Infrastructure Fund:\n1. It gives grants to farmers for building stores.\n2. The interest is cut by 3% on loans up to ₹2 crore.\n3. Its loan target was doubled to ₹2 lakh crore in 2026.\nHow many of the statements given above are correct?","o":["Only one","Only two","All three","None"],"a":1,"ex":"S1 incorrect: the money comes as a bank loan, not as a grant.\nS2 correct: the Centre also stands behind the loan through a credit guarantee.\nS3 correct: the target rose from ₹1 lakh crore in February 2026.","w":["Wrong: two are correct.","Correct: 2 and 3.","Wrong: 1 is wrong.","Wrong: two are correct."],"id":"ca-07-government-schemes-005","h":{"t":"खेती की योजनाएँ","q":"कृषि अवसंरचना कोष के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह किसानों को गोदाम बनाने के लिए अनुदान देता है।\n2. ₹2 करोड़ तक के ऋण पर ब्याज में 3% की छूट मिलती है।\n3. 2026 में इसका ऋण लक्ष्य दोगुना करके ₹2 लाख करोड़ किया गया।\nउपर्युक्त कथनों में से कितने सही हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई नहीं"],"ex":"S1 गलत: धन बैंक ऋण के रूप में मिलता है, अनुदान के रूप में नहीं।\nS2 सही: ऋण गारंटी के ज़रिए केंद्र ऋण के पीछे भी खड़ा रहता है।\nS3 सही: फ़रवरी 2026 में लक्ष्य ₹1 लाख करोड़ से बढ़ा।","w":["गलत: दो कथन सही हैं।","सही: 2 और 3।","गलत: 1 गलत है।","गलत: दो कथन सही हैं।"]}},{"t":"Farming schemes","q":"Consider the following pairs:\n1. PM Krishi Sinchayee Yojana : Jal Shakti Ministry\n2. PM-KUSUM : Agriculture Ministry\n3. PM Matsya Sampada Yojana : Ministry of Food Processing Industries\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":0,"ex":"Pair 1 correct: the Jal Shakti Ministry leads; the watershed part is with the Department of Land Resources.\nPair 2 incorrect: solar pumps and solar plants on farms are under the New and Renewable Energy Ministry.\nPair 3 incorrect: it is for fisheries, which have a ministry together with animal husbandry and dairying. PM Kisan Sampada is the food processing scheme.","w":["Correct: only pair 1.","Wrong: 2 and 3 are both wrong.","Wrong: 2 and 3 are wrong.","Wrong: pair 1 is right."],"id":"ca-07-government-schemes-006","h":{"t":"खेती की योजनाएँ","q":"निम्नलिखित युग्मों पर विचार कीजिए:\n1. पीएम कृषि सिंचाई योजना : जल शक्ति मंत्रालय\n2. पीएम-कुसुम : कृषि मंत्रालय\n3. पीएम मत्स्य संपदा योजना : खाद्य प्रसंस्करण उद्योग मंत्रालय\nउपर्युक्त युग्मों में से कितने सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई नहीं"],"ex":"युग्म 1 सही: नेतृत्व जल शक्ति मंत्रालय का है; जलग्रहण वाला भाग भूमि संसाधन विभाग के पास है।\nयुग्म 2 गलत: खेतों के सौर पंप और सौर संयंत्र नवीन एवं नवीकरणीय ऊर्जा मंत्रालय में हैं।\nयुग्म 3 गलत: यह मत्स्यपालन के लिए है, जिसका मंत्रालय पशुपालन और डेयरी के साथ है। खाद्य प्रसंस्करण की योजना पीएम किसान संपदा है।","w":["सही: केवल युग्म 1।","गलत: 2 और 3 दोनों गलत हैं।","गलत: 2 और 3 गलत हैं।","गलत: युग्म 1 सही है।"]}},{"t":"Farming schemes","q":"Consider the following statements:\nStatement I: The PM Dhan-Dhaanya Krishi Yojana gives a new cash payment to farmers in 100 districts.\nStatement II: It brings together existing schemes of several departments in districts where farming does poorly.\nWhich one of the following is correct in respect of the above statements?","o":["Both Statement I and Statement II are correct and Statement II explains Statement I","Both Statement I and Statement II are correct but Statement II does not explain Statement I","Statement I is correct but Statement II is not correct","Statement I is not correct but Statement II is correct"],"a":3,"ex":"Statement I is incorrect: there is no new cash payment.\nStatement II is correct: it joins 36 schemes of 11 departments for six years. The districts have low yields, few crops a year and little credit. The model is the Aspirational Districts Programme.","w":["Wrong: I is wrong.","Wrong: I is wrong.","Wrong: it is the other way round.","Correct: only II is right."],"id":"ca-07-government-schemes-007","h":{"t":"खेती की योजनाएँ","q":"निम्नलिखित कथनों पर विचार कीजिए:\nकथन I: पीएम धन-धान्य कृषि योजना 100 ज़िलों के किसानों को एक नया नक़द भुगतान देती है।\nकथन II: यह कमज़ोर खेती वाले ज़िलों में कई विभागों की मौजूदा योजनाओं को एक साथ लाती है।\nउपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?","o":["कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की व्याख्या करता है","कथन I और कथन II दोनों सही हैं, किन्तु कथन II, कथन I की व्याख्या नहीं करता है","कथन I सही है, किन्तु कथन II सही नहीं है","कथन I सही नहीं है, किन्तु कथन II सही है"],"ex":"कथन I गलत है: कोई नया नक़द भुगतान नहीं है।\nकथन II सही है: यह छह साल के लिए 11 विभागों की 36 योजनाओं को जोड़ती है। इन ज़िलों में उपज कम, साल में फ़सलें कम और ऋण कम है। नमूना आकांक्षी ज़िला कार्यक्रम है।","w":["गलत: I गलत है।","गलत: I गलत है।","गलत: बात उलटी है।","सही: केवल II सही है।"]}},{"t":"Food and health schemes","q":"Consider the following statements about free foodgrain in India:\n1. The National Food Security Act covers up to 75% of rural and 50% of urban people.\n2. An Antyodaya family gets 35 kg of grain a month.\n3. A migrant worker needs a new card to take grain in another State.\nWhich of the statements given above is/are correct?","o":["1 and 2 only","3 only","2 and 3 only","1, 2 and 3"],"a":0,"ex":"S1 correct: these are the upper limits in the Act of 2013.\nS2 correct: the 35 kg is for the family, whatever its size. Other covered people get 5 kg each.\nS3 incorrect: under One Nation One Ration Card the old card works in any State with Aadhaar.","w":["Correct: only 3 is wrong.","Wrong: 3 is wrong.","Wrong: 3 is wrong.","Wrong: 3 is wrong."],"id":"ca-07-government-schemes-008","h":{"t":"भोजन और स्वास्थ्य की योजनाएँ","q":"भारत में मुफ़्त अनाज के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. राष्ट्रीय खाद्य सुरक्षा अधिनियम में 75% तक ग्रामीण और 50% तक शहरी लोग आते हैं।\n2. अंत्योदय परिवार को महीने में 35 किलो अनाज मिलता है।\n3. दूसरे राज्य में अनाज लेने के लिए प्रवासी मज़दूर को नया कार्ड चाहिए।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?","o":["केवल 1 और 2","केवल 3","केवल 2 और 3","1, 2 और 3"],"ex":"S1 सही: 2013 के अधिनियम में यही ऊपरी सीमाएँ हैं।\nS2 सही: 35 किलो पूरे परिवार के लिए है, सदस्य कितने भी हों। बाकी लोगों को प्रति व्यक्ति 5 किलो मिलता है।\nS3 गलत: एक राष्ट्र एक राशन कार्ड में पुराना कार्ड आधार के साथ किसी भी राज्य में चलता है।","w":["सही: केवल 3 गलत है।","गलत: 3 गलत है।","गलत: 3 गलत है।","गलत: 3 गलत है।"]}},{"t":"Food and health schemes","q":"SARTHAK-PDS, approved in 2026, mainly does which of the following?","o":["It raises the monthly grain of each person.","It gives cash in place of grain.","It helps States to move grain, pay ration dealers and run the ration system by computer.","It buys pulses and millets for the ration shops."],"a":2,"ex":"The scheme has ₹25,530 crore up to March 2031. It merged two older schemes. The amount of grain a person gets comes from the food security law and did not change.","w":["Wrong: the amount of grain did not change.","Wrong: it is not a cash scheme.","Correct: it pays for running the system.","Wrong: buying food is not its work."],"id":"ca-07-government-schemes-009","h":{"t":"भोजन और स्वास्थ्य की योजनाएँ","q":"2026 में मंज़ूर सार्थक-पीडीएस मुख्य रूप से निम्नलिखित में से क्या करती है?","o":["हर व्यक्ति का मासिक अनाज बढ़ाती है।","अनाज की जगह नक़द देती है।","राज्यों को अनाज ढोने, राशन दुकानदारों को भुगतान करने और व्यवस्था कंप्यूटर से चलाने में मदद देती है।","राशन की दुकानों के लिए दालें और मोटे अनाज ख़रीदती है।"],"ex":"योजना में मार्च 2031 तक ₹25,530 करोड़ हैं। इसमें दो पुरानी योजनाएँ मिलाई गईं। किसी को कितना अनाज मिलेगा, यह खाद्य सुरक्षा क़ानून से तय होता है और वह नहीं बदला।","w":["गलत: अनाज की मात्रा नहीं बदली।","गलत: यह नक़द योजना नहीं है।","सही: यह व्यवस्था चलाने का ख़र्च देती है।","गलत: अनाज ख़रीदना इसका काम नहीं है।"]}},{"t":"Food and health schemes","q":"A retired bank manager aged 72 has a good pension. A fall leads to a hip operation in hospital. What is right about Ayushman Bharat PM-JAY in this case?","o":["It pays nothing, because the income is too high.","It covers the operation, because everyone aged 70 or more is included.","It pays only for visits to a doctor.","It covers the operation only if a child is a government employee."],"a":1,"ex":"Since October 2024 all people aged 70 or more are covered up to ₹5 lakh a year, whatever their income. PM-JAY pays for treatment in hospital, not for ordinary visits to a doctor.","w":["Wrong: there is no income limit from the age of 70.","Correct: age is the only test.","Wrong: it pays for hospital stays.","Wrong: there is no such rule."],"id":"ca-07-government-schemes-010","h":{"t":"भोजन और स्वास्थ्य की योजनाएँ","q":"72 वर्ष के एक सेवानिवृत्त बैंक प्रबंधक को अच्छी पेंशन मिलती है। गिरने के बाद अस्पताल में उनके कूल्हे का ऑपरेशन होता है। इस मामले में आयुष्मान भारत पीएम-जय के बारे में क्या सही है?","o":["यह कुछ नहीं देती, क्योंकि आय बहुत अधिक है।","ऑपरेशन इसमें आता है, क्योंकि 70 या अधिक आयु के सभी लोग शामिल हैं।","यह केवल डॉक्टर को दिखाने का ख़र्च देती है।","ऑपरेशन तभी इसमें आता है जब कोई संतान सरकारी कर्मचारी हो।"],"ex":"अक्टूबर 2024 से 70 या अधिक आयु के सभी लोगों को साल में ₹5 लाख तक का इलाज मिलता है, आय कितनी भी हो। पीएम-जय अस्पताल में भर्ती होकर इलाज का ख़र्च देती है, डॉक्टर को सामान्य रूप से दिखाने का नहीं।","w":["गलत: 70 वर्ष से आय की कोई सीमा नहीं है।","सही: केवल आयु देखी जाती है।","गलत: यह अस्पताल में भर्ती होने का ख़र्च देती है।","गलत: ऐसा कोई नियम नहीं है।"]}},{"t":"Food and health schemes","q":"Consider the following pairs:\n1. Janaushadhi Kendras : Department of Pharmaceuticals\n2. PM POSHAN (school meals) : Women and Child Development Ministry\n3. PM RAHAT (treatment after a road accident) : Road Transport and Highways Ministry\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":1,"ex":"Pair 1 correct: this department is in the Chemicals and Fertilizers Ministry.\nPair 2 incorrect: the Education Ministry runs school meals. Poshan 2.0 is with Women and Child Development.\nPair 3 correct: it works under the Motor Vehicles Act, not under a health law.","w":["Wrong: two are right.","Correct: 1 and 3.","Wrong: 2 is wrong.","Wrong: two are right."],"id":"ca-07-government-schemes-011","h":{"t":"भोजन और स्वास्थ्य की योजनाएँ","q":"निम्नलिखित युग्मों पर विचार कीजिए:\n1. जनऔषधि केंद्र : औषध विभाग\n2. पीएम पोषण (स्कूल का भोजन) : महिला एवं बाल विकास मंत्रालय\n3. पीएम राहत (सड़क दुर्घटना के बाद इलाज) : सड़क परिवहन एवं राजमार्ग मंत्रालय\nउपर्युक्त युग्मों में से कितने सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई नहीं"],"ex":"युग्म 1 सही: यह विभाग रसायन एवं उर्वरक मंत्रालय में है।\nयुग्म 2 गलत: स्कूल का भोजन शिक्षा मंत्रालय चलाता है। पोषण 2.0 महिला एवं बाल विकास मंत्रालय के पास है।\nयुग्म 3 सही: यह मोटर वाहन अधिनियम के तहत चलती है, किसी स्वास्थ्य क़ानून के तहत नहीं।","w":["गलत: दो सही हैं।","सही: 1 और 3।","गलत: 2 गलत है।","गलत: दो सही हैं।"]}},{"t":"Food and health schemes","q":"PM RAHAT, launched in February 2026, gives which of the following?","o":["₹2 lakh to the family of anyone who dies in a road accident","Free ambulances to all district hospitals","Repair of black spots on national highways","Treatment without cash up to ₹1.5 lakh for seven days after a road accident"],"a":3,"ex":"Anyone hurt by a motor vehicle on any kind of road is covered. The number to call is 112. The legal base is Section 162 of the Motor Vehicles Act.","w":["Wrong: it pays for treatment, not for death.","Wrong: it is not a scheme for ambulances.","Wrong: black spots are repaired under other road safety work.","Correct: up to ₹1.5 lakh for seven days."],"id":"ca-07-government-schemes-012","h":{"t":"भोजन और स्वास्थ्य की योजनाएँ","q":"फ़रवरी 2026 में शुरू हुई पीएम राहत निम्नलिखित में से क्या देती है?","o":["सड़क दुर्घटना में मरने वाले हर व्यक्ति के परिवार को ₹2 लाख","सभी ज़िला अस्पतालों को मुफ़्त एम्बुलेंस","राष्ट्रीय राजमार्गों के ख़तरनाक मोड़ों की मरम्मत","सड़क दुर्घटना के बाद सात दिन तक ₹1.5 लाख तक का बिना नक़द इलाज"],"ex":"किसी भी सड़क पर मोटर वाहन से घायल हर व्यक्ति इसमें आता है। फ़ोन नंबर 112 है। क़ानूनी आधार मोटर वाहन अधिनियम की धारा 162 है।","w":["गलत: यह इलाज का ख़र्च देती है, मृत्यु पर नहीं।","गलत: यह एम्बुलेंस की योजना नहीं है।","गलत: ऐसे मोड़ों की मरम्मत सड़क सुरक्षा के दूसरे कामों में होती है।","सही: सात दिन तक ₹1.5 लाख तक।"]}},{"t":"Food and health schemes","q":"Consider the following statements about an ABHA number:\n1. It gives health insurance of ₹5 lakh a year.\n2. Every Indian must have one.\n3. Records can be shared only if the person agrees.\nHow many of the statements given above are correct?","o":["Only one","Only two","All three","None"],"a":0,"ex":"S1 incorrect: insurance comes from PM-JAY. ABHA is a 14-digit number that links health records.\nS2 incorrect: it is voluntary.\nS3 correct: consent is the base of the Ayushman Bharat Digital Mission.","w":["Correct: only 3.","Wrong: 1 and 2 are both wrong.","Wrong: 1 and 2 are wrong.","Wrong: 3 is right."],"id":"ca-07-government-schemes-013","h":{"t":"भोजन और स्वास्थ्य की योजनाएँ","q":"आभा (ABHA) नंबर के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. इससे साल में ₹5 लाख का स्वास्थ्य बीमा मिलता है।\n2. यह हर भारतीय के लिए अनिवार्य है।\n3. रिकॉर्ड तभी साझा हो सकते हैं जब व्यक्ति सहमति दे।\nउपर्युक्त कथनों में से कितने सही हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई नहीं"],"ex":"S1 गलत: बीमा पीएम-जय से मिलता है। आभा 14 अंकों का नंबर है जो स्वास्थ्य रिकॉर्ड जोड़ता है।\nS2 गलत: यह स्वैच्छिक है।\nS3 सही: आयुष्मान भारत डिजिटल मिशन का आधार ही सहमति है।","w":["सही: केवल 3।","गलत: 1 और 2 दोनों गलत हैं।","गलत: 1 और 2 गलत हैं।","गलत: 3 सही है।"]}},{"t":"Food and health schemes","q":"A company wants to give monthly food baskets to people under treatment for tuberculosis. As what would it register?","o":["Ni-kshay Mitra","ASHA","Poshan Sakhi","Rashtriya Vayoshri"],"a":0,"ex":"Under the PM TB Mukt Bharat Abhiyaan (2022) people, companies and groups may become Ni-kshay Mitras and adopt patients. Ni-kshay Poshan Yojana is different: there the Government itself sends ₹1,000 a month.","w":["Correct: this is the name for donors.","Wrong: ASHA is a village health worker.","Wrong: this is not the donors' name.","Wrong: this scheme gives free aids to old people."],"id":"ca-07-government-schemes-014","h":{"t":"भोजन और स्वास्थ्य की योजनाएँ","q":"एक कंपनी टीबी का इलाज करा रहे लोगों को हर महीने भोजन की टोकरी देना चाहती है। वह किस रूप में पंजीकरण कराएगी?","o":["नि-क्षय मित्र","आशा","पोषण सखी","राष्ट्रीय वयोश्री"],"ex":"पीएम टीबी मुक्त भारत अभियान (2022) में लोग, कंपनियाँ और समूह नि-क्षय मित्र बनकर मरीज़ों को अपना सकते हैं। नि-क्षय पोषण योजना अलग है: उसमें सरकार ख़ुद महीने में ₹1,000 भेजती है।","w":["सही: दान देने वालों का यही नाम है।","गलत: आशा गाँव की स्वास्थ्य कार्यकर्ता होती हैं।","गलत: दान देने वालों का यह नाम नहीं है।","गलत: यह योजना बुज़ुर्गों को मुफ़्त सहायक उपकरण देती है।"]}},{"t":"Food and health schemes","q":"Consider the following statements about the Jal Jeevan Mission:\n1. Its aim is at least 55 litres of water a person a day through a tap at home.\n2. It covers cities as well as villages.\n3. In 2026 it was extended to December 2028.\nWhich of the statements given above are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":1,"ex":"S1 correct: schools and anganwadis are also covered.\nS2 incorrect: this mission is for rural homes. Tap water in towns comes under AMRUT 2.0.\nS3 correct: JJM 2.0 also raised the outlay to ₹8.69 lakh crore.","w":["Wrong: 2 is wrong.","Correct: only 2 is wrong.","Wrong: 2 is wrong.","Wrong: 2 is wrong."],"id":"ca-07-government-schemes-015","h":{"t":"भोजन और स्वास्थ्य की योजनाएँ","q":"जल जीवन मिशन के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसका लक्ष्य घर के नल से प्रति व्यक्ति रोज़ कम से कम 55 लीटर पानी है।\n2. इसमें गाँवों के साथ शहर भी आते हैं।\n3. 2026 में इसे दिसंबर 2028 तक बढ़ाया गया।\nउपर्युक्त कथनों में से कौन-से सही हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"S1 सही: स्कूल और आँगनवाड़ी भी इसमें आते हैं।\nS2 गलत: यह मिशन ग्रामीण घरों के लिए है। शहरों में नल का पानी अमृत 2.0 में आता है।\nS3 सही: जेजेएम 2.0 में राशि भी बढ़कर ₹8.69 लाख करोड़ हुई।","w":["गलत: 2 गलत है।","सही: केवल 2 गलत है।","गलत: 2 गलत है।","गलत: 2 गलत है।"]}},{"t":"Women, children and social justice","q":"Mission Shakti has two parts. Which of the following belong to its safety part, Sambal?\n1. One Stop Centres\n2. PM Matru Vandana Yojana\n3. Women's helpline 181\n4. Hostels for working women\nSelect the correct answer using the code given below:","o":["1 and 2 only","1 and 3 only","2 and 4 only","1, 3 and 4 only"],"a":1,"ex":"Sambal is about safety: One Stop Centres, helpline 181, Beti Bachao Beti Padhao and Nari Adalat. Samarthya is about support: maternity money, creches, working women's hostels and Shakti Sadan.","w":["Wrong: 2 is in Samarthya.","Correct: both are for safety.","Wrong: both are in Samarthya.","Wrong: 4 is in Samarthya."],"id":"ca-07-government-schemes-016","h":{"t":"महिलाएँ, बच्चे और सामाजिक न्याय","q":"मिशन शक्ति के दो भाग हैं। निम्नलिखित में से कौन-से इसके सुरक्षा वाले भाग \"संबल\" में आते हैं?\n1. वन स्टॉप सेंटर\n2. पीएम मातृ वंदना योजना\n3. महिला हेल्पलाइन 181\n4. कामकाजी महिलाओं के छात्रावास\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 4","केवल 1, 3 और 4"],"ex":"संबल सुरक्षा के लिए है: वन स्टॉप सेंटर, हेल्पलाइन 181, बेटी बचाओ बेटी पढ़ाओ और नारी अदालत। सामर्थ्य सहारे के लिए है: मातृत्व राशि, शिशु गृह, कामकाजी महिला छात्रावास और शक्ति सदन।","w":["गलत: 2 सामर्थ्य में है।","सही: दोनों सुरक्षा के लिए हैं।","गलत: दोनों सामर्थ्य में हैं।","गलत: 4 सामर्थ्य में है।"]}},{"t":"Women, children and social justice","q":"A woman's first child is a boy. Her second child is a girl. What does the PM Matru Vandana Yojana give for the second child?","o":["Nothing, because it covers only the first child","₹5,000, the same as for the first child","₹6,000, because the second child is a girl","₹10,000, because there are two children"],"a":2,"ex":"The scheme gives ₹5,000 for the first child. For the second child it gives ₹6,000, and only if it is a girl. The aim is to protect the girl child.","w":["Wrong: a second child who is a girl is covered.","Wrong: the amount is higher for her.","Correct: ₹6,000 for a second child who is a girl.","Wrong: there is no such amount."],"id":"ca-07-government-schemes-017","h":{"t":"महिलाएँ, बच्चे और सामाजिक न्याय","q":"एक महिला का पहला बच्चा लड़का है और दूसरा बच्चा लड़की है। दूसरे बच्चे के लिए पीएम मातृ वंदना योजना क्या देती है?","o":["कुछ नहीं, क्योंकि इसमें केवल पहला बच्चा आता है","₹5,000, पहले बच्चे जितना ही","₹6,000, क्योंकि दूसरा बच्चा लड़की है","₹10,000, क्योंकि बच्चे दो हैं"],"ex":"योजना पहले बच्चे पर ₹5,000 देती है। दूसरे बच्चे पर ₹6,000 तभी मिलते हैं जब वह लड़की हो। उद्देश्य बालिकाओं की रक्षा है।","w":["गलत: दूसरा बच्चा लड़की हो तो वह शामिल है।","गलत: उसके लिए राशि अधिक है।","सही: दूसरी संतान लड़की हो तो ₹6,000।","गलत: ऐसी कोई राशि नहीं है।"]}},{"t":"Women, children and social justice","q":"Consider the following statements about the Sukanya Samriddhi account:\n1. It can be opened for a girl below the age of 10.\n2. The family must pay in for all 21 years.\n3. It ends on the day the girl turns 21.\nWhich of the statements given above is/are correct?","o":["1 only","1 and 2 only","2 and 3 only","1, 2 and 3"],"a":0,"ex":"S1 correct: normally a family may open two accounts, one for each girl.\nS2 incorrect: the family pays in for 15 years.\nS3 incorrect: the account ends 21 years after it was opened, whatever the age of the girl.","w":["Correct: only 1.","Wrong: 2 is wrong.","Wrong: 2 and 3 are wrong.","Wrong: 2 and 3 are wrong."],"id":"ca-07-government-schemes-018","h":{"t":"महिलाएँ, बच्चे और सामाजिक न्याय","q":"सुकन्या समृद्धि खाते के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे 10 वर्ष से कम आयु की लड़की के लिए खोला जा सकता है।\n2. परिवार को पूरे 21 साल पैसा जमा करना होता है।\n3. जिस दिन लड़की 21 वर्ष की होती है, उसी दिन खाता पूरा हो जाता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?","o":["केवल 1","केवल 1 और 2","केवल 2 और 3","1, 2 और 3"],"ex":"S1 सही: आम तौर पर एक परिवार दो खाते खोल सकता है, हर लड़की का एक।\nS2 गलत: परिवार 15 साल तक जमा करता है।\nS3 गलत: खाता खुलने के 21 साल बाद पूरा होता है, लड़की की आयु कुछ भी हो।","w":["सही: केवल 1।","गलत: 2 गलत है।","गलत: 2 और 3 गलत हैं।","गलत: 2 और 3 गलत हैं।"]}},{"t":"Women, children and social justice","q":"Who is a \"Lakhpati Didi\"?","o":["A woman who has ₹1 lakh in a Jan Dhan account","A member of a self-help group whose household earns ₹1 lakh or more a year","A woman who got a grant of ₹1 lakh from the Centre","A woman who heads a village council with a budget of ₹1 lakh or more"],"a":1,"ex":"The idea belongs to DAY-NRLM of the Rural Development Ministry. It counts yearly income, not savings and not a grant. In 2026 the target was doubled to 6 crore women by March 2029.","w":["Wrong: savings are not counted.","Correct: the household's yearly income is counted.","Wrong: there is no such grant.","Wrong: it has nothing to do with panchayats."],"id":"ca-07-government-schemes-019","h":{"t":"महिलाएँ, बच्चे और सामाजिक न्याय","q":"\"लखपति दीदी\" कौन है?","o":["वह महिला जिसके जन धन खाते में ₹1 लाख हैं","स्वयं सहायता समूह की वह सदस्य जिसके परिवार की सालाना आय ₹1 लाख या अधिक है","वह महिला जिसे केंद्र से ₹1 लाख का अनुदान मिला","₹1 लाख या अधिक बजट वाली ग्राम परिषद की महिला मुखिया"],"ex":"यह विचार ग्रामीण विकास मंत्रालय के डीएवाई-एनआरएलएम का है। इसमें सालाना आय गिनी जाती है, बचत या अनुदान नहीं। 2026 में लक्ष्य दोगुना होकर मार्च 2029 तक 6 करोड़ महिलाओं का हुआ।","w":["गलत: बचत नहीं गिनी जाती।","सही: परिवार की सालाना आय गिनी जाती है।","गलत: ऐसा कोई अनुदान नहीं है।","गलत: इसका पंचायतों से संबंध नहीं है।"]}},{"t":"Women, children and social justice","q":"In October 2026 the National Social Assistance Programme got the new name PM Samajik Sahayata Yojana. Consider the following statements about it:\n1. The Social Justice Ministry runs it.\n2. The disability pension now starts at 40% disability in place of 80%.\n3. Its base in the Constitution is Article 41.\nWhich of the statements given above are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":2,"ex":"S1 incorrect: the Rural Development Ministry runs it, as it did before.\nS2 correct: many more persons with disabilities can now get the pension.\nS3 correct: Article 41, a Directive Principle, asks the State to help people in old age, sickness and disability.","w":["Wrong: 1 is wrong.","Wrong: 1 is wrong.","Correct: only 1 is wrong.","Wrong: 1 is wrong."],"id":"ca-07-government-schemes-020","h":{"t":"महिलाएँ, बच्चे और सामाजिक न्याय","q":"अक्टूबर 2026 में राष्ट्रीय सामाजिक सहायता कार्यक्रम का नया नाम पीएम सामाजिक सहायता योजना हुआ। इसके बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे सामाजिक न्याय मंत्रालय चलाता है।\n2. दिव्यांग पेंशन अब 80% की जगह 40% दिव्यांगता से मिलती है।\n3. संविधान में इसका आधार अनुच्छेद 41 है।\nउपर्युक्त कथनों में से कौन-से सही हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"S1 गलत: इसे पहले की तरह ग्रामीण विकास मंत्रालय चलाता है।\nS2 सही: अब कहीं अधिक दिव्यांगजनों को पेंशन मिल सकती है।\nS3 सही: अनुच्छेद 41 नीति निदेशक तत्व है। यह राज्य से बुढ़ापे, बीमारी और दिव्यांगता में मदद करने को कहता है।","w":["गलत: 1 गलत है।","गलत: 1 गलत है।","सही: केवल 1 गलत है।","गलत: 1 गलत है।"]}},{"t":"Women, children and social justice","q":"Consider the following pairs:\n1. PM-JANMAN : Particularly Vulnerable Tribal Groups\n2. Dharti Aaba Abhiyan : villages where tribal people are the majority\n3. SEED : denotified and nomadic communities\n4. PM-YASASVI : Scheduled Caste students\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","Only three","All four"],"a":2,"ex":"Pair 1 correct: there are 75 such groups.\nPair 2 correct: it covers about 63,800 villages. \"Dharti Aaba\" is Birsa Munda.\nPair 3 correct: it gives coaching, health cover, livelihood help and money for a house.\nPair 4 incorrect: it is for Other Backward Classes, Economically Backward Classes and denotified tribes. Scheduled Castes have their own scholarships.","w":["Wrong: three are right.","Wrong: three are right.","Correct: only pair 4 is wrong.","Wrong: pair 4 is wrong."],"id":"ca-07-government-schemes-021","h":{"t":"महिलाएँ, बच्चे और सामाजिक न्याय","q":"निम्नलिखित युग्मों पर विचार कीजिए:\n1. पीएम-जनमन : विशेष रूप से कमज़ोर जनजातीय समूह\n2. धरती आबा अभियान : वे गाँव जहाँ जनजातीय लोग बहुमत में हैं\n3. सीड : विमुक्त और घुमंतू समुदाय\n4. पीएम-यशस्वी : अनुसूचित जाति के विद्यार्थी\nउपर्युक्त युग्मों में से कितने सही सुमेलित हैं?","o":["केवल एक","केवल दो","केवल तीन","सभी चार"],"ex":"युग्म 1 सही: ऐसे 75 समूह हैं।\nयुग्म 2 सही: इसमें क़रीब 63,800 गाँव हैं। \"धरती आबा\" यानी बिरसा मुंडा।\nयुग्म 3 सही: यह कोचिंग, स्वास्थ्य बीमा, आजीविका में मदद और घर के लिए धन देती है।\nयुग्म 4 गलत: यह अन्य पिछड़े वर्गों, आर्थिक रूप से पिछड़े वर्गों और विमुक्त जनजातियों के लिए है। अनुसूचित जातियों की अपनी छात्रवृत्तियाँ हैं।","w":["गलत: तीन सही हैं।","गलत: तीन सही हैं।","सही: केवल युग्म 4 गलत है।","गलत: युग्म 4 गलत है।"]}},{"t":"Women, children and social justice","q":"Which ministry runs the Eklavya Model Residential Schools?","o":["Education","Social Justice and Empowerment","Rural Development","Tribal Affairs"],"a":3,"ex":"These free boarding schools teach Scheduled Tribe children from Class 6 to 12. Jawahar Navodaya Vidyalayas are under the Education Ministry.","w":["Wrong: this ministry runs the Navodaya schools.","Wrong: this ministry works for Scheduled Castes, among others.","Wrong: it runs no such schools.","Correct: they are under Tribal Affairs."],"id":"ca-07-government-schemes-022","h":{"t":"महिलाएँ, बच्चे और सामाजिक न्याय","q":"एकलव्य आदर्श आवासीय विद्यालय कौन-सा मंत्रालय चलाता है?","o":["शिक्षा","सामाजिक न्याय और अधिकारिता","ग्रामीण विकास","जनजातीय कार्य"],"ex":"इन मुफ़्त आवासीय विद्यालयों में अनुसूचित जनजाति के बच्चे कक्षा 6 से 12 तक पढ़ते हैं। जवाहर नवोदय विद्यालय शिक्षा मंत्रालय में हैं।","w":["गलत: यह मंत्रालय नवोदय विद्यालय चलाता है।","गलत: यह मंत्रालय अनुसूचित जातियों आदि के लिए काम करता है।","गलत: यह ऐसे विद्यालय नहीं चलाता।","सही: ये जनजातीय कार्य मंत्रालय में हैं।"]}},{"t":"Women, children and social justice","q":"Consider the following statements:\nStatement I: The scheme SMILE has one part for transgender persons and one for people who live by begging.\nStatement II: The scheme NAMASTE is for sewer and septic tank workers.\nWhich one of the following is correct in respect of the above statements?","o":["Both Statement I and Statement II are correct and Statement II explains Statement I","Both Statement I and Statement II are correct but Statement II does not explain Statement I","Statement I is correct but Statement II is not correct","Statement I is not correct but Statement II is correct"],"a":1,"ex":"Statement I is correct: both parts are under the Social Justice Ministry.\nStatement II is correct: it gives safety gear, health cover and training. Waste pickers were added later.\nThe two are separate schemes, so one does not explain the other.","w":["Wrong: II is about another scheme.","Correct: both are right, but not linked.","Wrong: II is right too.","Wrong: I is right too."],"id":"ca-07-government-schemes-023","h":{"t":"महिलाएँ, बच्चे और सामाजिक न्याय","q":"निम्नलिखित कथनों पर विचार कीजिए:\nकथन I: स्माइल योजना का एक भाग ट्रांसजेंडर व्यक्तियों के लिए और एक भाग भीख माँगकर जीने वालों के लिए है।\nकथन II: नमस्ते योजना सीवर और सेप्टिक टैंक के कर्मियों के लिए है।\nउपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?","o":["कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की व्याख्या करता है","कथन I और कथन II दोनों सही हैं, किन्तु कथन II, कथन I की व्याख्या नहीं करता है","कथन I सही है, किन्तु कथन II सही नहीं है","कथन I सही नहीं है, किन्तु कथन II सही है"],"ex":"कथन I सही है: दोनों भाग सामाजिक न्याय मंत्रालय में हैं।\nकथन II सही है: यह सुरक्षा उपकरण, स्वास्थ्य बीमा और प्रशिक्षण देती है। कचरा बीनने वाले बाद में जोड़े गए।\nदोनों अलग योजनाएँ हैं, इसलिए एक दूसरे की व्याख्या नहीं करती।","w":["गलत: II दूसरी योजना के बारे में है।","सही: दोनों सही हैं, पर जुड़े नहीं हैं।","गलत: II भी सही है।","गलत: I भी सही है।"]}},{"t":"Women, children and social justice","q":"An old couple needs free hearing machines and a helpline number for advice. Which umbrella scheme covers both?","o":["Atal Vayo Abhyuday Yojana","Atal Pension Yojana","PM Samajik Sahayata Yojana","Sugamya Bharat Abhiyan"],"a":0,"ex":"This umbrella scheme of the Social Justice Ministry has Rashtriya Vayoshri Yojana (free aids) and Elderline 14567. The old-age pension for poor people is separate and is under Rural Development.","w":["Correct: it covers aids and the helpline.","Wrong: this is a pension that people save for.","Wrong: this pays pensions to poor families.","Wrong: this makes buildings and websites easy to use for persons with disabilities."],"id":"ca-07-government-schemes-024","h":{"t":"महिलाएँ, बच्चे और सामाजिक न्याय","q":"एक बुज़ुर्ग दंपती को मुफ़्त सुनने की मशीन और सलाह के लिए हेल्पलाइन नंबर चाहिए। किस छत्र योजना में दोनों आते हैं?","o":["अटल वयो अभ्युदय योजना","अटल पेंशन योजना","पीएम सामाजिक सहायता योजना","सुगम्य भारत अभियान"],"ex":"सामाजिक न्याय मंत्रालय की इस छत्र योजना में राष्ट्रीय वयोश्री योजना (मुफ़्त उपकरण) और एल्डरलाइन 14567 हैं। ग़रीबों की वृद्धावस्था पेंशन अलग है और ग्रामीण विकास मंत्रालय में है।","w":["सही: उपकरण और हेल्पलाइन दोनों इसमें हैं।","गलत: यह वह पेंशन है जिसके लिए लोग बचत करते हैं।","गलत: यह ग़रीब परिवारों को पेंशन देती है।","गलत: यह भवन और वेबसाइट दिव्यांगजनों के लिए आसान बनाता है।"]}},{"t":"Housing, villages and cities","q":"Consider the following statements about PM Awas Yojana (Gramin):\n1. The family builds the house itself, without a contractor.\n2. The help is higher in hill areas and the North-East than in the plains.\n3. It took the place of the Indira Awas Yojana.\nHow many of the statements given above are correct?","o":["Only one","Only two","All three","None"],"a":2,"ex":"S1 correct: contractors are not allowed.\nS2 correct: ₹1.30 lakh against ₹1.20 lakh in the plains.\nS3 correct: the change came in 2016.","w":["Wrong: all are correct.","Wrong: all are correct.","Correct: all three.","Wrong: all are correct."],"id":"ca-07-government-schemes-025","h":{"t":"आवास, गाँव और शहर","q":"पीएम आवास योजना (ग्रामीण) के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. परिवार बिना ठेकेदार के घर ख़ुद बनाता है।\n2. पहाड़ी इलाक़ों और पूर्वोत्तर में मदद मैदानों से अधिक है।\n3. इसने इंदिरा आवास योजना की जगह ली।\nउपर्युक्त कथनों में से कितने सही हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई नहीं"],"ex":"S1 सही: ठेकेदार की अनुमति नहीं है।\nS2 सही: मैदानों में ₹1.20 लाख, वहाँ ₹1.30 लाख।\nS3 सही: यह बदलाव 2016 में हुआ।","w":["गलत: सभी सही हैं।","गलत: सभी सही हैं।","सही: सभी तीन।","गलत: सभी सही हैं।"]}},{"t":"Housing, villages and cities","q":"Consider the following statements about the rural jobs law VB-G RAM G:\n1. A rural household can ask for up to 125 days of paid work a year.\n2. The Centre pays the whole cost in all States.\n3. States must keep a break of 60 days in the busy farm season.\nWhich of the statements given above are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":1,"ex":"S1 correct: under MGNREGA it was 100 days. The new law has been in force since 1 July 2026.\nS2 incorrect: the Centre pays 60% in most States and 90% in the North-East and the Himalayan States.\nS3 correct: no such work is given on 60 days of sowing and harvest, so that farms find workers.","w":["Wrong: 2 is wrong.","Correct: only 2 is wrong.","Wrong: 2 is wrong.","Wrong: 2 is wrong."],"id":"ca-07-government-schemes-026","h":{"t":"आवास, गाँव और शहर","q":"ग्रामीण रोज़गार क़ानून वीबी-जी राम जी के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. ग्रामीण परिवार साल में 125 दिन तक का मज़दूरी वाला काम माँग सकता है।\n2. सभी राज्यों में पूरा ख़र्च केंद्र देता है।\n3. खेती के व्यस्त मौसम में राज्यों को 60 दिन का विराम रखना होता है।\nउपर्युक्त कथनों में से कौन-से सही हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"S1 सही: मनरेगा में यह 100 दिन था। नया क़ानून 1 जुलाई 2026 से लागू है।\nS2 गलत: केंद्र ज़्यादातर राज्यों में 60% और पूर्वोत्तर व हिमालयी राज्यों में 90% देता है।\nS3 सही: बुवाई और कटाई के 60 दिन यह काम नहीं दिया जाता, ताकि खेतों को मज़दूर मिलें।","w":["गलत: 2 गलत है।","सही: केवल 2 गलत है।","गलत: 2 गलत है।","गलत: 2 गलत है।"]}},{"t":"Housing, villages and cities","q":"Under SVAMITVA a village family gets a property card for which of the following?","o":["Its farmland outside the village","Its shop in the nearest town","Its share in the village forest","Its house and plot in the lived-in part of the village"],"a":3,"ex":"Drones map the lived-in part (abadi) of the village, and the Survey of India makes the maps. Records of farmland are kept separately by the State. The Panchayati Raj Ministry runs the scheme.","w":["Wrong: farmland is not covered.","Wrong: it covers villages only.","Wrong: forest rights come from the Act of 2006.","Correct: the card is for homes."],"id":"ca-07-government-schemes-027","h":{"t":"आवास, गाँव और शहर","q":"स्वामित्व योजना में गाँव के परिवार को किसका संपत्ति कार्ड मिलता है?","o":["गाँव के बाहर की खेती की ज़मीन का","पास के शहर की दुकान का","गाँव के जंगल में हिस्से का","गाँव के बसे हुए भाग में अपने घर और प्लॉट का"],"ex":"ड्रोन गाँव के बसे हुए भाग (आबादी) का नक्शा बनाते हैं और नक्शे भारतीय सर्वेक्षण विभाग तैयार करता है। खेती की ज़मीन के रिकॉर्ड राज्य अलग रखता है। योजना पंचायती राज मंत्रालय चलाता है।","w":["गलत: खेती की ज़मीन इसमें नहीं है।","गलत: इसमें केवल गाँव आते हैं।","गलत: वन अधिकार 2006 के अधिनियम से मिलते हैं।","सही: कार्ड घरों के लिए है।"]}},{"t":"Housing, villages and cities","q":"A street vendor repaid the first loan under PM SVANidhi in time. The second loan can now be up to how much, under the steps in force since August 2025?","o":["₹15,000","₹20,000","₹25,000","₹50,000"],"a":2,"ex":"The three steps are now ₹15,000, ₹25,000 and ₹50,000. Before August 2025 they were ₹10,000, ₹20,000 and ₹50,000. A credit card for those who repaid the second loan began in January 2026.","w":["Wrong: this is the first loan.","Wrong: this was the second loan under the old steps.","Correct: ₹25,000 is the second step.","Wrong: this is the third loan."],"id":"ca-07-government-schemes-028","h":{"t":"आवास, गाँव और शहर","q":"एक रेहड़ी वाले ने पीएम स्वनिधि का पहला ऋण समय पर चुका दिया। अगस्त 2025 से लागू चरणों के अनुसार दूसरा ऋण अधिकतम कितना हो सकता है?","o":["₹15,000","₹20,000","₹25,000","₹50,000"],"ex":"अब तीन चरण ₹15,000, ₹25,000 और ₹50,000 हैं। अगस्त 2025 से पहले ये ₹10,000, ₹20,000 और ₹50,000 थे। दूसरा ऋण चुकाने वालों के लिए क्रेडिट कार्ड जनवरी 2026 में शुरू हुआ।","w":["गलत: यह पहला ऋण है।","गलत: पुराने चरणों में दूसरा ऋण इतना था।","सही: दूसरा चरण ₹25,000 का है।","गलत: यह तीसरा ऋण है।"]}},{"t":"Housing, villages and cities","q":"The Urban Challenge Fund, approved in February 2026, pays 25% of a city project's cost on one main condition. Which is it?","o":["At least half of the cost must come from the market.","The State must pay half of the cost.","The city must have more than ten lakh people.","The project must be a metro line."],"a":0,"ex":"\"Market\" means municipal bonds, bank loans and private partners. The fund has ₹1 lakh crore, and cities win it in a contest of proposals.","w":["Correct: the aim is to bring in market money.","Wrong: State grants do not count as market money.","Wrong: this is not the condition.","Wrong: many kinds of city projects can apply."],"id":"ca-07-government-schemes-029","h":{"t":"आवास, गाँव और शहर","q":"फ़रवरी 2026 में मंज़ूर शहरी चुनौती कोष (Urban Challenge Fund) शहर की परियोजना की लागत का 25% एक मुख्य शर्त पर देता है। वह कौन-सी है?","o":["लागत का कम से कम आधा हिस्सा बाज़ार से आए।","लागत का आधा हिस्सा राज्य दे।","शहर की आबादी दस लाख से अधिक हो।","परियोजना मेट्रो लाइन की हो।"],"ex":"\"बाज़ार\" यानी नगर निगम के बॉन्ड, बैंक ऋण और निजी भागीदार। कोष ₹1 लाख करोड़ का है और शहर इसे प्रस्तावों की प्रतियोगिता में जीतते हैं।","w":["सही: उद्देश्य बाज़ार का धन लाना है।","गलत: राज्य का अनुदान बाज़ार का धन नहीं गिना जाता।","गलत: यह शर्त नहीं है।","गलत: कई तरह की शहरी परियोजनाएँ आवेदन कर सकती हैं।"]}},{"t":"Housing, villages and cities","q":"Consider the following statements about the Aspirational Districts Programme:\n1. It gives each district a large new fund of its own.\n2. NITI Aayog ranks the districts, and they compete.\n3. A similar programme for blocks began in 2023.\nWhich of the statements given above are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":2,"ex":"S1 incorrect: it joins existing schemes. There is no large new fund.\nS2 correct: the ranking uses health, education, farming and water, money and skills, and basic infrastructure.\nS3 correct: 500 blocks were chosen.","w":["Wrong: 1 is wrong.","Wrong: 1 is wrong.","Correct: only 1 is wrong.","Wrong: 1 is wrong."],"id":"ca-07-government-schemes-030","h":{"t":"आवास, गाँव और शहर","q":"आकांक्षी ज़िला कार्यक्रम के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह हर ज़िले को अपना बड़ा नया कोष देता है।\n2. नीति आयोग ज़िलों की रैंकिंग करता है और वे आपस में होड़ करते हैं।\n3. ब्लॉकों के लिए ऐसा ही कार्यक्रम 2023 में शुरू हुआ।\nउपर्युक्त कथनों में से कौन-से सही हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"S1 गलत: यह मौजूदा योजनाओं को जोड़ता है। कोई बड़ा नया कोष नहीं है।\nS2 सही: रैंकिंग में स्वास्थ्य, शिक्षा, खेती और पानी, धन और कौशल, तथा बुनियादी ढाँचा देखे जाते हैं।\nS3 सही: 500 ब्लॉक चुने गए।","w":["गलत: 1 गलत है।","गलत: 1 गलत है।","सही: केवल 1 गलत है।","गलत: 1 गलत है।"]}},{"t":"Housing, villages and cities","q":"Consider the following statements:\nStatement I: The second part of the Vibrant Villages Programme covers villages on India's land borders other than the northern border.\nStatement II: Its first part was for villages on the northern border.\nWhich one of the following is correct in respect of the above statements?","o":["Both Statement I and Statement II are correct and Statement II explains Statement I","Both Statement I and Statement II are correct but Statement II does not explain Statement I","Statement I is correct but Statement II is not correct","Statement I is not correct but Statement II is correct"],"a":0,"ex":"Statement I is correct: it was approved in 2025 and launched in Cachar district, Assam, in February 2026.\nStatement II is correct: the first part, of 2023, took up the northern border with China.\nBecause the north was already covered, the second part took up the other borders. The Home Ministry runs both.","w":["Correct: II is the reason for I.","Wrong: II is the reason for I.","Wrong: II is right too.","Wrong: I is right too."],"id":"ca-07-government-schemes-031","h":{"t":"आवास, गाँव और शहर","q":"निम्नलिखित कथनों पर विचार कीजिए:\nकथन I: वाइब्रेंट विलेजेज़ कार्यक्रम का दूसरा भाग उत्तरी सीमा को छोड़ भारत की दूसरी थल सीमाओं के गाँवों के लिए है।\nकथन II: इसका पहला भाग उत्तरी सीमा के गाँवों के लिए था।\nउपर्युक्त कथनों के संदर्भ में, निम्नलिखित में से कौन-सा एक सही है?","o":["कथन I और कथन II दोनों सही हैं तथा कथन II, कथन I की व्याख्या करता है","कथन I और कथन II दोनों सही हैं, किन्तु कथन II, कथन I की व्याख्या नहीं करता है","कथन I सही है, किन्तु कथन II सही नहीं है","कथन I सही नहीं है, किन्तु कथन II सही है"],"ex":"कथन I सही है: इसे 2025 में मंज़ूरी मिली और फ़रवरी 2026 में असम के कछार ज़िले से शुरू हुआ।\nकथन II सही है: 2023 के पहले भाग ने चीन से लगी उत्तरी सीमा ली थी।\nउत्तर पहले ही शामिल था, इसलिए दूसरे भाग ने बाकी सीमाएँ लीं। दोनों गृह मंत्रालय चलाता है।","w":["सही: II ही I का कारण है।","गलत: II ही I का कारण है।","गलत: II भी सही है।","गलत: I भी सही है।"]}},{"t":"Jobs, business and industry","q":"Under the PM Viksit Bharat Rozgar Yojana, who gets money from the Centre?\n1. A person who takes a first formal job\n2. An employer who adds new jobs\n3. A person who is without work and is looking for a job\nSelect the correct answer using the code given below:","o":["1 only","1 and 2 only","2 and 3 only","1, 2 and 3"],"a":1,"ex":"S1 correct: a first-time worker gets up to ₹15,000.\nS2 correct: the employer gets up to ₹3,000 a month for each new job.\nS3 incorrect: it is not an unemployment allowance. It works through EPFO records of jobs actually created.","w":["Wrong: 2 is also right.","Correct: the worker and the employer.","Wrong: 3 is wrong.","Wrong: 3 is wrong."],"id":"ca-07-government-schemes-032","h":{"t":"रोज़गार, व्यवसाय और उद्योग","q":"पीएम विकसित भारत रोज़गार योजना में केंद्र से धन किसे मिलता है?\n1. पहली औपचारिक नौकरी पाने वाले को\n2. नई नौकरियाँ जोड़ने वाले नियोक्ता को\n3. बेरोज़गार व्यक्ति को जो नौकरी ढूँढ रहा है\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए:","o":["केवल 1","केवल 1 और 2","केवल 2 और 3","1, 2 और 3"],"ex":"S1 सही: पहली बार नौकरी पाने वाले को ₹15,000 तक मिलते हैं।\nS2 सही: नियोक्ता को हर नई नौकरी पर महीने में ₹3,000 तक मिलते हैं।\nS3 गलत: यह बेरोज़गारी भत्ता नहीं है। यह ईपीएफ़ओ के रिकॉर्ड से सचमुच बनी नौकरियाँ देखती है।","w":["गलत: 2 भी सही है।","सही: कर्मचारी और नियोक्ता।","गलत: 3 गलत है।","गलत: 3 गलत है।"]}},{"t":"Jobs, business and industry","q":"Consider the following pairs:\n1. PM Internship Scheme : Ministry of Corporate Affairs\n2. DDU-GKY : Ministry of Skill Development\n3. PMEGP : Khadi and Village Industries Commission\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":1,"ex":"Pair 1 correct: the scheme uses the top 500 companies, so it is with Corporate Affairs.\nPair 2 incorrect: it is part of DAY-NRLM, under Rural Development.\nPair 3 correct: the Commission leads it for the MSME Ministry.","w":["Wrong: two are right.","Correct: 1 and 3.","Wrong: 2 is wrong.","Wrong: two are right."],"id":"ca-07-government-schemes-033","h":{"t":"रोज़गार, व्यवसाय और उद्योग","q":"निम्नलिखित युग्मों पर विचार कीजिए:\n1. पीएम इंटर्नशिप योजना : कॉर्पोरेट कार्य मंत्रालय\n2. डीडीयू-जीकेवाई : कौशल विकास मंत्रालय\n3. पीएमईजीपी : खादी और ग्रामोद्योग आयोग\nउपर्युक्त युग्मों में से कितने सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई नहीं"],"ex":"युग्म 1 सही: योजना शीर्ष 500 कंपनियों से चलती है, इसलिए कॉर्पोरेट कार्य मंत्रालय के पास है।\nयुग्म 2 गलत: यह डीएवाई-एनआरएलएम का हिस्सा है, जो ग्रामीण विकास मंत्रालय में है।\nयुग्म 3 सही: एमएसएमई मंत्रालय के लिए आयोग इसका नेतृत्व करता है।","w":["गलत: दो सही हैं।","सही: 1 और 3।","गलत: 2 गलत है।","गलत: दो सही हैं।"]}},{"t":"Jobs, business and industry","q":"A tailor wants ₹8 lakh to buy machines and has nothing to offer as security. Under which kind of MUDRA loan does this fall?","o":["Shishu","Kishore","Tarun","Tarun Plus"],"a":2,"ex":"Shishu goes up to ₹50,000, Kishore up to ₹5 lakh, Tarun up to ₹10 lakh and Tarun Plus up to ₹20 lakh. Tarun Plus is only for those who have repaid a Tarun loan. The bank lends; MUDRA only refinances the bank.","w":["Wrong: this ends at ₹50,000.","Wrong: this ends at ₹5 lakh.","Correct: ₹8 lakh is between ₹5 lakh and ₹10 lakh.","Wrong: this begins above ₹10 lakh and needs a repaid Tarun loan."],"id":"ca-07-government-schemes-034","h":{"t":"रोज़गार, व्यवसाय और उद्योग","q":"एक दर्ज़ी को मशीनें ख़रीदने के लिए ₹8 लाख चाहिए और गिरवी रखने को कुछ नहीं है। यह मुद्रा ऋण की किस श्रेणी में आता है?","o":["शिशु","किशोर","तरुण","तरुण प्लस"],"ex":"शिशु ₹50,000 तक, किशोर ₹5 लाख तक, तरुण ₹10 लाख तक और तरुण प्लस ₹20 लाख तक है। तरुण प्लस केवल उनके लिए है जिन्होंने तरुण ऋण चुका दिया हो। ऋण बैंक देता है; मुद्रा केवल बैंक को पुनर्वित्त देती है।","w":["गलत: यह ₹50,000 पर ख़त्म होता है।","गलत: यह ₹5 लाख पर ख़त्म होता है।","सही: ₹8 लाख, ₹5 लाख और ₹10 लाख के बीच है।","गलत: यह ₹10 लाख से ऊपर शुरू होता है और पहले तरुण ऋण चुकाना ज़रूरी है।"]}},{"t":"Jobs, business and industry","q":"Consider the following statements about PM Vishwakarma:\n1. It is open only to certain castes.\n2. Only one member of a family can join.\n3. It gives a loan at a low rate of interest without security.\nWhich of the statements given above are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":2,"ex":"S1 incorrect: it is open to anyone who works with hands and tools in one of 18 trades.\nS2 correct: this is a rule of the scheme.\nS3 correct: ₹1 lakh first and then ₹2 lakh, at 5% interest.","w":["Wrong: 1 is wrong.","Wrong: 1 is wrong.","Correct: only 1 is wrong.","Wrong: 1 is wrong."],"id":"ca-07-government-schemes-035","h":{"t":"रोज़गार, व्यवसाय और उद्योग","q":"पीएम विश्वकर्मा के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह केवल कुछ जातियों के लिए है।\n2. परिवार का एक ही सदस्य जुड़ सकता है।\n3. यह बिना गारंटी कम ब्याज पर ऋण देती है।\nउपर्युक्त कथनों में से कौन-से सही हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"S1 गलत: यह 18 में से किसी एक काम में हाथ और औज़ार से काम करने वाले हर व्यक्ति के लिए खुली है।\nS2 सही: यह योजना का नियम है।\nS3 सही: पहले ₹1 लाख और फिर ₹2 लाख, 5% ब्याज पर।","w":["गलत: 1 गलत है।","गलत: 1 गलत है।","सही: केवल 1 गलत है।","गलत: 1 गलत है।"]}},{"t":"Jobs, business and industry","q":"The SME Growth Fund (2026) and the Emergency Credit Line Guarantee Scheme help firms in different ways. Which one of the following is right?","o":["The first gives equity; the second guarantees bank loans.","The first guarantees bank loans; the second gives equity.","Both give grants that need not be repaid.","Both lend directly to small firms."],"a":0,"ex":"Equity means that the fund buys a share in the firm. A guarantee protects the bank if the borrower cannot repay; the borrower still owes the money.","w":["Correct: equity in one, guarantee in the other.","Wrong: it is the other way round.","Wrong: neither gives a grant.","Wrong: neither lends directly."],"id":"ca-07-government-schemes-036","h":{"t":"रोज़गार, व्यवसाय और उद्योग","q":"एसएमई ग्रोथ फ़ंड (2026) और आपातकालीन ऋण गारंटी योजना (ECLGS) फ़र्मों की अलग-अलग तरह से मदद करते हैं। निम्नलिखित में से कौन-सा एक सही है?","o":["पहला इक्विटी देता है; दूसरी बैंक ऋण की गारंटी देती है।","पहला बैंक ऋण की गारंटी देता है; दूसरी इक्विटी देती है।","दोनों ऐसा अनुदान देते हैं जो लौटाना नहीं पड़ता।","दोनों छोटी फ़र्मों को सीधे ऋण देते हैं।"],"ex":"इक्विटी यानी कोष फ़र्म में हिस्सा ख़रीदता है। गारंटी बैंक को बचाती है, यदि उधार लेने वाला न चुका सके; उधार लेने वाले पर देनदारी बनी रहती है।","w":["सही: एक में इक्विटी, दूसरी में गारंटी।","गलत: बात उलटी है।","गलत: दोनों में से कोई अनुदान नहीं देता।","गलत: दोनों में से कोई सीधे ऋण नहीं देता।"]}},{"t":"Jobs, business and industry","q":"Consider the following statements about the Production Linked Incentive schemes:\n1. The money is paid when a factory is built.\n2. They cover 14 fields.\n3. All of them are run by one ministry.\nWhich of the statements given above is/are correct?","o":["2 only","1 and 2 only","2 and 3 only","1, 2 and 3"],"a":0,"ex":"S1 incorrect: the payment is a share of extra sales, so it comes after production.\nS2 correct: among them are medicines, telecom gear, textiles, steel, drones and solar modules.\nS3 incorrect: each field has its own ministry. DPIIT coordinates.","w":["Correct: only 2.","Wrong: 1 is wrong.","Wrong: 3 is wrong.","Wrong: 1 and 3 are wrong."],"id":"ca-07-government-schemes-037","h":{"t":"रोज़गार, व्यवसाय और उद्योग","q":"उत्पादन आधारित प्रोत्साहन (पीएलआई) योजनाओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. धन कारखाना बनने पर मिलता है।\n2. इनमें 14 क्षेत्र आते हैं।\n3. इन सबको एक ही मंत्रालय चलाता है।\nउपर्युक्त कथनों में से कौन-सा/से सही है/हैं?","o":["केवल 2","केवल 1 और 2","केवल 2 और 3","1, 2 और 3"],"ex":"S1 गलत: भुगतान बढ़ी हुई बिक्री का हिस्सा है, इसलिए उत्पादन के बाद मिलता है।\nS2 सही: इनमें दवा, दूरसंचार उपकरण, कपड़ा, इस्पात, ड्रोन और सौर मॉड्यूल शामिल हैं।\nS3 गलत: हर क्षेत्र का अपना मंत्रालय है। समन्वय डीपीआईआईटी करता है।","w":["सही: केवल 2।","गलत: 1 गलत है।","गलत: 3 गलत है।","गलत: 1 और 3 गलत हैं।"]}},{"t":"Jobs, business and industry","q":"The Export Promotion Mission has two parts, Niryat Protsahan and Niryat Disha. Which of the following belongs to Niryat Protsahan?","o":["Help to meet quality standards abroad","Help with branding and packaging","Stalls at trade fairs","Cheaper loans for small exporters"],"a":3,"ex":"Protsahan is about finance. Disha is about everything else: quality, branding, fairs and transport. The mission has ₹25,060 crore up to 2030-31, and the DGFT carries it out.","w":["Wrong: this is in Disha.","Wrong: this is in Disha.","Wrong: this is in Disha.","Correct: finance is in Protsahan."],"id":"ca-07-government-schemes-038","h":{"t":"रोज़गार, व्यवसाय और उद्योग","q":"निर्यात संवर्धन मिशन के दो भाग हैं: निर्यात प्रोत्साहन और निर्यात दिशा। निम्नलिखित में से कौन-सा निर्यात प्रोत्साहन में आता है?","o":["विदेश के गुणवत्ता मानक पूरे करने में मदद","ब्रांड और पैकेजिंग में मदद","व्यापार मेलों में स्टॉल","छोटे निर्यातकों को सस्ता ऋण"],"ex":"प्रोत्साहन वित्त के बारे में है। दिशा में बाकी सब है: गुणवत्ता, ब्रांड, मेले और ढुलाई। मिशन में 2030-31 तक ₹25,060 करोड़ हैं और इसे डीजीएफ़टी लागू करता है।","w":["गलत: यह दिशा में है।","गलत: यह दिशा में है।","गलत: यह दिशा में है।","सही: वित्त प्रोत्साहन में है।"]}},{"t":"Jobs, business and industry","q":"Why does RoDTEP fit the rules of the World Trade Organization, while the older MEIS did not?","o":["It is paid only on farm exports.","It is paid by the States and not by the Centre.","It returns taxes that the exporter has already paid and gives no extra reward.","It is given only to the least developed regions."],"a":2,"ex":"WTO rules let a country return taxes paid on goods that are exported. MEIS gave a reward on top, which counts as an export subsidy. A WTO panel ruled against it in 2019.","w":["Wrong: it covers many goods.","Wrong: the Centre pays it.","Correct: a refund is not a subsidy.","Wrong: there is no such limit."],"id":"ca-07-government-schemes-039","h":{"t":"रोज़गार, व्यवसाय और उद्योग","q":"आरओडीटीईपी (RoDTEP) विश्व व्यापार संगठन के नियमों में क्यों ठीक बैठती है, जबकि पुरानी एमईआईएस नहीं बैठती थी?","o":["यह केवल कृषि निर्यात पर मिलती है।","इसे केंद्र नहीं, राज्य देते हैं।","यह निर्यातक का पहले से चुकाया कर लौटाती है और अलग से कोई इनाम नहीं देती।","यह केवल सबसे कम विकसित क्षेत्रों को मिलती है।"],"ex":"डब्ल्यूटीओ के नियमों में निर्यात हुए माल पर चुकाया कर लौटाया जा सकता है। एमईआईएस ऊपर से इनाम देती थी, जो निर्यात सब्सिडी गिनी जाती है। 2019 में डब्ल्यूटीओ के एक पैनल ने उसके विरुद्ध फ़ैसला दिया।","w":["गलत: इसमें कई तरह का माल आता है।","गलत: इसे केंद्र देता है।","सही: कर लौटाना सब्सिडी नहीं है।","गलत: ऐसी कोई सीमा नहीं है।"]}},{"t":"Money and pensions","q":"Consider the following statements:\n1. PM Jeevan Jyoti Bima pays ₹2 lakh on death from any cause.\n2. PM Suraksha Bima pays ₹2 lakh on death by illness.\n3. Income-tax payers cannot now join the Atal Pension Yojana.\nWhich of the statements given above are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":1,"ex":"S1 correct: it is life cover, for ₹436 a year.\nS2 incorrect: it is accident cover, for ₹20 a year. Death by illness is not covered.\nS3 correct: the rule began in October 2022.","w":["Wrong: 2 is wrong.","Correct: only 2 is wrong.","Wrong: 2 is wrong.","Wrong: 2 is wrong."],"id":"ca-07-government-schemes-040","h":{"t":"धन और पेंशन","q":"निम्नलिखित कथनों पर विचार कीजिए:\n1. पीएम जीवन ज्योति बीमा किसी भी कारण से मृत्यु पर ₹2 लाख देती है।\n2. पीएम सुरक्षा बीमा बीमारी से मृत्यु पर ₹2 लाख देती है।\n3. आयकर देने वाले अब अटल पेंशन योजना से नहीं जुड़ सकते।\nउपर्युक्त कथनों में से कौन-से सही हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"S1 सही: यह जीवन बीमा है, ₹436 सालाना में।\nS2 गलत: यह दुर्घटना बीमा है, ₹20 सालाना में। बीमारी से मृत्यु इसमें नहीं आती।\nS3 सही: यह नियम अक्टूबर 2022 से है।","w":["गलत: 2 गलत है।","सही: केवल 2 गलत है।","गलत: 2 गलत है।","गलत: 2 गलत है।"]}},{"t":"Money and pensions","q":"A house helper aged 30 earns ₹12,000 a month and wants a fixed pension of ₹3,000 a month from the age of 60. The helper wants the Centre to add as much as is saved. Which scheme fits?","o":["NPS Vatsalya","Unified Pension Scheme","Atal Pension Yojana","PM Shram Yogi Maan-dhan"],"a":3,"ex":"This scheme is for informal workers aged 18 to 40 who earn up to ₹15,000 a month. The Centre puts in as much as the worker. The Atal Pension Yojana gives ₹1,000 to ₹5,000, and new members get no matching money.","w":["Wrong: this is for children.","Wrong: this is for Central government staff.","Wrong: the Centre does not now match the savings.","Correct: matching money and ₹3,000 a month."],"id":"ca-07-government-schemes-041","h":{"t":"धन और पेंशन","q":"30 वर्ष के एक घरेलू सहायक की आय ₹12,000 महीना है। वे 60 वर्ष की आयु से ₹3,000 महीना तय पेंशन चाहते हैं और यह भी कि जितना वे बचाएँ, उतना केंद्र भी जोड़े। कौन-सी योजना ठीक है?","o":["एनपीएस वात्सल्य","एकीकृत पेंशन योजना","अटल पेंशन योजना","पीएम श्रम योगी मान-धन"],"ex":"यह योजना 18 से 40 वर्ष के उन असंगठित कामगारों के लिए है जिनकी आय ₹15,000 महीना तक है। केंद्र उतना ही जमा करता है जितना कामगार। अटल पेंशन योजना ₹1,000 से ₹5,000 देती है और नए सदस्यों को बराबर का सरकारी अंश नहीं मिलता।","w":["गलत: यह बच्चों के लिए है।","गलत: यह केंद्र सरकार के कर्मचारियों के लिए है।","गलत: अब केंद्र इसमें बराबर राशि नहीं जोड़ता।","सही: बराबर सरकारी अंश और ₹3,000 महीना।"]}},{"t":"Energy and environment","q":"Consider the following statements about floating solar plants under the PM Surya Sarovar Yojana (2026):\n1. They must have storage for at least two hours.\n2. Panels on water cut evaporation.\n3. The Jal Shakti Ministry runs the scheme.\nWhich of the statements given above are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":0,"ex":"S1 correct: power can then be used after sunset.\nS2 correct: the panels shade the water. They also save land.\nS3 incorrect: the New and Renewable Energy Ministry runs it. The target is 5,000 MW.","w":["Correct: only 3 is wrong.","Wrong: 3 is wrong.","Wrong: 3 is wrong.","Wrong: 3 is wrong."],"id":"ca-07-government-schemes-042","h":{"t":"ऊर्जा और पर्यावरण","q":"पीएम सूर्य सरोवर योजना (2026) के तैरते सौर संयंत्रों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. उनमें कम से कम दो घंटे का भंडारण होना चाहिए।\n2. पानी पर लगे पैनल वाष्पन घटाते हैं।\n3. योजना जल शक्ति मंत्रालय चलाता है।\nउपर्युक्त कथनों में से कौन-से सही हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"S1 सही: तब बिजली सूर्यास्त के बाद भी काम आती है।\nS2 सही: पैनल पानी पर छाया करते हैं। वे ज़मीन भी बचाते हैं।\nS3 गलत: इसे नवीन एवं नवीकरणीय ऊर्जा मंत्रालय चलाता है। लक्ष्य 5,000 मेगावाट है।","w":["सही: केवल 3 गलत है।","गलत: 3 गलत है।","गलत: 3 गलत है।","गलत: 3 गलत है।"]}},{"t":"Energy and environment","q":"Consider the following pairs:\n1. PM E-DRIVE : Ministry of Heavy Industries\n2. PM-eBus Sewa : Ministry of Housing and Urban Affairs\n3. Small hydro plants up to 25 MW : Ministry of Power\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","All three","None"],"a":1,"ex":"Pair 1 correct: it gives a price cut on electric two- and three-wheelers and pays for e-trucks, e-buses and charging.\nPair 2 correct: it helps cities to run 10,000 electric buses.\nPair 3 incorrect: hydro plants up to 25 MW are with the New and Renewable Energy Ministry.","w":["Wrong: two are right.","Correct: 1 and 2.","Wrong: 3 is wrong.","Wrong: two are right."],"id":"ca-07-government-schemes-043","h":{"t":"ऊर्जा और पर्यावरण","q":"निम्नलिखित युग्मों पर विचार कीजिए:\n1. पीएम ई-ड्राइव : भारी उद्योग मंत्रालय\n2. पीएम-ई-बस सेवा : आवासन एवं शहरी कार्य मंत्रालय\n3. 25 मेगावाट तक के लघु जलविद्युत संयंत्र : विद्युत मंत्रालय\nउपर्युक्त युग्मों में से कितने सही सुमेलित हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई नहीं"],"ex":"युग्म 1 सही: यह इलेक्ट्रिक दोपहिया-तिपहिया पर दाम में छूट देती है और ई-ट्रक, ई-बस व चार्जिंग का ख़र्च देती है।\nयुग्म 2 सही: यह शहरों को 10,000 इलेक्ट्रिक बसें चलाने में मदद देती है।\nयुग्म 3 गलत: 25 मेगावाट तक के जलविद्युत संयंत्र नवीन एवं नवीकरणीय ऊर्जा मंत्रालय के पास हैं।","w":["गलत: दो सही हैं।","सही: 1 और 2।","गलत: 3 गलत है।","गलत: दो सही हैं।"]}},{"t":"Energy and environment","q":"Hydrogen can be made in several ways. Which one is called \"green\"?","o":["From natural gas, with the carbon dioxide let out into the air","From coal in a gasifier","From natural gas, with the carbon dioxide stored under the ground","From water, split with electricity from sun or wind"],"a":3,"ex":"The National Green Hydrogen Mission (2023) aims at 5 million tonnes a year by 2030. From natural gas the hydrogen is \"grey\", or \"blue\" if the carbon dioxide is stored. India also counts hydrogen from biomass as green if its emissions stay under a fixed limit.","w":["Wrong: this is grey hydrogen.","Wrong: this is not green, because coal gives out much carbon dioxide.","Wrong: this is blue hydrogen.","Correct: no fossil fuel is used."],"id":"ca-07-government-schemes-044","h":{"t":"ऊर्जा और पर्यावरण","q":"हाइड्रोजन कई तरह से बन सकता है। किसे \"हरित\" कहते हैं?","o":["प्राकृतिक गैस से बना, जिसमें कार्बन डाइऑक्साइड हवा में छोड़ी जाए","कोयले से गैसीकरण संयंत्र में बना","प्राकृतिक गैस से बना, जिसमें कार्बन डाइऑक्साइड ज़मीन के नीचे जमा की जाए","पानी से बना, जिसे सूरज या हवा की बिजली से तोड़ा जाए"],"ex":"राष्ट्रीय हरित हाइड्रोजन मिशन (2023) का लक्ष्य 2030 तक साल में 50 लाख टन है। प्राकृतिक गैस से बना हाइड्रोजन \"ग्रे\" है, और कार्बन डाइऑक्साइड जमा कर दी जाए तो \"ब्लू\"। भारत जैव पदार्थ से बने हाइड्रोजन को भी हरित गिनता है, यदि उसका उत्सर्जन तय सीमा से कम हो।","w":["गलत: यह ग्रे हाइड्रोजन है।","गलत: यह हरित नहीं है, क्योंकि कोयले से बहुत कार्बन डाइऑक्साइड निकलती है।","गलत: यह ब्लू हाइड्रोजन है।","सही: इसमें कोई जीवाश्म ईंधन नहीं लगता।"]}},{"t":"Energy and environment","q":"Consider the following statements:\n1. MISHTI is for planting mangroves.\n2. Amrit Dharohar is for Ramsar wetlands.\n3. The Green Credit Programme is compulsory for all large companies.\n4. The National Clean Air Programme is an Act of Parliament.\nHow many of the statements given above are correct?","o":["Only one","Only two","Only three","All four"],"a":1,"ex":"S1 correct: it covers nine States and four Union Territories.\nS2 correct: it was announced in Budget 2023-24, together with MISHTI.\nS3 incorrect: people and companies join if they wish.\nS4 incorrect: it is a programme of the Environment Ministry (2019) with targets for cities, not a law.","w":["Wrong: two are correct.","Correct: 1 and 2.","Wrong: 3 and 4 are both wrong.","Wrong: 3 and 4 are wrong."],"id":"ca-07-government-schemes-045","h":{"t":"ऊर्जा और पर्यावरण","q":"निम्नलिखित कथनों पर विचार कीजिए:\n1. मिष्टी मैंग्रोव लगाने के लिए है।\n2. अमृत धरोहर रामसर आर्द्रभूमियों के लिए है।\n3. ग्रीन क्रेडिट कार्यक्रम सभी बड़ी कंपनियों के लिए अनिवार्य है।\n4. राष्ट्रीय स्वच्छ वायु कार्यक्रम संसद का अधिनियम है।\nउपर्युक्त कथनों में से कितने सही हैं?","o":["केवल एक","केवल दो","केवल तीन","सभी चार"],"ex":"S1 सही: इसमें नौ राज्य और चार केंद्र शासित प्रदेश आते हैं।\nS2 सही: इसकी घोषणा मिष्टी के साथ बजट 2023-24 में हुई।\nS3 गलत: लोग और कंपनियाँ अपनी इच्छा से जुड़ते हैं।\nS4 गलत: यह पर्यावरण मंत्रालय का कार्यक्रम (2019) है जिसमें शहरों के लक्ष्य हैं, क़ानून नहीं।","w":["गलत: दो सही हैं।","सही: 1 और 2।","गलत: 3 और 4 दोनों गलत हैं।","गलत: 3 और 4 गलत हैं।"]}},{"t":"Education, transport and governance","q":"Consider the following statements about education schemes:\n1. ULLAS is for people aged 15 or more who could not go to school.\n2. PM SHRI builds new schools in every block.\n3. PM Vidyalaxmi gives education loans without security.\nWhich of the statements given above are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":1,"ex":"S1 correct: volunteers teach them reading, number work and life skills.\nS2 incorrect: it improves existing schools chosen in a contest. It does not build new ones.\nS3 correct: the loans are for students who enter good colleges on merit. No guarantor is needed.","w":["Wrong: 2 is wrong.","Correct: only 2 is wrong.","Wrong: 2 is wrong.","Wrong: 2 is wrong."],"id":"ca-07-government-schemes-046","h":{"t":"शिक्षा, परिवहन और शासन","q":"शिक्षा की योजनाओं के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. उल्लास 15 वर्ष या अधिक के उन लोगों के लिए है जो स्कूल नहीं जा सके।\n2. पीएम श्री हर ब्लॉक में नए स्कूल बनाती है।\n3. पीएम विद्यालक्ष्मी बिना गारंटी शिक्षा ऋण देती है।\nउपर्युक्त कथनों में से कौन-से सही हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"S1 सही: स्वयंसेवक उन्हें पढ़ना, गिनती और जीवन कौशल सिखाते हैं।\nS2 गलत: यह प्रतियोगिता से चुने गए मौजूदा स्कूल सुधारती है। नए नहीं बनाती।\nS3 सही: ऋण उन विद्यार्थियों के लिए है जो योग्यता से अच्छे कॉलेजों में प्रवेश पाते हैं। ज़मानतदार नहीं चाहिए।","w":["गलत: 2 गलत है।","सही: केवल 2 गलत है।","गलत: 2 गलत है।","गलत: 2 गलत है।"]}},{"t":"Education, transport and governance","q":"Which of the following counts as a manuscript for the Gyan Bharatam Mission?","o":["A palm-leaf text written by hand 300 years ago","A book printed in Calcutta in 1850","A stone inscription of the Chola period","A typed letter of 1960"],"a":0,"ex":"A manuscript is hand-written, at least 75 years old, and of value for history, science or art. It may be on paper, bark, cloth, metal or palm leaf. Printed books are not manuscripts, and stone inscriptions are studied as epigraphs.","w":["Correct: it is hand-written and old enough.","Wrong: it is printed.","Wrong: this is an inscription, not a manuscript.","Wrong: it is typed and too new."],"id":"ca-07-government-schemes-047","h":{"t":"शिक्षा, परिवहन और शासन","q":"ज्ञान भारतम् मिशन के लिए निम्नलिखित में से क्या पांडुलिपि गिना जाएगा?","o":["300 साल पहले हाथ से लिखा ताड़पत्र का ग्रंथ","1850 में कलकत्ता में छपी किताब","चोल काल का शिलालेख","1960 का टाइप किया हुआ पत्र"],"ex":"पांडुलिपि हाथ से लिखी, कम से कम 75 साल पुरानी और इतिहास, विज्ञान या कला की दृष्टि से मूल्यवान होती है। वह काग़ज़, छाल, कपड़े, धातु या ताड़पत्र पर हो सकती है। छपी किताबें पांडुलिपि नहीं हैं, और शिलालेख अभिलेखों में गिने जाते हैं।","w":["सही: यह हाथ से लिखा और काफ़ी पुराना है।","गलत: यह छपी हुई है।","गलत: यह अभिलेख है, पांडुलिपि नहीं।","गलत: यह टाइप किया हुआ और बहुत नया है।"]}},{"t":"Education, transport and governance","q":"Consider the following statements about Digital Bharat Nidhi:\n1. It is the new name of the Universal Service Obligation Fund.\n2. Telecom companies pay into it.\n3. It pays for phone and internet links in far-off areas.\nHow many of the statements given above are correct?","o":["Only one","Only two","All three","None"],"a":2,"ex":"S1 correct: the change came with the Telecommunications Act, 2023.\nS2 correct: a levy on their adjusted gross revenue goes to it.\nS3 correct: it also pays for BharatNet, which takes optical fibre to gram panchayats.","w":["Wrong: all are correct.","Wrong: all are correct.","Correct: all three.","Wrong: all are correct."],"id":"ca-07-government-schemes-048","h":{"t":"शिक्षा, परिवहन और शासन","q":"डिजिटल भारत निधि के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. यह सार्वभौमिक सेवा दायित्व कोष का नया नाम है।\n2. दूरसंचार कंपनियाँ इसमें धन देती हैं।\n3. यह दूर के इलाक़ों में फ़ोन और इंटरनेट का ख़र्च देती है।\nउपर्युक्त कथनों में से कितने सही हैं?","o":["केवल एक","केवल दो","सभी तीन","कोई नहीं"],"ex":"S1 सही: यह बदलाव दूरसंचार अधिनियम, 2023 से आया।\nS2 सही: उनके समायोजित सकल राजस्व पर लगा शुल्क इसमें जाता है।\nS3 सही: यह भारतनेट का ख़र्च भी देती है, जो ग्राम पंचायतों तक ऑप्टिकल फ़ाइबर ले जाता है।","w":["गलत: सभी सही हैं।","गलत: सभी सही हैं।","सही: सभी तीन।","गलत: सभी सही हैं।"]}},{"t":"Education, transport and governance","q":"The Centre's share for the 850 Fast Track Special Courts, which was extended to March 2031, comes from which source?","o":["The Consumer Welfare Fund","The PM CARES Fund","The Nirbhaya Fund","The National Legal Services Authority"],"a":2,"ex":"These courts hear rape cases and crimes against children under the POCSO Act. The Nirbhaya Fund was set up in 2013 for the safety of women.","w":["Wrong: this fund is for consumers.","Wrong: this fund is for emergencies.","Correct: it pays the Centre's share.","Wrong: this body gives free legal aid."],"id":"ca-07-government-schemes-049","h":{"t":"शिक्षा, परिवहन और शासन","q":"850 फ़ास्ट ट्रैक विशेष अदालतों के लिए केंद्र का हिस्सा, जिसे मार्च 2031 तक बढ़ाया गया, किस स्रोत से आता है?","o":["उपभोक्ता कल्याण कोष","पीएम केयर्स कोष","निर्भया कोष","राष्ट्रीय विधिक सेवा प्राधिकरण"],"ex":"ये अदालतें बलात्कार और पॉक्सो अधिनियम के तहत बच्चों के विरुद्ध अपराध के मामले सुनती हैं। निर्भया कोष 2013 में महिलाओं की सुरक्षा के लिए बना।","w":["गलत: यह कोष उपभोक्ताओं के लिए है।","गलत: यह कोष आपात स्थितियों के लिए है।","सही: केंद्र का हिस्सा यही देता है।","गलत: यह संस्था मुफ़्त क़ानूनी सहायता देती है।"]}},{"t":"Education, transport and governance","q":"Which one of the following pairs of a count and its ministry is correct?","o":["Population Census : Ministry of Statistics","Agriculture Census : Ministry of Rural Development","Livestock Census : Ministry of Home Affairs","Economic Census : Ministry of Statistics"],"a":3,"ex":"The Economic Census counts businesses. It gets money from VISTAR, a scheme approved in November 2026. The population Census is with the Home Ministry, the Livestock Census with the ministry for animal husbandry and the Agriculture Census with the Agriculture Ministry.","w":["Wrong: the Home Ministry conducts it.","Wrong: the Agriculture Ministry conducts it.","Wrong: the ministry for animal husbandry conducts it.","Correct: the Statistics Ministry conducts it."],"id":"ca-07-government-schemes-050","h":{"t":"शिक्षा, परिवहन और शासन","q":"किसी गणना और उसके मंत्रालय का निम्नलिखित में से कौन-सा युग्म सही है?","o":["जनगणना : सांख्यिकी मंत्रालय","कृषि गणना : ग्रामीण विकास मंत्रालय","पशुधन गणना : गृह मंत्रालय","आर्थिक गणना : सांख्यिकी मंत्रालय"],"ex":"आर्थिक गणना व्यवसायों की गिनती है। इसे नवंबर 2026 में मंज़ूर विस्तार योजना से धन मिलता है। जनगणना गृह मंत्रालय, पशुधन गणना पशुपालन वाले मंत्रालय और कृषि गणना कृषि मंत्रालय के पास है।","w":["गलत: इसे गृह मंत्रालय कराता है।","गलत: इसे कृषि मंत्रालय कराता है।","गलत: इसे पशुपालन वाला मंत्रालय कराता है।","सही: इसे सांख्यिकी मंत्रालय कराता है।"]}}]};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
+   it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
+window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
+  function put(s, svg) { return esc(s).replace(/\s*\[fig\]\s*/, function () { return svg ? '<span class="fig">' + svg + '</span>' : '\n(चित्र ऊपर दिया गया है)\n'; }); }
+  var h = q.h || {};
+  if (lang === 'hi' && h.q) return put(h.q, h.g || q.g);
+  var en = put(q.q, q.g);
+  return lang === 'en' || !h.q ? en : en + '<div class="' + hiClass + '">' + put(h.q, '') + '</div>';
+};
+/* Spaced repetition, shared by the tests, Revision, Flashcards, the home page and the task board.
+   A wrong answer comes back after 1 day. Each time it is answered right when due, the gap grows to
+   3, 7 and then 21 days; one more right answer and it leaves the list.
+   List entry: {n: times wrong, d: last wrong (ms), t: test id, b: step 0-3, due: day it returns (ms, local midnight)}. */
+var SRS = window.SRS = (function () {
+  'use strict';
+  var GAPS = [1, 3, 7, 21], CARD_GAPS = [1, 3, 7, 21, 45];
+  function day(add, from) { var d = from == null ? new Date() : new Date(from); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + (add || 0)).getTime(); }
+  function due(w) { return w.due != null ? w.due : day(GAPS[0], w.d); }   // entries saved before this feature have no date
+  function isDue(w) { return due(w) <= Date.now(); }
+  function wrong(w, test) { return { n: ((w && w.n) || 0) + 1, d: Date.now(), t: test, b: 0, due: day(GAPS[0]) }; }
+  /* returns the updated entry, or null when the question has been learnt; answering early changes nothing */
+  function right(w) {
+    if (!isDue(w)) return w;
+    var b = (w.b || 0) + 1;
+    return b >= GAPS.length ? null : { n: w.n, d: w.d, t: w.t, b: b, due: day(GAPS[b]) };
+  }
+  function card(c, knew) { var b = knew ? Math.min((c ? c.b : 0) + 1, CARD_GAPS.length - 1) : 0; return { b: b, due: day(CARD_GAPS[b]) }; }
+  function dueIds(o) { return Object.keys(o || {}).filter(function (id) { return isDue(o[id]); }).sort(function (a, b) { return due(o[a]) - due(o[b]) || (o[b].n || 0) - (o[a].n || 0); }); }
+  function daysTo(w) { return Math.round((due(w) - day(0)) / 864e5); }
+  return { GAPS: GAPS, day: day, due: due, isDue: isDue, wrong: wrong, right: right, card: card, dueIds: dueIds, daysTo: daysTo };
+})();
+/* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
+   Usage: window.UPSC.start(TEST)
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mode,mark,neg,qual,subject,questions:[{id,t,q,g,o:[4],a,ex,w:[4],h:{t,q,g,o,ex,w},s}]}   (g = figure as SVG, drawn at [fig] in q; see qtext.js)
+   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT), mode = 'practice' to preselect it. */
+(function () {
+  'use strict';
+  var L = 'abcd';
+  var app, T, st, tick, view = 'home', lastR = null, lastF = 'all';
+  var LANG = 'both';
+  function sv(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function ld(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function rm(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
+  function fmt(sec) { sec = Math.max(0, Math.round(sec)); var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return (h ? h + ':' : '') + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function MK() { return T.mark || 2; }
+  function PEN() { return MK() * (T.neg != null ? T.neg : 1 / 3); }
+  function KEY() { return 'upsc:' + T.id; }
+  function HKEY() { return 'upsc-hist:' + T.id; }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function Q(i) { return T.questions[st.order[i]]; }
+  function save() { if (st && !st.done) { st.elapsed = elapsed(); sv(KEY(), st); } }
+  function elapsed() { return st.elapsed0 + (Date.now() - st.t0) / 1000; }
+
+  /* ---------- i18n ---------- */
+  var UI = {
+    all: ['← All tests', '← सभी टेस्ट'], chap: ['← The chapter', '← अध्याय'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
+    exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
+    mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
+    time: ['Time limit (minutes)', 'समय सीमा (मिनट)'], notimer: ['0 = no timer', '0 = कोई टाइमर नहीं'], order: ['Question order', 'प्रश्न क्रम'],
+    asset: ['As set', 'निर्धारित क्रम'], shuf: ['Shuffled', 'मिश्रित क्रम'], lang: ['Language', 'भाषा'], start: ['Start test', 'टेस्ट शुरू करें'],
+    resume: ['Resume saved attempt', 'सहेजा गया प्रयास जारी रखें'], answered: ['answered', 'उत्तरित'],
+    keys: ['Keys while testing: 1–4 or A–D to choose · → / N next · ← / P previous · M mark for review', 'कुंजियाँ: 1–4 या A–D उत्तर चुनें · → / N अगला · ← / P पिछला · M समीक्षा हेतु चिह्नित'],
+    prev: ['Your previous attempts', 'आपके पिछले प्रयास'], date: ['Date', 'तिथि'], score: ['Score', 'अंक'], correct: ['Correct', 'सही'], wrong: ['Wrong', 'गलत'],
+    skipped: ['Skipped', 'छोड़े'], timeT: ['Time', 'समय'], submit: ['Submit', 'जमा करें'], question: ['Question', 'प्रश्न'], of: ['of', '/'],
+    back: ['← Previous', '← पिछला'], clear: ['Clear', 'हटाएँ'], mfr: ['Mark for review', 'समीक्षा हेतु चिह्नित करें'], unmark: ['Unmark', 'चिह्न हटाएँ'],
+    next: ['Save & next →', 'सहेजें और आगे →'], saveL: ['Save', 'सहेजें'], pal: ['Question palette', 'प्रश्न पैलेट'], ans: ['Answered', 'उत्तरित'],
+    notans: ['Not answered', 'अनुत्तरित'], marked: ['Marked', 'चिह्नित'], notvis: ['Not visited', 'नहीं देखा'], subtest: ['Submit test', 'टेस्ट जमा करें'],
+    confirm: ['Submit the test?', 'क्या टेस्ट जमा करना है?'], after: ['After submission you will see your score and a full explanation for every option.', 'जमा करने के बाद आपको अंक और हर विकल्प की पूरी व्याख्या दिखेगी।'],
+    keep: ['Keep going', 'जारी रखें'], result: ['Result', 'परिणाम'], net: ['net score', 'शुद्ध अंक'], acc: ['accuracy', 'सटीकता'], taken: ['time taken', 'लिया गया समय'],
+    na: ['not attempted', 'अनुत्तरित'],
+    cut: ['For reference, the UPSC Prelims GS Paper I general-category cut-off has usually fallen between roughly 75 and 100 out of 200 in recent years. Aim for a net score of 110+ in practice to be safe.', 'संदर्भ के लिए: हाल के वर्षों में UPSC प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I का सामान्य वर्ग कट-ऑफ लगभग 75 से 100 (200 में से) के बीच रहा है। सुरक्षित रहने के लिए अभ्यास में 110+ शुद्ध अंक का लक्ष्य रखें।'],
+    tperf: ['Topic-wise performance', 'विषयवार प्रदर्शन'], topic: ['Topic', 'विषय'], qn: ['Qs', 'प्रश्न'], retake: ['Retake test', 'टेस्ट दोबारा दें'],
+    redo: ['Retake only wrong + skipped', 'केवल गलत + छोड़े गए दोबारा'], ae: ['Answers and explanations', 'उत्तर और व्याख्या'], allf: ['All', 'सभी'],
+    answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
+    yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
+    corr2: ['Correct', 'सही'], drop: ['Dropped by UPSC: not scored', 'UPSC द्वारा हटाया गया: अंक नहीं'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या'], home: ['Home', 'मुख पृष्ठ'],
+    weakl: ['Your weakest chapters across all tests →', 'सभी टेस्ट में आपके सबसे कमज़ोर अध्याय →'],
+    qualT: ['Qualifying', 'अर्हक'], bm: ['Bookmark', 'बुकमार्क'], bmd: ['Bookmarked', 'बुकमार्क किया'],
+    qualcut: ['CSAT is qualifying: you need at least 66.67 out of 200 (33%). Aim for 100+ in practice so a tough paper cannot catch you out.', 'CSAT अर्हक है: 200 में से कम से कम 66.67 (33%) अंक चाहिए। अभ्यास में 100+ का लक्ष्य रखें ताकि कठिन प्रश्नपत्र में भी जोखिम न रहे।']
+  };
+  function lb(k) { var v = UI[k]; if (!v) return k; return LANG === 'en' ? v[0] : LANG === 'hi' ? v[1] : v[0] + ' / ' + v[1]; }
+  function hasHi(q) { return !!(q && q.h); }
+  /* bilingual text: en string, hi string; block=true puts Hindi on its own line */
+  function bi(en, hi, block) {
+    if (LANG === 'hi') return esc(hi || en);
+    if (LANG === 'en' || !hi) return esc(en);
+    return esc(en) + (block ? '<div class="hi">' + esc(hi) + '</div>' : ' <span class="hi-in">/ ' + esc(hi) + '</span>');
+  }
+  function H(q, f, i) { if (!q.h) return ''; return i == null ? q.h[f] : (q.h[f] || [])[i]; }
+  function langBar() {
+    return '<div class="langbar" role="group" aria-label="Language">' + [['en', 'EN'], ['hi', 'हिन्दी'], ['both', 'EN + हिं']].map(function (p) {
+      return '<button data-lang="' + p[0] + '"' + (LANG === p[0] ? ' class="on"' : '') + '>' + p[1] + '</button>'; }).join('') + '</div>';
+  }
+  function wireLang(root) {
+    (root || document).querySelectorAll('.langbar button').forEach(function (b) {
+      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); var c = document.body.classList; c.remove('lang-en', 'lang-hi', 'lang-both'); c.add('lang-' + LANG); refresh(); };
+    });
+  }
+  function crumb() {
+    var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb(T.chapter ? 'chap' : 'all') + '</a>';
+    return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
+  }
+  function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
+  function bmGet() { return ld('upsc-bm') || {}; }
+  function bmBtn(q) { var on = !!bmGet()[q.id]; return '<button class="btn bmk' + (on ? ' on' : '') + '" data-bm="' + esc(q.id) + '" aria-pressed="' + on + '">' + (on ? '★ ' + lb('bmd') : '☆ ' + lb('bm')) + '</button>'; }
+  function wireBm(root) {
+    (root || document).querySelectorAll('[data-bm]').forEach(function (b) {
+      b.onclick = function () { var B = bmGet(), id = b.getAttribute('data-bm'); if (B[id]) delete B[id]; else B[id] = Date.now(); sv('upsc-bm', B); var on = !!B[id]; b.className = 'btn bmk' + (on ? ' on' : ''); b.setAttribute('aria-pressed', on); b.innerHTML = on ? '★ ' + lb('bmd') : '☆ ' + lb('bm'); };
+    });
+  }
+  function refresh() {
+    if (view === 'home') home();
+    else if (view === 'test') { renderTop(); renderQ(); renderPal(); }
+    else if (view === 'results') results(lastR, lastF);
+  }
+
+  /* ---------- home ---------- */
+  function home() {
+    setView('home'); clearInterval(tick); document.onkeydown = null;
+    var saved = ld(KEY()), hist = ld(HKEY()) || [];
+    // a saved attempt stores question positions, so it only fits the same list of questions
+    if (saved && saved.qids && saved.qids.join() !== T.questions.map(function (q) { return q.id; }).join()) saved = null;
+    var n = T.questions.length, topics = {}, topicsHi = {};
+    T.questions.forEach(function (q) { var g = grp(q); topics[g] = (topics[g] || 0) + 1; topicsHi[g] = grpHi(q) || topicsHi[g]; });
+    var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
+    var mins = T.minutes || Math.round(n * 1.2);
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + bi(T.title, T.title_hi, true) + '</h1>' + (T.desc ? '<p class="muted">' + bi(T.desc, T.desc_hi, true) + '</p>' : '') +
+      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + r2((n - T.questions.filter(function (q) { return q.x; }).length) * MK()) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div>' + (T.qual ? '<div class="stat"><b>' + T.qual + '</b>' + lb('qualT') + '</div>' : '') + '</div>' +
+      '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
+      '<h2>' + lb('settings') + '</h2>' +
+      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice"' + (T.mode === 'practice' ? ' selected' : '') + '>' + lb('prac') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + ': +' + MK() + ' / −' + r2(PEN()) + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
+      '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
+      '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">' + lb('start') + '</button>' + (saved && !saved.done ? '<button class="btn" id="resume">' + lb('resume') + ' (' + Object.keys(saved.ans).length + ' ' + lb('answered') + ')</button>' : '') + '</div>' +
+      '<p class="kbd" style="margin-top:14px">' + lb('keys') + '</p></div>';
+    if (hist.length) {
+      h += '<div class="card" style="margin-top:16px"><h2>' + lb('prev') + '</h2><table class="hist"><tr><th>' + lb('date') + '</th><th class="n">' + lb('score') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th class="n">' + lb('timeT') + '</th></tr>' +
+        hist.slice(-10).reverse().map(function (x) { return '<tr><td>' + esc(x.d) + '</td><td class="n"><b>' + x.s + '</b>/' + x.m + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td class="n">' + fmt(x.t) + '</td></tr>'; }).join('') + '</table></div>';
+    }
+    app.innerHTML = h + '</div>';
+    wireLang(app);
+    document.getElementById('go').onclick = function () {
+      var order = T.questions.map(function (_, i) { return i; });
+      if (document.getElementById('shuf').value === '1') shuffle(order);
+      st = { u: location.href, ti: T.title, th: T.title_hi, qids: T.questions.map(function (q) { return q.id; }), order: order, ans: {}, mk: {}, vis: {}, cur: 0, mode: document.getElementById('mode').value, neg: document.getElementById('neg').value === '1', limit: (+document.getElementById('mins').value || 0) * 60, elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var r = document.getElementById('resume');
+    if (r) r.onclick = function () { st = saved; st.elapsed0 = saved.elapsed || 0; st.t0 = Date.now(); test(); };
+    window.scrollTo(0, 0);
+  }
+
+  function counts() {
+    var a = 0, m = 0;
+    for (var i = 0; i < st.order.length; i++) { var id = st.order[i]; if (st.ans[id] != null) a++; if (st.mk[id]) m++; }
+    return { a: a, m: m, u: st.order.length - a };
+  }
+
+  /* ---------- test ---------- */
+  function test() {
+    setView('test'); clearInterval(tick);
+    app.innerHTML = '<div class="topbar" id="tb"></div><div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
+    renderTop(); renderQ(); renderPal(); upTimer();
+    tick = setInterval(function () { upTimer(); if (Math.round(elapsed()) % 5 === 0) save(); }, 1000);
+    document.onkeydown = onKey;
+  }
+  function renderTop() {
+    var tb = document.getElementById('tb'); if (!tb) return;
+    tb.innerHTML = '<div class="wrap"><div class="ttl">' + bi(T.title, T.title_hi) + '</div>' + langBar() + '<div class="timer" id="tm"></div><button class="btn danger" id="sub">' + lb('submit') + '</button></div>';
+    wireLang(tb); document.getElementById('sub').onclick = confirmSubmit; upTimer();
+  }
+  function upTimer() {
+    var el = document.getElementById('tm'); if (!el || !st) return;
+    var e = elapsed();
+    if (st.limit) { var left = st.limit - e; el.textContent = '⏱ ' + fmt(left); el.className = 'timer' + (left < 300 ? ' low' : ''); if (left <= 0) { submit(); } }
+    else el.textContent = '⏱ ' + fmt(e);
+  }
+  function renderQ() {
+    var i = st.cur, q = Q(i), id = st.order[i];
+    st.vis[id] = 1;
+    var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></div>' +
+      '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+    q.o.forEach(function (o, k) {
+      var cls = 'opt';
+      if (locked) { if (isR(q, k)) cls += ' right'; else if (k === chosen) cls += q.x ? ' sel' : ' wrong'; }
+      else if (k === chosen) cls += ' sel';
+      h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></button>';
+    });
+    if (locked) h += explain(q, chosen);
+    h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>' + lb('back') + '</button>' +
+      '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>' + lb('clear') + '</button></div>' +
+      '<div class="row">' + bmBtn(q) + '<button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
+      '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? lb('saveL') : lb('next')) + '</button></div></div>';
+    var qp = document.getElementById('qp'); qp.innerHTML = h;
+    qp.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { choose(+b.getAttribute('data-k')); }; });
+    wireBm(qp);
+    document.getElementById('pv').onclick = function () { go(st.cur - 1); };
+    document.getElementById('nx').onclick = function () { if (st.cur < st.order.length - 1) go(st.cur + 1); else { save(); renderPal(); } };
+    document.getElementById('cl').onclick = function () { delete st.ans[id]; save(); renderQ(); renderPal(); };
+    document.getElementById('mkb').onclick = function () { if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); };
+  }
+  function choose(k) {
+    var id = st.order[st.cur];
+    if (st.mode === 'practice' && st.locked[id]) return;
+    st.ans[id] = k;
+    if (st.mode === 'practice') st.locked[id] = 1;
+    save(); renderQ(); renderPal();
+  }
+  function go(i) { if (i < 0 || i >= st.order.length) return; st.cur = i; save(); renderQ(); renderPal(); window.scrollTo(0, 0); }
+  function renderPal() {
+    var c = counts(), h = '<h2>' + lb('pal') + '</h2><div class="small muted">' + lb('ans') + ' ' + c.a + ' · ' + lb('notans') + ' ' + c.u + ' · ' + lb('marked') + ' ' + c.m + '</div><div class="pal">';
+    st.order.forEach(function (id, i) {
+      var cls = st.ans[id] != null ? (st.mk[id] ? 'am' : 'an') : (st.mk[id] ? 'mk' : (st.vis[id] ? 'nv' : ''));
+      if (i === st.cur) cls += ' cur';
+      h += '<button class="' + cls + '" data-i="' + i + '">' + (i + 1) + '</button>';
+    });
+    h += '</div><div class="legend"><span><i style="background:var(--okbg);border-color:var(--ok)"></i>' + lb('ans') + '</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>' + lb('notans') + '</span><span><i style="background:var(--mkbg);border-color:var(--mk)"></i>' + lb('marked') + '</span><span><i></i>' + lb('notvis') + '</span></div>' +
+      '<button class="btn danger" style="width:100%;margin-top:14px" id="sub2">' + lb('subtest') + '</button>';
+    var pp = document.getElementById('pp'); pp.innerHTML = h;
+    pp.querySelectorAll('.pal button').forEach(function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
+    document.getElementById('sub2').onclick = confirmSubmit;
+  }
+  function onKey(e) {
+    if (!st || st.done || document.querySelector('.modal')) return;
+    if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    var k = (e.key || '').toLowerCase();
+    if (k.length === 1 && '1234'.indexOf(k) >= 0) choose(+k - 1);
+    else if (k.length === 1 && 'abcd'.indexOf(k) >= 0) choose(L.indexOf(k));
+    else if (k === 'arrowright' || k === 'n') go(st.cur + 1);
+    else if (k === 'arrowleft' || k === 'p') go(st.cur - 1);
+    else if (k === 'm') { var id = st.order[st.cur]; if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); }
+  }
+  function confirmSubmit() {
+    var c = counts(), d = document.createElement('div'); d.className = 'modal';
+    d.innerHTML = '<div class="card"><h2>' + lb('confirm') + '</h2><p>' + lb('ans') + ' <b>' + c.a + '</b> · ' + lb('notans') + ' <b>' + c.u + '</b> · ' + lb('marked') + ' <b>' + c.m + '</b></p><p class="small muted">' + lb('after') + '</p><div class="row" style="justify-content:flex-end"><button class="btn" id="no">' + lb('keep') + '</button><button class="btn danger" id="yes">' + lb('submit') + '</button></div></div>';
+    document.body.appendChild(d);
+    d.querySelector('#no').onclick = function () { d.remove(); };
+    d.querySelector('#yes').onclick = function () { d.remove(); submit(); };
+  }
+  function submit() {
+    if (st.done) return;
+    clearInterval(tick); document.onkeydown = null;
+    st.elapsed = elapsed(); st.done = true;
+    var r = score();
+    var hist = ld(HKEY()) || [];
+    hist.push({ d: new Date().toLocaleString(), s: r.net, m: r.max, c: r.c, w: r.w, k: r.k, t: Math.round(st.elapsed) });
+    sv(HKEY(), hist.slice(-30)); rm(KEY());
+    try {
+      var la = {}; st.order.forEach(function (id) { if (st.ans[id] != null) la[T.questions[id].id] = st.ans[id]; });
+      sv('upsc-lastans:' + T.id, { d: Date.now(), a: la });
+      var dt = new Date(), dk = 'upsc-day:' + dt.getFullYear() + '-' + String(dt.getMonth() + 1).padStart(2, '0') + '-' + String(dt.getDate()).padStart(2, '0');
+      var dl = ld(dk) || []; if (dl.indexOf(T.id) < 0) dl.push(T.id); sv(dk, dl);
+    } catch (e) {}
+    track(r);
+    results(r, 'all');
+  }
+  function track(r) {
+    try {
+      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, SN = ld('upsc-seen') || {}, now = Date.now();
+      st.order.forEach(function (id) {
+        var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
+        if (q.x) return;
+        if (a == null) { x.k++; return; }
+        SN[q.id] = isR(q, a) ? 1 : 0;   // last result of every question, read by practice.js
+        if (isR(q, a)) { x.c++; if (W[q.id]) { var nw = SRS.right(W[q.id]); if (nw) W[q.id] = nw; else delete W[q.id]; } }
+        else { x.w++; W[q.id] = SRS.wrong(W[q.id], T.id); }
+      });
+      sv('upsc-wrong', W); sv('upsc-stats', S); sv('upsc-seen', SN);
+      sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });
+    } catch (e) {}
+  }
+  // Papers that mix subjects (previous papers, mocks) are reported by subject; single-subject tests by topic.
+  var SUB_HI = { 'Polity': 'राजव्यवस्था', 'History': 'इतिहास', 'Art & Culture': 'कला एवं संस्कृति', 'Geography': 'भूगोल', 'Economy': 'अर्थव्यवस्था', 'Environment': 'पर्यावरण', 'Science & Technology': 'विज्ञान एवं प्रौद्योगिकी', 'Security & Defence': 'सुरक्षा एवं रक्षा', 'Society & Social Justice': 'समाज एवं सामाजिक न्याय', 'Current Affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT' };
+  function YR(q) { return q.y ? ' · UPSC ' + q.y : ''; }   // year of a real question shown outside its paper
+  function grp(q) { return q.s || q.t; }
+  function grpHi(q) { return q.s ? SUB_HI[q.s] : q.h && q.h.t; }
+  function score() {
+    var c = 0, w = 0, k = 0, dr = 0, by = {}, byHi = {};
+    st.order.forEach(function (id) {
+      if (T.questions[id].x) { dr++; return; }
+      var q = T.questions[id], a = st.ans[id], g = grp(q), t = by[g] || (by[g] = { n: 0, c: 0, w: 0, k: 0 });
+      byHi[g] = grpHi(q) || byHi[g];
+      t.n++;
+      if (a == null) { k++; t.k++; } else if (isR(q, a)) { c++; t.c++; } else { w++; t.w++; }
+    });
+    var pen = st.neg ? PEN() : 0;
+    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * MK() - w * pen), max: r2((st.order.length - dr) * MK()), neg: r2(w * pen), dr: dr };
+  }
+
+  /* ---------- results ---------- */
+  function results(r, f) {
+    setView('results'); lastR = r; lastF = f || 'all';
+    var n = st.order.length, att = r.c + r.w;
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + lb('result') + ': ' + bi(T.title, T.title_hi) + '</h1>' +
+      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + r2(r.c * MK()) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
+      (r.dr ? '<p class="small muted">' + r.dr + ' × ' + lb('drop') + '</p>' : '') + '<p class="small muted">' + lb(T.qual ? 'qualcut' : 'cut') + '</p>' +
+      '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
+      Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
+      '</table>' + (T.qual || !T.home ? '' : '<p class="small"><a href="' + esc(T.home.replace(/index\.html$/, 'practice.html')) + '">' + lb('weakl') + '</a></p>') + '<div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
+      '<div class="card" style="margin-top:16px"><h2>' + lb('ae') + '</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
+    app.innerHTML = h;
+    wireLang(app);
+    document.getElementById('again').onclick = home;
+    var rd = document.getElementById('redo');
+    if (rd) rd.onclick = function () {
+      var ids = st.order.filter(function (id) { return !T.questions[id].x && !isR(T.questions[id], st.ans[id]); });
+      st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * ((T.minutes || 120) * 60 / Math.max(1, T.questions.length))), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var F = [['all', lb('allf') + ' (' + n + ')'], ['wrong', lb('wrong') + ' (' + r.w + ')'], ['skip', lb('na') + ' (' + r.k + ')'], ['right', lb('correct') + ' (' + r.c + ')'], ['mk', lb('marked') + ' (' + Object.keys(st.mk).length + ')']];
+    var fl = document.getElementById('flt');
+    fl.innerHTML = F.map(function (x) { return '<button data-f="' + x[0] + '"' + (x[0] === lastF ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('');
+    fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
+    review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
+  }
+  // q.b is a second option that UPSC also accepted as correct (rare; written "ANS: c/d")
+  function isR(q, k) { return k != null && (k === q.a || k === q.b); }
+  function ansL(q) { return '(' + L[q.a] + ')' + (q.b != null ? ' / (' + L[q.b] + ')' : ''); }
+  function explain(q, chosen) {
+    var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
+    var h = '<div class="expl">';
+    if (q.x) h += '<b>' + lb('drop') + '</b>\n' + bi(q.ex, hiEx, true);
+    else if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(q.o[q.a])) + '</b>\n' + esc(q.ex);
+    if (!q.x && LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(hiOpt)) + '</b>\n' + esc(hiEx) + '</div>';
+    h += '</div>';
+    if (q.w && q.w.length) {
+      h += '<div class="why"><div class="whyh">' + lb('why') + '</div>';
+      q.w.forEach(function (w, k) {
+        if (!w) return;
+        var tag = (q.x ? '' : isR(q, k) ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
+        h += '<div class="' + (isR(q, k) ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
+      });
+      h += '</div>';
+    }
+    return h;
+  }
+  function review(f) {
+    var out = '';
+    st.order.forEach(function (id, i) {
+      var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
+      if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
+      var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+      q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
+    });
+    var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
+  }
+
+  window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('upsc-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };
+})();
+</script><script>UPSC.start(window.TEST);</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="../app.html">Back them up, or use the site without internet</a>.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="../app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script></body></html>
