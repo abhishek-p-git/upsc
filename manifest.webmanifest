@@ -1,0 +1,45 @@
+{
+ "name": "UPSC Prelims 2027",
+ "short_name": "UPSC 2027",
+ "description": "Bilingual UPSC Prelims 2027 practice, notes and revision.",
+ "id": "/upsc/",
+ "start_url": "./index.html",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F3F5FA",
+ "theme_color": "#2348C9",
+ "icons": [
+  {
+   "src": "assets/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "assets/icon-mask-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ],
+ "shortcuts": [
+  {
+   "name": "Today's tasks",
+   "url": "./plan.html"
+  },
+  {
+   "name": "Revision",
+   "url": "./revision.html"
+  },
+  {
+   "name": "CA live",
+   "url": "./ca-live/index.html"
+  }
+ ]
+}

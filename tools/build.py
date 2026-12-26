@@ -38,7 +38,7 @@ Pages      : data/pages/pyq-ncert.md, data/pages/updates.md (+ .hi.md)
 
 Run:  python3 tools/build.py
 """
-import json, re, sys, html, collections, pathlib, datetime
+import json, re, sys, html, collections, pathlib, datetime, hashlib, zlib
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import notes_md  # noqa: E402
@@ -247,6 +247,10 @@ ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclic
 try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
 window.SITE_LANG=function(){return L};})();</script>"""
 
+# keeps a copy of every page that is opened, so it also opens without internet (tools/sw.js)
+SW_JS = ("<script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){"
+         "navigator.serviceWorker.register('SW').catch(function(){})})</script>")
+
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>'
          '<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap">')
 
@@ -259,13 +263,14 @@ def shell(title, body, depth=0, active='', lang_toggle=True, scripts='', desc=''
             '<button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div>') if lang_toggle else ''
     header = (f'<header class="site-h"><div class="in"><a class="brandmark" href="{pre}index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a>'
               f'<nav class="site-nav" aria-label="Sections">{nav}</nav>{lang}</div></header>')
-    footer = ('<footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only.</span>'
-              '<span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं।</span></footer>')
+    footer = ('<footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="' + pre + 'app.html">Back them up, or use the site without internet</a>.</span>'
+              '<span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="' + pre + 'app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer>')
     meta_desc = f'<meta name="description" content="{E(desc)}">' if desc else ''
     return ('<!DOCTYPE html>\n<html lang="en"><head><meta charset="utf-8">'
             '<meta name="viewport" content="width=device-width,initial-scale=1">'
-            f'<title>{E(title)}</title>{meta_desc}{FONTS}<style>{css()}</style></head>'
-            f'<body class="lang-both">{header}{body}{footer}{SITE_JS}{scripts}</body></html>\n')
+            f'<title>{E(title)}</title>{meta_desc}<link rel="manifest" href="{pre}manifest.webmanifest"><link rel="icon" href="{pre}assets/icon-192.png">'
+            f'<link rel="apple-touch-icon" href="{pre}assets/icon-180.png"><meta name="theme-color" content="#2348C9">{FONTS}<style>{css()}</style></head>'
+            f'<body class="lang-both">{header}{body}{footer}{SITE_JS}{scripts}{SW_JS.replace("SW", pre + "sw.js")}</body></html>\n')
 
 
 # nav-specific CSS: in "both" mode the nav shows English only
@@ -623,6 +628,8 @@ def build():
     (ROOT / 'flashcards.html').write_text(flashcards_page(notes), encoding='utf-8')
     (ROOT / 'plan.html').write_text(plan_page(catalog, note_list, ncert), encoding='utf-8')
     (ROOT / 'index.html').write_text(home_page(catalog, note_list, live_months, updates, stats, hi_stats, ncert), encoding='utf-8')
+    (ROOT / 'app.html').write_text(app_page(), encoding='utf-8')
+    write_offline()
     (ROOT / 'catalog.json').write_text(json.dumps({'total': sum(stats.values()), 'hindi': sum(hi_stats.values()),
                                                    'folders': catalog, 'notes': note_list}, ensure_ascii=False, indent=1), encoding='utf-8')
     print('TOTAL', sum(stats.values()), dict(stats), '| Hindi', sum(hi_stats.values()), dict(hi_stats), '| notes', len(note_list))
@@ -905,6 +912,74 @@ def mock_page():
     # not from the real papers, the fixed mocks or CSAT: those are taken as whole papers
     body = ('<div id="app"></div>' + ''.join(f'<script src="assets/bank-{k}.js"></script>' for k in BANK_KINDS[:5]) + '<script>' + tool_js('engine.js') + '</script><script>' + js + '</script>')
     return shell('Random UPSC mock', body, depth=0, active='', lang_toggle=False)
+
+
+# pages that can be saved for use without internet, in the groups shown on app.html
+PACKS = [
+    ('core', 'Main pages, revision, flashcards and the question bank', 'मुख्य पृष्ठ, दोहराव, फ़्लैशकार्ड और प्रश्न बैंक', ['', 'assets']),
+    ('notes', 'Notes: short and detailed', 'नोट्स: संक्षिप्त और विस्तृत', ['notes', 'detail']),
+    ('ncert', 'NCERT notes and chapter quizzes', 'NCERT नोट्स और अध्याय क्विज़', ['ncert', 'ncert-quiz']),
+    ('gs', 'Subject tests and map tests', 'विषय टेस्ट और मानचित्र टेस्ट', ['other-questions', 'map-practice']),
+    ('ca', 'Current affairs and CA live', 'करेंट अफेयर्स और CA लाइव', ['current-affairs-questions', 'ca-live']),
+    ('pyq', 'Solved UPSC papers', 'हल किए UPSC प्रश्नपत्र', ['pyq-papers']),
+    ('mock', 'GS mocks and CSAT', 'GS मॉक और CSAT', ['mock-tests', 'csat-questions'])]
+
+
+def write_offline():
+    """manifest.webmanifest, sw.js and assets/offline.json: every page of each group with a short hash, so app.html
+    fetches only what is new. Printable -pdf pages are left out."""
+    packs = []
+    for pid, en, hi, dirs in PACKS:
+        files, size, disk = {}, 0, 0
+        for d in dirs:
+            for f in sorted((ROOT / d).glob('*')):
+                if f.suffix not in ('.html', '.js', '.png') or f.stem.endswith('-pdf') or (d == '' and f.name == 'sw.js'):
+                    continue
+                raw = f.read_bytes()
+                files[(d + '/' if d else '') + f.name] = hashlib.sha1(raw).hexdigest()[:8]
+                size += len(zlib.compress(raw, 1)) * .88   # close to what the server sends
+                disk += len(raw)
+        packs.append({'id': pid, 'en': en, 'hi': hi, 'kb': round(size / 1000), 'disk': round(disk / 1000), 'f': files})
+    (ROOT / 'assets' / 'offline.json').write_text(json.dumps({'packs': packs}, ensure_ascii=False, separators=(',', ':')) + '\n', encoding='utf-8')
+    (ROOT / 'sw.js').write_text((TOOLS / 'sw.js').read_text(encoding='utf-8'), encoding='utf-8')
+    icon = lambda n, size, purpose='any': {'src': f'assets/{n}.png', 'sizes': f'{size}x{size}', 'type': 'image/png', 'purpose': purpose}
+    man = {'name': 'UPSC Prelims 2027', 'short_name': 'UPSC 2027', 'description': 'Bilingual UPSC Prelims 2027 practice, notes and revision.',
+           'id': '/upsc/', 'start_url': './index.html', 'scope': './', 'display': 'standalone', 'background_color': '#F3F5FA', 'theme_color': '#2348C9',
+           'icons': [icon('icon-192', 192), icon('icon-512', 512), icon('icon-mask-512', 512, 'maskable')],
+           'shortcuts': [{'name': n, 'url': './' + u} for n, u in (("Today's tasks", 'plan.html'), ('Revision', 'revision.html'), ('CA live', 'ca-live/index.html'))]}
+    (ROOT / 'manifest.webmanifest').write_text(json.dumps(man, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
+
+
+def app_page():
+    h = lambda en, hi: f'<h2>{bih(en, hi)}</h2>'
+    p = lambda en, hi, cls='sub': f'<p class="{cls}">{bi(en, hi)}</p>'
+    li = lambda en, hi: f'<li>{bi(en, hi)}</li>'
+    body = ('<main class="page ap"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div>'
+            f'<h1>{bih("Backup, and use without internet", "बैकअप, और बिना इंटरनेट इस्तेमाल")}</h1>'
+            + p('Keep your scores safe, open the site where there is no signal, and put it on your phone like an app.',
+                'अपने अंक सुरक्षित रखें, जहाँ सिग्नल न हो वहाँ भी साइट खोलें, और इसे फ़ोन पर ऐप की तरह रखें।', 'lede')
+            + '<section class="sec">' + h('Back up your progress', 'अपनी प्रगति का बैकअप लें')
+            + p('Your scores, mistakes, bookmarks and ticks are kept only in this browser. If you clear its data, change your phone or lose it, they are gone. Save a backup file every week or two. The same file moves your progress to another phone or computer.',
+                'आपके अंक, गलतियाँ, बुकमार्क और टिक केवल इसी ब्राउज़र में रहते हैं। ब्राउज़र का डेटा मिटाने, फ़ोन बदलने या खोने पर ये चले जाएँगे। हर एक-दो सप्ताह में बैकअप फ़ाइल बनाएँ। यही फ़ाइल आपकी प्रगति दूसरे फ़ोन या कंप्यूटर पर ले जाती है।')
+            + '<div id="have"></div><div class="row"><button class="btn pri" id="bk">' + bih('Save a backup file', 'बैकअप फ़ाइल बनाएँ') + '</button>'
+            + '<button class="btn" id="sh" hidden>' + bih('Send it to yourself', 'ख़ुद को भेजें') + '</button>'
+            + '<label class="btn" for="rf">' + bih('Restore from a file', 'फ़ाइल से वापस लाएँ') + '</label><input type="file" id="rf" class="vh" accept=".txt,.json,text/plain,application/json"></div>'
+            + '<div id="bmsg"></div><div id="cmp"></div></section>'
+            + '<section class="sec">' + h('Save pages for use without internet', 'बिना इंटरनेट के लिए पृष्ठ सहेजें')
+            + p('Every page you open is kept on this device and opens again without internet. To have pages you have not opened yet, save them here on Wi-Fi. Come back once a week and tap Update for new current affairs sets.',
+                'आप जो भी पृष्ठ खोलते हैं वह इस डिवाइस पर रहता है और बिना इंटरनेट फिर खुलता है। जो पृष्ठ अभी नहीं खोले, उन्हें Wi-Fi पर यहाँ सहेजें। नए करेंट अफेयर्स सेट के लिए सप्ताह में एक बार आकर अपडेट दबाएँ।')
+            + '<div class="row"><button class="btn pri" id="all"></button></div><p class="sub" id="disk"></p><div id="pbar" class="pgbar" hidden><i></i></div><p class="sub" id="ptxt" role="status"></p><div id="msg"></div>'
+            + '<div class="tl" id="packs"></div>'
+            + p('Printable PDF pages, The Hindu and links to other websites still need internet.', 'छापने वाले PDF पृष्ठ, द हिंदू और दूसरी वेबसाइटों के लिंक के लिए इंटरनेट चाहिए।') + '</section>'
+            + '<section class="sec">' + h('Put it on your phone like an app', 'फ़ोन पर ऐप की तरह रखें') + '<div id="inst"></div><div id="how"><ul class="howto">'
+            + li('Android, Chrome: tap the three dots at the top, then “Add to Home screen” or “Install app”. Your scores come along.',
+                 'Android, Chrome: ऊपर तीन बिंदु दबाएँ, फिर “Add to Home screen” या “Install app”। आपके अंक साथ रहते हैं।')
+            + li('iPhone, Safari: tap the Share button, then “Add to Home Screen”. The app keeps its own scores and starts empty, so save a backup file in Safari first and restore it in the app.',
+                 'iPhone, Safari: Share बटन दबाएँ, फिर “Add to Home Screen”। ऐप अपने अंक अलग रखता है और ख़ाली शुरू होता है, इसलिए पहले Safari में बैकअप फ़ाइल बनाएँ और उसे ऐप में वापस लाएँ।'.replace('ख़ाली', 'खाली'))
+            + li('On an iPhone, Safari may delete a site’s saved scores when you do not open it for seven days. The installed app does not have this problem.',
+                 'iPhone पर सात दिन तक साइट न खोलने पर Safari उसके सहेजे अंक मिटा सकता है। इंस्टॉल किए ऐप में यह समस्या नहीं है।')
+            + '</ul></div></section></main><script>' + tool_js('app.js') + '</script>')
+    return shell('Backup, and use without internet', body, depth=0, active='', desc='Back up your scores, save pages for use without internet and install the site as an app.')
 
 
 def hindu_page():
@@ -1210,7 +1285,7 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
     <h2>{bih('Your progress', 'आपकी प्रगति')}</h2>
     <p class="sub">{bi('Accuracy by subject across every test you have submitted in this browser.', 'इस ब्राउज़र में जमा किए गए सभी टेस्ट में विषयवार सटीकता।')}</p>
     <div id="prog"></div>
-    <p style="margin-top:12px"><a class="btn" href="practice.html">{bih('Find and practise your weakest chapters', 'अपने सबसे कमज़ोर अध्याय देखें और अभ्यास करें')}</a></p>
+    <p style="margin-top:12px"><a class="btn" href="practice.html">{bih('Find and practise your weakest chapters', 'अपने सबसे कमज़ोर अध्याय देखें और अभ्यास करें')}</a> <a class="btn" href="app.html">{bih('Back up your progress', 'अपनी प्रगति का बैकअप लें')}</a></p>
   </div>
   <div>
     <h2>{bih('PYQs, NCERTs and updates', 'PYQ, NCERT और अपडेट')}</h2>
@@ -1300,7 +1375,7 @@ def plan_page(catalog, note_list, ncert):
             '<div class="tb-top"><div class="tb-prog"><div class="pgbar"><i id="bar"></i></div><span id="cnt"></span></div>'
             '<label class="tb-pace"><span class="l-en">Chapters or note sections a day</span><span class="l-hi">प्रतिदिन अध्याय या नोट्स के भाग</span> '
             '<select id="pace"><option value="auto">Auto: finish by February / फ़रवरी तक पूरा</option>' + ''.join(f'<option value="{i}">{i}</option>' for i in range(1, 9)) + '</select></label></div>'
-            '<div id="tasks" class="tasks"></div>'
+            '<div id="tasks" class="tasks"></div><p class="sub" id="bkn" hidden></p>'
             '<section class="sec"><h2><span class="l-en">This week</span><span class="l-hi sub">यह सप्ताह</span></h2><div id="week" class="week"></div><p class="sub" id="streak"></p><p class="sub" id="ncp"></p></section>'
             '<section class="sec"><h2><span class="l-en">Every day to 23 May</span><span class="l-hi sub">23 मई तक हर दिन</span></h2>'
             '<p class="sub"><span id="fin"></span> ' + bi('The plan is worked out again from your real progress each time you open this page, so a missed day only moves the rest.',

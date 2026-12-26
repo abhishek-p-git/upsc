@@ -42,6 +42,7 @@ A bilingual (English and Hindi) Prelims preparation site: **8,000+ practice ques
 | [PYQ & NCERT](pyq-ncert.html) | Official links for past papers and answer keys, the 2025 and 2026 subject mix, recurring themes, and an NCERT reading list by subject / पिछले प्रश्नपत्रों और उत्तर कुंजियों के आधिकारिक लिंक, विषयवार भार, बार-बार आने वाले विषय, NCERT सूची |
 | [Random mock](mock.html) | A random 100-question GS mock in UPSC-like subject proportions; resumes if you leave midway / UPSC जैसे विषय-अनुपात में यादृच्छिक 100-प्रश्न मॉक |
 | [Revision](revision.html) | Every question you got wrong comes back the next day, then after 3, 7 and 21 days until you know it; bookmarks are kept here too / हर ग़लत प्रश्न अगले दिन लौटता है, फिर याद होने तक 3, 7 और 21 दिन बाद; बुकमार्क भी यहीं हैं |
+| [Backup and offline use](app.html) | Save or restore a backup file of your scores, save pages so they open without internet, and install the site on a phone like an app / अपने अंकों की बैकअप फ़ाइल बनाएँ या वापस लाएँ, पृष्ठ सहेजें ताकि वे बिना इंटरनेट खुलें, और साइट को फ़ोन पर ऐप की तरह इंस्टॉल करें |
 | [Flashcards](flashcards.html) | More than 500 facts taken straight from the notes, with the same spaced repetition / नोट्स से सीधे लिए गए 500 से अधिक तथ्य, इसी अंतराल वाले दोहराव के साथ |
 | [Search](search.html) | Search all questions in English or Hindi by word or subject / सभी प्रश्नों में अंग्रेज़ी या हिन्दी में खोज |
 | [The Hindu](hindu.html) | Sign-in link to The Hindu's own e-paper, and a date-wise daily analysis in our own words (`assets/hindu-days.js`); the paper itself is never hosted / द हिंदू के अपने ई-पेपर का साइन-इन लिंक, और हमारे अपने शब्दों में तिथिवार दैनिक विश्लेषण; अख़बार स्वयं कभी होस्ट नहीं होता |
@@ -128,6 +129,8 @@ upsc/
 ├── flashcards.html               cards generated from data/notes by tools/flashcards.py
 ├── pyq-ncert.html                past papers and NCERT guide
 ├── mock.html, revision.html, search.html, updates.html
+├── app.html                      backup of scores, pages for use without internet, installing on a phone
+├── sw.js, manifest.webmanifest   offline copies and app details, written by tools/build.py from tools/sw.js
 ├── assets/bank-*.js              all questions, one file per section (used by mock, search, revision)
 ├── data/                         source files (English + Hindi)
 ├── docs/AUTOMATION.md            how the scheduled updates work

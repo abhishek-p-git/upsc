@@ -236,4 +236,11 @@
   var ps = $('pace'); ps.value = String(pace);
   ps.onchange = function () { pace = ps.value; sv('upsc-tb-pace2', pace); todayList(true); render(); ahead(); };
   render(); ahead();
+  /* scores live only in this browser: remind the reader when there is something to lose and no recent backup */
+  (function () {
+    var n = Object.keys(R).length, last = +g('upsc-backup') || 0; try { for (var i = 0; i < localStorage.length; i++) if (localStorage.key(i).indexOf('upsc-hist:') === 0) n++; } catch (e) {}
+    if (n < 5 || Date.now() - last < 14 * 864e5) return;
+    $('bkn').hidden = false;
+    $('bkn').innerHTML = (last ? bi('Your last backup is more than two weeks old.', 'आपका पिछला बैकअप दो सप्ताह से पुराना है।') : bi('Your scores are kept only in this browser and have no backup yet.', 'आपके अंक केवल इसी ब्राउज़र में हैं और उनका अभी कोई बैकअप नहीं है।')) + ' <a href="app.html">' + bi('Save a backup file', 'बैकअप फ़ाइल बनाएँ') + '</a>';
+  })();
 })();

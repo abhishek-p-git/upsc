@@ -20,6 +20,7 @@ The detailed chapters in `data/detail/` are a second place where the same facts 
    git add -A && git commit -m "<message>" && git pull --rebase && git -c push.negotiate=true push
    ```
    If `git pull --rebase` stops on a conflict in `data/pages/updates.md` (another run added an entry), keep both entries, newest first, then `git add` the file and `git rebase --continue`. For any other conflict, rebuild with `python3 tools/build.py` after resolving the source files under `data/`, never by hand-editing generated HTML.
+   The build also writes `sw.js`, `manifest.webmanifest` and `assets/offline.json` (the list of pages readers can save for use without internet, with a short hash of each). Commit them with the rest; they need no other step.
    End commit messages with the attribution lines the session provides, if any. If the smoke test cannot run (no browser), say so in the report; the build must still pass.
 
 ## 1. Current affairs live set (every 3 days)
