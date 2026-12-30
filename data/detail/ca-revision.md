@@ -970,6 +970,8 @@ Laureus winners; Tokyo motto; how Test finalists were chosen (2021). Arjuna "for
 
 No real question yet: the 2027 paper will be the first to use this year. UPSC takes a decision and asks who does it, where it is and what kind of body it is. Learn those, not the crores.
 
+Then try [CA Test 08](../current-affairs-questions/ca-08-india-2026.html): 50 questions on this chapter.
+
 **The State and its institutions**
 
 | What changed | Remember |
@@ -1071,7 +1073,7 @@ Judges besides the Chief Justice:
 
 - **Largest ship recycler in the world in 2025**, with **35.4%** of the work; 115 yards follow the **Hong Kong Convention**. Second in supplying seafarers.
 - National Waterways carried **218 million tonnes** in 2025-26; **32** are in use. Busiest major port: **Deendayal (Kandla)**, then Paradip.
-- **Foodgrain: 376.56 million tonnes** in 2025-26, a record. **Horticulture (fruit, vegetables and more): 377.78**, a little higher.
+- **Foodgrain: 378.54 million tonnes** in 2025-26, a record. **Horticulture (fruit, vegetables and more): 386.91**, a little higher.
 - **4.50 crore** students in higher education in 2023-24; **2.24 crore are women**.
 
 ```box Traps to expect

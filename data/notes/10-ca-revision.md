@@ -18,7 +18,7 @@ order: 10
 - **VB-G RAM G Act, 2025** (Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin)): replaced MGNREGA from **1 July 2026**; guarantees **125 days** of wage work a year to rural households (up from 100); funding moves to state-wise normative allocations.
 - Trade: India–UK Comprehensive Economic and Trade Agreement signed July 2025, in force 15 July 2026; **India–EU FTA** concluded 27 January 2026 at the India–EU Summit in New Delhi and signed in Brussels on 16 December 2026. The 8th Central Pay Commission is chaired by Justice Ranjana Prakash Desai.
 - **Cabinet decisions of 2026**: sale of 60.72% of **IDBI Bank** to Fairfax of Canada (the RBI must also clear it); an **Integrated Transport and Logistics Authority** to write one transport master plan. More in [India in 2026](../detail/ca-revision.html) and on the [schemes page](../schemes.html).
-- **Farm figures**: record foodgrain of 376.56 million tonnes in 2025-26. MSP: common paddy ₹2,441, wheat ₹2,610. Sugarcane FRP: ₹365 a quintal.
+- **Farm figures**: record foodgrain of 378.54 million tonnes in 2025-26. MSP: common paddy ₹2,441, wheat ₹2,610. Sugarcane FRP: ₹365 a quintal.
 
 ## Polity and governance
 
