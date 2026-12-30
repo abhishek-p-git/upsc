@@ -1064,7 +1064,7 @@ Judges besides the Chief Justice:
 **Culture and visitors**
 
 - **Sarnath**: India's **45th World Heritage Site** (Busan, July 2026). India is **sixth in the world**.
-- **Three temple bronzes** of Tamil Nadu came home from the **Smithsonian museum, USA**: a Chola **Nataraja**, a **Somaskanda** and a Vijayanagara **Saint Sundarar with Paravai**.
+- Two temple bronzes of Tamil Nadu came home from the **Smithsonian museum, USA** in May: a Chola **Somaskanda** and a Vijayanagara **Saint Sundarar with Paravai**. A Chola **Nataraja** there now belongs to India too, but stays in the museum **on loan until 2028**.
 - **Shabdalok**, Kolkata: museum of words and languages. **Gyan Bharatam**: 1.25 crore manuscripts counted.
 - **Bhopal Declaration**: BRICS culture ministers, August 2026. **Indraprastha Communiqué**: SCO dialogue of civilisations, New Delhi, November 2026.
 - **Travel and Tourism Development Index** (World Economic Forum): 31st in 2026, best in South Asia.
