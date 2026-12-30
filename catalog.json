@@ -1,6 +1,6 @@
 {
- "total": 8783,
- "hindi": 8783,
+ "total": 8808,
+ "hindi": 8808,
  "folders": [
   {
    "folder": "other-questions",
@@ -8114,14 +8114,54 @@
      "date": "2026-12-28",
      "period": "26–27 Dec 2026",
      "digest": "ca-live-2026-12-28-digest.html"
+    },
+    {
+     "id": "ca-live-2026-12-31",
+     "title": "CA Live: 28–30 Dec 2026",
+     "title_hi": "CA लाइव: 28–30 दिसंबर 2026",
+     "desc": "The end of the Winter Session, the Railways Bill, new Bills on GI tags, trade marks and designs, the Law Commission on sentencing, highways and motor vehicles, High Court judges, two RBI reports, TReDS securities, India's largest crops, barrier-free tolls, an ADB loan, the US strike on Cuba, the Sudan–Ethiopia border, cheetahs, benefit sharing, rare earths, the monsoon of 2026, avalanche warnings, the year in earth sciences, DRDO laboratories, the hydrogen train, a world chess title and Kuvempu.",
+     "desc_hi": "शीतकालीन सत्र का समापन, रेल विधेयक, GI टैग, व्यापार चिह्न और डिज़ाइन पर नए विधेयक, दंड निर्धारण पर विधि आयोग, राजमार्ग और मोटर वाहन, उच्च न्यायालय के न्यायाधीश, RBI की दो रिपोर्टें, TReDS प्रतिभूतियाँ, भारत की सबसे बड़ी फ़सलें, बिना बैरियर के टोल, ADB का ऋण, क्यूबा पर अमेरिकी हमला, सूडान–इथियोपिया सीमा, चीते, लाभ साझाकरण, दुर्लभ मृदा तत्व, 2026 का मानसून, हिमस्खलन की चेतावनी, पृथ्वी विज्ञान का वर्ष, DRDO की प्रयोगशालाएँ, हाइड्रोजन ट्रेन, शतरंज का विश्व खिताब और कुवेम्पु।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Polity and Governance",
+       7
+      ],
+      [
+       "Economy",
+       5
+      ],
+      [
+       "Environment and Geography",
+       5
+      ],
+      [
+       "International Relations",
+       3
+      ],
+      [
+       "Science, Technology and Defence",
+       3
+      ],
+      [
+       "Culture, Sports and People",
+       2
+      ]
+     ],
+     "file": "ca-live/ca-live-2026-12-31.html",
+     "date": "2026-12-31",
+     "period": "28–30 Dec 2026",
+     "digest": "ca-live-2026-12-31-digest.html"
     }
    ],
    "months": [
     {
      "key": "2026-12",
      "id": "ca-live-month-2026-12",
-     "n": 223,
-     "sets": 9,
+     "n": 248,
+     "sets": 10,
      "file": "ca-live/ca-live-month-2026-12.html"
     }
    ]

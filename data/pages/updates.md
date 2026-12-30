@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-30 (Current affairs of 28–30 December)
+- A new current-affairs set of 25 questions and a news digest cover 28–30 December 2026: the end of the Winter Session, the Railways Bill, new Bills on GI tags, trade marks and designs, the Law Commission on sentencing, two RBI reports, the US strike on Cuba, cheetahs, rare earths, the monsoon of 2026 and more. / 25 प्रश्नों का नया समसामयिकी सेट और समाचार सार 28–30 दिसंबर 2026 को समेटते हैं: शीतकालीन सत्र का समापन, रेल विधेयक, GI टैग, व्यापार चिह्न और डिज़ाइन पर नए विधेयक, दंड निर्धारण पर विधि आयोग, RBI की दो रिपोर्टें, क्यूबा पर अमेरिकी हमला, चीते, दुर्लभ मृदा तत्व, 2026 का मानसून और अन्य समाचार।
+
 ### 2026-12-30 (CA live set: 26–27 Dec 2026)
 - Added the CA live set for 26–27 December (25 questions) and its news digest. The automatic run of 28 December had written it but could not publish it. / 26–27 दिसंबर का CA लाइव सेट (25 प्रश्न) और समाचार सार जोड़ा। 28 दिसंबर के स्वचालित रन ने इसे लिख लिया था, पर प्रकाशित नहीं कर पाया।
 
