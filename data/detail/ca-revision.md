@@ -1,9 +1,9 @@
 ---
 id: ca-revision
-title: World affairs and awards in detail: 10 chapters
-title_hi: विश्व और पुरस्कार विस्तार से: 10 अध्याय
-desc: The UN family, groupings, India's neighbours, trade partners, conflicts and places in the news, treaties, reports and rankings, summits and days, awards and sports, checked up to December 2026, with every UPSC current affairs question on them from 2017 to 2026 after its chapter.
-desc_hi: संयुक्त राष्ट्र परिवार, देशों के समूह, भारत के पड़ोसी, व्यापार साझेदार, संघर्ष और चर्चित स्थान, संधियाँ, रिपोर्ट और रैंकिंग, सम्मेलन और दिवस, पुरस्कार और खेल; दिसंबर 2026 तक जाँचे हुए; 2017 से 2026 तक इन पर UPSC का हर करेंट अफेयर्स प्रश्न अपने अध्याय के बाद।
+title: World affairs, awards and India in 2026 in detail: 11 chapters
+title_hi: विश्व, पुरस्कार और 2026 का भारत विस्तार से: 11 अध्याय
+desc: The UN family, groupings, India's neighbours, trade partners, conflicts and places in the news, treaties, reports and rankings, summits and days, awards and sports, and what changed in India in 2026, checked up to December 2026, with every UPSC current affairs question on them from 2017 to 2026 after its chapter.
+desc_hi: संयुक्त राष्ट्र परिवार, देशों के समूह, भारत के पड़ोसी, व्यापार साझेदार, संघर्ष और चर्चित स्थान, संधियाँ, रिपोर्ट और रैंकिंग, सम्मेलन और दिवस, पुरस्कार और खेल, और 2026 में भारत में क्या बदला; दिसंबर 2026 तक जाँचे हुए; 2017 से 2026 तक इन पर UPSC का हर करेंट अफेयर्स प्रश्न अपने अध्याय के बाद।
 subject: Current Affairs
 ---
 
@@ -964,4 +964,116 @@ Eight questions. UPSC takes real events and swaps scores, trophies or sports. Le
 
 ```box How UPSC asks it
 Laureus winners; Tokyo motto; how Test finalists were chosen (2021). Arjuna "for lifetime achievement"; Chess Olympiad trophies swapped (2023). Kho Kho scores swapped; "Gukesh won the Olympiad final" (2025: wrong). Grand Slam rules (2026).
+```
+
+## Chapter 11: India in 2026: decisions and official figures
+
+No real question yet: the 2027 paper will be the first to use this year. UPSC takes a decision and asks who does it, where it is and what kind of body it is. Learn those, not the crores.
+
+**The State and its institutions**
+
+| What changed | Remember |
+|---|---|
+| **Supreme Court** | **37 judges and the Chief Justice, 38 in all**, since 2026; it was 33 and the Chief Justice |
+| How the number changes | **Parliament makes an ordinary law** (Article 124); the Act is of **1956** |
+| **Keralam** | New name of Kerala, by an Act of Parliament under Article 3; official since 25 August 2026 |
+| **Seva Teerth** | New building of the Prime Minister's Office, since 13 February 2026 |
+| **Yuge Yugeen Bharat museum** | To open in the **North and South Blocks**, Delhi; ₹3,230 crore |
+
+Judges besides the Chief Justice:
+
+```flow
+1950: 7 > 1956: 10 > 1960: 13 > 1977: 17 > 1986: 25 > 2008: 30 > 2019: 33 > 2026: 37
+```
+
+**Money and trade**
+
+| Decision | Remember |
+|---|---|
+| **IDBI Bank sale**, October 2026 | **60.72%** goes to **Fairfax of Canada**: 30.48% from the Centre, 30.24% from LIC. The Centre keeps 15% and LIC 19%. **Largest foreign investment in Indian finance so far**; the RBI also has to clear the buyer |
+| **Investors from land neighbours**, March 2026 | Since **Press Note 3 of 2020** they need government approval. Now an investor in which people of these countries own **10% or less, without control**, can use the **automatic route**. Some factory sectors get an answer in 60 days |
+| **Bharat Maritime Insurance Pool**, April 2026 | Indian insurers together cover ships, cargo and **war risk**; the Centre stands behind it with ₹12,980 crore |
+| **Jet fuel price fund**, June 2026 | Up to ₹10,000 crore as an **interest-free advance to oil companies**, *not a gift to airlines* |
+| **Integrated Transport and Logistics Authority**, October 2026 | Writes a **transport master plan for ten years or more**; checks projects of **₹500 crore or more** |
+| **Two chip units in Gujarat**, May 2026 | **Dholera**: tiny LED displays on **gallium nitride**. **Surat**: packing and testing chips |
+
+- Land neighbours: China, Pakistan, Bangladesh, Nepal, Bhutan, Myanmar, Afghanistan. The rule is about the **real owner** too, not only the country of the company.
+
+**Support prices**
+
+| Crop | Price a quintal | Season |
+|---|---|---|
+| Common paddy | ₹2,441 | Kharif 2026-27 |
+| Wheat | ₹2,610 | Rabi, sold in 2027-28 |
+| **Sugarcane: FRP, not MSP** | **₹365** at 10.25% sugar recovery | October 2026 to September 2027 |
+| Raw jute | ₹5,925 | 2026-27 |
+| Copra for milling | ₹12,428 | 2027 |
+
+- Biggest rise in rupees: **sunflower seed** in kharif, **safflower** in rabi. *Not paddy or wheat.*
+- The **CACP** suggests, the **Cabinet Committee on Economic Affairs** decides. Since the 2018-19 Budget the price is **at least one and a half times the cost**.
+- Who buys: **Jute Corporation of India** for jute; **NAFED and NCCF** for copra.
+
+**New works on the map: approved or under way**
+
+| Work | Where | Remember |
+|---|---|---|
+| **Gohpur–Numaligarh tunnel** | Assam, under the **Brahmaputra** | Will be **India's first underwater tunnel for both road and rail** |
+| **Kalai-II**, 1,200 MW | **Lohit river**, Anjaw, Arunachal Pradesh | First hydro project in the Lohit basin |
+| **Kamala**, 1,720 MW | Arunachal Pradesh | Also holds back **floods** for the Brahmaputra valley |
+| **Vadinar** | Gujarat coast | Ship repair, for ships up to 300 metres |
+| **Vadhvan** | Maharashtra | New deep port; first berth in 2029 |
+| **Kamarajar port** | Tamil Nadu | Second container terminal, private partner |
+| **Doloo** | Silchar, Assam | New airport for the **Barak Valley** |
+| Rameshwar–Paradeep road | **Odisha** | *This Rameshwar is not Rameswaram in Tamil Nadu* |
+
+- **Madurai** became an international airport in 2026.
+
+**Power and atoms**
+
+- **November 2026: 55.9% of power capacity is non-fossil**, 318 of 569 GW. The 50% goal for 2030 was reached in June 2025; the 2035 goal is 60%.
+- World rank: **third in renewable power and in solar, fourth in wind**.
+- Highest demand so far: about **271 GW**, 21 May 2026. Power used per person: 1,488 units in 2025-26.
+- **Kalpakkam fast breeder**: chain reaction on 6 April 2026, second stage of the nuclear programme. **Rawatbhata-8**: 30 November 2026, the **fourth** Indian reactor of 700 MW.
+- **Tarapur 1 and 2**, the **oldest working power reactors in the world**, were repaired for ten more years.
+- **Australia**: arrangement of July 2026 opens the way to buy its **uranium**, under IAEA safeguards.
+
+**Nature**
+
+| Count | December 2026 |
+|---|---|
+| **Forest and tree cover** | **25.17%** of the land: forest 21.76%, trees 3.41% (2023 report) |
+| **World rank in forest area** | **9th**; 3rd in yearly gain (FAO, 2025) |
+| Tiger; elephant reserves | 58; 33 |
+| Protected areas | 1,134 |
+| **Biodiversity Heritage Sites** | 57 in 19 States |
+| **Cheetahs** | **63, of which 44 were born in India** |
+
+- **Climate promise so far**: emissions per rupee of GDP were **37.38% lower in 2022** than in 2005; the goal is 45% by 2030. Extra carbon sink: **2.44 billion tonnes** by 2022; the goal is 2.5 to 3.
+- India sent its **first Biennial Transparency Report** to the UN climate body on **30 April 2026** (Paris Agreement) and its **seventh National Report** to the biodiversity body in February 2026.
+
+**Science and space**
+
+- **Research spending: 0.84% of GDP** in 2023-24, up from 0.66% in 2019-20. Still below 1%.
+- India is **third in research papers**, **sixth in patent filings**, **38th in the Global Innovation Index**.
+- **₹1 lakh crore research fund**: kept in the **Anusandhan National Research Foundation**; lent on through the **Technology Development Board** and **BIRAC** to private firms.
+- **EOS-05**: India's first satellite that takes pictures from the **geosynchronous** height. **NVS-03**: brought **NavIC** back to four working satellites. **Vikram-I**: first private launch to orbit from India.
+- **Quantum**: a 1,000 km secure key network and a 64-qubit chip.
+
+**Culture and visitors**
+
+- **Sarnath**: India's **45th World Heritage Site** (Busan, July 2026). India is **sixth in the world**.
+- **Three temple bronzes** of Tamil Nadu came home from the **Smithsonian museum, USA**: a Chola **Nataraja**, a **Somaskanda** and a Vijayanagara **Saint Sundarar with Paravai**.
+- **Shabdalok**, Kolkata: museum of words and languages. **Gyan Bharatam**: 1.25 crore manuscripts counted.
+- **Bhopal Declaration**: BRICS culture ministers, August 2026. **Indraprastha Communiqué**: SCO dialogue of civilisations, New Delhi, November 2026.
+- **Travel and Tourism Development Index** (World Economic Forum): 31st in 2026, best in South Asia.
+
+**Ships, farms and colleges**
+
+- **Largest ship recycler in the world in 2025**, with **35.4%** of the work; 115 yards follow the **Hong Kong Convention**. Second in supplying seafarers.
+- National Waterways carried **218 million tonnes** in 2025-26; **32** are in use. Busiest major port: **Deendayal (Kandla)**, then Paradip.
+- **Foodgrain: 376.56 million tonnes** in 2025-26, a record. **Horticulture (fruit, vegetables and more): 377.78**, a little higher.
+- **4.50 crore** students in higher education in 2023-24; **2.24 crore are women**.
+
+```box Traps to expect
+"The President fixes the number of Supreme Court judges" (Parliament). "Sugarcane has an MSP" (FRP). "Kalai-II is on the Teesta" (Lohit). "NavIC has seven working satellites" (four). "India spends over 1% of GDP on research" (0.84%). "All investment from China is banned" (it needs the government's approval). "Biodiversity Heritage Sites are named by the Centre" (State governments).
 ```

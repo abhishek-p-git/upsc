@@ -17,9 +17,12 @@ order: 10
 - **RBI repo rate**: cut to 5.25% in December 2025; raised to 5.50% in October 2026 with the stance changed to "calibrated tightening"; raised by 50 basis points to **6.00%** on 4 December 2026 (64th MPC meeting). Governor: Sanjay Malhotra.
 - **VB-G RAM G Act, 2025** (Viksit Bharat – Guarantee for Rozgar and Ajeevika Mission (Gramin)): replaced MGNREGA from **1 July 2026**; guarantees **125 days** of wage work a year to rural households (up from 100); funding moves to state-wise normative allocations.
 - Trade: India–UK Comprehensive Economic and Trade Agreement signed July 2025, in force 15 July 2026; **India–EU FTA** concluded 27 January 2026 at the India–EU Summit in New Delhi and signed in Brussels on 16 December 2026. The 8th Central Pay Commission is chaired by Justice Ranjana Prakash Desai.
+- **Cabinet decisions of 2026**: sale of 60.72% of **IDBI Bank** to Fairfax of Canada (the RBI must also clear it); an **Integrated Transport and Logistics Authority** to write one transport master plan. More in [India in 2026](../detail/ca-revision.html) and on the [schemes page](../schemes.html).
+- **Farm figures**: record foodgrain of 376.56 million tonnes in 2025-26. MSP: common paddy ₹2,441, wheat ₹2,610. Sugarcane FRP: ₹365 a quintal.
 
 ## Polity and governance
 
+- **Supreme Court**: **38 judges** with the Chief Justice since 2026, up from 34. Parliament did it by an ordinary law.
 - **Women's reservation**: the 106th Amendment (2023) was brought into force in April 2026, but seats can be reserved only after a fresh delimitation.
 - The **Constitution (131st Amendment) Bill, 2026**, which would have enlarged the Lok Sabha to as many as 850 seats to operationalise the quota from 2029, was **defeated** in the Lok Sabha on 17 April 2026 for want of the special majority under Article 368.
 - A revised **Constitution (132nd Amendment) Bill, 2026** then **passed Parliament** in December 2026 (Lok Sabha 1 December, 363–166; Rajya Sabha 3 December, 177–65), with the Delimitation (Second) Bill. It raises the Lok Sabha ceiling to 850 (815 from States, 35 from UTs) and the Assembly ceiling to 650, increases every State's seats by 50%, bases delimitation on the 2011 Census and lets women's reservation apply from 2029. Because it affects representation of States, it needed ratification by at least half the State legislatures (proviso to Article 368(2)). After half the States ratified it, the President gave assent on **12 December 2026**, and it was published as the **Constitution (107th Amendment) Act, 2026**, along with the **Delimitation Act, 2026**. Both take effect from dates the Centre will notify, and the freeze on the allocation of seats among States is extended to 2051.
@@ -62,7 +65,7 @@ order: 10
 ## Environment and climate
 
 - **COP30** was held in Belém, Brazil (November 2025). **COP31**: Antalya, Türkiye, 9–20 November 2026, with Türkiye holding the presidency, Australia leading the negotiations and a pre-COP in the Pacific.
-- India reached **50% non-fossil installed power capacity** in 2025, five years ahead of its NDC target for 2030.
+- India reached **50% non-fossil installed power capacity** in June 2025, five years ahead of its NDC target for 2030. In November 2026 it was **55.9%**. World ranks: **third** in renewable power and in solar, **fourth** in wind.
 - NOAA declared the onset of **El Niño** in June 2026, which usually means a weaker Indian monsoon. Copernicus ranked 2025 as the third-hottest year on record.
 - For species, parks and conventions, see the Environment notes; UPSC links news items back to those static facts.
 

@@ -266,7 +266,7 @@ Fifteen questions. They ask how kinds of banks differ, what a bank's assets are,
 |---|---|
 | Public sector banks | 12 today (27 in 2017); 14 banks nationalised in **1969**, 6 in **1980** |
 | State Bank of India | 1955, from the Imperial Bank; five associates and Bharatiya Mahila Bank merged on **1 April 2017** |
-| Private banks | HDFC, ICICI and others |
+| Private banks | HDFC, ICICI and others. **IDBI Bank**: the Cabinet approved the sale of 60.72% to Fairfax of Canada in October 2026; the RBI must also clear it |
 | **Foreign banks** | through branches **or** one wholly owned subsidiary (at least ₹500 crore capital; at least one-third of directors Indian citizens living here) |
 | **Regional Rural Banks** | 1975; owned by the Centre (50%), State (15%) and sponsor bank (35%); 28 since 2025 |
 | **Small finance banks** | take deposits **and lend**; at least half their loans up to ₹25 lakh; 60% to the priority sector |
@@ -754,7 +754,8 @@ Eleven questions, on the balance of payments, foreign investment and the value o
 | Stays | long | can leave in a day ("**hot money**") |
 
 - FDI creates **no debt**. **Convertible bonds sold abroad and Global Depository Receipts count as FDI**, because they turn into shares. **NRI deposits do not**: they are a debt.
-- **Not allowed for FDI**: lottery, gambling, chit funds, tobacco goods, atomic energy.
+- **Not allowed for FDI**: lottery, gambling, chit funds, tobacco goods. Nuclear power was closed too; since the **SHANTI Act, 2025** the government speaks of up to **49%** there. *Check the final rule before the exam.*
+- **Investors from land neighbours** (China, Pakistan, Bangladesh, Nepal, Bhutan, Myanmar, Afghanistan) need **government approval** since Press Note 3 of 2020. Since March 2026, a foreign investor in which people of these countries own **10% or less, without control**, can use the automatic route.
 - **External commercial borrowings**: loans that Indian firms take abroad. If the rupee falls, they become costlier to repay. Firms fix the rate in advance: **hedging**.
 
 **External debt, March 2026**
@@ -937,7 +938,7 @@ Fourteen questions. The most tested topic is the minimum support price: on which
 | Rabi | wheat, **barley**, gram, masur, mustard, safflower |
 | **Not on the list** | **coffee, areca nut, turmeric**, tea, rubber, potato, onion |
 
-- **Sugarcane** has its own **Fair and Remunerative Price**, which mills must pay. **Tribal forest produce** has a separate support price through TRIFED.
+- **Sugarcane** has its own **Fair and Remunerative Price**, which mills must pay: **₹365** a quintal for the 2026-27 season, at 10.25% sugar recovery. **Tribal forest produce** has a separate support price through TRIFED.
 - **Buying is not unlimited**: mostly wheat and rice, less of pulses and oilseeds. Market prices **can and do rise above** the MSP.
 - For 2026-27: common paddy ₹2,441 a quintal. For rabi crops sold in 2027-28: wheat ₹2,610, gram ₹5,958.
 - **PM-AASHA** helps when prices of pulses and oilseeds fall: buying, or paying the farmer the difference.

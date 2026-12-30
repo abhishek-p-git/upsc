@@ -10701,19 +10701,19 @@
    "parts": [
     [
      0,
-     1252
+     1267
     ],
     [
-     6,
-     405
+     5,
+     495
     ]
    ],
    "detail": {
     "file": "detail/ca-revision.html",
-    "title": "World affairs and awards in detail: 10 chapters",
-    "title_hi": "विश्व और पुरस्कार विस्तार से: 10 अध्याय",
-    "desc": "The UN family, groupings, India's neighbours, trade partners, conflicts and places in the news, treaties, reports and rankings, summits and days, awards and sports, checked up to December 2026, with every UPSC current affairs question on them from 2017 to 2026 after its chapter.",
-    "desc_hi": "संयुक्त राष्ट्र परिवार, देशों के समूह, भारत के पड़ोसी, व्यापार साझेदार, संघर्ष और चर्चित स्थान, संधियाँ, रिपोर्ट और रैंकिंग, सम्मेलन और दिवस, पुरस्कार और खेल; दिसंबर 2026 तक जाँचे हुए; 2017 से 2026 तक इन पर UPSC का हर करेंट अफेयर्स प्रश्न अपने अध्याय के बाद।",
+    "title": "World affairs, awards and India in 2026 in detail: 11 chapters",
+    "title_hi": "विश्व, पुरस्कार और 2026 का भारत विस्तार से: 11 अध्याय",
+    "desc": "The UN family, groupings, India's neighbours, trade partners, conflicts and places in the news, treaties, reports and rankings, summits and days, awards and sports, and what changed in India in 2026, checked up to December 2026, with every UPSC current affairs question on them from 2017 to 2026 after its chapter.",
+    "desc_hi": "संयुक्त राष्ट्र परिवार, देशों के समूह, भारत के पड़ोसी, व्यापार साझेदार, संघर्ष और चर्चित स्थान, संधियाँ, रिपोर्ट और रैंकिंग, सम्मेलन और दिवस, पुरस्कार और खेल, और 2026 में भारत में क्या बदला; दिसंबर 2026 तक जाँचे हुए; 2017 से 2026 तक इन पर UPSC का हर करेंट अफेयर्स प्रश्न अपने अध्याय के बाद।",
     "sample": false,
     "short": "Current affairs revision 2025–26",
     "short_hi": "करेंट अफेयर्स पुनरावृत्ति 2025–26",
@@ -10817,6 +10817,16 @@
       "qid": "ca-revision-ch10",
       "nq": 8,
       "m": 15
+     },
+     {
+      "n": 11,
+      "title": "India in 2026: decisions and official figures",
+      "title_hi": "2026 का भारत: फ़ैसले और सरकारी आँकड़े",
+      "sec": 10,
+      "quiz": "",
+      "qid": "",
+      "nq": 0,
+      "m": 25
      }
     ],
     "n_q": 82

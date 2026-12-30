@@ -466,7 +466,7 @@ Gram sabha starts the claim > Sub-divisional committee checks it > District Leve
 
 - It carries out the **Convention on Biological Diversity (1992)** and the **Nagoya Protocol (2010)** in India: whoever earns from a plant or from local knowledge must share the gain (**access and benefit sharing**).
 - The **2023 amendment** freed registered AYUSH practitioners and codified traditional knowledge from some duties, and replaced jail with fines.
-- **Biodiversity Heritage Sites** are declared by State governments with local bodies. The first was the **Nallur tamarind grove**, Karnataka (2007).
+- **Biodiversity Heritage Sites** are declared by State governments with local bodies. The first was the **Nallur tamarind grove**, Karnataka (2007). In December 2026 there were **57** in 19 States.
 
 ```box How UPSC asks it
 What does Schedule I mean (2017: same protection as the tiger)? "Wild animals are the sole property of the government" (2022: wrong). "The Environment Ministry declares habitat rights" (2018: wrong). Community reserve: how many statements are right (2023: two, by UPSC's key; the farming statement is debated).
@@ -955,6 +955,7 @@ Fourteen questions. Most ask **who runs** a group, whether a promise is **bindin
 | Extra carbon sink in forests and trees | 2.5–3 billion tonnes of CO₂ | **3.5–4 billion tonnes** (from 2005) |
 
 - **Net zero**: India **2070**, China 2060, EU 2050. *India's targets cut emissions per rupee of output, not total emissions.*
+- **Where India stands**: emissions per unit of GDP were **37.38% below 2005** in 2022. Non-fossil sources were **55.9%** of power capacity in November 2026. *That is capacity; coal still makes most of the electricity.*
 - **Panchamrit** (2021) also spoke of 500 GW of non-fossil power by 2030 and one billion tonnes less carbon by 2030.
 - **National Action Plan on Climate Change** (2008), eight missions: solar, energy efficiency, habitat, water, Himalaya, Green India, farming, knowledge.
 

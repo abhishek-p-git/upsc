@@ -1117,7 +1117,8 @@ Two questions: the ministry behind a mission. This is an easy mark if the table 
 | National Green Hydrogen Mission | New and Renewable Energy |
 | GenomeIndia, BioE3 | Department of Biotechnology |
 | Mission Mausam | Earth Sciences |
-| **Anusandhan National Research Foundation** | Law of 2023; board led by the Prime Minister |
+| **Anusandhan National Research Foundation** | Law of 2023; board led by the Prime Minister. India spent **0.84% of GDP** on research in 2023-24 (0.66% in 2019-20) |
+| Research, Development and Innovation Fund | ₹1 lakh crore for **private** research; money goes out through the Technology Development Board and BIRAC |
 | CSIR | 1942; Prime Minister is president |
 | ICMR | Health research |
 | DRDO | Defence |
