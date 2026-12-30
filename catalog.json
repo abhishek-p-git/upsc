@@ -1,6 +1,6 @@
 {
- "total": 8758,
- "hindi": 8758,
+ "total": 8783,
+ "hindi": 8783,
  "folders": [
   {
    "folder": "other-questions",
@@ -8066,14 +8066,62 @@
      "date": "2026-12-26",
      "period": "23–25 Dec 2026",
      "digest": "ca-live-2026-12-26-digest.html"
+    },
+    {
+     "id": "ca-live-2026-12-28",
+     "title": "CA Live: 26–27 Dec 2026",
+     "title_hi": "CA लाइव: 26–27 दिसंबर 2026",
+     "desc": "Veer Baal Diwas and the children's awards, the Chief Secretaries' conference, online safety, the Meghalaya coal mine blast, Indian Standard Time rules, State taxes on minerals, capital goods, the Dankuni–Surat freight corridor, energy projects, offshore exploration, piped gas, poverty lines, South Korea's nuclear submarine, Finland and NATO, the Bekaa Valley, Kinshasa, El Niño in Ecuador, livestock breeds, degraded land, the space station's cooling system, animal vaccines, Tamil literature, chillies, border villages and the Andaman islands.",
+     "desc_hi": "वीर बाल दिवस और बाल पुरस्कार, मुख्य सचिवों का सम्मेलन, ऑनलाइन सुरक्षा, मेघालय की कोयला खदान में विस्फोट, भारतीय मानक समय के नियम, खनिजों पर राज्यों के कर, पूँजीगत वस्तुएँ, दानकुनी–सूरत माल गलियारा, ऊर्जा परियोजनाएँ, अपतटीय अन्वेषण, पाइप वाली गैस, गरीबी रेखाएँ, दक्षिण कोरिया की परमाणु पनडुब्बी, फ़िनलैंड और नाटो, बेका घाटी, किंशासा, इक्वाडोर में एल नीनो, पशु नस्लें, निम्नीकृत भूमि, अंतरिक्ष स्टेशन की शीतलन प्रणाली, पशु टीके, तमिल साहित्य, मिर्चें, सीमावर्ती गाँव और अंडमान द्वीप।",
+     "n": 25,
+     "n_hi": 25,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Economy",
+       6
+      ],
+      [
+       "Polity and Governance",
+       5
+      ],
+      [
+       "Culture and Places",
+       4
+      ],
+      [
+       "Environment and Agriculture",
+       3
+      ],
+      [
+       "International Relations",
+       2
+      ],
+      [
+       "Places in the News",
+       2
+      ],
+      [
+       "Science and Technology",
+       2
+      ],
+      [
+       "Schemes and Reports",
+       1
+      ]
+     ],
+     "file": "ca-live/ca-live-2026-12-28.html",
+     "date": "2026-12-28",
+     "period": "26–27 Dec 2026",
+     "digest": "ca-live-2026-12-28-digest.html"
     }
    ],
    "months": [
     {
      "key": "2026-12",
      "id": "ca-live-month-2026-12",
-     "n": 198,
-     "sets": 8,
+     "n": 223,
+     "sets": 9,
      "file": "ca-live/ca-live-month-2026-12.html"
     }
    ]

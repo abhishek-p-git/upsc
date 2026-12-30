@@ -10,8 +10,11 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-30 (CA live set: 26–27 Dec 2026)
+- Added the CA live set for 26–27 December (25 questions) and its news digest. The automatic run of 28 December had written it but could not publish it. / 26–27 दिसंबर का CA लाइव सेट (25 प्रश्न) और समाचार सार जोड़ा। 28 दिसंबर के स्वचालित रन ने इसे लिख लिया था, पर प्रकाशित नहीं कर पाया।
+
 ### 2026-12-30 (New chapter: India in 2026)
-- Added a chapter on India in 2026 (Cabinet decisions, support prices, new projects, official figures) to the World affairs notes, and put the same facts into the Polity, Economy, Environment and Science notes and the short current affairs notes. / विश्व घटनाक्रम नोट्स में 2026 के भारत पर अध्याय (मंत्रिमंडल के फ़ैसले, समर्थन मूल्य, नई परियोजनाएँ, सरकारी आँकड़े) जोड़ा, और यही तथ्य अर्थव्यवस्था, पर्यावरण, विज्ञान और करेंट अफेयर्स के नोट्स में भी डाले।
+- Added a chapter on India in 2026 (Cabinet decisions, support prices, new projects, official figures) to the World affairs notes, and put the same facts into the Economy, Environment and Science notes and the short current affairs notes. / विश्व घटनाक्रम नोट्स में 2026 के भारत पर अध्याय (मंत्रिमंडल के फ़ैसले, समर्थन मूल्य, नई परियोजनाएँ, सरकारी आँकड़े) जोड़ा, और यही तथ्य अर्थव्यवस्था, पर्यावरण, विज्ञान और करेंट अफेयर्स के नोट्स में भी डाले।
 
 ### 2026-12-26 (New test: Government Schemes (CA Test 07))
 - Added [CA Test 07](current-affairs-questions/ca-07-government-schemes.html): 50 questions on old and new schemes, with the 2026 changes. Read the [schemes page](schemes.html) first. / [CA टेस्ट 07](current-affairs-questions/ca-07-government-schemes.html) जोड़ा: पुरानी और नई योजनाओं पर 50 प्रश्न, 2026 के बदलावों के साथ। पहले [योजनाओं वाला पृष्ठ](schemes.html) पढ़ें।
