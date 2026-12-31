@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2026-12-31 (Answer mix of the 28–30 December set)
+- Changed one statement each in questions 1 (prorogation), 13 (UN General Assembly) and 24 (rapid chess) of the [CA live set for 28–30 December](ca-live/ca-live-2026-12-31.html), so their answers are new. Too many questions had exactly two right statements, which made guessing easy; no fact was wrong. / [28–30 दिसंबर के CA लाइव सेट](ca-live/ca-live-2026-12-31.html) के प्रश्न 1 (सत्रावसान), 13 (संयुक्त राष्ट्र महासभा) और 24 (रैपिड शतरंज) में एक-एक कथन बदला, इसलिए इनके उत्तर भी नए हैं। बहुत-से प्रश्नों में ठीक दो कथन सही थे, जिससे अनुमान लगाना आसान था; कोई तथ्य गलत नहीं था।
+
 ### 2026-12-31 (Current Affairs Test 08: India in 2026)
 - Added [CA Test 08](current-affairs-questions/ca-08-india-2026.html): 50 questions on the government's decisions of 2026 and the official figures of the year, from courts and support prices to new works, power, nature, science, culture and farms. Read chapter 11 of the [current-affairs notes](detail/ca-revision.html) first. The record harvest of 2025-26 is now given with the newest official figures: foodgrain 378.54 million tonnes and horticulture 386.91 million tonnes. / [CA टेस्ट 08](current-affairs-questions/ca-08-india-2026.html) जोड़ा गया: 2026 के सरकारी फ़ैसलों और साल के सरकारी आँकड़ों पर 50 प्रश्न, न्यायालयों और समर्थन मूल्य से लेकर नए काम, बिजली, प्रकृति, विज्ञान, संस्कृति और खेती तक। पहले [समसामयिकी नोट्स](detail/ca-revision.html) का अध्याय 11 पढ़ें। 2025-26 की रिकॉर्ड पैदावार अब नए सरकारी आँकड़ों के साथ है: खाद्यान्न 37.854 करोड़ टन और बाग़वानी 38.691 करोड़ टन।
 
