@@ -8,7 +8,7 @@ The detailed chapters in `data/detail/` are a second place where the same facts 
 
 ## 0. Setup for every run
 
-1. Work in `/home/claude/upsc`. If that folder is not a git checkout of `abhishek-p-git/upsc`, attach the repository with push access (owner `abhishek-p-git`, repo `upsc`), clone it as the tool instructs, and `cd` into it.
+1. Work in the folder that holds the checkout of `abhishek-p-git/upsc` (in cloud sessions normally `/home/user/upsc`). If there is no such checkout, attach the repository with push access (owner `abhishek-p-git`, repo `upsc`), clone it as the tool instructs, and `cd` into it.
 2. `git pull --rebase` before changing anything.
 3. Today's date means today in India (Asia/Kolkata). If today is **after 23 May 2027**, change nothing and report that the scheduled task can now be deleted.
 4. Everything is bilingual: every question, option, answer note, explanation and digest exists in English and Hindi. Hindi files mirror the English ones block by block, in the same order, with the same answer letters.
