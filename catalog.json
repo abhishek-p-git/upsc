@@ -1,6 +1,6 @@
 {
- "total": 9258,
- "hindi": 9258,
+ "total": 9358,
+ "hindi": 9358,
  "folders": [
   {
    "folder": "other-questions",
@@ -7810,6 +7810,99 @@
       ]
      ],
      "file": "mock-tests/mock-21.html"
+    },
+    {
+     "id": "mock-22",
+     "title": "GS Mock 22: full-length paper, exam level",
+     "title_hi": "GS मॉक 22: पूर्ण-लंबाई प्रश्नपत्र, परीक्षा का स्तर",
+     "desc": "100 new questions in 2 hours, written at the level of the real paper. Many come from topics with little practice so far: recusal of judges, exit polls, pocket veto, perpetual bonds, wilful default, contract farming, lactose intolerance, holograms, Praja Mandals, artesian wells, emissions trading and small groups of countries.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, असली प्रश्नपत्र के स्तर पर। कई प्रश्न ऐसे विषयों से हैं जिनका अभ्यास अब तक कम था: न्यायाधीश का मामले से हटना, एग्ज़िट पोल, पॉकेट वीटो, बिना अवधि वाले बॉन्ड, जानबूझकर क़र्ज़ न चुकाना, अनुबंध खेती, लैक्टोज़ असहिष्णुता, होलोग्राम, प्रजा मंडल, उत्स्रुत कूप, उत्सर्जन व्यापार और देशों के छोटे समूह।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "Banks, bonds and shares",
+       7
+      ],
+      [
+       "Groups and bodies",
+       7
+      ],
+      [
+       "Elections, offices and powers",
+       6
+      ],
+      [
+       "Taxes",
+       6
+      ],
+      [
+       "Rocks, water and winds",
+       6
+      ],
+      [
+       "Courts and the law",
+       6
+      ],
+      [
+       "Places in the news",
+       6
+      ],
+      [
+       "Kings and wars",
+       6
+      ],
+      [
+       "The national movement",
+       6
+      ],
+      [
+       "Body and food",
+       5
+      ],
+      [
+       "Light, codes and phones",
+       5
+      ],
+      [
+       "Plants, seeds and sand",
+       5
+      ],
+      [
+       "Air, metals and money",
+       5
+      ],
+      [
+       "Farms, goods and power",
+       5
+      ],
+      [
+       "Buildings",
+       4
+      ],
+      [
+       "Music, craft and old books",
+       4
+      ],
+      [
+       "Rivers, islands and people",
+       4
+      ],
+      [
+       "Submarines, law and the bomb",
+       3
+      ],
+      [
+       "Heat, sea and tiny life",
+       3
+      ],
+      [
+       "Mother and child",
+       1
+      ]
+     ],
+     "file": "mock-tests/mock-22.html"
     }
    ],
    "months": []
