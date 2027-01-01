@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2027-01-01 (Mains 2025: GS I with outlines)
+- All 20 questions of the 2025 GS I paper now have an answer outline in both languages. The other 2025 papers follow / 2025 के GS I प्रश्नपत्र के सभी 20 प्रश्नों के नीचे अब दोनों भाषाओं में उत्तर की रूपरेखा है। 2025 के बाकी प्रश्नपत्र आगे आएँगे
+
 ### 2027-01-01 (Ethics notes for GS IV)
 - Three pages for the Ethics paper: ideas and thinkers; the civil servant and clean government; case studies. All 66 case studies of 2016 to 2026 are sorted into nine types, with three complete model answers. Every line of the GS IV syllabus now links to the part of the notes that covers it. A few misread words in the older GS IV questions were also corrected. The thinkers and examples are written from general knowledge; recent facts were checked / नीतिशास्त्र प्रश्नपत्र के लिए तीन पृष्ठ: विचार और विचारक; सिविल सेवक और स्वच्छ शासन; केस स्टडी। 2016 से 2026 के सभी 66 केस नौ प्रकारों में छाँटे गए हैं, साथ में तीन पूरे आदर्श उत्तर। GS IV पाठ्यक्रम की हर पंक्ति अब नोट्स के संबंधित भाग से जुड़ी है। GS IV के पुराने प्रश्नों के कुछ गलत पढ़े गए शब्द भी सुधारे गए। विचारक और उदाहरण सामान्य ज्ञान से लिखे गए हैं; हाल के तथ्य जाँचे गए हैं
 
