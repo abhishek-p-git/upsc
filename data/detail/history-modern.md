@@ -313,6 +313,10 @@ The revolt began in the Bengal army and spread to peasants, taluqdars and dispos
 
 **Course**
 
+```fig revolt-1857
+The south and most of Punjab stayed quiet. Borders shown are today's.
+```
+
 - **29 March 1857**: Mangal Pandey attacked officers at Barrackpore; he was hanged in April.
 - **10 May**: sepoys rose at **Meerut**, and reached Delhi on 11 May. They proclaimed **Bahadur Shah Zafar** emperor of Hindustan.
 - Delhi fell to the British in September 1857. Fighting went on in Awadh, Bihar and central India till 1858. Tantia Tope was executed in April 1859.
@@ -485,6 +489,14 @@ Person and journal, person and institution, and what a famous case was really ab
 ## Chapter 9: The rise of nationalism and the early Congress
 
 British rule joined the country by one administration, railways, the press and English education. These also helped Indians compare notes and organise. By 1885 there were political associations in every presidency.
+
+**The struggle on one page**
+
+```fig freedom-struggle
+The years from 1905 to 1932 are the most crowded, so learn them best.
+```
+
+- Order questions are common. Fix the green mass movements first, then hang the rest between them.
 
 **Associations before the Congress**
 

@@ -109,6 +109,10 @@ Make it in wax > cover with clay > heat: the wax runs out > pour in metal > brea
 
 **The stupa**
 
+```fig stupa
+Simplified. Real stupas like Sanchi have four gates, one on each side.
+```
+
 - **Older than Buddhism**: mounds were raised over the dead earlier. Buddhists made it a place for **relics**, and also a **votive and memorial** monument.
 
 | Part | What it is |
@@ -240,6 +244,10 @@ Five questions. They ask the style of a named temple, or what one kingdom added.
 | ***Gopuram*** | Gateway tower (south) |
 
 **Two main styles and one mixed**
+
+```fig temple-styles
+In many later temples of the south the gate tower is taller than the shrine itself.
+```
 
 | Point | **Nagara** | **Dravida** | **Vesara** |
 |---|---|---|---|

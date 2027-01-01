@@ -98,6 +98,10 @@ Five questions, all from basic ideas. Learn what shifts demand, the kinds of inf
 
 **Demand and supply**
 
+```fig demand-supply
+When demand rises at every price, the whole line moves right and the price goes from P1 to P2.
+```
+
 - When the price of a good rises, people buy less of it: the **law of demand**. Producers offer more: the **law of supply**. The price settles where the two meet.
 - **Demand for a good rises when:**
 
@@ -114,6 +118,10 @@ Five questions, all from basic ideas. Learn what shifts demand, the kinds of inf
 - **Engel's law**: as income rises, the *share* spent on food falls.
 
 **Opportunity cost**
+
+```fig opportunity-cost
+The curve shows the most a country can make of two things with what it has.
+```
 
 - The value of the **next best use that is given up**. If the government gives a good free, the cost does not vanish: it moves from the user to **the taxpayers**.
 
@@ -184,6 +192,10 @@ Fourteen questions in ten years. If you know which action adds money to the syst
 
 **Money supply**
 
+```fig money-supply
+Each bigger box holds everything in the smaller one.
+```
+
 | Measure | What is in it |
 |---|---|
 | **M0** (reserve money) | cash in circulation + banks' deposits with RBI + other deposits with RBI |
@@ -218,6 +230,10 @@ People deposit cash in a bank > the bank keeps a part (CRR and SLR) and lends th
 
 **The tools**
 
+```fig rate-corridor
+The gaps of 0.25 are the December 2026 setting. RBI can change them.
+```
+
 | Tool | What it is | December 2026 |
 |---|---|---|
 | **Repo rate** | rate at which banks borrow from RBI against bonds; the main policy rate | **6.00%** |
@@ -241,6 +257,15 @@ People deposit cash in a bank > the bank keeps a part (CRR and SLR) and lends th
 - In a **recession** the government should *spend more and tax less*, while the RBI cuts rates.
 - **Liquidity trap**: rates are so low that cutting them further does not make people borrow.
 - **Quantitative easing**: a central bank buys bonds on a very large scale.
+
+**Boom and slump**
+
+```fig business-cycle
+The same pattern repeats, but each turn has a different length.
+```
+
+- Output does not grow in a straight line. It rises to a **peak**, falls in a **recession**, touches a **trough** and then recovers. A long and deep recession is a **depression**.
+- Policy should lean *against* the cycle (**counter-cyclical**): cool a boom, support a slump.
 
 **Who decides**
 
@@ -566,6 +591,10 @@ Thirteen questions, two of them simple sums. Learn the four deficits and which r
 - **Debt and equity financing** are ways of *raising* money, not of spending it.
 
 **The four deficits**
+
+```fig deficits
+A made-up Budget of 100 to show the sums. It is not the real one.
+```
 
 | Deficit | Formula | 2026-27 Budget |
 |---|---|---|
@@ -1253,6 +1282,10 @@ The last ten questions. They ask what an index measures and what a scheme does *
 - Report of 2026: **India 127th of 193, value 0.700, for the first time in the "high" group**.
 
 **Measuring inequality**
+
+```fig lorenz
+The bigger the area A, the more unequal the country.
+```
 
 - **Lorenz curve** shows it; the **Gini coefficient** gives a number: **0** all equal, **1** one person has everything.
 - **Kuznets curve**: inequality first rises and then falls as a country grows rich.

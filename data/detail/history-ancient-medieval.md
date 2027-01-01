@@ -11,6 +11,14 @@ subject: History
 
 Four questions. They match a site with its State and its find, or ask who the diggers were.
 
+**The whole story on one page**
+
+```fig dynasties
+Read across to see who ruled at the same time.
+```
+
+- Use it to place any king or monument. Dates before 1200 are close estimates, and smaller houses are left out.
+
 **The ages**
 
 ```flow
@@ -112,6 +120,10 @@ Three questions here; the bronze Dancing Girl is asked under Art and Culture. Th
 - Edges: **Shortughai** (Afghanistan) and **Manda** (Jammu) in the north, **Daimabad** (Maharashtra) in the south, **Sutkagen-dor** (Balochistan) in the west, **Alamgirpur** (Uttar Pradesh) in the east. More sites lie along the dry **Ghaggar–Hakra** than on the Indus.
 
 **Cities and finds**
+
+```fig harappan-sites
+The borders shown are today's, to help you find the places.
+```
 
 | Site | Where | Known for |
 |---|---|---|
@@ -246,6 +258,10 @@ Old and new river names, one pair right (2026: Parushni–Ravi). Which Veda has 
 Two questions: which river runs in which state, and what coins prove.
 
 **From tribe to territory**
+
+```fig mahajanapadas
+The dots show the heart of each state, not its borders.
+```
 
 ```flow
 Jana (tribe) > Janapada (land where the tribe settled) > Mahajanapada (great state, from about 600 BCE)
@@ -435,6 +451,10 @@ Five questions, four of them on Ashoka's inscriptions. Learn the edicts by numbe
 | **XIII** | **Kalinga war**, sorrow; Greek kings named |
 
 **Where they stand**
+
+```fig ashokan-edicts
+Only the sites that questions use most.
+```
 
 | Site | State |
 |---|---|

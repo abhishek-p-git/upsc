@@ -36,6 +36,10 @@ Organism > Population (one species in one place) > Community (all species there)
 
 **Energy flows, nutrients go round**
 
+```fig energy-pyramid
+Start with 10,000 units in plants and only 10 reach the top hunter.
+```
+
 - Only about **10%** of the energy passes from one step of a food chain to the next (**Lindeman's law**). So food chains are short, and there are few top hunters.
 
 | Pyramid | Shape |
@@ -50,12 +54,20 @@ Organism > Population (one species in one place) > Community (all species there)
 
 **The cycles**
 
+```fig carbon-cycle
+Green arrows take carbon out of the air, red arrows put it back. Burning coal and oil returns in years what took millions of years to store.
+```
+
 | Cycle | Main store | Remember |
 |---|---|---|
 | **Carbon** | Sea, rocks, air, living things | Plants take it in; breathing, rotting and burning give it out |
 | **Nitrogen** | **Air (78%)** | Plants cannot use the gas directly |
 | **Phosphorus** | **Rocks** | Freed by **weathering**; almost no gas form |
 | Sulphur | Rocks, sea salt, volcanoes | Burning coal adds sulphur dioxide |
+
+```fig nitrogen-cycle
+Follow the black arrows down, the green one across, and the red one back to the air.
+```
 
 ```flow
 Nitrogen in air > Fixed by Rhizobium (roots of pulses), Azotobacter, cyanobacteria, lightning, factories > Ammonia > Nitrite (Nitrosomonas) > Nitrate (Nitrobacter), taken up by plants > Back to air (denitrifying bacteria)
@@ -305,6 +317,10 @@ One wrong pair: "Irrawaddy dolphin – Chambal" (2019), "Brazil – indri" (2024
 Twelve questions, nearly all on **which park has what**: its State, river, animal or height.
 
 **Kinds of protected area**
+
+```fig biosphere-zones
+The plan that UNESCO uses. Only the core needs strict legal protection; people live and farm in the outermost zone.
+```
 
 | Kind | Who owns the land | Rules |
 |---|---|---|
@@ -607,6 +623,10 @@ Eight questions. Many ask what a wetland or mangrove *does*; one or two ask wher
 
 **Coral reefs**
 
+```fig reef-types
+Darwin's idea: as an island slowly sinks, a fringing reef becomes a barrier reef and then an atoll.
+```
+
 | Point | Fact |
 |---|---|
 | What | Tiny animals (**cnidarians**) that build limestone |
@@ -801,6 +821,16 @@ Sixteen questions, the largest pollution chapter. Most ask for the meaning of on
 | Endosulfan | Banned after the harm in Kasaragod, Kerala |
 | DDT | Banned in farming; allowed only against disease carriers |
 
+**Poison that builds up: biomagnification**
+
+```fig biomagnification
+A textbook example of DDT in a lake or river food chain.
+```
+
+- Some poisons, such as **DDT, mercury and PCBs**, dissolve in fat, hardly break down and are not passed out. So each step of the food chain holds more than the one below, and the **top hunters suffer most**. DDT made the eggshells of fish-eating birds thin.
+- **Bioaccumulation** is the build-up inside *one* living thing over its life. **Biomagnification** is the rise from *one step of the chain to the next*.
+- Do not mix it with **eutrophication**: extra nitrogen and phosphorus (fertiliser, sewage) make algae bloom. When they rot, oxygen runs out and fish die. The demand for oxygen by microbes is measured as **BOD**: the dirtier the water, the higher the BOD.
+
 **Business words**
 
 | Term | Meaning |
@@ -818,6 +848,10 @@ Sixteen questions, the largest pollution chapter. Most ask for the meaning of on
 Twelve questions. They ask for causes, for ways to store carbon, and for what a new phrase means.
 
 **The greenhouse effect**
+
+```fig greenhouse-effect
+The gases let sunlight in but hold back part of the heat that the ground gives out.
+```
 
 - Sunlight warms the ground; the ground sends out heat; greenhouse gases hold part of it. Without them the Earth would be about **−18°C** instead of 15°C. The trouble is the **extra** gas we add.
 

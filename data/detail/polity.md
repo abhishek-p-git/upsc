@@ -304,6 +304,10 @@ Champakam (1951): rights prevail > Golaknath (1967): rights cannot be amended > 
 
 **Amending the Constitution (Article 368)**
 
+```fig majorities
+Worked out for an imaginary House of 500. Learn the rule, not the number.
+```
+
 | Method | Examples |
 |---|---|
 | Simple majority (outside 368) | New states and names (2–4), citizenship, Second, Fifth and Sixth Schedules, creating or abolishing a Legislative Council (169), number of Supreme Court judges |
@@ -522,6 +526,14 @@ Parliament, in this chapter and the next, is one of UPSC's favourite topics. Wat
 
 ## Chapter 10: Parliament II: law-making, money and committees
 
+**The path of a Bill**
+
+```fig bill-path
+Green: the usual path. Red: when the Houses do not agree.
+```
+
+- An ordinary Bill goes through **three readings in each House**. Most of the real work is done in committee, in the second reading.
+
 **Types of Bills**
 
 | | Ordinary | Money (110) | Financial (117) | Constitutional amendment (368) |
@@ -586,6 +598,10 @@ Presentation > General discussion > Standing committees study the demands > Voti
 ## Chapter 11: The judiciary
 
 **Supreme Court (Articles 124–147)**
+
+```fig courts
+A single chain: unlike in the United States, the same courts hear cases under Union and state laws.
+```
 
 - **Strength**: the Constitution lets Parliament fix it by law. It is now **38** including the Chief Justice, raised from 34 in 2026.
 - **Who can be a judge**: a citizen who has been a High Court judge for **5** years, an advocate of a High Court for **10** years, or a distinguished jurist in the President's opinion. No minimum age. Retirement at **65**.

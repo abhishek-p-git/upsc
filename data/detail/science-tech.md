@@ -13,6 +13,10 @@ Nine questions. They ask which rocket does what, how far a navigation system rea
 
 **Orbits**
 
+```fig orbits
+The gaps are not to scale. L1 and L2 are far beyond all the orbits in the upper part.
+```
+
 | Orbit | Height | Use |
 |---|---|---|
 | **Low Earth orbit** | About 200–2,000 km | Space station, imaging |
@@ -172,6 +176,10 @@ Event horizon, singularity, string theory belong to (2017: the study of the univ
 Eight questions. Each takes a common thing, such as a cooker, a lamp or a phone, and asks how it works.
 
 **Light and other waves**
+
+```fig em-spectrum
+All these waves travel at the same speed in empty space.
+```
 
 ```flow
 Radio > microwave > infrared > visible > ultraviolet > X-ray > gamma (energy grows this way)
@@ -333,6 +341,10 @@ Only two questions in ten papers, but a new law, a new kind of reactor and a big
 
 **Parts of a reactor**
 
+```fig reactor
+Push the control rods in and the reaction slows; pull them out and it speeds up.
+```
+
 | Part | Work | Made of |
 |---|---|---|
 | **Moderator** | **Slows** neutrons | Heavy water, graphite, light water |
@@ -340,6 +352,10 @@ Only two questions in ten papers, but a new law, a new kind of reactor and a big
 | **Coolant** | Takes heat out | Water, **liquid sodium** in fast reactors |
 
 **India's three stages (Homi Bhabha)**
+
+```fig three-stages
+What one stage makes becomes the fuel of the next.
+```
 
 ```flow
 Stage 1: natural uranium in heavy water reactors gives plutonium > Stage 2: fast breeder reactors make more fuel than they use > Stage 3: thorium turned into uranium-233
@@ -464,6 +480,10 @@ Limits of algae fuel (2017). H-CNG "eliminates" carbon monoxide (2019: wrong). S
 Ten questions. NCERT biology is enough for most of them.
 
 **Plant and animal cells**
+
+```fig cells
+The shapes are simplified. Look for what only one of the two has.
+```
 
 | Point | Plant | Animal |
 |---|---|---|
@@ -787,6 +807,10 @@ Zika: same mosquito as dengue, and by sex (2017: both right). Why drug resistanc
 Nine questions. The terms are new, but each question can be solved from a plain definition.
 
 **Rings inside rings**
+
+```fig ai-rings
+Every inner ring is a part of the one around it.
+```
 
 ```flow
 Artificial intelligence > machine learning > deep learning (many layers) > large language models
