@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2027-01-02 (Mains 2025: Essay plans)
+- Full plans for all eight essay topics of 2025: an opening story, one-line argument, sections, the other side and a closing that returns to the story. The five Mains papers of 2025 now all have outlines. / 2025 के आठों निबंध विषयों की पूरी योजना: आरंभिक कथा, एक पंक्ति का तर्क, भाग, दूसरा पक्ष और कथा पर लौटता अंत। अब 2025 के पाँचों मुख्य परीक्षा प्रश्नपत्रों की रूपरेखाएँ उपलब्ध हैं।
+
 ### 2027-01-02 (Mains 2025: GS IV with outlines)
 - Answer outlines for the 2025 GS IV (Ethics) paper: all 13 short questions and the six case studies, with options weighed in tables and a clear best course. / 2025 के GS IV (नीतिशास्त्र) प्रश्नपत्र की उत्तर-रूपरेखाएँ: सभी 13 लघु प्रश्न और छह प्रकरण, तालिका में विकल्पों के मूल्यांकन और स्पष्ट सर्वोत्तम मार्ग के साथ।
 
