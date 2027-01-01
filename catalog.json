@@ -1,6 +1,6 @@
 {
- "total": 8958,
- "hindi": 8958,
+ "total": 9058,
+ "hindi": 9058,
  "folders": [
   {
    "folder": "other-questions",
@@ -7499,6 +7499,95 @@
       ]
      ],
      "file": "mock-tests/mock-18.html"
+    },
+    {
+     "id": "mock-19",
+     "title": "GS Mock 19: full-length paper, exam level",
+     "title_hi": "GS मॉक 19: पूर्ण-लंबाई प्रश्नपत्र, परीक्षा का स्तर",
+     "desc": "100 new questions in 2 hours at the level of the real paper. Many come from topics that are rarely practised: legal doctrines, bank safety rules, tax terms, early Council Acts, ocean layers, biosafety and arms treaties.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, असली प्रश्नपत्र के स्तर पर। कई प्रश्न ऐसे विषयों से हैं जिनका अभ्यास कम होता है: क़ानूनी सिद्धांत, बैंकों की सुरक्षा के नियम, कर के शब्द, शुरुआती परिषद अधिनियम, समुद्र की परतें, जैव सुरक्षा और हथियार संधियाँ।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "World bodies",
+       10
+      ],
+      [
+       "Machines and matter",
+       8
+      ],
+      [
+       "Land and sea",
+       7
+      ],
+      [
+       "Paint, stone and stage",
+       7
+      ],
+      [
+       "Money and safe banks",
+       7
+      ],
+      [
+       "Taxes and prices",
+       7
+      ],
+      [
+       "Laws and struggles",
+       7
+      ],
+      [
+       "Rules and funds",
+       6
+      ],
+      [
+       "Rights and courts",
+       6
+      ],
+      [
+       "Life and disease",
+       5
+      ],
+      [
+       "Kings and scholars",
+       5
+      ],
+      [
+       "Farms, zones and jobs",
+       4
+      ],
+      [
+       "India and other lands",
+       4
+      ],
+      [
+       "Parliament at work",
+       4
+      ],
+      [
+       "Nature at work",
+       4
+      ],
+      [
+       "Union, States and the world",
+       3
+      ],
+      [
+       "Arms and treaties",
+       3
+      ],
+      [
+       "Places in the news",
+       2
+      ],
+      [
+       "Dignity of work",
+       1
+      ]
+     ],
+     "file": "mock-tests/mock-19.html"
     }
    ],
    "months": []

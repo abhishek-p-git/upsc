@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2027-01-01 (GS Mock 19)
+- GS Mock 19 is live: 100 new questions on the UPSC blueprint, in English and Hindi. / GS मॉक 19 लाइव है: UPSC के ढाँचे पर 100 नए प्रश्न, अंग्रेज़ी और हिन्दी में।
+
 ### 2027-01-01 (31 more drawings and maps in the detailed notes)
 - Economy (demand and supply, kinds of money, the rate corridor, deficits, boom and slump), Polity (how a Bill becomes an Act, kinds of majority, the courts), History (who ruled when, Harappan sites, the sixteen great states, Ashoka's edicts, 1857, the freedom struggle on one page), Art (stupa, temple styles), Environment (cycles, food chain, reefs, greenhouse effect) and Science (orbits, reactor, cells). Biomagnification, the business cycle and the three readings of a Bill were missing from the detailed notes and are now explained / अर्थव्यवस्था (माँग और आपूर्ति, मुद्रा के माप, ब्याज दर गलियारा, घाटे, तेज़ी और मंदी), राजव्यवस्था (विधेयक का रास्ता, बहुमत के प्रकार, अदालतें), इतिहास (कौन कब, हड़प्पा स्थल, सोलह महाजनपद, अशोक के अभिलेख, 1857, स्वतंत्रता संघर्ष एक पन्ने पर), कला (स्तूप, मंदिर शैलियाँ), पर्यावरण (चक्र, खाद्य शृंखला, प्रवाल भित्ति, ग्रीनहाउस प्रभाव) और विज्ञान (कक्षाएँ, रिएक्टर, कोशिकाएँ)। जैव आवर्धन, व्यापार चक्र और विधेयक के तीन वाचन विस्तृत नोट्स में नहीं थे, अब जोड़े गए
 
