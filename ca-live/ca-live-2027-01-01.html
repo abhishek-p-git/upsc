@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CA Live: 31 Dec 2026</title><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#2348C9"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}.filters button.on .hi-in{color:inherit;opacity:.85}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+/* drawings in the notes: data/figures/notes/*.svg */
+.nf{--c1:#257de0;--c2:#d9560f;--c3:#00897a;--c4:#a87400;--c5:#c2377c;--c6:#008a17;--c7:#6a4ce2;--c8:#d03434;--sea:#DCE9F3;--land:#FBF8F0;--edge:#A79F8C;--river:#3F82BE;margin:16px 0;padding:12px 12px 10px;border:1px solid var(--line);border-radius:14px;background:var(--card);max-width:600px}
+@media (prefers-color-scheme:dark){.nf{--c1:#5ba4f2;--c2:#f08a50;--c3:#2bbfae;--c4:#dca63a;--c5:#ec78a8;--c6:#4cc25c;--c7:#a89af3;--c8:#f07f80;--sea:#16222F;--land:#2C303A;--edge:#6B7285;--river:#6FAEE0}}
+.nf-s{overflow-x:auto}.nf svg{display:block;width:100%;height:auto;font-family:var(--ui);font-size:14px}
+.nf.wide{max-width:860px}.nf.wide svg{min-width:620px}
+.nf figcaption{font-family:var(--ui);font-size:.92rem;line-height:1.5;color:var(--muted);margin-top:8px}
+.nf text{fill:var(--ink);stroke:none}.nf .m{fill:var(--muted);font-size:12.5px}.nf .b{font-weight:700}.nf .s{font-size:12.5px}.nf .h{font-size:15px;font-weight:700}
+.nf .halo{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}.nf .hs{stroke:var(--sea)}.nf .hl{stroke:var(--land)}
+.nf .n,.nf .l,.nf .l2,.nf .dash,.nf .riv{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nf .l2{stroke:var(--line2)}.nf .dash{stroke:var(--muted);stroke-dasharray:5 5}.nf .riv{stroke:var(--river);stroke-width:2}
+.nf .paper{fill:var(--card)}.nf .sea{fill:var(--sea)}.nf .land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf .near{fill:var(--land);opacity:.55}
+.nf .ink{fill:var(--ink)}.nf .k{stroke-width:3}.nf .kk{stroke-width:7}
+.nf .c1{--c:var(--c1)}.nf .c2{--c:var(--c2)}.nf .c3{--c:var(--c3)}.nf .c4{--c:var(--c4)}.nf .c5{--c:var(--c5)}.nf .c6{--c:var(--c6)}.nf .c7{--c:var(--c7)}.nf .c8{--c:var(--c8)}.nf .c0{--c:var(--muted)}
+.nf .f{fill:var(--c)}.nf .t{fill:var(--c);fill-opacity:.2}.nf .tt{fill:var(--c);fill-opacity:.42}.nf .n{stroke:var(--c)}.nf .o{stroke:var(--c);stroke-width:1.6}
+.nf .num{fill:var(--card);font-weight:700;font-size:12.5px;text-anchor:middle}.nf .mid{text-anchor:middle}.nf .end{text-anchor:end}
+.nf-o{position:absolute;width:0;height:0}
+.nf-land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf-land path{vector-effect:non-scaling-stroke}.nf-near{fill:var(--land);opacity:.5}
+@media print{.nf{break-inside:avoid;max-width:520px}}
+@media (max-width:560px){.nf{padding:8px 6px;margin-left:-8px;margin-right:-8px}}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+/* backup and offline page */
+.ap .row{margin:10px 0}.ap .tr{grid-template-columns:minmax(0,1fr) auto}.ap .tr .row{margin:0;flex-wrap:nowrap}.ap .tr.ok b{color:var(--ok)}
+.ap .pgbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:520px}.ap .pgbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+.ap [hidden]{display:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vh:focus+*{outline:3px solid var(--brand)}
+.msgb{padding:10px 14px;border-radius:var(--rs);background:var(--brand2);max-width:76ch}.msgb.ok{background:var(--okbg)}.msgb.bad{background:var(--badbg)}
+body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
+.ap .tl+p{margin-top:10px}@media (max-width:520px){.ap .tr .row{flex-direction:column;align-items:stretch;gap:6px}.ap .tr .btn{padding:8px 12px}}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html" class=on aria-current=page><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../mains/index.html"><span class="l-en">Mains</span><span class="l-hi">मुख्य परीक्षा</span></a><a href="../practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav></div></header><div id="app"></div><script>window.TEST={"id":"ca-live-2027-01-01","title":"CA Live: 31 Dec 2026","title_hi":"CA लाइव: 31 दिसंबर 2026","desc":"The Delimitation Commission, a Governor for two States, preventive detention, vetoes in the United States, advances to the States, the accounts up to November, the Civil Accounts Service, the GDP back series, raw sugar, services, maternity benefit, Model Clean Cities, the Security Council, UN Secretaries-General, the India–Middle East–Europe corridor, Belarus, the avalanche in Gurez, Delhi's air, Qniverse, Agniveers, Donyi-Polo and Sivagiri.","desc_hi":"परिसीमन आयोग, दो राज्यों के एक राज्यपाल, निवारक निरोध, अमेरिका में वीटो, राज्यों को अग्रिम, नवंबर तक के लेखे, सिविल लेखा सेवा, GDP की पिछली शृंखला, कच्ची चीनी, सेवा क्षेत्र, मातृत्व लाभ, आदर्श स्वच्छ शहर, सुरक्षा परिषद, संयुक्त राष्ट्र के महासचिव, भारत–मध्य पूर्व–यूरोप गलियारा, बेलारूस, गुरेज़ का हिमस्खलन, दिल्ली की हवा, Qniverse, अग्निवीर, दोनी-पोलो और शिवगिरि।","subject":"Current Affairs","back":"index.html","home":"../index.html","minutes":29,"questions":[{"t":"Polity and Governance","q":"Justice Satish Chandra Sharma (Retd.) took charge as Chairperson of the Delimitation Commission on 31 December 2026. Consider the following statements about the Commission:\n1. The Chief Election Commissioner is an ex-officio member.\n2. Its term is two years from the day its constitution was notified.\n3. All the Associate Members who help it in a State are chosen from the Lok Sabha.\nWhich of the statements given above is/are correct?","o":["1 only","1 and 2 only","2 and 3 only","1, 2 and 3"],"a":1,"ex":"News: the Centre set up the Commission on 30 December 2026 under section 3 of the Delimitation Act, 2026. The Act gives effect to reserved seats for women, Scheduled Castes and Scheduled Tribes, in Houses with 50% more seats than now.\nStatement 1 is correct: the State Election Commissioner of the State concerned is the other ex-officio member.\nStatement 2 is correct: the notification is dated 30 December 2026.\nStatement 3 is wrong: each State has ten Associate Members. Five are from the Lok Sabha and five from the Legislative Assembly, each named by the Speaker of that House.","w":["Wrong: statement 2 is also correct.","Correct: statements 1 and 2 are correct.","Wrong: half of the Associate Members come from the Assembly.","Wrong: statement 3 is wrong."],"id":"ca-live-2027-01-01-001","h":{"t":"राजव्यवस्था और शासन","q":"न्यायमूर्ति सतीश चंद्र शर्मा (सेवानिवृत्त) ने 31 दिसंबर 2026 को परिसीमन आयोग के अध्यक्ष का कार्यभार संभाला। आयोग के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. मुख्य निर्वाचन आयुक्त इसके पदेन सदस्य हैं।\n2. इसका कार्यकाल इसके गठन की अधिसूचना के दिन से दो वर्ष का है।\n3. किसी राज्य में इसकी सहायता करने वाले सभी सहयोगी सदस्य लोक सभा से चुने जाते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 1 और 2","केवल 2 और 3","1, 2 और 3"],"ex":"समाचार: केंद्र ने परिसीमन अधिनियम, 2026 की धारा 3 के तहत 30 दिसंबर 2026 को आयोग का गठन किया। यह अधिनियम महिलाओं, अनुसूचित जातियों और अनुसूचित जनजातियों के लिए आरक्षित सीटों को लागू करता है, और सदनों में आज से 50% अधिक सीटें होंगी।\nकथन 1 सही है: संबंधित राज्य के राज्य निर्वाचन आयुक्त दूसरे पदेन सदस्य हैं।\nकथन 2 सही है: अधिसूचना 30 दिसंबर 2026 की है।\nकथन 3 गलत है: हर राज्य के दस सहयोगी सदस्य होते हैं। पाँच लोक सभा से और पाँच विधान सभा से होते हैं, और उन्हें उसी सदन के अध्यक्ष नामित करते हैं।","w":["गलत: कथन 2 भी सही है।","सही: कथन 1 और 2 सही हैं।","गलत: आधे सहयोगी सदस्य विधान सभा से आते हैं।","गलत: कथन 3 गलत है।"]}},{"t":"Polity and Governance","q":"In most States the State Election Commissioner is a member of the new Delimitation Commission. In which two States will a person nominated by the Governor be the member instead?","o":["Mizoram and Sikkim","Arunachal Pradesh and Manipur","Assam and Tripura","Meghalaya and Nagaland"],"a":3,"ex":"News: section 3 of the Delimitation Act, 2026 makes this special rule for Meghalaya and Nagaland.\nThe static link is Article 243M. It keeps Part IX of the Constitution (the Panchayats) from applying to Nagaland, Meghalaya and Mizoram. Part IX is also the part that provides for a State Election Commission, in Article 243K.","w":["Wrong: the special rule does not name these States.","Wrong: Part IX applies to Arunachal Pradesh, and the special rule names neither State.","Wrong: the special rule does not name these States.","Correct: these are the two States named in the Act."],"id":"ca-live-2027-01-01-002","h":{"t":"राजव्यवस्था और शासन","q":"अधिकतर राज्यों में राज्य निर्वाचन आयुक्त नए परिसीमन आयोग के सदस्य हैं। किन दो राज्यों में उनके स्थान पर राज्यपाल द्वारा नामित व्यक्ति सदस्य होगा?","o":["मिज़ोरम और सिक्किम","अरुणाचल प्रदेश और मणिपुर","असम और त्रिपुरा","मेघालय और नागालैंड"],"ex":"समाचार: परिसीमन अधिनियम, 2026 की धारा 3 मेघालय और नागालैंड के लिए यह विशेष नियम बनाती है।\nइसका स्थैतिक पक्ष अनुच्छेद 243M है। इसके कारण संविधान का भाग IX (पंचायतें) नागालैंड, मेघालय और मिज़ोरम पर लागू नहीं होता। राज्य निर्वाचन आयोग का प्रावधान भी भाग IX में, अनुच्छेद 243K में है।","w":["गलत: विशेष नियम में इन राज्यों का नाम नहीं है।","गलत: भाग IX अरुणाचल प्रदेश पर लागू होता है, और विशेष नियम में दोनों में से किसी राज्य का नाम नहीं है।","गलत: विशेष नियम में इन राज्यों का नाम नहीं है।","सही: अधिनियम में इन्हीं दो राज्यों का नाम है।"]}},{"t":"Polity and Governance","q":"On 31 December 2026 the President asked the Governor of Punjab to discharge the functions of the Governor of Haryana as well. Consider the following statements:\n1. The Constitution, as it stood in 1950, already said that one person could be Governor of two States.\n2. A Governor holds office during the pleasure of the President.\n3. The Constitution lists the grounds on which a Governor can be removed.\nWhich of the statements given above is/are correct?","o":["1 only","2 only","1 and 3 only","2 and 3 only"],"a":1,"ex":"News: Gulab Chand Kataria was given the charge after Prof. Ashim Kumar Ghosh ceased to be Governor of Haryana.\nStatement 1 is wrong: the Constitution (Seventh Amendment) Act, 1956 added this rule to Article 153.\nStatement 2 is correct: Article 156(1). The usual term of five years is subject to this.\nStatement 3 is wrong: it gives no grounds. In *B.P. Singhal* (2010) the Supreme Court said that the power must not be used in an arbitrary way.","w":["Wrong: the rule came in 1956.","Correct: only statement 2 is correct.","Wrong: both statements are wrong.","Wrong: no grounds are listed."],"id":"ca-live-2027-01-01-003","h":{"t":"राजव्यवस्था और शासन","q":"31 दिसंबर 2026 को राष्ट्रपति ने पंजाब के राज्यपाल को हरियाणा के राज्यपाल के कार्य भी सौंपे। निम्नलिखित कथनों पर विचार कीजिए:\n1. 1950 के मूल संविधान में ही लिखा था कि एक व्यक्ति दो राज्यों का राज्यपाल हो सकता है।\n2. राज्यपाल राष्ट्रपति के प्रसादपर्यंत पद धारण करते हैं।\n3. संविधान में वे आधार दिए गए हैं जिन पर राज्यपाल को हटाया जा सकता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 2","केवल 1 और 3","केवल 2 और 3"],"ex":"समाचार: प्रो. आशिम कुमार घोष के हरियाणा के राज्यपाल न रहने पर गुलाब चंद कटारिया को यह प्रभार दिया गया।\nकथन 1 गलत है: यह नियम संविधान (सातवाँ संशोधन) अधिनियम, 1956 ने अनुच्छेद 153 में जोड़ा।\nकथन 2 सही है: अनुच्छेद 156(1)। पाँच वर्ष का सामान्य कार्यकाल इसी के अधीन है।\nकथन 3 गलत है: संविधान कोई आधार नहीं बताता। *बी.पी. सिंघल* (2010) मामले में उच्चतम न्यायालय ने कहा कि इस शक्ति का मनमाना प्रयोग नहीं होना चाहिए।","w":["गलत: यह नियम 1956 में आया।","सही: केवल कथन 2 सही है।","गलत: दोनों कथन गलत हैं।","गलत: कोई आधार नहीं दिए गए हैं।"]}},{"t":"Polity and Governance","q":"The National Human Rights Commission (NHRC) took up on its own a report that 32 farmers were held in preventive custody in Bathinda, Punjab, for 11 days without being brought before a court. Consider the following statements:\n1. The NHRC can begin an inquiry without receiving a complaint.\n2. Article 22 gives a person held under a preventive detention law the right to be brought before a magistrate within 24 hours.\n3. A State government is bound by law to carry out the recommendations of the NHRC.\nWhich of the statements given above is/are correct?","o":["1 only","1 and 2 only","2 and 3 only","1, 2 and 3"],"a":0,"ex":"News: on 31 December 2026 the NHRC asked the Punjab police and prison chiefs for reports within two weeks.\nStatement 1 is correct: section 12 of the Protection of Human Rights Act, 1993 allows an inquiry *suo motu*, which means on its own.\nStatement 2 is wrong: Article 22(3) keeps persons held under a preventive detention law out of the 24-hour rule. For them, an Advisory Board must approve a detention of more than three months. An ordinary arrest by the police to prevent a crime is different: the 24-hour rule applies to it.\nStatement 3 is wrong: the NHRC only recommends. The government has to send its comments and say what it has done.","w":["Correct: only statement 1 is correct.","Wrong: the 24-hour rule does not cover preventive detention laws.","Wrong: both statements are wrong.","Wrong: statements 2 and 3 are wrong."],"id":"ca-live-2027-01-01-004","h":{"t":"राजव्यवस्था और शासन","q":"राष्ट्रीय मानव अधिकार आयोग (NHRC) ने इस समाचार पर अपने आप ध्यान दिया कि पंजाब के बठिंडा में 32 किसानों को न्यायालय के सामने पेश किए बिना 11 दिन निवारक हिरासत में रखा गया। निम्नलिखित कथनों पर विचार कीजिए:\n1. NHRC शिकायत मिले बिना भी जाँच शुरू कर सकता है।\n2. अनुच्छेद 22 निवारक निरोध कानून के तहत रखे गए व्यक्ति को 24 घंटे के भीतर मजिस्ट्रेट के सामने पेश किए जाने का अधिकार देता है।\n3. राज्य सरकार NHRC की सिफ़ारिशें लागू करने के लिए कानून से बाध्य है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 1 और 2","केवल 2 और 3","1, 2 और 3"],"ex":"समाचार: 31 दिसंबर 2026 को NHRC ने पंजाब के पुलिस और जेल प्रमुखों से दो सप्ताह में रिपोर्ट माँगी।\nकथन 1 सही है: मानव अधिकार संरक्षण अधिनियम, 1993 की धारा 12 स्वतः संज्ञान (*suo motu*), यानी अपने आप, जाँच की अनुमति देती है।\nकथन 2 गलत है: अनुच्छेद 22(3) निवारक निरोध कानून के तहत रखे गए लोगों को 24 घंटे के नियम से बाहर रखता है। उनके लिए तीन महीने से अधिक के निरोध पर सलाहकार बोर्ड की स्वीकृति ज़रूरी है। अपराध रोकने के लिए पुलिस की सामान्य गिरफ़्तारी अलग है: उस पर 24 घंटे का नियम लागू होता है।\nकथन 3 गलत है: NHRC केवल सिफ़ारिश करता है। सरकार को अपनी टिप्पणी भेजनी होती है और बताना होता है कि उसने क्या किया।","w":["सही: केवल कथन 1 सही है।","गलत: 24 घंटे का नियम निवारक निरोध कानूनों पर लागू नहीं होता।","गलत: दोनों कथन गलत हैं।","गलत: कथन 2 और 3 गलत हैं।"]}},{"t":"Polity and Governance","q":"News reports of 31 December 2026 said that the President of the United States had signed 103 Bills and vetoed three. Comparing the two countries, consider the following statements:\n1. The US Congress can overturn a veto by a simple majority in both Houses.\n2. The President of India can return a Bill, other than a Money Bill, once for Parliament to think over again.\n3. The Constitution of India does not fix a number of days within which the President must act on a Bill.\nWhich of the statements given above is/are correct?","o":["1 only","1 and 2 only","2 and 3 only","1, 2 and 3"],"a":2,"ex":"News: one of the vetoed Bills dealt with a water supply project in Colorado.\nStatement 1 is wrong: it needs two-thirds of the members voting in each House.\nStatement 2 is correct: under Article 111, if Parliament passes the Bill again, with or without changes, the President must give assent. An ordinary majority is enough.\nStatement 3 is correct: this silence is what makes a \"pocket veto\" possible in India. In the United States, a Bill becomes law if the President does nothing for ten days (Sundays not counted) while Congress is sitting.","w":["Wrong: a two-thirds majority is needed.","Wrong: statement 1 is wrong.","Correct: statements 2 and 3 are correct.","Wrong: statement 1 is wrong."],"id":"ca-live-2027-01-01-005","h":{"t":"राजव्यवस्था और शासन","q":"31 दिसंबर 2026 के समाचारों के अनुसार संयुक्त राज्य अमेरिका के राष्ट्रपति ने 103 विधेयकों पर हस्ताक्षर किए और तीन पर वीटो लगाया। दोनों देशों की तुलना करते हुए निम्नलिखित कथनों पर विचार कीजिए:\n1. अमेरिकी कांग्रेस दोनों सदनों में साधारण बहुमत से वीटो को पलट सकती है।\n2. भारत के राष्ट्रपति धन विधेयक को छोड़कर किसी विधेयक को एक बार संसद के पुनर्विचार के लिए लौटा सकते हैं।\n3. भारत का संविधान यह तय नहीं करता कि राष्ट्रपति को किसी विधेयक पर कितने दिनों में निर्णय लेना है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 1 और 2","केवल 2 और 3","1, 2 और 3"],"ex":"समाचार: वीटो किए गए विधेयकों में से एक कोलोराडो की जल आपूर्ति परियोजना का था।\nकथन 1 गलत है: इसके लिए हर सदन में मतदान करने वाले सदस्यों का दो-तिहाई बहुमत चाहिए।\nकथन 2 सही है: अनुच्छेद 111 के अनुसार, यदि संसद विधेयक को बदलाव के साथ या बिना बदलाव फिर पारित कर दे, तो राष्ट्रपति को अनुमति देनी होती है। इसके लिए सामान्य बहुमत पर्याप्त है।\nकथन 3 सही है: इसी चुप्पी के कारण भारत में \"पॉकेट वीटो\" संभव है। संयुक्त राज्य अमेरिका में कांग्रेस की बैठक चल रही हो और राष्ट्रपति दस दिन (रविवार छोड़कर) कुछ न करें, तो विधेयक कानून बन जाता है।","w":["गलत: दो-तिहाई बहुमत चाहिए।","गलत: कथन 1 गलत है।","सही: कथन 2 और 3 सही हैं।","गलत: कथन 1 गलत है।"]}},{"t":"Economy","q":"On 31 December 2026 the Reserve Bank of India raised the total limit of Ways and Means Advances (WMA) for States and Union Territories to ₹67,839 crore from 1 January 2027. Consider the following statements:\n1. WMA help a government when its receipts and payments do not match for a short time.\n2. The RBI gives these advances under the Reserve Bank of India Act, 1934.\n3. A State may remain in overdraft for as many days as it likes, if it pays interest.\nWhich of the statements given above is/are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":0,"ex":"News: the old limit was ₹61,008 crore. The change follows the report of an advisory committee headed by I.S.N. Prasad.\nStatement 1 is correct: they are not a way to pay for the deficit of the whole year.\nStatement 2 is correct: section 17(5) of the Act. Each advance has to be paid back within three months.\nStatement 3 is wrong: taking more than the limit is an overdraft. It can last for at most 14 working days in a row, and 36 working days in a quarter. After that the RBI stops the State's payments.","w":["Correct: statements 1 and 2 are correct.","Wrong: an overdraft has a limit of days.","Wrong: statement 1 is correct and statement 3 is wrong.","Wrong: statement 3 is wrong."],"id":"ca-live-2027-01-01-006","h":{"t":"अर्थव्यवस्था","q":"31 दिसंबर 2026 को भारतीय रिज़र्व बैंक ने राज्यों और केंद्र शासित प्रदेशों के अर्थोपाय अग्रिम (WMA) की कुल सीमा 1 जनवरी 2027 से बढ़ाकर ₹67,839 करोड़ कर दी। निम्नलिखित कथनों पर विचार कीजिए:\n1. WMA से सरकार को तब सहायता मिलती है जब उसकी प्राप्तियों और भुगतानों में थोड़े समय के लिए मेल न हो।\n2. RBI ये अग्रिम भारतीय रिज़र्व बैंक अधिनियम, 1934 के तहत देता है।\n3. राज्य ब्याज देता रहे, तो वह जितने दिन चाहे ओवरड्राफ़्ट में रह सकता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"समाचार: पुरानी सीमा ₹61,008 करोड़ थी। यह बदलाव आई.एस.एन. प्रसाद की अध्यक्षता वाली सलाहकार समिति की रिपोर्ट के बाद हुआ।\nकथन 1 सही है: ये पूरे वर्ष के घाटे को पूरा करने का साधन नहीं हैं।\nकथन 2 सही है: अधिनियम की धारा 17(5)। हर अग्रिम तीन महीने के भीतर लौटाना होता है।\nकथन 3 गलत है: सीमा से अधिक राशि लेना ओवरड्राफ़्ट है। यह लगातार अधिकतम 14 कार्य दिवस और एक तिमाही में 36 कार्य दिवस चल सकता है। इसके बाद RBI राज्य के भुगतान रोक देता है।","w":["सही: कथन 1 और 2 सही हैं।","गलत: ओवरड्राफ़्ट के दिनों की सीमा है।","गलत: कथन 1 सही है और कथन 3 गलत है।","गलत: कथन 3 गलत है।"]}},{"t":"Economy","q":"The accounts of the Union Government for April to November 2026 show total expenditure of ₹32.05 lakh crore, receipts other than borrowing of ₹21.34 lakh crore, and interest payments of ₹8.37 lakh crore. The primary deficit for these months was about:","o":["₹2.34 lakh crore","₹8.37 lakh crore","₹10.71 lakh crore","₹19.08 lakh crore"],"a":0,"ex":"News: the accounts came out on 31 December 2026. The fiscal deficit had reached 63.2% of the Budget Estimate for 2026-27.\nFiscal deficit = total expenditure − receipts other than borrowing = 32.05 − 21.34 = ₹10.71 lakh crore.\nPrimary deficit = fiscal deficit − interest payments = 10.71 − 8.37 = ₹2.34 lakh crore. It shows how much the government borrows for needs other than interest on old loans.","w":["Correct: this is the fiscal deficit less interest.","Wrong: this is the interest alone.","Wrong: this is the fiscal deficit.","Wrong: this adds the interest to the fiscal deficit, when it should be taken away."],"id":"ca-live-2027-01-01-007","h":{"t":"अर्थव्यवस्था","q":"केंद्र सरकार के अप्रैल से नवंबर 2026 के लेखों में कुल व्यय ₹32.05 लाख करोड़, उधार को छोड़कर प्राप्तियाँ ₹21.34 लाख करोड़ और ब्याज भुगतान ₹8.37 लाख करोड़ है। इन महीनों का प्राथमिक घाटा लगभग कितना था?","o":["₹2.34 लाख करोड़","₹8.37 लाख करोड़","₹10.71 लाख करोड़","₹19.08 लाख करोड़"],"ex":"समाचार: ये लेखे 31 दिसंबर 2026 को जारी हुए। राजकोषीय घाटा 2026-27 के बजट अनुमान के 63.2% तक पहुँच चुका था।\nराजकोषीय घाटा = कुल व्यय − उधार को छोड़कर प्राप्तियाँ = 32.05 − 21.34 = ₹10.71 लाख करोड़।\nप्राथमिक घाटा = राजकोषीय घाटा − ब्याज भुगतान = 10.71 − 8.37 = ₹2.34 लाख करोड़। यह बताता है कि पुराने ऋणों के ब्याज के अलावा बाकी ज़रूरतों के लिए सरकार कितना उधार ले रही है।","w":["सही: यह राजकोषीय घाटे में से ब्याज घटाने पर मिलता है।","गलत: यह केवल ब्याज है।","गलत: यह राजकोषीय घाटा है।","गलत: इसमें ब्याज को राजकोषीय घाटे में जोड़ा गया है, जबकि उसे घटाना चाहिए।"]}},{"t":"Economy","q":"A special stamp released on 31 December 2026 marked fifty years of the Indian Civil Accounts Service. Consider the following statements about the Controller General of Accounts (CGA):\n1. The CGA is a constitutional authority under Article 148.\n2. The office of the CGA is in the Department of Expenditure, Ministry of Finance.\n3. The office of the CGA built the Public Financial Management System (PFMS).\n4. The CGA heads the Indian Civil Accounts Service.\nHow many of the above statements are correct?","o":["Only one","Only two","Only three","All four"],"a":2,"ex":"News: PFMS is the system that carries Direct Benefit Transfers, ₹3.98 lakh crore of them in 2025-26.\nStatement 1 is wrong: Article 148 is about the Comptroller and Auditor General (CAG), who audits. The CGA keeps the accounts of the Union and is part of the government.\nStatement 2 is correct: the monthly accounts of the Union come from this office.\nStatement 3 is correct: it also runs the system.\nStatement 4 is correct: the service was formed in 1976, when accounts were separated from audit in the Union ministries.","w":["Wrong: three statements are correct.","Wrong: three statements are correct.","Correct: only statement 1 is wrong.","Wrong: the CGA is not a constitutional authority."],"id":"ca-live-2027-01-01-008","h":{"t":"अर्थव्यवस्था","q":"31 दिसंबर 2026 को जारी एक विशेष डाक टिकट भारतीय सिविल लेखा सेवा के पचास वर्ष पूरे होने पर था। महालेखा नियंत्रक (CGA) के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. CGA अनुच्छेद 148 के तहत एक संवैधानिक प्राधिकारी हैं।\n2. CGA का कार्यालय वित्त मंत्रालय के व्यय विभाग में है।\n3. CGA के कार्यालय ने सार्वजनिक वित्तीय प्रबंधन प्रणाली (PFMS) बनाई।\n4. CGA भारतीय सिविल लेखा सेवा के प्रमुख हैं।\nउपर्युक्त में से कितने कथन सही हैं?","o":["केवल एक","केवल दो","केवल तीन","सभी चार"],"ex":"समाचार: प्रत्यक्ष लाभ अंतरण PFMS से ही होता है, 2025-26 में ₹3.98 लाख करोड़ का।\nकथन 1 गलत है: अनुच्छेद 148 भारत के नियंत्रक और महालेखापरीक्षक (CAG) के बारे में है, जो लेखापरीक्षा करते हैं। CGA संघ के लेखे रखते हैं और सरकार का हिस्सा हैं।\nकथन 2 सही है: संघ के मासिक लेखे इसी कार्यालय से आते हैं।\nकथन 3 सही है: यही कार्यालय इस प्रणाली को चलाता भी है।\nकथन 4 सही है: यह सेवा 1976 में बनी, जब संघ के मंत्रालयों में लेखा को लेखापरीक्षा से अलग किया गया।","w":["गलत: तीन कथन सही हैं।","गलत: तीन कथन सही हैं।","सही: केवल कथन 1 गलत है।","गलत: CGA संवैधानिक प्राधिकारी नहीं हैं।"]}},{"t":"Economy","q":"The Ministry of Statistics released a \"back series\" of GDP on 31 December 2026. Consider the following statements:\n1. The base year of the present GDP series is 2022-23.\n2. A back series works out the GDP of earlier years again, so that they can be compared with the new series.\n3. Under double deflation, the prices of output and the prices of inputs are adjusted separately.\nWhich of the statements given above is/are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":3,"ex":"News: the series goes back to 1950-51. Growth for 2021-22 is now put at 11.9% instead of 9.7%.\nStatement 1 is correct: it replaced 2011-12 on 27 February 2026.\nStatement 2 is correct: years before 2011-12 were joined to the new series by \"splicing\", which links two series at a common year.\nStatement 3 is correct: the new series uses this method for manufacturing. With single deflation, one price index is used for both, and real growth looks wrong when input prices move differently from output prices.","w":["Wrong: statement 3 is also correct.","Wrong: statement 2 is also correct.","Wrong: statement 1 is also correct.","Correct: all three statements are correct."],"id":"ca-live-2027-01-01-009","h":{"t":"अर्थव्यवस्था","q":"सांख्यिकी मंत्रालय ने 31 दिसंबर 2026 को GDP की \"पिछली शृंखला\" (back series) जारी की। निम्नलिखित कथनों पर विचार कीजिए:\n1. वर्तमान GDP शृंखला का आधार वर्ष 2022-23 है।\n2. पिछली शृंखला में पुराने वर्षों का GDP फिर से निकाला जाता है, ताकि उसकी तुलना नई शृंखला से हो सके।\n3. दोहरी अपस्फीति (double deflation) में उत्पाद की कीमतों और आगतों की कीमतों का समायोजन अलग-अलग होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"समाचार: यह शृंखला 1950-51 तक पीछे जाती है। 2021-22 की वृद्धि अब 9.7% की जगह 11.9% आँकी गई है।\nकथन 1 सही है: इसने 27 फ़रवरी 2026 को 2011-12 की जगह ली।\nकथन 2 सही है: 2011-12 से पहले के वर्षों को \"स्प्लाइसिंग\" से नई शृंखला में जोड़ा गया, जिसमें दो शृंखलाएँ एक साझा वर्ष पर जोड़ी जाती हैं।\nकथन 3 सही है: नई शृंखला विनिर्माण के लिए यही विधि अपनाती है। एकल अपस्फीति में दोनों के लिए एक ही मूल्य सूचकांक लगता है, और जब आगतों की कीमतें उत्पाद की कीमतों से अलग चलें, तो वास्तविक वृद्धि गलत दिखती है।","w":["गलत: कथन 3 भी सही है।","गलत: कथन 2 भी सही है।","गलत: कथन 1 भी सही है।","सही: तीनों कथन सही हैं।"]}},{"t":"Economy","q":"The news of 31 December 2026 included a notification that frees raw sugar from basic customs duty until 31 July 2027. Consider the following statements:\n1. The Customs Act, 1962 lets the Central Government exempt goods from customs duty by a notification.\n2. The Central Government pays farmers the Fair and Remunerative Price of sugarcane.\n3. In India the sugar season runs from October to September.\nWhich of the statements given above is/are correct?","o":["1 and 2 only","1 and 3 only","2 and 3 only","1, 2 and 3"],"a":1,"ex":"News: the notification is dated 30 December 2026. An importer needs a registration certificate from the Directorate General of Foreign Trade.\nStatement 1 is correct: section 25 gives this power. The rates themselves are in the Customs Tariff Act, 1975.\nStatement 2 is wrong: the Centre only fixes the price. The sugar mills must pay it to the farmers.\nStatement 3 is correct: the price of cane is also fixed for this season, not for the financial year.","w":["Wrong: the mills pay the farmers.","Correct: statements 1 and 3 are correct.","Wrong: statement 2 is wrong.","Wrong: statement 2 is wrong."],"id":"ca-live-2027-01-01-010","h":{"t":"अर्थव्यवस्था","q":"31 दिसंबर 2026 के समाचारों में एक अधिसूचना थी, जो कच्ची चीनी को 31 जुलाई 2027 तक मूल सीमा शुल्क से छूट देती है। निम्नलिखित कथनों पर विचार कीजिए:\n1. सीमा शुल्क अधिनियम, 1962 केंद्र सरकार को अधिसूचना द्वारा वस्तुओं को सीमा शुल्क से छूट देने की शक्ति देता है।\n2. गन्ने का उचित और लाभकारी मूल्य किसानों को केंद्र सरकार चुकाती है।\n3. भारत में चीनी का मौसम अक्टूबर से सितंबर तक चलता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1 और 2","केवल 1 और 3","केवल 2 और 3","1, 2 और 3"],"ex":"समाचार: अधिसूचना 30 दिसंबर 2026 की है। आयातक को विदेश व्यापार महानिदेशालय से पंजीकरण प्रमाणपत्र लेना होता है।\nकथन 1 सही है: धारा 25 यह शक्ति देती है। दरें सीमा शुल्क टैरिफ़ अधिनियम, 1975 में हैं।\nकथन 2 गलत है: केंद्र केवल मूल्य तय करता है। किसानों को यह चीनी मिलें चुकाती हैं।\nकथन 3 सही है: गन्ने का मूल्य भी इसी मौसम के लिए तय होता है, वित्त वर्ष के लिए नहीं।","w":["गलत: किसानों को भुगतान मिलें करती हैं।","सही: कथन 1 और 3 सही हैं।","गलत: कथन 2 गलत है।","गलत: कथन 2 गलत है।"]}},{"t":"Economy","q":"A government note of 31 December 2026 described the services sector of India. Consider the following statements:\n1. Services make up more than half of the Gross Value Added (GVA) of India.\n2. Services employ more than half of the workers of India.\n3. In India's national accounts, electricity and water supply are counted as services.\nWhich of the statements given above is/are correct?","o":["1 only","1 and 2 only","2 and 3 only","1, 2 and 3"],"a":0,"ex":"News: the note also says that services have received nearly 17% of the total foreign direct investment in equity.\nStatement 1 is correct: the share was 55.8% in July–September 2026.\nStatement 2 is wrong: the share is about 30%. This gap between share of output and share of jobs is a favourite theme. Farming is the opposite case, with many workers and a small share of output.\nStatement 3 is wrong: electricity, gas and water supply belong to industry, the secondary sector, and so does construction.","w":["Correct: only statement 1 is correct.","Wrong: services employ about 30% of workers.","Wrong: both statements are wrong.","Wrong: statements 2 and 3 are wrong."],"id":"ca-live-2027-01-01-011","h":{"t":"अर्थव्यवस्था","q":"31 दिसंबर 2026 के एक सरकारी लेख में भारत के सेवा क्षेत्र का वर्णन था। निम्नलिखित कथनों पर विचार कीजिए:\n1. भारत के सकल मूल्य वर्धन (GVA) में आधे से अधिक हिस्सा सेवाओं का है।\n2. भारत के आधे से अधिक श्रमिक सेवाओं में काम करते हैं।\n3. भारत के राष्ट्रीय लेखों में बिजली और जल आपूर्ति सेवाओं में गिनी जाती हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 1 और 2","केवल 2 और 3","1, 2 और 3"],"ex":"समाचार: लेख के अनुसार इक्विटी में आए कुल प्रत्यक्ष विदेशी निवेश का लगभग 17% सेवाओं को मिला है।\nकथन 1 सही है: जुलाई–सितंबर 2026 में यह हिस्सा 55.8% था।\nकथन 2 गलत है: यह हिस्सा लगभग 30% है। उत्पादन के हिस्से और रोज़गार के हिस्से का यह अंतर परीक्षा का प्रिय विषय है। खेती इसका उलटा उदाहरण है, जहाँ श्रमिक अधिक हैं और उत्पादन में हिस्सा कम।\nकथन 3 गलत है: बिजली, गैस और जल आपूर्ति उद्योग यानी द्वितीयक क्षेत्र में आती हैं, और निर्माण भी।","w":["सही: केवल कथन 1 सही है।","गलत: सेवाओं में लगभग 30% श्रमिक हैं।","गलत: दोनों कथन गलत हैं।","गलत: कथन 2 और 3 गलत हैं।"]}},{"t":"Schemes and Reports","q":"The Pradhan Mantri Matru Vandana Yojana completed ten years on 31 December 2026. Consider the following statements:\n1. The Ministry of Women and Child Development runs it.\n2. For a second child, it pays only if the child is a girl.\n3. The National Food Security Act, 2013 also provides for a maternity benefit.\nWhich of the statements given above is/are correct?","o":["1 and 2 only","2 and 3 only","1 and 3 only","1, 2 and 3"],"a":3,"ex":"News: ₹22,148 crore had been paid to 4.76 crore women by 15 December 2026.\nStatement 1 is correct: the Health Ministry's *Janani Suraksha Yojana* is a different scheme, for births in hospitals.\nStatement 2 is correct: the amount is ₹5,000 for the first child and, since 2022, ₹6,000 for a second child who is a girl.\nStatement 3 is correct: section 4 of the Act speaks of at least ₹6,000.\nThe money goes straight to the woman's account, and is tied to check-ups and vaccination.","w":["Wrong: statement 3 is also correct.","Wrong: statement 1 is also correct.","Wrong: statement 2 is also correct.","Correct: all three statements are correct."],"id":"ca-live-2027-01-01-012","h":{"t":"योजनाएँ और रिपोर्ट","q":"प्रधानमंत्री मातृ वंदना योजना ने 31 दिसंबर 2026 को दस वर्ष पूरे किए। निम्नलिखित कथनों पर विचार कीजिए:\n1. इसे महिला और बाल विकास मंत्रालय चलाता है।\n2. दूसरे बच्चे के लिए यह तभी राशि देती है जब वह बच्ची हो।\n3. राष्ट्रीय खाद्य सुरक्षा अधिनियम, 2013 में भी मातृत्व लाभ का प्रावधान है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1 और 2","केवल 2 और 3","केवल 1 और 3","1, 2 और 3"],"ex":"समाचार: 15 दिसंबर 2026 तक 4.76 करोड़ महिलाओं को ₹22,148 करोड़ दिए जा चुके थे।\nकथन 1 सही है: स्वास्थ्य मंत्रालय की *जननी सुरक्षा योजना* अलग है, जो अस्पताल में प्रसव के लिए है।\nकथन 2 सही है: पहले बच्चे के लिए ₹5,000 और, 2022 से, दूसरी संतान बच्ची होने पर ₹6,000 मिलते हैं।\nकथन 3 सही है: अधिनियम की धारा 4 में कम से कम ₹6,000 की बात है।\nपैसा सीधे महिला के खाते में जाता है, और जाँच तथा टीकाकरण से जुड़ा है।","w":["गलत: कथन 3 भी सही है।","गलत: कथन 1 भी सही है।","गलत: कथन 2 भी सही है।","सही: तीनों कथन सही हैं।"]}},{"t":"Schemes and Reports","q":"\"PRAGATI-50\", reviewed by the Union Minister for Housing and Urban Affairs on 31 December 2026, is a plan to:","o":["turn 50 cities into Model Clean Cities under Swachh Bharat Mission–Urban 2.0","finish 50 delayed railway projects before 2030","set up 50 new medical colleges in aspirational districts","give 50 rivers the status of national waterways"],"a":0,"ex":"News: the plan began on 29 September 2026 and covers cities in 24 States. It works within the existing mission and brings no new one.\nDo not mix it up with PRAGATI, the platform on which the Prime Minister reviews big projects with the Secretaries of the Centre and the Chief Secretaries of the States. The idea of the 50 cities came from the 51st PRAGATI meeting.\nSwachh Bharat Mission–Urban 2.0 began in 2021 and aims at garbage-free cities.","w":["Correct: it is about clean cities.","Wrong: it is not a railway plan.","Wrong: it has nothing to do with medical colleges.","Wrong: it does not deal with waterways."],"id":"ca-live-2027-01-01-013","h":{"t":"योजनाएँ और रिपोर्ट","q":"\"PRAGATI-50\", जिसकी समीक्षा केंद्रीय आवासन और शहरी कार्य मंत्री ने 31 दिसंबर 2026 को की, किसकी योजना है?","o":["स्वच्छ भारत मिशन–शहरी 2.0 के तहत 50 शहरों को आदर्श स्वच्छ शहर बनाने की","50 विलंबित रेल परियोजनाओं को 2030 से पहले पूरा करने की","आकांक्षी ज़िलों में 50 नए मेडिकल कॉलेज खोलने की","50 नदियों को राष्ट्रीय जलमार्ग का दर्जा देने की"],"ex":"समाचार: यह योजना 29 सितंबर 2026 को शुरू हुई और इसमें 24 राज्यों के शहर हैं। यह मौजूदा मिशन के भीतर ही चलती है, कोई नया मिशन नहीं है।\nइसे PRAGATI से न मिलाएँ। वह मंच है जिस पर प्रधानमंत्री केंद्र के सचिवों और राज्यों के मुख्य सचिवों के साथ बड़ी परियोजनाओं की समीक्षा करते हैं। 50 शहरों का विचार PRAGATI की 51वीं बैठक से आया।\nस्वच्छ भारत मिशन–शहरी 2.0 वर्ष 2021 में शुरू हुआ और इसका लक्ष्य कचरा-मुक्त शहर हैं।","w":["सही: यह स्वच्छ शहरों के बारे में है।","गलत: यह रेल की योजना नहीं है।","गलत: इसका मेडिकल कॉलेजों से कोई संबंध नहीं है।","गलत: यह जलमार्गों से संबंधित नहीं है।"]}},{"t":"International Relations","q":"The terms of Denmark, Greece, Pakistan, Panama and Somalia in the UN Security Council ended on 31 December 2026. Consider the following statements about the non-permanent members:\n1. The General Assembly elects them by a two-thirds majority.\n2. A country can be elected again for the term that follows at once.\n3. Each has a term of two years.\nWhich of the statements given above is/are correct?","o":["1 only","2 and 3 only","1 and 3 only","1, 2 and 3"],"a":2,"ex":"News: Austria, Kyrgyzstan, Portugal, Trinidad and Tobago, and Zimbabwe take their places for 2027–28.\nStatement 1 is correct: this is an \"important question\" under Article 18 of the UN Charter.\nStatement 2 is wrong: Article 23(2) says that a member whose term is ending cannot be elected again immediately.\nStatement 3 is correct: there are ten such members, and five change every year.","w":["Wrong: statement 3 is also correct.","Wrong: a member cannot return immediately.","Correct: statements 1 and 3 are correct.","Wrong: statement 2 is wrong."],"id":"ca-live-2027-01-01-014","h":{"t":"अंतरराष्ट्रीय संबंध","q":"संयुक्त राष्ट्र सुरक्षा परिषद में डेनमार्क, ग्रीस, पाकिस्तान, पनामा और सोमालिया का कार्यकाल 31 दिसंबर 2026 को समाप्त हुआ। अस्थायी सदस्यों के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. महासभा उन्हें दो-तिहाई बहुमत से चुनती है।\n2. कोई देश ठीक अगले कार्यकाल के लिए फिर चुना जा सकता है।\n3. हर एक का कार्यकाल दो वर्ष का होता है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 2 और 3","केवल 1 और 3","1, 2 और 3"],"ex":"समाचार: 2027–28 के लिए ऑस्ट्रिया, किर्गिज़स्तान, पुर्तगाल, त्रिनिदाद और टोबैगो तथा ज़िम्बाब्वे उनकी जगह लेते हैं।\nकथन 1 सही है: संयुक्त राष्ट्र चार्टर के अनुच्छेद 18 में यह एक \"महत्वपूर्ण प्रश्न\" है।\nकथन 2 गलत है: अनुच्छेद 23(2) के अनुसार जिस सदस्य का कार्यकाल समाप्त हो रहा हो, वह तुरंत फिर नहीं चुना जा सकता।\nकथन 3 सही है: ऐसे दस सदस्य हैं, और हर वर्ष पाँच बदलते हैं।","w":["गलत: कथन 3 भी सही है।","गलत: सदस्य तुरंत नहीं लौट सकता।","सही: कथन 1 और 3 सही हैं।","गलत: कथन 2 गलत है।"]}},{"t":"International Relations","q":"António Guterres's ten years as UN Secretary-General ended on 31 December 2026. Consider the following pairs of a former Secretary-General and the home country:\n1. U Thant : Myanmar\n2. Javier Pérez de Cuéllar : Peru\n3. Kofi Annan : Ghana\n4. Ban Ki-moon : Japan\nHow many of the pairs given above are correctly matched?","o":["Only one","Only two","Only three","All four"],"a":2,"ex":"News: no successor has been agreed on. Catherine Pollard of Guyana is caretaker from 1 January to 28 February 2027.\nPair 1 is correct: he was the first Asian in the post, when his country was called Burma.\nPair 2 is correct: he served from 1982 to 1991.\nPair 3 is correct: he shared the Nobel Peace Prize of 2001 with the UN.\nPair 4 is wrong: he is from South Korea, and served from 2007 to 2016.\nGuterres is from Portugal. By custom, no one from the five permanent members gets the post.","w":["Wrong: three pairs are correct.","Wrong: three pairs are correct.","Correct: only pair 4 is wrong.","Wrong: Ban Ki-moon is from South Korea."],"id":"ca-live-2027-01-01-015","h":{"t":"अंतरराष्ट्रीय संबंध","q":"संयुक्त राष्ट्र महासचिव के रूप में एंटोनियो गुटेरेस के दस वर्ष 31 दिसंबर 2026 को पूरे हुए। पूर्व महासचिव और उनके देश के निम्नलिखित युग्मों पर विचार कीजिए:\n1. यू थांट : म्यांमार\n2. जेवियर पेरेज़ डी कुएयार : पेरू\n3. कोफ़ी अन्नान : घाना\n4. बान की-मून : जापान\nउपर्युक्त युग्मों में से कितने सही सुमेलित हैं?","o":["केवल एक","केवल दो","केवल तीन","सभी चार"],"ex":"समाचार: उत्तराधिकारी पर सहमति नहीं बनी है। गयाना की कैथरीन पोलार्ड 1 जनवरी से 28 फ़रवरी 2027 तक कार्यवाहक हैं।\nयुग्म 1 सही है: वे इस पद पर पहले एशियाई थे, जब उनके देश का नाम बर्मा था।\nयुग्म 2 सही है: वे 1982 से 1991 तक पद पर रहे।\nयुग्म 3 सही है: उन्हें 2001 का नोबेल शांति पुरस्कार संयुक्त राष्ट्र के साथ मिला।\nयुग्म 4 गलत है: वे दक्षिण कोरिया के हैं और 2007 से 2016 तक पद पर रहे।\nगुटेरेस पुर्तगाल के हैं। परंपरा के अनुसार पाँच स्थायी सदस्य देशों के किसी व्यक्ति को यह पद नहीं मिलता।","w":["गलत: तीन युग्म सही हैं।","गलत: तीन युग्म सही हैं।","सही: केवल युग्म 4 गलत है।","गलत: बान की-मून दक्षिण कोरिया के हैं।"]}},{"t":"International Relations","q":"On 31 December 2026 two ministers of a country proposed a committee to bring it into the India–Middle East–Europe Economic Corridor (IMEC). The country lies on the planned route, but it did not sign the memorandum of September 2023. Which country is it?","o":["Saudi Arabia","Israel","Italy","Germany"],"a":1,"ex":"News: the Israeli government was to vote on the committee on 3 January 2027.\nThe memorandum was signed beside the G20 summit at New Delhi by India, the United States, Saudi Arabia, the United Arab Emirates, France, Germany, Italy and the European Union.\nThe plan has an eastern part from India to the Gulf and a northern part from the Gulf to Europe. The port of Haifa in Israel is the link between the railway and the Mediterranean Sea.","w":["Wrong: Saudi Arabia signed the memorandum.","Correct: Israel is on the route but did not sign.","Wrong: Italy signed the memorandum.","Wrong: Germany signed the memorandum."],"id":"ca-live-2027-01-01-016","h":{"t":"अंतरराष्ट्रीय संबंध","q":"31 दिसंबर 2026 को एक देश के दो मंत्रियों ने उसे भारत–मध्य पूर्व–यूरोप आर्थिक गलियारे (IMEC) से जोड़ने के लिए एक समिति का प्रस्ताव रखा। यह देश नियोजित मार्ग पर है, पर इसने सितंबर 2023 के समझौता ज्ञापन पर हस्ताक्षर नहीं किए थे। यह कौन-सा देश है?","o":["सऊदी अरब","इज़राइल","इटली","जर्मनी"],"ex":"समाचार: इज़राइल की सरकार को 3 जनवरी 2027 को इस समिति पर मतदान करना था।\nज्ञापन पर नई दिल्ली के G20 शिखर सम्मेलन के दौरान भारत, संयुक्त राज्य अमेरिका, सऊदी अरब, संयुक्त अरब अमीरात, फ़्रांस, जर्मनी, इटली और यूरोपीय संघ ने हस्ताक्षर किए थे।\nयोजना का पूर्वी भाग भारत से खाड़ी तक और उत्तरी भाग खाड़ी से यूरोप तक है। इज़राइल का हाइफ़ा बंदरगाह रेलमार्ग और भूमध्य सागर के बीच की कड़ी है।","w":["गलत: सऊदी अरब ने ज्ञापन पर हस्ताक्षर किए थे।","सही: इज़राइल मार्ग पर है, पर उसने हस्ताक्षर नहीं किए थे।","गलत: इटली ने ज्ञापन पर हस्ताक्षर किए थे।","गलत: जर्मनी ने ज्ञापन पर हस्ताक्षर किए थे।"]}},{"t":"International Relations","q":"During a 48-hour ceasefire at the end of December 2026, Russia and Ukraine exchanged prisoners in Belarus. Which of the following countries share a land border with Belarus?\n1. Lithuania\n2. Estonia\n3. Poland\n4. Moldova\nSelect the correct answer using the code given below.","o":["1 and 2 only","2 and 4 only","3 and 4 only","1 and 3 only"],"a":3,"ex":"News: 700 prisoners were exchanged in the first phase. The ceasefire came into effect by 31 December and was to end on the evening of 1 January.\nBelarus has no coast. It has five neighbours: Russia, Ukraine, Poland, Lithuania and Latvia.\nPoints 1 and 3 are therefore correct. Estonia lies north of Latvia, and Moldova lies between Ukraine and Romania.\nThe capital of Belarus is Minsk. It joined the Shanghai Cooperation Organisation in 2024.","w":["Wrong: Estonia does not touch Belarus.","Wrong: neither country touches Belarus.","Wrong: Moldova does not touch Belarus.","Correct: Lithuania and Poland are neighbours of Belarus."],"id":"ca-live-2027-01-01-017","h":{"t":"अंतरराष्ट्रीय संबंध","q":"दिसंबर 2026 के अंत में 48 घंटे के युद्धविराम के दौरान रूस और यूक्रेन ने बेलारूस में बंदियों की अदला-बदली की। निम्नलिखित में से किन देशों की स्थलीय सीमा बेलारूस से लगती है?\n1. लिथुआनिया\n2. एस्टोनिया\n3. पोलैंड\n4. मोल्दोवा\nनीचे दिए गए कूट का प्रयोग कर सही उत्तर चुनिए।","o":["केवल 1 और 2","केवल 2 और 4","केवल 3 और 4","केवल 1 और 3"],"ex":"समाचार: पहले चरण में 700 बंदियों की अदला-बदली हुई। युद्धविराम 31 दिसंबर तक लागू हो चुका था और 1 जनवरी की शाम को समाप्त होना था।\nबेलारूस का कोई समुद्र तट नहीं है। इसके पाँच पड़ोसी हैं: रूस, यूक्रेन, पोलैंड, लिथुआनिया और लातविया।\nइसलिए बिंदु 1 और 3 सही हैं। एस्टोनिया लातविया के उत्तर में है, और मोल्दोवा यूक्रेन तथा रोमानिया के बीच है।\nबेलारूस की राजधानी मिन्स्क है। यह 2024 में शंघाई सहयोग संगठन में शामिल हुआ।","w":["गलत: एस्टोनिया बेलारूस से नहीं लगता।","गलत: दोनों में से कोई देश बेलारूस से नहीं लगता।","गलत: मोल्दोवा बेलारूस से नहीं लगता।","सही: लिथुआनिया और पोलैंड बेलारूस के पड़ोसी हैं।"]}},{"t":"Environment and Geography","q":"An avalanche struck a village in the Gurez valley of Bandipora district, Jammu and Kashmir, at the end of December 2026. Which river flows through this valley?","o":["Lidder","Zanskar","Kishanganga","Chenab"],"a":2,"ex":"News: as of 31 December, more than 65 villagers were feared dead, and bad weather held up the helicopters.\nThe Kishanganga is called the Neelum in Pakistan-occupied Kashmir. It joins the Jhelum near Muzaffarabad. The Kishanganga project of 330 MW takes its water through a tunnel towards Wular Lake.\nGurez lies near the Line of Control, and snow closes its road over the Razdan Pass in winter.","w":["Wrong: the Lidder flows through Pahalgam and joins the Jhelum.","Wrong: the Zanskar is in Ladakh and joins the Indus.","Correct: the Kishanganga flows through Gurez.","Wrong: the Chenab flows through Kishtwar, Doda and Ramban, to the south."],"id":"ca-live-2027-01-01-018","h":{"t":"पर्यावरण और भूगोल","q":"दिसंबर 2026 के अंत में जम्मू और कश्मीर के बांदीपोरा ज़िले की गुरेज़ घाटी के एक गाँव पर हिमस्खलन हुआ। इस घाटी से कौन-सी नदी बहती है?","o":["लिद्दर","ज़ांस्कर","किशनगंगा","चिनाब"],"ex":"समाचार: 31 दिसंबर तक 65 से अधिक ग्रामीणों की मृत्यु की आशंका थी, और ख़राब मौसम के कारण हेलीकॉप्टर नहीं उड़ पा रहे थे।\nपाकिस्तान के कब्ज़े वाले कश्मीर में किशनगंगा को नीलम कहते हैं। यह मुज़फ़्फ़राबाद के पास झेलम से मिलती है। 330 मेगावाट की किशनगंगा परियोजना इसका पानी सुरंग से वुलर झील की ओर ले जाती है।\nगुरेज़ नियंत्रण रेखा के पास है, और सर्दियों में राज़दान दर्रे पर बर्फ़ से इसकी सड़क बंद हो जाती है।","w":["गलत: लिद्दर पहलगाम से बहती है और झेलम में मिलती है।","गलत: ज़ांस्कर लद्दाख में है और सिंधु में मिलती है।","सही: किशनगंगा गुरेज़ से बहती है।","गलत: चिनाब दक्षिण में किश्तवाड़, डोडा और रामबन से बहती है।"]}},{"t":"Environment and Geography","q":"With reference to avalanches and the management of disasters in India, consider the following statements:\n1. The Union Home Minister is the Chairperson of the National Disaster Management Authority.\n2. The National Disaster Response Force was set up under the Disaster Management Act, 2005.\n3. An avalanche is one of the disasters for which States can use their disaster response funds under the national list.\nWhich of the statements given above is/are correct?","o":["1 only","2 and 3 only","1 and 3 only","1, 2 and 3"],"a":1,"ex":"News: the National Disaster Response Force and the Army worked together in Gurez on 31 December 2026.\nStatement 1 is wrong: the Prime Minister chairs it. A Chief Minister chairs the authority of a State.\nStatement 2 is correct: section 44 of the Act. It is under the Ministry of Home Affairs.\nStatement 3 is correct: the list has twelve, among them cyclone, earthquake, flood, landslide and cloudburst. A State can also use a small part of its fund for local disasters outside the list.","w":["Wrong: the Prime Minister is the Chairperson.","Correct: statements 2 and 3 are correct.","Wrong: statement 1 is wrong.","Wrong: statement 1 is wrong."],"id":"ca-live-2027-01-01-019","h":{"t":"पर्यावरण और भूगोल","q":"हिमस्खलन और भारत में आपदा प्रबंधन के संदर्भ में निम्नलिखित कथनों पर विचार कीजिए:\n1. केंद्रीय गृह मंत्री राष्ट्रीय आपदा प्रबंधन प्राधिकरण के अध्यक्ष हैं।\n2. राष्ट्रीय आपदा मोचन बल की स्थापना आपदा प्रबंधन अधिनियम, 2005 के तहत हुई।\n3. हिमस्खलन राष्ट्रीय सूची की उन आपदाओं में है जिनके लिए राज्य अपने आपदा मोचन कोष का उपयोग कर सकते हैं।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 2 और 3","केवल 1 और 3","1, 2 और 3"],"ex":"समाचार: 31 दिसंबर 2026 को गुरेज़ में राष्ट्रीय आपदा मोचन बल और सेना ने मिलकर काम किया।\nकथन 1 गलत है: इसके अध्यक्ष प्रधानमंत्री हैं। राज्य के प्राधिकरण के अध्यक्ष मुख्यमंत्री होते हैं।\nकथन 2 सही है: अधिनियम की धारा 44। यह गृह मंत्रालय के अधीन है।\nकथन 3 सही है: सूची में बारह आपदाएँ हैं, जिनमें चक्रवात, भूकंप, बाढ़, भूस्खलन और बादल फटना भी हैं। राज्य अपने कोष का एक छोटा हिस्सा सूची से बाहर की स्थानीय आपदाओं पर भी ख़र्च कर सकता है।","w":["गलत: अध्यक्ष प्रधानमंत्री हैं।","सही: कथन 2 और 3 सही हैं।","गलत: कथन 1 गलत है।","गलत: कथन 1 गलत है।"]}},{"t":"Environment and Geography","q":"The average Air Quality Index (AQI) of Delhi in 2026 was 187, the lowest since 2018 apart from 2020. Consider the following statements about the index in India:\n1. A value of 187 falls in the category \"Poor\".\n2. The pollutant with the worst reading decides the value of the index.\n3. Carbon dioxide is one of the pollutants counted in it.\nWhich of the statements given above is/are correct?","o":["1 only","2 only","2 and 3 only","1 and 3 only"],"a":1,"ex":"News: the figure was given on 31 December 2026 by the Commission for Air Quality Management, a statutory body under an Act of 2021. The average of 2020 was 185.\nStatement 1 is wrong: 101 to 200 is \"Moderate\", and 201 to 300 is \"Poor\".\nStatement 2 is correct: a separate value is worked out for each pollutant, and the highest becomes the index. It is not an average of them.\nStatement 3 is wrong: the eight are PM10, PM2.5, nitrogen dioxide, sulphur dioxide, carbon monoxide, ozone, ammonia and lead. Carbon dioxide warms the climate but is not in this list.","w":["Wrong: 187 is \"Moderate\".","Correct: only statement 2 is correct.","Wrong: carbon dioxide is not counted.","Wrong: both statements are wrong."],"id":"ca-live-2027-01-01-020","h":{"t":"पर्यावरण और भूगोल","q":"2026 में दिल्ली का औसत वायु गुणवत्ता सूचकांक (AQI) 187 रहा, जो 2020 को छोड़कर 2018 के बाद सबसे कम है। भारत में इस सूचकांक के बारे में निम्नलिखित कथनों पर विचार कीजिए:\n1. 187 का मान \"ख़राब\" श्रेणी में आता है।\n2. सबसे ख़राब स्तर वाला प्रदूषक सूचकांक का मान तय करता है।\n3. कार्बन डाइऑक्साइड इसमें गिने जाने वाले प्रदूषकों में है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 2","केवल 2 और 3","केवल 1 और 3"],"ex":"समाचार: यह आँकड़ा 31 दिसंबर 2026 को वायु गुणवत्ता प्रबंधन आयोग ने दिया, जो 2021 के अधिनियम के तहत एक सांविधिक निकाय है। 2020 का औसत 185 था।\nकथन 1 गलत है: 101 से 200 \"मध्यम\" है, और 201 से 300 \"ख़राब\"।\nकथन 2 सही है: हर प्रदूषक का अलग मान निकाला जाता है, और सबसे ऊँचा मान सूचकांक बन जाता है। यह उनका औसत नहीं है।\nकथन 3 गलत है: आठ प्रदूषक हैं PM10, PM2.5, नाइट्रोजन डाइऑक्साइड, सल्फर डाइऑक्साइड, कार्बन मोनोऑक्साइड, ओज़ोन, अमोनिया और सीसा। कार्बन डाइऑक्साइड जलवायु को गर्म करती है, पर इस सूची में नहीं है।","w":["गलत: 187 \"मध्यम\" है।","सही: केवल कथन 2 सही है।","गलत: कार्बन डाइऑक्साइड नहीं गिनी जाती।","गलत: दोनों कथन गलत हैं।"]}},{"t":"Science, Technology and Defence","q":"\"Qniverse\", mentioned in a government release of 31 December 2026, is:","o":["a satellite that will study black holes","a chip made for 6G telephones","a telescope planned in Ladakh","a platform that gives researchers access to quantum computing tools"],"a":3,"ex":"News: the government told the Lok Sabha about it while describing its work on quantum computing. Users can try out algorithms on simulators, which are ordinary computers that copy the behaviour of a quantum computer.\nThe National Quantum Mission was approved on 19 April 2023 for eight years, at ₹6,003.65 crore. Its four hubs deal with computing, communication, sensing and metrology, and materials and devices. The hub for computing is at the Indian Institute of Science, Bengaluru.","w":["Wrong: XPoSat is the Indian satellite that studies black holes.","Wrong: it is not a chip.","Wrong: it is not a telescope.","Correct: it is a platform for quantum computing."],"id":"ca-live-2027-01-01-021","h":{"t":"विज्ञान, प्रौद्योगिकी और रक्षा","q":"31 दिसंबर 2026 की एक सरकारी विज्ञप्ति में आया \"Qniverse\" क्या है?","o":["ब्लैक होल का अध्ययन करने वाला उपग्रह","6G फ़ोन के लिए बनी चिप","लद्दाख में प्रस्तावित दूरबीन","शोधकर्ताओं को क्वांटम कंप्यूटिंग के साधन उपलब्ध कराने वाला मंच"],"ex":"समाचार: सरकार ने क्वांटम कंप्यूटिंग पर अपना काम बताते हुए लोक सभा को इसकी जानकारी दी। उपयोगकर्ता सिमुलेटर पर एल्गोरिद्म आज़मा सकते हैं। सिमुलेटर सामान्य कंप्यूटर होते हैं जो क्वांटम कंप्यूटर के व्यवहार की नकल करते हैं।\nराष्ट्रीय क्वांटम मिशन 19 अप्रैल 2023 को आठ वर्ष के लिए ₹6,003.65 करोड़ से स्वीकृत हुआ। इसके चार केंद्र कंप्यूटिंग, संचार, संवेदन और मापविज्ञान, तथा सामग्री और उपकरण पर काम करते हैं। कंप्यूटिंग का केंद्र भारतीय विज्ञान संस्थान, बेंगलुरु में है।","w":["गलत: ब्लैक होल का अध्ययन करने वाला भारतीय उपग्रह XPoSat है।","गलत: यह चिप नहीं है।","गलत: यह दूरबीन नहीं है।","सही: यह क्वांटम कंप्यूटिंग का मंच है।"]}},{"t":"Science, Technology and Defence","q":"The year-end review of the Ministry of Defence, released on 31 December 2026, speaks of a \"Second Tour of Duty\" for Agniveers. Consider the following statements:\n1. The first engagement of an Agniveer is for four years.\n2. Up to now, the plan was to offer regular service to up to 25% of each batch.\n3. The second engagement is for two more years, and can lead to regular service.\nWhich of the statements given above is/are correct?","o":["1 and 2 only","2 and 3 only","1 and 3 only","1, 2 and 3"],"a":3,"ex":"News: the review also gives record figures for 2025-26, with defence production of ₹1.78 lakh crore and exports of ₹38,424 crore.\nStatement 1 is correct: the Agnipath scheme began in 2022 for soldiers, sailors and airmen.\nStatement 2 is correct: the 25% are still chosen on merit at the end of four years.\nStatement 3 is correct: the Cabinet has approved it for the other 75%. After the two years, those who are willing and meet the standard will be offered regular service.","w":["Wrong: statement 3 is also correct.","Wrong: statement 1 is also correct.","Wrong: statement 2 is also correct.","Correct: all three statements are correct."],"id":"ca-live-2027-01-01-022","h":{"t":"विज्ञान, प्रौद्योगिकी और रक्षा","q":"31 दिसंबर 2026 को जारी रक्षा मंत्रालय की वर्षांत समीक्षा में अग्निवीरों के \"दूसरे सेवाकाल\" (Second Tour of Duty) की बात है। निम्नलिखित कथनों पर विचार कीजिए:\n1. अग्निवीर का पहला सेवाकाल चार वर्ष का होता है।\n2. अब तक की योजना हर बैच के अधिकतम 25% को नियमित सेवा देने की थी।\n3. दूसरा सेवाकाल दो वर्ष और का है, और इससे नियमित सेवा मिल सकती है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1 और 2","केवल 2 और 3","केवल 1 और 3","1, 2 और 3"],"ex":"समाचार: समीक्षा में 2025-26 के रिकॉर्ड आँकड़े भी हैं: रक्षा उत्पादन ₹1.78 लाख करोड़ और निर्यात ₹38,424 करोड़।\nकथन 1 सही है: अग्निपथ योजना 2022 में सैनिकों, नौसैनिकों और वायुसैनिकों के लिए शुरू हुई।\nकथन 2 सही है: चार वर्ष पूरे होने पर 25% का चयन अब भी योग्यता से होता है।\nकथन 3 सही है: मंत्रिमंडल ने इसे बाकी 75% के लिए स्वीकृत किया है। दो वर्ष के बाद जो इच्छुक हों और मानक पूरे करें, उन्हें नियमित सेवा का अवसर मिलेगा।","w":["गलत: कथन 3 भी सही है।","गलत: कथन 1 भी सही है।","गलत: कथन 2 भी सही है।","सही: तीनों कथन सही हैं।"]}},{"t":"Culture, Sports and People","q":"Donyi-Polo Day is observed on 31 December, mainly by people of Arunachal Pradesh. What do the words \"Donyi\" and \"Polo\" stand for?","o":["The Sun and the Moon","The river and the forest","The earth and the sky","The tiger and the hornbill"],"a":0,"ex":"The Sun and the Moon stand for truth, light and harmony with nature in this faith. It is followed by peoples such as the Adi, the Nyishi, the Apatani and the Galo, and also in parts of Assam.\nThe day recalls the founding of the Donyi Polo Yelam Kebang on 31 December 1986, a body set up to keep the faith alive.\nThe airport at Itanagar, opened in 2022, also carries the name Donyi Polo.","w":["Correct: Donyi is the Sun and Polo is the Moon.","Wrong: the words do not mean this.","Wrong: the words name the Sun and the Moon, not the earth and the sky.","Wrong: the words do not name animals."],"id":"ca-live-2027-01-01-023","h":{"t":"संस्कृति, खेल और व्यक्तित्व","q":"दोनी-पोलो दिवस 31 दिसंबर को मुख्यतः अरुणाचल प्रदेश के लोग मनाते हैं। \"दोनी\" और \"पोलो\" शब्दों का क्या अर्थ है?","o":["सूर्य और चंद्रमा","नदी और वन","पृथ्वी और आकाश","बाघ और धनेश पक्षी"],"ex":"इस आस्था में सूर्य और चंद्रमा सत्य, प्रकाश और प्रकृति के साथ सामंजस्य के प्रतीक हैं। इसे आदि, न्यीशी, आपातानी और गालो जैसे समुदाय मानते हैं, और असम के कुछ भागों में भी इसका पालन होता है।\nयह दिन 31 दिसंबर 1986 को दोनी पोलो येलाम केबांग की स्थापना की याद में है। यह संस्था इस आस्था को जीवित रखने के लिए बनी थी।\nईटानगर के हवाई अड्डे का नाम भी, जो 2022 में खुला, दोनी पोलो है।","w":["सही: दोनी सूर्य है और पोलो चंद्रमा।","गलत: शब्दों का यह अर्थ नहीं है।","गलत: ये शब्द सूर्य और चंद्रमा के नाम हैं, पृथ्वी और आकाश के नहीं।","गलत: ये शब्द जीवों के नाम नहीं हैं।"]}},{"t":"Culture, Sports and People","q":"The Sivagiri pilgrimage, which was under way on 31 December 2026, is linked with Sree Narayana Guru. Consider the following statements:\n1. The pilgrimage is held at Guruvayur.\n2. Sree Narayana Guru founded the Satyashodhak Samaj.\n3. \"One caste, one religion, one God for humankind\" is his message.\nWhich of the statements given above is/are correct?","o":["1 only","2 only","3 only","1 and 3 only"],"a":2,"ex":"News: the three-day pilgrimage has sessions on education, farming, trade and technology, in line with the Guru's wish that it should bring knowledge as well as prayer.\nStatement 1 is wrong: Sivagiri is at Varkala, in the Thiruvananthapuram district of Keralam.\nStatement 2 is wrong: Jyotirao Phule founded that body at Pune in 1873. The Guru is linked with the SNDP Yogam of 1903.\nStatement 3 is correct: he set up a temple at Aruvippuram in 1888, in defiance of the rules of caste.","w":["Wrong: it is held at Varkala.","Wrong: Jyotirao Phule founded it.","Correct: only statement 3 is correct.","Wrong: statement 1 is wrong."],"id":"ca-live-2027-01-01-024","h":{"t":"संस्कृति, खेल और व्यक्तित्व","q":"शिवगिरि तीर्थयात्रा, जो 31 दिसंबर 2026 को चल रही थी, श्री नारायण गुरु से जुड़ी है। निम्नलिखित कथनों पर विचार कीजिए:\n1. यह तीर्थयात्रा गुरुवायूर में होती है।\n2. श्री नारायण गुरु ने सत्यशोधक समाज की स्थापना की।\n3. \"मानव के लिए एक जाति, एक धर्म, एक ईश्वर\" उनका संदेश है।\nउपर्युक्त में से कौन-सा/से कथन सही है/हैं?","o":["केवल 1","केवल 2","केवल 3","केवल 1 और 3"],"ex":"समाचार: तीन दिन की इस तीर्थयात्रा में शिक्षा, खेती, व्यापार और प्रौद्योगिकी पर सत्र होते हैं। गुरु चाहते थे कि इससे प्रार्थना के साथ ज्ञान भी मिले।\nकथन 1 गलत है: शिवगिरि केरलम के तिरुवनंतपुरम ज़िले के वर्कला में है।\nकथन 2 गलत है: उसकी स्थापना ज्योतिराव फुले ने 1873 में पुणे में की। गुरु का संबंध 1903 के SNDP योगम से है।\nकथन 3 सही है: उन्होंने 1888 में जाति के नियमों को चुनौती देते हुए अरुविप्पुरम में मंदिर स्थापित किया।","w":["गलत: यह वर्कला में होती है।","गलत: उसकी स्थापना ज्योतिराव फुले ने की।","सही: केवल कथन 3 सही है।","गलत: कथन 1 गलत है।"]}}]};</script><script>/* Question text as safe HTML in the chosen language. If the question has a figure (q.g, Hindi labels in q.h.g),
+   it is drawn where the text says [fig]; in EN + HI mode it is drawn once, in the English part. */
+window.QTEXT = window.QTEXT || function (q, lang, hiClass) {
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
+  function put(s, svg) { return esc(s).replace(/\s*\[fig\]\s*/, function () { return svg ? '<span class="fig">' + svg + '</span>' : '\n(चित्र ऊपर दिया गया है)\n'; }); }
+  var h = q.h || {};
+  if (lang === 'hi' && h.q) return put(h.q, h.g || q.g);
+  var en = put(q.q, q.g);
+  return lang === 'en' || !h.q ? en : en + '<div class="' + hiClass + '">' + put(h.q, '') + '</div>';
+};
+/* Spaced repetition, shared by the tests, Revision, Flashcards, the home page and the task board.
+   A wrong answer comes back after 1 day. Each time it is answered right when due, the gap grows to
+   3, 7 and then 21 days; one more right answer and it leaves the list.
+   List entry: {n: times wrong, d: last wrong (ms), t: test id, b: step 0-3, due: day it returns (ms, local midnight)}. */
+var SRS = window.SRS = (function () {
+  'use strict';
+  var GAPS = [1, 3, 7, 21], CARD_GAPS = [1, 3, 7, 21, 45];
+  function day(add, from) { var d = from == null ? new Date() : new Date(from); return new Date(d.getFullYear(), d.getMonth(), d.getDate() + (add || 0)).getTime(); }
+  function due(w) { return w.due != null ? w.due : day(GAPS[0], w.d); }   // entries saved before this feature have no date
+  function isDue(w) { return due(w) <= Date.now(); }
+  function wrong(w, test) { return { n: ((w && w.n) || 0) + 1, d: Date.now(), t: test, b: 0, due: day(GAPS[0]) }; }
+  /* returns the updated entry, or null when the question has been learnt; answering early changes nothing */
+  function right(w) {
+    if (!isDue(w)) return w;
+    var b = (w.b || 0) + 1;
+    return b >= GAPS.length ? null : { n: w.n, d: w.d, t: w.t, b: b, due: day(GAPS[b]) };
+  }
+  function card(c, knew) { var b = knew ? Math.min((c ? c.b : 0) + 1, CARD_GAPS.length - 1) : 0; return { b: b, due: day(CARD_GAPS[b]) }; }
+  function dueIds(o) { return Object.keys(o || {}).filter(function (id) { return isDue(o[id]); }).sort(function (a, b) { return due(o[a]) - due(o[b]) || (o[b].n || 0) - (o[a].n || 0); }); }
+  function daysTo(w) { return Math.round((due(w) - day(0)) / 864e5); }
+  return { GAPS: GAPS, day: day, due: due, isDue: isDue, wrong: wrong, right: right, card: card, dueIds: dueIds, daysTo: daysTo };
+})();
+/* UPSC Prelims test engine — bilingual (English / Hindi), self-contained, no dependencies.
+   Usage: window.UPSC.start(TEST)
+   TEST = {id,title,title_hi,desc,desc_hi,back,home,minutes,mode,mark,neg,qual,subject,questions:[{id,t,q,g,o:[4],a,ex,w:[4],h:{t,q,g,o,ex,w},s}]}   (g = figure as SVG, drawn at [fig] in q; see qtext.js)
+   mark = marks per correct answer (default 2), neg = fraction of mark deducted per wrong answer (default 1/3), qual = qualifying marks (CSAT), mode = 'practice' to preselect it. */
+(function () {
+  'use strict';
+  var L = 'abcd';
+  var app, T, st, tick, view = 'home', lastR = null, lastF = 'all';
+  var LANG = 'both';
+  function sv(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  function ld(k) { try { return JSON.parse(localStorage.getItem(k)); } catch (e) { return null; } }
+  function rm(k) { try { localStorage.removeItem(k); } catch (e) {} }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }).replace(/\*{1,2}([^\s*](?:[^*\n]*[^\s*])?)\*{1,2}/g, '<em>$1</em>'); }
+  function fmt(sec) { sec = Math.max(0, Math.round(sec)); var h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), s = sec % 60; return (h ? h + ':' : '') + String(m).padStart(2, '0') + ':' + String(s).padStart(2, '0'); }
+  function r2(x) { return Math.round(x * 100) / 100; }
+  function MK() { return T.mark || 2; }
+  function PEN() { return MK() * (T.neg != null ? T.neg : 1 / 3); }
+  function KEY() { return 'upsc:' + T.id; }
+  function HKEY() { return 'upsc-hist:' + T.id; }
+  function shuffle(a) { for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)); var t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function Q(i) { return T.questions[st.order[i]]; }
+  function save() { if (st && !st.done) { st.elapsed = elapsed(); sv(KEY(), st); } }
+  function elapsed() { return st.elapsed0 + (Date.now() - st.t0) / 1000; }
+
+  /* ---------- i18n ---------- */
+  var UI = {
+    all: ['← All tests', '← सभी टेस्ट'], chap: ['← The chapter', '← अध्याय'], qs: ['questions', 'प्रश्न'], max: ['maximum marks', 'अधिकतम अंक'], sug: ['suggested time', 'सुझाया गया समय'],
+    topics: ['Topics', 'विषय'], settings: ['Settings', 'सेटिंग्स'], mode: ['Mode', 'मोड'],
+    exam: ['Exam: answers revealed after submission', 'परीक्षा: उत्तर जमा करने के बाद दिखेंगे'], prac: ['Practice: explanation after each answer', 'अभ्यास: हर उत्तर के बाद व्याख्या'],
+    mark: ['Marking', 'अंकन'], ups: ['UPSC marking', 'UPSC अंकन'], noneg: ['No negative marking', 'कोई ऋणात्मक अंकन नहीं'],
+    time: ['Time limit (minutes)', 'समय सीमा (मिनट)'], notimer: ['0 = no timer', '0 = कोई टाइमर नहीं'], order: ['Question order', 'प्रश्न क्रम'],
+    asset: ['As set', 'निर्धारित क्रम'], shuf: ['Shuffled', 'मिश्रित क्रम'], lang: ['Language', 'भाषा'], start: ['Start test', 'टेस्ट शुरू करें'],
+    resume: ['Resume saved attempt', 'सहेजा गया प्रयास जारी रखें'], answered: ['answered', 'उत्तरित'],
+    keys: ['Keys while testing: 1–4 or A–D to choose · → / N next · ← / P previous · M mark for review', 'कुंजियाँ: 1–4 या A–D उत्तर चुनें · → / N अगला · ← / P पिछला · M समीक्षा हेतु चिह्नित'],
+    prev: ['Your previous attempts', 'आपके पिछले प्रयास'], date: ['Date', 'तिथि'], score: ['Score', 'अंक'], correct: ['Correct', 'सही'], wrong: ['Wrong', 'गलत'],
+    skipped: ['Skipped', 'छोड़े'], timeT: ['Time', 'समय'], submit: ['Submit', 'जमा करें'], question: ['Question', 'प्रश्न'], of: ['of', '/'],
+    back: ['← Previous', '← पिछला'], clear: ['Clear', 'हटाएँ'], mfr: ['Mark for review', 'समीक्षा हेतु चिह्नित करें'], unmark: ['Unmark', 'चिह्न हटाएँ'],
+    next: ['Save & next →', 'सहेजें और आगे →'], saveL: ['Save', 'सहेजें'], pal: ['Question palette', 'प्रश्न पैलेट'], ans: ['Answered', 'उत्तरित'],
+    notans: ['Not answered', 'अनुत्तरित'], marked: ['Marked', 'चिह्नित'], notvis: ['Not visited', 'नहीं देखा'], subtest: ['Submit test', 'टेस्ट जमा करें'],
+    confirm: ['Submit the test?', 'क्या टेस्ट जमा करना है?'], after: ['After submission you will see your score and a full explanation for every option.', 'जमा करने के बाद आपको अंक और हर विकल्प की पूरी व्याख्या दिखेगी।'],
+    keep: ['Keep going', 'जारी रखें'], result: ['Result', 'परिणाम'], net: ['net score', 'शुद्ध अंक'], acc: ['accuracy', 'सटीकता'], taken: ['time taken', 'लिया गया समय'],
+    na: ['not attempted', 'अनुत्तरित'],
+    cut: ['For reference, the UPSC Prelims GS Paper I general-category cut-off has usually fallen between roughly 75 and 100 out of 200 in recent years. Aim for a net score of 110+ in practice to be safe.', 'संदर्भ के लिए: हाल के वर्षों में UPSC प्रारंभिक परीक्षा सामान्य अध्ययन प्रश्नपत्र-I का सामान्य वर्ग कट-ऑफ लगभग 75 से 100 (200 में से) के बीच रहा है। सुरक्षित रहने के लिए अभ्यास में 110+ शुद्ध अंक का लक्ष्य रखें।'],
+    tperf: ['Topic-wise performance', 'विषयवार प्रदर्शन'], topic: ['Topic', 'विषय'], qn: ['Qs', 'प्रश्न'], retake: ['Retake test', 'टेस्ट दोबारा दें'],
+    redo: ['Retake only wrong + skipped', 'केवल गलत + छोड़े गए दोबारा'], ae: ['Answers and explanations', 'उत्तर और व्याख्या'], allf: ['All', 'सभी'],
+    answer: ['Answer', 'उत्तर'], ok: ['✓ correct', '✓ सही'], bad: ['✗ incorrect', '✗ गलत'], yours: ['your answer', 'आपका उत्तर'],
+    yourA: ['Your answer', 'आपका उत्तर'], corrA: ['Correct answer', 'सही उत्तर'], none: ['No questions in this view.', 'इस दृश्य में कोई प्रश्न नहीं।'],
+    corr2: ['Correct', 'सही'], drop: ['Dropped by UPSC: not scored', 'UPSC द्वारा हटाया गया: अंक नहीं'], wrongB: ['Wrong', 'गलत'], na0: ['Not attempted 0', 'अनुत्तरित 0'], why: ['Option-wise explanation', 'विकल्पवार व्याख्या'], home: ['Home', 'मुख पृष्ठ'],
+    weakl: ['Your weakest chapters across all tests →', 'सभी टेस्ट में आपके सबसे कमज़ोर अध्याय →'],
+    qualT: ['Qualifying', 'अर्हक'], bm: ['Bookmark', 'बुकमार्क'], bmd: ['Bookmarked', 'बुकमार्क किया'],
+    qualcut: ['CSAT is qualifying: you need at least 66.67 out of 200 (33%). Aim for 100+ in practice so a tough paper cannot catch you out.', 'CSAT अर्हक है: 200 में से कम से कम 66.67 (33%) अंक चाहिए। अभ्यास में 100+ का लक्ष्य रखें ताकि कठिन प्रश्नपत्र में भी जोखिम न रहे।']
+  };
+  function lb(k) { var v = UI[k]; if (!v) return k; return LANG === 'en' ? v[0] : LANG === 'hi' ? v[1] : v[0] + ' / ' + v[1]; }
+  function hasHi(q) { return !!(q && q.h); }
+  /* bilingual text: en string, hi string; block=true puts Hindi on its own line */
+  function bi(en, hi, block) {
+    if (LANG === 'hi') return esc(hi || en);
+    if (LANG === 'en' || !hi) return esc(en);
+    return esc(en) + (block ? '<div class="hi">' + esc(hi) + '</div>' : ' <span class="hi-in">/ ' + esc(hi) + '</span>');
+  }
+  function H(q, f, i) { if (!q.h) return ''; return i == null ? q.h[f] : (q.h[f] || [])[i]; }
+  function langBar() {
+    return '<div class="langbar" role="group" aria-label="Language">' + [['en', 'EN'], ['hi', 'हिन्दी'], ['both', 'EN + हिं']].map(function (p) {
+      return '<button data-lang="' + p[0] + '"' + (LANG === p[0] ? ' class="on"' : '') + '>' + p[1] + '</button>'; }).join('') + '</div>';
+  }
+  function wireLang(root) {
+    (root || document).querySelectorAll('.langbar button').forEach(function (b) {
+      b.onclick = function () { LANG = b.getAttribute('data-lang'); sv('upsc-lang', LANG); var c = document.body.classList; c.remove('lang-en', 'lang-hi', 'lang-both'); c.add('lang-' + LANG); refresh(); };
+    });
+  }
+  function crumb() {
+    var h = T.home ? '<a href="' + esc(T.home) + '">' + lb('home') + '</a>' : '';
+    if (T.back) h += (h ? ' <span class="muted">/</span> ' : '') + '<a href="' + esc(T.back) + '">' + lb(T.chapter ? 'chap' : 'all') + '</a>';
+    return h ? '<div class="crumb">' + h + '</div>' : '<span></span>';
+  }
+  function setView(v) { view = v; try { document.body.classList.toggle('testing', v === 'test'); } catch (e) {} }
+  function bmGet() { return ld('upsc-bm') || {}; }
+  function bmBtn(q) { var on = !!bmGet()[q.id]; return '<button class="btn bmk' + (on ? ' on' : '') + '" data-bm="' + esc(q.id) + '" aria-pressed="' + on + '">' + (on ? '★ ' + lb('bmd') : '☆ ' + lb('bm')) + '</button>'; }
+  function wireBm(root) {
+    (root || document).querySelectorAll('[data-bm]').forEach(function (b) {
+      b.onclick = function () { var B = bmGet(), id = b.getAttribute('data-bm'); if (B[id]) delete B[id]; else B[id] = Date.now(); sv('upsc-bm', B); var on = !!B[id]; b.className = 'btn bmk' + (on ? ' on' : ''); b.setAttribute('aria-pressed', on); b.innerHTML = on ? '★ ' + lb('bmd') : '☆ ' + lb('bm'); };
+    });
+  }
+  function refresh() {
+    if (view === 'home') home();
+    else if (view === 'test') { renderTop(); renderQ(); renderPal(); }
+    else if (view === 'results') results(lastR, lastF);
+  }
+
+  /* ---------- home ---------- */
+  function home() {
+    setView('home'); clearInterval(tick); document.onkeydown = null;
+    var saved = ld(KEY()), hist = ld(HKEY()) || [];
+    // a saved attempt stores question positions, so it only fits the same list of questions
+    if (saved && saved.qids && saved.qids.join() !== T.questions.map(function (q) { return q.id; }).join()) saved = null;
+    var n = T.questions.length, topics = {}, topicsHi = {};
+    T.questions.forEach(function (q) { var g = grp(q); topics[g] = (topics[g] || 0) + 1; topicsHi[g] = grpHi(q) || topicsHi[g]; });
+    var tl = Object.keys(topics).map(function (k) { return bi(k, topicsHi[k]) + ' (' + topics[k] + ')'; }).join(' · ');
+    var mins = T.minutes || Math.round(n * 1.2);
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + bi(T.title, T.title_hi, true) + '</h1>' + (T.desc ? '<p class="muted">' + bi(T.desc, T.desc_hi, true) + '</p>' : '') +
+      '<div class="stats"><div class="stat br"><b>' + n + '</b>' + lb('qs') + '</div><div class="stat"><b>' + r2((n - T.questions.filter(function (q) { return q.x; }).length) * MK()) + '</b>' + lb('max') + '</div><div class="stat"><b>' + mins + ' min</b>' + lb('sug') + '</div>' + (T.qual ? '<div class="stat"><b>' + T.qual + '</b>' + lb('qualT') + '</div>' : '') + '</div>' +
+      '<p class="small muted"><b>' + lb('topics') + ':</b> ' + tl + '</p>' +
+      '<h2>' + lb('settings') + '</h2>' +
+      '<label class="opt2"><span class="lab">' + lb('mode') + '</span><select id="mode"><option value="exam">' + lb('exam') + '</option><option value="practice"' + (T.mode === 'practice' ? ' selected' : '') + '>' + lb('prac') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('mark') + '</span><select id="neg"><option value="1">' + lb('ups') + ': +' + MK() + ' / −' + r2(PEN()) + '</option><option value="0">' + lb('noneg') + '</option></select></label>' +
+      '<label class="opt2"><span class="lab">' + lb('time') + '</span><input type="number" id="mins" min="0" max="600" value="' + mins + '"> <span class="small muted">' + lb('notimer') + '</span></label>' +
+      '<label class="opt2"><span class="lab">' + lb('order') + '</span><select id="shuf"><option value="0">' + lb('asset') + '</option><option value="1">' + lb('shuf') + '</option></select></label>' +
+      '<div class="row" style="margin-top:16px"><button class="btn pri" id="go">' + lb('start') + '</button>' + (saved && !saved.done ? '<button class="btn" id="resume">' + lb('resume') + ' (' + Object.keys(saved.ans).length + ' ' + lb('answered') + ')</button>' : '') + '</div>' +
+      '<p class="kbd" style="margin-top:14px">' + lb('keys') + '</p></div>';
+    if (hist.length) {
+      h += '<div class="card" style="margin-top:16px"><h2>' + lb('prev') + '</h2><table class="hist"><tr><th>' + lb('date') + '</th><th class="n">' + lb('score') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th class="n">' + lb('timeT') + '</th></tr>' +
+        hist.slice(-10).reverse().map(function (x) { return '<tr><td>' + esc(x.d) + '</td><td class="n"><b>' + x.s + '</b>/' + x.m + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td class="n">' + fmt(x.t) + '</td></tr>'; }).join('') + '</table></div>';
+    }
+    app.innerHTML = h + '</div>';
+    wireLang(app);
+    document.getElementById('go').onclick = function () {
+      var order = T.questions.map(function (_, i) { return i; });
+      if (document.getElementById('shuf').value === '1') shuffle(order);
+      st = { u: location.href, ti: T.title, th: T.title_hi, qids: T.questions.map(function (q) { return q.id; }), order: order, ans: {}, mk: {}, vis: {}, cur: 0, mode: document.getElementById('mode').value, neg: document.getElementById('neg').value === '1', limit: (+document.getElementById('mins').value || 0) * 60, elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var r = document.getElementById('resume');
+    if (r) r.onclick = function () { st = saved; st.elapsed0 = saved.elapsed || 0; st.t0 = Date.now(); test(); };
+    window.scrollTo(0, 0);
+  }
+
+  function counts() {
+    var a = 0, m = 0;
+    for (var i = 0; i < st.order.length; i++) { var id = st.order[i]; if (st.ans[id] != null) a++; if (st.mk[id]) m++; }
+    return { a: a, m: m, u: st.order.length - a };
+  }
+
+  /* ---------- test ---------- */
+  function test() {
+    setView('test'); clearInterval(tick);
+    app.innerHTML = '<div class="topbar" id="tb"></div><div class="wrap"><div class="grid2"><div class="card" id="qp"></div><div class="card" id="pp"></div></div></div>';
+    renderTop(); renderQ(); renderPal(); upTimer();
+    tick = setInterval(function () { upTimer(); if (Math.round(elapsed()) % 5 === 0) save(); }, 1000);
+    document.onkeydown = onKey;
+  }
+  function renderTop() {
+    var tb = document.getElementById('tb'); if (!tb) return;
+    tb.innerHTML = '<div class="wrap"><div class="ttl">' + bi(T.title, T.title_hi) + '</div>' + langBar() + '<div class="timer" id="tm"></div><button class="btn danger" id="sub">' + lb('submit') + '</button></div>';
+    wireLang(tb); document.getElementById('sub').onclick = confirmSubmit; upTimer();
+  }
+  function upTimer() {
+    var el = document.getElementById('tm'); if (!el || !st) return;
+    var e = elapsed();
+    if (st.limit) { var left = st.limit - e; el.textContent = '⏱ ' + fmt(left); el.className = 'timer' + (left < 300 ? ' low' : ''); if (left <= 0) { submit(); } }
+    else el.textContent = '⏱ ' + fmt(e);
+  }
+  function renderQ() {
+    var i = st.cur, q = Q(i), id = st.order[i];
+    st.vis[id] = 1;
+    var chosen = st.ans[id], locked = st.mode === 'practice' && st.locked[id];
+    var h = '<div class="qmeta"><b>' + lb('question') + ' ' + (i + 1) + ' ' + (LANG === 'hi' ? '/' : 'of') + ' ' + st.order.length + '</b><span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></div>' +
+      '<div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+    q.o.forEach(function (o, k) {
+      var cls = 'opt';
+      if (locked) { if (isR(q, k)) cls += ' right'; else if (k === chosen) cls += q.x ? ' sel' : ' wrong'; }
+      else if (k === chosen) cls += ' sel';
+      h += '<button class="' + cls + '" data-k="' + k + '"' + (locked ? ' disabled' : '') + '><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></button>';
+    });
+    if (locked) h += explain(q, chosen);
+    h += '<div class="actions"><div class="row"><button class="btn" id="pv"' + (i === 0 ? ' disabled' : '') + '>' + lb('back') + '</button>' +
+      '<button class="btn" id="cl"' + (chosen == null || locked ? ' disabled' : '') + '>' + lb('clear') + '</button></div>' +
+      '<div class="row">' + bmBtn(q) + '<button class="btn mk" id="mkb">' + (st.mk[id] ? lb('unmark') : lb('mfr')) + '</button>' +
+      '<button class="btn pri" id="nx">' + (i === st.order.length - 1 ? lb('saveL') : lb('next')) + '</button></div></div>';
+    var qp = document.getElementById('qp'); qp.innerHTML = h;
+    qp.querySelectorAll('.opt').forEach(function (b) { b.onclick = function () { choose(+b.getAttribute('data-k')); }; });
+    wireBm(qp);
+    document.getElementById('pv').onclick = function () { go(st.cur - 1); };
+    document.getElementById('nx').onclick = function () { if (st.cur < st.order.length - 1) go(st.cur + 1); else { save(); renderPal(); } };
+    document.getElementById('cl').onclick = function () { delete st.ans[id]; save(); renderQ(); renderPal(); };
+    document.getElementById('mkb').onclick = function () { if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); };
+  }
+  function choose(k) {
+    var id = st.order[st.cur];
+    if (st.mode === 'practice' && st.locked[id]) return;
+    st.ans[id] = k;
+    if (st.mode === 'practice') st.locked[id] = 1;
+    save(); renderQ(); renderPal();
+  }
+  function go(i) { if (i < 0 || i >= st.order.length) return; st.cur = i; save(); renderQ(); renderPal(); window.scrollTo(0, 0); }
+  function renderPal() {
+    var c = counts(), h = '<h2>' + lb('pal') + '</h2><div class="small muted">' + lb('ans') + ' ' + c.a + ' · ' + lb('notans') + ' ' + c.u + ' · ' + lb('marked') + ' ' + c.m + '</div><div class="pal">';
+    st.order.forEach(function (id, i) {
+      var cls = st.ans[id] != null ? (st.mk[id] ? 'am' : 'an') : (st.mk[id] ? 'mk' : (st.vis[id] ? 'nv' : ''));
+      if (i === st.cur) cls += ' cur';
+      h += '<button class="' + cls + '" data-i="' + i + '">' + (i + 1) + '</button>';
+    });
+    h += '</div><div class="legend"><span><i style="background:var(--okbg);border-color:var(--ok)"></i>' + lb('ans') + '</span><span><i style="background:var(--badbg);border-color:var(--bad)"></i>' + lb('notans') + '</span><span><i style="background:var(--mkbg);border-color:var(--mk)"></i>' + lb('marked') + '</span><span><i></i>' + lb('notvis') + '</span></div>' +
+      '<button class="btn danger" style="width:100%;margin-top:14px" id="sub2">' + lb('subtest') + '</button>';
+    var pp = document.getElementById('pp'); pp.innerHTML = h;
+    pp.querySelectorAll('.pal button').forEach(function (b) { b.onclick = function () { go(+b.getAttribute('data-i')); }; });
+    document.getElementById('sub2').onclick = confirmSubmit;
+  }
+  function onKey(e) {
+    if (!st || st.done || document.querySelector('.modal')) return;
+    if (e.target && /INPUT|SELECT|TEXTAREA/.test(e.target.tagName)) return;
+    var k = (e.key || '').toLowerCase();
+    if (k.length === 1 && '1234'.indexOf(k) >= 0) choose(+k - 1);
+    else if (k.length === 1 && 'abcd'.indexOf(k) >= 0) choose(L.indexOf(k));
+    else if (k === 'arrowright' || k === 'n') go(st.cur + 1);
+    else if (k === 'arrowleft' || k === 'p') go(st.cur - 1);
+    else if (k === 'm') { var id = st.order[st.cur]; if (st.mk[id]) delete st.mk[id]; else st.mk[id] = 1; save(); renderQ(); renderPal(); }
+  }
+  function confirmSubmit() {
+    var c = counts(), d = document.createElement('div'); d.className = 'modal';
+    d.innerHTML = '<div class="card"><h2>' + lb('confirm') + '</h2><p>' + lb('ans') + ' <b>' + c.a + '</b> · ' + lb('notans') + ' <b>' + c.u + '</b> · ' + lb('marked') + ' <b>' + c.m + '</b></p><p class="small muted">' + lb('after') + '</p><div class="row" style="justify-content:flex-end"><button class="btn" id="no">' + lb('keep') + '</button><button class="btn danger" id="yes">' + lb('submit') + '</button></div></div>';
+    document.body.appendChild(d);
+    d.querySelector('#no').onclick = function () { d.remove(); };
+    d.querySelector('#yes').onclick = function () { d.remove(); submit(); };
+  }
+  function submit() {
+    if (st.done) return;
+    clearInterval(tick); document.onkeydown = null;
+    st.elapsed = elapsed(); st.done = true;
+    var r = score();
+    var hist = ld(HKEY()) || [];
+    hist.push({ d: new Date().toLocaleString(), s: r.net, m: r.max, c: r.c, w: r.w, k: r.k, t: Math.round(st.elapsed) });
+    sv(HKEY(), hist.slice(-30)); rm(KEY());
+    try {
+      var la = {}; st.order.forEach(function (id) { if (st.ans[id] != null) la[T.questions[id].id] = st.ans[id]; });
+      sv('upsc-lastans:' + T.id, { d: Date.now(), a: la });
+      var dt = new Date(), dk = 'upsc-day:' + dt.getFullYear() + '-' + String(dt.getMonth() + 1).padStart(2, '0') + '-' + String(dt.getDate()).padStart(2, '0');
+      var dl = ld(dk) || []; if (dl.indexOf(T.id) < 0) dl.push(T.id); sv(dk, dl);
+    } catch (e) {}
+    track(r);
+    results(r, 'all');
+  }
+  function track(r) {
+    try {
+      var W = ld('upsc-wrong') || {}, S = ld('upsc-stats') || {}, SN = ld('upsc-seen') || {}, now = Date.now();
+      st.order.forEach(function (id) {
+        var q = T.questions[id], a = st.ans[id], sub = q.s || T.subject || 'Other', x = S[sub] || (S[sub] = { c: 0, w: 0, k: 0 });
+        if (q.x) return;
+        if (a == null) { x.k++; return; }
+        SN[q.id] = isR(q, a) ? 1 : 0;   // last result of every question, read by practice.js
+        if (isR(q, a)) { x.c++; if (W[q.id]) { var nw = SRS.right(W[q.id]); if (nw) W[q.id] = nw; else delete W[q.id]; } }
+        else { x.w++; W[q.id] = SRS.wrong(W[q.id], T.id); }
+      });
+      sv('upsc-wrong', W); sv('upsc-stats', S); sv('upsc-seen', SN);
+      sv('upsc-last', { id: T.id, ti: T.title, th: T.title_hi, u: location.href, d: now, s: r.net, m: r.max });
+    } catch (e) {}
+  }
+  // Papers that mix subjects (previous papers, mocks) are reported by subject; single-subject tests by topic.
+  var SUB_HI = { 'Polity': 'राजव्यवस्था', 'History': 'इतिहास', 'Art & Culture': 'कला एवं संस्कृति', 'Geography': 'भूगोल', 'Economy': 'अर्थव्यवस्था', 'Environment': 'पर्यावरण', 'Science & Technology': 'विज्ञान एवं प्रौद्योगिकी', 'Security & Defence': 'सुरक्षा एवं रक्षा', 'Society & Social Justice': 'समाज एवं सामाजिक न्याय', 'Current Affairs': 'करेंट अफेयर्स', 'CSAT': 'CSAT' };
+  function YR(q) { return q.y ? ' · UPSC ' + q.y : ''; }   // year of a real question shown outside its paper
+  function grp(q) { return q.s || q.t; }
+  function grpHi(q) { return q.s ? SUB_HI[q.s] : q.h && q.h.t; }
+  function score() {
+    var c = 0, w = 0, k = 0, dr = 0, by = {}, byHi = {};
+    st.order.forEach(function (id) {
+      if (T.questions[id].x) { dr++; return; }
+      var q = T.questions[id], a = st.ans[id], g = grp(q), t = by[g] || (by[g] = { n: 0, c: 0, w: 0, k: 0 });
+      byHi[g] = grpHi(q) || byHi[g];
+      t.n++;
+      if (a == null) { k++; t.k++; } else if (isR(q, a)) { c++; t.c++; } else { w++; t.w++; }
+    });
+    var pen = st.neg ? PEN() : 0;
+    return { c: c, w: w, k: k, by: by, byHi: byHi, pen: pen, net: r2(c * MK() - w * pen), max: r2((st.order.length - dr) * MK()), neg: r2(w * pen), dr: dr };
+  }
+
+  /* ---------- results ---------- */
+  function results(r, f) {
+    setView('results'); lastR = r; lastF = f || 'all';
+    var n = st.order.length, att = r.c + r.w;
+    var h = '<div class="wrap"><div class="row" style="justify-content:space-between">' + crumb() + langBar() + '</div>' +
+      '<div class="card"><h1>' + lb('result') + ': ' + bi(T.title, T.title_hi) + '</h1>' +
+      '<div class="stats"><div class="stat br"><b>' + r.net + ' / ' + r.max + '</b>' + lb('net') + '</div><div class="stat okk"><b>' + r.c + '</b>' + lb('correct') + ' (+' + r2(r.c * MK()) + ')</div><div class="stat bad"><b>' + r.w + '</b>' + lb('wrong') + ' (−' + r.neg + ')</div><div class="stat"><b>' + r.k + '</b>' + lb('na') + '</div><div class="stat"><b>' + (att ? Math.round(r.c / att * 100) : 0) + '%</b>' + lb('acc') + '</div><div class="stat"><b>' + fmt(st.elapsed) + '</b>' + lb('taken') + '</div></div>' +
+      (r.dr ? '<p class="small muted">' + r.dr + ' × ' + lb('drop') + '</p>' : '') + '<p class="small muted">' + lb(T.qual ? 'qualcut' : 'cut') + '</p>' +
+      '<h2>' + lb('tperf') + '</h2><table><tr><th>' + lb('topic') + '</th><th class="n">' + lb('qn') + '</th><th class="n">' + lb('correct') + '</th><th class="n">' + lb('wrong') + '</th><th class="n">' + lb('skipped') + '</th><th>' + lb('acc') + '</th></tr>' +
+      Object.keys(r.by).map(function (t) { var x = r.by[t], p = x.c + x.w ? Math.round(x.c / (x.c + x.w) * 100) : 0; return '<tr><td>' + bi(t, r.byHi[t]) + '</td><td class="n">' + x.n + '</td><td class="n">' + x.c + '</td><td class="n">' + x.w + '</td><td class="n">' + x.k + '</td><td><div class="row" style="gap:6px;flex-wrap:nowrap"><div class="bar" style="flex:1"><span style="width:' + p + '%"></span></div><span class="small">' + p + '%</span></div></td></tr>'; }).join('') +
+      '</table>' + (T.qual || !T.home ? '' : '<p class="small"><a href="' + esc(T.home.replace(/index\.html$/, 'practice.html')) + '">' + lb('weakl') + '</a></p>') + '<div class="row" style="margin-top:16px"><button class="btn pri" id="again">' + lb('retake') + '</button>' + (r.w + r.k ? '<button class="btn" id="redo">' + lb('redo') + ' (' + (r.w + r.k) + ')</button>' : '') + '</div></div>' +
+      '<div class="card" style="margin-top:16px"><h2>' + lb('ae') + '</h2><div class="filters" id="flt"></div><div id="rvl"></div></div></div>';
+    app.innerHTML = h;
+    wireLang(app);
+    document.getElementById('again').onclick = home;
+    var rd = document.getElementById('redo');
+    if (rd) rd.onclick = function () {
+      var ids = st.order.filter(function (id) { return !T.questions[id].x && !isR(T.questions[id], st.ans[id]); });
+      st = { order: ids, ans: {}, mk: {}, vis: {}, cur: 0, mode: st.mode, neg: st.neg, limit: Math.round(ids.length * ((T.minutes || 120) * 60 / Math.max(1, T.questions.length))), elapsed0: 0, t0: Date.now(), done: false, locked: {} };
+      test();
+    };
+    var F = [['all', lb('allf') + ' (' + n + ')'], ['wrong', lb('wrong') + ' (' + r.w + ')'], ['skip', lb('na') + ' (' + r.k + ')'], ['right', lb('correct') + ' (' + r.c + ')'], ['mk', lb('marked') + ' (' + Object.keys(st.mk).length + ')']];
+    var fl = document.getElementById('flt');
+    fl.innerHTML = F.map(function (x) { return '<button data-f="' + x[0] + '"' + (x[0] === lastF ? ' class="on"' : '') + '>' + x[1] + '</button>'; }).join('');
+    fl.querySelectorAll('button').forEach(function (b) { b.onclick = function () { fl.querySelectorAll('button').forEach(function (x) { x.className = ''; }); b.className = 'on'; lastF = b.getAttribute('data-f'); review(lastF); }; });
+    review(lastF); if (!f || f === 'all') window.scrollTo(0, 0);
+  }
+  // q.b is a second option that UPSC also accepted as correct (rare; written "ANS: c/d")
+  function isR(q, k) { return k != null && (k === q.a || k === q.b); }
+  function ansL(q) { return '(' + L[q.a] + ')' + (q.b != null ? ' / (' + L[q.b] + ')' : ''); }
+  function explain(q, chosen) {
+    var hiOpt = H(q, 'o', q.a), hiEx = H(q, 'ex');
+    var h = '<div class="expl">';
+    if (q.x) h += '<b>' + lb('drop') + '</b>\n' + bi(q.ex, hiEx, true);
+    else if (LANG !== 'hi' || !hasHi(q)) h += '<b>' + UI.answer[0] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(q.o[q.a])) + '</b>\n' + esc(q.ex);
+    if (!q.x && LANG !== 'en' && hasHi(q)) h += (LANG === 'both' ? '<div class="hi">' : '<div>') + '<b>' + UI.answer[1] + ': ' + ansL(q) + ' ' + (q.b != null ? '' : esc(hiOpt)) + '</b>\n' + esc(hiEx) + '</div>';
+    h += '</div>';
+    if (q.w && q.w.length) {
+      h += '<div class="why"><div class="whyh">' + lb('why') + '</div>';
+      q.w.forEach(function (w, k) {
+        if (!w) return;
+        var tag = (q.x ? '' : isR(q, k) ? lb('ok') : lb('bad')) + (k === chosen ? ' · ' + lb('yours') : '');
+        h += '<div class="' + (isR(q, k) ? 'c' : '') + '"><b>(' + L[k] + ') ' + tag + ':</b> ' + bi(w, H(q, 'w', k), true) + '</div>';
+      });
+      h += '</div>';
+    }
+    return h;
+  }
+  function review(f) {
+    var out = '';
+    st.order.forEach(function (id, i) {
+      var q = T.questions[id], a = st.ans[id], status = q.x ? 'drop' : a == null ? 'skip' : (isR(q, a) ? 'right' : 'wrong');
+      if (f === 'wrong' && status !== 'wrong') return; if (f === 'skip' && status !== 'skip') return; if (f === 'right' && status !== 'right') return; if (f === 'mk' && !st.mk[id]) return;
+      var badge = status === 'drop' ? '<span class="badge sk">' + lb('drop') + '</span>' : status === 'right' ? '<span class="badge ok">' + lb('corr2') + ' +' + MK() + '</span>' : status === 'wrong' ? '<span class="badge bad">' + lb('wrongB') + ' −' + r2(st.neg ? PEN() : 0) + '</span>' : '<span class="badge sk">' + lb('na0') + '</span>';
+      out += '<div class="rv card"><div class="head"><b>Q' + (i + 1) + '. <span class="tag">' + bi(q.t, H(q, 't')) + YR(q) + '</span></b>' + badge + '</div><div class="qtext">' + QTEXT(q, LANG, 'hi') + '</div>';
+      q.o.forEach(function (o, k) { var cls = 'opt' + (isR(q, k) ? ' right' : (k === a ? (q.x ? ' sel' : ' wrong') : '')); out += '<div class="' + cls + '"><span class="lt">' + L[k] + '</span><span>' + bi(o, H(q, 'o', k), true) + '</span></div>'; });
+      out += '<div class="small muted">' + lb('yourA') + ': ' + (a == null ? lb('na') : '(' + L[a] + ')') + (q.x ? '' : ' · ' + lb('corrA') + ': ' + ansL(q)) + '</div>' + explain(q, a) + '<div class="row" style="margin-top:10px">' + bmBtn(q) + '</div></div>';
+    });
+    var rv = document.getElementById('rvl'); rv.innerHTML = out || '<p class="muted">' + lb('none') + '</p>'; wireBm(rv);
+  }
+
+  window.UPSC = { start: function (test) { T = test; app = document.getElementById('app'); var l = ld('upsc-lang'); if (l === 'en' || l === 'hi' || l === 'both') LANG = l; home(); } };
+})();
+</script><script>UPSC.start(window.TEST);</script><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="../app.html">Back them up, or use the site without internet</a>.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="../app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script></body></html>

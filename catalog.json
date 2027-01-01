@@ -1,6 +1,6 @@
 {
- "total": 9358,
- "hindi": 9358,
+ "total": 9382,
+ "hindi": 9382,
  "folders": [
   {
    "folder": "other-questions",
@@ -8724,6 +8724,50 @@
      "date": "2026-12-31",
      "period": "28–30 Dec 2026",
      "digest": "ca-live-2026-12-31-digest.html"
+    },
+    {
+     "id": "ca-live-2027-01-01",
+     "title": "CA Live: 31 Dec 2026",
+     "title_hi": "CA लाइव: 31 दिसंबर 2026",
+     "desc": "The Delimitation Commission, a Governor for two States, preventive detention, vetoes in the United States, advances to the States, the accounts up to November, the Civil Accounts Service, the GDP back series, raw sugar, services, maternity benefit, Model Clean Cities, the Security Council, UN Secretaries-General, the India–Middle East–Europe corridor, Belarus, the avalanche in Gurez, Delhi's air, Qniverse, Agniveers, Donyi-Polo and Sivagiri.",
+     "desc_hi": "परिसीमन आयोग, दो राज्यों के एक राज्यपाल, निवारक निरोध, अमेरिका में वीटो, राज्यों को अग्रिम, नवंबर तक के लेखे, सिविल लेखा सेवा, GDP की पिछली शृंखला, कच्ची चीनी, सेवा क्षेत्र, मातृत्व लाभ, आदर्श स्वच्छ शहर, सुरक्षा परिषद, संयुक्त राष्ट्र के महासचिव, भारत–मध्य पूर्व–यूरोप गलियारा, बेलारूस, गुरेज़ का हिमस्खलन, दिल्ली की हवा, Qniverse, अग्निवीर, दोनी-पोलो और शिवगिरि।",
+     "n": 24,
+     "n_hi": 24,
+     "subject": "Current Affairs",
+     "topics": [
+      [
+       "Economy",
+       6
+      ],
+      [
+       "Polity and Governance",
+       5
+      ],
+      [
+       "International Relations",
+       4
+      ],
+      [
+       "Environment and Geography",
+       3
+      ],
+      [
+       "Schemes and Reports",
+       2
+      ],
+      [
+       "Science, Technology and Defence",
+       2
+      ],
+      [
+       "Culture, Sports and People",
+       2
+      ]
+     ],
+     "file": "ca-live/ca-live-2027-01-01.html",
+     "date": "2027-01-01",
+     "period": "31 Dec 2026",
+     "digest": "ca-live-2027-01-01-digest.html"
     }
    ],
    "months": [
@@ -8733,6 +8777,13 @@
      "n": 248,
      "sets": 10,
      "file": "ca-live/ca-live-month-2026-12.html"
+    },
+    {
+     "key": "2027-01",
+     "id": "ca-live-month-2027-01",
+     "n": 24,
+     "sets": 1,
+     "file": "ca-live/ca-live-month-2027-01.html"
     }
    ]
   },
