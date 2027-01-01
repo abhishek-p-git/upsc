@@ -1,6 +1,6 @@
 {
- "total": 9058,
- "hindi": 9058,
+ "total": 9158,
+ "hindi": 9158,
  "folders": [
   {
    "folder": "other-questions",
@@ -7588,6 +7588,119 @@
       ]
      ],
      "file": "mock-tests/mock-19.html"
+    },
+    {
+     "id": "mock-20",
+     "title": "GS Mock 20: full-length paper, exam level",
+     "title_hi": "GS मॉक 20: पूर्ण-लंबाई प्रश्नपत्र, परीक्षा का स्तर",
+     "desc": "100 new questions in 2 hours, written at the level of the real paper. Many come from topics that get little practice: cabinet committees, legal terms, rupee accounts of foreign banks, share-market words, medical scans, thermal cameras, Sangam landscapes, ocean gyres and groups of small countries.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, असली प्रश्नपत्र के स्तर पर। कई प्रश्न ऐसे विषयों से हैं जिनका अभ्यास कम होता है: मंत्रिमंडल की समितियाँ, क़ानूनी शब्द, विदेशी बैंकों के रुपया खाते, शेयर बाज़ार के शब्द, चिकित्सा स्कैन, थर्मल कैमरे, संगम काल के भूभाग, समुद्री चक्र और छोटे देशों के समूह।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "Ministers and Parliament",
+       7
+      ],
+      [
+       "Air and sea",
+       6
+      ],
+      [
+       "Rights and courts",
+       6
+      ],
+      [
+       "Money and lending",
+       6
+      ],
+      [
+       "Matter and energy",
+       5
+      ],
+      [
+       "Places and disputes",
+       5
+      ],
+      [
+       "Waves and light",
+       5
+      ],
+      [
+       "Rivers and towns",
+       5
+      ],
+      [
+       "Prices and indices",
+       5
+      ],
+      [
+       "Groups of countries",
+       5
+      ],
+      [
+       "Air and climate",
+       5
+      ],
+      [
+       "Towards freedom and after",
+       4
+      ],
+      [
+       "Industry and protest",
+       4
+      ],
+      [
+       "Early and medieval India",
+       4
+      ],
+      [
+       "Buildings and faith",
+       4
+      ],
+      [
+       "Craft and stage",
+       3
+      ],
+      [
+       "Sea, police and missiles",
+       3
+      ],
+      [
+       "Farms and the poor",
+       3
+      ],
+      [
+       "The human body",
+       3
+      ],
+      [
+       "Life and its signs",
+       3
+      ],
+      [
+       "Tax and the budget",
+       2
+      ],
+      [
+       "Space law and prizes",
+       2
+      ],
+      [
+       "Markets and funds",
+       2
+      ],
+      [
+       "Waste and land",
+       2
+      ],
+      [
+       "Counting people",
+       1
+      ]
+     ],
+     "file": "mock-tests/mock-20.html"
     }
    ],
    "months": []
