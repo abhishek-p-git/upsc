@@ -5,7 +5,8 @@
 
 rivers.json is Natural Earth's ne_10m_rivers_lake_centerlines as GeoJSON (public domain):
 github.com/nvkelso/natural-earth-vector  geojson/ne_10m_rivers_lake_centerlines.geojson
-In world.txt a river names its lines as NE:name,name or NE:name@west,south,east,north when the name is used elsewhere too.
+In world.txt a river names its lines as NE:name,name or NE:name@west,south,east,north when the name is used elsewhere too;
+!west,south,east,north after that drops the points inside a box.
 Plain Python, no extra packages: each piece is joined to the next where their ends meet, then thinned (Douglas-Peucker)."""
 import json, math, pathlib, sys
 
@@ -65,7 +66,9 @@ def main(src):
             want.append((c[0], c[2][3:]))
     out = {}
     for river, spec in want:
-        names, bb = spec, None
+        names, bb, cut = spec, None, None
+        if '!' in spec:     # !west,south,east,north: drop the points in this box, as where Natural Earth joins another river's course to this one
+            spec, c = spec.split('!'); cut = list(map(float, c.split(','))); names = spec
         if '@' in spec:
             names, b = spec.split('@'); bb = list(map(float, b.split(',')))
         names = [n.strip() for n in names.split(',')]
@@ -77,6 +80,15 @@ def main(src):
             ls = g['coordinates'] if g['type'] == 'MultiLineString' else [g['coordinates']]
             for l in ls:
                 if bb and not any(bb[0] <= x <= bb[2] and bb[1] <= y <= bb[3] for x, y in l):
+                    continue
+                if cut:
+                    piece = []
+                    for x, y in l:
+                        if cut[0] <= x <= cut[2] and cut[1] <= y <= cut[3]:
+                            if len(piece) > 1: parts.append(piece)
+                            piece = []
+                        else: piece.append((x, y))
+                    if len(piece) > 1: parts.append(piece)
                     continue
                 parts.append([(x, y) for x, y in l])
         if not parts:
