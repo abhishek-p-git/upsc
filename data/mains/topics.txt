@@ -1,0 +1,192 @@
+# The Mains papers and UPSC's syllabus lines (from the 2026 notification). Format: see tools/mains.py
+paper: gs1 | General Studies I | सामान्य अध्ययन I | Indian heritage and culture, history and geography of the world, and society | भारतीय विरासत और संस्कृति, विश्व का इतिहास एवं भूगोल, और समाज
+= gs1-art | Art, literature and architecture | कला, साहित्य और वास्तुकला
+syl: Indian culture will cover the salient aspects of Art Forms, literature and Architecture from ancient to modern times. | भारतीय संस्कृति में प्राचीन काल से आधुनिक काल तक के कला के रूप, साहित्य और वास्तुकला के मुख्य पहलू शामिल होंगे।
+see: art-culture:2,3,4,5,6,7,8,11 history-ancient-medieval:2,6,8,9,13,14
+= gs1-modern | Modern India, 1750 onwards | आधुनिक भारत, 1750 से आगे
+syl: Modern Indian history from about the middle of the eighteenth century until the present: significant events, personalities, issues. | 18वीं सदी के लगभग मध्य से लेकर वर्तमान समय तक का आधुनिक भारतीय इतिहास: महत्वपूर्ण घटनाएँ, व्यक्तित्व, विषय।
+see: history-modern:1,3,4,5,6,8,14,15
+= gs1-freedom | The freedom struggle | स्वतंत्रता संग्राम
+syl: The Freedom Struggle: its various stages and important contributors/contributions from different parts of the country. | स्वतंत्रता संग्राम: इसके विभिन्न चरण और देश के विभिन्न भागों से इसमें अपना योगदान देने वाले महत्वपूर्ण व्यक्ति/उनका योगदान।
+see: history-modern:7,9,10,11,12,13,15
+= gs1-post47 | India after independence | स्वतंत्रता के बाद का भारत
+syl: Post-independence consolidation and reorganization within the country. | स्वतंत्रता के पश्चात देश के अंदर एकीकरण और पुनर्गठन।
+see: history-modern:16 polity:3
+= gs1-world | World history | विश्व इतिहास
+syl: History of the world will include events from 18th century such as industrial revolution, world wars, redrawal of national boundaries, colonization, decolonization, political philosophies like communism, capitalism, socialism etc.: their forms and effect on the society. | विश्व के इतिहास में 18वीं सदी की घटनाएँ यथा औद्योगिक क्रांति, विश्व युद्ध, राष्ट्रीय सीमाओं का पुनः सीमांकन, उपनिवेशवाद, उपनिवेशवाद की समाप्ति, राजनीतिक दर्शन जैसे साम्यवाद, पूँजीवाद, समाजवाद आदि शामिल होंगे, उनके रूप और समाज पर उनका प्रभाव।
+= gs1-society | Indian society and its diversity | भारतीय समाज और उसकी विविधता
+syl: Salient features of Indian Society, Diversity of India. | भारतीय समाज की मुख्य विशेषताएँ, भारत की विविधता।
+see: society:6,7
+= gs1-women | Women, population, poverty and cities | महिलाएँ, जनसंख्या, ग़रीबी और शहर
+syl: Role of women and women’s organization, population and associated issues, poverty and developmental issues, urbanization, their problems and their remedies. | महिलाओं की भूमिका और महिला संगठन, जनसंख्या एवं सम्बद्ध मुद्दे, ग़रीबी और विकासात्मक विषय, शहरीकरण, उनकी समस्याएँ और उनके रक्षोपाय।
+see: society:1,2,8 geography-india:11
+= gs1-global | Globalisation and Indian society | भूमंडलीकरण और भारतीय समाज
+syl: Effects of globalization on Indian society. | भारतीय समाज पर भूमंडलीकरण का प्रभाव।
+see: society:9 economy:11
+= gs1-empower | Empowerment, communalism, regionalism, secularism | सशक्तीकरण, सम्प्रदायवाद, क्षेत्रवाद, धर्मनिरपेक्षता
+syl: Social empowerment, communalism, regionalism & secularism. | सामाजिक सशक्तीकरण, सम्प्रदायवाद, क्षेत्रवाद और धर्मनिरपेक्षता।
+see: society:6,7 polity:5
+= gs1-phys | Physical geography of the world | विश्व का भौतिक भूगोल
+syl: Salient features of world’s physical geography. | विश्व के भौतिक भूगोल की मुख्य विशेषताएँ।
+see: geography-physical:1,2,3,4,5,6,7,8 geography-india:2,3,7
+= gs1-res | Resources and the location of industries | संसाधन और उद्योगों की स्थिति
+syl: Distribution of key natural resources across the world (including South Asia and the Indian sub-continent); factors responsible for the location of primary, secondary, and tertiary sector industries in various parts of the world (including India). | विश्वभर के मुख्य प्राकृतिक संसाधनों का वितरण (दक्षिण एशिया और भारतीय उपमहाद्वीप को शामिल करते हुए), विश्व (भारत सहित) के विभिन्न भागों में प्राथमिक, द्वितीयक और तृतीयक क्षेत्र के उद्योगों को स्थापित करने के लिए ज़िम्मेदार कारक।
+see: geography-physical:11 geography-india:4,5,6,8,9,10,11
+= gs1-hazard | Earthquakes, cyclones and a changing Earth | भूकंप, चक्रवात और बदलती पृथ्वी
+syl: Important Geophysical phenomena such as earthquakes, Tsunami, Volcanic activity, cyclone etc., geographical features and their location: changes in critical geographical features (including water-bodies and ice-caps) and in flora and fauna and the effects of such changes. | भूकंप, सुनामी, ज्वालामुखीय हलचल, चक्रवात आदि जैसी महत्वपूर्ण भू-भौतिकीय घटनाएँ, भूगोलीय विशेषताएँ और उनके स्थान: अति महत्वपूर्ण भूगोलीय विशेषताओं (जल-स्रोत और हिमावरण सहित) और वनस्पति एवं प्राणि-जगत में परिवर्तन और इस प्रकार के परिवर्तनों के प्रभाव।
+see: geography-physical:3,6,8 environment:10 security-defence:11
+
+paper: gs2 | General Studies II | सामान्य अध्ययन II | Governance, Constitution, polity, social justice and international relations | शासन व्यवस्था, संविधान, शासन-प्रणाली, सामाजिक न्याय तथा अंतर्राष्ट्रीय संबंध
+= gs2-const | The Constitution and its basic structure | संविधान और बुनियादी संरचना
+syl: Indian Constitution: historical underpinnings, evolution, features, amendments, significant provisions and basic structure. | भारतीय संविधान: ऐतिहासिक आधार, विकास, विशेषताएँ, संशोधन, महत्वपूर्ण प्रावधान और बुनियादी संरचना।
+see: polity:1,2,4,5,6
+= gs2-fed | Union, States and local bodies | संघ, राज्य और स्थानीय निकाय
+syl: Functions and responsibilities of the Union and the States, issues and challenges pertaining to the federal structure, devolution of powers and finances up to local levels and challenges therein. | संघ एवं राज्यों के कार्य तथा उत्तरदायित्व, संघीय ढाँचे से संबंधित विषय एवं चुनौतियाँ, स्थानीय स्तर पर शक्तियों और वित्त का हस्तांतरण और उसकी चुनौतियाँ।
+see: polity:3,7,12,13 economy:9
+= gs2-sep | Separation of powers and settling disputes | शक्तियों का पृथक्करण और विवाद निवारण
+syl: Separation of powers between various organs, dispute redressal mechanisms and institutions. | विभिन्न घटकों के बीच शक्तियों का पृथक्करण, विवाद निवारण तंत्र तथा संस्थान।
+see: polity:11,12 society:7
+= gs2-comp | Comparing constitutions | संविधानों की तुलना
+syl: Comparison of the Indian constitutional scheme with that of other countries. | भारतीय संवैधानिक योजना की अन्य देशों के साथ तुलना।
+see: polity:2,8,9
+= gs2-parl | Parliament and State legislatures | संसद और राज्य विधायिका
+syl: Parliament and State legislatures: structure, functioning, conduct of business, powers & privileges and issues arising out of these. | संसद और राज्य विधायिका: संरचना, कार्य, कार्य-संचालन, शक्तियाँ एवं विशेषाधिकार और इनसे उत्पन्न होने वाले विषय।
+see: polity:9,10,14
+= gs2-exec | Executive, judiciary and pressure groups | कार्यपालिका, न्यायपालिका और दबाव समूह
+syl: Structure, organization and functioning of the Executive and the Judiciary; Ministries and Departments of the Government; pressure groups and formal/informal associations and their role in the Polity. | कार्यपालिका और न्यायपालिका की संरचना, संगठन और कार्य; सरकार के मंत्रालय एवं विभाग, प्रभावक समूह और औपचारिक/अनौपचारिक संघ तथा शासन प्रणाली में उनकी भूमिका।
+see: polity:7,8,11
+= gs2-rpa | Elections and the Representation of the People Act | चुनाव और जन प्रतिनिधित्व अधिनियम
+syl: Salient features of the Representation of People’s Act. | जन प्रतिनिधित्व अधिनियम की मुख्य विशेषताएँ।
+see: polity:14
+= gs2-bodies | Constitutional posts and bodies | संवैधानिक पद और निकाय
+syl: Appointment to various Constitutional posts, powers, functions and responsibilities of various Constitutional Bodies. | विभिन्न संवैधानिक पदों पर नियुक्ति और विभिन्न संवैधानिक निकायों की शक्तियाँ, कार्य और उत्तरदायित्व।
+see: polity:7,8,15
+= gs2-stat | Statutory, regulatory and quasi-judicial bodies | सांविधिक, विनियामक और अर्ध-न्यायिक निकाय
+syl: Statutory, regulatory and various quasi-judicial bodies. | सांविधिक, विनियामक और विभिन्न अर्ध-न्यायिक निकाय।
+see: polity:11,15 economy:7
+= gs2-policy | Government policies and how they work out | सरकारी नीतियाँ और उनका क्रियान्वयन
+syl: Government policies and interventions for development in various sectors and issues arising out of their design and implementation. | सरकारी नीतियों और विभिन्न क्षेत्रों में विकास के लिए हस्तक्षेप और उनके अभिकल्पन तथा कार्यान्वयन के कारण उत्पन्न विषय।
+see: polity:16 schemes.html
+= gs2-ngo | NGOs, self-help groups and donors | ग़ैर-सरकारी संगठन, स्वयं सहायता समूह और दानकर्ता
+syl: Development processes and the development industry: the role of NGOs, SHGs, various groups and associations, donors, charities, institutional and other stakeholders. | विकास प्रक्रिया तथा विकास उद्योग: ग़ैर-सरकारी संगठनों, स्वयं सहायता समूहों, विभिन्न समूहों और संघों, दानकर्ताओं, लोकोपकारी संस्थाओं, संस्थागत एवं अन्य पक्षों की भूमिका।
+see: society:10
+= gs2-welfare | Welfare of vulnerable sections | कमज़ोर वर्गों का कल्याण
+syl: Welfare schemes for vulnerable sections of the population by the Centre and States and the performance of these schemes; mechanisms, laws, institutions and Bodies constituted for the protection and betterment of these vulnerable sections. | केन्द्र एवं राज्यों द्वारा जनसंख्या के अति संवेदनशील वर्गों के लिए कल्याणकारी योजनाएँ और इन योजनाओं का कार्य-निष्पादन, इन अति संवेदनशील वर्गों की रक्षा एवं बेहतरी के लिए गठित तंत्र, विधि, संस्थान एवं निकाय।
+see: society:2,3,6,7 schemes.html
+= gs2-social | Health, education and human resources | स्वास्थ्य, शिक्षा और मानव संसाधन
+syl: Issues relating to development and management of Social Sector/Services relating to Health, Education, Human Resources. | स्वास्थ्य, शिक्षा, मानव संसाधनों से संबंधित सामाजिक क्षेत्र/सेवाओं के विकास और प्रबंधन से संबंधित विषय।
+see: society:4,5,9
+= gs2-poverty | Poverty and hunger | ग़रीबी और भूख
+syl: Issues relating to poverty and hunger. | ग़रीबी और भूख से संबंधित विषय।
+see: society:3,8 economy:16
+= gs2-gov | Governance, transparency and e-governance | शासन, पारदर्शिता और ई-गवर्नेंस
+syl: Important aspects of governance, transparency and accountability, e-governance: applications, models, successes, limitations, and potential; citizens charters, transparency & accountability and institutional and other measures. | शासन व्यवस्था, पारदर्शिता और जवाबदेही के महत्वपूर्ण पक्ष, ई-गवर्नेंस: अनुप्रयोग, मॉडल, सफलताएँ, सीमाएँ और संभावनाएँ; नागरिक चार्टर, पारदर्शिता एवं जवाबदेही और संस्थागत तथा अन्य उपाय।
+see: polity:16 science-tech:12
+= gs2-civil | Civil services in a democracy | लोकतंत्र में सिविल सेवाएँ
+syl: Role of civil services in a democracy. | लोकतंत्र में सिविल सेवाओं की भूमिका।
+see: polity:8
+= gs2-neigh | India and its neighbours | भारत और उसके पड़ोसी
+syl: India and its neighborhood: relations. | भारत एवं इसके पड़ोसी-संबंध।
+see: ca-revision:3 security-defence:6
+= gs2-groups | Groupings and agreements | समूह और करार
+syl: Bilateral, regional and global groupings and agreements involving India and/or affecting India’s interests. | द्विपक्षीय, क्षेत्रीय और वैश्विक समूह और भारत से संबंधित और/अथवा भारत के हितों को प्रभावित करने वाले करार।
+see: ca-revision:2,4 economy:11
+= gs2-world | Other countries’ policies and the diaspora | अन्य देशों की नीतियाँ और प्रवासी भारतीय
+syl: Effect of policies and politics of developed and developing countries on India’s interests, Indian diaspora. | भारत के हितों, भारतीय डायस्पोरा पर विकसित तथा विकासशील देशों की नीतियों तथा राजनीति का प्रभाव।
+see: ca-revision:4,5
+= gs2-inst | International institutions | अंतर्राष्ट्रीय संस्थान
+syl: Important International institutions, agencies and fora: their structure, mandate. | महत्वपूर्ण अंतर्राष्ट्रीय संस्थान, संस्थाएँ और मंच: उनकी संरचना, अधिदेश।
+see: ca-revision:1,6 economy:11
+
+paper: gs3 | General Studies III | सामान्य अध्ययन III | Technology, economic development, biodiversity, environment, security and disaster management | प्रौद्योगिकी, आर्थिक विकास, जैव विविधता, पर्यावरण, सुरक्षा तथा आपदा प्रबंधन
+= gs3-eco | Growth, planning and jobs | संवृद्धि, योजना और रोज़गार
+syl: Indian Economy and issues relating to planning, mobilization of resources, growth, development and employment. | भारतीय अर्थव्यवस्था तथा योजना, संसाधनों को जुटाने, प्रगति, विकास तथा रोज़गार से संबंधित विषय।
+see: economy:1,2,3,4,10,14 society:9
+= gs3-incl | Inclusive growth | समावेशी विकास
+syl: Inclusive growth and issues arising from it. | समावेशी विकास तथा इससे उत्पन्न विषय।
+see: economy:5,16 society:8
+= gs3-budget | Government budgeting | सरकारी बजट
+syl: Government Budgeting. | सरकारी बजट।
+see: economy:8,9
+= gs3-crops | Crops, irrigation and farm markets | फ़सलें, सिंचाई और कृषि बाज़ार
+syl: Major crops: cropping patterns in various parts of the country, different types of irrigation and irrigation systems, storage, transport and marketing of agricultural produce and issues and related constraints; e-technology in the aid of farmers. | मुख्य फ़सलें: देश के विभिन्न भागों में फ़सलों का पैटर्न, सिंचाई के विभिन्न प्रकार एवं सिंचाई प्रणाली, कृषि उत्पाद का भंडारण, परिवहन तथा विपणन, संबंधित विषय और बाधाएँ; किसानों की सहायता के लिए ई-प्रौद्योगिकी।
+see: economy:12,13 geography-india:6,9
+= gs3-subsidy | Subsidies, MSP, PDS and food security | सब्सिडी, MSP, PDS और खाद्य सुरक्षा
+syl: Issues related to direct and indirect farm subsidies and minimum support prices; Public Distribution System: objectives, functioning, limitations, revamping; issues of buffer stocks and food security; Technology missions; economics of animal-rearing. | प्रत्यक्ष एवं अप्रत्यक्ष कृषि सहायता तथा न्यूनतम समर्थन मूल्य से संबंधित विषय; जन वितरण प्रणाली: उद्देश्य, कार्य, सीमाएँ, सुधार; बफ़र स्टॉक तथा खाद्य सुरक्षा संबंधी विषय; प्रौद्योगिकी मिशन; पशु-पालन संबंधी अर्थशास्त्र।
+see: economy:12,13 society:3
+= gs3-food | Food processing and supply chains | खाद्य प्रसंस्करण और आपूर्ति शृंखला
+syl: Food processing and related industries in India: scope and significance, location, upstream and downstream requirements, supply chain management. | भारत में खाद्य प्रसंस्करण एवं संबंधित उद्योग: कार्यक्षेत्र एवं महत्व, स्थान, ऊपरी और नीचे की अपेक्षाएँ, आपूर्ति शृंखला प्रबंधन।
+see: economy:13
+= gs3-land | Land reforms | भूमि सुधार
+syl: Land reforms in India. | भारत में भूमि सुधार।
+see: history-modern:5,16
+= gs3-lib | Liberalisation and industrial policy | उदारीकरण और औद्योगिक नीति
+syl: Effects of liberalization on the economy, changes in industrial policy and their effects on industrial growth. | उदारीकरण का अर्थव्यवस्था पर प्रभाव, औद्योगिक नीति में परिवर्तन तथा औद्योगिक विकास पर इनका प्रभाव।
+see: economy:10,14
+= gs3-infra | Energy, ports, roads, airports, railways | ऊर्जा, बंदरगाह, सड़क, विमानपत्तन, रेलवे
+syl: Infrastructure: Energy, Ports, Roads, Airports, Railways etc. | बुनियादी ढाँचा: ऊर्जा, बंदरगाह, सड़क, विमानपत्तन, रेलवे आदि।
+see: economy:15 science-tech:5,6 geography-india:11
+= gs3-invest | Investment models | निवेश मॉडल
+syl: Investment models. | निवेश मॉडल।
+see: economy:15
+= gs3-sci | Science and technology in daily life | रोज़मर्रा के जीवन में विज्ञान एवं प्रौद्योगिकी
+syl: Science and Technology: developments and their applications and effects in everyday life. | विज्ञान एवं प्रौद्योगिकी: विकास एवं अनुप्रयोग और रोज़मर्रा के जीवन पर इसका प्रभाव।
+see: science-tech:3,4,7,10,13
+= gs3-indig | Indian achievements and home-made technology | भारतीयों की उपलब्धियाँ और देशज प्रौद्योगिकी
+syl: Achievements of Indians in science & technology; indigenization of technology and developing new technology. | विज्ञान एवं प्रौद्योगिकी में भारतीयों की उपलब्धियाँ; देशज रूप से प्रौद्योगिकी का विकास और नई प्रौद्योगिकी का विकास।
+see: science-tech:1,5,14,15 security-defence:3
+= gs3-it | IT, space, robots, biotechnology and patents | IT, अंतरिक्ष, रोबोटिक्स, बायो-टेक्नोलॉजी और बौद्धिक सम्पदा
+syl: Awareness in the fields of IT, Space, Computers, robotics, nano-technology, bio-technology and issues relating to intellectual property rights. | सूचना प्रौद्योगिकी, अंतरिक्ष, कम्प्यूटर, रोबोटिक्स, नैनो-टेक्नोलॉजी, बायो-टेक्नोलॉजी और बौद्धिक सम्पदा अधिकारों से संबंधित विषयों के संबंध में जागरूकता।
+see: science-tech:1,9,11,12,13
+= gs3-env | Conservation, pollution and impact assessment | संरक्षण, प्रदूषण और प्रभाव आकलन
+syl: Conservation, environmental pollution and degradation, environmental impact assessment. | संरक्षण, पर्यावरण प्रदूषण और क्षरण, पर्यावरण प्रभाव का आकलन।
+see: environment:2,4,5,6,7,8,9,10,11,12,13
+= gs3-disaster | Disaster management | आपदा प्रबंधन
+syl: Disaster and disaster management. | आपदा और आपदा प्रबंधन।
+see: security-defence:11
+= gs3-extrem | Development and extremism | विकास और उग्रवाद
+syl: Linkages between development and spread of extremism. | विकास और फैलते उग्रवाद के बीच संबंध।
+see: security-defence:7
+= gs3-actors | State and non-state actors | राज्य और ग़ैर-राज्य तत्व
+syl: Role of external state and non-state actors in creating challenges to internal security. | आंतरिक सुरक्षा के लिए चुनौती उत्पन्न करने वाले बाहरी राज्य और ग़ैर-राज्य तत्वों की भूमिका।
+see: security-defence:7,8
+= gs3-cyber | Cyber security, media and money-laundering | साइबर सुरक्षा, मीडिया और धन-शोधन
+syl: Challenges to internal security through communication networks, role of media and social networking sites in internal security challenges, basics of cyber security; money-laundering and its prevention. | संचार नेटवर्क के माध्यम से आंतरिक सुरक्षा को चुनौती, आंतरिक सुरक्षा चुनौतियों में मीडिया और सामाजिक नेटवर्किंग साइटों की भूमिका, साइबर सुरक्षा की बुनियादी बातें, धन-शोधन और इसे रोकना।
+see: security-defence:8,9,10
+= gs3-border | Borders, organised crime and terrorism | सीमाएँ, संगठित अपराध और आतंकवाद
+syl: Security challenges and their management in border areas: linkages of organized crime with terrorism. | सीमावर्ती क्षेत्रों में सुरक्षा चुनौतियाँ एवं उनका प्रबंधन: संगठित अपराध और आतंकवाद के बीच संबंध।
+see: security-defence:6,10
+= gs3-forces | Security forces and agencies | सुरक्षा बल और संस्थाएँ
+syl: Various Security forces and agencies and their mandate. | विभिन्न सुरक्षा बल और संस्थाएँ तथा उनके अधिदेश।
+see: security-defence:1,2,6
+
+paper: gs4 | General Studies IV | सामान्य अध्ययन IV | Ethics, integrity and aptitude | नीतिशास्त्र, सत्यनिष्ठा और अभिरुचि
+= gs4-human | Ethics in human action | मानवीय क्रियाओं में नीतिशास्त्र
+syl: Ethics and Human Interface: Essence, determinants and consequences of Ethics in human actions; dimensions of ethics; ethics in private and public relationships. | नीतिशास्त्र तथा मानवीय सह-संबंध: मानवीय क्रियाकलापों में नीतिशास्त्र का सार तत्व, इसके निर्धारक और परिणाम; नीतिशास्त्र के आयाम; निजी और सार्वजनिक संबंधों में नीतिशास्त्र।
+= gs4-values | Human values and great lives | मानवीय मूल्य और महान जीवन
+syl: Human Values: lessons from the lives and teachings of great leaders, reformers and administrators; role of family, society and educational institutions in inculcating values. | मानवीय मूल्य: महान नेताओं, सुधारकों और प्रशासकों के जीवन तथा उनके उपदेशों से शिक्षा; मूल्य विकसित करने में परिवार, समाज और शैक्षणिक संस्थाओं की भूमिका।
+= gs4-attitude | Attitude and persuasion | अभिवृत्ति और अनुनय
+syl: Attitude: content, structure, function; its influence and relation with thought and behaviour; moral and political attitudes; social influence and persuasion. | अभिवृत्ति: सारांश (कंटेन्ट), संरचना, वृत्ति; विचार तथा आचरण के परिप्रेक्ष्य में इसका प्रभाव एवं संबंध; नैतिक और राजनीतिक अभिरुचि; सामाजिक प्रभाव और धारणा।
+= gs4-aptitude | Aptitude and the values of the civil service | सिविल सेवा की अभिरुचि और मूल्य
+syl: Aptitude and foundational values for Civil Service, integrity, impartiality and non-partisanship, objectivity, dedication to public service, empathy, tolerance and compassion towards the weaker-sections. | सिविल सेवा के लिए अभिरुचि तथा बुनियादी मूल्य, सत्यनिष्ठा, भेदभाव रहित तथा ग़ैर-तरफ़दारी, निष्पक्षता, सार्वजनिक सेवा के प्रति समर्पण भाव, कमज़ोर वर्गों के प्रति सहानुभूति, सहिष्णुता तथा संवेदना।
+= gs4-ei | Emotional intelligence | भावनात्मक समझ
+syl: Emotional intelligence: concepts, and their utilities and application in administration and governance. | भावनात्मक समझ: अवधारणाएँ तथा प्रशासन और शासन व्यवस्था में उनके उपयोग और प्रयोग।
+= gs4-think | Moral thinkers of India and the world | भारत तथा विश्व के नैतिक विचारक
+syl: Contributions of moral thinkers and philosophers from India and world. | भारत तथा विश्व के नैतिक विचारकों तथा दार्शनिकों के योगदान।
+= gs4-admin | Ethics in public administration | लोक प्रशासन में नीतिशास्त्र
+syl: Public/Civil service values and Ethics in Public administration: Status and problems; ethical concerns and dilemmas in government and private institutions; laws, rules, regulations and conscience as sources of ethical guidance; accountability and ethical governance; strengthening of ethical and moral values in governance; ethical issues in international relations and funding; corporate governance. | लोक प्रशासन में लोक/सिविल सेवा मूल्य तथा नीतिशास्त्र: स्थिति तथा समस्याएँ; सरकारी तथा निजी संस्थानों में नैतिक चिंताएँ तथा दुविधाएँ; नैतिक मार्गदर्शन के स्रोतों के रूप में विधि, नियम, विनियम तथा अंतरात्मा; जवाबदेही तथा नैतिक शासन; शासन व्यवस्था में नीतिपरक तथा नैतिक मूल्यों का सुदृढ़ीकरण; अंतर्राष्ट्रीय संबंधों तथा निधि व्यवस्था (फंडिंग) में नैतिक मुद्दे; कारपोरेट शासन व्यवस्था।
+= gs4-probity | Probity in governance | शासन में ईमानदारी
+syl: Probity in Governance: Concept of public service; Philosophical basis of governance and probity; Information sharing and transparency in government, Right to Information, Codes of Ethics, Codes of Conduct, Citizen’s Charters, Work culture, Quality of service delivery, Utilization of public funds, challenges of corruption. | शासन व्यवस्था में ईमानदारी: लोक सेवा की अवधारणा; शासन व्यवस्था और ईमानदारी का दार्शनिक आधार, सरकार में सूचना का आदान-प्रदान और पारदर्शिता, सूचना का अधिकार, नीतिपरक आचार संहिता, आचरण संहिता, नागरिक घोषणा पत्र, कार्य संस्कृति, सेवा प्रदान करने की गुणवत्ता, लोक निधि का उपयोग, भ्रष्टाचार की चुनौतियाँ।
+see: polity:16
+= gs4-case | Case studies | केस स्टडी
+syl: Case Studies on above issues. | उपर्युक्त विषयों पर मामला संबंधी अध्ययन (केस स्टडी)।
+
+paper: essay | Essay | निबंध | Two essays of 1,000 to 1,200 words in three hours, 125 marks each | तीन घंटे में 1,000 से 1,200 शब्दों के दो निबंध, प्रत्येक 125 अंक
+= essay-mind | Life, mind and values | जीवन, मन और मूल्य
+syl: Candidates will be expected to keep closely to the subject of the essay, to arrange their ideas in orderly fashion, and to write concisely. Credit will be given for effective and exact expression. | उम्मीदवारों से अपेक्षा की जाएगी कि वे निबंध के विषय पर ही केन्द्रित रहें, अपने विचारों को सुनियोजित रूप से व्यक्त करें और संक्षेप में लिखें। प्रभावी और सटीक अभिव्यक्ति के लिए अंक प्रदान किए जाएँगे।
+= essay-soc | Society, women, education and culture | समाज, महिलाएँ, शिक्षा और संस्कृति
+syl: The same rules. UPSC prints no list of essay topics; the headings here are ours. | वही नियम। UPSC निबंध के विषयों की कोई सूची नहीं देता; यहाँ के शीर्षक हमारे हैं।
+= essay-state | State, economy and the world | राज्य, अर्थव्यवस्था और विश्व
+syl: The same rules. UPSC prints no list of essay topics; the headings here are ours. | वही नियम। UPSC निबंध के विषयों की कोई सूची नहीं देता; यहाँ के शीर्षक हमारे हैं।
+= essay-sci | Science, technology and nature | विज्ञान, प्रौद्योगिकी और प्रकृति
+syl: The same rules. UPSC prints no list of essay topics; the headings here are ours. | वही नियम। UPSC निबंध के विषयों की कोई सूची नहीं देता; यहाँ के शीर्षक हमारे हैं।

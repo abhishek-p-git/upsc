@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2027-01-01 (Mains section)
+- New Mains section: UPSC's GS Paper I of 2026 with an outline for each of the 20 questions, one real question a day to write against a timer with a checklist and a button to copy your answer for feedback, a guide to writing answers, and UPSC's syllabus line by line. More papers follow. / नया मुख्य परीक्षा खंड: UPSC का 2026 का GS प्रश्नपत्र I, सभी 20 प्रश्नों की रूपरेखा सहित; घड़ी, जाँच सूची और राय के लिए कॉपी बटन के साथ रोज़ एक असली प्रश्न; उत्तर लेखन की मार्गदर्शिका; और UPSC का पाठ्यक्रम पंक्ति-दर-पंक्ति। और प्रश्नपत्र आ रहे हैं।
+
 ### 2027-01-01 (GS Mock 22)
 - GS Mock 22 is live: 100 new questions on the UPSC blueprint, in English and Hindi. / GS मॉक 22 लाइव है: UPSC के ढाँचे पर 100 नए प्रश्न, अंग्रेज़ी और हिन्दी में।
 

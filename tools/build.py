@@ -38,7 +38,7 @@ Pages      : data/pages/pyq-ncert.md, data/pages/updates.md (+ .hi.md)
 
 Run:  python3 tools/build.py
 """
-import json, re, sys, html, collections, pathlib, datetime, hashlib, zlib
+import json, re, sys, html, collections, pathlib, datetime, hashlib, zlib, types
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import notes_md  # noqa: E402
@@ -46,6 +46,7 @@ import flashcards  # noqa: E402
 import units  # noqa: E402
 import atlas  # noqa: E402
 import truefalse  # noqa: E402
+import mains  # noqa: E402
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOOLS = ROOT / 'tools'
@@ -97,6 +98,7 @@ NAV = [('index.html', 'Home', 'मुख पृष्ठ', 'home'),
        ('notes/index.html', 'Notes', 'नोट्स', 'notes'),
        ('ncert/index.html', 'NCERT', 'NCERT', 'ncert'),
        ('pyq-papers/index.html', 'PYQs', 'PYQ', 'pyq'),
+       ('mains/index.html', 'Mains', 'मुख्य परीक्षा', 'mains'),
        ('practice.html', 'By chapter', 'अध्याय अभ्यास', 'prac'),
        ('revision.html', 'Revision', 'दोहराव', 'rev'),
        ('hindu.html', 'The Hindu', 'द हिंदू', 'hindu'),
@@ -629,6 +631,7 @@ def build():
     (ROOT / 'atlas.html').write_text(atlas_page(), encoding='utf-8')
     (ROOT / 'schemes.html').write_text(schemes_page(), encoding='utf-8')
     (ROOT / 'flashcards.html').write_text(flashcards_page(notes), encoding='utf-8')
+    mains.build(types.SimpleNamespace(**globals()))
     (ROOT / 'plan.html').write_text(plan_page(catalog, note_list, ncert), encoding='utf-8')
     (ROOT / 'index.html').write_text(home_page(catalog, note_list, live_months, updates, stats, hi_stats, ncert), encoding='utf-8')
     (ROOT / 'app.html').write_text(app_page(), encoding='utf-8')
@@ -934,7 +937,8 @@ PACKS = [
     ('gs', 'Subject tests and map tests', 'विषय टेस्ट और मानचित्र टेस्ट', ['other-questions', 'map-practice']),
     ('ca', 'Current affairs and CA live', 'करेंट अफेयर्स और CA लाइव', ['current-affairs-questions', 'ca-live']),
     ('pyq', 'Solved UPSC papers', 'हल किए UPSC प्रश्नपत्र', ['pyq-papers']),
-    ('mock', 'GS mocks and CSAT', 'GS मॉक और CSAT', ['mock-tests', 'csat-questions'])]
+    ('mock', 'GS mocks and CSAT', 'GS मॉक और CSAT', ['mock-tests', 'csat-questions']),
+    ('mains', 'Mains: papers, outlines and answer writing', 'मुख्य परीक्षा: प्रश्नपत्र, रूपरेखाएँ और उत्तर लेखन', ['mains'])]
 
 
 def write_offline():
@@ -1366,6 +1370,12 @@ def home_page(catalog, note_list, months, updates, stats, hi_stats, ncert=None):
     <div class="tl"><div class="tl-g">{bih('Dec 2024 to Dec 2026', 'दिसंबर 2024 से दिसंबर 2026')}</div>{ca_rows}</div>
     <div class="tl"><div class="tl-g"><a href="ca-live/index.html">{bih('Live sets: latest first', 'लाइव सेट: नवीनतम पहले')}</a></div>{live_rows}</div>
   </div>
+</section>
+
+<section class="sec" id="mains">
+  <h2>{bih('Mains: one answer a day', 'मुख्य परीक्षा: दिन में एक उत्तर')}</h2>
+  <p class="sub">{bi('Half an hour a day now saves weeks after Prelims. Real UPSC questions, a timer, and an outline to check your plan.', 'अभी दिन का आधा घंटा प्रारंभिक परीक्षा के बाद के कई सप्ताह बचाता है। UPSC के असली प्रश्न, घड़ी, और योजना जाँचने के लिए रूपरेखा।')}</p>
+  <p><a class="btn pri" href="mains/write.html">{bih("Write today's answer", 'आज का उत्तर लिखें')}</a> <a class="btn" href="mains/index.html">{bih('All of Mains', 'मुख्य परीक्षा का पूरा खंड')}</a></p>
 </section>
 
 <section class="sec" id="csat">

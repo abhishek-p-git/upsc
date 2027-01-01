@@ -1,0 +1,855 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>How to write Mains answers</title><meta name="description" content="The papers, what each question word wants, how to spend seven minutes, one weak answer made strong, and a plan from now to 20 August 2027"><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#2348C9"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}.filters button.on .hi-in{color:inherit;opacity:.85}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+/* drawings in the notes: data/figures/notes/*.svg */
+.nf{--c1:#257de0;--c2:#d9560f;--c3:#00897a;--c4:#a87400;--c5:#c2377c;--c6:#008a17;--c7:#6a4ce2;--c8:#d03434;--sea:#DCE9F3;--land:#FBF8F0;--edge:#A79F8C;--river:#3F82BE;margin:16px 0;padding:12px 12px 10px;border:1px solid var(--line);border-radius:14px;background:var(--card);max-width:600px}
+@media (prefers-color-scheme:dark){.nf{--c1:#5ba4f2;--c2:#f08a50;--c3:#2bbfae;--c4:#dca63a;--c5:#ec78a8;--c6:#4cc25c;--c7:#a89af3;--c8:#f07f80;--sea:#16222F;--land:#2C303A;--edge:#6B7285;--river:#6FAEE0}}
+.nf-s{overflow-x:auto}.nf svg{display:block;width:100%;height:auto;font-family:var(--ui);font-size:14px}
+.nf.wide{max-width:860px}.nf.wide svg{min-width:620px}
+.nf figcaption{font-family:var(--ui);font-size:.92rem;line-height:1.5;color:var(--muted);margin-top:8px}
+.nf text{fill:var(--ink);stroke:none}.nf .m{fill:var(--muted);font-size:12.5px}.nf .b{font-weight:700}.nf .s{font-size:12.5px}.nf .h{font-size:15px;font-weight:700}
+.nf .halo{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}.nf .hs{stroke:var(--sea)}.nf .hl{stroke:var(--land)}
+.nf .n,.nf .l,.nf .l2,.nf .dash,.nf .riv{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nf .l2{stroke:var(--line2)}.nf .dash{stroke:var(--muted);stroke-dasharray:5 5}.nf .riv{stroke:var(--river);stroke-width:2}
+.nf .paper{fill:var(--card)}.nf .sea{fill:var(--sea)}.nf .land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf .near{fill:var(--land);opacity:.55}
+.nf .ink{fill:var(--ink)}.nf .k{stroke-width:3}.nf .kk{stroke-width:7}
+.nf .c1{--c:var(--c1)}.nf .c2{--c:var(--c2)}.nf .c3{--c:var(--c3)}.nf .c4{--c:var(--c4)}.nf .c5{--c:var(--c5)}.nf .c6{--c:var(--c6)}.nf .c7{--c:var(--c7)}.nf .c8{--c:var(--c8)}.nf .c0{--c:var(--muted)}
+.nf .f{fill:var(--c)}.nf .t{fill:var(--c);fill-opacity:.2}.nf .tt{fill:var(--c);fill-opacity:.42}.nf .n{stroke:var(--c)}.nf .o{stroke:var(--c);stroke-width:1.6}
+.nf .num{fill:var(--card);font-weight:700;font-size:12.5px;text-anchor:middle}.nf .mid{text-anchor:middle}.nf .end{text-anchor:end}
+.nf-o{position:absolute;width:0;height:0}
+.nf-land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf-land path{vector-effect:non-scaling-stroke}.nf-near{fill:var(--land);opacity:.5}
+@media print{.nf{break-inside:avoid;max-width:520px}}
+@media (max-width:560px){.nf{padding:8px 6px;margin-left:-8px;margin-right:-8px}}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+/* backup and offline page */
+.ap .row{margin:10px 0}.ap .tr{grid-template-columns:minmax(0,1fr) auto}.ap .tr .row{margin:0;flex-wrap:nowrap}.ap .tr.ok b{color:var(--ok)}
+.ap .pgbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:520px}.ap .pgbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+.ap [hidden]{display:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vh:focus+*{outline:3px solid var(--brand)}
+.msgb{padding:10px 14px;border-radius:var(--rs);background:var(--brand2);max-width:76ch}.msgb.ok{background:var(--okbg)}.msgb.bad{background:var(--badbg)}
+body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
+.ap .tl+p{margin-top:10px}@media (max-width:520px){.ap .tr .row{flex-direction:column;align-items:stretch;gap:6px}.ap .tr .btn{padding:8px 12px}}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../mains/index.html" class=on aria-current=page><span class="l-en">Mains</span><span class="l-hi">मुख्य परीक्षा</span></a><a href="../practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../mains/index.html"><span class="l-en">Mains</span><span class="l-hi">मुख्य परीक्षा</span></a></div><h1><span class="l-en">How to write Mains answers</span><span class="l-hi sub">मुख्य परीक्षा के उत्तर कैसे लिखें</span></h1><p class="lede"><span class="l-en">The papers, what each question word wants, how to spend seven minutes, one weak answer made strong, and a plan from now to 20 August 2027</span><span class="l-hi sub">प्रश्नपत्र, हर निर्देश शब्द क्या चाहता है, सात मिनट कैसे बाँटें, एक कमज़ोर उत्तर को मज़बूत बनाना, और 20 अगस्त 2027 तक की योजना</span></p><div class="row noprint" style="margin-bottom:14px"><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">The papers and the marks</span><span class="l-hi">प्रश्नपत्र और अंक</span></a></li><li><a href="#s1"><span class="l-en">What the question word wants</span><span class="l-hi">निर्देश शब्द क्या चाहता है</span></a></li><li><a href="#s2"><span class="l-en">How to spend seven minutes</span><span class="l-hi">सात मिनट कैसे बाँटें</span></a></li><li><a href="#s3"><span class="l-en">The shape of an answer</span><span class="l-hi">उत्तर का ढाँचा</span></a></li><li><a href="#s4"><span class="l-en">One weak answer made strong</span><span class="l-hi">एक कमज़ोर उत्तर को मज़बूत बनाना</span></a></li><li><a href="#s5"><span class="l-en">Practice: from now to Prelims</span><span class="l-hi">अभ्यास: अभी से प्रारंभिक परीक्षा तक</span></a></li><li><a href="#s6"><span class="l-en">Practice: the 89 days after Prelims</span><span class="l-hi">अभ्यास: प्रारंभिक परीक्षा के बाद के 89 दिन</span></a></li><li><a href="#s7"><span class="l-en">Getting your answers checked</span><span class="l-hi">अपने उत्तर जँचवाना</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>The papers and the marks</h2>
+<p>The written examination has nine papers. Seven count for your rank and two you only have to pass. This is the scheme in UPSC's notification for 2026; read the 2027 notification when it comes out on 13 January 2027.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Paper</th>
+<th>Marks</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A: an Indian language</td>
+<td>300</td>
+<td>Only to pass: 25% needed</td>
+</tr>
+<tr>
+<td>B: English</td>
+<td>300</td>
+<td>Only to pass: 25% needed</td>
+</tr>
+<tr>
+<td>I: Essay</td>
+<td>250</td>
+<td>Two essays of 1,000 to 1,200 words</td>
+</tr>
+<tr>
+<td>II: General Studies I</td>
+<td>250</td>
+<td>Heritage, history, geography, society</td>
+</tr>
+<tr>
+<td>III: General Studies II</td>
+<td>250</td>
+<td>Constitution, governance, social justice, world affairs</td>
+</tr>
+<tr>
+<td>IV: General Studies III</td>
+<td>250</td>
+<td>Economy, technology, environment, security, disasters</td>
+</tr>
+<tr>
+<td>V: General Studies IV</td>
+<td>250</td>
+<td>Ethics, integrity and aptitude</td>
+</tr>
+<tr>
+<td>VI and VII: optional subject</td>
+<td>500</td>
+<td>One subject of your choice, two papers</td>
+</tr>
+<tr>
+<td><strong>Written total</strong></td>
+<td><strong>1,750</strong></td>
+<td>Counts for rank</td>
+</tr>
+<tr>
+<td>Personality test</td>
+<td>275</td>
+<td>After Mains</td>
+</tr>
+<tr>
+<td><strong>Grand total</strong></td>
+<td><strong>2,025</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Each paper lasts three hours.</li>
+<li>GS I, II and III have 20 questions: ten for 10 marks (150 words) and ten for 15 marks (250 words). All must be answered.</li>
+<li>GS IV has theory questions in Section A and case studies in Section B.</li>
+<li>If you fail Paper A or Paper B, the other papers are not even counted.</li>
+<li>Paper A is not compulsory for candidates from Arunachal Pradesh, Manipur, Meghalaya, Mizoram, Nagaland and Sikkim, and for some candidates with a hearing disability.</li>
+</ul>
+<div class="callout"><div class="ct">UPSC wants</div><p>The notification says the Mains papers test your grasp and depth, not only how much you remember. A short answer that fits the question beats a long one that tells everything you know.</p></div></div><div class="l-hi" lang="hi"><h2>प्रश्नपत्र और अंक</h2>
+<p>लिखित परीक्षा में नौ प्रश्नपत्र हैं। सात आपकी रैंक में गिने जाते हैं और दो में केवल पास होना है। यह UPSC की 2026 की अधिसूचना की योजना है; 2027 की अधिसूचना 13 जनवरी 2027 को आने पर उसे पढ़ें।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रश्नपत्र</th>
+<th>अंक</th>
+<th>क्या है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A: एक भारतीय भाषा</td>
+<td>300</td>
+<td>केवल पास होना है: 25% चाहिए</td>
+</tr>
+<tr>
+<td>B: अंग्रेज़ी</td>
+<td>300</td>
+<td>केवल पास होना है: 25% चाहिए</td>
+</tr>
+<tr>
+<td>I: निबंध</td>
+<td>250</td>
+<td>1,000 से 1,200 शब्दों के दो निबंध</td>
+</tr>
+<tr>
+<td>II: सामान्य अध्ययन I</td>
+<td>250</td>
+<td>विरासत, इतिहास, भूगोल, समाज</td>
+</tr>
+<tr>
+<td>III: सामान्य अध्ययन II</td>
+<td>250</td>
+<td>संविधान, शासन, सामाजिक न्याय, विश्व संबंध</td>
+</tr>
+<tr>
+<td>IV: सामान्य अध्ययन III</td>
+<td>250</td>
+<td>अर्थव्यवस्था, प्रौद्योगिकी, पर्यावरण, सुरक्षा, आपदा</td>
+</tr>
+<tr>
+<td>V: सामान्य अध्ययन IV</td>
+<td>250</td>
+<td>नीतिशास्त्र, सत्यनिष्ठा और अभिरुचि</td>
+</tr>
+<tr>
+<td>VI और VII: वैकल्पिक विषय</td>
+<td>500</td>
+<td>आपकी पसंद का एक विषय, दो प्रश्नपत्र</td>
+</tr>
+<tr>
+<td><strong>लिखित कुल</strong></td>
+<td><strong>1,750</strong></td>
+<td>रैंक में गिना जाता है</td>
+</tr>
+<tr>
+<td>व्यक्तित्व परीक्षण</td>
+<td>275</td>
+<td>मुख्य परीक्षा के बाद</td>
+</tr>
+<tr>
+<td><strong>कुल योग</strong></td>
+<td><strong>2,025</strong></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>हर प्रश्नपत्र तीन घंटे का है।</li>
+<li>GS I, II और III में 20 प्रश्न होते हैं: दस 10 अंक के (150 शब्द) और दस 15 अंक के (250 शब्द)। सभी करने होते हैं।</li>
+<li>GS IV में खंड A में सिद्धांत के प्रश्न और खंड B में केस स्टडी होती है।</li>
+<li>प्रश्नपत्र A या B में असफल होने पर बाकी प्रश्नपत्र गिने ही नहीं जाते।</li>
+<li>अरुणाचल प्रदेश, मणिपुर, मेघालय, मिज़ोरम, नागालैंड और सिक्किम के उम्मीदवारों तथा श्रवण बाधित कुछ उम्मीदवारों के लिए प्रश्नपत्र A अनिवार्य नहीं है।</li>
+</ul>
+<div class="callout"><div class="ct">UPSC क्या चाहता है</div><p>अधिसूचना कहती है कि मुख्य परीक्षा आपकी समझ और गहराई जाँचती है, केवल याद की हुई बातें नहीं। प्रश्न पर टिका छोटा उत्तर उस लंबे उत्तर से अच्छा है जो आपकी सारी जानकारी बता दे।</p></div></div></section><section class="pair" id="s1"><div class="l-en"><h2>What the question word wants</h2>
+<p>Many marks are lost by answering a different question from the one printed. Underline the last word first.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Word</th>
+<th>What to do</th>
+<th>Typical shape</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Describe, State, Mention</td>
+<td>Give the facts in order</td>
+<td>Points, no opinion</td>
+</tr>
+<tr>
+<td>Explain, Elucidate</td>
+<td>Make it clear, with reasons or examples</td>
+<td>What, why, example</td>
+</tr>
+<tr>
+<td>Discuss</td>
+<td>Show the main sides of the matter</td>
+<td>Two or three sides, then a balance</td>
+</tr>
+<tr>
+<td>Analyse</td>
+<td>Break it into parts and show how they connect</td>
+<td>Causes, parts, effects</td>
+</tr>
+<tr>
+<td>Examine</td>
+<td>Look for evidence for and against a claim</td>
+<td>For, against, verdict</td>
+</tr>
+<tr>
+<td>Critically examine, Critically evaluate</td>
+<td>The same, plus weaknesses and what is ignored</td>
+<td>Strengths, limits, judgement</td>
+</tr>
+<tr>
+<td>Comment</td>
+<td>Your view, with reasons</td>
+<td>Position, proof, caution</td>
+</tr>
+<tr>
+<td>Evaluate, Assess</td>
+<td>Measure how good or how large</td>
+<td>Gains, losses, final measure</td>
+</tr>
+<tr>
+<td>Compare</td>
+<td>Same points for both, side by side</td>
+<td>A table works best</td>
+</tr>
+<tr>
+<td>Suggest measures</td>
+<td>Steps that someone can really take</td>
+<td>Who, what, how</td>
+</tr>
+<tr>
+<td>Justify, Substantiate</td>
+<td>Prove what is stated</td>
+<td>Claim and evidence</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>If a question has two or three sentences, each one is a part with its own marks. Number the parts in the margin.</li>
+<li>A quotation in the question is a claim. Ask: is it fully true, partly true, or true only in some cases?</li>
+</ul></div><div class="l-hi" lang="hi"><h2>निर्देश शब्द क्या चाहता है</h2>
+<p>बहुत से अंक छपे हुए प्रश्न के बजाय किसी दूसरे प्रश्न का उत्तर लिखने से जाते हैं। सबसे पहले अंतिम शब्द रेखांकित करें।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>शब्द</th>
+<th>क्या करें</th>
+<th>सामान्य ढाँचा</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>वर्णन, उल्लेख कीजिए</td>
+<td>तथ्य क्रम से दें</td>
+<td>बिंदु, कोई मत नहीं</td>
+</tr>
+<tr>
+<td>समझाइए, स्पष्ट कीजिए</td>
+<td>कारण या उदाहरण से साफ करें</td>
+<td>क्या, क्यों, उदाहरण</td>
+</tr>
+<tr>
+<td>विवेचना, चर्चा कीजिए</td>
+<td>विषय के मुख्य पक्ष दिखाएँ</td>
+<td>दो-तीन पक्ष, फिर संतुलन</td>
+</tr>
+<tr>
+<td>विश्लेषण कीजिए</td>
+<td>भागों में बाँटें और उनका संबंध दिखाएँ</td>
+<td>कारण, भाग, प्रभाव</td>
+</tr>
+<tr>
+<td>परीक्षण कीजिए</td>
+<td>दावे के पक्ष और विपक्ष में प्रमाण देखें</td>
+<td>पक्ष, विपक्ष, निर्णय</td>
+</tr>
+<tr>
+<td>आलोचनात्मक परीक्षण, समालोचनात्मक मूल्यांकन</td>
+<td>वही, साथ में कमियाँ और जो छूट गया</td>
+<td>गुण, सीमाएँ, निर्णय</td>
+</tr>
+<tr>
+<td>टिप्पणी कीजिए</td>
+<td>कारण सहित आपका मत</td>
+<td>मत, प्रमाण, सावधानी</td>
+</tr>
+<tr>
+<td>मूल्यांकन, आकलन कीजिए</td>
+<td>कितना अच्छा या कितना बड़ा, यह नापें</td>
+<td>लाभ, हानि, अंतिम माप</td>
+</tr>
+<tr>
+<td>तुलना कीजिए</td>
+<td>दोनों के लिए समान आधार, साथ-साथ</td>
+<td>तालिका सबसे अच्छी</td>
+</tr>
+<tr>
+<td>उपाय सुझाइए</td>
+<td>ऐसे कदम जो कोई सचमुच उठा सके</td>
+<td>कौन, क्या, कैसे</td>
+</tr>
+<tr>
+<td>औचित्य, सिद्ध कीजिए</td>
+<td>कही बात को प्रमाणित करें</td>
+<td>दावा और प्रमाण</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>प्रश्न में दो या तीन वाक्य हों तो हर वाक्य अपने अंकों वाला एक भाग है। हाशिए में भागों को क्रमांक दें।</li>
+<li>प्रश्न में दिया उद्धरण एक दावा है। पूछें: यह पूरा सच है, आंशिक, या केवल कुछ स्थितियों में?</li>
+</ul></div></section><section class="pair" id="s2"><div class="l-en"><h2>How to spend seven minutes</h2>
+<p>Three hours for 20 questions gives about seven minutes for a 10-mark answer and eleven for a 15-mark answer.</p>
+<div class="flow"><span class="st">Read twice, mark the parts (30 seconds) -&gt; Plan six to eight key words in the margin (1 minute) -&gt; Write (5 minutes) -&gt; Underline two or three words, move on (30 seconds)</span></div>
+<ul>
+<li>Finish the paper. The first few marks of any answer come easily and the last ones are hard, so one more attempted answer usually brings more than polishing an old one.</li>
+<li>Do the questions you know well first, but keep every answer in its own fixed space in the booklet.</li>
+<li>If you are short of time at the end, write the last answers as points with headings, not as half a page of introduction.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>सात मिनट कैसे बाँटें</h2>
+<p>20 प्रश्नों के लिए तीन घंटे का अर्थ है 10 अंक के उत्तर के लिए लगभग सात मिनट और 15 अंक के लिए ग्यारह।</p>
+<div class="flow"><span class="st">दो बार पढ़ें, भाग चिह्नित करें (30 सेकंड) -&gt; हाशिए में छह से आठ मुख्य शब्दों की योजना (1 मिनट) -&gt; लिखें (5 मिनट) -&gt; दो-तीन शब्द रेखांकित करें, आगे बढ़ें (30 सेकंड)</span></div>
+<ul>
+<li>प्रश्नपत्र पूरा करें। किसी भी उत्तर के पहले कुछ अंक आसानी से मिलते हैं और अंतिम कठिन होते हैं, इसलिए पुराने उत्तर को चमकाने से एक और उत्तर लिखना प्रायः अधिक देता है।</li>
+<li>जो प्रश्न अच्छे आते हैं उन्हें पहले करें, पर हर उत्तर पुस्तिका में उसके तय स्थान पर ही लिखें।</li>
+<li>अंत में समय कम हो तो आधे पृष्ठ की भूमिका नहीं, शीर्षक सहित बिंदु लिखें।</li>
+</ul></div></section><section class="pair" id="s3"><div class="l-en"><h2>The shape of an answer</h2>
+<p><strong>Opening: two or three lines.</strong> Choose one:
+- a definition in your own words,
+- a fact or number that shows why the matter is important,
+- the background in one line (law, year, committee),
+- your direct answer, when the question asks "is it" or "do you think".</p>
+<p><strong>Body: one heading for each part of the question.</strong>
+- Put one idea in one point, in one or two lines.
+- After the idea, give proof: a place, an article, a judgment, a report, a scheme or a number.
+- Keep the strongest point first. Examiners read fast.</p>
+<p><strong>Ending: one or two lines.</strong> Say what follows from the body, or what should be done and by whom. Do not repeat the opening.</p>
+<div class="callout"><div class="ct">Small things that add marks</div><ul>
+<li>A map of India in five lines, a cross-section or a three-step flow chart replaces fifty words.</li>
+<li>A table whenever two things are compared.</li>
+<li>Names spelt correctly and dates only when you are sure. A wrong date costs more than no date.</li>
+<li>No abuse of any party or person, and no extreme words such as "always" and "completely failed".</li>
+</ul></div></div><div class="l-hi" lang="hi"><h2>उत्तर का ढाँचा</h2>
+<p><strong>शुरुआत: दो या तीन पंक्तियाँ।</strong> एक चुनें:
+- अपने शब्दों में परिभाषा,
+- एक तथ्य या संख्या जो विषय का महत्त्व दिखाए,
+- एक पंक्ति में पृष्ठभूमि (क़ानून, वर्ष, समिति),
+- सीधा उत्तर, जब प्रश्न "क्या यह है" या "क्या आप सोचते हैं" पूछे।</p>
+<p><strong>मुख्य भाग: प्रश्न के हर हिस्से का एक शीर्षक।</strong>
+- एक बिंदु में एक विचार, एक या दो पंक्तियों में।
+- विचार के बाद प्रमाण दें: स्थान, अनुच्छेद, निर्णय, रिपोर्ट, योजना या संख्या।
+- सबसे मज़बूत बिंदु पहले रखें। परीक्षक तेज़ी से पढ़ते हैं।</p>
+<p><strong>अंत: एक या दो पंक्तियाँ।</strong> बताएँ कि मुख्य भाग से क्या निकला, या क्या किया जाए और कौन करे। शुरुआत को न दोहराएँ।</p>
+<div class="callout"><div class="ct">छोटी बातें जो अंक बढ़ाती हैं</div><ul>
+<li>पाँच रेखाओं में भारत का मानचित्र, अनुप्रस्थ चित्र या तीन चरणों का प्रवाह चित्र पचास शब्द बचाता है।</li>
+<li>जब भी दो चीज़ों की तुलना हो, तालिका।</li>
+<li>नाम सही लिखें और तिथि तभी दें जब पक्की हो। गलत तिथि न होने से अधिक हानि करती है।</li>
+<li>किसी दल या व्यक्ति की निंदा नहीं, और "हमेशा" या "पूरी तरह विफल" जैसे अतिवादी शब्द नहीं।</li>
+</ul></div></div></section><section class="pair" id="s4"><div class="l-en"><h2>One weak answer made strong</h2>
+<p><strong>Question (GS I, 2026, 10 marks):</strong> Do you think digital technology promotes social empowerment? Explain with examples.</p>
+<p><strong>Weak opening:</strong> "In today's modern world, digital technology is very important. It is used everywhere in our daily life. The Government of India has started Digital India."</p>
+<p><strong>What is wrong:</strong> It could open any answer on any technology. It does not say yes or no, and "empowerment" is never explained.</p>
+<p><strong>Better opening:</strong> "Empowerment means more choice and more voice. Digital tools cut distance, cost and middlemen, so they can give both, but only to those who are connected."</p>
+<p><strong>Weak point:</strong> "It helps women and poor people in many ways."</p>
+<p><strong>Better point:</strong> "Money: a pension or wage paid straight into a woman's own account is hers to use; no middleman takes a share."</p>
+<p><strong>Weak ending:</strong> "Thus digital technology has both advantages and disadvantages."</p>
+<p><strong>Better ending:</strong> "Technology multiplies what already exists. With devices, skills, local languages and a human helper beside the machine it empowers; without them it widens old gaps."</p>
+<p>The better version is not longer. It says something in every line.</p></div><div class="l-hi" lang="hi"><h2>एक कमज़ोर उत्तर को मज़बूत बनाना</h2>
+<p><strong>प्रश्न (GS I, 2026, 10 अंक):</strong> क्या आप ऐसा सोचते हैं कि अंकीय (डिजिटल) तकनीकी सामाजिक सशक्तता को बढ़ावा देती है? उदाहरणों के साथ समझाइए।</p>
+<p><strong>कमज़ोर शुरुआत:</strong> "आज के आधुनिक युग में डिजिटल तकनीक बहुत महत्वपूर्ण है। इसका उपयोग हमारे दैनिक जीवन में हर जगह होता है। भारत सरकार ने डिजिटल इंडिया शुरू किया है।"</p>
+<p><strong>क्या गलत है:</strong> यह किसी भी तकनीक के किसी भी उत्तर की शुरुआत हो सकती है। इसमें हाँ या नहीं नहीं है, और "सशक्तता" का अर्थ कहीं नहीं बताया।</p>
+<p><strong>बेहतर शुरुआत:</strong> "सशक्तीकरण का अर्थ है अधिक विकल्प और अधिक आवाज़। डिजिटल साधन दूरी, ख़र्च और बिचौलिये घटाते हैं, इसलिए दोनों दे सकते हैं, पर केवल जुड़े हुए लोगों को।"</p>
+<p><strong>कमज़ोर बिंदु:</strong> "यह महिलाओं और ग़रीबों की कई प्रकार से सहायता करता है।"</p>
+<p><strong>बेहतर बिंदु:</strong> "धन: जो पेंशन या मज़दूरी सीधे महिला के अपने खाते में आती है, उसका उपयोग वही तय करती है; कोई बिचौलिया हिस्सा नहीं लेता।"</p>
+<p><strong>कमज़ोर अंत:</strong> "इस प्रकार डिजिटल तकनीक के लाभ और हानि दोनों हैं।"</p>
+<p><strong>बेहतर अंत:</strong> "तकनीक पहले से मौजूद स्थिति को बढ़ा देती है। उपकरण, कौशल, स्थानीय भाषा और मशीन के साथ एक मानव सहायक हो तो वह सशक्त करती है; इनके बिना पुरानी खाई चौड़ी होती है।"</p>
+<p>बेहतर रूप लंबा नहीं है। वह हर पंक्ति में कुछ कहता है।</p></div></section><section class="pair" id="s5"><div class="l-en"><h2>Practice: from now to Prelims</h2>
+<p>Prelims on 23 May 2027 comes first. Until then Mains practice should take about half an hour a day.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Time</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>January and February</td>
+<td>One answer a day from <a href="write.html">Write today's answer</a>. Do not worry about speed in the first two weeks</td>
+</tr>
+<tr>
+<td>One Sunday in two</td>
+<td>Plan one essay: 20 minutes, only headings and examples</td>
+</tr>
+<tr>
+<td>March</td>
+<td>One answer a day, now inside the time limit</td>
+</tr>
+<tr>
+<td>April and May</td>
+<td>Stop Mains writing about six weeks before Prelims, and give the time to revision and mocks</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Writing helps Prelims too: you cannot explain what you only half remember.</li>
+<li>Choose your optional subject before March. Look at its syllabus, last years' papers, and how much you enjoy reading it.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अभ्यास: अभी से प्रारंभिक परीक्षा तक</h2>
+<p>23 मई 2027 की प्रारंभिक परीक्षा पहले है। तब तक मुख्य परीक्षा के अभ्यास में दिन का लगभग आधा घंटा लगे।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>समय</th>
+<th>क्या करें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>जनवरी और फरवरी</td>
+<td><a href="write.html">आज का उत्तर लिखें</a> से दिन में एक उत्तर। पहले दो सप्ताह गति की चिंता न करें</td>
+</tr>
+<tr>
+<td>हर दूसरे रविवार</td>
+<td>एक निबंध की योजना: 20 मिनट, केवल शीर्षक और उदाहरण</td>
+</tr>
+<tr>
+<td>मार्च</td>
+<td>दिन में एक उत्तर, अब समय सीमा के भीतर</td>
+</tr>
+<tr>
+<td>अप्रैल और मई</td>
+<td>प्रारंभिक परीक्षा से लगभग छह सप्ताह पहले मुख्य परीक्षा का लेखन रोकें, और समय दोहराव और मॉक को दें</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>लिखना प्रारंभिक परीक्षा में भी सहायक है: जो आधा याद हो उसे आप समझा नहीं सकते।</li>
+<li>मार्च से पहले वैकल्पिक विषय चुनें। उसका पाठ्यक्रम, पिछले वर्षों के प्रश्नपत्र, और उसे पढ़ने में आपकी रुचि देखें।</li>
+</ul></div></section><section class="pair" id="s6"><div class="l-en"><h2>Practice: the 89 days after Prelims</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Days</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 to 5</td>
+<td>Rest, check your Prelims marks with the key, and start if you have a fair chance</td>
+</tr>
+<tr>
+<td>6 to 45</td>
+<td>Optional subject in the morning, one GS paper a week in the afternoon, three answers a day, Ethics notes</td>
+</tr>
+<tr>
+<td>46 to 75</td>
+<td>A full three-hour paper every second day; one essay a week; correct mistakes the same evening</td>
+</tr>
+<tr>
+<td>76 to 89</td>
+<td>Revise your own short notes, data, maps and quotations. Write one answer a day to keep the hand moving</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Write by hand. Ten answers in three hours tires a hand that has only typed.</li>
+<li>Keep one page for each syllabus line with six things: meaning, data, law or judgment, committee, example, way forward.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अभ्यास: प्रारंभिक परीक्षा के बाद के 89 दिन</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>दिन</th>
+<th>क्या करें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 से 5</td>
+<td>आराम, कुंजी से अपने अंक जाँचें, और उचित संभावना हो तो शुरू करें</td>
+</tr>
+<tr>
+<td>6 से 45</td>
+<td>सुबह वैकल्पिक विषय, दोपहर में सप्ताह में एक GS प्रश्नपत्र, दिन में तीन उत्तर, नीतिशास्त्र के नोट्स</td>
+</tr>
+<tr>
+<td>46 से 75</td>
+<td>हर दूसरे दिन तीन घंटे का पूरा प्रश्नपत्र; सप्ताह में एक निबंध; गलतियाँ उसी शाम सुधारें</td>
+</tr>
+<tr>
+<td>76 से 89</td>
+<td>अपने छोटे नोट्स, आँकड़े, मानचित्र और उद्धरण दोहराएँ। हाथ चलता रखने के लिए दिन में एक उत्तर लिखें</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>हाथ से लिखें। जिस हाथ ने केवल टाइप किया हो, वह तीन घंटे में थक जाता है।</li>
+<li>पाठ्यक्रम की हर पंक्ति के लिए एक पृष्ठ रखें जिसमें छह बातें हों: अर्थ, आँकड़े, क़ानून या निर्णय, समिति, उदाहरण, आगे का रास्ता।</li>
+</ul></div></section><section class="pair" id="s7"><div class="l-en"><h2>Getting your answers checked</h2>
+<ol>
+<li>Open <a href="write.html">Write today's answer</a> and write it on the page or on paper.</li>
+<li>Use the nine-point list under the box to check it yourself.</li>
+<li>Press <strong>Copy for feedback</strong> and paste it into your chat with Claude, or send a photo of your handwritten page. Ask what is missing, what is wrong and how many marks it may get.</li>
+<li>Only then open the outline. If you read it first, you will only copy it.</li>
+</ol>
+<ul>
+<li>The outlines on this site are our own. UPSC does not publish model answers, so treat them as one good plan among several.</li>
+<li>Marks given by a person or by Claude are estimates. What helps is the list of things missing, not the number.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अपने उत्तर जँचवाना</h2>
+<ol>
+<li><a href="write.html">आज का उत्तर लिखें</a> खोलें और पृष्ठ पर या काग़ज़ पर लिखें।</li>
+<li>बॉक्स के नीचे की नौ बिंदुओं वाली सूची से स्वयं जाँचें।</li>
+<li><strong>राय लेने के लिए कॉपी करें</strong> दबाएँ और Claude की चैट में चिपकाएँ, या हाथ से लिखे पृष्ठ का फ़ोटो भेजें। पूछें कि क्या छूटा, क्या गलत है और कितने अंक मिल सकते हैं।</li>
+<li>उसके बाद ही रूपरेखा खोलें। पहले पढ़ लेंगे तो केवल नकल होगी।</li>
+</ol>
+<ul>
+<li>इस साइट की रूपरेखाएँ हमारी अपनी हैं। UPSC आदर्श उत्तर प्रकाशित नहीं करता, इसलिए इन्हें कई अच्छी योजनाओं में से एक मानें।</li>
+<li>कोई व्यक्ति या Claude जो अंक दे, वह अनुमान है। काम की चीज़ छूटी बातों की सूची है, संख्या नहीं।</li>
+</ul></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="../app.html">Back them up, or use the site without internet</a>.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="../app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script></body></html>

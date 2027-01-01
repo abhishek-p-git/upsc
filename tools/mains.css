@@ -1,0 +1,45 @@
+/* Mains section: papers, topics, answer writing */
+.mains .mq{margin:14px 0}
+.mq-h{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.mq-h>b{font-size:1.1rem;color:var(--brand)}
+.mq-t{font-size:.85rem;color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line2)}
+.mq-t:hover{color:var(--brand)}
+.mq-q{font-family:var(--read);font-size:1.06rem;line-height:1.6}
+.mq-q p{margin:0 0 8px}
+.mq-q .l-hi{color:var(--muted)}
+body.lang-hi .mq-q .l-hi{color:var(--ink)}
+.mq details,.mw details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.mq summary,.mw summary,.mt summary{cursor:pointer;font-weight:600}
+.mo{margin-top:8px;line-height:1.55}
+body.lang-both .mo>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .mo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+@media (max-width:860px){body.lang-both .mo{grid-template-columns:minmax(0,1fr)}body.lang-both .mo>.l-hi{border-top:1px solid var(--line);padding-top:8px}}
+.mo h4{margin:12px 0 4px;font-size:1rem}
+.mo ul{margin:4px 0 8px;padding-left:20px}.mo li{margin:4px 0}
+.mo p{margin:6px 0}
+.mo-a{background:var(--brand2);border-radius:var(--rs);padding:8px 12px}
+.mo-v{background:var(--hlbg);border-radius:var(--rs);padding:8px 12px}
+.mo table{font-size:.93rem}
+.mt{margin:8px 0;padding:12px 16px}
+.mt summary{display:flex;gap:10px;justify-content:space-between;align-items:center}
+.mt summary .tag{white-space:nowrap}
+.mt .see a{display:inline-block;margin:2px 12px 2px 0}
+.mt-q{padding-left:22px}.mt-q li{margin:8px 0}.mt-q .yl{font-weight:600;text-decoration:none;white-space:nowrap}
+.yrs{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}
+.yr{width:30px;text-align:center;font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 0}
+.yr i{display:block;font-style:normal;font-weight:700;min-height:1.1em;font-size:.85rem}
+.yr.on{background:var(--brand2);color:var(--brand);border-color:var(--brand)}
+/* light Hindi text on the blue tile, and room for the fixed header when a link jumps to a question */
+body.lang-both .mains .tile.go .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .mains .tile.go .l-hi.sub{color:#1C2747}}
+.mains .mq,.mains .mt,.mains .sec{scroll-margin-top:96px}
+/* answer writing */
+.mw-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}
+.mw select{max-width:100%;padding:8px 10px;border:1px solid var(--line2);border-radius:var(--rs);background:var(--card);color:var(--ink);font:inherit}
+.mw-clock{font-variant-numeric:tabular-nums;font-size:1.5rem;font-weight:700}
+.mw-clock.over{color:var(--bad)}
+.mw textarea{width:100%;min-height:300px;padding:14px;border:1px solid var(--line2);border-radius:var(--rs);background:var(--card);color:var(--ink);font:1.02rem/1.7 var(--read);resize:vertical}
+.mw-wc{font-weight:600}.mw-wc.over{color:var(--bad)}
+.mw-ck{list-style:none;padding:0;margin:8px 0}.mw-ck label{display:flex;gap:10px;align-items:flex-start;padding:5px 0;cursor:pointer}.mw-ck input{margin-top:5px}
+.mw h2{font-size:1.1rem;margin:18px 0 6px}
+@media print{.mq{break-inside:avoid-page;border-bottom:1px solid #999!important;border-radius:0!important}}

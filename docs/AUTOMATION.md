@@ -73,7 +73,7 @@ The detailed chapters in `data/detail/` are a second place where the same facts 
 
 **Goal:** dated facts in the bank and the notes stay correct up to exam day.
 
-1. Collect candidate facts from `data/current-affairs/`, `data/ca-live/`, `data/other/`, `data/csat/`, `data/mock/` (the full GS mocks), `data/notes/`, `data/detail/` (the detailed chapters) `data/atlas/` (the facts on the map page) and `data/schemes/schemes.txt` (the government schemes page; a scheme that is new, renamed, extended or has a new amount goes there too, in the lines `gives` and `new`): office-holders (President, Vice-President, Prime Minister, Chief Justice, Chief Election Commissioner, RBI Governor, CAG, chairs of commissions, heads of UN and international bodies), policy rates and current figures (repo rate, inflation, GDP estimates, forex reserves), counts that grow (Ramsar sites, tiger reserves, UNESCO World Heritage Sites, biosphere reserves, GI tags, states with something), rankings and index positions, "current/latest/recently/at present/as of" statements, and scheme targets with deadlines.
+1. Collect candidate facts from `data/current-affairs/`, `data/ca-live/`, `data/other/`, `data/csat/`, `data/mock/` (the full GS mocks), `data/notes/`, `data/detail/` (the detailed chapters) `data/atlas/` (the facts on the map page) and `data/schemes/schemes.txt` (the government schemes page; a scheme that is new, renamed, extended or has a new amount goes there too, in the lines `gives` and `new`) and `data/mains/` (the answer outlines of the Mains papers): office-holders (President, Vice-President, Prime Minister, Chief Justice, Chief Election Commissioner, RBI Governor, CAG, chairs of commissions, heads of UN and international bodies), policy rates and current figures (repo rate, inflation, GDP estimates, forex reserves), counts that grow (Ramsar sites, tiger reserves, UNESCO World Heritage Sites, biosphere reserves, GI tags, states with something), rankings and index positions, "current/latest/recently/at present/as of" statements, and scheme targets with deadlines.
    Useful search: `grep -rniE "current|at present|latest|recently|as of|governor|chief justice|election commissioner|repo rate|ramsar|tiger reserve|world heritage|ranked|index" data/`
 2. Every week, check all office-holders and policy rates, plus about a quarter of the other candidates (rotate so the whole set is covered every four weeks; note in the log which slice you checked).
 3. Verify against official sources first. If a fact has changed:
@@ -102,3 +102,12 @@ The book list and reading order live in `data/ncert/plan.json`. A book appears o
    - End each chapter with a ```` ```box Prelims angle ```` block (what UPSC asks, common traps) and, where facts have changed since the book was printed, a ```` ```box Updates since the book ```` block. Verify every update with a web search.
 4. Write `data/ncert/<book-id>.hi.md` with the **same number of `## ` sections in the same order** ("## अध्याय N: …"), same tables and boxes, translated faithfully (the build fails if section counts differ).
 5. `python3 tools/build.py`, smoke-test `ncert/index.html` and the new page, log the book in `data/pages/updates.md`, commit "NCERT notes: Class N <book title>" and push.
+
+## 4. Mains papers and outlines
+
+`data/mains/topics.txt` holds the papers and UPSC's syllabus lines; `data/mains/<paper>-<year>.txt` and `.hi.txt` hold one real paper each; `data/mains/*.md` with `.hi.md` are pages such as the writing guide. The line formats are described at the top of `tools/mains.py`.
+
+1. The question text is UPSC's own, word for word, in both languages, from the PDF on upsc.gov.in. The PDFs are scans: read the page image wherever the recognised text looks wrong.
+2. An outline (`A`, `I`, `*`, `-`, `C`, `V`) is our own work. Keep a 10-mark outline near 200 words and a 15-mark one near 280. Name places, laws and judgments; check every date and figure as in section 2.
+3. The Hindi file has the same questions in the same order and the same number of headings, points and table rows; the build stops if it does not.
+4. Topics in the `N:` line come from `topics.txt`; the first one is the main topic.

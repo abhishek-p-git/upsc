@@ -119,7 +119,7 @@
   function sum(d) {
     var t = Object.keys(d).filter(function (k) { return k.indexOf('upsc-hist:') === 0; }).length;
     return [['Tests taken', 'दिए गए टेस्ट', t], ['Mistakes to revise', 'दोहराने वाली गलतियाँ', size(d['upsc-wrong'])], ['Bookmarks', 'बुकमार्क', size(d['upsc-bm'])],
-      ['Flashcards started', 'शुरू किए गए फ़्लैशकार्ड', size(d['upsc-cards'])], ['Chapters read', 'पढ़े गए अध्याय', size(d['upsc-read'])]];
+      ['Flashcards started', 'शुरू किए गए फ़्लैशकार्ड', size(d['upsc-cards'])], ['Chapters read', 'पढ़े गए अध्याय', size(d['upsc-read'])], ['Mains answers', 'मुख्य परीक्षा के उत्तर', size(d['upsc-mains'])]];
   }
   function now() {
     var s = sum(snap()), t = +localStorage.getItem(KEEP);
