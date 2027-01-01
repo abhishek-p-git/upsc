@@ -1,6 +1,6 @@
 {
- "total": 9158,
- "hindi": 9158,
+ "total": 9258,
+ "hindi": 9258,
  "folders": [
   {
    "folder": "other-questions",
@@ -7701,6 +7701,115 @@
       ]
      ],
      "file": "mock-tests/mock-20.html"
+    },
+    {
+     "id": "mock-21",
+     "title": "GS Mock 21: full-length paper, exam level",
+     "title_hi": "GS मॉक 21: पूर्ण-लंबाई प्रश्नपत्र, परीक्षा का स्तर",
+     "desc": "100 new questions in 2 hours, written at the level of the real paper. Many come from topics that were missing so far: plea bargaining, election petitions, consent for the CBI, hawala and gold hallmarks, rabies and anthrax, space debris, the Eastern Gangas, tidal bores, debt-for-nature swaps and disputed places of the world.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, असली प्रश्नपत्र के स्तर पर। कई प्रश्न ऐसे विषयों से हैं जो अब तक छूटे थे: प्ली बार्गेनिंग, चुनाव याचिका, CBI के लिए राज्य की सहमति, हवाला और सोने की हॉलमार्किंग, रेबीज़ और एंथ्रेक्स, अंतरिक्ष मलबा, पूर्वी गंग, ज्वारीय भित्ति, प्रकृति के बदले क़र्ज़ माफ़ी और दुनिया के विवादित स्थान।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "World bodies",
+       7
+      ],
+      [
+       "Germs and medicines",
+       7
+      ],
+      [
+       "Trade and business",
+       6
+      ],
+      [
+       "Space, atoms and materials",
+       6
+      ],
+      [
+       "Disputed and distant places",
+       6
+      ],
+      [
+       "Courts and crime",
+       5
+      ],
+      [
+       "Revolts and reform",
+       5
+      ],
+      [
+       "Work and welfare",
+       5
+      ],
+      [
+       "Parliament and high offices",
+       4
+      ],
+      [
+       "Waste and harm",
+       4
+      ],
+      [
+       "Kingdoms of the north and the east",
+       4
+      ],
+      [
+       "Faith, dance and stage",
+       4
+      ],
+      [
+       "Work of the hands",
+       4
+      ],
+      [
+       "Payments and prices",
+       4
+      ],
+      [
+       "Earth and sky",
+       4
+      ],
+      [
+       "Law, money and forests",
+       3
+      ],
+      [
+       "Crops and soils of India",
+       3
+      ],
+      [
+       "Air and water",
+       3
+      ],
+      [
+       "States, districts and Union Territories",
+       3
+      ],
+      [
+       "The last years of British rule and Goa",
+       3
+      ],
+      [
+       "Forces and threats",
+       3
+      ],
+      [
+       "Roads, oil and medicine",
+       3
+      ],
+      [
+       "Water and land",
+       3
+      ],
+      [
+       "Women and the law",
+       1
+      ]
+     ],
+     "file": "mock-tests/mock-21.html"
     }
    ],
    "months": []
