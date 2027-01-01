@@ -1,0 +1,505 @@
+# id: mains-2026-gs3
+# year: 2026
+# paper: gs3
+# src: https://www.upsc.gov.in/uploads/2026/09/QP-CSM-26-010926-GENERAL-STUDIES-PAPER-III-1.pdf
+
+N: 1 | 10 | gs3-eco,gs3-sci
+Q: What do you mean by Digital Rupee ? In this context, explain the working and progress of India’s Central Bank Digital Currency (CBDC).
+A: Three parts: meaning, working, progress. Show early how it differs from UPI, because that is the common mistake.
+I: The digital rupee (e₹) is the rupee in digital form, issued by the RBI and owed by the RBI, just like a banknote. The Finance Act, 2022 widened the meaning of “bank note” in the RBI Act, 1934 to include it.
+* How it differs from UPI
+| UPI | Digital rupee |
+| Moves money between bank accounts | Is the money itself |
+| A claim on a commercial bank | A claim on the RBI |
+| The bank settles in the background | Final as soon as it changes hands |
+* Working
+- Two levels: the RBI creates it, banks give it out through wallets.
+- Retail (e₹-R) works as tokens in the same values as notes and coins. It earns no interest, so that deposits do not leave banks.
+- Wholesale (e₹-W) is for settlement between financial institutions.
+- It can pay at UPI QR codes, and it can be programmed for one purpose, such as a food subsidy.
+* Progress
+- Pilots began in November 2022 (wholesale) and December 2022 (retail).
+- By July 2026: about 1.2 crore users and 17.5 crore transactions. Food subsidy pilots ran in Gujarat, Puducherry and Chandigarh.
+- But the value in circulation fell from ₹1,016.5 crore to ₹771.7 crore in the year to March 2026. UPI already meets most daily needs.
+- Open worries: privacy, cyber risk, use without internet.
+C: The digital rupee will grow where UPI is weak: targeted benefits, payments across borders and places without network. It should add to cash, not replace it.
+V: Two-level flow: RBI → banks → people and shops.
+
+N: 2 | 10 | gs3-incl
+Q: Examine the view that financial inclusion is an integral part of social and economic inclusion in a country like India. Also throw light on the usefulness of the R.B.I.’s Financial Inclusion Index.
+A: “Examine the view”: show the link, then its limit. Keep a separate part for the Index: what it measures, its use and its gaps.
+I: Financial inclusion means that everyone can get and use savings, payments, credit, insurance and pension at a fair cost. For a poor family it is the door to other rights.
+* Link with economic inclusion
+- Savings and small loans (MUDRA, self-help groups, Kisan Credit Card) free people from the moneylender.
+- Insurance and pension stop one illness or death from pushing a family back into poverty.
+* Link with social inclusion
+- Direct transfers to a woman’s own account raise her say at home.
+- Street vendors under PM SVANidhi gain a credit history, and with it an identity in the market.
+* But it is not enough alone
+- An account does not mean use: many lie idle, and women and the old need help to operate them.
+- Without education, health and work, credit can turn into debt. Digital fraud hits new users hardest.
+* The RBI’s Index
+- One number from 0 to 100, yearly since 2021: access 35%, usage 45%, quality 20%.
+- It rose from 43.4 (March 2017) to 70.0 (March 2026), mainly through more usage.
+- Uses: it shows the trend, moves attention from opening accounts to using them, and covers banking, investment, insurance, post and pension.
+- Gaps: a national average hides differences by State, gender and caste.
+C: Inclusion is complete when a person uses finance with confidence. The Index would guide policy better if it were also published by State and by gender.
+V: Triangle: access, usage, quality, with their weights.
+
+N: 3 | 10 | gs3-crops,gs3-food
+Q: Describe the various Technology Missions initiated in Indian agriculture and examine their role in food security.
+A: Describe in order of time, then judge with the four sides of food security: availability, access, nutrition, stability.
+I: A technology mission joins seed, science, credit, purchase and processing behind one goal with a deadline. The model began with oilseeds in 1986.
+* The missions
+- Oilseeds (1986), later widened to pulses, oil palm and maize: the “Yellow Revolution”.
+- Cotton (2000), horticulture for the North-East (2001) and jute (2006).
+- National Mission on Agricultural Extension and Technology (2014): extension, seeds, machines, plant protection.
+- Edible oils: oil palm (2021) and oilseeds (2024).
+- Digital Agriculture Mission (2024): AgriStack farmer and crop records, and a decision support system.
+- Pulses mission (2025): 350 lakh tonnes by 2030–31.
+* Role in food security
+- Availability: foodgrain output reached a record 378.5 million tonnes in 2025–26, and oilseed output doubled in the first decade of the first mission.
+- Nutrition: pulses, oils and fruit add what cereals lack.
+- Access: new crops and machines raise farm income.
+- Stability: weather advice and better seeds reduce risk.
+* Limits
+- Gains fade when price support is weak: cheap imports after the mid-1990s undid much of the oilseed gain, and India still imports more than half its edible oil.
+- Small farmers and dry areas benefit late.
+- Oil palm needs much water and care in the forests of the North-East.
+C: Technology raised output when an assured market stood behind it. The new missions need the same: seed, purchase and processing together.
+V: Timeline: 1986, 2000, 2014, 2021, 2024, 2025.
+
+N: 4 | 10 | gs3-crops,gs3-food
+Q: Explain the factors responsible for inefficiency of agri-produce marketing. How e-commerce helps to reduce inefficiency of agri-produce marketing ? Explain.
+A: Match the two halves: for each cause of inefficiency, show what e-commerce changes. End with what it cannot do.
+I: An efficient market gives the farmer a fair share and the buyer a fair price. In India the farmer got only about one-third of what buyers paid for tomatoes, onions and potatoes, as RBI research papers found in 2024.
+* Why marketing is inefficient
+- Small lots: about 86% of holdings are below two hectares, so each farmer sells little and has no bargaining power.
+- Many middlemen, each adding a charge; the commission agent is often also the moneylender.
+- Few regulated markets, far from villages, with licences that keep new buyers out.
+- Poor storage, grading and roads; perishable crops must be sold the same day.
+- Little price information.
+* How e-commerce helps
+- More buyers: e-NAM links 1,656 markets (March 2026), so bids come from outside the district.
+- Shorter chain: farmer producer organisations sell directly through ONDC, GeM and private apps.
+- Open prices and payment straight into the bank account.
+- Grading and testing build trust in goods not seen.
+- Orders in advance cut waste.
+* What it cannot do alone
+- It needs quality testing, cold storage, transport and a way to settle disputes.
+- Much trading on e-NAM is still inside one market.
+- Small farmers need phones, skill and an organisation; large platforms can become new middlemen.
+C: E-commerce brings the buyer closer, but the crop still travels by road. Digital markets, producer groups and storage must grow together.
+V: Two chains side by side: five hands, and two hands.
+
+N: 5 | 10 | gs3-food,gs3-sci
+Q: Explain by giving two examples, how biotechnology has helped the Indian farmers in processing their perishable crops.
+A: Exactly two examples, each explained: problem, method, gain. The word is “processing”, so do not write about Bt cotton or yields.
+I: Fruits and vegetables spoil within days, and farmers often sell at a loss. Biotechnology uses living cells or their products, such as enzymes and microbes, to turn such crops into goods that last.
+* Example 1: enzymes for juice and pulp
+- Problem: pulpy fruits like mango, guava, apple and litchi give thick, cloudy juice, and much is lost in pressing.
+- Method: enzymes such as pectinase and cellulase, made by microbes, break the cell walls.
+- Gain: more juice, clear and stable, with less heat and waste. Processing units buy surplus and lower-grade fruit that the fresh market rejects.
+* Example 2: fermentation with selected cultures
+- Problem: a glut of cabbage, carrot, cucumber, grape or cane juice brings prices down.
+- Method: chosen strains of lactic acid bacteria or yeast turn sugar into acid or alcohol, which stops harmful microbes.
+- Gain: pickles, vinegar, wine and probiotic drinks that keep for months without a cold chain. Self-help groups can run small units.
+* More in one line
+- Natural edible coatings, and compost or biogas from peels, are the next steps.
+* Limits
+- Enzymes and cultures cost money and need training, clean water and testing.
+- Most farmers sell raw crops; the gain reaches them only through producer groups or contracts. PMFME and Operation Greens can connect them.
+C: Biotechnology turns a crop that dies in days into a product that earns for months. The farmer gains when the unit is near the field and partly owned by farmers.
+V: Flow: surplus fruit → enzyme → juice → peel to biogas.
+
+N: 6 | 10 | gs3-sci,gs3-infra
+Q: Distinguish between a Fast Breeder Reactor (FBR) and a thermal nuclear reactor. In the context of first indigenously developed prototype FBR at Kalpakkam, explain the term ‘criticality’. What are its implications for clean energy future of our country ?
+A: Three parts: a table for the difference, a short definition with Kalpakkam, and then the implications, with caution.
+I: The 500 MWe Prototype Fast Breeder Reactor at Kalpakkam, Tamil Nadu, built by BHAVINI, reached first criticality on 6 April 2026. India thus entered the second stage of its nuclear programme.
+* Difference
+| Thermal reactor | Fast breeder reactor |
+| Slow neutrons | Fast neutrons |
+| Needs a moderator (heavy water, graphite, water) | No moderator |
+| Uranium, natural or slightly enriched | Mixed oxide of uranium and plutonium |
+| Coolant usually water | Coolant is liquid sodium |
+| Uses more fissile fuel than it makes | Can make more fissile fuel than it uses |
+* Criticality
+- Each fission causes, on average, exactly one more fission. The chain reaction then keeps itself going at a steady rate.
+- It is a normal working state, not an accident. Below it the reaction dies out; above it power rises.
+- First criticality is at very low power. Tests, connection to the grid and full power come later.
+* Implications
+- Stretches India’s small uranium stock: U-238 becomes plutonium.
+- Opens stage three: thorium, of which India has large reserves, can be turned into U-233.
+- Steady low-carbon power beside solar and wind; supports the goal of 100 GW nuclear by 2047.
+- Less long-lived waste through a closed fuel cycle.
+* Caution
+- Sodium burns in air and reacts with water; the project came about 15 years late and costs rose; fuel reprocessing must expand.
+C: Kalpakkam proves the technology. Its value will be seen when it runs safely at full power and is repeated at lower cost.
+V: The three stages in three boxes.
+
+N: 7 | 10 | gs3-disaster,gs3-infra,gs3-env
+Q: Discuss how the contradiction between ‘rapid infrastructure development’ and ‘disaster-risk reduction’ in ecologically-sensitive areas of India can be managed, with suitable examples.
+A: Accept that both are needed. Show the conflict briefly with examples, then give most space to “how it can be managed”.
+I: Roads, dams and tunnels bring jobs, services and security to the Himalaya, the Western Ghats, coasts and islands. Built in haste, they can create the very disaster that later destroys them.
+* Where the two clash
+- Himalaya: slope cutting for roads, land sinking at Joshimath (2023), the Silkyara tunnel collapse (2023).
+- Sikkim: a glacial lake flood broke the Teesta III dam in October 2023.
+- Western Ghats: landslides at Wayanad in July 2024, in a zone marked as fragile by expert panels.
+- Coasts: ports and walls shift erosion to the next village; mangroves are lost.
+* How to manage it
+- Plan first: carrying-capacity studies and hazard maps decide where not to build.
+- Judge together: one impact assessment for all projects in a river basin, not one by one.
+- Build differently: tunnels and raised roads in place of deep cuts; drainage, slope netting and planting; debris kept out of rivers.
+- Warn early: sensors on glacial lakes, slopes and dams, with drills in villages.
+- Use nature: mangroves, wetlands and forests as shields.
+- Pay for safety: a fixed share of project cost for risk reduction, and independent audits.
+- Listen: consent and local knowledge of old slide paths.
+* What already points the way
+- Odisha’s cyclone shelters that double as schools; the Coalition for Disaster Resilient Infrastructure, started by India in 2019; the Sendai idea to “build back better”.
+C: The choice is not road or no road, but which road, where and how. A slower, safer project is cheaper than rebuilding every monsoon.
+V: Sketch map: Joshimath, Teesta, Wayanad, Sundarbans.
+
+N: 8 | 10 | gs3-env
+Q: Discuss the aim and goals of Kunming-Montreal global biodiversity framework. Mention India’s commitments and initiatives to achieve the goals and targets of this framework giving suitable examples.
+A: Separate the levels clearly: vision 2050, mission 2030, 4 goals, 23 targets. Then India: commitments first, initiatives after.
+I: The framework was adopted in December 2022 at COP15 of the Convention on Biological Diversity. It replaced the Aichi targets, none of which the world had fully met.
+* Aim
+- By 2030: halt and reverse the loss of biodiversity. By 2050: people “living in harmony with nature”.
+* Four goals for 2050
+- A: healthy ecosystems and species; human-caused extinction halted.
+- B: sustainable use of nature and its services.
+- C: fair sharing of benefits from genetic resources.
+- D: money, technology and capacity for all countries.
+* Main targets for 2030
+- Protect 30% of land and sea (“30 by 30”) and restore 30% of damaged areas.
+- Halve the rate of new invasive species, and the risk from pesticides and lost nutrients.
+- Raise US$200 billion a year and cut harmful subsidies by US$500 billion a year.
+* India’s commitments
+- An updated national plan (2024) with 23 national targets for 2030.
+- Seventh National Report (February 2026), tracking them through 142 indicators.
+* Initiatives
+- Protection: 58 tiger reserves, Ramsar sites, Project Cheetah, International Big Cat Alliance.
+- Restoration: MISHTI for mangroves, Green India Mission.
+- Benefit sharing: the Biological Diversity Act (changed in 2023) and People’s Biodiversity Registers.
+- Way of living: Mission LiFE.
+* Gaps
+- 30% coverage is far away, marine areas most of all; nearly 30% of land is degraded; rich countries’ finance is short.
+C: India has the laws and the local committees. Results now depend on money reaching the village committee and on counting community-conserved areas.
+V: Ladder: vision → mission → 4 goals → 23 targets.
+
+N: 9 | 10 | gs3-cyber
+Q: Explain how fake news and disinformation pose threat to Internal Security and Public Order in Indian context? In this regard, discuss salient features of amendments in respect of Information Technology (Intermediatory Guidelines and Digital Media Ethics Code) Rules 2021.
+A: Two equal halves: threats with Indian examples; amendments in order of time. Add one line on free speech for balance.
+I: Misinformation is false; disinformation is false and meant to harm. With cheap data and AI tools, a rumour now travels faster than the police or the truth.
+* Threats
+- Mob violence: child-lifting rumours on messaging apps led to lynchings in 2018.
+- Communal tension: old or foreign videos shared as local events.
+- Panic: in 2012 rumours made people of the North-East flee Bengaluru.
+- Hostile States: a flood of false claims during the May 2025 conflict with Pakistan.
+- Elections and institutions: deepfakes of leaders weaken trust.
+* Amendments to the 2021 Rules
+- 2022: platforms must make reasonable efforts to stop unlawful content; Grievance Appellate Committees hear users’ appeals.
+- 2023: a government fact-check unit was added. The Bombay High Court struck it down in 2024 for vagueness and harm to free speech.
+- October 2025: only senior officers may order removal, with written reasons and a monthly review.
+- February 2026: “synthetically generated information” is defined. AI content must carry a clear label, and large platforms must ask users to declare it. Lawful removal orders must be obeyed in 3 hours (earlier 36), and complaints about nude or morphed images in 2 hours (earlier 24).
+- A platform that fails can lose its protection under section 79 of the IT Act.
+* Concern
+- Three hours leaves little time to check, so platforms may remove lawful speech too. Shreya Singhal (2015) requires clear grounds.
+C: Speed must go with safeguards: reasoned orders, appeal, independent fact-checkers and media literacy. An alert citizen is the first filter.
+V: Timeline: 2021, 2022, 2023, 2025, 2026.
+
+N: 10 | 10 | gs3-border,gs3-forces
+Q: Ladakh is strategically located between China and Pakistan. As a measure to win hearts and minds of locals, discuss the Border Area Development Programmes (BADP) by the Central Government and civic actions by the Army. Also discuss demand of promulgation of provision of the Sixth Schedule of constitution for Ladakh.
+A: Three parts with equal weight. On the demand, give the case for, the difficulty, and the present stage, without taking a side.
+I: Ladakh touches the Line of Actual Control in the east and the Line of Control and Siachen in the west. Its people are the first eyes of the border, as the shepherds who reported intruders at Kargil in 1999 showed.
+* Central programmes
+- BADP began in 1986–87 on the western border and was later widened: roads, water, schools, health, skill.
+- The Vibrant Villages Programme (2023) works on the northern border to stop people leaving: all-weather roads, mobile network, tourism, homes.
+- Limits: small works, short season, slow approvals.
+* Civic action by the Army
+- Operation Sadbhavana (since 1998): Army Goodwill Schools, medical camps, women’s training centres, small power and water works, tours for youth.
+- Rescue in floods, such as Leh in 2010, and opening of snow-bound roads.
+- It builds trust, but it cannot replace civil government.
+* The Sixth Schedule demand
+- Why: over 90% of people are tribal; since 2019 a Union Territory without a legislature; fear for land, jobs, culture and a fragile ecology. In 2019 the National Commission for Scheduled Tribes supported it.
+- Difficulty: the Schedule now covers only four North-Eastern States, so Parliament would have to change it; hill councils already exist at Leh and Kargil.
+- Stage: after the violence of September 2025 and long talks, an understanding in May 2026 spoke of an elected body with law-making power and safeguards like those of Article 371. The final law is awaited.
+C: Roads hold the land; trust holds the border. Early and lawful self-rule would serve both the people and security.
+V: Map: LAC, LoC, Siachen, Leh, Kargil.
+
+N: 11 | 15 | gs3-infra,gs3-env
+Q: Explain the key challenges for India’s energy security. What measures do you suggest for ensuring energy security along with economic growth and sustainability ?
+A: Define energy security by four words: available, affordable, reliable, clean. Use 2026 data, since the Gulf crisis of that year is the background to this question.
+I: India is the world’s third-largest energy user, and its demand is still rising. In 2026 the disruption in the Strait of Hormuz showed how a distant war can reach the Indian kitchen.
+* Challenges
+- Import dependence: 88.7% of crude oil in 2025–26, and about 60% of cooking gas, most of which normally passes through Hormuz.
+- Thin buffer: underground reserves hold 5.33 million tonnes, about nine and a half days of need, and there is no large store of cooking gas.
+- Price shocks: a costlier import bill weakens the rupee and raises inflation.
+- Coal: still gives about 70% of electricity, with pollution and transport limits.
+- Clean power: non-fossil capacity is 318 GW, 56% of the total (November 2026), but the sun sets at evening peak; storage and transmission lag.
+- New dependence: solar cells, batteries and critical minerals, largely from China.
+- Weak distribution companies with losses and dues.
+* Measures
+| Time | What to do |
+| Now | More suppliers and routes; fill the reserves; gas storage; save fuel |
+| By 2030 | Finish second-phase reserves (6.5 million tonnes); batteries and pumped storage; green transmission lines; more biogas and ethanol from waste |
+| By 2047 | 100 GW nuclear; green hydrogen for steel and fertiliser; own mineral and battery chain |
+- Use less: public transport, rail freight, efficient motors and cooling, electric buses.
+- Repair distribution: smart meters, timely subsidy payment, time-of-day prices.
+- Go abroad together: stakes in mines and fields, and the International Solar Alliance.
+* Keeping growth and nature together
+- A just transition for coal districts: new work before mines close.
+- Panels on roofs, canals and waste land, not on grasslands or good farms.
+- Ethanol from waste and maize rather than thirsty cane.
+C: The safest barrel is the one not needed. Saving energy, making it at home and buying it from many sources is the order that serves security, growth and climate at once.
+V: Pie of electricity by source, or a map of Hormuz and the three reserve sites.
+
+N: 12 | 15 | gs3-eco,gs3-invest,gs3-sci
+Q: How are startups in India promoting entrepreneurship, innovation and employment ? Discuss the global and domestic challenges in their working and suggest suitable measures to overcome these challenges.
+A: Five pieces: three contributions, two sets of challenges, then measures matched to them. One example for each contribution is enough.
+I: Startup India completed ten years in January 2026. Recognised startups have grown from about 500 in 2016 to over 2.23 lakh by March 2026, and they report more than 23 lakh direct jobs.
+* Contribution
+- Entrepreneurship: about half come from tier-II and tier-III cities, and over 45% have a woman director or partner. First-generation founders are now common.
+- Innovation: payments on UPI, low-cost health devices, farm advice by phone, private rockets, and the OptoSAR satellite of May 2026.
+- Employment: direct jobs in technology and design, and a larger number in delivery, driving and services.
+* Challenges
+| Global | Domestic |
+| Costly capital when interest rates rise | Little Indian risk money, above all for deep technology |
+| Tariffs, visa limits, different data rules | Many approvals, slow contracts and courts |
+| Large firms with more data and chips | Late payments and few government orders |
+| War and supply shocks | Weak link between college research and industry |
+- Inside the firms: growth at any cost, weak accounts, and gig work without social security.
+* Measures
+- Money: use the second Fund of Funds and the ₹1 lakh crore research fund for deep technology; let pension and insurance funds invest small shares.
+- Market: government as first buyer, with fair trials.
+- Rules: one window, sandboxes, self-certification, quick exit for those who fail.
+- People: incubators outside metros, patents help, mentors, courses on accounts and ethics.
+- Abroad: startup clauses in trade agreements and mutual recognition.
+- Workers: put the labour codes’ social security for gig workers into practice.
+C: The first decade counted startups; the next should count those that survive, solve Indian problems and give good jobs.
+V: Bar: 500 in 2016 and 2.23 lakh in 2026.
+
+N: 13 | 15 | gs3-crops,gs3-food
+Q: How Indian agriculture has been transformed from food scarcity to food surplus level ? Explain the various government policies implemented for diversification of Indian agriculture.
+A: First part is a story of causes, not only dates. Second part is policies, grouped by type. Add why diversification is needed, to join the two.
+I: India grew about 51 million tonnes of foodgrains in 1950–51 and lived “ship to mouth” on American wheat in the 1960s. In 2025–26 it grew 378.5 million tonnes, and it is the largest exporter of rice.
+* From scarcity to surplus
+- Land and water: end of the zamindari system, big dams, then tube wells.
+- The Green Revolution from the mid-1960s: high-yielding wheat and rice, fertiliser, irrigation, led by scientists such as M.S. Swaminathan.
+- A sure market: the Food Corporation of India and the price commission, both in 1965.
+- Credit: bank nationalisation (1969), NABARD (1982), Kisan Credit Card (1998).
+- Other revolutions: milk (Operation Flood, 1970), then fish, eggs and fruit.
+* The cost of surplus
+- Rice and wheat crowd out pulses, oilseeds and millets. Groundwater falls in Punjab and Haryana, stubble burns, diets stay poor, and the gains are uneven between regions.
+* Policies for diversification
+| Aim | Policy |
+| Move from paddy | Crop Diversification Programme in the first Green Revolution States |
+| Pulses and oils | Pulses mission (2025), edible oil missions (2021, 2024), PM-AASHA |
+| Millets | Shree Anna and the International Year of Millets, 2023 |
+| Fruit and vegetables | Mission for horticulture (MIDH), Operation Greens |
+| Animals and fish | Livestock Mission, Rashtriya Gokul Mission, PM Matsya Sampada |
+| Method | Natural farming mission, micro-irrigation |
+- Result: horticulture output first crossed foodgrain output in 2012–13, and livestock and fisheries have grown faster than crops.
+* What still holds farmers back
+- Assured purchase mainly for rice and wheat, free power for pumps, weak markets and storage for other crops.
+C: India solved hunger of quantity; the task now is quality of food, soil and income. Farmers will change crops when the price and the market change first.
+V: Bars: 51 million tonnes (1950–51) and 378.5 million tonnes (2025–26).
+
+N: 14 | 15 | gs3-subsidy,gs3-eco
+Q: Discuss the different types of subsidies and supports provided by the Government of India to agricultural sector. Examine the related issues pertaining to Agreement on Agriculture of World Trade Organisation (WTO).
+A: First half: classify, do not list. Second half: explain the boxes, then India’s problem with the formula, then the state of talks.
+I: With most farms below two hectares, India supports farmers for food security and livelihood. The WTO’s Agreement on Agriculture (1995) limits support that disturbs trade.
+* Support given
+| Type | Examples |
+| Inputs | Fertiliser (₹1.71 lakh crore in Budget 2026–27), power and canal water by States, seed, machines |
+| Price | Minimum support price for 22 crops, public purchase |
+| Income | PM-KISAN: ₹6,000 a year (₹63,500 crore) |
+| Risk and credit | Crop insurance, cheaper crop loans |
+| Services | Research, extension, storage, roads |
+- Problems at home: urea is overused, free power empties groundwater, and large farmers gain more.
+* How the WTO sorts support
+- Amber: price support and input subsidy, which disturb trade; allowed up to 10% of the value of output for developing countries.
+- Blue: payments tied to limits on production.
+- Green: research, food aid, income support not tied to crops; no limit.
+- Special treatment: input subsidies for poor farmers in developing countries are exempt (Article 6.2).
+* Issues for India
+- Old base: support is measured against 1986–88 prices, so today’s MSP looks far larger than it is.
+- Rice support has crossed 10%. India is protected by the peace clause (Bali, 2013; made open-ended in 2014) for its food stocks, but this covers only older programmes and asks for many reports.
+- Exports: others object when rice from public stocks reaches world markets.
+- Imbalance: rich countries kept large past entitlements, and pay far more per farmer.
+- No result yet: the WTO’s Yaoundé conference of March 2026 ended without agreement on agriculture.
+* Way forward
+- Abroad: a permanent solution on food stocks, a new price base, and a safeguard against import surges, with the G-33.
+- At home: shift slowly from input to income support, and spend more on research and water.
+C: Food for 80 crore people cannot be treated as a trade distortion. But support that saves soil and water is also the easiest to defend at Geneva.
+V: Traffic-light drawing: amber, blue, green with Indian examples.
+
+N: 15 | 15 | gs3-sci
+Q: Mention salient features of ‘Mission Drishti’. Discuss the imaging techniques used in the satellite launched on 3rd May 2026. Why it is being considered world’s first satellite of its kind ?
+A: Features, then techniques (most marks are here), then “why first”. Explain the science in simple words and end with uses.
+I: Mission Drishti is an Earth-observation satellite built by GalaxEye, a Bengaluru startup begun by IIT Madras graduates. A Falcon 9 rocket took it up from California on 3 May 2026.
+* Salient features
+- About 190 kg, the largest Earth-observation satellite built privately in India.
+- Two kinds of “eyes”, radar and optical, on one body.
+- A computer on board, so that AI can sort images in space and send down only what is useful.
+- Supported by IN-SPACe with permission and testing, a result of the space reforms of 2020.
+- First of a planned group of satellites, so that the same place is seen more often.
+* Imaging techniques
+| | Optical, multispectral | Synthetic aperture radar (SAR) |
+| Energy | Reflected sunlight (passive) | Its own microwaves (active) |
+| Night and cloud | Cannot see | Can see |
+| Shows | Colour, crop health, water, in several bands | Shape, roughness, moisture, metal objects, small ground movement |
+| Weak point | Needs clear daylight | Grainy, hard to read |
+- “Synthetic aperture”: the satellite’s own motion joins many echoes, so a small antenna works like a very long one and gives sharp images.
+- Fusion: the two images are taken together and joined by software, so radar gives the shape and optical gives the meaning.
+* Why “first of its kind”
+- Earlier satellites carried radar or optical sensors. Joining two satellites’ images meant different times, heights and angles, so they never matched fully.
+- Drishti takes both from the same platform at the same time. “World’s first” is the company’s description, and it was widely repeated.
+* Uses
+- Borders and ships in all weather; floods under cloud; crops and insurance; cities, mines and forests.
+* Limits
+- One satellite revisits slowly; working life and image quality must be proved; rules are needed on sensitive images and privacy.
+C: Drishti shows private industry moving from supplying parts to owning a mission. Its real test is whether farmers, rescuers and soldiers get the picture in time.
+V: Sketch: one satellite, sunlight arrow in, radar arrow down and back.
+
+N: 16 | 15 | gs3-sci,gs3-it
+Q: What is agentic Artificial Intelligence (AI)? Explain its working. Describe its applications with suitable examples. Discuss the advantages, risks and challenges associated with agentic AI systems.
+A: Six demands in 250 words: give each two to four lines. A drawing of the working loop saves many words.
+I: Agentic AI is a system that is given a goal and then plans and takes several steps by itself, with little human help. A chatbot tells you the train timings; an agent books the ticket, adds it to your calendar and changes it if the train is late.
+* How it works
+- Sense: reads the request, data and screens.
+- Think: a large language model breaks the goal into steps.
+- Act: uses tools such as search, code, payment or email.
+- Check and learn: looks at the result, corrects itself and keeps a memory.
+- Several agents can share the work, one planning and others doing.
+* Applications
+- Office and software: writing and testing code, handling customer complaints from start to end.
+- Finance: watching for fraud, preparing loan papers.
+- Health: fixing appointments, summarising records for the doctor.
+- Farming: joining weather, soil and price data to advise and order inputs.
+- Government: helping a citizen find and fill the right scheme form in their own language.
+- Disaster and defence: guiding groups of drones.
+* Advantages
+- Works day and night, joins many systems, saves time on routine work, and gives small firms the help of a large staff.
+* Risks and challenges
+| Risk | Why it matters |
+| Wrong action | A chatbot’s mistake is a wrong line; an agent’s mistake is a wrong payment |
+| Security | Hidden instructions in a web page or mail can mislead it |
+| Responsibility | Who is liable: user, company or maker? |
+| Jobs | Entry-level office and IT work is affected first |
+| Bias and privacy | It sees much personal data |
+| Cost | Chips, power and water; dependence on foreign models |
+* What is needed
+- Human approval for serious actions, least necessary access, a record of every step and a stop button.
+- India’s AI Governance Guidelines (2025), the data protection law and IndiaAI’s own models and computing give a base.
+C: Agents should be given work as we give it to a new employee: small tasks first, close watch, and power only as trust grows.
+V: Loop: goal → plan → act → check → back to plan.
+
+N: 17 | 15 | gs3-env
+Q: What are the challenges to solid waste management in India? Discuss the governmental policy framework on solid waste management. Discuss the success/failure cases of Delhi and Indore cities highlighting the salient feature of their solid waste management initiatives.
+A: Three parts. Put Delhi and Indore in one table so that the comparison is clear. Mention the new Rules of 2026.
+I: Indian cities produce about 1.7 lakh tonnes of waste a day. The pollution board found a little over half treated in 2021–22; the ministry now reports a higher share. Waste is a failure of habit and of municipal capacity as much as of technology.
+* Challenges
+- Mixed waste: once wet and dry are mixed, neither compost nor recycling works.
+- Old dumps that burn, leak into water and give off methane.
+- Poor municipalities with little staff and low user fees.
+- Plastic, sanitary and electronic waste growing fast.
+- Waste pickers do much of the recycling without safety or recognition.
+* Policy framework
+- Article 243W and the Twelfth Schedule make it a municipal duty; the Environment (Protection) Act, 1986 gives the rules.
+- Solid Waste Management Rules, 2026, in force from 1 April 2026 in place of the 2016 rules: four bins (wet, dry, sanitary, special care), duties for bulk producers, who make nearly 30% of waste, online tracking, and “polluter pays” charges.
+- Swachh Bharat Mission–Urban 2.0: garbage-free cities and clearing of old dumps. GOBARdhan turns wet waste into gas.
+- Separate rules for plastic, e-waste and batteries, with producer responsibility.
+* Two cities
+| | Indore | Delhi |
+| Waste | About 1,200 tonnes a day | Over 11,000 tonnes a day |
+| Sorting | At home, in six kinds; collected from every door | Weak; much arrives mixed |
+| Wet waste | 550-tonne bio-gas plant (2022) that runs city buses | Few plants; stress on burning for power |
+| Old dumps | Cleared by 2018 | Ghazipur, Bhalswa, Okhla: being cleared, dates moved again and again |
+| Control | One strong civic body, fees collected, citizens involved | Many agencies, disputes, late contracts |
+- Result: Indore was named cleanest city eight times in a row up to 2024–25 (Navi Mumbai led in 2025–26). Delhi has processed over 2 crore tonnes of old waste, but new waste keeps arriving.
+- Caution: deaths from sewage-mixed tap water at Indore in the winter of 2025–26 show that clean streets are not the whole of sanitation.
+C: Indore’s lesson is simple: sort at home, collect daily, charge a fee, and punish mixing. Delhi needs this at ward level before more machines.
+V: Pyramid: reduce, reuse, recycle, recover, dump.
+
+N: 18 | 15 | gs3-disaster
+Q: “Community participation is the cornerstone of effective disaster management”. Analyse this statement with suitable examples from India. Also discuss the challenges to community participation and measures to strengthen it.
+A: “Analyse”: show why, across the cycle of before, during and after. Then challenges and measures. Keep examples Indian and specific.
+I: Neighbours reach a victim in minutes; the rescue force may take hours. The Sendai Framework (2015–30) therefore asks for an “all-of-society” approach, and the Disaster Management Act, 2005 gives a role to local bodies.
+* Why it is the cornerstone
+| Stage | Example |
+| Before | Odisha: village volunteers, drills and shelters. The 1999 super cyclone killed about 10,000; Fani in 2019 killed 64 in the State |
+| Before | Coastal Odisha villages recognised as “Tsunami Ready” |
+| During | Kerala floods, 2018: fishing families saved thousands with their own boats |
+| During | Andaman, 2004: tribes moved to high ground, reading the signs of the sea |
+| After | Bhuj, 2001: families rebuilt their own homes with money and technical help |
+- Local people know the paths, the old and the disabled, and the language.
+- Trust makes warnings work: people leave when a neighbour asks.
+* But the community cannot do it alone
+- Forecasts, heavy rescue, dams and relief money need the State. Odisha worked because both acted together.
+* Challenges
+- A habit of waiting for relief; drills seen as a formality.
+- Caste, gender and poverty decide who is heard and who reaches the shelter.
+- Migration empties villages of the young; cities have weak neighbourhood ties.
+- Training fades, volunteers get no insurance or equipment, and rumours spread on phones.
+* Measures
+- Ward and village plans made with the Gram Sabha and paid for in the panchayat plan.
+- Aapda Mitra volunteers, NCC, NSS and self-help groups: refresher training, kits, insurance.
+- Women, the disabled and the elderly in planning; shelters with safe toilets.
+- School drills twice a year; warnings by mobile broadcast in the local language.
+- Record local knowledge and test it with science.
+C: The State can send help; the community is already there. Good policy makes the first hour belong to trained neighbours and the next to the force.
+V: Cycle: prevent, prepare, respond, recover, with the community at the centre.
+
+N: 19 | 15 | gs3-extrem,gs3-actors
+Q: Separatist movements have been one of the major factors contributing to militancy and instability in Jammu & Kashmir (J & K). Bring out actions taken by the Government to bring J&K into national mainstream. Discuss pre and post abrogation status of Articles 370 and 35A. Also bring out positive impacts of abrogation of both articles in mainstreaming the state.
+A: Four demands: actions, status before, status after, positive impacts. Use exact legal facts. The question asks for positive impacts; add what is still pending in the conclusion.
+I: From 1989, separatist groups with money, arms and training from Pakistan turned political anger into militancy. It cost thousands of lives and forced most Kashmiri Pandits to leave the Valley.
+* Actions by the Government
+- Security: a unified grid of Army, police and central forces; action on funding by the NIA; bans on groups under the UAPA.
+- Politics: panchayat and district council elections (2018, 2020), Assembly elections in 2024 with about 64% voting.
+- Development: PM’s Development Package (2015), two AIIMS, the rail link to Srinagar completed in June 2025, tunnels.
+- Youth: scholarships, sports, skills and surrender policies.
+* Status before and after
+| Before August 2019 | After |
+| Article 370: Parliament’s power limited; other laws needed the State’s consultation or concurrence | The whole Constitution applies |
+| Article 35A (order of 1954): State defined “permanent residents” with special rights to land, jobs and aid | Ended; domicile rules for jobs |
+| Own constitution and flag; Assembly of six years | Same as others; five years |
+| A State | Two Union Territories: J&K with a legislature, Ladakh without |
+- In December 2023 the Supreme Court upheld the change and asked for early statehood.
+* Positive impacts
+- Equal rights: West Pakistan refugees, Valmikis and the children of women married outside gained full rights; central laws such as the Right to Education Act apply.
+- Representation: seats reserved for Scheduled Tribes in the Assembly for the first time.
+- Peace: incidents begun by terrorists fell from 228 in 2018 to 12 in 2025 by official count, and organised stone-pelting nearly ended.
+- Economy: more tourists, roads and investment proposals.
+* What remains
+- The Pahalgam attack of April 2025 killed 26 people; drugs and drones are new threats; statehood is promised but not yet restored.
+C: Law has joined the territory fully; the task left is to join hearts. Early statehood, jobs and safe return of the displaced would complete it.
+V: Timeline: 1954, 1989, 2019, 2023, 2024.
+
+N: 20 | 15 | gs3-actors,gs3-extrem
+Q: Discuss counterfeit currency and money laundering as major sources of terror funding in India. State the actions being taken at International level to check these menaces. Highlight the role of Financial Action Task Force (FATF) and methods of compliance by its member states in preventing terror funding.
+A: Four parts. Explain how each source works, not only that it exists. Keep international action separate from the FATF.
+I: Terror needs little money for one attack but a steady flow for recruits, arms and shelter. Cutting the flow prevents more attacks than guarding every target.
+* Two sources
+- Counterfeit notes: printed with skill abroad and pushed through the borders with Nepal and Bangladesh or by air. They pay for terror and hurt trust in the rupee. Banks and the RBI detected 2.3 lakh fake pieces in 2025–26, more than 60% of them ₹500 notes. The UAPA treats high-quality counterfeiting as a terrorist act.
+- Money laundering: dirty money is placed, layered and made to look clean through hawala, shell companies, trade bills with false prices, drugs, sham charities and now crypto-assets. The PMLA, 2002, the Enforcement Directorate, FIU-IND and the NIA act on it.
+* International action
+- UN Convention against financing of terrorism (1999); Security Council Resolutions 1267 (sanctions list), 1373 (2001) and 2462 (2019).
+- Palermo Convention (2000) on organised crime.
+- INTERPOL for notices and fake-currency data; the Egmont Group for sharing between financial intelligence units.
+- “No Money for Terror” conferences; India hosted one in 2022.
+* FATF
+- Set up by the G7 in 1989 in Paris; 40 Recommendations. India joined in 2010. It makes standards, not laws.
+- It checks countries through each other’s experts (mutual evaluation) and lists weak ones: the grey list means closer watch, the black list a call for counter-measures. Pakistan was on the grey list from 2018 to 2022 and had to act against banned groups.
+- India was placed in “regular follow-up”, the best group, in 2024, with advice to finish trials faster.
+* How members comply
+- Make laundering and terror funding crimes; study national risk.
+- Know-your-customer checks, records of real owners, reports of suspicious deals.
+- Freeze listed persons’ assets without delay.
+- Apply rules to lawyers, jewellers, property dealers and crypto firms; watch charities by risk, not by blanket control.
+- Share information and hand over offenders.
+* Limits
+- No power to punish; decisions need consensus, so politics enters; rules for crypto are uneven.
+C: The money trail is the longest arm of counter-terrorism. India should press for lists based on facts and finish its own cases quickly.
+V: Three steps of laundering: placement → layering → integration.

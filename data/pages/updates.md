@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2027-01-01 (Mains GS III 2026)
+- Mains GS Paper III of 2026 is live: all 20 questions with outlines in English and Hindi, from the digital rupee and Mission Drishti to WTO farm rules, waste and terror funding. / मुख्य परीक्षा 2026 का GS प्रश्नपत्र III लाइव है: सभी 20 प्रश्न, अंग्रेज़ी और हिंदी रूपरेखा सहित, डिजिटल रुपये और मिशन दृष्टि से WTO के कृषि नियम, कचरा और आतंकी वित्तपोषण तक।
+
 ### 2027-01-01 (Mains GS II 2026)
 - Mains GS Paper II of 2026 is live: all 20 questions with outlines in English and Hindi, from the transgender law and electoral rolls to BRICS and the Belt and Road. / मुख्य परीक्षा 2026 का GS प्रश्नपत्र II लाइव है: सभी 20 प्रश्न, अंग्रेज़ी और हिंदी रूपरेखा सहित, ट्रांसजेंडर क़ानून और निर्वाचक नामावली से BRICS और बेल्ट एंड रोड तक।
 
