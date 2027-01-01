@@ -23,7 +23,7 @@ import notes_md
 
 E = html.escape
 DEV = re.compile('[\u0900-\u097f]')
-WORDS = {10: (150, 7), 15: (250, 11), 20: (250, 14), 125: (1100, 85), 5: (75, 4)}   # marks: (words, minutes)
+WORDS = {10: (150, 7), 15: (250, 11), 20: (250, 14), 125: (1100, 85), 5: (75, 4), 12.5: (200, 9), 25: (300, 18)}   # marks: (words, minutes)
 
 
 def em(t):
@@ -74,7 +74,7 @@ def read_paper(path, hindi=False):
                 raise stop('number line')
             q = {'n': v[0], 'b': []}
             if not hindi:
-                q['m'], q['t'] = int(v[1]), v[2].split(',')
+                q['m'], q['t'] = float(v[1]) if '.' in v[1] else int(v[1]), v[2].split(',')
             out.append(q)
             last = 'N'
         elif m:
@@ -292,12 +292,15 @@ def build(B):
     tile = lambda u, a, b, c, d, go='': f'<a class="tile{go}" href="{u}"><span class="t">{bih(a, b)}</span><span class="d">{bi(c, d)}</span></a>'
     rows = ''
     for y in years:
-        rows += f'<div class="tl-g">{y}</div>'
+        mine = [x for x in sets if x['year'] == y]
+        rows += (f'<details class="my"{" open" if y == max(x["year"] for x in sets) else ""}><summary class="tl-g"><b>{y}</b> <span class="small muted">'
+                 + bi(f'{sum(x["n"] for x in mine)} questions', f'{sum(x["n"] for x in mine)} प्रश्न') + '</span></summary>')
         for s in (x for x in sets if x['year'] == y):
             p = pid[s['paper']]
             d = (bi(f'{s["n"]} questions, {s["done"]} with outlines', f'{s["n"]} प्रश्न, {s["done"]} की रूपरेखा तैयार') if s['done'] else bi(f'{s["n"]} questions', f'{s["n"]} प्रश्न'))
             rows += (f'<div class="tr"><span class="bub" data-set="{s["id"]}" data-n="{s["n"]}"></span><div><a class="nm" href="{s["id"]}.html">{bih(p["en"], p["hi"])}</a><div class="ds">{d}</div></div>'
                      f'<div class="acts"><a class="btn" href="{s["id"]}.html">{bi("Open", "खोलें")}</a></div></div>')
+        rows += '</details>'
     nl = ''.join(f'<a href="{stem}.html"><b>{bih(m.get("title", ""), m.get("title_hi", ""))}</b><span class="d l-en">{E(m.get("desc", ""))}</span><span class="d l-hi sub">{E(m.get("desc_hi", ""))}</span></a>' for _, stem, m in pages)
     body = (f'<main class="page mains">{crumb(home)}<h1>{bih("Mains: the written examination", "मुख्य परीक्षा")}</h1><p class="lede">'
             + bi('Mains starts on 20 August 2027, 89 days after Prelims. Until Prelims, one answer a day is enough; after it, this section is the daily work.',

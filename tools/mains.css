@@ -32,7 +32,9 @@ body.lang-both .mo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr
 /* light Hindi text on the blue tile, and room for the fixed header when a link jumps to a question */
 body.lang-both .mains .tile.go .l-hi.sub{color:#dfe6ff}
 @media (prefers-color-scheme:dark){body.lang-both .mains .tile.go .l-hi.sub{color:#1C2747}}
-.mains .mq,.mains .mt,.mains .sec{scroll-margin-top:96px}
+.mains .mq,.mains .mt,.mains .sec{scroll-margin-top:130px}
+/* one fold for each year */
+.my summary{cursor:pointer}.my:not([open])+.my summary,.my+.my summary{border-top:1px solid var(--line)}
 /* answer writing */
 .mw-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}
 .mw select{max-width:100%;padding:8px 10px;border:1px solid var(--line2);border-radius:var(--rs);background:var(--card);color:var(--ink);font:inherit}

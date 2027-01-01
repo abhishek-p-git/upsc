@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2027-01-01 (Mains: ten years of papers, 2016 to 2025)
+- General Studies I, II, III and Essay papers of 2016 to 2025, 680 questions as UPSC printed them, in both languages. The [topics page](mains/topics.html) now shows how often each line of the syllabus was asked in eleven years. General Studies IV of these years comes next. / 2016 से 2025 तक के सामान्य अध्ययन I, II, III और निबंध के प्रश्नपत्र: UPSC के छापे 680 प्रश्न, दोनों भाषाओं में। [विषय पृष्ठ](mains/topics.html) अब दिखाता है कि ग्यारह वर्षों में पाठ्यक्रम की हर पंक्ति से कितनी बार पूछा गया। इन वर्षों का सामान्य अध्ययन IV आगे आएगा।
+
 ### 2027-01-01 (Mains Essay 2026)
 - All eight essay topics of 2026 are live with a full plan each: the argument, a story to open with, examples, the other side and an ending. All five Mains 2026 papers are now on the site. / 2026 के आठों निबंध विषय पूरी योजना सहित लाइव हैं: तर्क, आरंभ की कथा, उदाहरण, दूसरा पक्ष और अंत। मुख्य परीक्षा 2026 के पाँचों प्रश्नपत्र अब साइट पर हैं।
 
