@@ -45,10 +45,10 @@
     M = window.ATLAS[O.map];
     LAY = M.layers.filter(function (x) { return x.k === O.layer[O.map]; })[0] || M.layers[0];
     O.layer[O.map] = LAY.k; save();
-    var o = '<rect class="m-sea" x="' + (-M.w) + '" y="' + (-M.h) + '" width="' + M.w * 3 + '" height="' + M.h * 3 + '"/><path class="m-near" d="' + M.near + '"/><g id="m-areas">';
+    var o = '<defs><marker id="m-aw" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5L0 10z" class="m-aw"/></marker><marker id="m-ac" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5L0 10z" class="m-ac"/></marker></defs><rect class="m-sea" x="' + (-M.w) + '" y="' + (-M.h) + '" width="' + M.w * 3 + '" height="' + M.h * 3 + '"/><path class="m-near" d="' + M.near + '"/><g id="m-areas">';
     M.layers.forEach(function (l) { if (l.type === 'area') l.items.forEach(function (x) { o += '<path class="m-ar" data-id="' + x[0] + '" d="' + x[7] + '"/>'; }); });
     o += '</g><path class="m-lake" d="' + M.lakes + '"/>';
-    var rv = M.rivers || ''; M.layers.forEach(function (l) { if (l.type === 'line') l.items.forEach(function (x) { rv += x[7]; }); });
+    var rv = M.rivers || ''; M.layers.forEach(function (l) { if (l.type === 'line' && !l.cur) l.items.forEach(function (x) { rv += x[7]; }); });
     o += '<path class="m-river" d="' + rv + '"/>';
     M.lines.forEach(function (x) { o += '<path class="m-line" d="' + x[0] + '"/>'; });
     o += '<g id="m-lt"></g><g id="m-marks"></g><g id="m-labels"></g>';
@@ -104,8 +104,9 @@
     if (LAY.type === 'area') {
       list.forEach(function (it) { var c = cls(it); if (c && c !== 'dim') { var p = svg.querySelector('.m-ar[data-id="' + it[0] + '"]'); if (p) p.setAttribute('data-c', c); } });
     } else if (LAY.type === 'line') {
-      list.forEach(function (it) { var c = cls(it); o += '<path class="k-line ' + c + '" stroke-width="' + 3 * K + '" d="' + it[7] + '"/>'; });
-      list.forEach(function (it) { var c = cls(it); if (c && c !== 'dim') o += '<path class="k-line case" stroke-width="' + 8 * K + '" d="' + it[7] + '"/><path class="k-line ' + c + '" stroke-width="' + 5 * K + '" d="' + it[7] + '"/>'; });
+      var cu = function (it) { return it[9] ? ' cur ' + (it[9] === 'w' ? 'warm' : 'cold') : ''; }, ar = function (it) { return it[9] ? ' marker-end="url(#m-a' + it[9] + ')"' : ''; };
+      list.forEach(function (it) { var c = cls(it); o += '<path class="k-line' + cu(it) + ' ' + c + '" stroke-width="' + 3 * K + '"' + ar(it) + ' d="' + it[7] + '"/>'; });
+      list.forEach(function (it) { var c = cls(it); if (c && c !== 'dim') o += '<path class="k-line case" stroke-width="' + 8 * K + '" d="' + it[7] + '"/><path class="k-line' + cu(it) + ' ' + c + '" stroke-width="' + 5 * K + '" d="' + it[7] + '"/>'; });
     }
     var dots = list.filter(function (it) { return LAY.type === 'dot' || (LAY.type === 'area' && (it[8] || (cls(it) && cls(it) !== 'dim' && it[8]))); });
     if (O.mode === 'name' && asking) dots = dots.filter(function (it) { return it === R.q; });
@@ -229,7 +230,7 @@
     var p = $('#at-panel'), o = '';
     if (!R) {
       if (sel) o = '<h2>' + tx(sel[1], sel[2], 1) + '</h2>' + fact(sel) + '<p class="small muted">' + (KNOW[sel[0]] === 1 ? '✓ ' + tx('You got this right the last time.', 'पिछली बार आपका उत्तर सही था।') : KNOW[sel[0]] === 0 ? '✗ ' + tx('You missed this the last time.', 'पिछली बार आप इसमें चूके थे।') : '') + '</p>';
-      else o = '<h2>' + tx(LAY.en, LAY.hi, 1) + '</h2><p>' + (LAY.type === 'line' ? tx('Tap a river to read about it.', 'किसी नदी पर टैप करें और उसके बारे में पढ़ें।', 1) : LAY.type === 'area' ? tx('Tap an area to see what it touches: neighbours, coast and lines of latitude.', 'किसी क्षेत्र पर टैप करें और देखें कि वह किनसे सटा है: पड़ोसी, तट और अक्षांश रेखाएँ।', 1) : tx('Tap a dot to read about the place. Zoom in and more names appear.', 'किसी बिंदु पर टैप करें और उस स्थान के बारे में पढ़ें। बड़ा करने पर और नाम दिखेंगे।', 1)) + '</p>' +
+      else o = '<h2>' + tx(LAY.en, LAY.hi, 1) + '</h2><p>' + (LAY.cur ? tx('Red lines are warm currents and blue lines cold ones; the arrow shows where the water goes. Tap a line to read about it.', 'लाल रेखाएँ गर्म धाराएँ हैं और नीली ठंडी; तीर बताता है कि पानी किधर जाता है। पढ़ने के लिए किसी रेखा पर टैप करें।', 1) : LAY.type === 'line' ? tx('Tap a river to read about it.', 'किसी नदी पर टैप करें और उसके बारे में पढ़ें।', 1) : LAY.type === 'area' ? tx('Tap an area to see what it touches: neighbours, coast and lines of latitude.', 'किसी क्षेत्र पर टैप करें और देखें कि वह किनसे सटा है: पड़ोसी, तट और अक्षांश रेखाएँ।', 1) : tx('Tap a dot to read about the place. Zoom in and more names appear.', 'किसी बिंदु पर टैप करें और उस स्थान के बारे में पढ़ें। बड़ा करने पर और नाम दिखेंगे।', 1)) + '</p>' +
         '<label class="at-ck"><input type="checkbox" id="at-names"' + (O.names ? ' checked' : '') + '><span>' + tx('Show names on the map', 'मानचित्र पर नाम दिखाएँ', 1) + '</span></label>' +
         '<p><button class="btn pri" data-m="find">' + tx('Test yourself', 'स्वयं को जाँचें') + '</button></p>';
     } else if (R.i >= R.all.length) {

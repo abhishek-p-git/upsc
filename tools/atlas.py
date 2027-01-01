@@ -280,9 +280,27 @@ def make():
     layers = [dict(k=k, en=en, hi=hi, type='area', items=sorted(ct[k], key=lambda x: x[1])) for k, en, hi in
               (('asia', 'Asia: countries', 'एशिया: देश'), ('africa', 'Africa: countries', 'अफ़्रीका: देश'), ('europe', 'Europe: countries', 'यूरोप: देश'),
                ('am', 'Americas and Oceania: countries', 'अमेरिका और ओशिआनिया: देश'))]
+    wr = json.loads((SRC / 'wroutes.json').read_text(encoding='utf-8'))   # courses of rivers, made by tools/atlas_wroutes.py
     for L in places('world.txt'):
-        layers.append(dict(k=L['k'], en=L['en'], hi=L['hi'], type='dot', items=[
-            [uid('w', L['k'], en), en, hi, *PW(*map(float, at.split(',')[::-1])), f, fh] for en, hi, at, f, fh in L['items']]))
+        if not any(at[:3] in ('NE:', 'PTS') for _, _, at, _, _ in L['items']):
+            layers.append(dict(k=L['k'], en=L['en'], hi=L['hi'], type='dot', items=[
+                [uid('w', L['k'], en), en, hi, *PW(*map(float, at.split(',')[::-1])), f, fh] for en, hi, at, f, fh in L['items']]))
+            continue
+        it, cur = [], 0
+        for en, hi, at, f, fh in L['items']:
+            kind = ''
+            if at.startswith('NE:'):
+                g = wr[en]
+            elif at.startswith('PTS:'):     # a line drawn by hand in the direction of flow: PTS:w:, PTS:c: or PTS:: then lat,lon;lat,lon ...
+                kind, pts = at[4:].split(':', 1)      # kind: w warm current, c cold current, nothing for a river drawn by hand
+                g = [[v for q in part.split(';') for v in map(float, q.split(',')[::-1])] for part in pts.split('/')]   # / starts a new piece, as at the date line
+                cur = cur or int(bool(kind))
+            else:
+                raise SystemExit(f'atlas: {en} in a layer of lines needs NE: or PTS:')
+            long = max(g, key=len)
+            m = len(long) // 4 * 2 if not kind else len(long) // 2 // 2 * 2
+            it.append([uid('w', L['k'], en), en, hi, *PW(long[m], long[m + 1]), f, fh, path(g, PW, 0), rough(g, PW, 40)] + ([kind] if kind else []))
+        layers.append(dict(k=L['k'], en=L['en'], hi=L['hi'], type='line', items=it, **({'cur': 1} if cur else {})))
     y = lambda v: PW(0, v)[1]
     world = dict(id='world', w=W, h=H, near=path(rest, PW, 1), lakes=path(d['wlakes'], PW, 1), rivers=path([r for v in d['wrivers'].values() for r in v], PW, 0), layers=layers,
                  lines=[[f'M0 {y(v)}H{W}', e[4:], h, 80, y(v)] for _, v, e, h in LAT] + [[f'M{PW(0, 0)[0]} 0V{H}', 'Prime Meridian', 'प्रधान मध्याह्न रेखा', PW(0, 0)[0], H - 120]])
