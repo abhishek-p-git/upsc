@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mains 2019: General Studies IV</title><meta name="description" content="UPSC Mains 2019: General Studies IV with the official questions in English and Hindi and answer outlines."><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#2348C9"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}.filters button.on .hi-in{color:inherit;opacity:.85}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+/* drawings in the notes: data/figures/notes/*.svg */
+.nf{--c1:#257de0;--c2:#d9560f;--c3:#00897a;--c4:#a87400;--c5:#c2377c;--c6:#008a17;--c7:#6a4ce2;--c8:#d03434;--sea:#DCE9F3;--land:#FBF8F0;--edge:#A79F8C;--river:#3F82BE;margin:16px 0;padding:12px 12px 10px;border:1px solid var(--line);border-radius:14px;background:var(--card);max-width:600px}
+@media (prefers-color-scheme:dark){.nf{--c1:#5ba4f2;--c2:#f08a50;--c3:#2bbfae;--c4:#dca63a;--c5:#ec78a8;--c6:#4cc25c;--c7:#a89af3;--c8:#f07f80;--sea:#16222F;--land:#2C303A;--edge:#6B7285;--river:#6FAEE0}}
+.nf-s{overflow-x:auto}.nf svg{display:block;width:100%;height:auto;font-family:var(--ui);font-size:14px}
+.nf.wide{max-width:860px}.nf.wide svg{min-width:620px}
+.nf figcaption{font-family:var(--ui);font-size:.92rem;line-height:1.5;color:var(--muted);margin-top:8px}
+.nf text{fill:var(--ink);stroke:none}.nf .m{fill:var(--muted);font-size:12.5px}.nf .b{font-weight:700}.nf .s{font-size:12.5px}.nf .h{font-size:15px;font-weight:700}
+.nf .halo{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}.nf .hs{stroke:var(--sea)}.nf .hl{stroke:var(--land)}
+.nf .n,.nf .l,.nf .l2,.nf .dash,.nf .riv{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nf .l2{stroke:var(--line2)}.nf .dash{stroke:var(--muted);stroke-dasharray:5 5}.nf .riv{stroke:var(--river);stroke-width:2}
+.nf .paper{fill:var(--card)}.nf .sea{fill:var(--sea)}.nf .land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf .near{fill:var(--land);opacity:.55}
+.nf .ink{fill:var(--ink)}.nf .k{stroke-width:3}.nf .kk{stroke-width:7}
+.nf .c1{--c:var(--c1)}.nf .c2{--c:var(--c2)}.nf .c3{--c:var(--c3)}.nf .c4{--c:var(--c4)}.nf .c5{--c:var(--c5)}.nf .c6{--c:var(--c6)}.nf .c7{--c:var(--c7)}.nf .c8{--c:var(--c8)}.nf .c0{--c:var(--muted)}
+.nf .f{fill:var(--c)}.nf .t{fill:var(--c);fill-opacity:.2}.nf .tt{fill:var(--c);fill-opacity:.42}.nf .n{stroke:var(--c)}.nf .o{stroke:var(--c);stroke-width:1.6}
+.nf .num{fill:var(--card);font-weight:700;font-size:12.5px;text-anchor:middle}.nf .mid{text-anchor:middle}.nf .end{text-anchor:end}
+.nf-o{position:absolute;width:0;height:0}
+.nf-land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf-land path{vector-effect:non-scaling-stroke}.nf-near{fill:var(--land);opacity:.5}
+@media print{.nf{break-inside:avoid;max-width:520px}}
+@media (max-width:560px){.nf{padding:8px 6px;margin-left:-8px;margin-right:-8px}}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+/* backup and offline page */
+.ap .row{margin:10px 0}.ap .tr{grid-template-columns:minmax(0,1fr) auto}.ap .tr .row{margin:0;flex-wrap:nowrap}.ap .tr.ok b{color:var(--ok)}
+.ap .pgbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:520px}.ap .pgbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+.ap [hidden]{display:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vh:focus+*{outline:3px solid var(--brand)}
+.msgb{padding:10px 14px;border-radius:var(--rs);background:var(--brand2);max-width:76ch}.msgb.ok{background:var(--okbg)}.msgb.bad{background:var(--badbg)}
+body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
+.ap .tl+p{margin-top:10px}@media (max-width:520px){.ap .tr .row{flex-direction:column;align-items:stretch;gap:6px}.ap .tr .btn{padding:8px 12px}}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../mains/index.html" class=on aria-current=page><span class="l-en">Mains</span><span class="l-hi">मुख्य परीक्षा</span></a><a href="../practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page mains"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../mains/index.html"><span class="l-en">Mains</span><span class="l-hi">मुख्य परीक्षा</span></a></div><h1><span class="l-en">Mains 2019: General Studies IV</span><span class="l-hi sub">मुख्य परीक्षा 2019: सामान्य अध्ययन IV</span></h1><p class="lede"><span class="l-en">Questions as UPSC printed them. Outlines are added year by year, newest first.</span><span class="l-hi sub">प्रश्न वैसे ही हैं जैसे UPSC ने छापे। रूपरेखाएँ वर्ष-दर-वर्ष जोड़ी जा रही हैं, नया वर्ष पहले।</span></p><div class="row noprint" style="margin-bottom:14px"><button class="btn" id="mo-all"><span class="l-en">Open all outlines</span><span class="l-hi sub">सभी रूपरेखाएँ खोलें</span></button><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi sub">प्रिंट या PDF</span></button><a class="btn" href="https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iv-5-1.pdf" rel="noopener"><span class="l-en">UPSC’s PDF</span><span class="l-hi sub">UPSC का PDF</span></a></div><article class="card mq" id="q1a"><div class="mq-h"><b>1(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-probity"><span class="l-en">Probity in governance</span><span class="l-hi sub">शासन में ईमानदारी</span></a> <a class="mq-t" href="topics.html#gs4-values"><span class="l-en">Human values and great lives</span><span class="l-hi sub">मानवीय मूल्य और महान जीवन</span></a></div><div class="mq-q"><p class="l-en">What are the basic principles of public life? Illustrate any three of these with suitable examples.</p><p class="l-hi sub" lang="hi">सार्वजनिक जीवन के आधारिक सिद्धांत क्या हैं? इन में से किन्हीं तीन सिद्धांतों को उपयुक्त उदाहरणों के साथ स्पष्ट कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-1a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q1b"><div class="mq-h"><b>1(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-aptitude"><span class="l-en">Aptitude and the values of the civil service</span><span class="l-hi sub">सिविल सेवा की अभिरुचि और मूल्य</span></a> <a class="mq-t" href="topics.html#gs4-admin"><span class="l-en">Ethics in public administration</span><span class="l-hi sub">लोक प्रशासन में नीतिशास्त्र</span></a></div><div class="mq-q"><p class="l-en">What do you understand by the term ‘public servant’? Reflect on the expected role of public servant.</p><p class="l-hi sub" lang="hi">‘लोक सेवक’ शब्द से आप क्या समझते हैं? लोक सेवक की प्रत्याशित भूमिका पर विचार कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-1b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q2a"><div class="mq-h"><b>2(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-probity"><span class="l-en">Probity in governance</span><span class="l-hi sub">शासन में ईमानदारी</span></a> <a class="mq-t" href="topics.html#gs4-admin"><span class="l-en">Ethics in public administration</span><span class="l-hi sub">लोक प्रशासन में नीतिशास्त्र</span></a></div><div class="mq-q"><p class="l-en">Effective utilization of public funds is crucial to meet development goals. Critically examine the reasons for under-utilization and mis-utilization of public funds and their implications.</p><p class="l-hi sub" lang="hi">लोक निधियों का प्रभावी उपयोग विकास के लक्ष्यों को प्राप्त करने हेतु निर्णायक है। लोक निधियों के अल्प उपयोग एवं दुरुपयोग के कारणों का समालोचनात्मक परीक्षण करते हुए उनके निहितार्थों की समीक्षा कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-2a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q2b"><div class="mq-h"><b>2(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-probity"><span class="l-en">Probity in governance</span><span class="l-hi sub">शासन में ईमानदारी</span></a> <a class="mq-t" href="topics.html#gs4-admin"><span class="l-en">Ethics in public administration</span><span class="l-hi sub">लोक प्रशासन में नीतिशास्त्र</span></a></div><div class="mq-q"><p class="l-en">“Non-performance of duty by a public servant is a form of corruption”. Do you agree with this view? Justify your answer.</p><p class="l-hi sub" lang="hi">“लोक सेवक द्वारा अपने कर्त्तव्य का अनिष्पादन भ्रष्टाचार का एक रूप है।” क्या आप इस विचार से सहमत हैं? अपने उत्तर की तर्कसंगत व्याख्या करें।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-2b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q3a"><div class="mq-h"><b>3(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-admin"><span class="l-en">Ethics in public administration</span><span class="l-hi sub">लोक प्रशासन में नीतिशास्त्र</span></a> <a class="mq-t" href="topics.html#gs4-human"><span class="l-en">Ethics in human action</span><span class="l-hi sub">मानवीय क्रियाओं में नीतिशास्त्र</span></a></div><div class="mq-q"><p class="l-en">What is meant by the term ‘constitutional morality’? How does one uphold constitutional morality?</p><p class="l-hi sub" lang="hi">‘सांविधानिक नैतिकता’ से आप क्या समझते हैं? सांविधानिक नैतिकता का अनुरक्षण कोई किस प्रकार करता है?</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-3a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q3b"><div class="mq-h"><b>3(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-human"><span class="l-en">Ethics in human action</span><span class="l-hi sub">मानवीय क्रियाओं में नीतिशास्त्र</span></a> <a class="mq-t" href="topics.html#gs4-admin"><span class="l-en">Ethics in public administration</span><span class="l-hi sub">लोक प्रशासन में नीतिशास्त्र</span></a></div><div class="mq-q"><p class="l-en">What is meant by ‘crisis of conscience’? How does it manifest itself in the public domain?</p><p class="l-hi sub" lang="hi">3.(0) ‘अन्तःकरण का संकट’ का क्या अभिप्राय है? सार्वजनिक अधिकारक्षेत्र में यह किस प्रकार अभिव्यक्त होता है?</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-3b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q4a"><div class="mq-h"><b>4(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-probity"><span class="l-en">Probity in governance</span><span class="l-hi sub">शासन में ईमानदारी</span></a></div><div class="mq-q"><p class="l-en">Explain the basic principles of citizens charter movement and bring out its importance.</p><p class="l-hi sub" lang="hi">नागरिकों के अधिकारपत्र (चार्टर) आंदोलन के मूलभूत सिद्धांतों को स्पष्ट कीजिए और उसके महत्त्व को उजागर कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-4a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q4b"><div class="mq-h"><b>4(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-probity"><span class="l-en">Probity in governance</span><span class="l-hi sub">शासन में ईमानदारी</span></a> <a class="mq-t" href="topics.html#gs4-admin"><span class="l-en">Ethics in public administration</span><span class="l-hi sub">लोक प्रशासन में नीतिशास्त्र</span></a></div><div class="mq-q"><p class="l-en">There is a view that the Official Secrets Act is an obstacle to the implementation of Right to Information Act. Do you agree with the view? Discuss.</p><p class="l-hi sub" lang="hi">एक विचार यह है कि शासकीय गुप्त बात अधिनियम सूचना के अधिकार अधिनियम के क्रियान्वयन में एक बाधा है। क्या आप इस विचार से सहमत हैं? विवेचना कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-4b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q5a"><div class="mq-h"><b>5(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-probity"><span class="l-en">Probity in governance</span><span class="l-hi sub">शासन में ईमानदारी</span></a></div><div class="mq-q"><p class="l-en">What do you understand by probity in governance? Based on your understanding of the term, suggest measures for ensuring probity in government.</p><p class="l-hi sub" lang="hi">शासन में सत्यनिष्ठा से आप क्या समझते हैं? इस शब्द की आपकी अपनी समझ के आधार पर, सरकार में सत्यनिष्ठा को सुनिश्चित करने के उपाय सुझाइए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-5a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q5b"><div class="mq-h"><b>5(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-ei"><span class="l-en">Emotional intelligence</span><span class="l-hi sub">भावनात्मक समझ</span></a></div><div class="mq-q"><p class="l-en">“Emotional Intelligence is the ability to make your emotions work for you instead of against you”. Do you agree with this view? Discuss.</p><p class="l-hi sub" lang="hi">संवेगात्मक बुद्धि आपके अपने संवेदों से आपके विरुद्ध कार्य करने के बजाय आपके लिए कार्य करवाने का सामर्थ्य है। क्या आप इस विचार से सहमत हैं? विवेचना कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-5b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q6a"><div class="mq-h"><b>6(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-think"><span class="l-en">Moral thinkers of India and the world</span><span class="l-hi sub">भारत तथा विश्व के नैतिक विचारक</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">What do each of the following quotations mean to you?</span><span class="mp">“An unexamined life is not worth living”. - Socrates</span></p><p class="l-hi sub" lang="hi"><span class="mp">निम्नलिखित में से प्रत्येक उद्धरण के आपके लिए क्या मायने हैं?</span><span class="mp">“एक अपरीक्षित जीवन जीने योग्य नहीं है।” – सुकरात</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-6a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q6b"><div class="mq-h"><b>6(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-think"><span class="l-en">Moral thinkers of India and the world</span><span class="l-hi sub">भारत तथा विश्व के नैतिक विचारक</span></a> <a class="mq-t" href="topics.html#gs4-attitude"><span class="l-en">Attitude and persuasion</span><span class="l-hi sub">अभिवृत्ति और अनुनय</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">What do each of the following quotations mean to you?</span><span class="mp">“A man is but a product of his thoughts. What he thinks he becomes.” — M. K. Gandhi</span></p><p class="l-hi sub" lang="hi"><span class="mp">निम्नलिखित में से प्रत्येक उद्धरण के आपके लिए क्या मायने हैं?</span><span class="mp">“व्यक्ति और कुछ नहीं केवल अपने विचारों का उत्पाद होता है। वह जो सोचता है वही बन जाता है।” — एम. के. गाँधी</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-6b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q6c"><div class="mq-h"><b>6(c)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-think"><span class="l-en">Moral thinkers of India and the world</span><span class="l-hi sub">भारत तथा विश्व के नैतिक विचारक</span></a> <a class="mq-t" href="topics.html#gs4-values"><span class="l-en">Human values and great lives</span><span class="l-hi sub">मानवीय मूल्य और महान जीवन</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">What do each of the following quotations mean to you?</span><span class="mp">“Where there is righteousness in the heart, there is beauty in the character. When there is beauty in the character, there is harmony in the home. When there is harmony in the home, there is order in the nation. When there is order in the nation, there is peace in the world.” — A. P. J. Abdul Kalam</span></p><p class="l-hi sub" lang="hi"><span class="mp">निम्नलिखित में से प्रत्येक उद्धरण के आपके लिए क्या मायने हैं?</span><span class="mp">“जहाँ हृदय में शुचिता है, वहाँ चरित्र में सुन्दरता है। जब चरित्र में सौन्दर्य है, तब घर में समरसता है। जब घर में समरसता है, तब राष्ट्र में सुव्यवस्था है। जब राष्ट्र में सुव्यवस्था है, तब विश्व में शांति है।” – ए. पी. जे. अब्दुल कलाम</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-6c"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q7"><div class="mq-h"><b>7</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">You are heading the rescue operations in an area affected by severe natural calamity. Thousands of people are rendered homeless and deprived of food, drinking water and other basic amenities. Rescue work has been disrupted by heavy rainfall and damage to supply routes. The local people are seething with anger against the delayed limited rescue operations. When your team reaches the affected area, the people there heckle and even assault some of the team members. One of your team members is even severely injured. Faced with this crisis, some team members plead with you to call off the operations fearing threats to their life.</span><span class="mp">In such trying circumstances, what will be your response? Examine the qualities of a public servant which will be required to manage the situation.</span></p><p class="l-hi sub" lang="hi"><span class="mp">गंभीर प्राकृतिक आपदा से प्रभावित एक क्षेत्र में आप बचाव कार्य का नेतृत्व कर रहे हैं। हजारों लोग बेघर हो गए हैं और भोजन, पेयजल और अन्य मूलभूत सुविधाओं से वंचित हो गए हैं। मूसलाधार वर्षा एवं आपूर्ति मार्गों के क्षतिग्रस्त होने से बचाव कार्य बाधित हो गया है। विलम्बित और सीमित राहत कार्य से स्थानीय लोग बहुत क्रोधित हैं। जब आपका दल प्रभावित क्षेत्र में पहुँचता है, तब लोग दल के कुछ सदस्यों पर हमला बोल देते हैं यहाँ तक कि उनकी पिटाई भी कर देते हैं। आपके दल का एक सदस्य गंभीर रूप से घायल भी हो जाता है। संकट की इस स्थिति में, दल के कुछ सदस्य अपने जीवन को खतरे के डर से आपसे आग्रह करते हैं कि बचाव कार्य रोक दिया जाए।</span><span class="mp">इन विषम परिस्थितियों में आपकी क्या अनुक्रिया होगी? एक लोक सेवक के उन गुणों का परीक्षण कीजिए जो ऐसी स्थिति को संभालने के लिए आवश्यक होंगे।</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-7"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q8"><div class="mq-h"><b>8</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en">Honesty and uprightness are the hallmarks of a civil servant. Civil servants possessing these qualities are considered as the backbone of any strong organization. In line of duty, they take various decisions, at times some become bonafide mistakes. As long as such decisions are not taken intentionally and do not benefit personally, the officer cannot be said to be guilty. Though such decisions may, at times, lead to unforeseen adverse consequences in the long-term. In the recent past, a few instances have surfaced wherein civil servants have been implicated for bonafide mistakes. They have often been prosecuted and even imprisoned. These instances have greatly rattled the moral fibre of the civil servants. How does this trend affect the functioning of the civil services? What measures can be taken to ensure that honest civil servants are not implicated for bonafide mistakes on their part? Justify your answer.</p><p class="l-hi sub" lang="hi">ईमानदारी और सच्चाई एक सिविल सेवक के प्रमाणक हैं। इन गुणों से युक्त सिविल सेवक किसी भी सुदृढ़ संगठन के मेरुदंड माने जाते हैं। कर्त्तव्य निर्वहन के दौरान, वे विभिन्न निर्णय लेते हैं। कभी-कभी इनमें से कुछ निर्णय सदभाविक भूल बन जाते हैं। जब तक ऐसे निर्णय जानबूझ कर नहीं लिए जाते हैं और व्यक्तिगत लाभ प्रदान नहीं करते, तब तक अधिकारी को दोषी नहीं कहा जा सकता है। यद्यपि कभी-कभी ऐसे निर्णयों के दीर्घावधि में अप्रत्याशित प्रतिकूल परिणाम उत्पन्न हो सकते हैं। अभी हाल में कुछ ऐसे उदाहरण सामने आए हैं जिन में सिविल सेवकों को सद्भाविक भूलों के लिए आलिप्त किया गया है। उन्हें अकसर अभियोजित और बंदित भी किया गया है। इन प्रकरणों के कारण सिविल सेवकों की नैतिक रचना को अत्यधिक क्षति पहुँची है। यह प्रवृत्ति लोक सेवाओं के कार्य निष्पादन को किस तरह प्रभावित कर रही है? यह सुनिश्चित करने के लिए कि ईमानदार सिविल सेवक सद्भाविक भूलों के लिए आलिप्त नहीं किए जाएं, क्या उपाय किए जा सकते हैं? तर्कसंगत उत्तर दीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-8"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q9"><div class="mq-h"><b>9</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">An apparel manufacturing company having large number of women employees was losing sales due to various factors. The company hired a reputed marketing executive, who increased the volume of sales within a short span of time. However, some unconfirmed reports came up regarding his indulgence in sexual harassment at the work place.</span><span class="mp">After sometime, a woman employee lodged a formal complaint to the management against the marketing executive about sexually harassing her. Faced with the company’s indifference in not taking cognizance of her grievance, she lodged an FIR with the Police.</span><span class="mp">Realizing the sensitivity and gravity of the situation, the company called the woman employee to negotiate. In that she was offered a hefty sum of money to withdraw the complaint and the FIR and also give in writing that the marketing executive is not involved in the case.</span><span class="mp">Identify the ethical issues involved in this case. What options are available to the woman employee?</span></p><p class="l-hi sub" lang="hi"><span class="mp">बड़ी संख्या में महिला कर्मचारियों वाली एक परिधान उत्पादक कंपनी के अनेक कारणों से विक्रय में गिरावट आ रही थी। कंपनी ने एक प्रतिष्ठित विपणन अधिकारी को नियुक्त किया, जिसने अल्पावधि में ही विक्रय की मात्रा को बढ़ा दिया। लेकिन उस अधिकारी के विरूद्ध कार्यस्थल पर यौन उत्पीड़न में लिप्त होने की कुछ अपुष्ट शिकायतें सामने आईं।</span><span class="mp">कुछ. समय पश्चात् एक महिला कर्मचारी ने कंपनी के प्रबंधन की विपणन अधिकारी के विरूद्ध यौन उत्पीड़न की औपचारिक शिकायत दायर की। अपनी शिकायत के प्रति कंपनी की संज्ञान लेने में उदासीनता को देखते हुए, महिला कर्मी ने पुलिस में प्राथमिकी दर्ज की।</span><span class="mp">परिस्थिति की संवेदनशीलता और गंभीरता को भांपते हुए, कंपनी ने महिलाकर्मी को वार्ता करने के लिए बुलाया। कंपनी ने महिलाकर्मी को एक मोटी रकम देने के एवज में अपनी शिकायत और प्राथमिकी वापस लेने तथा यह लिख कर देने के लिए कहा कि विपणन अधिकारी प्रकरण में लिप्त नहीं था।</span><span class="mp">इस प्रकरण में निहित नैतिक मुद्दों की पहचान कीजिए। महिलाकर्मी के सामने कौन-कौनसे विकल्प उपलब्ध हैं?</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-9"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q10"><div class="mq-h"><b>10</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">In a modern democratic polity, there is the concept of political executive and permanent executive. Elected people’s representatives form the political executive and bureaucracy forms the permanent executive. Ministers frame policy decisions and bureaucrats execute these.</span><span class="mp">In the initial decades after independence, relationship between the permanent executive and the political executive were characterized by mutual understanding, respect and co-operation, without encroaching upon each others domain.</span><span class="mp">However, in the subsequent decades, the situation has changed. There are instances of the political executive insisting upon the permanent executive to follow its agenda. Respect for and appreciation of upright bureaucrats has declined. There is an increasing tendency among the political executive to get involved in routine administrative matters such as transfers, postings etc. Under this scenario, there is a definitive trend towards ‘politicization of bureaucracy’. The rising materialism and acquisitiveness in social life has also adversely impacted upon the ethical values of both the permanent executive and the political executive.</span><span class="mp">What are the consequences of this ‘politicization of bureaucracy’? Discuss.</span></p><p class="l-hi sub" lang="hi"><span class="mp">आधुनिक लोकतांत्रिक राज्य व्यवस्था में, राजनीतिक कार्यपालिका और स्थायी कार्यपालिका की संकल्पना होती है। निर्वाचित जन प्रतिनिधि राजनीतिक कार्यपालिका का गठन करते हैं और अधिकारीतंत्र स्थायी कार्यपालिका का गठन करती है। मंत्रीगण नीति निर्माण करते हैं और अधिकारी उन नीतियों को क्रियान्वित करते हैं।</span><span class="mp">स्वतंत्रता के पश्चात् प्रारंभिक दशकों में, राजनीतिक कार्यपालिका और स्थायी कार्यपालिका के बीच अंतर्सम्बन्ध, एक दूसरे के क्षेत्र में हस्तक्षेप किए बिना, परस्पर समझ, सम्मान और सहयोग पर आधारित थे।</span><span class="mp">लेकिन बाद के दशकों में स्थिति में परिवर्तन आया है। ऐसे प्रकरण आए हैं जहाँ राजनीतिक कार्यपालिका ने स्थायी कार्यपालिका पर अपनी कार्यसूची का अनुसरण करने का दबाव बनाया है। सत्यनिष्ठ अधिकारियों के प्रति सम्मान और सराहना में गिरावट आई है। इस प्रवृत्ति में उत्तरोत्तर वृद्धि हुई है कि राजनीतिक कार्यपालिका में नैत्यिक प्रशासनिक प्रसंगों में जैसे कि स्थानान्तरण, प्रस्थापन आदि में अंतर्ग्रस्त होने की प्रवृत्ति बढ़ती जा रही है। इस परिदृश्य में ‘अधिकारीतंत्र के राजनीतिकरण’ की ओर एक निश्चित प्रवृत्ति है। सामाजिक जीवन में बढ़ती भौतिकवाद और संग्रहवृत्ति ने राजनीतिक कार्यपालिका और स्थायी कार्यपालिका पर प्रतिकूल प्रभाव डाला है।</span><span class="mp">‘अधिकारीतंत्र के इस राजनीतिकरण’ के क्या-क्या परिणाम हैं? विवेचना कीजिए।</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-10"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q11"><div class="mq-h"><b>11</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">In one of the districts of a frontier state, narcotics menace has been rampant. This has resulted in money laundering, mushrooming of poppy farming, arms smuggling and near stalling of education. The system is on the verge of collapse. The situation has been further worsened by unconfirmed reports that local politicians as well as some senior police officers are providing surreptitious patronage to the drug mafia.</span><span class="mp">At that point of time a woman police officer, known for her skills in handling such situations is appointed as Superintendent of Police to bring the situation to normalcy.</span><span class="mp">If you are the same police officer, identify the various dimensions of the crisis. Based on your understanding, suggest measures to deal with the crisis.</span></p><p class="l-hi sub" lang="hi"><span class="mp">एक सीमांत राज्य के एक जिले में स्वापकों (नशीले पदार्थों) का खतरा अनियंत्रित हो गया है। इसके परिणामस्वरूप काले धन का प्रचलन, पोस्त की खेती में वृद्धि, हथियारों की तस्करी, व्यापक हो गई है तथा शिक्षा व्यवस्था लगभग ठप्प हो गई है। सम्पूर्ण व्यवस्था एक प्रकार से समाप्ति के कगार पर है। इन अपुष्ट खबरों से. कि स्थानीय राजनेता और कुछ पुलिस उच्चाधिकारी भी ड्रग माफिया को गुप्त संरक्षण दे रहे हैं, स्थिति और भी बदतर हो गई है।</span><span class="mp">ऐसे समय में, परिस्थिति को सामान्य करने के लिए, एक महिला पुलिस अधिकारी, जो ऐसी परिस्थितियों से निपटने के लिए अपने कौशल के लिए जानी जाती है, को पुलिस अधीक्षक के पद पर नियुक्त किया जाता है।</span><span class="mp">यदि आप वही पुलिस अधिकारी हैं, तो संकट के विभिन्न आयामों को चिन्हित कीजिए। अपनी समझ के अनुसार, संकट का सामना करने के उपाय भी सुझाएं।</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-11"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q12"><div class="mq-h"><b>12</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en">In recent times, there has been an increasing concern in India to develop effective civil service ethics, codes of conduct, transparency measures, ethics and integrity systems and anti-corruption agencies. In view of this, there is a need being felt:to focus on three specific areas, which are directly relevant to the problems of internalizing integrity and ethics in the civil services. These are as follows: Anticipating specific threats to ethical standards and integrity in the civil services, Strengthening the ethical competence of civil servants and Developing administrative processes and practices which promote ethical values and integrity in civil services. Suggest institutional measures to address the above three issues.</p><p class="l-hi sub" lang="hi">भारत में हाल के समय में बढ़ती चिंता रही है कि प्रभावी सिविल सेवा नैतिकता, आचरण संहिताओं, पारदर्शिता उपायों, नैतिक एवं शुचिता व्यवस्थाओं तथा भ्रष्टाचार निरोधी अभिकरणों को विकसित किया जा सके। इस परिप्रेक्ष में, तीन विशिष्ट क्षेत्रों पर ध्यान देने की आवश्यकता को महसूस किया जा रहा है जो सिविल सेवाओं में शुचिता और नैतिकता को आत्मसात् करने हेतु प्रत्यक्ष रूप से प्रासंगिक हैं। ये क्षेत्र निम्नलिखित हैं: सिविल सेवाओं में, नैतिक मानकों और ईमानदारी के विशिष्ट खतरों का पूर्वानुमान करना, सिविल सेवकों की नैतिक सक्षमता को सशक्त करना और सिविल सेवाओं में नैतिक मूल्यों और ईमानदारी की अभिवृद्धि के लिए, प्रशासनिक प्रक्रियाओं एवं प्रथाओं का विकास करना। उपरोक्त तीन मुद्दों का हल निकालने के लिए संस्थागत उपाय सुझाइए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2019-gs4-12"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article></main><style>/* Mains section: papers, topics, answer writing */
+.mains .mq{margin:14px 0}
+.mq-h{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.mq-h>b{font-size:1.1rem;color:var(--brand)}
+.mq-t{font-size:.85rem;color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line2)}
+.mq-t:hover{color:var(--brand)}
+.mq-q{font-family:var(--read);font-size:1.06rem;line-height:1.6}
+.mq-q p{margin:0 0 8px}
+.mq-q .l-hi{color:var(--muted)}
+body.lang-hi .mq-q .l-hi{color:var(--ink)}
+.mq details,.mw details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.mq summary,.mw summary,.mt summary{cursor:pointer;font-weight:600}
+.mo{margin-top:8px;line-height:1.55}
+body.lang-both .mo>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .mo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+@media (max-width:860px){body.lang-both .mo{grid-template-columns:minmax(0,1fr)}body.lang-both .mo>.l-hi{border-top:1px solid var(--line);padding-top:8px}}
+.mo h4{margin:12px 0 4px;font-size:1rem}
+.mo ul{margin:4px 0 8px;padding-left:20px}.mo li{margin:4px 0}
+.mo p{margin:6px 0}
+.mo-a{background:var(--brand2);border-radius:var(--rs);padding:8px 12px}
+.mo-v{background:var(--hlbg);border-radius:var(--rs);padding:8px 12px}
+.mo table{font-size:.93rem}
+.mt{margin:8px 0;padding:12px 16px}
+.mt summary{display:flex;gap:10px;justify-content:space-between;align-items:center}
+.mt summary .tag{white-space:nowrap}
+.mt .see a{display:inline-block;margin:2px 12px 2px 0}
+.mt-q{padding-left:22px}.mt-q li{margin:8px 0}.mt-q .yl{font-weight:600;text-decoration:none;white-space:nowrap}
+.yrs{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}
+.yr{width:30px;text-align:center;font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 0}
+.yr i{display:block;font-style:normal;font-weight:700;min-height:1.1em;font-size:.85rem}
+.yr.on{background:var(--brand2);color:var(--brand);border-color:var(--brand)}
+/* light Hindi text on the blue tile, and room for the fixed header when a link jumps to a question */
+body.lang-both .mains .tile.go .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .mains .tile.go .l-hi.sub{color:#1C2747}}
+.mains .mq,.mains .mt,.mains .sec{scroll-margin-top:130px}
+/* one fold for each year */
+.my summary{cursor:pointer}.my:not([open])+.my summary,.my+.my summary{border-top:1px solid var(--line)}
+/* answer writing */
+.mw-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}
+.mw select{max-width:100%;padding:8px 10px;border:1px solid var(--line2);border-radius:var(--rs);background:var(--card);color:var(--ink);font:inherit}
+.mw-clock{font-variant-numeric:tabular-nums;font-size:1.5rem;font-weight:700}
+.mw-clock.over{color:var(--bad)}
+.mw textarea{width:100%;min-height:300px;padding:14px;border:1px solid var(--line2);border-radius:var(--rs);background:var(--card);color:var(--ink);font:1.02rem/1.7 var(--read);resize:vertical}
+.mw-wc{font-weight:600}.mw-wc.over{color:var(--bad)}
+.mw-ck{list-style:none;padding:0;margin:8px 0}.mw-ck label{display:flex;gap:10px;align-items:flex-start;padding:5px 0;cursor:pointer}.mw-ck input{margin-top:5px}
+.mw h2{font-size:1.1rem;margin:18px 0 6px}
+@media print{.mq{break-inside:avoid-page;border-bottom:1px solid #999!important;border-radius:0!important}}
+.mp{display:block}.mp+.mp{margin-top:.6em}
+</style><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="../app.html">Back them up, or use the site without internet</a>.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="../app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>(function(){var b=document.getElementById('mo-all'),d=document.querySelectorAll('.mq details');if(!d.length){b.remove();return}b.onclick=function(){var o=!d[0].open;d.forEach(function(x){x.open=o})};addEventListener('beforeprint',function(){d.forEach(function(x){x.open=true})})})();</script><script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script></body></html>

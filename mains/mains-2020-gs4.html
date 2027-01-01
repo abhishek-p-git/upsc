@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Mains 2020: General Studies IV</title><meta name="description" content="UPSC Mains 2020: General Studies IV with the official questions in English and Hindi and answer outlines."><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#2348C9"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}.filters button.on .hi-in{color:inherit;opacity:.85}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+/* drawings in the notes: data/figures/notes/*.svg */
+.nf{--c1:#257de0;--c2:#d9560f;--c3:#00897a;--c4:#a87400;--c5:#c2377c;--c6:#008a17;--c7:#6a4ce2;--c8:#d03434;--sea:#DCE9F3;--land:#FBF8F0;--edge:#A79F8C;--river:#3F82BE;margin:16px 0;padding:12px 12px 10px;border:1px solid var(--line);border-radius:14px;background:var(--card);max-width:600px}
+@media (prefers-color-scheme:dark){.nf{--c1:#5ba4f2;--c2:#f08a50;--c3:#2bbfae;--c4:#dca63a;--c5:#ec78a8;--c6:#4cc25c;--c7:#a89af3;--c8:#f07f80;--sea:#16222F;--land:#2C303A;--edge:#6B7285;--river:#6FAEE0}}
+.nf-s{overflow-x:auto}.nf svg{display:block;width:100%;height:auto;font-family:var(--ui);font-size:14px}
+.nf.wide{max-width:860px}.nf.wide svg{min-width:620px}
+.nf figcaption{font-family:var(--ui);font-size:.92rem;line-height:1.5;color:var(--muted);margin-top:8px}
+.nf text{fill:var(--ink);stroke:none}.nf .m{fill:var(--muted);font-size:12.5px}.nf .b{font-weight:700}.nf .s{font-size:12.5px}.nf .h{font-size:15px;font-weight:700}
+.nf .halo{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}.nf .hs{stroke:var(--sea)}.nf .hl{stroke:var(--land)}
+.nf .n,.nf .l,.nf .l2,.nf .dash,.nf .riv{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nf .l2{stroke:var(--line2)}.nf .dash{stroke:var(--muted);stroke-dasharray:5 5}.nf .riv{stroke:var(--river);stroke-width:2}
+.nf .paper{fill:var(--card)}.nf .sea{fill:var(--sea)}.nf .land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf .near{fill:var(--land);opacity:.55}
+.nf .ink{fill:var(--ink)}.nf .k{stroke-width:3}.nf .kk{stroke-width:7}
+.nf .c1{--c:var(--c1)}.nf .c2{--c:var(--c2)}.nf .c3{--c:var(--c3)}.nf .c4{--c:var(--c4)}.nf .c5{--c:var(--c5)}.nf .c6{--c:var(--c6)}.nf .c7{--c:var(--c7)}.nf .c8{--c:var(--c8)}.nf .c0{--c:var(--muted)}
+.nf .f{fill:var(--c)}.nf .t{fill:var(--c);fill-opacity:.2}.nf .tt{fill:var(--c);fill-opacity:.42}.nf .n{stroke:var(--c)}.nf .o{stroke:var(--c);stroke-width:1.6}
+.nf .num{fill:var(--card);font-weight:700;font-size:12.5px;text-anchor:middle}.nf .mid{text-anchor:middle}.nf .end{text-anchor:end}
+.nf-o{position:absolute;width:0;height:0}
+.nf-land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf-land path{vector-effect:non-scaling-stroke}.nf-near{fill:var(--land);opacity:.5}
+@media print{.nf{break-inside:avoid;max-width:520px}}
+@media (max-width:560px){.nf{padding:8px 6px;margin-left:-8px;margin-right:-8px}}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+/* backup and offline page */
+.ap .row{margin:10px 0}.ap .tr{grid-template-columns:minmax(0,1fr) auto}.ap .tr .row{margin:0;flex-wrap:nowrap}.ap .tr.ok b{color:var(--ok)}
+.ap .pgbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:520px}.ap .pgbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+.ap [hidden]{display:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vh:focus+*{outline:3px solid var(--brand)}
+.msgb{padding:10px 14px;border-radius:var(--rs);background:var(--brand2);max-width:76ch}.msgb.ok{background:var(--okbg)}.msgb.bad{background:var(--badbg)}
+body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
+.ap .tl+p{margin-top:10px}@media (max-width:520px){.ap .tr .row{flex-direction:column;align-items:stretch;gap:6px}.ap .tr .btn{padding:8px 12px}}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../mains/index.html" class=on aria-current=page><span class="l-en">Mains</span><span class="l-hi">मुख्य परीक्षा</span></a><a href="../practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page mains"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../mains/index.html"><span class="l-en">Mains</span><span class="l-hi">मुख्य परीक्षा</span></a></div><h1><span class="l-en">Mains 2020: General Studies IV</span><span class="l-hi sub">मुख्य परीक्षा 2020: सामान्य अध्ययन IV</span></h1><p class="lede"><span class="l-en">Questions as UPSC printed them. Outlines are added year by year, newest first.</span><span class="l-hi sub">प्रश्न वैसे ही हैं जैसे UPSC ने छापे। रूपरेखाएँ वर्ष-दर-वर्ष जोड़ी जा रही हैं, नया वर्ष पहले।</span></p><div class="row noprint" style="margin-bottom:14px"><button class="btn" id="mo-all"><span class="l-en">Open all outlines</span><span class="l-hi sub">सभी रूपरेखाएँ खोलें</span></button><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi sub">प्रिंट या PDF</span></button><a class="btn" href="https://www.upsc.gov.in/uploads/2026/07/general-studies-paper-iv-4-1.pdf" rel="noopener"><span class="l-en">UPSC’s PDF</span><span class="l-hi sub">UPSC का PDF</span></a></div><article class="card mq" id="q1a"><div class="mq-h"><b>1(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-human"><span class="l-en">Ethics in human action</span><span class="l-hi sub">मानवीय क्रियाओं में नीतिशास्त्र</span></a> <a class="mq-t" href="topics.html#gs4-values"><span class="l-en">Human values and great lives</span><span class="l-hi sub">मानवीय मूल्य और महान जीवन</span></a></div><div class="mq-q"><p class="l-en">Discuss the role of ethics and values in enhancing the following three major components of Comprehensive National Power (CNP) viz. human capital, soft power (culture and policies) and social harmony.</p><p class="l-hi sub" lang="hi">व्यापक राष्ट्रीय शक्ति (सी.एन.पी.) के तीन मुख्य घटकों जैसे मानवीय पूँजी, मृदु शक्ति (संस्कृति और नीतियां) तथा सामाजिक सद्भाव की अभिवृद्धि में नीति-शास्त्र और मूल्यों की भूमिका का विवेचन कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-1a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q1b"><div class="mq-h"><b>1(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-values"><span class="l-en">Human values and great lives</span><span class="l-hi sub">मानवीय मूल्य और महान जीवन</span></a></div><div class="mq-q"><p class="l-en">“Education is not an injunction, it is an effective and pervasive tool for all round development of an individual and social transformation”. Examine the New Education Policy, 2020 (NEP, 2020) in light of the above statement.</p><p class="l-hi sub" lang="hi">“शिक्षा एक निषेधाज्ञा नहीं है, यह व्यक्ति के समग्र विकास और सामाजिक बदलाव के लिए एक प्रभावी और व्यापक साधन है।” उपरोक्त कथन के आलोक में नई शिक्षा नीति, 2020 (एन.इ.पी., 2020) का परीक्षण कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-1b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q2a"><div class="mq-h"><b>2(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-attitude"><span class="l-en">Attitude and persuasion</span><span class="l-hi sub">अभिवृत्ति और अनुनय</span></a> <a class="mq-t" href="topics.html#gs4-values"><span class="l-en">Human values and great lives</span><span class="l-hi sub">मानवीय मूल्य और महान जीवन</span></a></div><div class="mq-q"><p class="l-en">“Hatred is destructive of a person’s wisdom and conscience that can poison a nation’s spirit.” Do you agree with this view? Justify your answer.</p><p class="l-hi sub" lang="hi">“घृणा व्यक्ति की बुद्धिमत्ता और अन्तःकरण के लिए संहारक है जो राष्ट्र के चित् को विषाक्त कर सकती है।” क्या आप इस विचार से सहमत हैं? अपने उत्तर की तर्कसंगत व्याख्या करें।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-2a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q2b"><div class="mq-h"><b>2(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-ei"><span class="l-en">Emotional intelligence</span><span class="l-hi sub">भावनात्मक समझ</span></a></div><div class="mq-q"><p class="l-en">What are the main components of emotional intelligence (EI)? Can they be learned? Discuss.</p><p class="l-hi sub" lang="hi">संवेगात्मक बुद्धि के मुख्य घटक क्या हैं? क्या उन्हें सीखा जा सकता है? विवेचना कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-2b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q3a"><div class="mq-h"><b>3(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-think"><span class="l-en">Moral thinkers of India and the world</span><span class="l-hi sub">भारत तथा विश्व के नैतिक विचारक</span></a></div><div class="mq-q"><p class="l-en">What teachings of Buddha are most relevant today and why? Discuss.</p><p class="l-hi sub" lang="hi">बुद्ध की कौन सी शिक्षाएँ आज सर्वाधिक प्रासंगिक हैं और क्यों? विवेचना कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-3a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q3b"><div class="mq-h"><b>3(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-think"><span class="l-en">Moral thinkers of India and the world</span><span class="l-hi sub">भारत तथा विश्व के नैतिक विचारक</span></a> <a class="mq-t" href="topics.html#gs4-admin"><span class="l-en">Ethics in public administration</span><span class="l-hi sub">लोक प्रशासन में नीतिशास्त्र</span></a></div><div class="mq-q"><p class="l-en">‘The will to power exists, but it can be tamed and be guided by rationality and principles of moral duty.’ Examine this statement in the context of international relations.</p><p class="l-hi sub" lang="hi">‘शक्ति की इच्छा विद्यमान है, लेकिन विवेकशीलता और नैतिक कर्त्तव्य के सिद्धांतों से उसे साधित और निर्देशित किया जा सकता है।’ अंतर्राष्ट्रीय सम्बन्धों के संदर्भ में इस कथन का परीक्षण कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-3b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q4a"><div class="mq-h"><b>4(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-admin"><span class="l-en">Ethics in public administration</span><span class="l-hi sub">लोक प्रशासन में नीतिशास्त्र</span></a> <a class="mq-t" href="topics.html#gs4-human"><span class="l-en">Ethics in human action</span><span class="l-hi sub">मानवीय क्रियाओं में नीतिशास्त्र</span></a></div><div class="mq-q"><p class="l-en">Distinguish between laws and rules. Discuss the role of ethics in formulating them.</p><p class="l-hi sub" lang="hi">विधि और नियम के बीच विभेदन कीजिए। इनके सूत्रीकरण में नीति-शास्त्र की भूमिका का विवेचन कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-4a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q4b"><div class="mq-h"><b>4(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-attitude"><span class="l-en">Attitude and persuasion</span><span class="l-hi sub">अभिवृत्ति और अनुनय</span></a> <a class="mq-t" href="topics.html#gs4-aptitude"><span class="l-en">Aptitude and the values of the civil service</span><span class="l-hi sub">सिविल सेवा की अभिरुचि और मूल्य</span></a></div><div class="mq-q"><p class="l-en">A positive attitude is considered to be an essential characteristic of a civil servant who is often required to function under extreme stress. What contributes to a positive attitude in a person?</p><p class="l-hi sub" lang="hi">सकारात्मक अभिवृत्ति एक लोक सेवक की अनिवार्य विशेषता मानी जाती है जिसे प्रायः नितान्त दबाव में कार्य करना पड़ता है। एक व्यक्ति की सकारात्मक अभिवृत्ति में क्या योगदान देता है?</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-4b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q5a"><div class="mq-h"><b>5(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-think"><span class="l-en">Moral thinkers of India and the world</span><span class="l-hi sub">भारत तथा विश्व के नैतिक विचारक</span></a> <a class="mq-t" href="topics.html#gs4-values"><span class="l-en">Human values and great lives</span><span class="l-hi sub">मानवीय मूल्य और महान जीवन</span></a></div><div class="mq-q"><p class="l-en">What are the main factors responsible for gender inequality in India? Discuss the contribution of Savitribai Phule in this regard.</p><p class="l-hi sub" lang="hi">भारत में लैंगिक असमानता के लिए कौन से मुख्य कारक उत्तरदायी हैं? इस संदर्भ में सावित्रीबाई फूले के योगदान का विवेचन कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-5a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q5b"><div class="mq-h"><b>5(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-values"><span class="l-en">Human values and great lives</span><span class="l-hi sub">मानवीय मूल्य और महान जीवन</span></a></div><div class="mq-q"><p class="l-en">‘The current internet expansion has instilled a different set of cultural values which are often in conflict with traditional values.’ Discuss.</p><p class="l-hi sub" lang="hi">‘सामयिक इंटरनेट विस्तारण ने सांस्कृतिक मूल्यों के एक भिन्न समूह को मनासीन किया है, जो प्राय: परम्परागत मूल्यों से संघर्षशील रहते हैं।’ विवेचना कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-5b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q6a"><div class="mq-h"><b>6(a)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-think"><span class="l-en">Moral thinkers of India and the world</span><span class="l-hi sub">भारत तथा विश्व के नैतिक विचारक</span></a> <a class="mq-t" href="topics.html#gs4-values"><span class="l-en">Human values and great lives</span><span class="l-hi sub">मानवीय मूल्य और महान जीवन</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">What do each of the following quotations mean to you?</span><span class="mp">“Condemn none: if you can stretch out a helping hand, do so. If not, fold your hands, bless your brothers, and let them go their own way.” — Swami Vivekanand</span></p><p class="l-hi sub" lang="hi"><span class="mp">निम्नलिखित में से प्रत्येक उद्धरण का आपके विचार से क्या अभिप्राय है?</span><span class="mp">“किसी की भर्त्सना नहीं कीजिए: अगर आप मदद का हाथ आगे बढ़ा सकते हैं, तो ऐसा कीजिए। यदि नहीं तो आप हाथ जोड़िए, अपने बंधुओं को आशीर्वचन दीजिए और उन्हें अपने मार्ग पर जाने दीजिए।” – स्वामी विवेकानंद</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-6a"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q6b"><div class="mq-h"><b>6(b)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-think"><span class="l-en">Moral thinkers of India and the world</span><span class="l-hi sub">भारत तथा विश्व के नैतिक विचारक</span></a> <a class="mq-t" href="topics.html#gs4-values"><span class="l-en">Human values and great lives</span><span class="l-hi sub">मानवीय मूल्य और महान जीवन</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">What do each of the following quotations mean to you?</span><span class="mp">“The best way to find yourself is to lose yourself in the service of others.” — Mahatma Gandhi</span></p><p class="l-hi sub" lang="hi"><span class="mp">निम्नलिखित में से प्रत्येक उद्धरण का आपके विचार से क्या अभिप्राय है?</span><span class="mp">“स्वयं को खोजने का सर्वोत्तम मार्ग यह है कि अपने आप को अन्य की सेवा में खो दें।” – महात्मा गाँधी</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-6b"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q6c"><div class="mq-h"><b>6(c)</b><span class="tag"><span class="l-en">10 marks</span><span class="l-hi sub">10 अंक</span></span><span class="tag"><span class="l-en">150 words</span><span class="l-hi sub">150 शब्द</span></span><a class="mq-t" href="topics.html#gs4-think"><span class="l-en">Moral thinkers of India and the world</span><span class="l-hi sub">भारत तथा विश्व के नैतिक विचारक</span></a> <a class="mq-t" href="topics.html#gs4-values"><span class="l-en">Human values and great lives</span><span class="l-hi sub">मानवीय मूल्य और महान जीवन</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">What do each of the following quotations mean to you?</span><span class="mp">“A system of morality which is based on relative emotional values is a mere illusion, a thoroughly vulgar conception which has nothing sound in it and nothing true.” — Socrates</span></p><p class="l-hi sub" lang="hi"><span class="mp">निम्नलिखित में से प्रत्येक उद्धरण का आपके विचार से क्या अभिप्राय है?</span><span class="mp">“नैतिकता की एक व्यवस्था जो कि सापेक्ष भावनात्मक मूल्यों पर आधारित है केवल एक भ्रांति है, एक अत्यंत अशिष्ट अवधारण जिसमें कुछ भी युक्तिसंगत नहीं है और न ही सत्य।” – सुकरात</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-6c"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q7"><div class="mq-h"><b>7</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">Rajesh Kumar is a senior public servant, with a reputation of honesty and forthrightness, currently posted in the Finance Ministry as Head of the Budget Division. His department is presently busy in organising the budgetary support to the states, four of which are due to go to the polls within the financial year. year’s annual budget had allotted 8300 crores for National Housing Scheme (NHS), a centrally sponsored social housing scheme for the weaker sections of society. ¥775 crores have been drawn for NHS till June. The Ministry of Commerce had long been pursuing a case for setting up a Special Economic Zone (SEZ) in a southern state to boost exports. After two years of detailed discussions between the centre and state, the Union Cabinet approved the project in August. Process was initiated to acquire the necessary land. Eighteen months ago a leading Public Sector Unit (PSU) had projected the need for setting up a large natural gas processing plant in a northern state for the regional gas grid. The required land is already in possession of the PSU. The gas grid is an essential component of the national energy security strategy. After three rounds of global bidding the project was allotted to an MNC, M/s XYZ Hydrocarbons. The first tranche of payment to the MNC is scheduled to be made in December. Finance Ministry was asked for a timely allocation of an additional ¥6000 crores for these two developmental projects. It was decided to recommend re-appropriation of this entire amount from the NHS allocation. The file was forwarded to Budget Department for their comments and further processing. On studying the case file, Rajesh Kumar realized that this re-appropriation may cause inordinate delay in the execution of NHS, a project much publicized in the rallies of senior politicians. Correspondingly, non-availability of finances would cause financial loss in the SEZ and national embarrassment due to delayed payment in an international project. Rajesh Kumar discussed the matter with his seniors. He was conveyed that this politically sensitive situation needs to be processed immediately. Rajesh Kumar realized that diversion of funds from NHS could raise difficult questions for the government in the Parliament. Discuss the following with reference to this case:</span><span class="mp">(a) Ethical issues involved in re-appropriation of funds from a welfare project to the developmental projects.</span><span class="mp">(b) Given the need for proper utilization of public funds, discuss the options available to Rajesh Kumar. Is resigning a worthy option?</span></p><p class="l-hi sub" lang="hi"><span class="mp">राजेश कुमार एक वरिष्ठ लोक सेवक हैं, जिनकी ईमानदारी और स्पष्टवादिता की प्रतिष्ठा है, आजकल वित्त मंत्रालय के बजट विभाग के प्रमुख हैं। वर्तमान में उनका विभाग राज्यों को बजटीय सहायता की व्यवस्था करने में व्यस्त है, जिनमें से चार राज्यों में इसी वित्तीय वर्ष में चुनाव होने वाले हैं। इस वर्ष के वार्षिक बजट ने राष्ट्रीय आवास योजना (एन.एच.एस.) को 8300 करोड़ रुपये आबंटित किए थे। यह समाज के कमजोर समूहों के लिए केंद्र प्रायोजित सामाजिक आवास योजना है। जून माह तक 775 करोड़ रुपये एन.एच.एस. हेतु लिए गए हैं। निर्यात को बढ़ावा देने के लिए वाणिज्य मंत्रालय काफी समय से एक दक्षिणी राज्य में विशेष आर्थिक ज़ोन (एस.ई.ज़ेड) स्थापित करने की पैरवी कर रहा है। केंद्र और राज्य के मध्य दो वर्षों तक चली विस्तृत चर्चा के बाद अगस्त माह में केंद्रीय मंत्रिमंडल ने इस योजना की स्वीकृति प्रदान कर दी। आवश्यक भूमि प्राप्त करने के लिए प्रक्रिया प्रारम्भ कर दी गई। अट्ठारह माह पूर्व एक उत्तरी राज्य में क्षेत्रीय गैस ग्रिड़ के लिए एक प्रमुख सार्वजनिक क्षेत्र की इकाई ने विशाल गैस प्रसंस्करण संयंत्र स्थापित करने की आवश्यकता बताई थी। सार्वजनिक क्षेत्र की इकाई (पी.एस.यू.) के पास आवश्यक भूमि पहले से ही है। राष्ट्रीय ऊर्जा सुरक्षा व्यूहरचना में यह गैस ग्रिड़ एक अनिवार्य घटक है। वैश्विक बोली (ग्लोबल बिडिंग) के तीन चरणों के बाद इस योजना को एक बहुराष्ट्रीय उद्योग (एम.एन.सी.) मैसर्स एक्स वाई ज़ेड हाइड्रोकार्बन को आबंटित किया गया। दिसम्बर में इस बहुराष्ट्रीय उद्योग को भुगतान की पहली किश्त देना निर्धारित है। इन दो विकास योजनाओं को समय से 6000 करोड़ रुपये की अतिरिक्त राशि आबंटित करने के लिए वित्त मंत्रालय को कहा गया। यह निर्णय लिया गया कि पूरी राशि एन.एच.एस. आबंटन में से पुनर्विनियोजित करने की संस्तुति की जाए। फाइल को समीक्षा और अग्रिम कार्यवाही के लिए बजट विभाग में प्रेषित कर दिया गया। फाइल का अध्ययन करने पर राजेश कुमार को यह आभास हुआ कि पुनर्विनियोजन करने से एन.एच.एस. योजना को क्रियान्वित करने में अत्यधिक विलम्ब हो सकता है, वरिष्ठ राजनेताओं के द्वारा आयोजित सभाओं में इस योजना की काफी चर्चा हुई थी। दूसरी ओर वित्त की अनुपलब्धता से एस.ई.ज़ेड. में वित्तीय क्षति होगी और अंतर्राष्ट्रीय योजना में भुगतान से राष्ट्रीय शर्मिंदगी भी। राजेश कुमार ने इस प्रसंग पर अपने वरिष्ठ अधिकारियों के साथ विचार-विमर्श किया। उन्हें बताया गया कि राजनीतिक रूप से इस संवेदनशील स्थिति पर तुरंत कार्यवाही होनी चाहिए। राजेश कुमार ने महसूस किया कि एन.एच.एस. योजना से राशि के विपथन पर सरकार के लिए संसद में कठिन प्रश्न खड़े हो सकते हैं। इस प्रसंग के संदर्भ में निम्नलिखित का विवेचन कीजिए:</span><span class="mp">(a) कल्याणकारी योजना से विकास योजना में राशि के पुनर्विनियोजन में निहित नीतिपरक मुद्दे।</span><span class="mp">(b) सार्वजनिक राशि के उचित उपयोग की आवश्यकता को ध्यान में रखते हुए, राजेश कुमार के समक्ष उपलब्ध विकल्पों का विवेचन कीजिए। क्या पदत्याग एक योग्य विकल्प है?</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-7"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q8"><div class="mq-h"><b>8</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">The Chairman of Bharat Missiles Ltd (BML) was watching a program on TV wherein the Prime Minister was addressing the nation on the necessity of developing a self-reliant India. He subconsciously nodded in agreement and smiled to himself as he mentally reviewed BML’s journey in the past two decades. BML had admirably progressed from producing first generation anti-tank guided missiles (ATGMs) to designing and producing state of the art ATGM weapon systems that would be the envy of any army. He sighed in reconciliation with his assumptions that the government would probably not alter the status quo of a ban on export of military weaponry. To his surprise, the very next day he got a telephone call from the Director General, Ministry of Defence, asking him to discuss the modalities of increasing BML production of ATGMs as there is a possibility of exporting the same to a friendly foreign country. The Director General wanted the Chairman to discuss the details with his staff at Delhi next week. Two days later, at a press conference, the Defence Minister stated that he aims to double the current weapons export levels within five years. This would give an impetus to financing the development and manufacture of indigenous weapons in the country. He also stated that all indigenous arms manufacturing nations have a very good record of international arms trade. As Chairman of BML, what are your views on the following points?</span><span class="mp">(a) As an arms exporter of a responsible nation like India, what are the ethical issues involved in arms trade?</span><span class="mp">(b) List five ethical factors that would influence the decision to sell arms to foreign governments.</span></p><p class="l-hi sub" lang="hi"><span class="mp">भारत मिसाईल लिमिटेड (बी.एम.एल.) के अध्यक्ष टीवी पर एक कार्यक्रम देख रहे थे जिसमें प्रधानमंत्री आत्मनिर्भर भारत के विकास की आवश्यकता पर राष्ट्र को सम्बोधित कर रहे थे। अवचेतन रूप में उन्होंने हामी भरी और मन ही मन मुस्कुराते हुए बी.एम.एल. की विगत दो दशकों की यात्रा की मानसिक पुनर्समीक्षा की। प्रथम पीढी (फर्स्ट जेनरेशन) की एण्टी-टैंक गाईडेड मिसाईल (ए.टी.जी.एम.) के उत्पादन में प्रशंसनीय रूप से आगे बढ़ कर बी.एम.एल. अब अत्याधुनिक तकनीक पर आधारित ए.टी.जी.एम. हथियार प्रणालियों के डिजाइन और उनका उत्पादन कर रहा था जो विश्व की किसी भी सेना के लिए ईर्ष्या का कारण होंगे। आह भरते हुए उन्होंने अपनी इस पूर्वधारणा के साथ समझौता किया कि संभवतया सरकार सैनिक हथियारों निर्यात पर प्रतिबंध की यथास्थिति को नहीं बदलेगी। उन्हें आश्चर्य हुआ कि अगले ही दिन महानिदेशक, रक्षा मंत्रालय से बी.एम.एल. द्वारा ए.टी.जी.एम. के उत्पादन में वृद्धि करने की रीतियों पर चर्चा करने के लिए उन्हें फोन आया क्योंकि संभावना है कि एक मित्र विदेशी देश को उनका निर्यात किया जा सकता है। महानिदेशक चाहते थे कि अध्यक्ष अगले सप्ताह दिल्ली में उनके अधिकारियों से विस्तृत चर्चा करें। दो दिन बाद, एक संवाददाता सम्मेलन में, रक्षामंत्री ने कहा कि अगले पाँच वर्षों में वे वर्तमान हथियार निर्यात स्तरों को दो-गुना करने का ध्येय रखते हैं। यह देशज हथियारों के विकास और निर्माण के वित्तपोषण को प्रोत्साहन देगा। उन्होंने यह भी कहा कि सभी देशज हथियार निर्माता राष्ट्रों का अंतर्राष्ट्रीय हथियार व्यापार में बड़ा अच्छा रिकॉर्ड है। बी.एम.एल. के अध्यक्ष के रूप में निम्नलिखित बिंदुओं पर आपके क्या विचार हैं:</span><span class="mp">(a) हथियार निर्यातक के रूप में भारत जैसे उत्तरदायी देश के हथियार व्यापार में नीतिपरक मुद्दे क्या हैं?</span><span class="mp">(b) विदेशी सरकारों को हथियारों के विक्रय संबंधी निर्णय को प्रभावित करने वाले पाँच नीतिपरक कारकों को सूचीबद्ध कीजिए।</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-8"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q9"><div class="mq-h"><b>9</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">Rampura, a remote district inhabited by a tribal population, is marked by extreme backwardness and abject poverty. Agriculture is the mainstay of the local population, though it is primarily subsistence due to the very small land holdings. There is insignificant industrial or mining activity. Even the targeted welfare programs have inadequately benefited the tribal population. In this restrictive scenario, the youth has begun to migrate to other states to supplement the family income. Plight of minor girls is that their parents are persuaded by labour contractors to send them to work in the Bt Cotton farms of a nearby state. The soft fingers of the minor girls are well suited for plucking the cotton. The inadequate living and working conditions in these farms have caused serious health issues for the minor girls. NGOs in the districts of domicile and the cotton farms appear to be compromised and have not effectively espoused the twin issues of child labour and development of the area.</span><span class="mp">You are appointed as the District Collector of Rampura. Identify the ethical issues involved. Which specific steps will you initiate to ameliorate the conditions of minor girls of your district and to improve the over-all economic scenario in the district?</span></p><p class="l-hi sub" lang="hi"><span class="mp">एक सुदूर जनजाति बहुल जिला, अत्यधिक पिछड़ेपन और दयनीय निर्धनता से ग्रसित है। कृषि स्थानीय आबादी की आजीविका का मुख्य साधन है लेकिन बहुत छोटे भूस्वामित्व के कारण यह मुख्यतया निर्वाह-खेती तक सीमित है। औद्योगिक या खनन गतिविधियाँ यहाँ नगण्य हैं। यहाँ तक कि लक्ष्यित कल्याणकारी कार्यक्रमों से भी जनजाति आबादी को अपर्याप्त लाभ हुआ है। इस प्रतिबंधित परिदृश्य में, पारिवारिक आय के अनुपूरण हेतु युवाओं को समीप स्थित राज्यों में पलायन करना पड़ रहा है। अवयस्क लड़कियों की व्यथा यह है कि श्रमिक ठेकेदार उनके माता-पिता को बहला फुसला कर उन्हें एक नज़दीक राज्य में बी.टी. कपास फार्मों में काम करने भेज देते हैं। इन अवयस्क लड़कियों की कोमल अंगुलियां कपास चुनने के लिए अधिक उपयुक्त होती हैं। इन फार्मों में रहने और काम करने की अपर्याप्त स्थितियों के कारण अवयस्क लड़कियों के लिए गंभीर स्वास्थ्य समस्याएँ पैदा हो गई हैं। मूल निवास और कपास फार्मों के जिलों में स्वयंसेवी संगठन भी निष्प्रभावी लगते हैं और उन्होंने क्षेत्र के बाल श्रम और विकास की दोहरी समस्याओं हेतु कोई ठोस प्रयास नहीं किए हैं।</span><span class="mp">आप को रामपुरा का जिला कलेक्टर नियुक्त किया जाता है। यहाँ निहित नीतिपरक मुद्दों की पहचान कीजिए। अपने जिले के सम्पूर्ण आर्थिक परिदृश्य को सुधारने और अवयस्क लड़कियों की स्थितियों में सुधार लाने के लिए आप क्या विशिष्ट कदम उठायेंगे?</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-9"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q10"><div class="mq-h"><b>10</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en">You are a municipal commissioner of a large city, having the reputation of a very honest and upright officer. A huge multipurpose mall is under construction in your city in which a large number of daily wage earners are employed. One night, during monsoons, a big chunk of the roof collapsed causing instant death of four labourers including two minors. Many more were seriously injured requiring immediate medical attention. The mishap resulted in a big hue and cry, forcing the government to institute an enquiry. Your preliminary enquiry has revealed a series of anomalies. The material used for the construction was of poor quality. Despite the approved building plans permitting only one basement, an additional basement has been constructed. This was overlooked during the periodic inspections by the building inspector of the municipal corporation. In your enquiry, you noticed that the construction of the mall was given the green signal despite encroaching on areas earmarked for a green belt and a slip road in the Zonal Master Plan of the city. The permission to construct the mail was accorded by the previous Municipal Commissioner who is not only your senior and well known to you professionally, but also a good friend. Prima facie, the case appears to be of a widespread nexus between officials of the Municipal Corporation and the builders. Your colleagues are putting pressure on you to go slow in the enquiry. The builder, who is rich and influential, happens to be a close relative of a powerful minister in the state cabinet. The builder is persuading you to hush up the matter, promising you a fortune to do so. He also hinted that if this matter is not resolved at the earliest in his favour there is somebody in his office who is waiting to file a case against you under the POSH Act. Discuss the ethical issues involved in the case. What are the options available to you in this situation? Explain your selected course of action.</p><p class="l-hi sub" lang="hi">आप एक बड़े नगर के निगम आयुक्त हैं तथा आपकी छवि एक अत्यंत ईमानदार और कर्त्तव्यनिष्ठ अधिकारी की है। आपके नगर में एक विशाल बहुउद्देशीय मॉल निर्माणाधीन है जिसमें बड़ी संख्या में दैनिक मजदूरी पाने वाले श्रमिक कार्यरत हैं। मानसून के दौरान एक रात छत का बड़ा भाग गिर जाता है जिससे चार श्रमिकों की तात्कालिक मृत्यु हो जाती है जिनमें दो अवयस्क हैं। अनेक श्रमिक गंभीर रूप से घायल हो गए और उन्हें तत्काल चिकित्सा सेवा की आवश्यकता थी। दुर्घटना से मचे हाहाकार ने सरकार को जाँच के आदेश देने हेतु बाध्य किया। प्रारंभिक जाँच में अनेक विसंगतियों का खुलासा हुआ। निर्माण में लाई गई सामग्री निम्न गुणवत्ता की थी। स्वीकृत निर्माण योजना में केवल एक निम्नतल की अनुमति थी लेकिन एक अतिरिक्त निम्नतल का निर्माण कर लिया गया। नगर निगम के इंस्पेक्टर द्वारा समय-समय पर किए. गए निरीक्षण के दौरान इसको अनदेखा किया गया। अपनी जाँच के दौरान आपने पाया कि मास्टर प्लान में उल्लिखित हरित पट्टी एवं एक अभिगम मार्ग के प्रावधान के बाद भी मॉल के निर्माण को अनुमति प्रदान कर दी गई। मॉल के निर्माण की स्वीकृति पूर्व निगम आयुक्त के द्वारा दी गई थी जो न केवल आपके वरिष्ठ हैं और पेशेवर रूप से आपसे अच्छी तरह परिचित हैं, साथ ही आपके अच्छे मित्र भी हैं। प्रथमदृष्ट्या, यह प्रसंग नगर निगम के अधिकारियों और निर्माणकर्ता के बीच व्यापक सांठगांठ प्रतीत होता है। आपके सहकर्मी आप पर जाँच को मंद गति से करने का दबाव डाल रहे हैं। निर्माणकर्ता, जो कि समृद्ध और प्रभावशाली है, राज्य मंत्रिमंडल के एक शक्तिशाली मंत्री का निकट का रिश्तेदार है। निर्माणकर्ता आपको बड़ी राशि देने का वादा कर के प्रसंग को रफादफा करने के लिए बहला फुसला रहा है। वो यह भी ईशारा करता है कि यदि प्रसंग उसके हित में शीघ्र निपटाया नहीं जाता है तो कार्यालय में कोई आपके विरुद्ध यौन उत्पीड़न कार्यस्थल अधिनियम (पोश एक्ट) के अंतर्गत मामला दर्ज करने का इंतज़ार कर रही है। इस प्रसंग में निहित नीतिपरक मुद्दों का विवेचन कीजिए। इस परिस्थिति में आपके पास कौन-कौन से विकल्प उपलब्ध हैं? आप के द्वारा चयनित क्रियाविधि को स्पष्ट कीजिए।</p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-10"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q11"><div class="mq-h"><b>11</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">Parmal is a small but underdeveloped district. It has rocky terrain that is not suitable for agriculture, though some subsistence agriculture is being done on small plots of land. The area receives adequate rainfall and has an irrigation canal flowing through it. Amria, its administrative centre, is a medium sized town. It houses a large district hospital, an Industrial Training Institute and some privately owned skill training centres. It has all the facilities of a district headquarters. A trunk railway line passes approximately 50 kilometres from Amria. Its poor connectivity is a major reason for the absence of any major industry therein. The state government offers a 10 years tax holiday as an incentive to new industry.</span><span class="mp">In 2010 Anil, an industrialist, decided to take benefits to set up Amria Plastic Works (APW) in Noora village, about 20 km from Amria. While the factory was being built, Anil hired the required key labour and got them trained at the skill training 1 centres at Amria. This act of his made the key personnel very loyal to APW.</span><span class="mp">APW started production in 2011 with the labour drawn fully from Noora village. The villagers were very happy to get employment near their homes and were motivated by the key personnel to meet the production targets with high quality. APW started making large profits, a sizeable portion of which was used to improve the quality of life in Noora. By 2016, Noora could boast of a greener village and a renovated village temple. Anil liaised with the local MLA to increase the frequency of the bus services to Amria. The government also opened a primary health care centre and primary school at Noora in buildings constructed by APW. APW used its CSR funds to set up women’s self-help groups, subsidize primary education to the village children and procure an ambulance for use by its employees and the needy.</span><span class="mp">In 2019, there was a minor fire in APW. It was quickly extinguished as fire safety protocols were in place in the factory. Investigations revealed that the factory had been using electricity in excess of its authorized capacity. This was soon rectified. The next year, due to a nationwide lockdown, the requirement of production fell for four months. Anil decided that all employees would be paid regularly. He employed them to plant trees and improve the village habitat.</span><span class="mp">APW had developed a reputation of high quality production and a motivated workforce.</span><span class="mp">Critically analyse the story of APW and state the ethical issues involved. Do you consider APW as a role model for development of backward areas? Give reasons.</span></p><p class="l-hi sub" lang="hi"><span class="mp">परमल एक छोटा लेकिन अविकसित जिला है। यहाँ की जमीन पथरीली है जो कृषि योग्य नहीं है, यद्यपि थोड़ी जीविका कृषि ज़मीन के छोटे टुकड़ों पर की जाती है। क्षेत्र में पर्याप्त वर्षा होती है और सिंचाई की एक नहर वहाँ से बहती है। अमरिया एक मध्यम श्रेणी का शहर है जो कि इस जिले का प्रशासनिक केंद्र है। यहाँ एक बड़ा जिला अस्पताल, एक औद्योगिक प्रशिक्षण संस्थान और कुछ निजी कौशल प्रशिक्षण केंद्र हैं। एक जिला मुख्यालय की सभी सुविधाएं यहाँ उपलब्ध हैं। अमरिया से लगभग 50 कि.मी. दूर एक मुख्य रेलवे लाईन गुजरती है। इसकी कमज़ोर संयोजकता यहाँ पर किसी भी प्रकार के बड़े उद्योग के अभाव का मुख्य कारण है। नए उद्योग को बढ़ावा देने के लिए राज्य सरकार ने 10 वर्षों के लिए करावकाश दे रखा है।</span><span class="mp">वर्ष 2010 में, अनिल, एक उद्योगपति ने विभिन्न लाभों को लेने के लिए नूरा गाँव में, जो कि अमरिया से 20 कि.मी. दूर है, अमरिया प्लास्टिक वर्क्स (ए.पी.डब्ल्यू.) स्थापित करने का निर्णय लिया। जिस समय इस फैक्टरी का निर्माण हो रहा था तब अनिल ने आवश्यक मुख्य श्रमिकों को रोजगार दे कर उन्हें अमरिया के कौशल प्रशिक्षण केंद्रों में प्रशिक्षित करवाया। उसके इस कृत्य से मुख्य श्रमिक ए.पी.डब्ल्यू. के प्रति बहुत वफादार हो गए।</span><span class="mp">नूरा गाँव से ही सभी श्रमिकों को लेकर ए.पी.डब्ल्यू ने 2011 में उत्पादन प्रारम्भ किया। अपने घरों के पास ही रोजगार प्राप्त कर के गाँव वाले बहुत खुश थे और मुख्य श्रमिकों ने उन्हें उत्पादन के लक्ष्यों को उच्च गुणवत्ता के साथ पूरा करने के लिए प्रेरित किया। ए.पी.डब्ल्यू ने बहुत लाभ कमाना प्रारम्भ किया जिसका एक बड़ा भाग नूरा गाँव में जीवन स्तर को सुधारने के लिए उपयोग में लिया गया। 2016 तक नूरा गाँव एक हरा-भरा गाँव होने का तथा गाँव के मंदिर के पुनर्निर्माण पर गर्व कर सकता था। स्थानीय विधायक से संपर्क साध कर अनिल ने अमरिया जाने के लिए गाँव से बस सेवाओं की निरंतरता भी बढ़ा दी। सरकार ने नूरा गाँव में ए.पी.डब्ल्यू, द्वारा निर्मित भवनों में एक प्राथमिक स्वास्थ्य केंद्र और प्राथमिक विद्यालय भी खोल दिया। अपने सी.एस.आर. कोष का उपयोग करते हुए ए.पी.डब्ल्यू ने महिला स्वयं सहायता समूह स्थापित किए, गाँव के बच्चों को प्राथमिक शिक्षा के लिए उपदान प्रदान किया और अपने कर्मचारियों और गरीबों के उपयोग के लिए एक रोगी वाहन प्राप्त किया।</span><span class="mp">2019 में ए.पी.डब्ल्यू, में एक छोटी सी आग लगी। चूंकि फैक्टरी में अग्नि शमन सुरक्षा की उपयुक्त व्यवस्था थी इसलिए आग को, शीघ्र बुझा दिया गया। जाँच में पता चला कि फैक्टरी अपनी अधिकृत क्षमता से अधिक बिजली का उपयोग कर रही थी। इसे शीघ्र ही सुलझा लिया गया। अगले वर्ष देशव्यापी लॉकडाउन के कारण उत्पादन की आवश्यकता में चार महीनों के लिए गिरावट आ गई। अनिल ने निर्णय लिया कि सभी कर्मचारियों को नियमित रूप से भुगतान किया जाएगा। उसने कर्मचारियों को वृक्षरोपण और गाँव के प्राकृतिक वास को सुधारने के लिए काम में लिया।</span><span class="mp">ए.पी.डब्ल्यू. ने उच्चस्तरीय उत्पादन और अभिप्रेरित श्रमिक बल की ख्याति अर्जित की।</span><span class="mp">ए.पी.डब्ल्यू, की कहानी का आलोचनात्मक परीक्षण कीजिए और अंतर्निहित नीतिपरक मुद्दों का उल्लेख कीजिए। क्या आप ए.पी.डब्ल्यू, को पिछड़े हुए क्षेत्रों के विकास के लिए आदर्श मॉडल के रूप में देखते हैं? कारण दीजिए।</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-11"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article><article class="card mq" id="q12"><div class="mq-h"><b>12</b><span class="tag"><span class="l-en">20 marks</span><span class="l-hi sub">20 अंक</span></span><span class="tag"><span class="l-en">250 words</span><span class="l-hi sub">250 शब्द</span></span><a class="mq-t" href="topics.html#gs4-case"><span class="l-en">Case studies</span><span class="l-hi sub">केस स्टडी</span></a></div><div class="mq-q"><p class="l-en"><span class="mp">Migrant workers have always remained at the socio-economic margins of our society, silently serving as the instrumental labour force of urban economics. The pandemic has brought them into national focus.</span><span class="mp">On announcement of a countrywide lockdown, a very large number of migrant workers decided to move back from their places of employment to their native villages. The non-availability of transport created its own problems. Added to this was the fear of starvation and inconvenience to their families. This caused, the migrant workers to demand wages and transport facilities for returning to their villages. Their mental agony was accentuated by multiple factors such as a sudden loss of livelihood, possibility of lack of food and inability to assist in harvesting their rabi crop due to not being able to reach home in time. Reports of inadequate response of some districts in providing the essential boarding and lodging arrangements along the way multiplied their fears.</span><span class="mp">You have learnt many lessons from this situation when you were tasked to oversee the functioning of the District Disaster Relief Force in your district. In your opinion what ethical issues arose in the current migrant crisis? What do you understand by an ethical care giving state? What assistance can the civil society render to mitigate the sufferings of migrants in similar situations?</span></p><p class="l-hi sub" lang="hi"><span class="mp">नगरीय अर्थतंत्र के सहायक श्रमिक बल के रूप में मूक रह कर सेवा प्रदान करते हुए, प्रवासी श्रमिक सदैव हमारे समाज के सामाजिक-आर्थिक हाशिये पर रहे हैं। महामारी ने उन्हें राष्ट्रीय केंद्रबिंदु पर ला दिया है।</span><span class="mp">देशव्यापी लॉकडाउन की घोषणा से, प्रवासी श्रमिकों की एक बड़ी संख्या ने अपने रोजगार के स्थानों से अपने मूल गाँवों को लौटने का निर्णय लिया। आवागमन की अनुपलब्धता ने अपनी समस्याएँ खड़ी कर दीं। इसके अलावा अपने परिवारों की भुखमरी और असुविधा का डर भी उन्हें सता रहा था। चलते प्रवासी श्रमिकों ने अपने गाँवों को लौटने के लिए मजदूरी और आवागमन की सुविधाएँ माँगी। उनकी मानसिक व्यथा बहु कारणों से और भी बढ़ गई जैसे आजीविका का आकस्मिक नुकसान, भोजन के अभाव की संभावना और समय पर घर नहीं पहुँच पाने से रवि की फसल की कटाई में मदद नहीं करने की असमर्थता। उनकी आशंकाएँ ऐसी खबरों से और भी बढ़ गईं जिनमें रास्ते में कुछ जिलों में रहने और खाने के अपर्याप्त प्रबन्ध के बारे में बताया गया था।</span><span class="mp">जब आपको अपने ज़िले के ज़िला आपदा मोचन बल की कार्यवाही का संचालन करने की जिम्मेदारी दी गई थी तो इस परिस्थिति से आपने अनेक सबक हासिल किए। आपके मतानुसार सामयिक प्रवासी संकट में क्या नीतिपरक मुद्दे उभर कर आए? एक नीतिपरक सेवा प्रदाता राज्य से आप क्या समझते हैं? समान परिस्थितियों में प्रवासियों की पीड़ाओं को कम करने में सभ्य समाज क्या सहायता प्रदान कर सकता है?</span></p></div><div class="row noprint"><a class="btn pri" href="write.html#mains-2020-gs4-12"><span class="l-en">Write this answer</span><span class="l-hi sub">यह उत्तर लिखें</span></a></div></article></main><style>/* Mains section: papers, topics, answer writing */
+.mains .mq{margin:14px 0}
+.mq-h{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}
+.mq-h>b{font-size:1.1rem;color:var(--brand)}
+.mq-t{font-size:.85rem;color:var(--muted);text-decoration:none;border-bottom:1px dotted var(--line2)}
+.mq-t:hover{color:var(--brand)}
+.mq-q{font-family:var(--read);font-size:1.06rem;line-height:1.6}
+.mq-q p{margin:0 0 8px}
+.mq-q .l-hi{color:var(--muted)}
+body.lang-hi .mq-q .l-hi{color:var(--ink)}
+.mq details,.mw details{margin-top:12px;border-top:1px solid var(--line);padding-top:10px}
+.mq summary,.mw summary,.mt summary{cursor:pointer;font-weight:600}
+.mo{margin-top:8px;line-height:1.55}
+body.lang-both .mo>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .mo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:26px}
+@media (max-width:860px){body.lang-both .mo{grid-template-columns:minmax(0,1fr)}body.lang-both .mo>.l-hi{border-top:1px solid var(--line);padding-top:8px}}
+.mo h4{margin:12px 0 4px;font-size:1rem}
+.mo ul{margin:4px 0 8px;padding-left:20px}.mo li{margin:4px 0}
+.mo p{margin:6px 0}
+.mo-a{background:var(--brand2);border-radius:var(--rs);padding:8px 12px}
+.mo-v{background:var(--hlbg);border-radius:var(--rs);padding:8px 12px}
+.mo table{font-size:.93rem}
+.mt{margin:8px 0;padding:12px 16px}
+.mt summary{display:flex;gap:10px;justify-content:space-between;align-items:center}
+.mt summary .tag{white-space:nowrap}
+.mt .see a{display:inline-block;margin:2px 12px 2px 0}
+.mt-q{padding-left:22px}.mt-q li{margin:8px 0}.mt-q .yl{font-weight:600;text-decoration:none;white-space:nowrap}
+.yrs{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}
+.yr{width:30px;text-align:center;font-size:.72rem;color:var(--muted);border:1px solid var(--line);border-radius:6px;padding:2px 0}
+.yr i{display:block;font-style:normal;font-weight:700;min-height:1.1em;font-size:.85rem}
+.yr.on{background:var(--brand2);color:var(--brand);border-color:var(--brand)}
+/* light Hindi text on the blue tile, and room for the fixed header when a link jumps to a question */
+body.lang-both .mains .tile.go .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .mains .tile.go .l-hi.sub{color:#1C2747}}
+.mains .mq,.mains .mt,.mains .sec{scroll-margin-top:130px}
+/* one fold for each year */
+.my summary{cursor:pointer}.my:not([open])+.my summary,.my+.my summary{border-top:1px solid var(--line)}
+/* answer writing */
+.mw-bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0 0 12px}
+.mw select{max-width:100%;padding:8px 10px;border:1px solid var(--line2);border-radius:var(--rs);background:var(--card);color:var(--ink);font:inherit}
+.mw-clock{font-variant-numeric:tabular-nums;font-size:1.5rem;font-weight:700}
+.mw-clock.over{color:var(--bad)}
+.mw textarea{width:100%;min-height:300px;padding:14px;border:1px solid var(--line2);border-radius:var(--rs);background:var(--card);color:var(--ink);font:1.02rem/1.7 var(--read);resize:vertical}
+.mw-wc{font-weight:600}.mw-wc.over{color:var(--bad)}
+.mw-ck{list-style:none;padding:0;margin:8px 0}.mw-ck label{display:flex;gap:10px;align-items:flex-start;padding:5px 0;cursor:pointer}.mw-ck input{margin-top:5px}
+.mw h2{font-size:1.1rem;margin:18px 0 6px}
+@media print{.mq{break-inside:avoid-page;border-bottom:1px solid #999!important;border-radius:0!important}}
+.mp{display:block}.mp+.mp{margin-top:.6em}
+</style><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="../app.html">Back them up, or use the site without internet</a>.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="../app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>(function(){var b=document.getElementById('mo-all'),d=document.querySelectorAll('.mq details');if(!d.length){b.remove();return}b.onclick=function(){var o=!d[0].open;d.forEach(function(x){x.open=o})};addEventListener('beforeprint',function(){d.forEach(function(x){x.open=true})})})();</script><script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script></body></html>

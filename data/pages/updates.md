@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2027-01-01 (Mains GS IV, 2016 to 2025)
+- The ethics papers of ten more years, 189 questions including 60 case studies, are live as UPSC printed them, in both languages. With these, every Mains GS and Essay question from 2016 to 2026 is on the site. Answer outlines for the older papers come next, newest year first. / दस और वर्षों के नीतिशास्त्र प्रश्नपत्र, 60 केस स्टडी सहित 189 प्रश्न, UPSC के छपे रूप में दोनों भाषाओं में लाइव हैं। इनके साथ 2016 से 2026 तक का मुख्य परीक्षा का हर सामान्य अध्ययन और निबंध प्रश्न साइट पर है। अब पुराने प्रश्नपत्रों की उत्तर-रूपरेखाएँ जुड़ेंगी, नवीनतम वर्ष पहले।
+
 ### 2027-01-01
 - Added CA live set for 31 Dec 2026 (24 questions) and its news digest. / 31 दिसंबर 2026 का CA लाइव सेट (24 प्रश्न) और समाचार सार जोड़ा।
 
