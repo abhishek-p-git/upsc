@@ -865,7 +865,7 @@ Only one question in this chapter's area since 2017, on coal power plants. But t
 | Narora | Uttar Pradesh |
 | Kakrapar | Gujarat |
 | Kaiga | Karnataka |
-| **Kudankulam** (largest) | Tamil Nadu, with Russian help |
+| **Kudankulam** (largest reactors, 2 × 1,000 MW) | Tamil Nadu, with Russian help |
 
 **Other clean power**
 
