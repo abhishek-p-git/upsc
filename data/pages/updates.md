@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2027-01-02 (Mains 2024: GS IV with outlines)
+- Mains 2024: the GS IV (Ethics) paper now has an answer outline for all 19 questions, six case studies included, in English and Hindi. / मुख्य परीक्षा 2024: सामान्य अध्ययन IV (नीतिशास्त्र) के सभी 19 प्रश्नों की उत्तर-रूपरेखा, छह केस स्टडी सहित, अब हिंदी और अंग्रेज़ी में है।
+
 ### 2027-01-02 (Mains 2024: GS III with outlines)
 - Mains 2024: the GS III paper now has an answer outline for all 20 questions, in English and Hindi. / मुख्य परीक्षा 2024: सामान्य अध्ययन III के सभी 20 प्रश्नों की उत्तर-रूपरेखा अब हिंदी और अंग्रेज़ी में है।
 
