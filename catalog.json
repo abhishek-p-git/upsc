@@ -1,6 +1,6 @@
 {
- "total": 8858,
- "hindi": 8858,
+ "total": 8958,
+ "hindi": 8958,
  "folders": [
   {
    "folder": "other-questions",
@@ -7382,6 +7382,123 @@
       ]
      ],
      "file": "mock-tests/mock-17.html"
+    },
+    {
+     "id": "mock-18",
+     "title": "GS Mock 18: full-length paper, exam level",
+     "title_hi": "GS मॉक 18: पूर्ण-लंबाई प्रश्नपत्र, परीक्षा का स्तर",
+     "desc": "100 new questions in 2 hours at the level of the real paper, built around topics that the earlier mocks left out: less-known Articles, money markets, trade rules, early medicine, Deccan kingdoms, world climate and waste rules.",
+     "desc_hi": "2 घंटे में 100 नए प्रश्न, असली प्रश्नपत्र के स्तर पर, उन विषयों पर जो पहले के मॉक में छूट गए थे: कम जाने-पहचाने अनुच्छेद, मुद्रा बाज़ार, व्यापार के नियम, दवा और रोग, दक्कन के राज्य, विश्व की जलवायु और कचरे के नियम।",
+     "n": 100,
+     "n_hi": 100,
+     "subject": "Full GS mock",
+     "topics": [
+      [
+       "India",
+       6
+      ],
+      [
+       "Money, banks and foreign exchange",
+       6
+      ],
+      [
+       "Under British rule",
+       6
+      ],
+      [
+       "Farms, work and growth",
+       6
+      ],
+      [
+       "World trade and tax",
+       6
+      ],
+      [
+       "Courts, weapons and treaties of the world",
+       5
+      ],
+      [
+       "Groups and places in the news",
+       5
+      ],
+      [
+       "Centre and States",
+       5
+      ],
+      [
+       "The Earth",
+       5
+      ],
+      [
+       "Laws and rules",
+       4
+      ],
+      [
+       "Chemicals, climate and the sea",
+       4
+      ],
+      [
+       "Physics and chemistry",
+       4
+      ],
+      [
+       "Life and health",
+       4
+      ],
+      [
+       "Space and new technology",
+       3
+      ],
+      [
+       "Agencies and laws",
+       3
+      ],
+      [
+       "Ancient India",
+       3
+      ],
+      [
+       "Living things",
+       3
+      ],
+      [
+       "Painting and building",
+       3
+      ],
+      [
+       "Crafts and stage",
+       3
+      ],
+      [
+       "Elections",
+       3
+      ],
+      [
+       "Medieval India",
+       3
+      ],
+      [
+       "Courts and watchdogs",
+       3
+      ],
+      [
+       "Food",
+       2
+      ],
+      [
+       "Special areas and Articles",
+       2
+      ],
+      [
+       "Reports and prizes",
+       2
+      ],
+      [
+       "Families and the law",
+       1
+      ]
+     ],
+     "file": "mock-tests/mock-18.html"
     }
    ],
    "months": []
