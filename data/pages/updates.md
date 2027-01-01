@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2027-01-02 (Mains 2025: GS III with outlines)
+- Answer outlines for all 20 questions of the 2025 GS III paper, with 2026 figures: IHDI, trade pacts, PLI results, Fiscal Health Index, groundwater, India Semiconductor Mission 2.0, climate pledge for 2035, North-East accords and maritime security. / 2025 के GS III प्रश्नपत्र के सभी 20 प्रश्नों की उत्तर-रूपरेखाएँ, 2026 के आँकड़ों के साथ: IHDI, व्यापार समझौते, PLI के परिणाम, राजकोषीय स्वास्थ्य सूचकांक, भूजल, सेमीकंडक्टर मिशन 2.0, 2035 की जलवायु प्रतिज्ञा, पूर्वोत्तर के समझौते और समुद्री सुरक्षा।
+
 ### 2027-01-02 (Mains 2025: GS II with outlines)
 - All 20 questions of the 2025 GS II paper now have answer outlines, with facts up to December 2026: the new tribunals law, the 16th Finance Commission, the draft rules for children online, energy supply after the Hormuz crisis and the stalled UN reform. Next: GS III, GS IV and Essay of 2025. / 2025 के GS II प्रश्नपत्र के सभी 20 प्रश्नों की उत्तर-रूपरेखाएँ जुड़ीं, दिसंबर 2026 तक के तथ्यों के साथ: नया अधिकरण क़ानून, 16वाँ वित्त आयोग, ऑनलाइन बच्चों के लिए मसौदा नियम, होर्मुज़ संकट के बाद ऊर्जा आपूर्ति और रुका हुआ संयुक्त राष्ट्र सुधार। आगे: 2025 के GS III, GS IV और निबंध।
 
