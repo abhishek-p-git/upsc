@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ethics 3: case studies</title><meta name="description" content="How to solve a case in 14 minutes, all 66 cases of 2016 to 2026 sorted into nine types, an options table you can reuse, the laws to name, and three complete model answers"><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#2348C9"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}.filters button.on .hi-in{color:inherit;opacity:.85}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+/* drawings in the notes: data/figures/notes/*.svg */
+.nf{--c1:#257de0;--c2:#d9560f;--c3:#00897a;--c4:#a87400;--c5:#c2377c;--c6:#008a17;--c7:#6a4ce2;--c8:#d03434;--sea:#DCE9F3;--land:#FBF8F0;--edge:#A79F8C;--river:#3F82BE;margin:16px 0;padding:12px 12px 10px;border:1px solid var(--line);border-radius:14px;background:var(--card);max-width:600px}
+@media (prefers-color-scheme:dark){.nf{--c1:#5ba4f2;--c2:#f08a50;--c3:#2bbfae;--c4:#dca63a;--c5:#ec78a8;--c6:#4cc25c;--c7:#a89af3;--c8:#f07f80;--sea:#16222F;--land:#2C303A;--edge:#6B7285;--river:#6FAEE0}}
+.nf-s{overflow-x:auto}.nf svg{display:block;width:100%;height:auto;font-family:var(--ui);font-size:14px}
+.nf.wide{max-width:860px}.nf.wide svg{min-width:620px}
+.nf figcaption{font-family:var(--ui);font-size:.92rem;line-height:1.5;color:var(--muted);margin-top:8px}
+.nf text{fill:var(--ink);stroke:none}.nf .m{fill:var(--muted);font-size:12.5px}.nf .b{font-weight:700}.nf .s{font-size:12.5px}.nf .h{font-size:15px;font-weight:700}
+.nf .halo{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}.nf .hs{stroke:var(--sea)}.nf .hl{stroke:var(--land)}
+.nf .n,.nf .l,.nf .l2,.nf .dash,.nf .riv{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nf .l2{stroke:var(--line2)}.nf .dash{stroke:var(--muted);stroke-dasharray:5 5}.nf .riv{stroke:var(--river);stroke-width:2}
+.nf .paper{fill:var(--card)}.nf .sea{fill:var(--sea)}.nf .land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf .near{fill:var(--land);opacity:.55}
+.nf .ink{fill:var(--ink)}.nf .k{stroke-width:3}.nf .kk{stroke-width:7}
+.nf .c1{--c:var(--c1)}.nf .c2{--c:var(--c2)}.nf .c3{--c:var(--c3)}.nf .c4{--c:var(--c4)}.nf .c5{--c:var(--c5)}.nf .c6{--c:var(--c6)}.nf .c7{--c:var(--c7)}.nf .c8{--c:var(--c8)}.nf .c0{--c:var(--muted)}
+.nf .f{fill:var(--c)}.nf .t{fill:var(--c);fill-opacity:.2}.nf .tt{fill:var(--c);fill-opacity:.42}.nf .n{stroke:var(--c)}.nf .o{stroke:var(--c);stroke-width:1.6}
+.nf .num{fill:var(--card);font-weight:700;font-size:12.5px;text-anchor:middle}.nf .mid{text-anchor:middle}.nf .end{text-anchor:end}
+.nf-o{position:absolute;width:0;height:0}
+.nf-land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf-land path{vector-effect:non-scaling-stroke}.nf-near{fill:var(--land);opacity:.5}
+@media print{.nf{break-inside:avoid;max-width:520px}}
+@media (max-width:560px){.nf{padding:8px 6px;margin-left:-8px;margin-right:-8px}}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+/* backup and offline page */
+.ap .row{margin:10px 0}.ap .tr{grid-template-columns:minmax(0,1fr) auto}.ap .tr .row{margin:0;flex-wrap:nowrap}.ap .tr.ok b{color:var(--ok)}
+.ap .pgbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:520px}.ap .pgbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+.ap [hidden]{display:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vh:focus+*{outline:3px solid var(--brand)}
+.msgb{padding:10px 14px;border-radius:var(--rs);background:var(--brand2);max-width:76ch}.msgb.ok{background:var(--okbg)}.msgb.bad{background:var(--badbg)}
+body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
+.ap .tl+p{margin-top:10px}@media (max-width:520px){.ap .tr .row{flex-direction:column;align-items:stretch;gap:6px}.ap .tr .btn{padding:8px 12px}}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../mains/index.html" class=on aria-current=page><span class="l-en">Mains</span><span class="l-hi">मुख्य परीक्षा</span></a><a href="../practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../mains/index.html"><span class="l-en">Mains</span><span class="l-hi">मुख्य परीक्षा</span></a></div><h1><span class="l-en">Ethics 3: case studies</span><span class="l-hi sub">नीतिशास्त्र 3: केस स्टडी</span></h1><p class="lede"><span class="l-en">How to solve a case in 14 minutes, all 66 cases of 2016 to 2026 sorted into nine types, an options table you can reuse, the laws to name, and three complete model answers</span><span class="l-hi sub">14 मिनट में केस कैसे हल करें, 2016 से 2026 के सभी 66 मामले नौ प्रकारों में, बार-बार काम आने वाली विकल्प तालिका, कौन-से क़ानून लिखें, और तीन पूरे आदर्श उत्तर</span></p><div class="row noprint" style="margin-bottom:14px"><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">What a case is worth and how long it may take</span><span class="l-hi">एक केस का मूल्य और समय</span></a></li><li><a href="#s1"><span class="l-en">Six steps for any case</span><span class="l-hi">हर केस के छह चरण</span></a></li><li><a href="#s2"><span class="l-en">The 66 cases of 2016 to 2026, by type</span><span class="l-hi">2016 से 2026 के 66 केस, प्रकार के अनुसार</span></a></li><li><a href="#s3"><span class="l-en">Ready lists: people, values, laws</span><span class="l-hi">तैयार सूचियाँ: लोग, मूल्य, क़ानून</span></a></li><li><a href="#s4"><span class="l-en">Model answer 1: the rule and the old woman</span><span class="l-hi">आदर्श उत्तर 1: नियम और बूढ़ी महिला</span></a></li><li><a href="#s5"><span class="l-en">Model answer 2: the crack in the bridge</span><span class="l-hi">आदर्श उत्तर 2: पुल की दरार</span></a></li><li><a href="#s6"><span class="l-en">Model answer 3: the architect who may resign</span><span class="l-hi">आदर्श उत्तर 3: वास्तुकार जो त्यागपत्र दे सकती है</span></a></li><li><a href="#s7"><span class="l-en">Lines and habits that lose marks</span><span class="l-hi">अंक गँवाने वाली पंक्तियाँ और आदतें</span></a></li><li><a href="#s8"><span class="l-en">Practice plan</span><span class="l-hi">अभ्यास योजना</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>What a case is worth and how long it may take</h2>
+<ul>
+<li>Six cases carry 120 of the 250 marks. No other part of Mains gives so many marks for so little reading before the exam.</li>
+<li>Three hours for 250 marks means about 14 minutes for a case of 20 marks and 7 minutes for a theory question of 10.</li>
+<li>The limit is 250 words. Cases have three to seven small questions, so each part gets 40 to 80 words.</li>
+</ul>
+<div class="flow"><span class="st">Read the questions first (1 min) -&gt; Read the case, underline facts and people (2 min) -&gt; Jot values, options, decision (2 min) -&gt; Write (8 min) -&gt; Check that every part is answered (1 min)</span></div>
+<p><strong>Which section first?</strong> Try both orders in mocks. Many people do Section B first while the mind is fresh. What matters is a fixed time for each section, kept strictly.</p>
+<div class="callout"><div class="ct">What the examiner looks for</div><p>A decision you would really take on Monday morning, by a person with your powers, within the law, that leaves the weakest person safer. Not a sermon and not a resignation letter.</p></div></div><div class="l-hi" lang="hi"><h2>एक केस का मूल्य और समय</h2>
+<ul>
+<li>छह केस 250 में से 120 अंकों के हैं। मुख्य परीक्षा का कोई और भाग परीक्षा से पहले इतने कम पढ़ने पर इतने अंक नहीं देता।</li>
+<li>250 अंकों के लिए तीन घंटे, यानी 20 अंक के केस के लिए लगभग 14 मिनट और 10 अंक के सिद्धांत प्रश्न के लिए 7 मिनट।</li>
+<li>सीमा 250 शब्द है। केस में तीन से सात छोटे प्रश्न होते हैं, इसलिए हर भाग को 40 से 80 शब्द मिलते हैं।</li>
+</ul>
+<div class="flow"><span class="st">पहले प्रश्न पढ़ें (1 मिनट) -&gt; केस पढ़ें, तथ्य और लोग रेखांकित करें (2 मिनट) -&gt; मूल्य, विकल्प, निर्णय लिख लें (2 मिनट) -&gt; उत्तर लिखें (8 मिनट) -&gt; जाँचें कि हर भाग का उत्तर है (1 मिनट)</span></div>
+<p><strong>पहले कौन-सा खंड?</strong> मॉक में दोनों क्रम आज़माएँ। कई लोग ताज़ा दिमाग़ से पहले खंड B करते हैं। असली बात यह है कि हर खंड का समय तय हो और उसका कड़ाई से पालन हो।</p>
+<div class="callout"><div class="ct">परीक्षक क्या खोजते हैं</div><p>ऐसा निर्णय जो आप सोमवार सुबह सचमुच लेंगे, आपकी शक्तियों वाले व्यक्ति का, क़ानून के भीतर, जिससे सबसे कमज़ोर व्यक्ति अधिक सुरक्षित हो। उपदेश नहीं, त्यागपत्र भी नहीं।</p></div></div></section><section class="pair" id="s1"><div class="l-en"><h2>Six steps for any case</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Step</th>
+<th>What to write</th>
+<th>Example: a cracked bridge and a minister in a hurry</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. Facts</td>
+<td>The two or three facts that decide the case</td>
+<td>A crack in the pier; repair takes four to six months; elections are near</td>
+</tr>
+<tr>
+<td>2. People</td>
+<td>Who gains, who loses, who cannot speak</td>
+<td>Future commuters, workers, the minister, the contractor, your own family</td>
+</tr>
+<tr>
+<td>3. Values in conflict</td>
+<td>Name both sides of each clash</td>
+<td>Public safety against obedience; truth against career</td>
+</tr>
+<tr>
+<td>4. Options</td>
+<td>Three or four real ones, with merit and demerit</td>
+<td>Obey; stop and report; ask for an independent test; go to the press</td>
+</tr>
+<tr>
+<td>5. Decision</td>
+<td>One choice, in order of time: today, this week, later</td>
+<td>Stop work on those piers, written note, independent test</td>
+</tr>
+<tr>
+<td>6. Repair</td>
+<td>The change that stops it happening again</td>
+<td>Third-party quality checks; declared relatives of contractors</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Give the options fairly. An option that nobody would choose ("do nothing and go home") is useful once, as the starting point, not three times.</li>
+<li>Put your choice in the first line of that part: "I will stop the work and report in writing."</li>
+<li>If the case asks what another person should do, answer as that person, with their powers.</li>
+</ul>
+<p><strong>An options table you can reuse</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Good side</th>
+<th>Bad side</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Accept quietly</td>
+<td>No conflict, quick</td>
+<td>Breaks law and trust; the harm grows</td>
+<td>Rejected</td>
+</tr>
+<tr>
+<td>Refuse and walk away</td>
+<td>Clean hands</td>
+<td>The wrong goes on without you</td>
+<td>Not enough</td>
+</tr>
+<tr>
+<td>Use the formal route: written note, higher authority, independent check</td>
+<td>Lawful, leaves a record, gives others a chance to correct</td>
+<td>Slow; may cost a posting</td>
+<td>Chosen</td>
+</tr>
+<tr>
+<td>Go public at once</td>
+<td>Quick pressure</td>
+<td>May break service rules; facts not yet tested</td>
+<td>Last resort</td>
+</tr>
+</tbody>
+</table></div></div><div class="l-hi" lang="hi"><h2>हर केस के छह चरण</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>चरण</th>
+<th>क्या लिखें</th>
+<th>उदाहरण: दरार वाला पुल और जल्दी में मंत्री</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1. तथ्य</td>
+<td>केस तय करने वाले दो-तीन तथ्य</td>
+<td>स्तंभ में दरार; सुधार में चार से छह महीने; चुनाव निकट</td>
+</tr>
+<tr>
+<td>2. लोग</td>
+<td>किसे लाभ, किसे हानि, कौन बोल नहीं सकता</td>
+<td>भावी यात्री, श्रमिक, मंत्री, ठेकेदार, आपका परिवार</td>
+</tr>
+<tr>
+<td>3. टकराते मूल्य</td>
+<td>हर टकराव के दोनों पक्षों का नाम</td>
+<td>जन-सुरक्षा बनाम आज्ञापालन; सत्य बनाम करियर</td>
+</tr>
+<tr>
+<td>4. विकल्प</td>
+<td>तीन-चार वास्तविक, गुण और दोष सहित</td>
+<td>मान लेना; रोककर रिपोर्ट करना; स्वतंत्र परीक्षण माँगना; प्रेस में जाना</td>
+</tr>
+<tr>
+<td>5. निर्णय</td>
+<td>एक चुनाव, समय के क्रम में: आज, इस सप्ताह, बाद में</td>
+<td>उन स्तंभों पर काम रोकना, लिखित टिप्पणी, स्वतंत्र परीक्षण</td>
+</tr>
+<tr>
+<td>6. सुधार</td>
+<td>ऐसा बदलाव कि दोबारा न हो</td>
+<td>तीसरे पक्ष से गुणवत्ता जाँच; ठेकेदारों के संबंधियों की घोषणा</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>विकल्प निष्पक्षता से रखें। जिसे कोई न चुने ("कुछ न करें और घर जाएँ") वह एक बार, आरंभ बिंदु के रूप में, काम का है; तीन बार नहीं।</li>
+<li>अपना चुनाव उस भाग की पहली पंक्ति में लिखें: "मैं काम रोकूँगा और लिखित रिपोर्ट दूँगा।"</li>
+<li>यदि केस पूछे कि कोई दूसरा व्यक्ति क्या करे, तो उसी की जगह से, उसी की शक्तियों के साथ उत्तर दें।</li>
+</ul>
+<p><strong>बार-बार काम आने वाली विकल्प तालिका</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>विकल्प</th>
+<th>अच्छा पक्ष</th>
+<th>बुरा पक्ष</th>
+<th>निष्कर्ष</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>चुपचाप मान लेना</td>
+<td>टकराव नहीं, जल्दी</td>
+<td>क़ानून और भरोसा टूटता है; हानि बढ़ती है</td>
+<td>अस्वीकार</td>
+</tr>
+<tr>
+<td>मना करके हट जाना</td>
+<td>हाथ साफ़</td>
+<td>आपके बिना भी गलत काम चलता रहेगा</td>
+<td>पर्याप्त नहीं</td>
+</tr>
+<tr>
+<td>औपचारिक रास्ता: लिखित टिप्पणी, उच्च अधिकारी, स्वतंत्र जाँच</td>
+<td>विधिसम्मत, अभिलेख बनता है, दूसरों को सुधार का मौक़ा</td>
+<td>धीमा; तैनाती जा सकती है</td>
+<td>चुना गया</td>
+</tr>
+<tr>
+<td>तुरंत सार्वजनिक करना</td>
+<td>जल्दी दबाव</td>
+<td>सेवा नियम टूट सकते हैं; तथ्य अभी परखे नहीं</td>
+<td>अंतिम उपाय</td>
+</tr>
+</tbody>
+</table></div></div></section><section class="pair" id="s2"><div class="l-en"><h2>The 66 cases of 2016 to 2026, by type</h2>
+<p>Names and places change. The conflict underneath repeats. We sorted each case by its main conflict; several could sit in two rows.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>How many</th>
+<th>Cases</th>
+<th>What usually settles it</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pressure to bend, sign or look away</td>
+<td>11</td>
+<td>2026: <a href="mains-2026-gs4.html#q9">9</a>; 2025: <a href="mains-2025-gs4.html#q10">10</a>; 2023: <a href="mains-2023-gs4.html#q10">10</a>; 2022: <a href="mains-2022-gs4.html#q9">9</a>; 2021: <a href="mains-2021-gs4.html#q7">7</a>, <a href="mains-2021-gs4.html#q8">8</a>, <a href="mains-2021-gs4.html#q9">9</a>; 2020: <a href="mains-2020-gs4.html#q7">7</a>; 2019: <a href="mains-2019-gs4.html#q10">10</a>, <a href="mains-2019-gs4.html#q11">11</a>; 2017: <a href="mains-2017-gs4.html#q9">9</a></td>
+<td>Say no politely and in writing; give a lawful way out; protect evidence and your team</td>
+</tr>
+<tr>
+<td>Private interest against public duty</td>
+<td>5</td>
+<td>2025: <a href="mains-2025-gs4.html#q9">9</a>; 2024: <a href="mains-2024-gs4.html#q10">10</a>; 2023: <a href="mains-2023-gs4.html#q7">7</a>; 2022: <a href="mains-2022-gs4.html#q7">7</a>; 2018: <a href="mains-2018-gs4.html#q8">8</a></td>
+<td>Declare, step aside, take no favour</td>
+</tr>
+<tr>
+<td>Rule against human need</td>
+<td>6</td>
+<td>2026: <a href="mains-2026-gs4.html#q10">10</a>; 2022: <a href="mains-2022-gs4.html#q11">11</a>; 2018: <a href="mains-2018-gs4.html#q7">7</a>, <a href="mains-2018-gs4.html#q11">11</a>; 2017: <a href="mains-2017-gs4.html#q11">11</a>; 2016: <a href="mains-2016-gs4.html#q11">11</a></td>
+<td>Use the discretion the rule allows, give interim relief, mend the rule</td>
+</tr>
+<tr>
+<td>Disaster, scarcity and duty under strain</td>
+<td>6</td>
+<td>2025: <a href="mains-2025-gs4.html#q7">7</a>; 2024: <a href="mains-2024-gs4.html#q11">11</a>; 2023: <a href="mains-2023-gs4.html#q8">8</a>; 2021: <a href="mains-2021-gs4.html#q10">10</a>; 2020: <a href="mains-2020-gs4.html#q12">12</a>; 2019: <a href="mains-2019-gs4.html#q7">7</a></td>
+<td>Life first, then order; calm the crowd; say who does what in the first hours</td>
+</tr>
+<tr>
+<td>Development, environment and weak communities</td>
+<td>9</td>
+<td>2025: <a href="mains-2025-gs4.html#q8">8</a>; 2024: <a href="mains-2024-gs4.html#q7">7</a>; 2022: <a href="mains-2022-gs4.html#q12">12</a>; 2020: <a href="mains-2020-gs4.html#q9">9</a>, <a href="mains-2020-gs4.html#q11">11</a>; 2018: <a href="mains-2018-gs4.html#q10">10</a>; 2016: <a href="mains-2016-gs4.html#q9">9</a>, <a href="mains-2016-gs4.html#q10">10</a>, <a href="mains-2016-gs4.html#q13">13</a></td>
+<td>Look for the third option; the polluter pays; resettle first</td>
+</tr>
+<tr>
+<td>Company, hospital and laboratory</td>
+<td>5</td>
+<td>2026: <a href="mains-2026-gs4.html#q7">7</a>; 2024: <a href="mains-2024-gs4.html#q12">12</a>; 2022: <a href="mains-2022-gs4.html#q10">10</a>; 2021: <a href="mains-2021-gs4.html#q11">11</a>; 2017: <a href="mains-2017-gs4.html#q12">12</a></td>
+<td>Safety and consent are not for sale; tell the regulator</td>
+</tr>
+<tr>
+<td>Crime, conflict, borders and arms</td>
+<td>8</td>
+<td>2026: <a href="mains-2026-gs4.html#q8">8</a>, <a href="mains-2026-gs4.html#q11">11</a>, <a href="mains-2026-gs4.html#q12">12</a>; 2025: <a href="mains-2025-gs4.html#q12">12</a>; 2024: <a href="mains-2024-gs4.html#q8">8</a>, <a href="mains-2024-gs4.html#q9">9</a>; 2020: <a href="mains-2020-gs4.html#q8">8</a>; 2018: <a href="mains-2018-gs4.html#q9">9</a></td>
+<td>Least force, rights of the innocent, work with the community, follow the law on arms and refugees</td>
+</tr>
+<tr>
+<td>Workplace, family and private conscience</td>
+<td>8</td>
+<td>2023: <a href="mains-2023-gs4.html#q9">9</a>, <a href="mains-2023-gs4.html#q11">11</a>, <a href="mains-2023-gs4.html#q12">12</a>; 2022: <a href="mains-2022-gs4.html#q8">8</a>; 2021: <a href="mains-2021-gs4.html#q12">12</a>; 2019: <a href="mains-2019-gs4.html#q9">9</a>; 2017: <a href="mains-2017-gs4.html#q10">10</a>; 2016: <a href="mains-2016-gs4.html#q12">12</a></td>
+<td>Protect the person who is hurt, use the formal route, look after yourself too</td>
+</tr>
+<tr>
+<td>Public money, records and accountability</td>
+<td>8</td>
+<td>2025: <a href="mains-2025-gs4.html#q11">11</a>; 2020: <a href="mains-2020-gs4.html#q10">10</a>; 2019: <a href="mains-2019-gs4.html#q8">8</a>, <a href="mains-2019-gs4.html#q12">12</a>; 2018: <a href="mains-2018-gs4.html#q12">12</a>; 2017: <a href="mains-2017-gs4.html#q13">13</a>, <a href="mains-2017-gs4.html#q14">14</a>; 2016: <a href="mains-2016-gs4.html#q14">14</a></td>
+<td>Secure the record, fix responsibility, repair the system, recover the money</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Learn one answer plan for each row, not 66 answers.</li>
+<li>All six cases of <a href="mains-2026-gs4.html#q7">2026</a> have complete outlines on this site.</li>
+<li>The most common types are pressure from above and development against weak communities. Together they make up 20 of the 66.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>2016 से 2026 के 66 केस, प्रकार के अनुसार</h2>
+<p>नाम और स्थान बदलते हैं। भीतर का टकराव दोहराता है। हमने हर केस को उसके मुख्य टकराव के अनुसार रखा है; कुछ दो पंक्तियों में भी आ सकते हैं।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>कितने</th>
+<th>मामले</th>
+<th>प्रायः क्या हल करता है</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>झुकने, हस्ताक्षर करने या आँख मूँदने का दबाव</td>
+<td>11</td>
+<td>2026: <a href="mains-2026-gs4.html#q9">9</a>; 2025: <a href="mains-2025-gs4.html#q10">10</a>; 2023: <a href="mains-2023-gs4.html#q10">10</a>; 2022: <a href="mains-2022-gs4.html#q9">9</a>; 2021: <a href="mains-2021-gs4.html#q7">7</a>, <a href="mains-2021-gs4.html#q8">8</a>, <a href="mains-2021-gs4.html#q9">9</a>; 2020: <a href="mains-2020-gs4.html#q7">7</a>; 2019: <a href="mains-2019-gs4.html#q10">10</a>, <a href="mains-2019-gs4.html#q11">11</a>; 2017: <a href="mains-2017-gs4.html#q9">9</a></td>
+<td>विनम्रता से और लिखित में मना करें; विधिसम्मत रास्ता सुझाएँ; साक्ष्य और टीम को सुरक्षित रखें</td>
+</tr>
+<tr>
+<td>निजी हित बनाम सार्वजनिक कर्तव्य</td>
+<td>5</td>
+<td>2025: <a href="mains-2025-gs4.html#q9">9</a>; 2024: <a href="mains-2024-gs4.html#q10">10</a>; 2023: <a href="mains-2023-gs4.html#q7">7</a>; 2022: <a href="mains-2022-gs4.html#q7">7</a>; 2018: <a href="mains-2018-gs4.html#q8">8</a></td>
+<td>घोषित करें, हटें, कोई उपकार न लें</td>
+</tr>
+<tr>
+<td>नियम बनाम मनुष्य की ज़रूरत</td>
+<td>6</td>
+<td>2026: <a href="mains-2026-gs4.html#q10">10</a>; 2022: <a href="mains-2022-gs4.html#q11">11</a>; 2018: <a href="mains-2018-gs4.html#q7">7</a>, <a href="mains-2018-gs4.html#q11">11</a>; 2017: <a href="mains-2017-gs4.html#q11">11</a>; 2016: <a href="mains-2016-gs4.html#q11">11</a></td>
+<td>नियम जितना विवेकाधिकार दे उसका उपयोग, अंतरिम राहत, नियम का सुधार</td>
+</tr>
+<tr>
+<td>आपदा, कमी और दबाव में कर्तव्य</td>
+<td>6</td>
+<td>2025: <a href="mains-2025-gs4.html#q7">7</a>; 2024: <a href="mains-2024-gs4.html#q11">11</a>; 2023: <a href="mains-2023-gs4.html#q8">8</a>; 2021: <a href="mains-2021-gs4.html#q10">10</a>; 2020: <a href="mains-2020-gs4.html#q12">12</a>; 2019: <a href="mains-2019-gs4.html#q7">7</a></td>
+<td>पहले जीवन, फिर व्यवस्था; भीड़ को शांत करें; पहले घंटों में कौन क्या करे</td>
+</tr>
+<tr>
+<td>विकास, पर्यावरण और कमज़ोर समुदाय</td>
+<td>9</td>
+<td>2025: <a href="mains-2025-gs4.html#q8">8</a>; 2024: <a href="mains-2024-gs4.html#q7">7</a>; 2022: <a href="mains-2022-gs4.html#q12">12</a>; 2020: <a href="mains-2020-gs4.html#q9">9</a>, <a href="mains-2020-gs4.html#q11">11</a>; 2018: <a href="mains-2018-gs4.html#q10">10</a>; 2016: <a href="mains-2016-gs4.html#q9">9</a>, <a href="mains-2016-gs4.html#q10">10</a>, <a href="mains-2016-gs4.html#q13">13</a></td>
+<td>तीसरा विकल्प खोजें; प्रदूषक भुगतान करे; पहले पुनर्वास</td>
+</tr>
+<tr>
+<td>कंपनी, अस्पताल और प्रयोगशाला</td>
+<td>5</td>
+<td>2026: <a href="mains-2026-gs4.html#q7">7</a>; 2024: <a href="mains-2024-gs4.html#q12">12</a>; 2022: <a href="mains-2022-gs4.html#q10">10</a>; 2021: <a href="mains-2021-gs4.html#q11">11</a>; 2017: <a href="mains-2017-gs4.html#q12">12</a></td>
+<td>सुरक्षा और सहमति बिकाऊ नहीं; नियामक को बताएँ</td>
+</tr>
+<tr>
+<td>अपराध, संघर्ष, सीमा और हथियार</td>
+<td>8</td>
+<td>2026: <a href="mains-2026-gs4.html#q8">8</a>, <a href="mains-2026-gs4.html#q11">11</a>, <a href="mains-2026-gs4.html#q12">12</a>; 2025: <a href="mains-2025-gs4.html#q12">12</a>; 2024: <a href="mains-2024-gs4.html#q8">8</a>, <a href="mains-2024-gs4.html#q9">9</a>; 2020: <a href="mains-2020-gs4.html#q8">8</a>; 2018: <a href="mains-2018-gs4.html#q9">9</a></td>
+<td>न्यूनतम बल, निर्दोष के अधिकार, समुदाय के साथ काम, हथियार और शरणार्थी संबंधी क़ानून</td>
+</tr>
+<tr>
+<td>कार्यस्थल, परिवार और निजी अंतरात्मा</td>
+<td>8</td>
+<td>2023: <a href="mains-2023-gs4.html#q9">9</a>, <a href="mains-2023-gs4.html#q11">11</a>, <a href="mains-2023-gs4.html#q12">12</a>; 2022: <a href="mains-2022-gs4.html#q8">8</a>; 2021: <a href="mains-2021-gs4.html#q12">12</a>; 2019: <a href="mains-2019-gs4.html#q9">9</a>; 2017: <a href="mains-2017-gs4.html#q10">10</a>; 2016: <a href="mains-2016-gs4.html#q12">12</a></td>
+<td>जिसे चोट लगी उसकी रक्षा, औपचारिक रास्ता, अपना भी ध्यान</td>
+</tr>
+<tr>
+<td>सार्वजनिक धन, अभिलेख और जवाबदेही</td>
+<td>8</td>
+<td>2025: <a href="mains-2025-gs4.html#q11">11</a>; 2020: <a href="mains-2020-gs4.html#q10">10</a>; 2019: <a href="mains-2019-gs4.html#q8">8</a>, <a href="mains-2019-gs4.html#q12">12</a>; 2018: <a href="mains-2018-gs4.html#q12">12</a>; 2017: <a href="mains-2017-gs4.html#q13">13</a>, <a href="mains-2017-gs4.html#q14">14</a>; 2016: <a href="mains-2016-gs4.html#q14">14</a></td>
+<td>अभिलेख सुरक्षित करें, उत्तरदायित्व तय करें, व्यवस्था सुधारें, धन वसूलें</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>हर पंक्ति के लिए एक उत्तर-योजना सीखें, 66 उत्तर नहीं।</li>
+<li><a href="mains-2026-gs4.html#q7">2026</a> के छहों केस की पूरी रूपरेखा इस साइट पर है।</li>
+<li>सबसे आम प्रकार हैं ऊपर से दबाव, और विकास बनाम कमज़ोर समुदाय। 66 में से 20 इन्हीं दो के हैं।</li>
+</ul></div></section><section class="pair" id="s3"><div class="l-en"><h2>Ready lists: people, values, laws</h2>
+<p><strong>People to think of:</strong> the person in front of you; the group behind that person; those who pay; those who cannot come or speak (children, the ill, future generations, animals); your team; your seniors and the elected leadership; your family; you.</p>
+<p><strong>Pairs of values that clash</strong>
+- Rules and compassion
+- Loyalty and truth
+- Development and environment
+- Privacy and safety
+- Duty to family and duty to office
+- Speed and due process
+- The good of many and the rights of a few
+- Secrecy and the right to know</p>
+<p><strong>Laws and bodies to name, one or two in an answer</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Situation</th>
+<th>Name this</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Land taken, people moved</td>
+<td>Right to Fair Compensation law 2013; Forest Rights Act 2006; PESA 1996; Gram Sabha</td>
+</tr>
+<tr>
+<td>Bribe, favour, false bill</td>
+<td>Prevention of Corruption Act; conduct rules; General Financial Rules; vigilance officer</td>
+</tr>
+<tr>
+<td>Harassment of a woman at work</td>
+<td>2013 law on sexual harassment at the workplace; Internal Committee</td>
+</tr>
+<tr>
+<td>Children at work or hurt</td>
+<td>Child labour law; Juvenile Justice Act; Childline 1098</td>
+</tr>
+<tr>
+<td>Factory waste</td>
+<td>Environment (Protection) Act 1986; Water Act 1974; Pollution Control Board; National Green Tribunal</td>
+</tr>
+<tr>
+<td>Flood, landslide, pandemic</td>
+<td>Disaster Management Act 2005; the district authority headed by the Collector</td>
+</tr>
+<tr>
+<td>Drug trial, surgery</td>
+<td>Informed consent; ethics committee; drug regulator</td>
+</tr>
+<tr>
+<td>Personal data</td>
+<td>Digital Personal Data Protection Act 2023</td>
+</tr>
+<tr>
+<td>Accident on the road</td>
+<td>Protection for Good Samaritans under the Motor Vehicles Act</td>
+</tr>
+<tr>
+<td>Crowd or riot</td>
+<td>Executive Magistrate; least force; restraint orders under the Bharatiya Nagarik Suraksha Sanhita</td>
+</tr>
+</tbody>
+</table></div>
+<p>Name a law only if you are sure of it. "The law on land acquisition" earns the same mark as the full title, and a wrong year loses it.</p></div><div class="l-hi" lang="hi"><h2>तैयार सूचियाँ: लोग, मूल्य, क़ानून</h2>
+<p><strong>किन लोगों को सोचें:</strong> आपके सामने बैठा व्यक्ति; उसके पीछे का समूह; पैसा देने वाले; जो आ या बोल नहीं सकते (बच्चे, बीमार, भावी पीढ़ियाँ, पशु); आपकी टीम; वरिष्ठ और निर्वाचित नेतृत्व; आपका परिवार; आप स्वयं।</p>
+<p><strong>टकराने वाले मूल्यों की जोड़ियाँ</strong>
+- नियम और करुणा
+- वफ़ादारी और सत्य
+- विकास और पर्यावरण
+- निजता और सुरक्षा
+- परिवार का कर्तव्य और पद का कर्तव्य
+- गति और उचित प्रक्रिया
+- बहुतों का भला और कुछ के अधिकार
+- गोपनीयता और जानने का अधिकार</p>
+<p><strong>क़ानून और निकाय, एक उत्तर में एक या दो</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>स्थिति</th>
+<th>यह लिखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ज़मीन ली गई, लोग हटे</td>
+<td>उचित मुआवज़े का क़ानून 2013; वन अधिकार अधिनियम 2006; PESA 1996; ग्राम सभा</td>
+</tr>
+<tr>
+<td>रिश्वत, उपकार, झूठा बिल</td>
+<td>भ्रष्टाचार निवारण अधिनियम; आचरण नियम; सामान्य वित्तीय नियम; सतर्कता अधिकारी</td>
+</tr>
+<tr>
+<td>काम पर महिला का उत्पीड़न</td>
+<td>कार्यस्थल पर यौन उत्पीड़न संबंधी 2013 का क़ानून; आंतरिक समिति</td>
+</tr>
+<tr>
+<td>काम करते या पीड़ित बच्चे</td>
+<td>बाल श्रम क़ानून; किशोर न्याय अधिनियम; चाइल्डलाइन 1098</td>
+</tr>
+<tr>
+<td>कारख़ाने का अपशिष्ट</td>
+<td>पर्यावरण (संरक्षण) अधिनियम 1986; जल अधिनियम 1974; प्रदूषण नियंत्रण बोर्ड; राष्ट्रीय हरित अधिकरण</td>
+</tr>
+<tr>
+<td>बाढ़, भूस्खलन, महामारी</td>
+<td>आपदा प्रबंधन अधिनियम 2005; कलेक्टर की अध्यक्षता वाला ज़िला प्राधिकरण</td>
+</tr>
+<tr>
+<td>दवा परीक्षण, शल्यक्रिया</td>
+<td>सूचित सहमति; नैतिकता समिति; औषधि नियामक</td>
+</tr>
+<tr>
+<td>व्यक्तिगत डेटा</td>
+<td>डिजिटल व्यक्तिगत डेटा संरक्षण अधिनियम 2023</td>
+</tr>
+<tr>
+<td>सड़क दुर्घटना</td>
+<td>मोटर वाहन अधिनियम में नेक मददगार (गुड सेमेरिटन) का संरक्षण</td>
+</tr>
+<tr>
+<td>भीड़ या दंगा</td>
+<td>कार्यपालक मजिस्ट्रेट; न्यूनतम बल; भारतीय नागरिक सुरक्षा संहिता के तहत निषेधाज्ञा</td>
+</tr>
+</tbody>
+</table></div>
+<p>क़ानून का नाम तभी लिखें जब पक्का पता हो। "भूमि अधिग्रहण का क़ानून" लिखने पर भी पूरे नाम जितने अंक मिलते हैं, और गलत वर्ष अंक कटवाता है।</p></div></section><section class="pair" id="s4"><div class="l-en"><h2>Model answer 1: the rule and the old woman</h2>
+<p>The three answers on this page run to about 270 to 320 words, a little over the limit, so that you can see the reasoning. In the hall, drop one option and one or two examples.</p>
+<p><strong>Case:</strong> An old, illiterate and plainly destitute woman has no papers to prove that she qualifies for your scheme. Giving help breaks the rule; refusing is cruel. (a) Is there a rational way to resolve this dilemma? (b) Give your reasons. (<a href="mains-2016-gs4.html#q11">2016, question 11</a>, 20 marks)</p>
+<p><strong>(a) The way out</strong></p>
+<p>The clash is between a rule that guards public money and a person for whom that money exists. I need not break the rule or turn her away. I will treat the missing papers as my office's work, not hers.</p>
+<p><em>Today</em>
+- Give her food, medicine and some money from the Red Cross, a district relief fund or a local charity. These do not need the scheme's papers.
+- Note her condition in a signed visit report with a photograph.</p>
+<p><em>This week</em>
+- Send a field worker with her to get the papers: Aadhaar, an age certificate from a government doctor, and a destitution certificate after an inquiry by the village officer.
+- Put her case to the sanctioning authority with my report, asking for provisional approval under any relaxing clause in the guidelines.</p>
+<p><em>This month</em>
+- Search for others like her. One such woman at my door means many who never came.
+- Propose a change: accept a Gram Sabha certificate or self-declaration with later checks.</p>
+<p><strong>(b) Reasons</strong>
+- <em>Purpose of the rule.</em> Papers exist to keep out false claims. My inquiry has already shown that her claim is true.
+- <em>Equality.</em> The same rule is harder for a person who cannot read. Helping her to meet it is fairness, not favour.
+- <em>Gandhi's talisman</em> points straight at her.
+- <em>Why not simply add her name?</em> A kind breach today becomes an excuse for a corrupt one tomorrow, and the audit may later take the help away from her.</p>
+<p>Rules are the walls of public service. A good officer does not break the wall; they open the door that is already in it.</p>
+<div class="callout"><div class="ct">Why this works</div><p>It refuses the false choice in the question, acts on three time scales, answers both parts under their own letters and gives a reason against the tempting shortcut.</p></div></div><div class="l-hi" lang="hi"><h2>आदर्श उत्तर 1: नियम और बूढ़ी महिला</h2>
+<p>इस पृष्ठ के तीनों उत्तर लगभग 270 से 320 शब्दों के हैं, सीमा से थोड़े अधिक, ताकि तर्क दिख सके। परीक्षा में एक विकल्प और एक-दो उदाहरण छोड़ दें।</p>
+<p><strong>केस:</strong> एक बूढ़ी, निरक्षर और साफ़ तौर पर निराश्रित महिला के पास योजना की पात्रता सिद्ध करने वाले काग़ज़ नहीं हैं। सहायता दें तो नियम टूटता है; मना करें तो क्रूरता है। (a) क्या इस दुविधा का कोई तर्कसंगत समाधान है? (b) कारण बताइए। (<a href="mains-2016-gs4.html#q11">2016, प्रश्न 11</a>, 20 अंक)</p>
+<p><strong>(a) रास्ता</strong></p>
+<p>टकराव उस नियम और उस व्यक्ति के बीच है: नियम सार्वजनिक धन की रक्षा करता है, और वह धन इसी व्यक्ति के लिए है। मुझे न नियम तोड़ना है, न उन्हें लौटाना है। मैं अधूरे काग़ज़ों को उनका नहीं, अपने कार्यालय का काम मानूँगा।</p>
+<p><em>आज</em>
+- रेड क्रॉस, ज़िला राहत कोष या स्थानीय संस्था से भोजन, दवा और कुछ धन दिलाऊँगा। इनके लिए योजना के काग़ज़ नहीं चाहिए।
+- उनकी स्थिति को फ़ोटो सहित हस्ताक्षरित निरीक्षण रिपोर्ट में दर्ज करूँगा।</p>
+<p><em>इस सप्ताह</em>
+- एक क्षेत्रीय कर्मचारी को उनके साथ भेजूँगा: आधार, सरकारी चिकित्सक से आयु प्रमाणपत्र, और ग्राम अधिकारी की जाँच के बाद निराश्रित होने का प्रमाणपत्र।
+- अपनी रिपोर्ट के साथ मामला स्वीकृति देने वाले अधिकारी को भेजूँगा और दिशा-निर्देशों में छूट का प्रावधान हो तो अस्थायी स्वीकृति माँगूँगा।</p>
+<p><em>इस महीने</em>
+- उन जैसी और महिलाओं को खोजूँगा। एक मेरे दरवाज़े तक आई, यानी कई कभी आ ही नहीं सकीं।
+- बदलाव का प्रस्ताव दूँगा: ग्राम सभा का प्रमाणपत्र या स्व-घोषणा मान्य हो, जाँच बाद में हो।</p>
+<p><strong>(b) कारण</strong>
+- <em>नियम का उद्देश्य।</em> काग़ज़ झूठे दावे रोकने के लिए हैं। मेरी जाँच दिखा चुकी है कि दावा सच्चा है।
+- <em>समानता।</em> जो पढ़ नहीं सकता, उसके लिए वही नियम अधिक कठिन है। नियम पूरा करने में उसकी मदद न्याय है, पक्षपात नहीं।
+- <em>गांधी का जंतर</em> सीधे इसी महिला की ओर इशारा करता है।
+- <em>नाम यों ही क्यों न जोड़ दें?</em> आज दया से तोड़ा गया नियम कल भ्रष्ट व्यक्ति का बहाना बनेगा, और लेखापरीक्षा बाद में उनकी सहायता भी रोक सकती है।</p>
+<p>नियम लोक सेवा की दीवारें हैं। अच्छे अधिकारी दीवार नहीं तोड़ते; उसमें पहले से बना दरवाज़ा खोलते हैं।</p>
+<div class="callout"><div class="ct">यह उत्तर क्यों चलता है</div><p>यह प्रश्न का झूठा द्वंद्व नहीं मानता, तीन समय-स्तरों पर काम करता है, दोनों भागों का उत्तर उनके अपने अक्षर के नीचे देता है, और आसान शॉर्टकट के विरुद्ध कारण बताता है।</p></div></div></section><section class="pair" id="s5"><div class="l-en"><h2>Model answer 2: the crack in the bridge</h2>
+<p><strong>Case:</strong> You manage an elevated corridor. An inspection finds a crack in a pier, perhaps from poor material. Three piers must be rebuilt, which takes four to six months. The chief engineer orders you to go on, because the minister wants it opened before the elections, the contractor is the minister's relative, and your promotion is pending. Options, dilemmas, professional challenges, consequences. (<a href="mains-2021-gs4.html#q9">2021, question 9</a>, 20 marks)</p>
+<p><strong>(a) Options</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Merit</th>
+<th>Demerit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Obey and continue</td>
+<td>On time; promotion</td>
+<td>Risk of collapse; personal guilt and legal blame</td>
+</tr>
+<tr>
+<td>Ask for a transfer</td>
+<td>Hands clean</td>
+<td>The danger stays</td>
+</tr>
+<tr>
+<td>Stop work on the three piers, report in writing, seek an independent test, continue elsewhere</td>
+<td>Safe, lawful, saves time</td>
+<td>Anger above</td>
+</tr>
+<tr>
+<td>Tell the press</td>
+<td>Fast pressure</td>
+<td>Untested facts; breach of conduct rules</td>
+</tr>
+</tbody>
+</table></div>
+<p>I choose the third.</p>
+<p><strong>(b) Dilemmas</strong>
+- Public safety against obedience to a senior.
+- Professional truth against career.
+- Meeting a promise to the public against the quality of what was promised.</p>
+<p><strong>(c) Challenges and my response</strong>
+- <em>Overruled by the chief engineer:</em> a polite note with photographs and test data, asking for the order in writing. Most wrong orders are never written down.
+- <em>"It is a minor crack":</em> an independent opinion from an IIT or the Central Road Research Institute within ten days. If I am wrong, work resumes and nothing is lost.
+- <em>Delay:</em> work on other spans in parallel, extra shifts, and the contractor pays for rebuilding.
+- <em>The relative:</em> report the possible conflict of interest to the department's vigilance officer.
+- <em>If I am still overruled:</em> write to the Secretary, and keep copies.</p>
+<p><strong>(d) If the finding is ignored</strong>
+- Deaths, as in the Morbi bridge collapse of 2022.
+- Criminal cases, higher repair costs, and a government remembered for the collapse and not for the opening.
+- A message to every engineer that silence pays.</p>
+<p>An opening can be held after an election. A life cannot be given back after a collapse.</p>
+<div class="callout"><div class="ct">Why this works</div><p>The table saves words. The independent test turns "my word against yours" into a fact. Part (c) pairs every challenge with a response.</p></div></div><div class="l-hi" lang="hi"><h2>आदर्श उत्तर 2: पुल की दरार</h2>
+<p><strong>केस:</strong> आप एक उन्नत मार्ग (एलिवेटेड कॉरिडोर) के परियोजना प्रबंधक हैं। निरीक्षण में एक स्तंभ में दरार मिली, शायद घटिया सामग्री के कारण। तीन स्तंभ दोबारा बनाने होंगे, जिसमें चार से छह महीने लगेंगे। मुख्य अभियंता काम जारी रखने का आदेश देते हैं, क्योंकि मंत्री चुनाव से पहले उद्घाटन चाहते हैं, ठेकेदार मंत्री का संबंधी है, और आपकी पदोन्नति विचाराधीन है। विकल्प, दुविधाएँ, पेशेवर चुनौतियाँ, परिणाम। (<a href="mains-2021-gs4.html#q9">2021, प्रश्न 9</a>, 20 अंक)</p>
+<p><strong>(a) विकल्प</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>विकल्प</th>
+<th>गुण</th>
+<th>दोष</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>मानकर काम जारी रखना</td>
+<td>समय पर; पदोन्नति</td>
+<td>ढहने का ख़तरा; अपराध-बोध और क़ानूनी दोष</td>
+</tr>
+<tr>
+<td>तबादला माँगना</td>
+<td>हाथ साफ़</td>
+<td>ख़तरा बना रहता है</td>
+</tr>
+<tr>
+<td>तीन स्तंभों पर काम रोकना, लिखित रिपोर्ट, स्वतंत्र परीक्षण, बाकी जगह काम जारी</td>
+<td>सुरक्षित, विधिसम्मत, समय बचता है</td>
+<td>ऊपर नाराज़गी</td>
+</tr>
+<tr>
+<td>प्रेस को बताना</td>
+<td>तेज़ दबाव</td>
+<td>अपरखे तथ्य; आचरण नियमों का उल्लंघन</td>
+</tr>
+</tbody>
+</table></div>
+<p>मैं तीसरा चुनूँगा।</p>
+<p><strong>(b) दुविधाएँ</strong>
+- जन-सुरक्षा बनाम वरिष्ठ की आज्ञा।
+- पेशेवर सत्य बनाम करियर।
+- जनता से किया समय का वादा बनाम जो वादा किया उसकी गुणवत्ता।</p>
+<p><strong>(c) चुनौतियाँ और मेरा उत्तर</strong>
+- <em>मुख्य अभियंता ने बात ख़ारिज की:</em> फ़ोटो और परीक्षण आँकड़ों के साथ विनम्र टिप्पणी, और आदेश लिखित में देने का अनुरोध। अधिकतर गलत आदेश कभी लिखे नहीं जाते।
+- <em>"दरार मामूली है":</em> दस दिन में किसी IIT या केंद्रीय सड़क अनुसंधान संस्थान की स्वतंत्र राय। यदि मैं गलत हूँ, तो काम फिर शुरू और कोई हानि नहीं।
+- <em>देरी:</em> बाकी हिस्सों पर साथ-साथ काम, अतिरिक्त पाली, और पुनर्निर्माण का ख़र्च ठेकेदार पर।
+- <em>संबंधी ठेकेदार:</em> हितों के संभावित टकराव की सूचना विभाग के सतर्कता अधिकारी को।
+- <em>फिर भी न सुनें तो:</em> सचिव को पत्र, और प्रतियाँ सुरक्षित।</p>
+<p><strong>(d) निष्कर्ष की अनदेखी हो तो</strong>
+- मौतें, जैसे 2022 में मोरबी पुल टूटने पर हुईं।
+- आपराधिक मामले, सुधार का बढ़ा ख़र्च, और सरकार उद्घाटन के लिए नहीं, ढहने के लिए याद की जाएगी।
+- हर अभियंता को संदेश कि चुप रहना लाभ देता है।</p>
+<p>उद्घाटन चुनाव के बाद भी हो सकता है। ढहने के बाद जीवन नहीं लौटता।</p>
+<div class="callout"><div class="ct">यह उत्तर क्यों चलता है</div><p>तालिका शब्द बचाती है। स्वतंत्र परीक्षण "मेरी बात बनाम आपकी बात" को तथ्य में बदल देता है। भाग (c) हर चुनौती के साथ उसका उत्तर रखता है।</p></div></div></section><section class="pair" id="s6"><div class="l-en"><h2>Model answer 3: the architect who may resign</h2>
+<p><strong>Case:</strong> You head a division. A Chief Architect, six months from retirement, feels insecure about Seema, a talented new architect. He shouts at her and corrects her before others. She is losing confidence and may resign. Ethical issues, options, your response and measures. (<a href="mains-2023-gs4.html#q11">2023, question 11</a>, 20 marks)</p>
+<p><strong>(a) Ethical issues</strong>
+- <em>Dignity:</em> humiliation is a wrong even if the work gets done.
+- <em>Abuse of position:</em> age and rank used to silence a junior.
+- <em>Fairness:</em> credit must follow the work.
+- <em>Organisational duty:</em> safety at work includes the mind.
+- <em>Compassion for both:</em> his fear of being forgotten is real, though his conduct is not acceptable.</p>
+<p><strong>(b) Options</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Option</th>
+<th>Merit</th>
+<th>Demerit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Wait six months for him to retire</td>
+<td>No conflict</td>
+<td>Seema leaves; others learn that bullying is allowed</td>
+</tr>
+<tr>
+<td>Move Seema to another project</td>
+<td>Immediate relief</td>
+<td>Punishes the victim; the project loses</td>
+</tr>
+<tr>
+<td>Remove him</td>
+<td>Strong signal</td>
+<td>Loses experience; harsh as a first step</td>
+</tr>
+<tr>
+<td>Warn him, divide the roles clearly, support her</td>
+<td>Keeps both and the project</td>
+<td>Needs my time every week</td>
+</tr>
+</tbody>
+</table></div>
+<p>I choose the fourth, with the third kept ready.</p>
+<p><strong>(c) My response</strong></p>
+<p><em>To Seema, today:</em> meet her, listen, tell her that her suggestions are valued and that this will stop. Ask what she wants, explain the formal complaint route, offer counselling. If the conduct is linked to her being a woman, the Internal Committee must look at it.</p>
+<p><em>To the Chief Architect, tomorrow, in private:</em> describe exact incidents, not his character. Say clearly that it must end. Then give him an honourable role: lead designer and mentor, with his name on the project.</p>
+<p><em>For the project:</em> written roles, suggestions recorded with the name of the person who made them, and a weekly review that I chair.</p>
+<p><em>If it continues:</em> a written warning, then action under the rules.</p>
+<p><strong>Measures for the organisation:</strong> a policy on respectful conduct, a complaint channel that bypasses the boss, feedback from juniors in appraisal, training for seniors, and a planned handover for officers who are about to retire.</p>
+<p>Institutions grow when experience makes room for talent. My task is to keep both at one table.</p>
+<div class="callout"><div class="ct">Why this works</div><p>It protects the person who is hurt first, is firm with the act and fair to the man, and keeps a stronger step in reserve.</p></div></div><div class="l-hi" lang="hi"><h2>आदर्श उत्तर 3: वास्तुकार जो त्यागपत्र दे सकती है</h2>
+<p><strong>केस:</strong> आप एक प्रभाग के प्रमुख हैं। सेवानिवृत्ति से छह महीने दूर मुख्य वास्तुकार नई, प्रतिभाशाली वास्तुकार सीमा से असुरक्षित महसूस करते हैं। वे उन पर चिल्लाते हैं और दूसरों के सामने टोकते हैं। सीमा का आत्मविश्वास टूट रहा है और वे त्यागपत्र दे सकती हैं। नैतिक मुद्दे, विकल्प, आपकी प्रतिक्रिया और उपाय। (<a href="mains-2023-gs4.html#q11">2023, प्रश्न 11</a>, 20 अंक)</p>
+<p><strong>(a) नैतिक मुद्दे</strong>
+- <em>गरिमा:</em> अपमान गलत है, चाहे काम पूरा हो रहा हो।
+- <em>पद का दुरुपयोग:</em> आयु और पद से कनिष्ठ को चुप कराना।
+- <em>न्याय:</em> श्रेय काम के पीछे चले।
+- <em>संगठन का कर्तव्य:</em> काम पर सुरक्षा में मन की सुरक्षा भी है।
+- <em>दोनों के प्रति करुणा:</em> भुला दिए जाने का उनका डर सच्चा है, पर आचरण स्वीकार्य नहीं।</p>
+<p><strong>(b) विकल्प</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>विकल्प</th>
+<th>गुण</th>
+<th>दोष</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सेवानिवृत्ति तक छह महीने प्रतीक्षा</td>
+<td>टकराव नहीं</td>
+<td>सीमा चली जाएँगी; सब सीखेंगे कि धौंस चलती है</td>
+</tr>
+<tr>
+<td>सीमा को दूसरी परियोजना में भेजना</td>
+<td>तुरंत राहत</td>
+<td>पीड़ित को दंड; परियोजना की हानि</td>
+</tr>
+<tr>
+<td>मुख्य वास्तुकार को हटाना</td>
+<td>कड़ा संदेश</td>
+<td>अनुभव की हानि; पहले कदम के रूप में कठोर</td>
+</tr>
+<tr>
+<td>चेतावनी, भूमिकाओं का साफ़ बँटवारा, सीमा को सहारा</td>
+<td>दोनों और परियोजना बचते हैं</td>
+<td>हर सप्ताह मेरा समय चाहिए</td>
+</tr>
+</tbody>
+</table></div>
+<p>मैं चौथा चुनूँगा और तीसरा तैयार रखूँगा।</p>
+<p><strong>(c) मेरी प्रतिक्रिया</strong></p>
+<p><em>सीमा से, आज:</em> मिलकर सुनूँगा, बताऊँगा कि उनके सुझाव मूल्यवान हैं और यह व्यवहार रुकेगा। पूछूँगा कि वे क्या चाहती हैं, औपचारिक शिकायत का रास्ता समझाऊँगा, परामर्श की सुविधा दूँगा। यदि व्यवहार उनके महिला होने से जुड़ा हो, तो आंतरिक समिति को देखना होगा।</p>
+<p><em>मुख्य वास्तुकार से, कल, अकेले में:</em> चरित्र पर नहीं, ठीक-ठीक घटनाओं पर बात। साफ़ कहूँगा कि यह बंद हो। फिर उन्हें सम्मानजनक भूमिका दूँगा: प्रमुख रचनाकार और मार्गदर्शक, परियोजना पर उनके नाम के साथ।</p>
+<p><em>परियोजना के लिए:</em> लिखित भूमिकाएँ, हर सुझाव देने वाले के नाम के साथ दर्ज, और मेरी अध्यक्षता में साप्ताहिक समीक्षा।</p>
+<p><em>यदि न रुके:</em> लिखित चेतावनी, फिर नियमों के अनुसार कार्रवाई।</p>
+<p><strong>संगठन के लिए उपाय:</strong> सम्मानजनक आचरण की नीति, ऐसी शिकायत व्यवस्था जो सीधे वरिष्ठ से होकर न जाए, मूल्यांकन में कनिष्ठों की राय, वरिष्ठों का प्रशिक्षण, और सेवानिवृत्त होने वाले अधिकारियों से योजनाबद्ध हस्तांतरण।</p>
+<p>संस्थाएँ तब बढ़ती हैं जब अनुभव प्रतिभा के लिए जगह बनाता है। मेरा काम दोनों को एक मेज़ पर रखना है।</p>
+<div class="callout"><div class="ct">यह उत्तर क्यों चलता है</div><p>यह पहले पीड़ित की रक्षा करता है, कर्म के प्रति दृढ़ और व्यक्ति के प्रति न्यायपूर्ण है, और एक कड़ा कदम हाथ में रखता है।</p></div></div></section><section class="pair" id="s7"><div class="l-en"><h2>Lines and habits that lose marks</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Do not write</th>
+<th>Write instead</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"I will take strict action against the culprits."</td>
+<td>"I will suspend the payment today and order an inquiry by an officer from another block within seven days."</td>
+</tr>
+<tr>
+<td>"I will resign."</td>
+<td>"I will record my dissent and go to the next authority. Resignation is the last step, after every lawful step has failed."</td>
+</tr>
+<tr>
+<td>"I will go to the media."</td>
+<td>"If the danger to life is immediate, I will warn the public through the official channel."</td>
+</tr>
+<tr>
+<td>"I will create awareness."</td>
+<td>"ASHA workers will visit every house in three days with a picture card."</td>
+</tr>
+<tr>
+<td>"As an honest officer I will not bow to pressure."</td>
+<td>"I will ask for the instruction in writing."</td>
+</tr>
+<tr>
+<td>"The minister is corrupt."</td>
+<td>"The instruction appears to be against rule so-and-so."</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Do not repeat the story. The examiner has read it.</li>
+<li>Do not write the same merit in every row of the table.</li>
+<li>Do not forget yourself and your family. A sensible plan for your own safety is not cowardice.</li>
+<li>Do not solve it with money alone. Apology, respect and time matter too.</li>
+<li>Leave two lines for the last part. It often asks for a policy change, and many people never reach it.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>अंक गँवाने वाली पंक्तियाँ और आदतें</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>यह न लिखें</th>
+<th>यह लिखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"दोषियों पर कड़ी कार्रवाई करूँगा।"</td>
+<td>"आज भुगतान रोकूँगा और दूसरे प्रखंड के अधिकारी से सात दिन में जाँच का आदेश दूँगा।"</td>
+</tr>
+<tr>
+<td>"मैं त्यागपत्र दूँगा।"</td>
+<td>"मैं असहमति दर्ज करके अगले अधिकारी के पास जाऊँगा। त्यागपत्र अंतिम कदम है, हर विधिसम्मत कदम विफल होने के बाद।"</td>
+</tr>
+<tr>
+<td>"मैं मीडिया में जाऊँगा।"</td>
+<td>"यदि जान को तुरंत ख़तरा हो, तो मैं आधिकारिक माध्यम से जनता को चेतावनी दूँगा।"</td>
+</tr>
+<tr>
+<td>"मैं जागरूकता फैलाऊँगा।"</td>
+<td>"आशा कार्यकर्ता तीन दिन में चित्र वाला कार्ड लेकर हर घर जाएँगी।"</td>
+</tr>
+<tr>
+<td>"ईमानदार अधिकारी के नाते मैं दबाव में नहीं झुकूँगा।"</td>
+<td>"मैं निर्देश लिखित में माँगूँगा।"</td>
+</tr>
+<tr>
+<td>"मंत्री भ्रष्ट हैं।"</td>
+<td>"यह निर्देश अमुक नियम के विरुद्ध प्रतीत होता है।"</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>कहानी न दोहराएँ। परीक्षक उसे पढ़ चुके हैं।</li>
+<li>तालिका की हर पंक्ति में वही गुण न लिखें।</li>
+<li>अपने आप को और परिवार को न भूलें। अपनी सुरक्षा की समझदार योजना कायरता नहीं है।</li>
+<li>केवल पैसे से हल न करें। क्षमा-याचना, सम्मान और समय भी मायने रखते हैं।</li>
+<li>अंतिम भाग के लिए दो पंक्तियाँ बचाएँ। उसमें अक्सर नीतिगत बदलाव पूछा जाता है, और कई लोग वहाँ तक पहुँचते ही नहीं।</li>
+</ul></div></section><section class="pair" id="s8"><div class="l-en"><h2>Practice plan</h2>
+<ul>
+<li>Until Prelims: one case every Sunday, by the clock, from the <a href="write.html">daily answer page</a>.</li>
+<li>After Prelims: one case a day for seven weeks covers 49 cases. Take one row of the table a week.</li>
+<li>In the last two weeks: full Section B, six cases in 86 minutes, twice.</li>
+<li>After each case ask three questions: Did I decide? Did I protect the weakest person? Did I answer every part?</li>
+</ul>
+<p><strong>Start with:</strong> <a href="write.html#mains-2023-gs4-7">the bank colleague, 2023</a>, <a href="write.html#mains-2025-gs4-9">the Secretary and his son, 2025</a>, <a href="write.html#mains-2023-gs4-8">the landslide, 2023</a>, <a href="write.html#mains-2021-gs4-7">the honest officer and the sand mafia, 2021</a>.</p></div><div class="l-hi" lang="hi"><h2>अभ्यास योजना</h2>
+<ul>
+<li>प्रारंभिक परीक्षा तक: हर रविवार घड़ी देखकर एक केस, <a href="write.html">दैनिक उत्तर पृष्ठ</a> से।</li>
+<li>प्रारंभिक परीक्षा के बाद: सात सप्ताह तक रोज़ एक केस, यानी 49 केस। हर सप्ताह तालिका की एक पंक्ति लें।</li>
+<li>अंतिम दो सप्ताह: पूरा खंड B, 86 मिनट में छह केस, दो बार।</li>
+<li>हर केस के बाद तीन प्रश्न: क्या मैंने निर्णय लिया? क्या सबसे कमज़ोर व्यक्ति सुरक्षित हुआ? क्या हर भाग का उत्तर दिया?</li>
+</ul>
+<p><strong>यहाँ से शुरू करें:</strong> <a href="write.html#mains-2023-gs4-7">बैंक की सहकर्मी, 2023</a>, <a href="write.html#mains-2025-gs4-9">सचिव और उनका पुत्र, 2025</a>, <a href="write.html#mains-2023-gs4-8">भूस्खलन, 2023</a>, <a href="write.html#mains-2021-gs4-7">ईमानदार अधिकारी और रेत माफ़िया, 2021</a>।</p></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="../app.html">Back them up, or use the site without internet</a>.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="../app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script></body></html>

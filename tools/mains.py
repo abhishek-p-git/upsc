@@ -5,6 +5,7 @@ data/mains/topics.txt      the papers and UPSC's syllabus lines
   = gs1-art | short name | छोटा नाम
   syl: UPSC's own words | UPSC के शब्द
   see: art-culture:2,4,6 history-ancient-medieval:8        chapters of the detailed notes, or a page: schemes.html
+                                                          or sections of a Mains notes page: mains/ethics-1-ideas:3,4
 
 data/mains/<paper>-<year>.txt + .hi.txt      a real UPSC paper, both files with the same questions in the same order
   # id: mains-2026-gs1     # year: 2026     # paper: gs1     # src: link to UPSC's PDF
@@ -182,6 +183,16 @@ def build(B):
                 out.append((f'../{x}', *name))
                 continue
             sub, _, chs = x.partition(':')
+            if sub.startswith('mains/'):                                  # a notes page of this section, by section number
+                f = src / f'{sub[6:]}.md'
+                if sub not in heads:
+                    heads[sub] = list(zip(*[[h for h, _ in notes_md.sections(q.read_text(encoding='utf-8').split('\n---\n', 1)[-1])]
+                                            for q in (f, f.with_suffix('.hi.md'))]))
+                for c in chs.split(','):
+                    if not 0 < int(c) <= len(heads[sub]):
+                        raise SystemExit(f'topics.txt: no section {c} in {sub}')
+                    out.append((f'{sub[6:]}.html#s{int(c) - 1}', *heads[sub][int(c) - 1]))
+                continue
             if sub not in heads:
                 d = B.ROOT / 'data' / 'detail'
                 heads[sub] = list(zip([h for h, _ in notes_md.sections((d / f'{sub}.md').read_text(encoding='utf-8').split('\n---\n', 1)[-1])],

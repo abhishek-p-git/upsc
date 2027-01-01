@@ -1,0 +1,1241 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Ethics 2: the civil servant and clean government</title><meta name="description" content="Attitude, values of the service, emotional intelligence, conscience and law, conflict of interest, codes, RTI, citizen&#x27;s charter, corruption laws, public money, and ethics in companies, AI and world affairs"><link rel="manifest" href="../manifest.webmanifest"><link rel="icon" href="../assets/icon-192.png"><link rel="apple-touch-icon" href="../assets/icon-180.png"><meta name="theme-color" content="#2348C9"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hind:wght@400;500;600;700&family=Martel:wght@400;700&display=swap"><style>/* UPSC Prelims 2027: shared styles. Motif: the OMR answer sheet. Ballpoint blue fills a bubble; highlighter yellow marks what to revisit. */
+:root{
+  --bg:#F3F5FA;--card:#FFFFFF;--ink:#16203A;--muted:#5A6478;--line:#DCE1EC;--line2:#C7CEDD;
+  --brand:#2348C9;--brand2:#E7ECFB;--brand3:#1A379C;
+  --hl:#FFE36E;--hlbg:#FFF7CF;--hlink:#6B5300;
+  --ok:#13804F;--okbg:#E3F3EA;--bad:#C2382F;--badbg:#FBE9E7;--warn:#8A5A00;--warnbg:#FFF2D6;
+  --mk:#8A5A00;--mkbg:#FFF2C2;
+  --r:14px;--rs:8px;
+  --ui:"Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --read:"Martel","Hind","Noto Sans Devanagari","Nirmala UI","Kohinoor Devanagari",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root{
+  --bg:#0F1525;--card:#161E33;--ink:#E7EBF5;--muted:#9AA5BE;--line:#27314A;--line2:#36425F;
+  --brand:#8AA6FF;--brand2:#1C2747;--brand3:#B5C6FF;
+  --hl:#E9C93B;--hlbg:#3A3214;--hlink:#F4DC7A;
+  --ok:#4CC38A;--okbg:#13301F;--bad:#F0756A;--badbg:#3A1A17;--warn:#F0B35A;--warnbg:#33260F;--mk:#F0C75A;--mkbg:#3A3214}}
+*{box-sizing:border-box}html,body{margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font:16.5px/1.6 var(--ui);background:var(--bg);color:var(--ink)}
+a{color:var(--brand)}a:hover{color:var(--brand3)}
+button{font:inherit;cursor:pointer}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px;border-radius:4px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:20px}
+.muted{color:var(--muted)}.small{font-size:.875rem}
+h1{font-size:1.65rem;margin:.2em 0 .4em;line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h2{font-size:1.22rem;margin:.2em 0 .6em;line-height:1.3;font-weight:700}
+h3{font-size:1.05rem;margin:.8em 0 .4em}
+.btn{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:9px 16px;border-radius:var(--rs);text-decoration:none;display:inline-block;line-height:1.3}
+.btn:hover{border-color:var(--brand);color:var(--ink)}
+.btn.pri{background:var(--brand);border-color:var(--brand);color:#fff}
+.btn.pri:hover{background:var(--brand3);border-color:var(--brand3);color:#fff}
+@media (prefers-color-scheme:dark){.btn.pri,.btn.pri:hover{color:#0F1525}}
+.btn.ok{background:var(--ok);border-color:var(--ok);color:#fff}
+.btn.danger{background:var(--bad);border-color:var(--bad);color:#fff}
+.btn.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.btn.bmk.on{background:var(--hlbg);border-color:var(--hl);color:var(--hlink)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:16px;align-items:start}
+@media (max-width:900px){.grid2{grid-template-columns:minmax(0,1fr)}}
+
+/* site header (all pages) */
+.site-h{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:6}
+.site-h .in{max-width:1380px;margin:0 auto;padding:8px 16px;display:flex;gap:14px;align-items:center}
+.brandmark{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:700;white-space:nowrap}
+.brandmark i{width:18px;height:18px;border-radius:50%;background:var(--brand);box-shadow:inset 0 0 0 3px var(--card),0 0 0 1.5px var(--brand)}
+.site-nav{display:flex;gap:2px;overflow-x:auto;flex:1;scrollbar-width:none}
+.site-nav::-webkit-scrollbar{display:none}
+.site-nav a{padding:6px 10px;border-radius:var(--rs);text-decoration:none;color:var(--muted);white-space:nowrap;font-size:.93rem}
+.site-nav a:hover{color:var(--ink);background:var(--bg)}
+.site-nav a.on{color:var(--brand);background:var(--brand2);font-weight:600}
+body.testing .site-h{display:none}
+@media (max-width:760px){.site-h .in{flex-wrap:wrap;gap:6px}.site-nav{order:3;flex-basis:100%}}
+@media (min-width:761px){.site-nav{flex-wrap:wrap;overflow:visible;row-gap:2px}.site-nav a{padding:6px 8px}}
+@media (min-width:761px) and (max-width:1379px){.site-nav{gap:0}.site-nav a{padding:6px;font-size:.9rem}}
+.site-f{max-width:1180px;margin:24px auto 0;padding:16px;color:var(--muted);font-size:.85rem;border-top:1px solid var(--line)}
+
+/* bilingual helpers for static pages: body.lang-en / lang-hi / lang-both */
+body.lang-en .l-hi{display:none}body.lang-hi .l-en{display:none}
+body.lang-both .l-hi.sub{display:block;color:var(--muted);font-size:.92em}
+body.lang-both .l-hi:not(.sub):not(.inl){display:none}
+body.lang-both span.l-hi.inl::before{content:" / ";color:var(--muted)}
+
+/* test engine */
+.topbar{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:12px;padding:10px 16px}
+.topbar .ttl{font-weight:600;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.timer{font-variant-numeric:tabular-nums;font-weight:700;padding:6px 12px;border-radius:var(--rs);background:var(--brand2);color:var(--brand)}
+.timer.low{background:var(--badbg);color:var(--bad)}
+.qmeta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:10px}
+.tag{display:inline-block;font-size:.78rem;padding:2px 9px;border-radius:99px;background:var(--brand2);color:var(--brand);font-weight:600}
+.qtext{white-space:pre-line;font-size:1.06rem;margin:4px 0 16px}
+.opt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);color:var(--ink);border:1.5px solid var(--line);border-radius:10px;padding:11px 14px;margin:8px 0;align-items:flex-start}
+.opt:hover{border-color:var(--brand)}
+.opt .lt{flex:0 0 28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);display:flex;align-items:center;justify-content:center;font-weight:700;font-size:.88rem;color:var(--muted)}
+.opt.sel{border-color:var(--brand);background:var(--brand2)}.opt.sel .lt{background:var(--brand);color:#fff;border-color:var(--brand);box-shadow:inset 0 0 0 3px var(--brand2)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}.opt.right .lt{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}.opt.wrong .lt{background:var(--bad);color:#fff;border-color:var(--bad)}
+.opt[disabled]{cursor:default}
+.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:16px;justify-content:space-between}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(38px,1fr));gap:6px;margin:10px 0}
+.pal button{height:36px;border-radius:50%;border:1.5px solid var(--line2);background:var(--card);color:var(--ink);font-size:.8rem;font-weight:600;padding:0;aspect-ratio:1;width:36px;justify-self:center}
+.pal button.nv{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+.pal button.an{background:var(--brand);border-color:var(--brand);color:#fff}
+.pal button.mk{background:var(--mkbg);border-color:var(--hl);color:var(--mk)}
+.pal button.am{background:var(--brand);border-color:var(--hl);color:#fff;box-shadow:0 0 0 2px var(--hl)}
+.pal button.cur{outline:2.5px solid var(--ink);outline-offset:2px}
+.legend{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:4px 10px;font-size:.8rem;color:var(--muted)}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:6px;vertical-align:-1px;border:1.5px solid var(--line2)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:12px}
+.stat b{display:block;font-size:1.5rem;font-variant-numeric:tabular-nums}
+.stat.okk b{color:var(--ok)}.stat.bad b{color:var(--bad)}.stat.br b{color:var(--brand)}
+table{width:100%;border-collapse:collapse;font-size:.93rem}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{color:var(--muted);font-weight:600;font-size:.85rem}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden;min-width:60px}.bar span{display:block;height:100%;background:var(--ok)}
+.rv{margin:14px 0}
+.rv .head{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;margin-bottom:6px}
+.badge{font-size:.78rem;font-weight:700;padding:2px 9px;border-radius:99px}
+.badge.ok{background:var(--okbg);color:var(--ok)}.badge.bad{background:var(--badbg);color:var(--bad)}.badge.sk{background:var(--warnbg);color:var(--warn)}
+.expl{border-left:4px solid var(--brand);background:var(--brand2);padding:12px 14px;border-radius:0 10px 10px 0;margin-top:12px;white-space:pre-line}
+.why{margin-top:10px}
+.why div{padding:8px 12px;border-radius:8px;margin:6px 0;border:1px solid var(--line);white-space:pre-line}
+.why div.c{border-color:var(--ok);background:var(--okbg)}
+.why b{margin-right:4px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0}
+.filters button{border:1px solid var(--line2);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:99px;font-size:.88rem}
+.filters button.on{background:var(--brand);color:#fff;border-color:var(--brand)}.filters button.on .hi-in{color:inherit;opacity:.85}
+@media (prefers-color-scheme:dark){.filters button.on,.pal button.an,.pal button.am{color:#0F1525}}
+.modal{position:fixed;inset:0;background:rgba(10,14,30,.5);display:flex;align-items:center;justify-content:center;z-index:20;padding:16px}
+.modal .card{max-width:440px;width:100%}
+label.opt2{display:flex;gap:10px;align-items:center;margin:8px 0;flex-wrap:wrap}
+select,input[type=number],input[type=search],input[type=text]{max-width:100%;font:inherit;padding:8px 10px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.kbd{font-size:.8rem;color:var(--muted)}
+.hist td{font-size:.86rem}
+.crumb{font-size:.92rem;margin-bottom:8px}
+.hi{font-family:var(--ui);margin-top:6px;padding-top:6px;border-top:1px dashed var(--line2);color:var(--ink)}
+.opt .hi{border-top:none;padding-top:0;margin-top:3px;color:var(--muted);font-size:.96em}
+.hi-in{color:var(--muted)}
+.btn.pri .hi-in{color:inherit;opacity:.85}
+.langbar{display:inline-flex;border:1px solid var(--line2);border-radius:var(--rs);overflow:hidden;flex:0 0 auto}
+.langbar button{border:none;background:var(--card);color:var(--ink);padding:6px 10px;font-size:.86rem}
+.langbar button.on{background:var(--brand);color:#fff}
+@media (prefers-color-scheme:dark){.langbar button.on{color:#0F1525}}
+.lab{min-width:170px;display:inline-block}
+.whyh{font-weight:700;margin:8px 0 2px;color:var(--muted);font-size:.9rem}
+.why .hi{font-size:.97em}
+@media (max-width:640px){.topbar .wrap{flex-wrap:wrap}.topbar .ttl{flex-basis:100%}.wrap{padding:12px}.card{padding:16px}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+@media print{.site-h,.site-f,.langbar,.noprint,.toc{display:none!important}body{background:#fff;color:#000}.card{border:none;padding:0}}
+/* static pages: home, notes, explorer, revision, resources */
+.page{max-width:1180px;margin:0 auto;padding:20px 16px 8px}
+.lede{color:var(--muted);max-width:68ch;margin:.2em 0 1em}
+.sec{margin:34px 0 0}
+.sec>h2{font-size:1.35rem;margin:0 0 4px}
+.sec>.sub{color:var(--muted);margin:0 0 14px;max-width:70ch}
+
+/* hero: the countdown sheet */
+.sheet{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 18px;display:grid;grid-template-columns:minmax(240px,320px) minmax(0,1fr);gap:26px;align-items:start}
+@media (max-width:860px){.sheet{grid-template-columns:minmax(0,1fr)}}
+.cd-num{font-size:4.6rem;font-weight:700;line-height:.95;letter-spacing:-.03em;color:var(--brand);font-variant-numeric:tabular-nums}
+.cd-lab{font-size:1.15rem;font-weight:600;margin-top:6px}
+.cd-meta{color:var(--muted);margin-top:10px;font-size:.95rem}
+.cd-meta div{margin:2px 0}
+.omr{overflow-x:auto;padding-bottom:4px}
+.omr table{border-collapse:separate;border-spacing:4px;width:auto;font-size:.72rem}
+.omr th{padding:0 0 2px;border:none;color:var(--muted);font-weight:500;text-align:left;white-space:nowrap;width:17px;max-width:17px}
+.omr th span{display:inline-block;width:0;overflow:visible}
+.omr tr th:first-child{width:auto;max-width:none;padding-right:6px}
+.omr td{padding:0;border:none}
+.omr .b{display:block;width:17px;height:17px;border-radius:50%;border:1.3px solid var(--line2);background:var(--card)}
+.omr .b.past{background:var(--brand);border-color:var(--brand)}
+.omr .b.today{display:block;margin:0;border:2.5px solid var(--ink)}
+.omr .b.ms{background:var(--hl);border-color:var(--hl)}
+.omr .b.exam{background:var(--ink);border-color:var(--ink)}
+.omr .b.none{visibility:hidden}
+.omr-key{display:flex;flex-wrap:wrap;gap:14px;font-size:.82rem;color:var(--muted);margin-top:8px}
+.omr-key i{display:inline-block;width:11px;height:11px;border-radius:50%;margin-right:5px;vertical-align:-1px;border:1.3px solid var(--line2)}
+
+/* "today" strip */
+.today{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;margin-top:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--ink)}
+a.tile:hover{border-color:var(--brand);color:var(--ink)}
+.tile .t{font-weight:700}
+.tile .d{color:var(--muted);font-size:.9rem}
+.tile.go{background:var(--brand);border-color:var(--brand);color:#fff}
+.tile.go .d,.tile.go .hi-in{color:#dfe6ff}
+@media (prefers-color-scheme:dark){.tile.go{color:#0F1525}.tile.go .d{color:#1C2747}}
+
+/* test lists */
+.tl{border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.tl-g{padding:10px 16px 6px;font-weight:700;color:var(--muted);font-size:.9rem;background:var(--bg);border-bottom:1px solid var(--line)}
+.tr{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:12px;align-items:center;padding:12px 16px;border-bottom:1px solid var(--line)}
+.tr:last-child{border-bottom:none}
+.tr .bub{width:18px;height:18px;border-radius:50%;border:1.5px solid var(--line2)}
+.tr .bub.done{background:var(--brand);border-color:var(--brand)}
+.tr .bub.half{background:linear-gradient(90deg,var(--brand) 50%,transparent 50%);border-color:var(--brand)}
+.tr .nm{font-weight:600;text-decoration:none;color:var(--ink)}
+.tr .nm:hover{color:var(--brand)}
+.tr .ds{color:var(--muted);font-size:.88rem}
+.tr .acts{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tr .acts a{font-size:.88rem;padding:5px 11px}
+@media (max-width:620px){.tr{grid-template-columns:22px minmax(0,1fr)}.tr .acts{grid-column:2;justify-content:flex-start}}
+.cols2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+@media (max-width:860px){.cols2{grid-template-columns:minmax(0,1fr)}}
+
+/* notes index */
+.nl{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:0;border:1px solid var(--line);border-radius:12px;background:var(--card);overflow:hidden}
+.nl a{display:block;padding:14px 16px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.nl a:hover{background:var(--brand2)}
+.nl b{display:block}
+.nl span.d{color:var(--muted);font-size:.88rem}
+
+/* progress */
+.pg{display:grid;grid-template-columns:150px minmax(0,1fr) 54px;gap:10px;align-items:center;padding:6px 0;font-size:.93rem}
+.pg .bar{height:10px}
+.pg .bar span{background:var(--brand)}
+.empty{border:1.5px dashed var(--line2);border-radius:12px;padding:16px;color:var(--muted)}
+
+/* plan */
+.plan{list-style:none;margin:0;padding:0;counter-reset:p}
+.plan li{counter-increment:p;position:relative;padding:0 0 18px 46px;border-left:2px solid var(--line);margin-left:15px}
+.plan li:last-child{border-left-color:transparent}
+.plan li::before{content:counter(p);position:absolute;left:-16px;top:-2px;width:30px;height:30px;border-radius:50%;background:var(--card);border:2px solid var(--brand);color:var(--brand);font-weight:700;display:flex;align-items:center;justify-content:center;font-size:.9rem}
+.plan b{display:block}
+.plan .w{color:var(--muted);font-size:.86rem}
+
+/* notes page */
+.notes-wrap{display:grid;grid-template-columns:250px minmax(0,1fr);gap:28px;align-items:start}
+@media (max-width:980px){.notes-wrap{grid-template-columns:minmax(0,1fr)}}
+.toc{position:sticky;top:64px;max-height:calc(100vh - 80px);overflow:auto;font-size:.9rem;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px}
+@media (max-width:980px){.toc{position:static;max-height:none}}
+.toc-l{margin:6px 0 0;padding-left:20px}.toc-l li{margin:4px 0}.toc-l a{text-decoration:none}
+.note{font-family:var(--read);line-height:1.8;font-size:1.02rem}
+.note h1,.note h2,.note h3{font-family:var(--ui)}
+.note h2{font-size:1.32rem;margin:1.4em 0 .5em;padding-top:.6em;border-top:1px solid var(--line)}
+.note h3{font-size:1.1rem;margin:1.2em 0 .3em}
+.note p,.note li{max-width:76ch}
+.note ul,.note ol{padding-left:1.3em}
+.note li{margin:.15em 0}
+.note strong{font-family:var(--ui);font-weight:700}
+.note .tw{overflow-x:auto;margin:10px 0}
+.note table{font-family:var(--ui);font-size:.92rem;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.note th{background:var(--bg);color:var(--ink);font-size:.86rem}
+.note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
+.note blockquote p{margin:.3em 0}
+/* drawings in the notes: data/figures/notes/*.svg */
+.nf{--c1:#257de0;--c2:#d9560f;--c3:#00897a;--c4:#a87400;--c5:#c2377c;--c6:#008a17;--c7:#6a4ce2;--c8:#d03434;--sea:#DCE9F3;--land:#FBF8F0;--edge:#A79F8C;--river:#3F82BE;margin:16px 0;padding:12px 12px 10px;border:1px solid var(--line);border-radius:14px;background:var(--card);max-width:600px}
+@media (prefers-color-scheme:dark){.nf{--c1:#5ba4f2;--c2:#f08a50;--c3:#2bbfae;--c4:#dca63a;--c5:#ec78a8;--c6:#4cc25c;--c7:#a89af3;--c8:#f07f80;--sea:#16222F;--land:#2C303A;--edge:#6B7285;--river:#6FAEE0}}
+.nf-s{overflow-x:auto}.nf svg{display:block;width:100%;height:auto;font-family:var(--ui);font-size:14px}
+.nf.wide{max-width:860px}.nf.wide svg{min-width:620px}
+.nf figcaption{font-family:var(--ui);font-size:.92rem;line-height:1.5;color:var(--muted);margin-top:8px}
+.nf text{fill:var(--ink);stroke:none}.nf .m{fill:var(--muted);font-size:12.5px}.nf .b{font-weight:700}.nf .s{font-size:12.5px}.nf .h{font-size:15px;font-weight:700}
+.nf .halo{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}.nf .hs{stroke:var(--sea)}.nf .hl{stroke:var(--land)}
+.nf .n,.nf .l,.nf .l2,.nf .dash,.nf .riv{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nf .l2{stroke:var(--line2)}.nf .dash{stroke:var(--muted);stroke-dasharray:5 5}.nf .riv{stroke:var(--river);stroke-width:2}
+.nf .paper{fill:var(--card)}.nf .sea{fill:var(--sea)}.nf .land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf .near{fill:var(--land);opacity:.55}
+.nf .ink{fill:var(--ink)}.nf .k{stroke-width:3}.nf .kk{stroke-width:7}
+.nf .c1{--c:var(--c1)}.nf .c2{--c:var(--c2)}.nf .c3{--c:var(--c3)}.nf .c4{--c:var(--c4)}.nf .c5{--c:var(--c5)}.nf .c6{--c:var(--c6)}.nf .c7{--c:var(--c7)}.nf .c8{--c:var(--c8)}.nf .c0{--c:var(--muted)}
+.nf .f{fill:var(--c)}.nf .t{fill:var(--c);fill-opacity:.2}.nf .tt{fill:var(--c);fill-opacity:.42}.nf .n{stroke:var(--c)}.nf .o{stroke:var(--c);stroke-width:1.6}
+.nf .num{fill:var(--card);font-weight:700;font-size:12.5px;text-anchor:middle}.nf .mid{text-anchor:middle}.nf .end{text-anchor:end}
+.nf-o{position:absolute;width:0;height:0}
+.nf-land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf-land path{vector-effect:non-scaling-stroke}.nf-near{fill:var(--land);opacity:.5}
+@media print{.nf{break-inside:avoid;max-width:520px}}
+@media (max-width:560px){.nf{padding:8px 6px;margin-left:-8px;margin-right:-8px}}
+.pair{display:block}
+body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
+body.lang-both .pair .l-hi{border-left:1px dashed var(--line2);padding-left:24px}
+@media (max-width:1100px){body.lang-both .pair:not(.one){grid-template-columns:minmax(0,1fr)}body.lang-both .pair .l-hi{border-left:none;padding-left:0;border-top:1px dashed var(--line2)}}
+.pair:first-child h2{border-top:none}
+.callout{border-left:4px solid var(--hl);background:var(--hlbg);padding:10px 16px;border-radius:0 12px 12px 0;margin:14px 0;font-family:var(--ui)}
+.callout .ct{font-weight:700;margin-bottom:2px}
+.callout p{margin:.35em 0}.callout ul{margin:.3em 0}
+.flow{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0;font-family:var(--ui);font-size:.92rem}
+.flow .st{border:1.5px solid var(--brand);background:var(--card);border-radius:8px;padding:5px 10px;line-height:1.35}
+.flow .ar{color:var(--brand);font-weight:700;font-size:1.2rem}
+.mm{font-family:var(--ui);font-size:.92rem;margin:14px 0;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--card);overflow-x:auto}
+.mm ul{list-style:none;margin:0;padding-left:20px}
+.mm>ul{padding-left:12px;margin-top:6px}
+.mm li{position:relative;padding:4px 0 4px 20px;margin:0;max-width:none}
+.mm li::before{content:"";position:absolute;left:0;top:0;bottom:0;border-left:1.5px solid var(--line2)}
+.mm li::after{content:"";position:absolute;left:0;top:1.15em;width:15px;border-top:1.5px solid var(--line2)}
+.mm li:last-child::before{bottom:auto;height:1.15em}
+.mm .node{display:inline-block;padding:2px 10px;border:1.5px solid var(--line2);border-radius:99px;background:var(--card);line-height:1.45}
+.mm .node.root{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:700;padding:4px 14px}
+@media (prefers-color-scheme:dark){.mm .node.root{color:#0F1525}}
+.mm .node.d1{background:var(--brand2);border-color:var(--brand);font-weight:600}
+.mm .node.d2{border-color:var(--line2)}
+.mm .node.d3{border-style:dashed}
+
+/* explorer / revision */
+.qcard{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.qcard .meta{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin-bottom:6px}
+.qcard .q{white-space:pre-line;margin:0 0 8px}
+.qcard ol{margin:6px 0;padding-left:0;list-style:none}
+.qcard ol li{padding:5px 10px;border:1px solid var(--line);border-radius:8px;margin:5px 0}
+.qcard ol li.ok{border-color:var(--ok);background:var(--okbg)}
+.qcard details{margin-top:8px}
+.qcard summary{cursor:pointer;color:var(--brand);font-weight:600}
+.qcard .ex{white-space:pre-line;border-left:4px solid var(--brand);background:var(--brand2);padding:10px 12px;border-radius:0 10px 10px 0;margin-top:8px}
+.qcard .hiq{border-top:1px dashed var(--line2);margin-top:8px;padding-top:8px}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px;position:sticky;top:56px;z-index:4}
+.toolbar input[type=search]{flex:1;min-width:220px}
+.pager{display:flex;gap:6px;justify-content:center;margin:14px 0}
+.hdr-lang{flex:0 0 auto}
+
+/* answer sheet (PDF) */
+.sheet-a .yours{background:var(--brand2);border-radius:var(--rs);padding:10px 14px;font-weight:600}
+.aq{border-top:1px solid var(--line);padding:18px 0 14px;break-inside:avoid;page-break-inside:avoid}
+.aq-h{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap;margin-bottom:6px}
+.aq-h .tp{color:var(--muted);font-size:.88rem}
+.aq .ya{margin-left:auto;font-weight:700;font-size:.9rem}.aq .ya.ok{color:#1d7a46}.aq .ya.no{color:#b3261e}.aq .ya.sk{color:var(--muted)}
+.aopts{list-style:none;padding:0;margin:8px 0 10px}
+.aopts li{display:flex;gap:10px;padding:8px 10px;border:1px solid var(--line);border-radius:var(--rs);margin-bottom:6px}
+.aopts li .mk{font-weight:800;color:#b3261e;width:1.1em;flex:none}
+.aopts li.ok{border-color:#1d7a46;background:rgba(29,122,70,.07)}.aopts li.ok .mk{color:#1d7a46}
+.aopts li.you{outline:2px solid var(--brand);outline-offset:-1px}
+.aopts .nt{font-size:.9rem;color:var(--muted);margin-top:3px}
+.aex{background:var(--bg);border-left:3px solid var(--brand);padding:10px 12px;border-radius:0 var(--rs) var(--rs) 0;white-space:pre-line}
+@media print{.aq{padding:10px 0}.aopts li{padding:4px 8px}.aopts li.ok{background:#eef7f1!important;-webkit-print-color-adjust:exact;print-color-adjust:exact}.sheet-a .lede{font-size:.9rem}}
+/* chapter quiz bar */
+.qz{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:4px 0 26px;padding:12px 14px;border:1px dashed var(--line2);border-radius:var(--rs)}
+.qz .rd.on{background:#1d7a46;color:#fff;border-color:#1d7a46}.qz .best{color:var(--muted);font-size:.9rem}
+.toc-l li.read a::after{content:" ✓";color:#1d7a46;font-weight:700}
+/* task board */
+.tb-top{display:flex;gap:18px;align-items:center;flex-wrap:wrap;margin:6px 0 14px}
+.tb-prog{flex:1;min-width:220px;display:flex;gap:10px;align-items:center}.tb-prog .pgbar{flex:1;height:10px;background:var(--line);border-radius:99px;overflow:hidden}
+.tb-prog .pgbar i{display:block;height:100%;background:var(--brand);width:0;transition:width .3s}
+.tb-pace select{margin-left:6px;padding:4px 8px;border-radius:var(--rs);border:1px solid var(--line2);background:var(--card);color:var(--ink)}
+.tasks{display:grid;gap:8px}
+.task{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:var(--rs);padding:12px 14px;cursor:pointer}
+.task input{width:20px;height:20px;accent-color:var(--brand);flex:none}
+.task .tg{font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand2);border-radius:99px;padding:2px 8px;flex:none}
+.task .tx{flex:1}.task.ok .tx{text-decoration:line-through;color:var(--muted)}
+.week{display:flex;gap:10px;align-items:flex-end;height:120px;margin:8px 0}
+.wd{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;gap:4px;font-size:.8rem}
+.wd i{display:block;width:70%;background:var(--brand);border-radius:6px 6px 0 0;min-height:4px}.wd.now b{color:var(--brand)}
+.howto li{margin-bottom:6px}
+.tbcta{display:flex;flex-direction:column;gap:2px;background:var(--brand);color:#fff;border-radius:var(--r);padding:14px 18px;margin:14px 0;text-decoration:none}.tbcta b{font-size:1.1rem}.tbcta .l-hi,.tbcta span{color:#fff}
+/* day-by-day plan */
+.wk{background:var(--card);border:1px solid var(--line);border-radius:var(--rs);margin:8px 0;padding:0 14px}.wk summary{padding:12px 0;cursor:pointer}
+.wk summary .l-hi.sub,.dd .l-hi.sub{display:inline}body.lang-hi .wk summary .l-hi.sub,body.lang-hi .dd .l-hi.sub{display:inline}
+body.lang-both .wk summary .l-hi::before,body.lang-both .dd .l-hi::before{content:" / "}
+body.lang-en .wk summary .l-hi,body.lang-en .dd .l-hi{display:none!important}
+.dy{display:grid;grid-template-columns:170px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}.dd{display:flex;flex-direction:column;gap:2px;font-size:.92rem}
+.dy ul{margin:0;padding-left:18px}.dy li{margin-bottom:5px}
+@media (max-width:640px){.dy{grid-template-columns:minmax(0,1fr);gap:6px}}
+/* flashcards */
+.fc{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:22px;max-width:760px;min-height:220px}
+.fc-m{display:flex;justify-content:space-between;gap:12px;color:var(--muted);font-size:.88rem}.fc-c{color:var(--muted);margin-top:18px;font-size:.95rem}
+.fc-f{font-size:1.4rem;font-weight:700;line-height:1.35;margin:6px 0 18px}.fc-c+.fc-f{margin-top:2px}
+.fc-a{border-top:1px solid var(--line);padding:14px 0 16px;line-height:1.55}.fc-a .l-hi{margin-top:10px}.fc-a div>b:first-child{display:block;color:var(--muted);font-size:.85rem;font-weight:600}.fc-a div>div{margin-bottom:8px}
+body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#dfe6ff}
+@media (prefers-color-scheme:dark){body.lang-both .tbcta .l-hi.sub,body.lang-both .filters button.on .l-hi.sub{color:#1C2747}}
+/* figures inside questions: SVG drawn with currentColor, so they follow the theme and print in black */
+.fig{display:block;margin:10px 0 12px;break-inside:avoid;white-space:normal}.fig svg{display:block;max-width:100%;height:auto;color:var(--ink)}
+.fig text{fill:currentColor;stroke:none;font-family:var(--ui);font-size:12.5px}
+body:not(.lang-hi) .only-hi{display:none}body.lang-hi .only-both{display:none}
+/* backup and offline page */
+.ap .row{margin:10px 0}.ap .tr{grid-template-columns:minmax(0,1fr) auto}.ap .tr .row{margin:0;flex-wrap:nowrap}.ap .tr.ok b{color:var(--ok)}
+.ap .pgbar{height:10px;background:var(--line);border-radius:99px;overflow:hidden;max-width:520px}.ap .pgbar i{display:block;height:100%;width:0;background:var(--brand);transition:width .2s}
+.ap [hidden]{display:none}.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.vh:focus+*{outline:3px solid var(--brand)}
+.msgb{padding:10px 14px;border-radius:var(--rs);background:var(--brand2);max-width:76ch}.msgb.ok{background:var(--okbg)}.msgb.bad{background:var(--badbg)}
+body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
+.ap .tl+p{margin-top:10px}@media (max-width:520px){.ap .tr .row{flex-direction:column;align-items:stretch;gap:6px}.ap .tr .btn{padding:8px 12px}}
+</style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="../index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="../plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="../other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="../mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="../current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="../ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="../csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="../map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="../notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="../ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="../pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="../mains/index.html" class=on aria-current=page><span class="l-en">Mains</span><span class="l-hi">मुख्य परीक्षा</span></a><a href="../practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="../revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="../hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="../search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="../index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a> <span class="muted">/</span> <a href="../mains/index.html"><span class="l-en">Mains</span><span class="l-hi">मुख्य परीक्षा</span></a></div><h1><span class="l-en">Ethics 2: the civil servant and clean government</span><span class="l-hi sub">नीतिशास्त्र 2: सिविल सेवक और स्वच्छ शासन</span></h1><p class="lede"><span class="l-en">Attitude, values of the service, emotional intelligence, conscience and law, conflict of interest, codes, RTI, citizen&#x27;s charter, corruption laws, public money, and ethics in companies, AI and world affairs</span><span class="l-hi sub">अभिवृत्ति, सेवा के मूल्य, भावनात्मक बुद्धि, अंतरात्मा और क़ानून, हितों का टकराव, संहिताएँ, RTI, नागरिक घोषणा-पत्र, भ्रष्टाचार-रोधी क़ानून, सार्वजनिक धन, तथा कंपनियों, AI और विश्व मामलों में नैतिकता</span></p><div class="row noprint" style="margin-bottom:14px"><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0"><span class="l-en">Attitude: how it is made and changed</span><span class="l-hi">अभिवृत्ति: कैसे बनती और बदलती है</span></a></li><li><a href="#s1"><span class="l-en">Aptitude and the values of the service</span><span class="l-hi">अभिरुचि और सेवा के मूल्य</span></a></li><li><a href="#s2"><span class="l-en">Emotional intelligence</span><span class="l-hi">भावनात्मक बुद्धि</span></a></li><li><a href="#s3"><span class="l-en">What guides an officer: law, rules, conscience</span><span class="l-hi">अधिकारी का मार्गदर्शन: क़ानून, नियम, अंतरात्मा</span></a></li><li><a href="#s4"><span class="l-en">Resolving a dilemma, and conflict of interest</span><span class="l-hi">दुविधा का समाधान और हितों का टकराव</span></a></li><li><a href="#s5"><span class="l-en">Accountability and work culture</span><span class="l-hi">जवाबदेही और कार्य-संस्कृति</span></a></li><li><a href="#s6"><span class="l-en">Code of conduct and code of ethics</span><span class="l-hi">आचरण संहिता और नैतिक संहिता</span></a></li><li><a href="#s7"><span class="l-en">Openness: RTI, charters, social audit, e-governance</span><span class="l-hi">खुलापन: RTI, घोषणा-पत्र, सामाजिक लेखापरीक्षा, ई-शासन</span></a></li><li><a href="#s8"><span class="l-en">Corruption: causes, laws, cures</span><span class="l-hi">भ्रष्टाचार: कारण, क़ानून, उपाय</span></a></li><li><a href="#s9"><span class="l-en">Public money</span><span class="l-hi">सार्वजनिक धन</span></a></li><li><a href="#s10"><span class="l-en">Ethics in companies, technology and the world</span><span class="l-hi">कंपनियों, प्रौद्योगिकी और विश्व में नैतिकता</span></a></li><li><a href="#s11"><span class="l-en">Revise in two minutes</span><span class="l-hi">दो मिनट में दोहराएँ</span></a></li></ol></nav><article class="note"><section class="pair" id="s0"><div class="l-en"><h2>Attitude: how it is made and changed</h2>
+<p>An attitude is a settled way of feeling, thinking and acting towards something. It has three parts.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Example: an officer's attitude to street vendors</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Thinking (cognitive)</td>
+<td>"They block the road" or "They feed the city"</td>
+</tr>
+<tr>
+<td>Feeling (affective)</td>
+<td>Irritation or respect</td>
+</tr>
+<tr>
+<td>Acting (behavioural)</td>
+<td>Clears them with a lathi, or marks a vending zone</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>What an attitude does for us:</strong> it brings reward, protects the ego, expresses our values and helps us make quick sense of the world. To change it, find out which of these jobs it is doing.</li>
+<li><strong>Where it comes from:</strong> family, school, friends, media, religion, and above all our own experience. Much of it is absorbed without noticing (<a href="mains-2016-gs4.html#q6">2016</a>).</li>
+<li><strong>Attitude and behaviour do not always match.</strong> People who say they dislike dowry still take it, because of social pressure. Behaviour follows attitude when the attitude is strong, specific and backed by others.</li>
+<li><strong>The gap hurts.</strong> When we act against our belief we feel discomfort (cognitive dissonance, Leon Festinger). We then change either the act or the belief. An honest officer who takes one favour often starts to say that "everyone does it".</li>
+</ul>
+<p><strong>Persuasion</strong> works through four things: who speaks, what is said, how it reaches people, and who is listening. UPSC asked this with Swachh Bharat (<a href="mains-2016-gs4.html#q4b">2016</a>).</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Lever</th>
+<th>In a toilet campaign</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Trusted speaker</td>
+<td>A local woman leader rather than an official</td>
+</tr>
+<tr>
+<td>Message</td>
+<td>Dignity and child health rather than a fine</td>
+</tr>
+<tr>
+<td>Social proof</td>
+<td>"Forty of the fifty houses in this lane have one"</td>
+</tr>
+<tr>
+<td>Small first step</td>
+<td>A pledge in the Gram Sabha, then a pit</td>
+</tr>
+<tr>
+<td>Easy to do</td>
+<td>A mason and materials at the door</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>A positive attitude under stress</strong> (<a href="mains-2020-gs4.html#q4b">2020</a>) comes from a sense of purpose, small wins, good health, colleagues one can talk to, and the habit of asking "what can I still do?"</p>
+<p><strong>Discipline is not blind obedience</strong> (<a href="mains-2017-gs4.html#q8a">2017</a>). It means doing the work well even when nobody checks. Where fear replaces thought, mistakes are hidden and nobody warns the boss.</p></div><div class="l-hi" lang="hi"><h2>अभिवृत्ति: कैसे बनती और बदलती है</h2>
+<p>अभिवृत्ति किसी वस्तु या व्यक्ति के प्रति महसूस करने, सोचने और चलने का जमा हुआ ढंग है। इसके तीन भाग हैं।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>भाग</th>
+<th>उदाहरण: रेहड़ी-पटरी वालों के प्रति एक अधिकारी की अभिवृत्ति</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सोच (संज्ञानात्मक)</td>
+<td>"ये सड़क रोकते हैं" या "ये शहर का पेट भरते हैं"</td>
+</tr>
+<tr>
+<td>भावना (भावात्मक)</td>
+<td>चिढ़ या आदर</td>
+</tr>
+<tr>
+<td>व्यवहार (व्यवहारात्मक)</td>
+<td>लाठी से हटाना, या विक्रय क्षेत्र तय करना</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>अभिवृत्ति हमारे लिए क्या करती है:</strong> लाभ दिलाती है, अहं की रक्षा करती है, हमारे मूल्य प्रकट करती है और दुनिया को जल्दी समझने में मदद देती है। उसे बदलना हो तो पहले पता करें कि वह इनमें से कौन-सा काम कर रही है।</li>
+<li><strong>यह कहाँ से आती है:</strong> परिवार, विद्यालय, मित्र, मीडिया, धर्म, और सबसे बढ़कर अपना अनुभव। इसका बड़ा भाग हम अनजाने में ग्रहण करते हैं (<a href="mains-2016-gs4.html#q6">2016</a>)।</li>
+<li><strong>अभिवृत्ति और व्यवहार हमेशा मेल नहीं खाते।</strong> दहेज को बुरा कहने वाले भी सामाजिक दबाव में दहेज लेते हैं। व्यवहार अभिवृत्ति के पीछे तब चलता है जब वह मज़बूत और स्पष्ट हो और दूसरे भी साथ हों।</li>
+<li><strong>यह अंतर चुभता है।</strong> अपने विश्वास के विरुद्ध काम करने पर बेचैनी होती है (संज्ञानात्मक असंगति, लियोन फ़ेस्टिंगर)। तब हम या तो काम बदलते हैं या विश्वास। एक बार उपकार लेने वाला ईमानदार अधिकारी अक्सर कहने लगता है कि "सब ऐसा ही करते हैं"।</li>
+</ul>
+<p><strong>अनुनय</strong> चार बातों से काम करता है: कौन कहता है, क्या कहता है, बात कैसे पहुँचती है और कौन सुनता है। UPSC ने यह स्वच्छ भारत के साथ पूछा (<a href="mains-2016-gs4.html#q4b">2016</a>)।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>साधन</th>
+<th>शौचालय अभियान में</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>भरोसेमंद वक्ता</td>
+<td>अधिकारी की जगह गाँव की महिला नेता</td>
+</tr>
+<tr>
+<td>संदेश</td>
+<td>जुर्माने की जगह गरिमा और बच्चों का स्वास्थ्य</td>
+</tr>
+<tr>
+<td>सामाजिक प्रमाण</td>
+<td>"इस गली के पचास में से चालीस घरों में है"</td>
+</tr>
+<tr>
+<td>छोटा पहला कदम</td>
+<td>ग्राम सभा में संकल्प, फिर गड्ढा</td>
+</tr>
+<tr>
+<td>करना आसान हो</td>
+<td>मिस्त्री और सामग्री दरवाज़े पर</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>तनाव में सकारात्मक अभिवृत्ति</strong> (<a href="mains-2020-gs4.html#q4b">2020</a>) उद्देश्य की समझ, छोटी सफलताओं, अच्छे स्वास्थ्य, बात कर सकने योग्य सहकर्मियों और "अब भी मैं क्या कर सकता हूँ?" पूछने की आदत से आती है।</p>
+<p><strong>अनुशासन अंधी आज्ञा नहीं है</strong> (<a href="mains-2017-gs4.html#q8a">2017</a>)। इसका अर्थ है कि कोई न देखे तब भी काम ठीक हो। जहाँ सोच की जगह भय ले ले, वहाँ गलतियाँ छिपाई जाती हैं और वरिष्ठ को कोई चेताता नहीं।</p></div></section><section class="pair" id="s1"><div class="l-en"><h2>Aptitude and the values of the service</h2>
+<p>Aptitude is a natural fitness to learn a kind of work. A civil servant needs both: aptitude to do the job and values to do it for the right reason. Aptitude without values is dangerous; values without aptitude are helpless.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Value</th>
+<th>In an office it looks like</th>
+<th>Its false twin</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Integrity</td>
+<td>Writing the same note whoever the applicant is</td>
+<td>Talking about honesty</td>
+</tr>
+<tr>
+<td>Impartiality</td>
+<td>One queue for the rich and the poor</td>
+<td>Ignoring that the poor need help to reach the queue</td>
+</tr>
+<tr>
+<td>Non-partisanship</td>
+<td>Serving any elected government with the same zeal</td>
+<td>Silence when an order is illegal</td>
+</tr>
+<tr>
+<td>Objectivity</td>
+<td>Site visit, data, reasons on file</td>
+<td>Hiding behind figures</td>
+</tr>
+<tr>
+<td>Dedication to public service</td>
+<td>Staying until the last widow's pension is paid</td>
+<td>Being busy</td>
+</tr>
+<tr>
+<td>Empathy</td>
+<td>Sitting on the floor of the relief camp and listening</td>
+<td>Making promises</td>
+</tr>
+<tr>
+<td>Tolerance</td>
+<td>Protecting a procession one disagrees with</td>
+<td>Not caring</td>
+</tr>
+<tr>
+<td>Compassion for the weaker sections</td>
+<td>Taking the camp to the village that cannot come</td>
+<td>Charity from above</td>
+</tr>
+<tr>
+<td>Courage of conviction</td>
+<td>A polite written "no"</td>
+<td>Anger and publicity</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Why impartiality matters more today</strong> (<a href="mains-2016-gs4.html#q1b">2016</a>, <a href="mains-2021-gs4.html#q5b">2021</a>): governments change, and social media turns every officer into a target. People accept a decision against them if they believe that the process was fair.</p>
+<p><strong>Is impartiality the same as equal treatment?</strong> No. A fair officer gives more help to the person who starts further behind. That follows the Constitution; it is not favouritism.</p>
+<p><strong>Wisdom</strong> (<a href="mains-2022-gs4.html#q1a">2022</a>) means knowing what to overlook. An officer who spends the morning on the font of a letter and misses the empty ration shop is busy, not useful.</p>
+<p><strong>Form and substance</strong> (<a href="mains-2024-gs4.html#q4b">2024</a>): rules exist for a purpose. When the letter defeats the purpose, use the discretion the rule allows, record the reason and ask for the rule to be corrected. Do not simply ignore it.</p>
+<p><strong>From regulator to enabler</strong> (<a href="mains-2025-gs4.html#q5b">2025</a>): fewer permissions, time limits, one window, self-certification with random checks, and help for the first-time applicant.</p>
+<p><strong>Mission Karmayogi</strong> (<a href="mains-2024-gs4.html#q6b">2024</a>) was approved in September 2020. It moves training from "rule-based" to "role-based" and offers courses to officials on the iGOT platform. Its weak point is the usual one: a certificate is easy to count, a changed habit is not.</p></div><div class="l-hi" lang="hi"><h2>अभिरुचि और सेवा के मूल्य</h2>
+<p>अभिरुचि किसी काम को सीखने की स्वाभाविक योग्यता है। सिविल सेवक को दोनों चाहिए: काम करने की अभिरुचि और उसे सही कारण से करने के मूल्य। मूल्यों के बिना अभिरुचि ख़तरनाक है; अभिरुचि के बिना मूल्य असहाय हैं।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>मूल्य</th>
+<th>कार्यालय में कैसा दिखता है</th>
+<th>उसका नकली जुड़वाँ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>सत्यनिष्ठा</td>
+<td>आवेदक कोई भी हो, टिप्पणी वही लिखना</td>
+<td>ईमानदारी की बातें करना</td>
+</tr>
+<tr>
+<td>निष्पक्षता</td>
+<td>अमीर और ग़रीब के लिए एक ही पंक्ति</td>
+<td>यह न देखना कि ग़रीब को पंक्ति तक पहुँचने में मदद चाहिए</td>
+</tr>
+<tr>
+<td>ग़ैर-तरफ़दारी</td>
+<td>हर निर्वाचित सरकार की एक-सी लगन से सेवा</td>
+<td>अवैध आदेश पर चुप्पी</td>
+</tr>
+<tr>
+<td>वस्तुनिष्ठता</td>
+<td>स्थल निरीक्षण, आँकड़े, फ़ाइल पर कारण</td>
+<td>आँकड़ों के पीछे छिपना</td>
+</tr>
+<tr>
+<td>लोक सेवा के प्रति समर्पण</td>
+<td>अंतिम विधवा की पेंशन मिलने तक रुकना</td>
+<td>व्यस्त दिखना</td>
+</tr>
+<tr>
+<td>समानुभूति</td>
+<td>राहत शिविर के फ़र्श पर बैठकर सुनना</td>
+<td>वादे करना</td>
+</tr>
+<tr>
+<td>सहिष्णुता</td>
+<td>जिस जुलूस से असहमति हो उसकी भी रक्षा</td>
+<td>परवाह न करना</td>
+</tr>
+<tr>
+<td>कमज़ोर वर्गों के प्रति करुणा</td>
+<td>जो गाँव आ नहीं सकता, वहाँ शिविर ले जाना</td>
+<td>ऊपर से दान</td>
+</tr>
+<tr>
+<td>दृढ़ विश्वास का साहस</td>
+<td>विनम्र, लिखित "नहीं"</td>
+<td>क्रोध और प्रचार</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>आज निष्पक्षता अधिक क्यों ज़रूरी है</strong> (<a href="mains-2016-gs4.html#q1b">2016</a>, <a href="mains-2021-gs4.html#q5b">2021</a>): सरकारें बदलती हैं और सोशल मीडिया हर अधिकारी को निशाना बना देता है। लोग अपने विरुद्ध निर्णय भी मान लेते हैं, यदि उन्हें लगे कि प्रक्रिया निष्पक्ष थी।</p>
+<p><strong>क्या निष्पक्षता का अर्थ सबसे एक-सा व्यवहार है?</strong> नहीं। निष्पक्ष अधिकारी उस व्यक्ति की अधिक सहायता करते हैं जो पीछे से शुरू कर रहा है। यह संविधान का पालन है, पक्षपात नहीं।</p>
+<p><strong>विवेक</strong> (<a href="mains-2022-gs4.html#q1a">2022</a>) का अर्थ है यह जानना कि किसे छोड़ देना है। जो अधिकारी पूरी सुबह पत्र के अक्षरों के आकार पर लगाए और राशन की ख़ाली दुकान न देखे, वह व्यस्त है, उपयोगी नहीं।</p>
+<p><strong>रूप और सार</strong> (<a href="mains-2024-gs4.html#q4b">2024</a>): नियम किसी उद्देश्य से बनते हैं। जब शब्द उद्देश्य को हरा दें, तो नियम जितना विवेकाधिकार देता है उसका उपयोग करें, कारण लिखें और नियम सुधारने को कहें। उसे यों ही अनदेखा न करें।</p>
+<p><strong>नियामक से सहायक तक</strong> (<a href="mains-2025-gs4.html#q5b">2025</a>): कम अनुमतियाँ, समय सीमा, एक ही खिड़की, स्व-प्रमाणन के साथ यादृच्छिक जाँच, और पहली बार आने वाले आवेदक की मदद।</p>
+<p><strong>मिशन कर्मयोगी</strong> (<a href="mains-2024-gs4.html#q6b">2024</a>) को सितंबर 2020 में मंज़ूरी मिली। यह प्रशिक्षण को "नियम-आधारित" से "भूमिका-आधारित" बनाता है और iGOT मंच पर अधिकारियों को पाठ्यक्रम देता है। इसकी कमज़ोरी वही पुरानी है: प्रमाणपत्र गिनना आसान है, बदली हुई आदत गिनना नहीं।</p></div></section><section class="pair" id="s2"><div class="l-en"><h2>Emotional intelligence</h2>
+<p>Emotional intelligence is the ability to notice, understand and manage feelings, our own and those of others. Peter Salovey and John Mayer gave the term its academic meaning in 1990. Daniel Goleman made it popular in 1995 with five parts.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Question to yourself</th>
+<th>Use in administration</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Self-awareness</td>
+<td>What am I feeling, and why?</td>
+<td>Notice that the anger is about a transfer order, not about this visitor</td>
+</tr>
+<tr>
+<td>Self-control</td>
+<td>Can I wait ten minutes?</td>
+<td>Do not write a file note in anger</td>
+</tr>
+<tr>
+<td>Motivation</td>
+<td>Why am I here?</td>
+<td>Keep going in a dull or remote posting</td>
+</tr>
+<tr>
+<td>Empathy</td>
+<td>What is this person afraid of?</td>
+<td>Talk to a crowd before using force</td>
+</tr>
+<tr>
+<td>Social skill</td>
+<td>How do I bring them along?</td>
+<td>Meetings, team building, negotiation</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>Can it be learned?</strong> (<a href="mains-2020-gs4.html#q2b">2020</a>) Yes, largely. Keep a diary of reactions, ask a frank colleague, practise listening, train with role play. Temperament sets a starting point, not the limit.</li>
+<li><strong>IQ or EQ?</strong> (<a href="mains-2023-gs4.html#q4a">2023</a>) IQ helps you enter the job; EQ helps people work with you once you are there. A surgeon needs both. Do not run down intelligence to praise emotion.</li>
+<li><strong>The dark side:</strong> a person who reads emotions well can also manipulate them. Emotional skill needs values as its guide.</li>
+</ul>
+<p><strong>Anger</strong> (<a href="mains-2016-gs4.html#q7">2016</a>) narrows thinking, invites anger in return and harms health. Anger at injustice can still be useful fuel if it is cooled into a plan. Steps: notice it, pause, name the real cause, speak about the act and not the person, then act or let go.</p>
+<p><strong>In a crisis of conscience</strong> (<a href="mains-2021-gs4.html#q4b">2021</a>) emotional intelligence keeps the head clear and the language polite. It helps you hold your moral stand without breaking the team. It cannot tell you what is right.</p></div><div class="l-hi" lang="hi"><h2>भावनात्मक बुद्धि</h2>
+<p>भावनात्मक बुद्धि अपनी और दूसरों की भावनाओं को पहचानने, समझने और सँभालने की क्षमता है। पीटर सालोवे और जॉन मेयर ने 1990 में इस शब्द को शैक्षणिक अर्थ दिया। डैनियल गोलमैन ने 1995 में पाँच भागों के साथ इसे लोकप्रिय बनाया।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>भाग</th>
+<th>स्वयं से प्रश्न</th>
+<th>प्रशासन में उपयोग</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>आत्म-जागरूकता</td>
+<td>मैं क्या महसूस कर रहा हूँ और क्यों?</td>
+<td>पहचानना कि क्रोध तबादले के आदेश पर है, सामने बैठे व्यक्ति पर नहीं</td>
+</tr>
+<tr>
+<td>आत्म-नियंत्रण</td>
+<td>क्या मैं दस मिनट रुक सकता हूँ?</td>
+<td>क्रोध में फ़ाइल पर टिप्पणी न लिखना</td>
+</tr>
+<tr>
+<td>प्रेरणा</td>
+<td>मैं यहाँ क्यों हूँ?</td>
+<td>नीरस या दूर की तैनाती में भी लगे रहना</td>
+</tr>
+<tr>
+<td>समानुभूति</td>
+<td>यह व्यक्ति किस बात से डरा है?</td>
+<td>बल से पहले भीड़ से बात</td>
+</tr>
+<tr>
+<td>सामाजिक कौशल</td>
+<td>इन्हें साथ कैसे लाऊँ?</td>
+<td>बैठकें, टीम बनाना, वार्ता</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>क्या इसे सीखा जा सकता है?</strong> (<a href="mains-2020-gs4.html#q2b">2020</a>) हाँ, बहुत हद तक। अपनी प्रतिक्रियाओं की डायरी रखें, किसी खरे सहकर्मी से पूछें, सुनने का अभ्यास करें, भूमिका निभाकर सीखें। स्वभाव आरंभ तय करता है, सीमा नहीं।</li>
+<li><strong>IQ या EQ?</strong> (<a href="mains-2023-gs4.html#q4a">2023</a>) IQ नौकरी दिलाने में मदद करता है; EQ से लोग आपके साथ काम करते हैं। सर्जन को दोनों चाहिए। भावना की प्रशंसा के लिए बुद्धि को छोटा न बताएँ।</li>
+<li><strong>अँधेरा पक्ष:</strong> जो भावनाएँ अच्छी तरह पढ़ता है, वह उनसे खेल भी सकता है। भावनात्मक कौशल को मूल्यों का मार्गदर्शन चाहिए।</li>
+</ul>
+<p><strong>क्रोध</strong> (<a href="mains-2016-gs4.html#q7">2016</a>) सोच को सँकरा करता है, बदले में क्रोध बुलाता है और स्वास्थ्य बिगाड़ता है। अन्याय पर क्रोध फिर भी उपयोगी ईंधन है, यदि उसे ठंडा करके योजना में बदला जाए। चरण: पहचानें, रुकें, असली कारण का नाम लें, व्यक्ति पर नहीं काम पर बोलें, फिर कदम उठाएँ या छोड़ दें।</p>
+<p><strong>अंतरात्मा के संकट में</strong> (<a href="mains-2021-gs4.html#q4b">2021</a>) भावनात्मक बुद्धि दिमाग़ साफ़ और भाषा विनम्र रखती है। यह टीम को तोड़े बिना नैतिक पक्ष पर टिके रहने में मदद करती है। पर क्या उचित है, यह वह नहीं बता सकती।</p></div></section><section class="pair" id="s3"><div class="l-en"><h2>What guides an officer: law, rules, conscience</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Guide</th>
+<th>Strength</th>
+<th>Limit</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Constitution</td>
+<td>Highest law and shared values</td>
+<td>Broad words</td>
+</tr>
+<tr>
+<td>Laws</td>
+<td>Made by elected legislatures, binding on all</td>
+<td>Slow, cannot foresee every case</td>
+</tr>
+<tr>
+<td>Rules and orders</td>
+<td>Detailed, give uniformity</td>
+<td>May be outdated or badly drafted</td>
+</tr>
+<tr>
+<td>Conscience</td>
+<td>Works where nothing is written, and at once</td>
+<td>Can be biased; two honest people may differ</td>
+</tr>
+<tr>
+<td>Seniors and colleagues</td>
+<td>Experience</td>
+<td>May share the same mistake</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Laws and rules</strong> (<a href="mains-2020-gs4.html#q4a">2020</a>): a legislature makes a law; the executive makes rules under it. A rule cannot go beyond its law. Ethics enters both stages: who was heard, who will bear the cost, is it clear, is it fair.</p>
+<p><strong>Is conscience a better guide than rules?</strong> (<a href="mains-2023-gs4.html#q5a">2023</a>) Start with the law, because a public office is not private property. Use conscience to fill gaps, to read a rule by its purpose and to refuse what is plainly wrong. Test conscience with three questions: Could I say this in public? Would I apply it to my own family? Have I heard the other side?</p>
+<p><strong>Crisis of conscience</strong> (<a href="mains-2019-gs4.html#q3b">2019</a>): a person knows what is right but is pushed to do otherwise. Signs in public life are silence in meetings, files marked "please discuss", requests for transfer, leaks and sudden resignations.</p>
+<p><strong>Constitutional morality</strong> (<a href="mains-2019-gs4.html#q3a">2019</a>, <a href="mains-2025-gs4.html#q1b">2025</a>) means loyalty to the values and methods of the Constitution, not only to its words. Speaking in the Constituent Assembly on 4 November 1948, Ambedkar, quoting the historian George Grote, said that it is not a natural sentiment and has to be cultivated. The Supreme Court has used the idea in cases such as Navtej Singh Johar (2018), where the majority's dislike could not take away a person's dignity.
+- An officer upholds it by giving reasons, hearing the other side, treating critics equally and refusing unlawful orders.</p>
+<p><strong>Public interest</strong> (<a href="mains-2018-gs4.html#q2a">2018</a>) means the good of the people as a whole, with special weight for those who cannot speak. It is not what the public is interested in, and not what the government of the day finds convenient.</p>
+<p><strong>Whatever is not prohibited is permitted?</strong> (<a href="mains-2018-gs4.html#q4a">2018</a>) For a citizen, yes. For an officer, no: public power must come from some law. But in an emergency an officer may act for the good of people where no rule forbids it, and must report it at once.</p></div><div class="l-hi" lang="hi"><h2>अधिकारी का मार्गदर्शन: क़ानून, नियम, अंतरात्मा</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>मार्गदर्शक</th>
+<th>ताक़त</th>
+<th>सीमा</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>संविधान</td>
+<td>सर्वोच्च विधि और साझा मूल्य</td>
+<td>व्यापक शब्द</td>
+</tr>
+<tr>
+<td>क़ानून</td>
+<td>निर्वाचित विधायिका के बनाए, सब पर बाध्यकारी</td>
+<td>धीमे, हर मामला पहले से नहीं सोच सकते</td>
+</tr>
+<tr>
+<td>नियम और आदेश</td>
+<td>विस्तृत, एकरूपता देते हैं</td>
+<td>पुराने या ख़राब लिखे हो सकते हैं</td>
+</tr>
+<tr>
+<td>अंतरात्मा</td>
+<td>जहाँ कुछ लिखा न हो वहाँ भी, और तुरंत काम करती है</td>
+<td>पक्षपाती हो सकती है; दो ईमानदार लोग असहमत हो सकते हैं</td>
+</tr>
+<tr>
+<td>वरिष्ठ और सहकर्मी</td>
+<td>अनुभव</td>
+<td>उनमें भी वही भूल हो सकती है</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>क़ानून और नियम</strong> (<a href="mains-2020-gs4.html#q4a">2020</a>): क़ानून विधायिका बनाती है; उसके अधीन नियम कार्यपालिका बनाती है। नियम अपने क़ानून से आगे नहीं जा सकता। नैतिकता दोनों चरणों में आती है: किसे सुना गया, बोझ कौन उठाएगा, क्या यह स्पष्ट है, क्या यह उचित है।</p>
+<p><strong>क्या अंतरात्मा नियमों से बेहतर मार्गदर्शक है?</strong> (<a href="mains-2023-gs4.html#q5a">2023</a>) शुरुआत क़ानून से करें, क्योंकि सार्वजनिक पद निजी संपत्ति नहीं है। अंतरात्मा का उपयोग ख़ाली जगह भरने, नियम को उसके उद्देश्य से पढ़ने और साफ़ गलत काम से इनकार करने में करें। अंतरात्मा को तीन प्रश्नों से परखें: क्या मैं यह सबके सामने कह सकता हूँ? क्या अपने परिवार पर भी यही लागू करूँगा? क्या दूसरा पक्ष सुन लिया है?</p>
+<p><strong>अंतरात्मा का संकट</strong> (<a href="mains-2019-gs4.html#q3b">2019</a>): व्यक्ति जानता है कि क्या उचित है, पर उसे उलटा करने को धकेला जाता है। सार्वजनिक जीवन में इसके संकेत हैं: बैठकों में चुप्पी, "कृपया चर्चा करें" लिखी फ़ाइलें, तबादले के अनुरोध, सूचनाओं का रिसाव और अचानक त्यागपत्र।</p>
+<p><strong>संवैधानिक नैतिकता</strong> (<a href="mains-2019-gs4.html#q3a">2019</a>, <a href="mains-2025-gs4.html#q1b">2025</a>) यानी केवल संविधान के शब्दों के प्रति नहीं, उसके मूल्यों और तरीकों के प्रति निष्ठा। 4 नवंबर 1948 को संविधान सभा में इतिहासकार जॉर्ज ग्रोट को उद्धृत करते हुए अंबेडकर ने कहा कि यह स्वाभाविक भावना नहीं है, इसे विकसित करना पड़ता है। सर्वोच्च न्यायालय ने नवतेज सिंह जौहर (2018) जैसे मामलों में इस विचार का उपयोग किया, जहाँ बहुमत की नापसंद किसी की गरिमा नहीं छीन सकी।
+- अधिकारी इसे कारण बताकर, दूसरा पक्ष सुनकर, आलोचकों से समान व्यवहार करके और अवैध आदेश न मानकर निभाते हैं।</p>
+<p><strong>लोक हित</strong> (<a href="mains-2018-gs4.html#q2a">2018</a>) यानी पूरी जनता का भला, जिसमें उन लोगों को विशेष महत्त्व मिले जो बोल नहीं सकते। यह वह नहीं है जिसमें लोगों की दिलचस्पी हो, और न वह जो उस समय की सरकार को सुविधाजनक लगे।</p>
+<p><strong>जो मना नहीं, वह सब अनुमत है?</strong> (<a href="mains-2018-gs4.html#q4a">2018</a>) नागरिक के लिए, हाँ। अधिकारी के लिए, नहीं: सार्वजनिक शक्ति किसी क़ानून से ही आनी चाहिए। पर आपात स्थिति में, जहाँ कोई नियम न रोकता हो, अधिकारी लोगों के भले के लिए कदम उठा सकते हैं और उसकी सूचना तुरंत देनी चाहिए।</p></div></section><section class="pair" id="s4"><div class="l-en"><h2>Resolving a dilemma, and conflict of interest</h2>
+<p>A dilemma has two right sides. A temptation has one. First decide which you face.</p>
+<div class="flow"><span class="st">State the facts -&gt; List everyone affected -&gt; Name the values that clash -&gt; List three or four options -&gt; Test each: law, results, duty, fairness -&gt; Choose and give reasons -&gt; Act, record, review</span></div>
+<p><strong>Useful tie-breakers when values clash</strong>
+- Life before property, and property before convenience.
+- The Constitution before a law, a law before a rule, a rule before custom.
+- The weakest person's basic need before a stronger person's comfort.
+- A choice that can be undone before one that cannot.
+- Openness before secrecy: if you must hide it, doubt it.</p>
+<p><strong>Conflict of interest</strong> (<a href="mains-2017-gs4.html#q1">2017</a>, <a href="mains-2018-gs4.html#q3a">2018</a>)</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Meaning</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Actual</td>
+<td>The private interest is touching a decision now</td>
+<td>Your sister's firm has bid and you sit on the tender committee</td>
+</tr>
+<tr>
+<td>Potential</td>
+<td>It may do so later</td>
+<td>You own shares in a sector you may be posted to regulate</td>
+</tr>
+<tr>
+<td>Apparent</td>
+<td>It only looks so, but trust is hurt</td>
+<td>A contractor is your old hostel friend</td>
+</tr>
+</tbody>
+</table></div>
+<p>A conflict of interest is not yet a wrong. Hiding it is. The ladder of cure: declare it, step aside from that decision, give up the interest, or ask for a change of duty. Since 2014 the conduct rules of the All India Services require members to declare private interests related to their public duties and to resolve the conflict.</p></div><div class="l-hi" lang="hi"><h2>दुविधा का समाधान और हितों का टकराव</h2>
+<p>दुविधा में दोनों पक्ष उचित होते हैं। प्रलोभन में एक ही। पहले तय करें कि आपके सामने क्या है।</p>
+<div class="flow"><span class="st">तथ्य लिखें -&gt; प्रभावित लोगों की सूची -&gt; टकराते मूल्यों के नाम -&gt; तीन-चार विकल्प -&gt; हर विकल्प परखें: क़ानून, परिणाम, कर्तव्य, निष्पक्षता -&gt; चुनें और कारण दें -&gt; करें, दर्ज करें, समीक्षा करें</span></div>
+<p><strong>मूल्य टकराएँ तो काम आने वाले नियम</strong>
+- जीवन संपत्ति से पहले, और संपत्ति सुविधा से पहले।
+- संविधान क़ानून से पहले, क़ानून नियम से पहले, नियम रिवाज से पहले।
+- सबसे कमज़ोर की मूल ज़रूरत, ताक़तवर के आराम से पहले।
+- जो विकल्प पलटा जा सके, वह न पलटने वाले से पहले।
+- गोपनीयता से पहले खुलापन: यदि छिपाना पड़े, तो संदेह करें।</p>
+<p><strong>हितों का टकराव</strong> (<a href="mains-2017-gs4.html#q1">2017</a>, <a href="mains-2018-gs4.html#q3a">2018</a>)</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>प्रकार</th>
+<th>अर्थ</th>
+<th>उदाहरण</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>वास्तविक</td>
+<td>निजी हित अभी किसी निर्णय को छू रहा है</td>
+<td>आपकी बहन की फ़र्म ने बोली लगाई है और आप निविदा समिति में हैं</td>
+</tr>
+<tr>
+<td>संभावित</td>
+<td>आगे चलकर ऐसा हो सकता है</td>
+<td>जिस क्षेत्र के नियमन में तैनाती हो सकती है, उसमें आपके शेयर हैं</td>
+</tr>
+<tr>
+<td>प्रतीत होने वाला</td>
+<td>केवल ऐसा दिखता है, पर भरोसा टूटता है</td>
+<td>ठेकेदार छात्रावास के पुराने मित्र हैं</td>
+</tr>
+</tbody>
+</table></div>
+<p>हितों का टकराव अपने आप में अपराध नहीं है। उसे छिपाना है। उपाय की सीढ़ी: घोषित करें, उस निर्णय से हटें, हित छोड़ें, या दूसरा काम माँगें। 2014 से अखिल भारतीय सेवाओं के आचरण नियम सदस्यों से अपेक्षा करते हैं कि वे अपने सार्वजनिक कर्तव्य से जुड़े निजी हित घोषित करें और टकराव सुलझाएँ।</p></div></section><section class="pair" id="s5"><div class="l-en"><h2>Accountability and work culture</h2>
+<p><strong>Accountability has four directions:</strong> upward to seniors and ministers, outward to citizens, across to courts, auditors and legislatures, and inward to conscience.</p>
+<ul>
+<li><strong>Responsibility can be shared; accountability cannot be wished away.</strong> You can delegate the work of a flood camp, not the blame for its failure.</li>
+<li><strong>Honest mistakes and dishonest acts</strong> (<a href="mains-2019-gs4.html#q8">2019</a>) must be treated differently. If every error ends in a police case, officers will stop deciding, and delay is also a cost to citizens.</li>
+<li><strong>Not doing one's duty is also a wrong</strong> (<a href="mains-2019-gs4.html#q2b">2019</a>). A file held for six months hurts as much as a bribe. It may not always fit the legal meaning of corruption, but it breaks the same trust.</li>
+<li><strong>Efficiency and effectiveness</strong> (<a href="mains-2026-gs4.html#q4b">2026</a>): doing things right, and doing the right thing.</li>
+</ul>
+<p><strong>A healthy work culture</strong> has clear goals, punctual seniors, credit given in public and correction in private, respect for women and junior staff, and a safe way to report wrongdoing. <strong>Coercion</strong> is a threat; <strong>undue influence</strong> is the quiet misuse of a position of trust (<a href="mains-2023-gs4.html#q2b">2023</a>).</p>
+<p><strong>Women in public service</strong> (<a href="mains-2024-gs4.html#q6a">2024</a>) face unsafe field postings, missing toilets and creches, a double load at home and doubt about their authority. Answers: housing and transport, flexible leave for both parents, working complaints committees under the 2013 law on sexual harassment at work, and fair field postings.</p></div><div class="l-hi" lang="hi"><h2>जवाबदेही और कार्य-संस्कृति</h2>
+<p><strong>जवाबदेही की चार दिशाएँ हैं:</strong> ऊपर वरिष्ठों और मंत्रियों के प्रति, बाहर नागरिकों के प्रति, बग़ल में न्यायालय, लेखापरीक्षक और विधायिका के प्रति, और भीतर अंतरात्मा के प्रति।</p>
+<ul>
+<li><strong>काम बाँटा जा सकता है, जवाबदेही टाली नहीं जा सकती।</strong> बाढ़ शिविर का काम सौंप सकते हैं, उसकी विफलता का दोष नहीं।</li>
+<li><strong>सद्भाव से हुई भूल और बेईमानी</strong> (<a href="mains-2019-gs4.html#q8">2019</a>) से अलग-अलग व्यवहार होना चाहिए। यदि हर भूल पुलिस केस बने, तो अधिकारी निर्णय लेना छोड़ देंगे, और देरी की क़ीमत भी नागरिक चुकाते हैं।</li>
+<li><strong>कर्तव्य न करना भी गलत है</strong> (<a href="mains-2019-gs4.html#q2b">2019</a>)। छह महीने रोकी गई फ़ाइल रिश्वत जितनी ही चोट देती है। यह हर बार भ्रष्टाचार की क़ानूनी परिभाषा में भले न आए, पर वही भरोसा तोड़ती है।</li>
+<li><strong>दक्षता और प्रभावशीलता</strong> (<a href="mains-2026-gs4.html#q4b">2026</a>): काम ठीक से करना, और सही काम करना।</li>
+</ul>
+<p><strong>स्वस्थ कार्य-संस्कृति</strong> में स्पष्ट लक्ष्य, समय के पाबंद वरिष्ठ, सबके सामने श्रेय और अकेले में सुधार, महिलाओं और कनिष्ठ कर्मियों का सम्मान, और गड़बड़ी की सूचना देने का सुरक्षित रास्ता होता है। <strong>ज़बरदस्ती</strong> यानी धमकी, दबाव का खुला रूप है; <strong>अनुचित प्रभाव</strong> भरोसे के पद का चुपचाप दुरुपयोग है (<a href="mains-2023-gs4.html#q2b">2023</a>)।</p>
+<p><strong>लोक सेवा में महिलाएँ</strong> (<a href="mains-2024-gs4.html#q6a">2024</a>) असुरक्षित क्षेत्रीय तैनाती, शौचालय और शिशु-गृह की कमी, घर का दोहरा बोझ और अपने अधिकार पर संदेह झेलती हैं। उपाय: आवास और परिवहन, माता-पिता दोनों के लिए लचीली छुट्टी, कार्यस्थल पर यौन उत्पीड़न संबंधी 2013 के क़ानून के तहत सक्रिय समितियाँ, और निष्पक्ष क्षेत्रीय तैनाती।</p></div></section><section class="pair" id="s6"><div class="l-en"><h2>Code of conduct and code of ethics</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>Code of conduct</th>
+<th>Code of ethics</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Says</td>
+<td>What you must and must not do</td>
+<td>What you should stand for</td>
+</tr>
+<tr>
+<td>Nature</td>
+<td>Specific, enforceable</td>
+<td>Broad, guiding</td>
+</tr>
+<tr>
+<td>Breach</td>
+<td>Disciplinary action</td>
+<td>Loss of trust, guidance, sometimes a formal inquiry</td>
+</tr>
+<tr>
+<td>Example</td>
+<td>Do not accept a gift beyond the limit</td>
+<td>Put public interest first</td>
+</tr>
+<tr>
+<td>In India</td>
+<td>Central Civil Services (Conduct) Rules 1964; All India Services (Conduct) Rules 1968</td>
+<td>No separate code in force for the civil services</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>In August 2014 a list of values was added to the All India Services rules: high ethical standards, integrity and honesty, political neutrality, merit and fairness, accountability and transparency, responsiveness to the weaker sections, and courtesy. So values have entered the conduct rules, though not as a separate code.</li>
+<li>Gift limits under the 2015 amendment for the All India Services: gifts from near relatives and friends on customary occasions must be reported above ₹25,000; other gifts above ₹5,000 need the government's permission.</li>
+<li>The <strong>Second Administrative Reforms Commission</strong> gave a whole report, Ethics in Governance (January 2007). It asked for a code of ethics for ministers, legislators, judges and civil servants.</li>
+<li>The <strong>Nolan Committee</strong> of the United Kingdom (1995) listed seven principles of public life: selflessness, integrity, objectivity, accountability, openness, honesty and leadership. UPSC asked for these in <a href="mains-2019-gs4.html#q1a">2019</a>.</li>
+</ul>
+<p><strong>A model code of ethics in seven lines</strong> (<a href="mains-2024-gs4.html#q5a">2024</a>)
+1. The Constitution and the public interest come first.
+2. I will decide on merit and give reasons.
+3. I will declare any private interest.
+4. I will treat every citizen with respect, and the weakest with extra care.
+5. I will guard public money as if it were borrowed from the poorest taxpayer.
+6. I will advise frankly and carry out lawful decisions faithfully.
+7. I will report wrongdoing and protect those who report it.</p>
+<p>To make it live: an oath on joining, discussion of real cases in training, an ethics officer to ask in doubt, and a place in the annual appraisal.</p></div><div class="l-hi" lang="hi"><h2>आचरण संहिता और नैतिक संहिता</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th></th>
+<th>आचरण संहिता</th>
+<th>नैतिक संहिता</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>क्या कहती है</td>
+<td>क्या करना ही है और क्या नहीं</td>
+<td>आप किन मूल्यों के लिए खड़े हैं</td>
+</tr>
+<tr>
+<td>स्वरूप</td>
+<td>विशिष्ट, लागू कराने योग्य</td>
+<td>व्यापक, मार्गदर्शक</td>
+</tr>
+<tr>
+<td>उल्लंघन</td>
+<td>अनुशासनात्मक कार्रवाई</td>
+<td>भरोसे की हानि, सलाह, कभी औपचारिक जाँच</td>
+</tr>
+<tr>
+<td>उदाहरण</td>
+<td>सीमा से अधिक उपहार न लें</td>
+<td>लोक हित को पहले रखें</td>
+</tr>
+<tr>
+<td>भारत में</td>
+<td>केंद्रीय सिविल सेवा (आचरण) नियम 1964; अखिल भारतीय सेवा (आचरण) नियम 1968</td>
+<td>सिविल सेवाओं के लिए अलग संहिता लागू नहीं</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>अगस्त 2014 में अखिल भारतीय सेवाओं के नियमों में मूल्यों की सूची जोड़ी गई: उच्च नैतिक मानक, सत्यनिष्ठा और ईमानदारी, राजनीतिक तटस्थता, योग्यता और निष्पक्षता, जवाबदेही और पारदर्शिता, कमज़ोर वर्गों के प्रति संवेदनशीलता, और शिष्टाचार। यानी मूल्य आचरण नियमों में आ चुके हैं, यद्यपि अलग संहिता के रूप में नहीं।</li>
+<li>अखिल भारतीय सेवाओं के लिए 2015 के संशोधन में उपहार की सीमा: पारंपरिक अवसरों पर निकट संबंधियों और मित्रों से ₹25,000 से अधिक के उपहार की सूचना देनी होगी; अन्य उपहार ₹5,000 से अधिक हों तो सरकार की अनुमति चाहिए।</li>
+<li><strong>द्वितीय प्रशासनिक सुधार आयोग</strong> ने पूरी एक रिपोर्ट इसी पर दी: शासन में नैतिकता (जनवरी 2007)। उसने मंत्रियों, विधायकों, न्यायाधीशों और सिविल सेवकों के लिए नैतिक संहिता की सिफ़ारिश की।</li>
+<li>यूनाइटेड किंगडम की <strong>नोलन समिति</strong> (1995) ने सार्वजनिक जीवन के सात सिद्धांत गिनाए: निःस्वार्थता, सत्यनिष्ठा, वस्तुनिष्ठता, जवाबदेही, खुलापन, ईमानदारी और नेतृत्व। UPSC ने इन्हें <a href="mains-2019-gs4.html#q1a">2019</a> में पूछा।</li>
+</ul>
+<p><strong>सात पंक्तियों की आदर्श नैतिक संहिता</strong> (<a href="mains-2024-gs4.html#q5a">2024</a>)
+1. संविधान और लोक हित सबसे पहले।
+2. मैं गुण-दोष पर निर्णय लूँगा और कारण बताऊँगा।
+3. मैं हर निजी हित घोषित करूँगा।
+4. मैं हर नागरिक का आदर करूँगा और सबसे कमज़ोर का विशेष ध्यान रखूँगा।
+5. मैं सार्वजनिक धन को सबसे ग़रीब करदाता से लिया उधार मानकर सँभालूँगा।
+6. मैं खरी सलाह दूँगा और विधिसम्मत निर्णय निष्ठा से लागू करूँगा।
+7. मैं गड़बड़ी की सूचना दूँगा और सूचना देने वालों की रक्षा करूँगा।</p>
+<p>इसे जीवित रखने के लिए: पद ग्रहण पर शपथ, प्रशिक्षण में असली मामलों पर चर्चा, संदेह में पूछने के लिए नैतिकता अधिकारी, और वार्षिक मूल्यांकन में स्थान।</p></div></section><section class="pair" id="s7"><div class="l-en"><h2>Openness: RTI, charters, social audit, e-governance</h2>
+<p><strong>Right to Information Act, 2005</strong>
+- An answer is due in 30 days, or 48 hours when life or liberty is at stake.
+- Section 4 asks offices to publish information on their own. If this were done well, far fewer applications would be needed.
+- A public information officer who delays without reason can be fined ₹250 a day, up to ₹25,000.
+- It "redefines accountability" (<a href="mains-2018-gs4.html#q2b">2018</a>) because an officer must now answer to any citizen, not only to a senior.
+- Concerns: vacancies and long queues in information commissions, attacks on applicants, some misuse for harassment (<a href="mains-2017-gs4.html#q14">2017</a>), and the wider exemption for personal information in force since November 2025.</p>
+<p><strong>Official Secrets Act, 1923, against RTI</strong> (<a href="mains-2019-gs4.html#q4b">2019</a>): the RTI Act overrides the older law where the two conflict (section 22), and even exempt information can be given if public interest outweighs the harm (section 8(2)). The deeper obstacle is habit: marking files secret is easier than explaining them. The Second Administrative Reforms Commission wanted the 1923 Act repealed and the real security part moved to another law.</p>
+<p><strong>Citizen's charter</strong> (<a href="mains-2019-gs4.html#q4a">2019</a>) began in the United Kingdom in 1991. India took it up after a conference of Chief Ministers in 1997. Its principles are published standards, information, choice and consultation, courtesy, a remedy when things go wrong, and value for money.
+- Why many failed: written without asking users or front-line staff, no penalty, no publicity, never updated.
+- What works: a few promises that can be measured, a named officer, automatic compensation. Several states now have Right to Services laws; Madhya Pradesh made the first in 2010.</p>
+<p><strong>Social audit</strong> (<a href="mains-2021-gs4.html#q6a">2021</a>) means that the people a scheme is meant for check its records in the open. It grew from the public hearings of the Mazdoor Kisan Shakti Sangathan in Rajasthan. Meghalaya passed the first state law on it in 2017. Extending it to courts must protect judicial independence: audit the delays, the buildings and the money, not the judgments.</p>
+<p><strong>E-governance</strong> (<a href="mains-2022-gs4.html#q4a">2022</a>) removes the middleman and leaves a trail. It can also shut out those without a phone, a network or matching fingerprints, so every digital service needs a human door.</p></div><div class="l-hi" lang="hi"><h2>खुलापन: RTI, घोषणा-पत्र, सामाजिक लेखापरीक्षा, ई-शासन</h2>
+<p><strong>सूचना का अधिकार अधिनियम, 2005</strong>
+- उत्तर 30 दिन में, और जीवन या स्वतंत्रता का प्रश्न हो तो 48 घंटे में देना होता है।
+- धारा 4 कार्यालयों से स्वयं सूचना प्रकाशित करने को कहती है। यह ठीक से हो तो आवेदन बहुत कम पड़ें।
+- बिना कारण देरी करने वाले लोक सूचना अधिकारी पर ₹250 प्रतिदिन, अधिकतम ₹25,000 का दंड लग सकता है।
+- यह "जवाबदेही को पुनःपरिभाषित करता है" (<a href="mains-2018-gs4.html#q2b">2018</a>) क्योंकि अधिकारी को अब केवल वरिष्ठ को नहीं, किसी भी नागरिक को उत्तर देना होता है।
+- चिंताएँ: सूचना आयोगों में रिक्त पद और लंबी क़तारें, आवेदकों पर हमले, परेशान करने के लिए कुछ दुरुपयोग (<a href="mains-2017-gs4.html#q14">2017</a>), और नवंबर 2025 से लागू व्यक्तिगत सूचना की व्यापक छूट।</p>
+<p><strong>शासकीय गुप्त बात अधिनियम, 1923 बनाम RTI</strong> (<a href="mains-2019-gs4.html#q4b">2019</a>): जहाँ दोनों टकराएँ, वहाँ RTI अधिनियम पुराने क़ानून पर भारी है (धारा 22), और छूट वाली सूचना भी दी जा सकती है यदि लोक हित हानि से बड़ा हो (धारा 8(2))। गहरी बाधा आदत है: फ़ाइल पर गोपनीय लिखना उसे समझाने से आसान है। द्वितीय प्रशासनिक सुधार आयोग चाहता था कि 1923 का अधिनियम निरस्त हो और सुरक्षा से जुड़ा असली भाग दूसरे क़ानून में जाए।</p>
+<p><strong>नागरिक घोषणा-पत्र</strong> (<a href="mains-2019-gs4.html#q4a">2019</a>) 1991 में यूनाइटेड किंगडम में शुरू हुआ। भारत ने इसे 1997 के मुख्यमंत्रियों के सम्मेलन के बाद अपनाया। इसके सिद्धांत हैं: प्रकाशित मानक, सूचना, विकल्प और परामर्श, शिष्टाचार, गड़बड़ी पर उपचार, और पैसे का पूरा मूल्य।
+- कई विफल क्यों हुए: उपयोगकर्ताओं और सामने बैठे कर्मचारियों से पूछे बिना लिखे गए, दंड नहीं, प्रचार नहीं, कभी अद्यतन नहीं।
+- क्या काम करता है: नापे जा सकने वाले थोड़े वादे, नामित अधिकारी, अपने आप मुआवज़ा। कई राज्यों में अब सेवा का अधिकार क़ानून हैं; पहला मध्य प्रदेश ने 2010 में बनाया।</p>
+<p><strong>सामाजिक लेखापरीक्षा</strong> (<a href="mains-2021-gs4.html#q6a">2021</a>) यानी जिन लोगों के लिए योजना है, वे ही खुले में उसके अभिलेख जाँचें। यह राजस्थान में मज़दूर किसान शक्ति संगठन की जन-सुनवाइयों से निकली। मेघालय ने 2017 में इस पर पहला राज्य क़ानून बनाया। न्यायालयों तक इसे ले जाने में न्यायिक स्वतंत्रता की रक्षा ज़रूरी है: देरी, भवन और धन की जाँच हो, निर्णयों की नहीं।</p>
+<p><strong>ई-शासन</strong> (<a href="mains-2022-gs4.html#q4a">2022</a>) बिचौलिए को हटाता है और हर कदम का निशान छोड़ता है। यह उन लोगों को बाहर भी कर सकता है जिनके पास फ़ोन, नेटवर्क या मिलता हुआ अँगूठा नहीं है, इसलिए हर डिजिटल सेवा के साथ एक मानवीय दरवाज़ा चाहिए।</p></div></section><section class="pair" id="s8"><div class="l-en"><h2>Corruption: causes, laws, cures</h2>
+<p>Robert Klitgaard's formula is a ready answer plan: <strong>corruption = monopoly + discretion − accountability.</strong> Reduce the first two, raise the third.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Cause</th>
+<th>Cure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>One office alone can grant a permission</td>
+<td>Online service, more than one counter, deemed approval</td>
+</tr>
+<tr>
+<td>Wide discretion</td>
+<td>Clear criteria, reasons on record, random allotment of files</td>
+</tr>
+<tr>
+<td>Little risk of being caught</td>
+<td>Independent investigation, quick trials, audit, social audit</td>
+</tr>
+<tr>
+<td>Costly elections</td>
+<td>Transparent political funding, limits that are enforced</td>
+</tr>
+<tr>
+<td>Society admires wealth and never asks its source</td>
+<td>Schools, families, social boycott of bribes</td>
+</tr>
+<tr>
+<td>Citizens in a hurry pay</td>
+<td>Time-bound services, helplines, decoy operations</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>The legal kit</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Law or body</th>
+<th>What to remember</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Prevention of Corruption Act 1988, amended 2018</td>
+<td>Giving a bribe is also an offence, but not for a person who was compelled and reports it within seven days</td>
+</tr>
+<tr>
+<td>Section 17A of that Act (added 2018)</td>
+<td>Police need prior approval to inquire into decisions taken in official duty. In January 2026 two Supreme Court judges differed on whether it is valid, and the question went to a larger bench</td>
+</tr>
+<tr>
+<td>Central Vigilance Commission</td>
+<td>Set up in 1964 on the Santhanam Committee's advice; given legal status in 2003</td>
+</tr>
+<tr>
+<td>Lokpal and Lokayuktas Act 2013</td>
+<td>Inquires into complaints against public servants, including the Prime Minister with safeguards</td>
+</tr>
+<tr>
+<td>Whistle Blowers Protection Act 2014</td>
+<td>Passed, but the government's last reply that we found (December 2024) showed it was still waiting for amendments. Until then complaints go to the Central Vigilance Commission under a 2004 resolution</td>
+</tr>
+<tr>
+<td>Prevention of Money Laundering Act 2002; Benami law, amended 2016</td>
+<td>Follow and take back the hidden wealth</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>On the Corruption Perceptions Index 2025 of Transparency International, India scored 39 out of 100 and ranked 91st of 182 countries. It measures perception, not cases.</li>
+<li><strong>Kautilya</strong> listed forty ways of embezzlement and said that it is as hard to know when an officer takes money as to know when a fish drinks water. His answer was checks, transfers, rewards for informers and quick penalties (<a href="mains-2016-gs4.html#q4a">2016</a>).</li>
+<li><strong>Whistle-blowers</strong> (<a href="mains-2022-gs4.html#q6a">2022</a>) need secrecy of identity, protection from transfer and violence, a time limit for inquiry, and a penalty for those who leak their names. False complaints made in bad faith should also have a cost.</li>
+</ul></div><div class="l-hi" lang="hi"><h2>भ्रष्टाचार: कारण, क़ानून, उपाय</h2>
+<p>रॉबर्ट क्लिटगार्ड का सूत्र उत्तर की तैयार रूपरेखा है: <strong>भ्रष्टाचार = एकाधिकार + विवेकाधिकार − जवाबदेही।</strong> पहले दो घटाएँ, तीसरा बढ़ाएँ।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>कारण</th>
+<th>उपाय</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>अनुमति केवल एक कार्यालय दे सकता है</td>
+<td>ऑनलाइन सेवा, एक से अधिक खिड़कियाँ, समय बीतने पर स्वतः स्वीकृति</td>
+</tr>
+<tr>
+<td>व्यापक विवेकाधिकार</td>
+<td>स्पष्ट मापदंड, लिखित कारण, फ़ाइलों का यादृच्छिक आवंटन</td>
+</tr>
+<tr>
+<td>पकड़े जाने का डर कम</td>
+<td>स्वतंत्र जाँच, शीघ्र मुक़दमे, लेखापरीक्षा, सामाजिक लेखापरीक्षा</td>
+</tr>
+<tr>
+<td>महँगे चुनाव</td>
+<td>पारदर्शी राजनीतिक वित्तपोषण, सीमाएँ जो सचमुच लागू हों</td>
+</tr>
+<tr>
+<td>समाज धन का आदर करता है, स्रोत नहीं पूछता</td>
+<td>विद्यालय, परिवार, रिश्वत का सामाजिक बहिष्कार</td>
+</tr>
+<tr>
+<td>जल्दी में नागरिक पैसे दे देते हैं</td>
+<td>समयबद्ध सेवाएँ, हेल्पलाइन, जाल बिछाकर पकड़</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>क़ानूनी औज़ार</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>क़ानून या निकाय</th>
+<th>क्या याद रखें</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>भ्रष्टाचार निवारण अधिनियम 1988, संशोधन 2018</td>
+<td>रिश्वत देना भी अपराध है, पर उस व्यक्ति के लिए नहीं जिसे विवश किया गया और जो सात दिन में सूचना दे</td>
+</tr>
+<tr>
+<td>इसी अधिनियम की धारा 17A (2018 में जोड़ी गई)</td>
+<td>पदीय कर्तव्य में लिए निर्णयों की जाँच के लिए पुलिस को पूर्व अनुमति चाहिए। जनवरी 2026 में सर्वोच्च न्यायालय के दो न्यायाधीश इसकी वैधता पर असहमत रहे और प्रश्न बड़ी पीठ के पास गया</td>
+</tr>
+<tr>
+<td>केंद्रीय सतर्कता आयोग</td>
+<td>संथानम समिति की सलाह पर 1964 में बना; 2003 में वैधानिक दर्जा</td>
+</tr>
+<tr>
+<td>लोकपाल और लोकायुक्त अधिनियम 2013</td>
+<td>लोक सेवकों के विरुद्ध शिकायतों की जाँच, कुछ सुरक्षा उपायों के साथ प्रधानमंत्री भी दायरे में</td>
+</tr>
+<tr>
+<td>व्हिसल ब्लोअर्स संरक्षण अधिनियम 2014</td>
+<td>पारित, पर सरकार का जो अंतिम उत्तर हमें मिला (दिसंबर 2024) उसके अनुसार यह संशोधनों की प्रतीक्षा में था। तब तक शिकायतें 2004 के संकल्प के तहत केंद्रीय सतर्कता आयोग को जाती हैं</td>
+</tr>
+<tr>
+<td>धन शोधन निवारण अधिनियम 2002; बेनामी क़ानून, संशोधन 2016</td>
+<td>छिपी संपत्ति का पीछा और उसकी वापसी</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>ट्रांसपेरेंसी इंटरनेशनल के भ्रष्टाचार बोध सूचकांक 2025 में भारत को 100 में से 39 अंक मिले और वह 182 देशों में 91वें स्थान पर रहा। यह धारणा नापता है, मामलों की संख्या नहीं।</li>
+<li><strong>कौटिल्य</strong> ने ग़बन के चालीस तरीके गिनाए और कहा कि अधिकारी धन कब लेता है यह जानना उतना ही कठिन है जितना यह जानना कि मछली पानी कब पीती है। उनका उत्तर था: जाँच, स्थानांतरण, सूचना देने वाले को पुरस्कार और शीघ्र दंड (<a href="mains-2016-gs4.html#q4a">2016</a>)।</li>
+<li><strong>भ्रष्टाचार-सूचकों (व्हिसल-ब्लोअर)</strong> (<a href="mains-2022-gs4.html#q6a">2022</a>) को पहचान की गोपनीयता, तबादले और हिंसा से सुरक्षा, जाँच की समय सीमा, और नाम उजागर करने वालों को दंड चाहिए। दुर्भावना से की गई झूठी शिकायत की भी क़ीमत हो।</li>
+</ul></div></section><section class="pair" id="s9"><div class="l-en"><h2>Public money</h2>
+<p>Every rupee belongs to someone who will never see the file. UPSC asked about unspent and misspent funds in <a href="mains-2019-gs4.html#q2a">2019</a> and <a href="mains-2025-gs4.html#q6b">2025</a>.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Problem</th>
+<th>Why it happens</th>
+<th>Ethical cost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Not spent</td>
+<td>Late release, vacant posts, fear of audit, poor planning</td>
+<td>A child goes without a classroom</td>
+</tr>
+<tr>
+<td>Rushed in March</td>
+<td>"Spend or lose"</td>
+<td>Waste and poor quality</td>
+</tr>
+<tr>
+<td>Diverted</td>
+<td>Political priority, weak checks</td>
+<td>The weakest lose first</td>
+</tr>
+<tr>
+<td>Stolen</td>
+<td>Fake names, inflated bills</td>
+<td>Trust in the State dies</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Remedies:</strong> release funds just in time, publish spending by village, geotag and photograph works, pay straight to bank accounts, act on audit reports within a fixed time, and reward offices that return money honestly instead of wasting it.</p></div><div class="l-hi" lang="hi"><h2>सार्वजनिक धन</h2>
+<p>हर रुपया किसी ऐसे व्यक्ति का है जो वह फ़ाइल कभी नहीं देखेगा। UPSC ने बिना ख़र्च हुए और गलत ख़र्च हुए धन पर <a href="mains-2019-gs4.html#q2a">2019</a> और <a href="mains-2025-gs4.html#q6b">2025</a> में पूछा।</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>समस्या</th>
+<th>क्यों होती है</th>
+<th>नैतिक क़ीमत</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ख़र्च नहीं हुआ</td>
+<td>देर से जारी होना, रिक्त पद, लेखापरीक्षा का डर, कमज़ोर योजना</td>
+<td>बच्चे को कक्षा नहीं मिलती</td>
+</tr>
+<tr>
+<td>मार्च की हड़बड़ी</td>
+<td>"ख़र्च करो या खो दो"</td>
+<td>बर्बादी और घटिया काम</td>
+</tr>
+<tr>
+<td>दूसरी मद में गया</td>
+<td>राजनीतिक प्राथमिकता, कमज़ोर नियंत्रण</td>
+<td>सबसे पहले सबसे कमज़ोर का नुक़सान</td>
+</tr>
+<tr>
+<td>चोरी</td>
+<td>फ़र्ज़ी नाम, बढ़े हुए बिल</td>
+<td>राज्य पर भरोसा मर जाता है</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>उपाय:</strong> धन ठीक ज़रूरत के समय जारी करें, गाँव के अनुसार ख़र्च प्रकाशित करें, कामों की जियो-टैग तस्वीरें रखें, सीधे बैंक खाते में भुगतान करें, लेखापरीक्षा रिपोर्ट पर तय समय में कार्रवाई करें, और बचा धन ईमानदारी से लौटाने वाले कार्यालयों को पुरस्कृत करें।</p></div></section><section class="pair" id="s10"><div class="l-en"><h2>Ethics in companies, technology and the world</h2>
+<p><strong>Companies</strong>
+- Corporate governance means running a company with honesty towards owners, workers, customers, lenders and society. The Satyam fraud of 2009 shows what false accounts can do.
+- Companies above a certain size must spend 2% of their average net profit of three years on social work (section 135, Companies Act 2013). Responsibility begins earlier, with safe products, fair wages and clean waste (<a href="mains-2017-gs4.html#q4b">2017</a>, <a href="mains-2022-gs4.html#q6b">2022</a>).</p>
+<p><strong>Artificial intelligence and data</strong> (<a href="mains-2021-gs4.html#q2a">2021</a>, <a href="mains-2024-gs4.html#q1a">2024</a>)
+- It can sort, predict and warn. It should not finally decide who loses a pension, a job or liberty.
+- Ask five questions: Is the data fair? Can the decision be explained? Who answers for a mistake? Was there consent? Can a person appeal to a human being?</p>
+<p><strong>Social media</strong> (<a href="mains-2025-gs4.html#q1a">2025</a>): free speech against harm, privacy against openness, speed against truth, and profit from anger.</p>
+<p><strong>Between nations</strong>
+- <strong>Aid</strong> (<a href="mains-2023-gs4.html#q1b">2023</a>) is ethical when it follows the need of the receiver, is open about its conditions and builds the ability to do without aid. Loans that trap and food dumped on local farmers fail this test.
+- <strong>Refugees</strong> (<a href="mains-2021-gs4.html#q5a">2021</a>): non-refoulement means not sending people back to a place where they face persecution. India has not signed the 1951 Refugee Convention but has sheltered many groups, and its courts read Article 21 as protecting every person, not only citizens.
+- <strong>War and national interest</strong> (<a href="mains-2022-gs4.html#q5a">2022</a>, <a href="mains-2026-gs4.html#q5b">2026</a>): interest guides policy, but civilians, prisoners, treaties and truth set limits. The States that ignore these limits later ask others to respect them.
+- <strong>Security and human rights</strong> (<a href="mains-2026-gs4.html#q2b">2026</a>): any restriction must have a law behind it, a real need, no more force than required, and a review.</p></div><div class="l-hi" lang="hi"><h2>कंपनियों, प्रौद्योगिकी और विश्व में नैतिकता</h2>
+<p><strong>कंपनियाँ</strong>
+- कॉर्पोरेट शासन यानी मालिकों, श्रमिकों, ग्राहकों, ऋणदाताओं और समाज के प्रति ईमानदारी से कंपनी चलाना। 2009 का सत्यम घोटाला दिखाता है कि झूठे खाते क्या कर सकते हैं।
+- तय आकार से बड़ी कंपनियों को तीन वर्ष के औसत शुद्ध लाभ का 2% सामाजिक कार्यों पर ख़र्च करना होता है (धारा 135, कंपनी अधिनियम 2013)। उत्तरदायित्व इससे पहले शुरू होता है: सुरक्षित उत्पाद, उचित मज़दूरी और साफ़ किया हुआ अपशिष्ट (<a href="mains-2017-gs4.html#q4b">2017</a>, <a href="mains-2022-gs4.html#q6b">2022</a>)।</p>
+<p><strong>कृत्रिम बुद्धिमत्ता और डेटा</strong> (<a href="mains-2021-gs4.html#q2a">2021</a>, <a href="mains-2024-gs4.html#q1a">2024</a>)
+- यह छाँट सकती है, अनुमान लगा सकती है और चेता सकती है। किसकी पेंशन, नौकरी या स्वतंत्रता जाए, इसका अंतिम निर्णय इसे नहीं करना चाहिए।
+- पाँच प्रश्न पूछें: क्या डेटा निष्पक्ष है? क्या निर्णय समझाया जा सकता है? भूल का उत्तर कौन देगा? क्या सहमति थी? क्या व्यक्ति किसी मनुष्य के पास अपील कर सकता है?</p>
+<p><strong>सोशल मीडिया</strong> (<a href="mains-2025-gs4.html#q1a">2025</a>): अभिव्यक्ति बनाम हानि, निजता बनाम खुलापन, गति बनाम सत्य, और क्रोध से कमाई।</p>
+<p><strong>राष्ट्रों के बीच</strong>
+- <strong>सहायता</strong> (<a href="mains-2023-gs4.html#q1b">2023</a>) तब नैतिक है जब वह पाने वाले की ज़रूरत के अनुसार हो, शर्तें खुली हों और सहायता के बिना चलने की क्षमता बनाए। फँसाने वाले ऋण और स्थानीय किसानों पर उड़ेला गया अनाज इस कसौटी पर विफल हैं।
+- <strong>शरणार्थी</strong> (<a href="mains-2021-gs4.html#q5a">2021</a>): गैर-वापसी का सिद्धांत (non-refoulement) यानी लोगों को ऐसी जगह वापस न भेजना जहाँ उत्पीड़न हो। भारत ने 1951 के शरणार्थी अभिसमय पर हस्ताक्षर नहीं किए हैं, पर कई समूहों को शरण दी है, और उसके न्यायालय अनुच्छेद 21 को केवल नागरिकों का नहीं, हर व्यक्ति का संरक्षण मानते हैं।
+- <strong>युद्ध और राष्ट्रीय हित</strong> (<a href="mains-2022-gs4.html#q5a">2022</a>, <a href="mains-2026-gs4.html#q5b">2026</a>): हित नीति को दिशा देता है, पर नागरिक, बंदी, संधियाँ और सत्य सीमा तय करते हैं। जो राज्य इन सीमाओं को नहीं मानते, वे ही बाद में दूसरों से इन्हें मानने को कहते हैं।
+- <strong>सुरक्षा और मानवाधिकार</strong> (<a href="mains-2026-gs4.html#q2b">2026</a>): किसी भी प्रतिबंध के पीछे क़ानून, सच्ची ज़रूरत, आवश्यकता से अधिक बल नहीं, और समीक्षा होनी चाहिए।</p></div></section><section class="pair" id="s11"><div class="l-en"><h2>Revise in two minutes</h2>
+<div class="mm" role="tree"><span class="node root">Ethics: the service</span><ul><li><span class="node d1">Attitude: think, feel, act; persuasion</span></li><li><span class="node d1">Values: integrity, impartiality, objectivity, empathy, compassion, courage</span></li><li><span class="node d1">Emotional intelligence: awareness, control, motive, empathy, social skill</span></li><li><span class="node d1">Guides: Constitution, law, rules, conscience</span></li><li><span class="node d1">Conflict of interest: declare, step aside, give up</span></li><li><span class="node d1">Codes: conduct 1964 and 1968, values added 2014, Nolan seven</span></li><li><span class="node d1">Openness: RTI 2005, charter, social audit</span></li><li><span class="node d1">Corruption = monopoly + discretion − accountability</span></li></ul></div>
+<p><strong>Practise now:</strong> <a href="write.html#mains-2018-gs4-1a">three basic values of the civil services, 2018</a>, <a href="write.html#mains-2018-gs4-3a">conflict of interest, 2018</a>, <a href="write.html#mains-2019-gs4-5b">emotional intelligence, 2019</a>, <a href="write.html#mains-2019-gs4-5a">probity in governance, 2019</a>, <a href="write.html#mains-2022-gs4-6a">protecting whistle-blowers, 2022</a>.</p></div><div class="l-hi" lang="hi"><h2>दो मिनट में दोहराएँ</h2>
+<div class="mm" role="tree"><span class="node root">नीतिशास्त्र: सेवा</span><ul><li><span class="node d1">अभिवृत्ति: सोच, भावना, व्यवहार; अनुनय</span></li><li><span class="node d1">मूल्य: सत्यनिष्ठा, निष्पक्षता, वस्तुनिष्ठता, समानुभूति, करुणा, साहस</span></li><li><span class="node d1">भावनात्मक बुद्धि: जागरूकता, नियंत्रण, प्रेरणा, समानुभूति, सामाजिक कौशल</span></li><li><span class="node d1">मार्गदर्शक: संविधान, क़ानून, नियम, अंतरात्मा</span></li><li><span class="node d1">हितों का टकराव: घोषित करें, हटें, छोड़ें</span></li><li><span class="node d1">संहिताएँ: आचरण 1964 और 1968, मूल्य 2014, नोलन के सात</span></li><li><span class="node d1">खुलापन: RTI 2005, घोषणा-पत्र, सामाजिक लेखापरीक्षा</span></li><li><span class="node d1">भ्रष्टाचार = एकाधिकार + विवेकाधिकार − जवाबदेही</span></li></ul></div>
+<p><strong>अभी अभ्यास करें:</strong> <a href="write.html#mains-2018-gs4-1a">सिविल सेवाओं के तीन आधारिक मूल्य, 2018</a>, <a href="write.html#mains-2018-gs4-3a">हितों का टकराव, 2018</a>, <a href="write.html#mains-2019-gs4-5b">भावनात्मक बुद्धि, 2019</a>, <a href="write.html#mains-2019-gs4-5a">शासन में ईमानदारी, 2019</a>, <a href="write.html#mains-2022-gs4-6a">भ्रष्टाचार-सूचकों की सुरक्षा, 2022</a>।</p></div></section></article></div></main><footer class="site-f"><span class="l-en">Prelims: Sunday 23 May 2027. Your scores, mistakes and bookmarks are saved in this browser only. <a href="../app.html">Back them up, or use the site without internet</a>.</span><span class="l-hi sub">प्रारंभिक परीक्षा: रविवार 23 मई 2027। आपके अंक, गलतियाँ और बुकमार्क केवल इसी ब्राउज़र में सहेजे जाते हैं। <a href="../app.html">बैकअप लें, या साइट बिना इंटरनेट चलाएँ</a>।</span></footer><script>(function(){var K='upsc-lang',L;try{L=JSON.parse(localStorage.getItem(K))}catch(e){}
+if(['en','hi','both'].indexOf(L)<0)L='both';
+function ap(l){var c=document.body.classList;c.remove('lang-en','lang-hi','lang-both');c.add('lang-'+l);
+document.querySelectorAll('.hdr-lang button').forEach(function(b){b.classList.toggle('on',b.getAttribute('data-lang')===l)})}
+ap(L);document.querySelectorAll('.hdr-lang button').forEach(function(b){b.onclick=function(){L=b.getAttribute('data-lang');
+try{localStorage.setItem(K,JSON.stringify(L))}catch(e){}ap(L);document.dispatchEvent(new CustomEvent('langchange',{detail:L}))}});
+window.SITE_LANG=function(){return L};})();</script><script>if('serviceWorker'in navigator&&/^http/.test(location.protocol))addEventListener('load',function(){navigator.serviceWorker.register('../sw.js').catch(function(){})})</script></body></html>
