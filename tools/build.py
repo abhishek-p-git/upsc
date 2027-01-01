@@ -1179,7 +1179,7 @@ def atlas_page():
             '<div id="at-list"></div>'
             '<p class="small muted">' + bi('Positions are good enough to learn from, not for measuring. India is drawn with the boundary shown on official Indian maps. Outlines:', 'स्थान सीखने के लिए पर्याप्त सही हैं, नापने के लिए नहीं। भारत की सीमा भारत के आधिकारिक मानचित्रों जैसी है। रेखाएँ:')
             + ' <a href="https://github.com/datameet/maps">DataMeet India</a> (CC BY 4.0), <a href="https://www.naturalearthdata.com/">Natural Earth</a>; '
-            + bi('six rivers', 'छह नदियाँ') + ': Overture Maps, © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).</p></main>'
+            + bi('six Indian rivers and the Paraguay River', 'छह भारतीय नदियाँ और पराग्वे नदी') + ': Overture Maps, © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors</a> (ODbL).</p></main>'
             '<style>' + (TOOLS / 'atlas.css').read_text(encoding='utf-8') + '</style>')
     return shell('Map atlas and quiz', body, depth=0, active='map', scripts='<script>' + tool_js('atlas.js') + '</script>',
                  desc='Tap-the-map atlas and quiz for UPSC Prelims: rivers, passes, parks, ports, straits, seas, countries and places in the news.')

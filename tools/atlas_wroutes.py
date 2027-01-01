@@ -56,6 +56,8 @@ def chain(parts):
 
 def main(src):
     feats = json.load(open(src, encoding='utf-8'))['features']
+    # rivers that Natural Earth lacks, from Overture Maps (OpenStreetMap, ODbL), kept in the repo
+    feats += json.loads((ROOT / 'data/atlas/ov_wriv.json').read_text(encoding='utf-8'))['features']
     want = []
     for ln in (ROOT / 'data/atlas/world.txt').read_text(encoding='utf-8').splitlines():
         c = [x.strip() for x in ln.split('|')]

@@ -7,7 +7,7 @@ Downloads (all free to reuse, credited on the page):
   Admin2.shp/.shx/.dbf  states of India, official boundary   github.com/datameet/maps  States/          CC BY 4.0
   ind10.json            countries as India draws them        github.com/nvkelso/natural-earth-vector  geojson/ne_10m_admin_0_countries_ind.geojson   public domain
   rivers.json lakes.json marine.json                         same place: ne_10m_rivers_lake_centerlines, ne_10m_lakes, ne_10m_geography_marine_polys
-  ov_riv.jsonl          six rivers Natural Earth lacks       Overture Maps, base/water (from OpenStreetMap, ODbL): one JSON list a line [river, name, English name, WKT]
+  ov_riv.jsonl          six rivers Natural Earth lacks (and data/atlas/ov_wriv.json, the Paraguay River, for atlas_wroutes.py)       Overture Maps, base/water (from OpenStreetMap, ODbL): one JSON list a line [river, name, English name, WKT]
 """
 import json, math, sys
 import shapefile, shapely
