@@ -228,6 +228,25 @@ a.tile:hover{border-color:var(--brand);color:var(--ink)}
 .note th{background:var(--bg);color:var(--ink);font-size:.86rem}
 .note blockquote{margin:12px 0;border-left:4px solid var(--brand);background:var(--brand2);padding:8px 14px;border-radius:0 10px 10px 0}
 .note blockquote p{margin:.3em 0}
+/* drawings in the notes: data/figures/notes/*.svg */
+.nf{--c1:#257de0;--c2:#d9560f;--c3:#00897a;--c4:#a87400;--c5:#c2377c;--c6:#008a17;--c7:#6a4ce2;--c8:#d03434;--sea:#DCE9F3;--land:#FBF8F0;--edge:#A79F8C;--river:#3F82BE;margin:16px 0;padding:12px 12px 10px;border:1px solid var(--line);border-radius:14px;background:var(--card);max-width:600px}
+@media (prefers-color-scheme:dark){.nf{--c1:#5ba4f2;--c2:#f08a50;--c3:#2bbfae;--c4:#dca63a;--c5:#ec78a8;--c6:#4cc25c;--c7:#a89af3;--c8:#f07f80;--sea:#16222F;--land:#2C303A;--edge:#6B7285;--river:#6FAEE0}}
+.nf-s{overflow-x:auto}.nf svg{display:block;width:100%;height:auto;font-family:var(--ui);font-size:14px}
+.nf.wide{max-width:860px}.nf.wide svg{min-width:620px}
+.nf figcaption{font-family:var(--ui);font-size:.92rem;line-height:1.5;color:var(--muted);margin-top:8px}
+.nf text{fill:var(--ink);stroke:none}.nf .m{fill:var(--muted);font-size:12.5px}.nf .b{font-weight:700}.nf .s{font-size:12.5px}.nf .h{font-size:15px;font-weight:700}
+.nf .halo{paint-order:stroke;stroke:var(--card);stroke-width:4px;stroke-linejoin:round}.nf .hs{stroke:var(--sea)}.nf .hl{stroke:var(--land)}
+.nf .n,.nf .l,.nf .l2,.nf .dash,.nf .riv{fill:none;stroke:var(--ink);stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.nf .l2{stroke:var(--line2)}.nf .dash{stroke:var(--muted);stroke-dasharray:5 5}.nf .riv{stroke:var(--river);stroke-width:2}
+.nf .paper{fill:var(--card)}.nf .sea{fill:var(--sea)}.nf .land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf .near{fill:var(--land);opacity:.55}
+.nf .ink{fill:var(--ink)}.nf .k{stroke-width:3}.nf .kk{stroke-width:7}
+.nf .c1{--c:var(--c1)}.nf .c2{--c:var(--c2)}.nf .c3{--c:var(--c3)}.nf .c4{--c:var(--c4)}.nf .c5{--c:var(--c5)}.nf .c6{--c:var(--c6)}.nf .c7{--c:var(--c7)}.nf .c8{--c:var(--c8)}.nf .c0{--c:var(--muted)}
+.nf .f{fill:var(--c)}.nf .t{fill:var(--c);fill-opacity:.2}.nf .tt{fill:var(--c);fill-opacity:.42}.nf .n{stroke:var(--c)}.nf .o{stroke:var(--c);stroke-width:1.6}
+.nf .num{fill:var(--card);font-weight:700;font-size:12.5px;text-anchor:middle}.nf .mid{text-anchor:middle}.nf .end{text-anchor:end}
+.nf-o{position:absolute;width:0;height:0}
+.nf-land{fill:var(--land);stroke:var(--edge);stroke-width:.7;stroke-linejoin:round}.nf-land path{vector-effect:non-scaling-stroke}.nf-near{fill:var(--land);opacity:.5}
+@media print{.nf{break-inside:avoid;max-width:520px}}
+@media (max-width:560px){.nf{padding:8px 6px;margin-left:-8px;margin-right:-8px}}
 .pair{display:block}
 body.lang-both .pair:not(.one){display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
 body.lang-both .pair>.l-hi:not(.sub):not(.inl){display:block}
@@ -332,6 +351,10 @@ body.lang-both .btn.pri .l-hi.sub{color:inherit;opacity:.9}
 </style></head><body class="lang-both"><header class="site-h"><div class="in"><a class="brandmark" href="index.html"><i aria-hidden="true"></i>UPSC Prelims 2027</a><nav class="site-nav" aria-label="Sections"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a><a href="plan.html"><span class="l-en">Task board</span><span class="l-hi">आज के काम</span></a><a href="other-questions/index.html"><span class="l-en">GS tests</span><span class="l-hi">GS टेस्ट</span></a><a href="mock-tests/index.html"><span class="l-en">Mocks</span><span class="l-hi">मॉक</span></a><a href="current-affairs-questions/index.html"><span class="l-en">Current affairs</span><span class="l-hi">करेंट अफेयर्स</span></a><a href="ca-live/index.html"><span class="l-en">CA live</span><span class="l-hi">CA लाइव</span></a><a href="csat-questions/index.html"><span class="l-en">CSAT</span><span class="l-hi">CSAT</span></a><a href="map-practice/index.html"><span class="l-en">Maps</span><span class="l-hi">मानचित्र</span></a><a href="notes/index.html"><span class="l-en">Notes</span><span class="l-hi">नोट्स</span></a><a href="ncert/index.html"><span class="l-en">NCERT</span><span class="l-hi">NCERT</span></a><a href="pyq-papers/index.html"><span class="l-en">PYQs</span><span class="l-hi">PYQ</span></a><a href="practice.html"><span class="l-en">By chapter</span><span class="l-hi">अध्याय अभ्यास</span></a><a href="revision.html"><span class="l-en">Revision</span><span class="l-hi">दोहराव</span></a><a href="hindu.html"><span class="l-en">The Hindu</span><span class="l-hi">द हिंदू</span></a><a href="search.html"><span class="l-en">Search</span><span class="l-hi">खोज</span></a></nav><div class="langbar hdr-lang" role="group" aria-label="Language"><button data-lang="en">EN</button><button data-lang="hi">हिन्दी</button><button data-lang="both">EN + हिं</button></div></div></header><main class="page"><div class="crumb"><a href="index.html"><span class="l-en">Home</span><span class="l-hi">मुख पृष्ठ</span></a></div><h1><span class="l-en">Updates and fact-check log</span><span class="l-hi sub">अपडेट और तथ्य-जाँच लॉग</span></h1><p class="lede"><span class="l-en">Everything added or corrected on this site, newest first. New current-affairs sets arrive every 3 days and dated facts are re-checked every week until Prelims on 23 May 2027.</span><span class="l-hi sub">इस साइट पर जो भी जोड़ा या सुधारा गया, नवीनतम पहले। 23 मई 2027 की प्रारंभिक परीक्षा तक हर 3 दिन में नए करेंट अफेयर्स सेट आते हैं और हर सप्ताह दिनांकित तथ्य दोबारा जाँचे जाते हैं।</span></p><div class="row noprint" style="margin-bottom:14px"><button class="btn" onclick="window.print()"><span class="l-en">Print or save as PDF</span><span class="l-hi">प्रिंट या PDF</span></button></div><div class="notes-wrap"><nav class="toc" aria-label="Contents"><b><span class="l-en">Contents</span><span class="l-hi">विषय-सूची</span></b><ol class="toc-l"><li><a href="#s0">Log / लॉग</a></li></ol></nav><article class="note"><section class="pair one" id="s0"><div><h2>Log / लॉग</h2>
 <p>How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।</p>
+<h3>2027-01-01 (maps and drawings in the geography notes)</h3>
+<ul>
+<li>The detailed geography notes now have 23 drawings and maps: seasons, layers of the Earth and air, plates, winds, cyclones, currents, El Niño, tides, sea zones, hill ranges, river systems and the monsoon. / भूगोल के विस्तृत नोट्स में अब 23 चित्र और नक़्शे हैं: ऋतुएँ, पृथ्वी और वायुमंडल की परतें, प्लेटें, पवनें, चक्रवात, धाराएँ, एल नीनो, ज्वार, समुद्री क्षेत्र, पहाड़ी श्रेणियाँ, नदी तंत्र और मानसून।</li>
+</ul>
 <h3>2027-01-01 (GS Mock 18)</h3>
 <ul>
 <li>GS Mock 18 is live: 100 new questions on the UPSC blueprint, in English and Hindi. / GS मॉक 18 लाइव है: UPSC के ढाँचे पर 100 नए प्रश्न, अंग्रेज़ी और हिन्दी में।</li>

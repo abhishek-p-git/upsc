@@ -31,6 +31,10 @@ The Earth spins, travels round the Sun and leans to one side. Day and night, sea
 
 **The four dates**
 
+```fig seasons
+The axis keeps leaning the same way all year. In June the north leans towards the Sun, in December away from it. The red line is the Equator.
+```
+
 | Date (about) | Name in the northern hemisphere | Sun overhead at | Day length |
 |---|---|---|---|
 | 21 March | Spring equinox | Equator | Equal day and night everywhere |
@@ -100,6 +104,10 @@ First light gases (hydrogen, helium) blown away by the Sun > Gases from volcanoe
 
 **Layers**
 
+```fig earth-layers
+A slice of the Earth. The depths are measured from the surface. The crust is drawn thicker than it really is.
+```
+
 | Layer | Depth | Facts |
 |---|---|---|
 | Crust | Up to about 5–10 km under oceans, 30–70 km under continents | Continental crust is thicker but lighter (rich in silica and aluminium). Oceanic crust is thinner but heavier (basalt) |
@@ -155,6 +163,10 @@ His weak point was the cause. The pole-fleeing force and tides he suggested are 
 
 **Plate edges**
 
+```fig plate-edges
+What happens where two plates meet. When two continents meet, neither sinks far and the land folds up, as in the Himalaya.
+```
+
 | Edge | What happens | Examples |
 |---|---|---|
 | Diverging (constructive) | Plates move apart, new crust forms | Mid-Atlantic Ridge, East African Rift, Red Sea |
@@ -168,6 +180,10 @@ His weak point was the cause. The pole-fleeing force and tides he suggested are 
 - **Hot spots** make volcanoes far from plate edges: **Hawaii** and Réunion. India's Deccan lava came when the Indian plate passed over the Réunion hot spot.
 
 **Types of mountains**
+
+```fig folds-faults
+Squeezing bends layers into folds. Cracks let blocks rise or sink.
+```
 
 | Type | How it forms | Examples |
 |---|---|---|
@@ -279,6 +295,10 @@ This is the topic UPSC asks most in physical geography: eleven questions in ten 
 
 **Layers**
 
+```fig atmosphere-layers
+Follow the red line: colder, warmer, colder, warmer. The troposphere ends at about 12 km on average.
+```
+
 | Layer | Height | Facts |
 |---|---|---|
 | Troposphere | To about **8 km at the poles, 18 km at the equator** | Weather; cools about 6.5°C per km |
@@ -290,6 +310,10 @@ This is the topic UPSC asks most in physical geography: eleven questions in ten 
 - The troposphere is thicker at the equator **because strong convection carries heat to great heights** there.
 
 **The heat budget**
+
+```fig heat-budget
+As much heat leaves as comes in, so the Earth stays at about the same temperature.
+```
 
 - The Sun sends **short waves**. Out of every 100 units, about 35 are reflected (this is the **albedo**), 14 are absorbed by the air and **51 reach the ground**. (Other books give the albedo as about 30.)
 - The Earth sends back **long waves (infrared)**. Of these 51 units, 17 go straight to space and 34 are absorbed by the air.
@@ -338,6 +362,10 @@ Statement I and Statement II pairs: is each right, and does one explain the othe
 Air moves from high pressure to low. The Earth's rotation bends its path. Together they make the winds that carry rain and drive the oceans.
 
 **Pressure belts and planetary winds**
+
+```fig pressure-winds
+Winds blow from high to low pressure and turn right in the north, left in the south.
+```
 
 | Belt | Latitude | Air | Winds that start or meet here |
 |---|---|---|---|
@@ -397,6 +425,10 @@ Air moves from high pressure to low. The Earth's rotation bends its path. Togeth
 
 **The eye**
 
+```fig cyclone
+A cut through a strong cyclone: calm eye, violent eyewall, air flowing in below and out above.
+```
+
 - **Only strong cyclones develop a clear eye.** Air sinks there, so it is calm and **warmer than its surroundings**, with the lowest pressure.
 - The worst wind and rain are in the **eyewall** around it.
 
@@ -413,6 +445,10 @@ Air moves from high pressure to low. The Earth's rotation bends its path. Togeth
 Climate is the average weather of a place over about 30 years. If you can link a climate with its winds, its plants and its place on the map, you can answer most questions here.
 
 **From vapour to rain**
+
+```fig rain-types
+In all three cases air rises, cools and drops its water.
+```
 
 - **Absolute humidity** is the weight of vapour in the air. **Relative humidity** is that amount as a share of the most the air can hold. Warming the air lowers relative humidity.
 - **Dew point**: the temperature at which air becomes full (saturated). Dew forms above 0°C, frost below 0°C.
@@ -494,6 +530,10 @@ So **ice holds more than groundwater, and groundwater holds far more than rivers
 
 **The sea floor**
 
+```fig sea-floor
+A cut from the coast outwards. Heights are stretched to make them easy to see.
+```
+
 ```flow
 Continental shelf (shallow, up to about 200 m) > Slope > Rise > Abyssal plain > Trench
 ```
@@ -510,6 +550,10 @@ Continental shelf (shallow, up to about 200 m) > Slope > Rise > Abyssal plain > 
 - Highest among open seas: the Red Sea and the Persian Gulf. Lowest: the Baltic. The **Bay of Bengal is less salty than the Arabian Sea** because of its large rivers.
 
 **Currents**
+
+```fig ocean-currents
+Red: warm currents. Blue: cold currents. On a phone, slide the map sideways.
+```
 
 - They are driven by winds, heat, differences in salt and the Coriolis force. Large circles (**gyres**) turn clockwise in the north and anticlockwise in the south.
 
@@ -528,6 +572,10 @@ Continental shelf (shallow, up to about 200 m) > Slope > Rise > Abyssal plain > 
 
 **El Niño and its relatives**
 
+```fig el-nino
+The warm water and the rain move east when the trade winds weaken.
+```
+
 | Event | What happens | Effect on India |
 |---|---|---|
 | **El Niño** | Trade winds weaken; warm water moves to the central and eastern Pacific | Often a weak monsoon |
@@ -539,6 +587,10 @@ Continental shelf (shallow, up to about 200 m) > Slope > Rise > Abyssal plain > 
 In 2026 an El Niño developed and India's June to September rain was 87% of the average. In December 2026 the United States weather service called the event very strong.
 
 **Tides**
+
+```fig tides
+Sizes and distances are not to scale.
+```
 
 - Caused by the pull of the Moon, and less by the Sun. Most coasts have two high tides a day, about 12 hours 25 minutes apart.
 - **Spring tides** (largest) at new and full moon, when Sun, Moon and Earth are in line. **Neap tides** (smallest) at the half moons.
@@ -552,6 +604,10 @@ In 2026 an El Niño developed and India's June to September rain was 87% of the 
 - When the sea is too hot, corals throw out the algae and turn white (**bleaching**). A fourth worldwide bleaching event was confirmed in 2024.
 
 **Who owns the sea? (UNCLOS, 1982)**
+
+```fig sea-zones
+Distances in nautical miles from the baseline. The continental shelf can go up to 350.
+```
 
 | Zone | Distance from the baseline | Rights |
 |---|---|---|
@@ -815,6 +871,10 @@ Learn who produces the most of what. Producer lists for battery metals, cocoa an
 - India's TFR was **2.0** in NFHS-5 (2019–21) and **1.9** in the Sample Registration System report for 2024.
 
 **Demographic transition**
+
+```fig demographic-transition
+Population grows fastest when deaths have fallen but births have not.
+```
 
 ```flow
 Stage 1: births and deaths both high, slow growth > Stage 2: deaths fall, population grows fast > Stage 3: births fall too > Stage 4: both low, stable > Some countries: deaths above births, population shrinks

@@ -98,6 +98,7 @@ The book list and reading order live in `data/ncert/plan.json`. A book appears o
 3. Write `data/ncert/<book-id>.md` with front matter (`id`, `title` "Class N: Book title", `title_hi`, `desc`, `desc_hi`, `subject`) and **one `## Chapter N: <title>` section per chapter**, in book order.
    - 5–8 bullets per chapter in your own words: the chapter's argument, the key facts, dates, terms and examples UPSC can ask. Never copy the textbook's sentences.
    - Use a table, `flow` or `mindmap` block where it helps comparison or recall.
+   - A drawing goes in a `fig` block: first line ```` ```fig <name> ````, then one caption line, then the closing fence. The drawing itself is `data/figures/notes/<name>.svg`, one file for both languages with labels written `[[English|Hindi]]`. Put the block at the same place in the English and the Hindi file. If a fact shown in a drawing changes, change its label too (`grep -l` the word in `data/figures/notes/`).
    - End each chapter with a ```` ```box Prelims angle ```` block (what UPSC asks, common traps) and, where facts have changed since the book was printed, a ```` ```box Updates since the book ```` block. Verify every update with a web search.
 4. Write `data/ncert/<book-id>.hi.md` with the **same number of `## ` sections in the same order** ("## अध्याय N: …"), same tables and boxes, translated faithfully (the build fails if section counts differ).
 5. `python3 tools/build.py`, smoke-test `ncert/index.html` and the new page, log the book in `data/pages/updates.md`, commit "NCERT notes: Class N <book title>" and push.

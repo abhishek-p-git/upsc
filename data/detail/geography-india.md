@@ -20,6 +20,10 @@ This is the easiest place to gain marks, because it needs only a map. Keep a bla
 
 **Lines that cross India**
 
+```fig tropic-meridian
+The Tropic runs west to east, the meridian north to south. They cross in Chhattisgarh, close to Madhya Pradesh.
+```
+
 | Line | States it passes through |
 |---|---|
 | **Tropic of Cancer** (23½° N) | Eight: Gujarat, Rajasthan, Madhya Pradesh, Chhattisgarh, Jharkhand, West Bengal, Tripura, Mizoram |
@@ -91,6 +95,10 @@ Physical regions of India
 ```
 
 **The ranges from north to south**
+
+```fig himalaya-section
+The ranges as you go north from the plain. Not to scale.
+```
 
 | Range | Height and features |
 |---|---|
@@ -177,6 +185,10 @@ The Peninsula is the oldest part of India, made of hard rock that broke away fro
 
 **Hill ranges**
 
+```fig hill-ranges
+Lines show where each range runs. Squares are gaps and passes, dots are peaks and Amarkantak.
+```
+
 | Range | Where | Highest point |
 |---|---|---|
 | **Aravalli** | Gujarat to Delhi; among the world's oldest fold mountains | Guru Shikhar, Mount Abu |
@@ -255,6 +267,10 @@ The **Indus, Sutlej, Brahmaputra** and some others are **antecedent**: they flow
 
 **The Indus system**
 
+```fig indus-system
+The Jhelum, Chenab, Ravi and Beas all reach the Indus through the Sutlej and the Panjnad.
+```
+
 - The **Indus** rises near Lake Mansarovar in Tibet, flows between the Ladakh and Zaskar ranges, and ends in the Arabian Sea near Karachi.
 
 ```flow
@@ -275,6 +291,10 @@ Jhelum joins the Chenab > the Ravi joins the Chenab > the Chenab meets the Sutle
 
 **The Ganga system**
 
+```fig ganga-system
+Left-bank rivers come from the Himalaya, most right-bank rivers from the plateau. Some smaller rivers are drawn by hand.
+```
+
 - Two headstreams, the **Bhagirathi** (Gangotri, Gaumukh) and the **Alaknanda** (Satopanth), meet at **Devprayag** and become the Ganga.
 
 | Prayag on the Alaknanda | Which river joins |
@@ -293,6 +313,10 @@ Jhelum joins the Chenab > the Ravi joins the Chenab > the Chenab meets the Sutle
 - Below **Farakka** the river splits: the Bhagirathi-Hooghly flows past Kolkata, and the Padma enters Bangladesh, where it meets the Jamuna (Brahmaputra) and then the Meghna.
 
 **The Brahmaputra system**
+
+```fig brahmaputra-system
+One river, four names: Tsangpo, Siang, Brahmaputra, Jamuna.
+```
 
 - It rises in the **Chemayungdung glacier** near Mansarovar as the **Tsangpo**, bends round Namcha Barwa, and enters Arunachal Pradesh as the **Siang or Dihang**. After the Dibang and the Lohit join, it is the Brahmaputra. In Bangladesh it is the **Jamuna**.
 - North-bank tributaries: Subansiri, Kameng, **Manas**, Sankosh, **Teesta**. South bank: Burhi Dihing, Dhansiri, Kopili.
@@ -324,6 +348,10 @@ Order from west to east (2024: Gomati, Ghaghara, Gandak, Kosi). Glacier with riv
 These rivers are old and depend on rain. Most flow east, because the plateau is higher in the west. The Narmada and the Tapi are the main exceptions.
 
 **The big ones that flow east**
+
+```fig peninsular-rivers
+Blue rivers flow to the Bay of Bengal, orange ones to the Arabian Sea.
+```
 
 | River | Rises | Length (km, about) | Remember |
 |---|---|---|---|
@@ -513,6 +541,10 @@ Land heats up in April and May: low pressure over the north-west > the ITCZ move
 | Retreating monsoon | October and November | "October heat"; cyclones in the Bay; rain in **Tamil Nadu** |
 
 **Dates and branches**
+
+```fig monsoon-branches
+The two branches meet over the north-west plains. Arrows show the general direction only.
+```
 
 - Normal dates: Andaman Sea in the second half of May, **Kerala 1 June**, whole country **8 July**. It starts to leave the north-west on **17 September** and has left by 15 October.
 - **Arabian Sea branch**: heavy rain on the Western Ghats, rain shadow behind them (Pune, Vidarbha, Marathwada). It passes over Rajasthan without much rain because the Aravallis lie **parallel** to it.

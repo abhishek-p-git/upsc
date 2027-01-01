@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2027-01-01 (maps and drawings in the geography notes)
+- The detailed geography notes now have 23 drawings and maps: seasons, layers of the Earth and air, plates, winds, cyclones, currents, El Niño, tides, sea zones, hill ranges, river systems and the monsoon. / भूगोल के विस्तृत नोट्स में अब 23 चित्र और नक़्शे हैं: ऋतुएँ, पृथ्वी और वायुमंडल की परतें, प्लेटें, पवनें, चक्रवात, धाराएँ, एल नीनो, ज्वार, समुद्री क्षेत्र, पहाड़ी श्रेणियाँ, नदी तंत्र और मानसून।
+
 ### 2027-01-01 (GS Mock 18)
 - GS Mock 18 is live: 100 new questions on the UPSC blueprint, in English and Hindi. / GS मॉक 18 लाइव है: UPSC के ढाँचे पर 100 नए प्रश्न, अंग्रेज़ी और हिन्दी में।
 
