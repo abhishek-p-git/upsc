@@ -59,7 +59,8 @@
   function size() { box = svg.getBoundingClientRect(); }
   function fit() {
     // the whole world is wide and low: do not leave empty sea above and below it
-    var wide = O.map === 'world' && LAY.type !== 'area';
+    // rivers of one continent open on that continent, like the layers of countries
+    var riv = O.map === 'world' && LAY.type === 'line' && !LAY.cur, wide = O.map === 'world' && LAY.type !== 'area' && !riv;
     svg.style.height = wide ? Math.max(300, Math.round(svg.parentNode.clientWidth * M.h / M.w)) + 'px' : '';
     size();
     var a = box.width / box.height, x0 = 0, y0 = 0, x1 = M.w, y1 = M.h, p;
@@ -67,6 +68,12 @@
       x0 = Math.min.apply(null, LAY.items.map(function (i) { return i[3]; })); x1 = Math.max.apply(null, LAY.items.map(function (i) { return i[3]; }));
       y0 = Math.min.apply(null, LAY.items.map(function (i) { return i[4]; })); y1 = Math.max.apply(null, LAY.items.map(function (i) { return i[4]; }));
       p = Math.max(x1 - x0, y1 - y0) * .12; x0 -= p; x1 += p; y0 -= p; y1 += p;
+    }
+    if (riv) {
+      var xs = [], ys = [];
+      LAY.items.forEach(function (i) { for (var k = 0; k < i[8].length; k += 2) { xs.push(i[8][k]); ys.push(i[8][k + 1]); } });
+      x0 = Math.min.apply(null, xs); x1 = Math.max.apply(null, xs); y0 = Math.min.apply(null, ys); y1 = Math.max.apply(null, ys);
+      p = Math.max(x1 - x0, y1 - y0) * .06; x0 -= p; x1 += p; y0 -= p; y1 += p;
     }
     var w = Math.max(x1 - x0, (y1 - y0) * a);
     V = { x: (x0 + x1 - w) / 2, y: (y0 + y1 - w / a) / 2, w: w }; V.full = w; view();
