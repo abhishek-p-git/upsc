@@ -43,3 +43,4 @@ body.lang-both .mains .tile.go .l-hi.sub{color:#dfe6ff}
 .mw-ck{list-style:none;padding:0;margin:8px 0}.mw-ck label{display:flex;gap:10px;align-items:flex-start;padding:5px 0;cursor:pointer}.mw-ck input{margin-top:5px}
 .mw h2{font-size:1.1rem;margin:18px 0 6px}
 @media print{.mq{break-inside:avoid-page;border-bottom:1px solid #999!important;border-radius:0!important}}
+.mp{display:block}.mp+.mp{margin-top:.6em}

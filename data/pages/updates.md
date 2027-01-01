@@ -10,6 +10,9 @@ desc_hi: इस साइट पर जो भी जोड़ा या सु�
 How to read this page: each entry is dated (Indian time). "Weekly fact check" entries list what was verified against official sources and anything that was corrected.
 इस पृष्ठ को कैसे पढ़ें: हर प्रविष्टि दिनांकित है (भारतीय समय)। "साप्ताहिक तथ्य-जाँच" प्रविष्टियाँ बताती हैं कि आधिकारिक स्रोतों से क्या सत्यापित किया गया और क्या सुधारा गया।
 
+### 2027-01-01 (Mains GS IV 2026)
+- The ethics paper of 2026 is live: 13 short questions and 6 case studies with outlines in English and Hindi, each case with the issues, an options table and a step-by-step choice. / 2026 का नीतिशास्त्र प्रश्नपत्र लाइव है: 13 छोटे प्रश्न और 6 केस स्टडी, अंग्रेज़ी और हिंदी रूपरेखा सहित; हर केस में मुद्दे, विकल्पों की तालिका और कदम-दर-कदम चुनाव।
+
 ### 2027-01-01 (Mains GS III 2026)
 - Mains GS Paper III of 2026 is live: all 20 questions with outlines in English and Hindi, from the digital rupee and Mission Drishti to WTO farm rules, waste and terror funding. / मुख्य परीक्षा 2026 का GS प्रश्नपत्र III लाइव है: सभी 20 प्रश्न, अंग्रेज़ी और हिंदी रूपरेखा सहित, डिजिटल रुपये और मिशन दृष्टि से WTO के कृषि नियम, कचरा और आतंकी वित्तपोषण तक।
 

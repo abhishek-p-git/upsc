@@ -144,7 +144,14 @@ def outline(q, hindi=False):
 
 
 def paras(t):
-    return '<br>'.join(em(x) for x in t.split('\n'))
+    """one line stays as it is; a case study of several lines gets a gap between its paragraphs"""
+    return '<br>'.join(em(x) for x in t.split('\n')) if '\n' not in t else ''.join(f'<span class="mp">{em(x)}</span>' for x in t.split('\n'))
+
+
+def short(h, n=330):
+    """the start of a question as plain text, cut between words"""
+    t = ' '.join(html.unescape(re.sub(r'<[^>]+>', ' ', h)).split())
+    return E(t if len(t) <= n else t[:n].rsplit(' ', 1)[0] + ' …')
 
 
 def build(B):
@@ -253,7 +260,7 @@ def build(B):
                      f'<p class="small muted">{bi("UPSC’s syllabus: " + t["syl"], "UPSC का पाठ्यक्रम: " + t["sylh"])}</p>'
                      + (f'<div class="yrs" aria-hidden="true">{dots}</div>' if dots else '')
                      + (f'<p class="see"><b>{bi("Read here:", "यहाँ पढ़ें:")}</b> {links}</p>' if links else '')
-                     + '<ol class="mt-q">' + ''.join(f'<li><a class="yl" href="{q["id"].rsplit("-", 1)[0]}.html#q{q["id"].rsplit("-", 1)[1]}">{q["y"]}, {bi(str(q["m"]) + " marks", str(q["m"]) + " अंक")}</a> <span class="l-en">{q["q"][:420]}</span><span class="l-hi sub" lang="hi">{q["qh"][:420]}</span></li>' for q in mine) + '</ol></details>')
+                     + '<ol class="mt-q">' + ''.join(f'<li><a class="yl" href="{q["id"].rsplit("-", 1)[0]}.html#q{q["id"].rsplit("-", 1)[1]}">{q["y"]}, {bi(str(q["m"]) + " marks", str(q["m"]) + " अंक")}</a> <span class="l-en">{short(q["q"])}</span><span class="l-hi sub" lang="hi">{short(q["qh"])}</span></li>' for q in mine) + '</ol></details>')
         sec += f'<section class="sec" id="{p["id"]}"><h2>{bih(p["en"], p["hi"])}</h2><p class="sub">{bi(p["d"], p["dh"])}</p>{rows}</section>'
     span = f'{years[-1]}–{years[0]}' if len(years) > 1 else str(years[0]) if years else ''
     body = (f'<main class="page mains">{crumb(home, hub)}<h1>{bih("Syllabus and questions by topic", "पाठ्यक्रम और विषयवार प्रश्न")}</h1><p class="lede">'
