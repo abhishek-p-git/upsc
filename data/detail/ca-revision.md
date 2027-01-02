@@ -38,7 +38,7 @@ Six questions. UPSC asks which body sets up a committee, where an agency works, 
 
 **The Secretary-General**
 
-- **Article 97**: the **General Assembly appoints on the Security Council's recommendation**, so the veto applies. António Guterres's second term ends on **31 December 2026**; the Council could not agree on a successor, so **Catherine Pollard** is caretaker from **1 January to 28 February 2027** (named by the Assembly on 23 December); she cannot be chosen for the full term.
+- **Article 97**: the **General Assembly appoints on the Security Council's recommendation**, so the veto applies. António Guterres's second term ended on **31 December 2026**; the Council could not agree on a successor, so **Catherine Pollard** is caretaker from **1 January to 28 February 2027** (named by the Assembly on 23 December); she cannot be chosen for the full term.
 
 **The General Assembly: committees and observers**
 
@@ -1048,7 +1048,7 @@ Judges besides the Chief Justice:
 | Tiger; elephant reserves | 58; 33 |
 | Protected areas | 1,134 |
 | **Biodiversity Heritage Sites** | 57 in 19 States |
-| **Cheetahs** | **63, of which 44 were born in India** |
+| **Cheetahs** (1 January 2027) | **68, of which 49 were born in India** |
 
 - **Climate promise so far**: emissions per rupee of GDP were **37.38% lower in 2022** than in 2005; the goal is 45% by 2030. Extra carbon sink: **2.44 billion tonnes** by 2022; the goal is 2.5 to 3.
 - India sent its **first Biennial Transparency Report** to the UN climate body on **30 April 2026** (Paris Agreement) and its **seventh National Report** to the biodiversity body in February 2026.

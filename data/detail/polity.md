@@ -459,7 +459,7 @@ The favourite topics are vote values, who votes, and what the Governor can do. T
 | | Lok Sabha | Rajya Sabha |
 |---|---|---|
 | Present size | 543 elected | 245 (233 elected, 12 nominated) |
-| Limit in the Constitution | 550; the 107th Amendment Act, 2026 raises it to 850 from a date to be notified | 250 |
+| Limit in the Constitution | **850** since 12 December 2026 (107th Amendment); it was 550. The House itself grows only after delimitation | 250 |
 | Election | Direct, first past the post | By **elected MLAs**, single transferable vote; open ballot (2003) |
 | Term | Five years unless dissolved | Permanent; one-third retire every two years; a member serves six |
 | Minimum age | 25 | 30 |
@@ -586,7 +586,7 @@ Presentation > General discussion > Standing committees study the demands > Voti
 
 **State legislatures (Articles 168–212)**
 
-- **Assembly**: 60 to 500 members, with exceptions for small states such as Sikkim, Goa and Mizoram. The 107th Amendment raises the upper limit to 650 when it comes into force.
+- **Assembly**: 60 to 500 members, with exceptions for small states such as Sikkim, Goa and Mizoram. The 107th Amendment raised the upper limit to **650** from 12 December 2026.
 - **Council**: exists in six states: Andhra Pradesh, Bihar, Karnataka, Maharashtra, Telangana and Uttar Pradesh. Size: at least 40 and at most **one-third** of the Assembly. Members: 1/3 elected by local bodies, 1/3 by MLAs, 1/12 by graduates, 1/12 by teachers, 1/6 nominated.
 - **Creating or abolishing a Council (Article 169)**: a special-majority resolution of the Assembly, then a law of Parliament by simple majority.
 - The Council can delay an ordinary Bill by three months, then one month. There is **no joint sitting** in a state.
@@ -824,9 +824,9 @@ Three traps from 2025: "intermediate panchayats exist in all states" (no), "mini
 
 **Delimitation (Articles 82 and 170)**
 
-- **Four** Delimitation Commissions so far, under Acts of 1952, 1962, 1972 and 2002. Orders have the force of law and **cannot be questioned in court**, and are laid before the legislatures but cannot be changed by them.
+- **Four** nationwide Delimitation Commissions before 2026, under Acts of 1952, 1962, 1972 and 2002. Orders have the force of law and **cannot be questioned in court**, and are laid before the legislatures but cannot be changed by them.
 - The number of seats has been frozen on the basis of the **1971 Census** (42nd and 84th Amendments); the 87th Amendment used the 2001 Census only to redraw boundaries inside states.
-- **Now**: the 107th Amendment Act and the Delimitation Act, 2026 (assent 12 December 2026) raise each state's seats by half, keep states' shares unchanged until 2051 and provide for a new Commission under a serving or retired Supreme Court judge. They start on dates to be notified. The Supreme Court is to hear a challenge on 6 January 2027.
+- **Now**: the 107th Amendment Act and the Delimitation Act, 2026 (assent 12 December 2026) raise each state's seats by half, keep states' shares unchanged until 2051 and provide for a new Commission under a serving or retired Supreme Court judge. Both came into force on **12 December 2026**. The Commission was set up on **30 December 2026** for two years, with Justice Satish Chandra Sharma (Retd.) as chair. The Supreme Court is to hear a challenge on 6 January 2027.
 - **Women's reservation** (106th Amendment, 2023): one-third of seats in the Lok Sabha, state Assemblies and the Delhi Assembly for **15 years**, with a share **within** the SC and ST seats. It was brought into force on 16 April 2026 but needs the new delimitation before it can be used. It does **not** cover the Rajya Sabha or Legislative Councils.
 
 **Anti-defection law (Tenth Schedule; 52nd Amendment, 1985)**

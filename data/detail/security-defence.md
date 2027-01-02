@@ -73,7 +73,7 @@ Two questions, both in 2024: the equal ranks of the three services, and the duti
 
 **People in uniform**
 
-- **Agnipath**, 2022: soldiers, sailors and airmen join for **four years**; up to **25%** stay on for 15 more years.
+- **Agnipath**, 2022: soldiers, sailors and airmen join for **four years**; up to **25%** stay on for 15 more years. Since a Cabinet decision of **November 2026**, the others may serve **two more years** and then join the regular service if they qualify.
 - **Women**: permanent commission in the Army upheld by the Supreme Court in **2020**; first women cadets left the **National Defence Academy in May 2025**.
 
 ```box How UPSC asks it
